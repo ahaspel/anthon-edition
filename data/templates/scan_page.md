@@ -27,6 +27,13 @@ footnotes, marked *, †, ‡, are printed at the foot of the page in smaller
 type. Fractions are printed as such (15½, 12⅔): write them with the fraction
 characters, or as 1/6 where no single character exists.
 
+The essay's tables — the small ones set in a column and the large ones across
+the page — are written as tables: one printed row to a row, each figure in
+its own cell, headings that stand over several columns in cells that span
+them, the units of a column (£ s. d., grs.) in a row of their own. The
+genealogical table in the Supplement, its names joined by drawn lines, is an
+illustration, not text.
+
 The running head at the top of a page gives the first letters of the page's
 entries ("CRA … CRA"); the page number is printed at the head or at the foot.
 Both belong to the running head: do not write a page number that is printed

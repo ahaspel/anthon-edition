@@ -22,40 +22,51 @@
     ]
    },
    {
-    "name": "c0s1",
-    "kind": "text",
-    "column": 0,
-    "box": [
-     82,
-     219,
-     2716,
-     1315
-    ]
-   },
-   {
-    "name": "c0s2",
-    "kind": "text",
-    "column": 0,
-    "box": [
-     82,
-     1315,
-     2716,
-     1961
-    ]
-   },
-   {
     "name": "c1s1",
     "kind": "text",
     "column": 1,
     "box": [
      82,
-     1961,
+     219,
+     1310,
+     576
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1310,
+     219,
+     2716,
+     576
+    ]
+   },
+   {
+    "name": "c0f1",
+    "kind": "figure",
+    "column": 0,
+    "box": [
+     82,
+     576,
+     2716,
+     1965
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     82,
+     1965,
      1291,
      2821
     ]
    },
    {
-    "name": "c1s2",
+    "name": "c1s3",
     "kind": "text",
     "column": 1,
     "box": [
@@ -66,7 +77,7 @@
     ]
    },
    {
-    "name": "c1s3",
+    "name": "c1s4",
     "kind": "text",
     "column": 1,
     "box": [
@@ -77,18 +88,18 @@
     ]
    },
    {
-    "name": "c2s1",
+    "name": "c2s2",
     "kind": "text",
     "column": 2,
     "box": [
      1291,
-     1961,
+     1965,
      2716,
      3034
     ]
    },
    {
-    "name": "c2s2",
+    "name": "c2s3",
     "kind": "text",
     "column": 2,
     "box": [
@@ -99,7 +110,7 @@
     ]
    },
    {
-    "name": "c2s3",
+    "name": "c2s4",
     "kind": "text",
     "column": 2,
     "box": [
@@ -112,29 +123,43 @@
   ],
   "readings": {
    "head": "{{RunningHeader|1432|SUPPLEMENT|}}",
-   "c0s1": "ad is Thorax, a friend of Antigonus. (''Plut.'', ''Demetr.'', 29.) Whether the sculptors Aleuas, mentioned by Pliny (''H. N.'', 34, 8), and Scopas of Paros, were in any way connected with the Aleuadæ, cannot be ascertained. See Boeckh's ''Commentary on Pind.'', ''Pyth.'', 10; Schneider ''on Aristot.'', ''Polit.'', 5, 5, 9; but more particularly Buttmann, ''Von dem Geschlecht der Aleuaden'', in his ''Mythol.'', 2, p. 246, &c., who has made out the following genealogical table of the Aleuadæ.\n\n{{c|{{sc|Aleuas}} Πύῤῥος,}}\n\n{{c|{{sc|King, or Tagus, of Thessaly.}}}}\n\n{{c|Mother Archedice.}}\n\nOl. 40. Echecratides.\n\n“ 45. Scopas I.\n\n“ 50. Eurylochus.\n\nCreon. Diactorides.\n\n“ 55. Simus.\n\nEchecratides.\n\nwife Dyseris.\n\nScopas II.\n\n“ 70. Aleuas II.",
-   "c0s2": "Antiochus, Tagus.\n\nThorax, Eurypylus, Thrasydæus.\n\n“ 80. Orestes.\n\n“ 85.\n\n“ 90.\n\n“ 95. Eurylochus. Aristippus. Scopas III., Tagus.\n\nMedius.\n\n“ 100.\n\n“ 105. Hellanocrates.\n\n“ 110. Eurylochus. Eudicus. Simus. Thrasydæus.\n\n“ 115. Medius.",
-   "c1s1": "¶\n{{sc|Alexămenus}} I. (Ἀλεξαμενός), of Teos, was, according to Aristotle, in his work upon poets (περὶ ποιητῶν), the first person who wrote dialogues in the Socratic style before the time of Plato (''Athen.'', 11, p. 505, b, c.—''Diog. Laërt.'', 3, 48.)\n\n{{sc|Alexander}}, IV. (Ἀλέξανδρος), the {{sc|Paphlagonian}}, a celebrated impostor, who flourished about the beginning of the second century (''Lucian'', ''Alex.'', 6), a native of Abonoteichos on the Euxine, and the pupil of a friend of Apollonius Tyanæus. His history, which is told by Lucian with great ''naïveté'', is chiefly an account of the various contrivances by which he established and maintained the credit of an oracle. Being, according to Lucian's account, at his wit's end for the means of life, with many natural ad-",
-   "c1s2": "vantages of manner and person, he determined on the following imposture. After raising the expectations of the Paphlagonians with a reported visit of the god Æsculapius, and giving himself out, under the sanction of an oracle, as a descendant of Perseus, he gratified the expectation which he had himself raised, by finding a serpent, which he juggled out of an egg, in the foundations of the new temple of Æsculapius. A larger serpent, which he brought with him from Pella, was disguised with a human head, until the dull Paphlagonians really believed that a new god Glycon had appeared among them, and gave oracles in the likeness of a serpent. Dark and crowded rooms, juggling tricks, and the",
-   "c1s3": "other arts of more vulgar magicians, were the chief means used to impose on a credulous populace, which Lucian detects with as much zest as any modern skeptic in the marvels of animal magnetism. Every one who attempted to expose the impostor was accused of being a Christian or Epicurean; and even Lucian, who amused himself with his contradictory oracles, hardly escaped the effects of his malignity. He had his spies at Rome, and busied himself with the affairs of the whole world: at the time when a pestilence was raging, many were executed at his instigation, as the authors of this calamity. He said that the soul of Pythagoras had migrated into his body, and prophesied that he",
-   "c2s1": "should live a hundred and fifty years, and then die from the fall of a thunderbolt: unfortunately, an ulcer in the leg put an end to his imposture in the seventieth year of his age, just as he was in the height of his glory, and had requested the emperor to have a medal struck in honour of himself and the new god. The influence he attained over the populace seems incredible; indeed, the narrative of Lucian would appear to be a mere romance, were it not confirmed by some medals of Antoninus and M. Aurelius.—VII. An {{sc|Acarnanian}}, who had once been a friend of Philip III. of Macedonia, but forsook him, and insinuated himself so much into the favour of Antiochus the Great, that he was admitted to his most secret deliberations. He advised the king to invade Greece, holding out to him the most brilliant prospects of victory over the Romans, B.C. 192. (''Liv.'', 35, 18.) Antiochus followed his advice. In the battle of Cynoscephalæ, in which Antiochus was",
-   "c2s2": "defeated by the Romans, Alexander was covered with wounds, and in this state he carried the news of the defeat to his king, who was staying at Thronium, on the Maliac Gulf. When the king, on his retreat from Greece, had reached Cenæum in Eubœa, Alexander died and was buried there, B.C. 191. (''Liv.'', 36, 20.)—VIII. {{sc|Ætolus}} (Ἀλέξανδρος ὁ Αἰτωλός), a Greek poet and grammarian, who lived in the reign of Ptolemæus Philadelphus. He was the son of Satyrus and Stratocleia, and a native of Pleuron in Ætolia, but spent the greater part of his life at Alexandrea, where he was reckoned one of the seven tragic poets who constituted the tragic pleiad. (''Suid.'', ''s. v.''—''Eudoc.'', p. 62.—''Paus.'', 2, 22, § 7.—''Schol. ad Hom.'', ''Il.'', 16, 233.) He had an office in the library at Alexandrea, and was commis-",
-   "c2s3": "sioned by the king to make a collection of all the tragedies and satyric dramas that were extant. He spent some time, together with Antagoras and Aratus, at the court of Antigonas Gonatas. (''Aratus'', ''Phænomena et Diosem.'', 2, p. 431, 443, &c., 446, ''ed. Buhle.'') Notwithstanding the distinction he enjoyed as a tragic poet, he appears to have had greater merit as a writer of epic poems, elegies, epigrams,"
+   "c1s1": "ad is Thorax, a friend of Antigonus. (''Plut.'', ''Demetr.'', 29.) Whether the sculptors Aleuas, mentioned by Pliny (''H. N.'', 34, 8), and Scopas of Paros, were in any way connected with the Aleuadæ, cannot be ascertained. See Boeckh's ''Commentary on Pind.'',",
+   "c2s1": "''Pyth.'', 10; Schneider ''on Aristot.'', ''Polit.'', 5, 5, 9; but more particularly Buttmann, ''Von dem Geschlecht der Aleuaden'', in his ''Mythol.'', 2, p. 246, &c., who has made out the following genealogical table of the Aleuadæ.",
+   "c1s2": "¶\n{{sc|Alexămenus}} I. (Ἀλεξαμενός), of Teos, was, according to Aristotle, in his work upon poets (περὶ ποιητῶν), the first person who wrote dialogues in the Socratic style before the time of Plato (''Athen.'', 11, p. 505, b, c.—''Diog. Laërt.'', 3, 48.)\n\n{{sc|Alexander}}, IV. (Ἀλέξανδρος), the {{sc|Paphlagonian}}, a celebrated impostor, who flourished about the beginning of the second century (''Lucian'', ''Alex.'', 6), a native of Abonoteichos on the Euxine, and the pupil of a friend of Apollonius Tyanæus. His history, which is told by Lucian with great ''naïveté'', is chiefly an account of the various contrivances by which he established and maintained the credit of an oracle. Being, according to Lucian's account, at his wit's end for the means of life, with many natural ad-",
+   "c1s3": "vantages of manner and person, he determined on the following imposture. After raising the expectations of the Paphlagonians with a reported visit of the god Æsculapius, and giving himself out, under the sanction of an oracle, as a descendant of Perseus, he gratified the expectation which he had himself raised, by finding a serpent, which he juggled out of an egg, in the foundations of the new temple of Æsculapius. A larger serpent, which he brought with him from Pella, was disguised with a human head, until the dull Paphlagonians really believed that a new god Glycon had appeared among them, and gave oracles in the likeness of a serpent. Dark and crowded rooms, juggling tricks, and the",
+   "c1s4": "other arts of more vulgar magicians, were the chief means used to impose on a credulous populace, which Lucian detects with as much zest as any modern skeptic in the marvels of animal magnetism. Every one who attempted to expose the impostor was accused of being a Christian or Epicurean; and even Lucian, who amused himself with his contradictory oracles, hardly escaped the effects of his malignity. He had his spies at Rome, and busied himself with the affairs of the whole world: at the time when a pestilence was raging, many were executed at his instigation, as the authors of this calamity. He said that the soul of Pythagoras had migrated into his body, and prophesied that he",
+   "c2s2": "should live a hundred and fifty years, and then die from the fall of a thunderbolt: unfortunately, an ulcer in the leg put an end to his imposture in the seventieth year of his age, just as he was in the height of his glory, and had requested the emperor to have a medal struck in honour of himself and the new god. The influence he attained over the populace seems incredible; indeed, the narrative of Lucian would appear to be a mere romance, were it not confirmed by some medals of Antoninus and M. Aurelius.—VII. An {{sc|Acarnanian}}, who had once been a friend of Philip III. of Macedonia, but forsook him, and insinuated himself so much into the favour of Antiochus the Great, that he was admitted to his most secret deliberations. He advised the king to invade Greece, holding out to him the most brilliant prospects of victory over the Romans, B.C. 192. (''Liv.'', 35, 18.) Antiochus followed his advice. In the battle of Cynoscephalæ, in which Antiochus was",
+   "c2s3": "defeated by the Romans, Alexander was covered with wounds, and in this state he carried the news of the defeat to his king, who was staying at Thronium, on the Maliac Gulf. When the king, on his retreat from Greece, had reached Cenæum in Eubœa, Alexander died and was buried there, B.C. 191. (''Liv.'', 36, 20.)—VIII. {{sc|Ætolus}} (Ἀλέξανδρος ὁ Αἰτωλός), a Greek poet and grammarian, who lived in the reign of Ptolemæus Philadelphus. He was the son of Satyrus and Stratocleia, and a native of Pleuron in Ætolia, but spent the greater part of his life at Alexandrea, where he was reckoned one of the seven tragic poets who constituted the tragic pleiad. (''Suid.'', ''s. v.''—''Eudoc.'', p. 62.—''Paus.'', 2, 22, § 7.—''Schol. ad Hom.'', ''Il.'', 16, 233.) He had an office in the library at Alexandrea, and was commis-",
+   "c2s4": "sioned by the king to make a collection of all the tragedies and satyric dramas that were extant. He spent some time, together with Antagoras and Aratus, at the court of Antigonas Gonatas. (''Aratus'', ''Phænomena et Diosem.'', 2, p. 431, 443, &c., 446, ''ed. Buhle.'') Notwithstanding the distinction he enjoyed as a tragic poet, he appears to have had greater merit as a writer of epic poems, elegies, epigrams,"
   },
-  "figure_files": {},
-  "figures": [],
+  "figure_files": {
+   "c0f1": "anthon v01 p1450 c0f1.png"
+  },
+  "figures": [
+   {
+    "box": [
+     87,
+     574,
+     2118,
+     1968
+    ],
+    "caption": null,
+    "column": 1,
+    "inset": false,
+    "page_box": [
+     284,
+     779,
+     2120,
+     1970
+    ]
+   }
+  ],
   "across": [
    [
     940,
-    578,
-    1653,
-    719
-   ],
-   [
-    90,
-    767,
-    2114,
-    1964
+    575,
+    1656,
+    722
    ]
   ],
   "refused": [],
@@ -142,36 +167,37 @@
   "rejected": {},
   "disagreements": {
    "0": [
-    2,
-    1
+    1,
+    2
    ],
    "1": [
     0,
-    1
+    2
    ],
    "2": [
     0,
-    2
+    3
    ]
   },
   "usage": {
    "figures": {
     "model": "claude-opus-5-5",
-    "calls": 1,
-    "input_tokens": 2290,
-    "output_tokens": 236,
+    "calls": 2,
+    "input_tokens": 4746,
+    "output_tokens": 96,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0
    },
    "text": {
     "model": "claude-opus-5-5",
     "calls": 9,
-    "input_tokens": 15366,
-    "output_tokens": 4035,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 14994
+    "input_tokens": 10897,
+    "output_tokens": 2705,
+    "cache_creation_input_tokens": 1957,
+    "cache_read_input_tokens": 15656
    }
-  }
+  },
+  "captions_marked": true
  },
- "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1432|SUPPLEMENT|}}</noinclude>ad is Thorax, a friend of Antigonus. (''Plut.'', ''Demetr.'', 29.) Whether the sculptors Aleuas, mentioned by Pliny (''H. N.'', 34, 8), and Scopas of Paros, were in any way connected with the Aleuadæ, cannot be ascertained. See Boeckh's ''Commentary on Pind.'', ''Pyth.'', 10; Schneider ''on Aristot.'', ''Polit.'', 5, 5, 9; but more particularly Buttmann, ''Von dem Geschlecht der Aleuaden'', in his ''Mythol.'', 2, p. 246, &c., who has made out the following genealogical table of the Aleuadæ.\n\n{{c|{{sc|Aleuas}} Πύῤῥος,}}\n\n{{c|{{sc|King, or Tagus, of Thessaly.}}}}\n\n{{c|Mother Archedice.}}\n\nOl. 40. Echecratides.\n\n“ 45. Scopas I.\n\n“ 50. Eurylochus.\n\nCreon. Diactorides.\n\n“ 55. Simus.\n\nEchecratides.\n\nwife Dyseris.\n\nScopas II.\n\n“ 70. Aleuas II.\n\nAntiochus, Tagus.\n\nThorax, Eurypylus, Thrasydæus.\n\n“ 80. Orestes.\n\n“ 85.\n\n“ 90.\n\n“ 95. Eurylochus. Aristippus. Scopas III., Tagus.\n\nMedius.\n\n“ 100.\n\n“ 105. Hellanocrates.\n\n“ 110. Eurylochus. Eudicus. Simus. Thrasydæus.\n\n“ 115. Medius.\n\n{{sc|Alexămenus}} I. (Ἀλεξαμενός), of Teos, was, according to Aristotle, in his work upon poets (περὶ ποιητῶν), the first person who wrote dialogues in the Socratic style before the time of Plato (''Athen.'', 11, p. 505, b, c.—''Diog. Laërt.'', 3, 48.)\n\n{{sc|Alexander}}, IV. (Ἀλέξανδρος), the {{sc|Paphlagonian}}, a celebrated impostor, who flourished about the beginning of the second century (''Lucian'', ''Alex.'', 6), a native of Abonoteichos on the Euxine, and the pupil of a friend of Apollonius Tyanæus. His history, which is told by Lucian with great ''naïveté'', is chiefly an account of the various contrivances by which he established and maintained the credit of an oracle. Being, according to Lucian's account, at his wit's end for the means of life, with many natural advantages of manner and person, he determined on the following imposture. After raising the expectations of the Paphlagonians with a reported visit of the god Æsculapius, and giving himself out, under the sanction of an oracle, as a descendant of Perseus, he gratified the expectation which he had himself raised, by finding a serpent, which he juggled out of an egg, in the foundations of the new temple of Æsculapius. A larger serpent, which he brought with him from Pella, was disguised with a human head, until the dull Paphlagonians really believed that a new god Glycon had appeared among them, and gave oracles in the likeness of a serpent. Dark and crowded rooms, juggling tricks, and the other arts of more vulgar magicians, were the chief means used to impose on a credulous populace, which Lucian detects with as much zest as any modern skeptic in the marvels of animal magnetism. Every one who attempted to expose the impostor was accused of being a Christian or Epicurean; and even Lucian, who amused himself with his contradictory oracles, hardly escaped the effects of his malignity. He had his spies at Rome, and busied himself with the affairs of the whole world: at the time when a pestilence was raging, many were executed at his instigation, as the authors of this calamity. He said that the soul of Pythagoras had migrated into his body, and prophesied that he should live a hundred and fifty years, and then die from the fall of a thunderbolt: unfortunately, an ulcer in the leg put an end to his imposture in the seventieth year of his age, just as he was in the height of his glory, and had requested the emperor to have a medal struck in honour of himself and the new god. The influence he attained over the populace seems incredible; indeed, the narrative of Lucian would appear to be a mere romance, were it not confirmed by some medals of Antoninus and M. Aurelius.—VII. An {{sc|Acarnanian}}, who had once been a friend of Philip III. of Macedonia, but forsook him, and insinuated himself so much into the favour of Antiochus the Great, that he was admitted to his most secret deliberations. He advised the king to invade Greece, holding out to him the most brilliant prospects of victory over the Romans, B.C. 192. (''Liv.'', 35, 18.) Antiochus followed his advice. In the battle of Cynoscephalæ, in which Antiochus was defeated by the Romans, Alexander was covered with wounds, and in this state he carried the news of the defeat to his king, who was staying at Thronium, on the Maliac Gulf. When the king, on his retreat from Greece, had reached Cenæum in Eubœa, Alexander died and was buried there, B.C. 191. (''Liv.'', 36, 20.)—VIII. {{sc|Ætolus}} (Ἀλέξανδρος ὁ Αἰτωλός), a Greek poet and grammarian, who lived in the reign of Ptolemæus Philadelphus. He was the son of Satyrus and Stratocleia, and a native of Pleuron in Ætolia, but spent the greater part of his life at Alexandrea, where he was reckoned one of the seven tragic poets who constituted the tragic pleiad. (''Suid.'', ''s. v.''—''Eudoc.'', p. 62.—''Paus.'', 2, 22, § 7.—''Schol. ad Hom.'', ''Il.'', 16, 233.) He had an office in the library at Alexandrea, and was commissioned by the king to make a collection of all the tragedies and satyric dramas that were extant. He spent some time, together with Antagoras and Aratus, at the court of Antigonas Gonatas. (''Aratus'', ''Phænomena et Diosem.'', 2, p. 431, 443, &c., 446, ''ed. Buhle.'') Notwithstanding the distinction he enjoyed as a tragic poet, he appears to have had greater merit as a writer of epic poems, elegies, epigrams,<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1432|SUPPLEMENT|}}</noinclude>ad is Thorax, a friend of Antigonus. (''Plut.'', ''Demetr.'', 29.) Whether the sculptors Aleuas, mentioned by Pliny (''H. N.'', 34, 8), and Scopas of Paros, were in any way connected with the Aleuadæ, cannot be ascertained. See Boeckh's ''Commentary on Pind.'', ''Pyth.'', 10; Schneider ''on Aristot.'', ''Polit.'', 5, 5, 9; but more particularly Buttmann, ''Von dem Geschlecht der Aleuaden'', in his ''Mythol.'', 2, p. 246, &c., who has made out the following genealogical table of the Aleuadæ.\n\n[[File:anthon v01 p1450 c0f1.png|center|672px]]\n\n{{sc|Alexămenus}} I. (Ἀλεξαμενός), of Teos, was, according to Aristotle, in his work upon poets (περὶ ποιητῶν), the first person who wrote dialogues in the Socratic style before the time of Plato (''Athen.'', 11, p. 505, b, c.—''Diog. Laërt.'', 3, 48.)\n\n{{sc|Alexander}}, IV. (Ἀλέξανδρος), the {{sc|Paphlagonian}}, a celebrated impostor, who flourished about the beginning of the second century (''Lucian'', ''Alex.'', 6), a native of Abonoteichos on the Euxine, and the pupil of a friend of Apollonius Tyanæus. His history, which is told by Lucian with great ''naïveté'', is chiefly an account of the various contrivances by which he established and maintained the credit of an oracle. Being, according to Lucian's account, at his wit's end for the means of life, with many natural advantages of manner and person, he determined on the following imposture. After raising the expectations of the Paphlagonians with a reported visit of the god Æsculapius, and giving himself out, under the sanction of an oracle, as a descendant of Perseus, he gratified the expectation which he had himself raised, by finding a serpent, which he juggled out of an egg, in the foundations of the new temple of Æsculapius. A larger serpent, which he brought with him from Pella, was disguised with a human head, until the dull Paphlagonians really believed that a new god Glycon had appeared among them, and gave oracles in the likeness of a serpent. Dark and crowded rooms, juggling tricks, and the other arts of more vulgar magicians, were the chief means used to impose on a credulous populace, which Lucian detects with as much zest as any modern skeptic in the marvels of animal magnetism. Every one who attempted to expose the impostor was accused of being a Christian or Epicurean; and even Lucian, who amused himself with his contradictory oracles, hardly escaped the effects of his malignity. He had his spies at Rome, and busied himself with the affairs of the whole world: at the time when a pestilence was raging, many were executed at his instigation, as the authors of this calamity. He said that the soul of Pythagoras had migrated into his body, and prophesied that he should live a hundred and fifty years, and then die from the fall of a thunderbolt: unfortunately, an ulcer in the leg put an end to his imposture in the seventieth year of his age, just as he was in the height of his glory, and had requested the emperor to have a medal struck in honour of himself and the new god. The influence he attained over the populace seems incredible; indeed, the narrative of Lucian would appear to be a mere romance, were it not confirmed by some medals of Antoninus and M. Aurelius.—VII. An {{sc|Acarnanian}}, who had once been a friend of Philip III. of Macedonia, but forsook him, and insinuated himself so much into the favour of Antiochus the Great, that he was admitted to his most secret deliberations. He advised the king to invade Greece, holding out to him the most brilliant prospects of victory over the Romans, B.C. 192. (''Liv.'', 35, 18.) Antiochus followed his advice. In the battle of Cynoscephalæ, in which Antiochus was defeated by the Romans, Alexander was covered with wounds, and in this state he carried the news of the defeat to his king, who was staying at Thronium, on the Maliac Gulf. When the king, on his retreat from Greece, had reached Cenæum in Eubœa, Alexander died and was buried there, B.C. 191. (''Liv.'', 36, 20.)—VIII. {{sc|Ætolus}} (Ἀλέξανδρος ὁ Αἰτωλός), a Greek poet and grammarian, who lived in the reign of Ptolemæus Philadelphus. He was the son of Satyrus and Stratocleia, and a native of Pleuron in Ætolia, but spent the greater part of his life at Alexandrea, where he was reckoned one of the seven tragic poets who constituted the tragic pleiad. (''Suid.'', ''s. v.''—''Eudoc.'', p. 62.—''Paus.'', 2, 22, § 7.—''Schol. ad Hom.'', ''Il.'', 16, 233.) He had an office in the library at Alexandrea, and was commissioned by the king to make a collection of all the tragedies and satyric dramas that were extant. He spent some time, together with Antagoras and Aratus, at the court of Antigonas Gonatas. (''Aratus'', ''Phænomena et Diosem.'', 2, p. 431, 443, &c., 446, ''ed. Buhle.'') Notwithstanding the distinction he enjoyed as a tragic poet, he appears to have had greater merit as a writer of epic poems, elegies, epigrams,<noinclude><references/></noinclude>"
 }
