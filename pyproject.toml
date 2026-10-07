@@ -1,0 +1,36 @@
+[project]
+name = "anthon-edition"
+
+
+version = "0.1.0"
+description = "Charles Anthon's Classical Dictionary (Harper, 1841; the stereotype edition) as a faithful digital edition, transcribed from its scans — a book wikikit builds"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  # The engine.  A local editable checkout until wikikit is published — see
+  # [tool.uv.sources].
+  "wikikit[scan]",
+  # Fetching the scans from the Internet Archive.
+  "requests>=2.31",
+]
+
+[tool.uv.sources]
+wikikit = { path = "../wikikit", editable = true }
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]

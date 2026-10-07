@@ -1,0 +1,188 @@
+{
+ "volume": 1,
+ "page_number": 700,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n699",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n699",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-07",
+  "angle": 0.05,
+  "column_width": 1381,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     4,
+     0,
+     2714,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     181,
+     1349,
+     1013
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     1013,
+     1349,
+     2097
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2097,
+     1349,
+     2795
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2795,
+     1349,
+     3495
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     3495,
+     1349,
+     4457
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     181,
+     2714,
+     1234
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     1234,
+     2714,
+     2147
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     2147,
+     2714,
+     3173
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     3173,
+     2714,
+     4242
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     4242,
+     2714,
+     4457
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|JOSEPHUS.||JOSEPHUS.}}",
+   "c1s1": "pretends, recognising the hand of God and the accomplishment of the prophecies in the ruin of his country, he esteemed it impious as well as vain; whether he was actuated by the baser motive of self-interest, or the more generous desire of being of service to his miserable countrymen, he was by no means held in the same estimation by the Roman army as by Titus. They thought a traitor to his country might be a traitor to them; and they were apt to lay all their losses to his charge, as if he kept up secret intelligence with the besieged. On the capture of the city, Titus offered him any boon he would request. He chose the sacred books, and the lives of his brother and fifty friends. He was afterward permitted to select 190 of his friends and relatives from the multitude who",
+   "c1s2": "were shut up in the Temple to be sold for slaves. The estate of Josephus lying within the Roman encampment, Titus assigned him other lands in lieu of it. Vespasian also conferred on him a considerable property in land. Josephus lived afterward at Rome, in high favour with Vespasian, Titus, and Domitian. The latter punished certain Jews and a eunuch, the tutor of his son, who had falsely accused him; exempted his estate from tribute, and advanced him to high honour. He was a great favourite with the Empress Domitia. The time of his death is uncertain; he was certainly alive at the end of the first century, and probably at the beginning of the second. After his surrender he had married a captive in Cæsarea, but, in obedience, it may be presumed, to the law which prohibited such marriages to a man of priestly line, he discarded her, and married again in Alexandrea. By his Alexandrean wife Josephus had three sons; one only, Hyrcanus, lived to maturity. Dissatisfied with this wife's conduct, he divorced her also,",
+   "c1s3": "and married a Cretan woman, from a Jewish family, of the first rank and opulence in the island, and of admirable virtue.—At Rome Josephus first wrote the ''History of the Jewish War'' (Ἰουδαϊκὴ ἱστορία περὶ ἁλώσεως), in the Syro-Chaldaic tongue, for the use of his own countrymen in the East, particularly those beyond the Euphrates. He afterward translated the work into Greek, for the benefit of the Western Jews and the Romans. Both King Agrippa and Titus bore testimony to its accuracy. The latter ordered it to be placed in the public library, and signed it with his own hands as an authentic memorial of the times. This work was translated into Latin in the fifth cen-",
+   "c1s4": "tury by Rufinus of Aquileia, or rather by Cassiodorus. (''Muratori'', ''Antiq. Ital.'', vol. 3, p. 920.) Many years afterward, about A.D. 93, Josephus published his great work on the ''Antiquities of the Jews'' (Ἰουδαϊκὴ Ἀρχαιολογία), in twenty books. It forms a history of the chosen people from the creation to the reign of the Emperor Nero. Josephus did not write this work for the use of his countrymen, nor even for the Hellenistic Jews: his object was to make his nation better known to the Greeks and Romans, and to remove the contempt in which it was accustomed to be held. The books of the Old Testament, and, where these failed, traditions and other historical monuments, were the",
+   "c1s5": "sources whence he drew the materials for his work; but, in making use of these, he allowed himself an unpardonable license, in removing from his narrative all that the religion of the Jews regarded as most worthy of veneration, in order not to shock the prejudices of the nations to whom he wrote. He not only treats the books of the Old Testament as if they were mere human compositions, in explaining, enlarging, and commenting upon them, and thus destroying the native and noble simplicity and pathos which renders the perusal of the sacred volume so full of attraction; but he allows himself the liberty of often adding to the recital of an event circumstances which change its entire nature. In every part of the work in question, he represents his countrymen in a point of view",
+   "c2s1": "calculated to conciliate the esteem of the masters of the world. Notwithstanding all this, however, the Antiquities of Josephus are extremely interesting, as affording us a faithful picture of Jewish manners in the time of the historian, and as filling up a void in ancient history of four centuries between the last books of the Old Testament and those of the New. With a view similar to that which dictated the work just mentioned, Josephus wrote an answer to Apion, a celebrated grammarian of Egypt (''vid.'' Apion, No. II.), who had given currency to many of the ancient fictions of Egyptian tradition concerning the Jews. He likewise published his own life, in answer to the statements of his old antagonist, Justus of Tiberias, who had sent forth a history of the war, written in Greek with considerable elegance. At what time he died is uncertain; history loses sight of him in his fifty-sixth or fifty-seventh year. A work entitled Εἰς Μακκαβαίους λόγος, ἦ περὶ αὐτοκράτορος λογισμοῦ, has been erro-",
+   "c2s2": "neously ascribed to Josephus. In some editions of the Scriptures it appears under the appellation of the Fourth Book of Maccabees. A fragment also, on the ''Cause of the Universe'' (περὶ τοῦ παντός), preserved by John Philoponus, a Christian writer of the seventh century, has been incorrectly attributed to Josephus.—Before leaving the biography of this writer, we must say a few words relative to a famous passage in the Jewish Antiquities concerning our Saviour. It occurs in the third chapter of the eighteenth book (''Jos.'', ''Op.'', ''ed. Hav.'', vol. 1, p. 161), and is as follows: \"At this time there exists Jesus, a wise man, if it be allowed us to call him a man; for he performed wonderful works, and instructed those who receive the truth with joy. He thus drew to him many Jews and many of the Greeks. He was the Christ. Pilate having punished him with crucifixion on the accusation of our",
+   "c2s3": "leading men, those who had loved him before still remained faithful to him. For on the third day he appeared unto them, living anew, just as the prophets of God had announced, who had predicted of him ten thousand other miraculous things. The nation of Christians, named after him, continues even to the present day.\" This passage, placed in the middle of a work written by a zealous Jew, has all the appearance of a marginal gloss which has found its way into the text: it is ''too long'' and ''too short'' to have formed a part of the original text. It is too long to have come from the pen of an infidel, and it is too short to have been written by a Christian. St. Justin, Tertullian, and St. Chrysostom have made no use of it in their disputes with the Jews; and neither Origen nor Photius make any mention of it. Eusebius, who lived before some of the writers just named, is the first who adduces it. These circumstances have sufficed to attach suspicion to it in the eyes of some",
+   "c2s4": "critics, and especially of Richard Simon (under the name of ''Sainjore'', in the ''Bibliothèque ou Recueil de diverses pièces critiques'', ''Amst.'', 1708, 8vo, vol. 2, ch. 2) and the historian Gibbon. On the other hand, Henri de Valois (''ad Euseb.'', p. 16, 20), Huet, bishop of Avranches (''Demonstr. Evang.'', p. 27), Isaac Vossius (''De'' LXX. ''Interpr.'', p. 161), and others, have defended its authenticity. Lambecius (''Biblioth. Vindob.'', vol. 8, p. 5), who advocates the same side, has pretended that the words of Josephus ought to be considered as expressing contempt for our Saviour, although, in order not to offend either party, the historian has concealed his real meaning in equivocal terms. However paradoxical this last opinion may seem, it has assumed an air of considerable probability, in consequence of a slight correction in the text and punctuation which has been proposed by Knittel, a German scholar. (''Neue kritiken über das weltberuhmte Zeugniss des alten Juden Flavius Josephus von Jesu Christo'', ''Braunschw.'', 1799, 4to.) A celebrated Protestant",
+   "c2s5": "divine, Godfrey Less, after having carefully and crit-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "model": "claude-opus-5-5",
+    "calls": 1,
+    "input_tokens": 2290,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "model": "claude-opus-5-5",
+    "calls": 11,
+    "input_tokens": 16065,
+    "output_tokens": 3778,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 18326
+   }
+  }
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|JOSEPHUS.||JOSEPHUS.}}</noinclude>pretends, recognising the hand of God and the accomplishment of the prophecies in the ruin of his country, he esteemed it impious as well as vain; whether he was actuated by the baser motive of self-interest, or the more generous desire of being of service to his miserable countrymen, he was by no means held in the same estimation by the Roman army as by Titus. They thought a traitor to his country might be a traitor to them; and they were apt to lay all their losses to his charge, as if he kept up secret intelligence with the besieged. On the capture of the city, Titus offered him any boon he would request. He chose the sacred books, and the lives of his brother and fifty friends. He was afterward permitted to select 190 of his friends and relatives from the multitude who were shut up in the Temple to be sold for slaves. The estate of Josephus lying within the Roman encampment, Titus assigned him other lands in lieu of it. Vespasian also conferred on him a considerable property in land. Josephus lived afterward at Rome, in high favour with Vespasian, Titus, and Domitian. The latter punished certain Jews and a eunuch, the tutor of his son, who had falsely accused him; exempted his estate from tribute, and advanced him to high honour. He was a great favourite with the Empress Domitia. The time of his death is uncertain; he was certainly alive at the end of the first century, and probably at the beginning of the second. After his surrender he had married a captive in Cæsarea, but, in obedience, it may be presumed, to the law which prohibited such marriages to a man of priestly line, he discarded her, and married again in Alexandrea. By his Alexandrean wife Josephus had three sons; one only, Hyrcanus, lived to maturity. Dissatisfied with this wife's conduct, he divorced her also, and married a Cretan woman, from a Jewish family, of the first rank and opulence in the island, and of admirable virtue.—At Rome Josephus first wrote the ''History of the Jewish War'' (Ἰουδαϊκὴ ἱστορία περὶ ἁλώσεως), in the Syro-Chaldaic tongue, for the use of his own countrymen in the East, particularly those beyond the Euphrates. He afterward translated the work into Greek, for the benefit of the Western Jews and the Romans. Both King Agrippa and Titus bore testimony to its accuracy. The latter ordered it to be placed in the public library, and signed it with his own hands as an authentic memorial of the times. This work was translated into Latin in the fifth century by Rufinus of Aquileia, or rather by Cassiodorus. (''Muratori'', ''Antiq. Ital.'', vol. 3, p. 920.) Many years afterward, about A.D. 93, Josephus published his great work on the ''Antiquities of the Jews'' (Ἰουδαϊκὴ Ἀρχαιολογία), in twenty books. It forms a history of the chosen people from the creation to the reign of the Emperor Nero. Josephus did not write this work for the use of his countrymen, nor even for the Hellenistic Jews: his object was to make his nation better known to the Greeks and Romans, and to remove the contempt in which it was accustomed to be held. The books of the Old Testament, and, where these failed, traditions and other historical monuments, were the sources whence he drew the materials for his work; but, in making use of these, he allowed himself an unpardonable license, in removing from his narrative all that the religion of the Jews regarded as most worthy of veneration, in order not to shock the prejudices of the nations to whom he wrote. He not only treats the books of the Old Testament as if they were mere human compositions, in explaining, enlarging, and commenting upon them, and thus destroying the native and noble simplicity and pathos which renders the perusal of the sacred volume so full of attraction; but he allows himself the liberty of often adding to the recital of an event circumstances which change its entire nature. In every part of the work in question, he represents his countrymen in a point of view calculated to conciliate the esteem of the masters of the world. Notwithstanding all this, however, the Antiquities of Josephus are extremely interesting, as affording us a faithful picture of Jewish manners in the time of the historian, and as filling up a void in ancient history of four centuries between the last books of the Old Testament and those of the New. With a view similar to that which dictated the work just mentioned, Josephus wrote an answer to Apion, a celebrated grammarian of Egypt (''vid.'' Apion, No. II.), who had given currency to many of the ancient fictions of Egyptian tradition concerning the Jews. He likewise published his own life, in answer to the statements of his old antagonist, Justus of Tiberias, who had sent forth a history of the war, written in Greek with considerable elegance. At what time he died is uncertain; history loses sight of him in his fifty-sixth or fifty-seventh year. A work entitled Εἰς Μακκαβαίους λόγος, ἦ περὶ αὐτοκράτορος λογισμοῦ, has been erroneously ascribed to Josephus. In some editions of the Scriptures it appears under the appellation of the Fourth Book of Maccabees. A fragment also, on the ''Cause of the Universe'' (περὶ τοῦ παντός), preserved by John Philoponus, a Christian writer of the seventh century, has been incorrectly attributed to Josephus.—Before leaving the biography of this writer, we must say a few words relative to a famous passage in the Jewish Antiquities concerning our Saviour. It occurs in the third chapter of the eighteenth book (''Jos.'', ''Op.'', ''ed. Hav.'', vol. 1, p. 161), and is as follows: \"At this time there exists Jesus, a wise man, if it be allowed us to call him a man; for he performed wonderful works, and instructed those who receive the truth with joy. He thus drew to him many Jews and many of the Greeks. He was the Christ. Pilate having punished him with crucifixion on the accusation of our leading men, those who had loved him before still remained faithful to him. For on the third day he appeared unto them, living anew, just as the prophets of God had announced, who had predicted of him ten thousand other miraculous things. The nation of Christians, named after him, continues even to the present day.\" This passage, placed in the middle of a work written by a zealous Jew, has all the appearance of a marginal gloss which has found its way into the text: it is ''too long'' and ''too short'' to have formed a part of the original text. It is too long to have come from the pen of an infidel, and it is too short to have been written by a Christian. St. Justin, Tertullian, and St. Chrysostom have made no use of it in their disputes with the Jews; and neither Origen nor Photius make any mention of it. Eusebius, who lived before some of the writers just named, is the first who adduces it. These circumstances have sufficed to attach suspicion to it in the eyes of some critics, and especially of Richard Simon (under the name of ''Sainjore'', in the ''Bibliothèque ou Recueil de diverses pièces critiques'', ''Amst.'', 1708, 8vo, vol. 2, ch. 2) and the historian Gibbon. On the other hand, Henri de Valois (''ad Euseb.'', p. 16, 20), Huet, bishop of Avranches (''Demonstr. Evang.'', p. 27), Isaac Vossius (''De'' LXX. ''Interpr.'', p. 161), and others, have defended its authenticity. Lambecius (''Biblioth. Vindob.'', vol. 8, p. 5), who advocates the same side, has pretended that the words of Josephus ought to be considered as expressing contempt for our Saviour, although, in order not to offend either party, the historian has concealed his real meaning in equivocal terms. However paradoxical this last opinion may seem, it has assumed an air of considerable probability, in consequence of a slight correction in the text and punctuation which has been proposed by Knittel, a German scholar. (''Neue kritiken über das weltberuhmte Zeugniss des alten Juden Flavius Josephus von Jesu Christo'', ''Braunschw.'', 1799, 4to.) A celebrated Protestant divine, Godfrey Less, after having carefully and crit-<noinclude><references/></noinclude>"
+}
