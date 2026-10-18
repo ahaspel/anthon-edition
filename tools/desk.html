@@ -1,8 +1,15 @@
 <title>Anthon Proofreading Desk</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
+/* The text face, Gentium Plus, whole, from the files beside this page
+   (wikikit.scan.desk.DESK_FONTS): Google Fonts serves it cut into script
+   subsets that leave out the rarer combining marks. */
+@font-face { font-family: "Gentium Plus"; src: url(fonts/GentiumPlus-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Gentium Plus"; src: url(fonts/GentiumPlus-Italic.woff2) format("woff2"); font-style: italic; }
+@font-face { font-family: "Gentium Plus"; src: url(fonts/GentiumPlus-Bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "Gentium Plus"; src: url(fonts/GentiumPlus-BoldItalic.woff2) format("woff2"); font-weight: 700; font-style: italic; }
 :root {
   --bg: #eceff1;
   --panel: #ffffff;
@@ -87,16 +94,14 @@ details.help p { margin: .5em 0; }
 .zoom button { min-width: 2.2rem; padding: 2px 8px; }
 .zoom button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
 
-/* Greek in one face: Georgia has the plain Greek letters but none of the
-   polytonic ones (Ἄ, ὰ, ἀ), so a word such as Ἄβδηρα came out in two fonts,
-   its accented letters a fallback's.  This face holds only the Greek code
-   points, from a system font that has them all; everything else is Georgia's. */
-@font-face { font-family: "Polytonic Greek";
-  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Cambria"), local("Noto Serif"), local("DejaVu Serif");
-  unicode-range: U+0370-03FF, U+1F00-1FFF; }
-/* The reader's view: the edition's own article styles (wikikit.site viewer). */
+/* The reader's view: the edition's own article styles (wikikit.site viewer),
+   in Gentium Plus, not the site's Georgia.  Georgia has no polytonic Greek
+   (Ἄβδηρα came out in two fonts) and cannot place a combining mark (the
+   breve of Aby̆la hung loose); letters borrowed from another face for those
+   stood taller than their word's small capitals.  Gentium sets them all, a
+   word in one face. */
 .render { background: var(--scan-bg); color: #2c2416; padding: 12px 16px;
-  font-family: "Polytonic Greek", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
+  font-family: "Gentium Plus", Cambria, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
 .render p { margin: 0 0 .75em; }
 .render .small-caps { font-variant: small-caps; }
 .render .centered { text-align: center; margin: 0.5em 0; }
