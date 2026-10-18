@@ -21,6 +21,10 @@ by dashes: "(''Plut.'', ''Vit. Crass.''—''Dio Cass.'', 40, 13.)". Transcribe
 the citations exactly, with their abbreviations and punctuation. A cross-
 reference is printed "''Vid.'' Triumviri": write it as printed.
 
+Quotation marks are printed curly. A quotation of an italic word or title
+closes with its mark after the comma: “''sea-shore'',” — the closing mark is
+”, never two apostrophes ('').
+
 The essay at the back of the book divides into numbered sections whose heads
 are set in small capitals ("§ 1. {{sc|Roman Measures of Length}}"); its
 footnotes, marked *, †, ‡, are printed at the foot of the page in smaller

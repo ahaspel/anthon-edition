@@ -62,4 +62,10 @@ ANTHON = Corpus(
     page_scan_url=_page_scan_url,
     # Its layout, page by page, as the book prints it.
     page_layout=_page_layout,
+    # The book prints its quotation marks and apostrophes curly, as the
+    # Century and EB1911 do (user, 2026-10-18: "the same handling"): set curly
+    # as each page is read, and any straight pair a proofreader types set
+    # curly in the edition.
+    curly_quotes=True,
+    curly_readings=True,
 )
