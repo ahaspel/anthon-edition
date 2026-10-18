@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 32,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n31",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n31",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-18",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1367,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     118,
+     0,
+     2682,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     210,
+     1325,
+     673
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     673,
+     1325,
+     1756
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     1756,
+     1325,
+     2835
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     2835,
+     1325,
+     3918
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     3918,
+     1325,
+     4400
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     210,
+     2682,
+     1268
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     1268,
+     2682,
+     2345
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     2345,
+     2682,
+     3213
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     3213,
+     2682,
+     3910
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     3910,
+     2682,
+     4400
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ACHILLES.|22|ACI}}",
+   "c1s1": "him with the author of the \"Introduction to the Phænomena of Aratus\" (''vid.'' No. VIII.). Achilles Tatius is the author of a romance, entitled, Τὰ κατὰ Λευκίππην καὶ Κλιτοφῶντα, \"The loves of Leucippe and Clitophon,\" as it is commonly translated. Some critics, such as Huet and Saumaise, have preferred it to the work of Heliodorus; but Villoison, Coray, Wyttenbach, Passow, Villemain, and Schoell, restore the",
+   "c1s2": "pre-eminence to the latter. (''Schoell'', ''Hist. Litt. Gr.'', vol. vi., p. 233.—''Foreign Quarterly Review'', No. 9, p. 131.) \"The book,\" says Villemain, \"is written under an influence altogether pagan, and in constant allusion to the voluptuous fables of mythology.\" The remark is perfectly correct. Pictures of the utmost licentiousness, and traces of everything that is infamous in ancient manners, are seen throughout. Unchaste in imagination, and coarse in sentiment, the author has made his hero despise at once the laws of morality and those of love. Clitophon is a human body, uninformed by a human soul, but delivered up to all the instincts of nature and the senses. He neither commands respect by his courage nor affection by his constancy. Struggling, however, in the writer's mind, some finer ideas may be seen wandering through the gloom, and some pure and lofty aspirations contrasting strangely with the chaos of animal instincts and desires. His Leucippe glides like a spirit among actors of mere flesh and blood. Patient, high-minded, re-",
+   "c1s3": "signed, and firm, she endures adversity with grace; preserving, throughout the helplessness and temptations of captivity, irreproachable purity, and constancy unchangeable. The critics, while visiting with proper severity the sins both of the author and the man, do not refuse to render full justice to the merits of the work. It possesses interest, variety, probability, and simplicity. \"The Romance of Achilles Tatius,\" says Viliemain, \"purified as it should be, will appear one of the most agreeable in the collection of tne Greek Romances. The adventures it relates present a pregnant variety; the succession of incidents is rapid; its wonders are natural; and its style, although somewhat affected, is not wanting in spirit and effect.\" Photius also, as rigorous in morals as a bishop should be, praises warmly the elegance of the style, observing that the author's periods are precise, clear, and euphonous. (''Foreign Quarterly Review'', No. 9, p. 131.) Saumaise was of opinion, that Achilles Tatius had given to the world two several editions of his romance,",
+   "c1s4": "and that some of the manuscripts which remain belong to the first publication of the work, while others supply us with the production in its revised state. Jacobs, however, in the prolegomena to his edition, has shown that the variations in the manuscripts, which gave rise to this opinion, are to be ascribed solely to the negligence of copyists, as they occur only in those words which have some resemblance to others, and in which it was easy to err. Few works, moreover, were as often copied as this of Achilles Tatius. The best edition is that of ''Jacobs'', 2 vols. 8vo, ''Lips.'', 1821, in which may be seen a very just, though unfavourable, critique on the editions of ''Saumaise'' and ''Boden'', the former of which appeared in 1640, 12mo, ''Lugd. Bat.'', and the latter in 1776, 8vo, ''Lips.'' A French version of the work is given in the \"''Collection des Romans Grecs, traduits en Français; avec des notes, par MM. Courier, Larcher, et autres Hellénistes,''\" 14 vols. 16mo, Paris, 1822–1828.—VIII. Tatius, an astronomical writer, supposed to have lived in the first half",
+   "c1s5": "of the fourth century, since he is quoted by Firmicus (''Astron.'' 4, 10), who wrote about the middle of the same century. Suidas confounds him with the individual mentioned in No. VII. We possess, under the title of Εἰσαγωγὴ εἰς τὰ Ἀράτου Φαινόμενα, \"Introduction to the Phænomena of Aratus,\" a fragment of his work on the sphere. This fragment is given in the ''Uranologia'' of ''Petavius'' (Petau), Paris, 1630, fol.",
+   "c2s1": "¶\n\n{{sc|Achillēum}}, a town on the Cimmerian Bosporus, where anciently was a temple of Achilles. It lay near the modern ''Buschuk''. (''Mannert'', 4, 326.)\n\n{{sc|Achillĕus}}, I. a relation of Zenobia, invested with the purple by the people of Palmyra, when they revolted from Aurelian. (''Vopisc.'') Zosimus calls him Antiochus (1, 60).—II. A Roman commander, in the reign of Dioclesian, who assumed the purple in Egypt. The emperor marched against him, shut him up in Alexandrea, and took the place after a siege of eight months. Achilleus was put to death, having been exposed to lions, and Alexandrea was given up to pillage. (''Oros.'' 7, 25.—''Aurel. Vict. de Cæs. c.'' 39.)\n\n{{sc|Achīvi}}, properly speaking, the name of the Achæan race (Ἀχαιοί) Latinized. Its derivation through the Æolic dialect is marked by the digammated sound of the letter υ (ἈχαιϜοί). This appellation was generally applied by the Roman poets, especially Virgil, as a name for the whole Greek nation, in imitation of the",
+   "c2s2": "Homeric usage. In ''legal strictness'' it should have been confined by the Romans to the inhabitants of the province of Achaia.\n\n{{sc|Achlys}}. ''Vid.'' Supplement.\n\n{{sc|Achmet}}. ''Vid.'' Supplement.\n\n{{sc|Acholius}}. ''Vid.'' Supplement.\n\n{{sc|Acichorĭus}}, a general with Brennus in the expedition which the Gauls undertook against Pæonia. (''Paus.'' 10, 19.) He was chosen by Brennus as his lieutenant, or, rather, as a kind of ''colleague'', which office the name itself, in the original language of the Gauls, is said to designate. Thus the true Gallic appellation was ''Kikhouïaour'', or ''Akikhouïaour'', which the Greeks softened into Κιχώριος (''Diod. Sic. frag. lib.'' 22—vol. ix., p. 301, ''ed. Bip.'') and Ἀκιχώριος (''Paus.'' 10, 19), and which they mistook for a proper name. (Compare ''Thierry'', ''Histoire des Gaulois'', vol. i., p. 145, and ''Owen's Welsh Dictionary'', ''s. v. Cycwïawr''.) Diodorus Siculus (''l. c.'') makes Cichorius to have succeeded Brennus.",
+   "c2s3": "¶\n{{sc|Acidalĭa}}, a surname of Venus, from a fountain of the same name at Orchomenus, in Bœotia, sacred to her. The Graces bathed in this fountain.\n\n{{sc|Acidīnus}}. ''Vid.'' Supplement.\n\n{{sc|Acilĭa}}, I. ''gens'', a plebeian family of Rome, of whom many medals are extant. (''Rasche'', ''Lex. Rei Num.'', vol. i., ''col.'' 47.) The name of this old and distinguished line occurs five times in the consular fasti, during the time of the republic, and twelve times in those of the empire, down to the reign of Constantine. (''Sigon. Fast. Cons.'') The two most celebrated branches of the house were those of Acilius Glabrio and Acilius Balbus.—II. ''Lex'', a law introduced by Acilius the tribune, A.U.C. 556, for the planting of five colonies along the coast of Italy, two at the mouths of the Vulturnus and Liternus, one at Puteoli, one at Salernum,",
+   "c2s4": "and one at Buxentum. (''Liv.'' 32, 29.)—III. ''Calpurnia Lex'' (introduced A.U.C. 686), excluded from the senate, and from all public employments, those who had been guilty of bribery at elections. Cicero calls it merely ''Calpurnia Lex'', but others ''Acilia Calpurnia Lex.'' (''Ernesti'', ''Ind. Leg.'')—IV. ''Lex'', a law introduced A.U.C. 683, by the consul Manius Acilius Glabrio, relative to actions ''de pecuniis repetundis.'' It determined the forms of proceeding, and the penalties to be inflicted. (Compare ''Ernesti'', ''Ind. Leg.'')\n\n{{sc|Acilĭus}}, I. a Roman, who wrote a work in Greek on the history of his country, and commentaries on the twelve tables. He lived B.C. 210, and was a con-",
+   "c2s5": "temporary of Cato's. His history was translated into Latin by an individual named Claudius, and was entitled, in this latter language, ''Annales Acilienses.'' (''Voss. Hist. Gr.'' 1, 10.)—II. Quintus, appointed a commissioner, about 200 B.C., for distributing among the new colonists the conquered lands along the Po.—III. A tribune, author of the law respecting the maritime colonies. (''Vid.'' Acilia II.)—IV. Glabrio M., a consul"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15103,
+    "output_tokens": 4518,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 33132
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ACHILLES.|22|ACI}}</noinclude>him with the author of the \"Introduction to the Phænomena of Aratus\" (''vid.'' No. VIII.). Achilles Tatius is the author of a romance, entitled, Τὰ κατὰ Λευκίππην καὶ Κλιτοφῶντα, \"The loves of Leucippe and Clitophon,\" as it is commonly translated. Some critics, such as Huet and Saumaise, have preferred it to the work of Heliodorus; but Villoison, Coray, Wyttenbach, Passow, Villemain, and Schoell, restore the pre-eminence to the latter. (''Schoell'', ''Hist. Litt. Gr.'', vol. vi., p. 233.—''Foreign Quarterly Review'', No. 9, p. 131.) \"The book,\" says Villemain, \"is written under an influence altogether pagan, and in constant allusion to the voluptuous fables of mythology.\" The remark is perfectly correct. Pictures of the utmost licentiousness, and traces of everything that is infamous in ancient manners, are seen throughout. Unchaste in imagination, and coarse in sentiment, the author has made his hero despise at once the laws of morality and those of love. Clitophon is a human body, uninformed by a human soul, but delivered up to all the instincts of nature and the senses. He neither commands respect by his courage nor affection by his constancy. Struggling, however, in the writer's mind, some finer ideas may be seen wandering through the gloom, and some pure and lofty aspirations contrasting strangely with the chaos of animal instincts and desires. His Leucippe glides like a spirit among actors of mere flesh and blood. Patient, high-minded, resigned, and firm, she endures adversity with grace; preserving, throughout the helplessness and temptations of captivity, irreproachable purity, and constancy unchangeable. The critics, while visiting with proper severity the sins both of the author and the man, do not refuse to render full justice to the merits of the work. It possesses interest, variety, probability, and simplicity. \"The Romance of Achilles Tatius,\" says Viliemain, \"purified as it should be, will appear one of the most agreeable in the collection of tne Greek Romances. The adventures it relates present a pregnant variety; the succession of incidents is rapid; its wonders are natural; and its style, although somewhat affected, is not wanting in spirit and effect.\" Photius also, as rigorous in morals as a bishop should be, praises warmly the elegance of the style, observing that the author's periods are precise, clear, and euphonous. (''Foreign Quarterly Review'', No. 9, p. 131.) Saumaise was of opinion, that Achilles Tatius had given to the world two several editions of his romance, and that some of the manuscripts which remain belong to the first publication of the work, while others supply us with the production in its revised state. Jacobs, however, in the prolegomena to his edition, has shown that the variations in the manuscripts, which gave rise to this opinion, are to be ascribed solely to the negligence of copyists, as they occur only in those words which have some resemblance to others, and in which it was easy to err. Few works, moreover, were as often copied as this of Achilles Tatius. The best edition is that of ''Jacobs'', 2 vols. 8vo, ''Lips.'', 1821, in which may be seen a very just, though unfavourable, critique on the editions of ''Saumaise'' and ''Boden'', the former of which appeared in 1640, 12mo, ''Lugd. Bat.'', and the latter in 1776, 8vo, ''Lips.'' A French version of the work is given in the \"''Collection des Romans Grecs, traduits en Français; avec des notes, par MM. Courier, Larcher, et autres Hellénistes,''\" 14 vols. 16mo, Paris, 1822–1828.—VIII. Tatius, an astronomical writer, supposed to have lived in the first half of the fourth century, since he is quoted by Firmicus (''Astron.'' 4, 10), who wrote about the middle of the same century. Suidas confounds him with the individual mentioned in No. VII. We possess, under the title of Εἰσαγωγὴ εἰς τὰ Ἀράτου Φαινόμενα, \"Introduction to the Phænomena of Aratus,\" a fragment of his work on the sphere. This fragment is given in the ''Uranologia'' of ''Petavius'' (Petau), Paris, 1630, fol.\n\n{{sc|Achillēum}}, a town on the Cimmerian Bosporus, where anciently was a temple of Achilles. It lay near the modern ''Buschuk''. (''Mannert'', 4, 326.)\n\n{{sc|Achillĕus}}, I. a relation of Zenobia, invested with the purple by the people of Palmyra, when they revolted from Aurelian. (''Vopisc.'') Zosimus calls him Antiochus (1, 60).—II. A Roman commander, in the reign of Dioclesian, who assumed the purple in Egypt. The emperor marched against him, shut him up in Alexandrea, and took the place after a siege of eight months. Achilleus was put to death, having been exposed to lions, and Alexandrea was given up to pillage. (''Oros.'' 7, 25.—''Aurel. Vict. de Cæs. c.'' 39.)\n\n{{sc|Achīvi}}, properly speaking, the name of the Achæan race (Ἀχαιοί) Latinized. Its derivation through the Æolic dialect is marked by the digammated sound of the letter υ (ἈχαιϜοί). This appellation was generally applied by the Roman poets, especially Virgil, as a name for the whole Greek nation, in imitation of the Homeric usage. In ''legal strictness'' it should have been confined by the Romans to the inhabitants of the province of Achaia.\n\n{{sc|Achlys}}. ''Vid.'' Supplement.\n\n{{sc|Achmet}}. ''Vid.'' Supplement.\n\n{{sc|Acholius}}. ''Vid.'' Supplement.\n\n{{sc|Acichorĭus}}, a general with Brennus in the expedition which the Gauls undertook against Pæonia. (''Paus.'' 10, 19.) He was chosen by Brennus as his lieutenant, or, rather, as a kind of ''colleague'', which office the name itself, in the original language of the Gauls, is said to designate. Thus the true Gallic appellation was ''Kikhouïaour'', or ''Akikhouïaour'', which the Greeks softened into Κιχώριος (''Diod. Sic. frag. lib.'' 22—vol. ix., p. 301, ''ed. Bip.'') and Ἀκιχώριος (''Paus.'' 10, 19), and which they mistook for a proper name. (Compare ''Thierry'', ''Histoire des Gaulois'', vol. i., p. 145, and ''Owen's Welsh Dictionary'', ''s. v. Cycwïawr''.) Diodorus Siculus (''l. c.'') makes Cichorius to have succeeded Brennus.\n\n{{sc|Acidalĭa}}, a surname of Venus, from a fountain of the same name at Orchomenus, in Bœotia, sacred to her. The Graces bathed in this fountain.\n\n{{sc|Acidīnus}}. ''Vid.'' Supplement.\n\n{{sc|Acilĭa}}, I. ''gens'', a plebeian family of Rome, of whom many medals are extant. (''Rasche'', ''Lex. Rei Num.'', vol. i., ''col.'' 47.) The name of this old and distinguished line occurs five times in the consular fasti, during the time of the republic, and twelve times in those of the empire, down to the reign of Constantine. (''Sigon. Fast. Cons.'') The two most celebrated branches of the house were those of Acilius Glabrio and Acilius Balbus.—II. ''Lex'', a law introduced by Acilius the tribune, A.U.C. 556, for the planting of five colonies along the coast of Italy, two at the mouths of the Vulturnus and Liternus, one at Puteoli, one at Salernum, and one at Buxentum. (''Liv.'' 32, 29.)—III. ''Calpurnia Lex'' (introduced A.U.C. 686), excluded from the senate, and from all public employments, those who had been guilty of bribery at elections. Cicero calls it merely ''Calpurnia Lex'', but others ''Acilia Calpurnia Lex.'' (''Ernesti'', ''Ind. Leg.'')—IV. ''Lex'', a law introduced A.U.C. 683, by the consul Manius Acilius Glabrio, relative to actions ''de pecuniis repetundis.'' It determined the forms of proceeding, and the penalties to be inflicted. (Compare ''Ernesti'', ''Ind. Leg.'')\n\n{{sc|Acilĭus}}, I. a Roman, who wrote a work in Greek on the history of his country, and commentaries on the twelve tables. He lived B.C. 210, and was a contemporary of Cato's. His history was translated into Latin by an individual named Claudius, and was entitled, in this latter language, ''Annales Acilienses.'' (''Voss. Hist. Gr.'' 1, 10.)—II. Quintus, appointed a commissioner, about 200 B.C., for distributing among the new colonists the conquered lands along the Po.—III. A tribune, author of the law respecting the maritime colonies. (''Vid.'' Acilia II.)—IV. Glabrio M., a consul<noinclude><references/></noinclude>"
+}

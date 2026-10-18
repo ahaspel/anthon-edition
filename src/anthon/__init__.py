@@ -52,6 +52,9 @@ ANTHON = Corpus(
     raw_dir="anthon",
     derived_dir="data/derived",
     images_dir="data/images",
+    # The site: beside the Century's, under a path of the author's own host,
+    # so every address the engine writes starts with /anthon (`Corpus.root`).
+    site="https://reference.aaronhaspel.com/anthon",
     # What the transcriber is told about this book: its pages in its own words.
     data_files=frozenset({"templates/scan_page.md"}),
     # Every page is transcribed from its scan.

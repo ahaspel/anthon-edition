@@ -37,4 +37,7 @@ illustration, not text.
 The running head at the top of a page gives the first letters of the page's
 entries ("CRA … CRA"); the page number is printed at the head or at the foot.
 Both belong to the running head: do not write a page number that is printed
-at the foot of the page into the text.
+at the foot of the page into the text. A number printed at the foot, as the
+dictionary's are, goes in the middle of the running head:
+{{RunningHeader|CRA|152|CRA}}. A capital letter printed at the foot of some
+pages (B, C, D …) is the binder's signature: leave it out.

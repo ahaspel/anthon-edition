@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 20,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n19",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n19",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-10-18",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1328,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     18,
+     106,
+     2642,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     182,
+     1360,
+     1177
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     1177,
+     1360,
+     2262
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     2262,
+     1360,
+     3283
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     18,
+     3283,
+     1360,
+     4349
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     182,
+     2642,
+     1125
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     1125,
+     2642,
+     2203
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     2203,
+     2642,
+     2960
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     2960,
+     2642,
+     3813
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     3813,
+     2642,
+     4349
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ABA|10|ABD}}",
+   "c1s1": "whole earth without tasting food. But there are strong doubts as to the accuracy of the text given by Wesseling and Valckenaer. The old editions read ὡς τὸν ὀϊστὸν περιέφερε οὐδὲν σιτεόμενος, which agrees with the account given in the Fragment of Lycurgus cited by Eudocia (''Villois. Anecd.'' 1, 20), where he is said to have traversed all Greece, holding an arrow as the symbol of Apollo. The time of his arrival in Greece is variously given (''Bentl. Phal.'' 95). Some fix it in the 3d Olympiad (''Harpocr.''—''Suid.''), others in the 21st, others much lower. One authority is weighty: Pindar, as cited by Harpocration, states that Abaris came to Greece while Crœsus was king of Lydia. An extraordinary occasion caused his visit. The whole earth was ravaged by a pestilence; the oracle of Apollo, being consulted, gave answer that the scourge would only cease when the Athenians should offer up vows for all nations. Another account makes him to have",
+   "c1s2": "left his native country during a famine (''Villois. Anecd. l. c.''). He made himself known throughout Greece as a performer of wonders; delivered oracular responses (''Clem. Alex. Str.'' 399); healed maladies by charms or exorcisms (''Plato'', ''Charm.'' 1, 312, ''Bekk.''); drove away storms, pestilence, and evils. His oracles are said to have been left in writing (''Apollon. Hist. Comment.'' c. 4. Compare ''Schol. Aristoph.'' p. 331, as emended by Scaliger). The money obtained for these various services, Abaris is said to have consecrated, on his return, to Apollo (''Iambl. V. P.'' 19), whence Bayle concludes, that the collecting of a pious contribution formed the motive of his journey to Greece (''Dict. Hist. et Crit.'' 1, 4). He formed also a Palladium out of the bones of Pelops, and sold it to the Trojans (''Jul. Firmicus'',16). Modern opinions vary: Brucker (''Hist. Phil.'' 1, 355.—''Enfield'',1, 115) regards him as one who, like Empedocles, Epimenides, Pythagoras, and others, went about imposing on the vulgar by false pretensions to supernatural powers; and Lobeck (''Aglaoph.''",
+   "c1s3": "vol. i., p. 313, ''seq.'') is of the same opinion. Creuzer (''Symb.'' 2, 1, 267) considers Abaris as belonging to the curious chain of connexion between the religions of the North, and those of Southern Europe, so distinctly indicated by the customary offerings sent to Delos from the country of the Hyperboreans. The same writer then cites a remarkable passage from the ''Hialmarsaga:'' \"From Greece came Abor and Samolis, with many excellent men; they met with a very cordial reception; their servant and successor was Herse of Glisisvalr.\" The allusion here is evidently to Abaris and Zamolxis; and if this passage be authentic, Abaris would have been a Druid of the North, and the country of the Hyperboreans the Hebrides. The doctrines of the Druids, as well as those of Zamolxis, resemble the tenets of the Pythagorean school, and in this way we may explain that part of the story of Abaris which connects him with Pythagoras (''Origen. Philos.'' 882, 906, ''ed. de la Rue.''—''Chardon de la Ro-",
+   "c1s4": "''chette'', ''Melang. de Crit.'' vol. i., p. 58). Unfortunately, the ''Saga'' of Hialmar is by the ablest critics of the North considered a forgery (''Müller's Sagabibl.'' 2, 663). Still, other grounds have been assumed for making Abaris a Druidical priest: and the opinion is maintained by several writers (''Toland's Misc. Works'', 1, 181.—''Higgins' Celtic Druids'', 123.—''Southern Rev.'' 7, 21.) One argument is derived from Himerius (''Phot. Bibl.'' vol. ii., p. 374, ''ed. Bekker''), that he travelled in Celtic costume; in a plaid and pantaloons. Creuzer, after some remarks on this history, indulges in an ingenious speculation, by which Abaris becomes a personification of writing, and the doctrines communicated by it, as well as the advantages resulting from these doctrines, and from science or wisdom in general. As the Runic characters of the North are here referred to, a part of his argument rests on the etymology of “Runic,” ''rinnen'', ''runen'', “to run,” “to move rapidly along.” This, together with the arrow-like form of most of",
+   "c2s1": "them, will make Abaris, travelling on his arrow, to be him that moves rapidly along, ''Runa'', the scribe, prophet, deliverer; and, at the same time, the personification of writing, as the source of all knowledge, and of safety to man. Thus the legend of Abaris may mark the propagation of writing from the summits of Caucasus, for spreading civilization as well to the Greeks, as the nations of the North. For other speculations, compare Müller (''Dorier'', 1, 364) and Schwenk (''Etymol.-Myth. Andeut.'' 358), who see in Abaris the god himself, Apollo Ἀφαρεύς or Ἀφαῖος, \"''luminous'','' under the Macedonian form Ἄβαρις, become his own priest (''Creuzer'',2, 1, 269).—II. A city of Egypt, called also ''Avaris'' (Ἄβαρις, or Αὔαρις). Manetho places it to the east of the Bubastic mouth of the Nile, in the Saïtic Nome (''Joseph. c. Ap.'' 1, 14). Mannert identifies it with what was afterward called Pelusium; for the name Abaris dis-",
+   "c2s2": "appeared, when the shepherd-race retired from Egypt, and the situation of Pelusium coincides sufficiently with the site of Abaris, as far as authorities have reached us. Manetho, as cited by Josephus, says, that Salatis, the first shepherd-king, finding the position of Abaris well adapted to his purpose, rebuilt the city, and strongly fortified it with walls, garrisoning it with a force of 240,000 men. To this city Salatis repaired in summer time, in order to collect his tribute, and to pay his troops, and to exercise his soldiers with the view of striking terror into foreign states. Manetho also informs us, that the name of the city had an ancient theological reference (καλουμένην δ' ἀπό τινος ἀρχαίας θεολογίας Αὔαριν). Other writers make the term Abaris denote \"a pass,\" or \"crossing over,\" a name well adapted to a stronghold on the borders. Compare the Sanscrit ''upari'' (over, above), the Gothic ''ufar'', the Old High German ''ubar'', the Persian ''eber'', the Latin ''super'', the Greek ὑπέρ, &c.\n\n{{sc|Abarnis}}, or -{{sc|us}}, I. a name given to that part of",
+   "c2s3": "Mysia in which Lampsacus was situate. Venus, according to the fable, here ''disowned'' (ἀπηνονήσατο) her offspring Priapus, whom she had just brought forth, being shocked at his deformity. Hence the appellation. The first form ''Aparnis'', was subsequently altered to ''Abarnis'' (''Steph. B.'').—II. A city in the above-mentioned district, lying south of Lampsacus (''Steph. B.'').\n\n{{sc|Abas}}, I. or {{sc|Abus}}, a mountain of Armenia Major; according to D'Anville, the modern ''Abi-dag'', according to Mannert (5, 196), ''Ararat''; giving rise to the southern branch of the Euphrates. (''Vid.'' Arsanias.)—II. A river of Albania, rising in the chain of Caucasus, and falling into the Caspian Sea. Ptolemy calls it Albanus. On its banks Pompey defeated the rebellious Albanians",
+   "c2s4": "(''Plut. Vit. Pomp.'' 35).—III. The 12th king of Argos. (''Vid.'' Supplement.)—IV. A son of Metaneira, changed by Ceres into a lizard for having mocked the goddess in her distress. Others refer this to Ascalaphus.—V. A Latin chief who assisted Æneas against Turnus, and was killed by Lausus. (''Æn.'' 10, 170, &c.)—VI. A soothsayer, to whom the Spartans erected a statue for his services to Lysander, before the battle of Ægospotamos. He is called by some writers Hagias (Ἁγίας).\n\n{{sc|Abascantus}}. ''Vid.'' Supplement.\n\n{{sc|Abasītis}}, a district of Phrygia Epictetus, in the vicinity of Mysia; in it was the city of Ancyra, and here, according to Strabo (576), the Macestus or Megistus arose.\n\n{{sc|Abătos}}. ''Vid.'' Philæ.",
+   "c2s5": "¶\n{{sc|Abdalonĭmus}}, one of the descendants of the kings of Sidon, so poor that, to maintain himself, he worked in a garden. When Alexander took Sidon, he made him king, and enlarged his possessions for his disinterestedness. (''Justin'', 11, 10.—''Curt.'' 4, 1.) Diodorus Siculus (17, 46) calls him Ballonymus, a corruption of the true name as given by Curtius and Justin. Wesseling (''ad Diod. S. l. c.'') considers the word equivalent, in the Phœnician tongue, to ''Abd-al-anim'', “ ''Ser-''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2456,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14771,
+    "output_tokens": 5005,
+    "cache_creation_input_tokens": 12048,
+    "cache_read_input_tokens": 18072
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ABA|10|ABD}}</noinclude>whole earth without tasting food. But there are strong doubts as to the accuracy of the text given by Wesseling and Valckenaer. The old editions read ὡς τὸν ὀϊστὸν περιέφερε οὐδὲν σιτεόμενος, which agrees with the account given in the Fragment of Lycurgus cited by Eudocia (''Villois. Anecd.'' 1, 20), where he is said to have traversed all Greece, holding an arrow as the symbol of Apollo. The time of his arrival in Greece is variously given (''Bentl. Phal.'' 95). Some fix it in the 3d Olympiad (''Harpocr.''—''Suid.''), others in the 21st, others much lower. One authority is weighty: Pindar, as cited by Harpocration, states that Abaris came to Greece while Crœsus was king of Lydia. An extraordinary occasion caused his visit. The whole earth was ravaged by a pestilence; the oracle of Apollo, being consulted, gave answer that the scourge would only cease when the Athenians should offer up vows for all nations. Another account makes him to have left his native country during a famine (''Villois. Anecd. l. c.''). He made himself known throughout Greece as a performer of wonders; delivered oracular responses (''Clem. Alex. Str.'' 399); healed maladies by charms or exorcisms (''Plato'', ''Charm.'' 1, 312, ''Bekk.''); drove away storms, pestilence, and evils. His oracles are said to have been left in writing (''Apollon. Hist. Comment.'' c. 4. Compare ''Schol. Aristoph.'' p. 331, as emended by Scaliger). The money obtained for these various services, Abaris is said to have consecrated, on his return, to Apollo (''Iambl. V. P.'' 19), whence Bayle concludes, that the collecting of a pious contribution formed the motive of his journey to Greece (''Dict. Hist. et Crit.'' 1, 4). He formed also a Palladium out of the bones of Pelops, and sold it to the Trojans (''Jul. Firmicus'',16). Modern opinions vary: Brucker (''Hist. Phil.'' 1, 355.—''Enfield'',1, 115) regards him as one who, like Empedocles, Epimenides, Pythagoras, and others, went about imposing on the vulgar by false pretensions to supernatural powers; and Lobeck (''Aglaoph.'' vol. i., p. 313, ''seq.'') is of the same opinion. Creuzer (''Symb.'' 2, 1, 267) considers Abaris as belonging to the curious chain of connexion between the religions of the North, and those of Southern Europe, so distinctly indicated by the customary offerings sent to Delos from the country of the Hyperboreans. The same writer then cites a remarkable passage from the ''Hialmarsaga:'' \"From Greece came Abor and Samolis, with many excellent men; they met with a very cordial reception; their servant and successor was Herse of Glisisvalr.\" The allusion here is evidently to Abaris and Zamolxis; and if this passage be authentic, Abaris would have been a Druid of the North, and the country of the Hyperboreans the Hebrides. The doctrines of the Druids, as well as those of Zamolxis, resemble the tenets of the Pythagorean school, and in this way we may explain that part of the story of Abaris which connects him with Pythagoras (''Origen. Philos.'' 882, 906, ''ed. de la Rue.''—''Chardon de la Ro''chette'', ''Melang. de Crit.'' vol. i., p. 58). Unfortunately, the ''Saga'' of Hialmar is by the ablest critics of the North considered a forgery (''Müller's Sagabibl.'' 2, 663). Still, other grounds have been assumed for making Abaris a Druidical priest: and the opinion is maintained by several writers (''Toland's Misc. Works'', 1, 181.—''Higgins' Celtic Druids'', 123.—''Southern Rev.'' 7, 21.) One argument is derived from Himerius (''Phot. Bibl.'' vol. ii., p. 374, ''ed. Bekker''), that he travelled in Celtic costume; in a plaid and pantaloons. Creuzer, after some remarks on this history, indulges in an ingenious speculation, by which Abaris becomes a personification of writing, and the doctrines communicated by it, as well as the advantages resulting from these doctrines, and from science or wisdom in general. As the Runic characters of the North are here referred to, a part of his argument rests on the etymology of “Runic,” ''rinnen'', ''runen'', “to run,” “to move rapidly along.” This, together with the arrow-like form of most of them, will make Abaris, travelling on his arrow, to be him that moves rapidly along, ''Runa'', the scribe, prophet, deliverer; and, at the same time, the personification of writing, as the source of all knowledge, and of safety to man. Thus the legend of Abaris may mark the propagation of writing from the summits of Caucasus, for spreading civilization as well to the Greeks, as the nations of the North. For other speculations, compare Müller (''Dorier'', 1, 364) and Schwenk (''Etymol.-Myth. Andeut.'' 358), who see in Abaris the god himself, Apollo Ἀφαρεύς or Ἀφαῖος, \"''luminous'','' under the Macedonian form Ἄβαρις, become his own priest (''Creuzer'',2, 1, 269).—II. A city of Egypt, called also ''Avaris'' (Ἄβαρις, or Αὔαρις). Manetho places it to the east of the Bubastic mouth of the Nile, in the Saïtic Nome (''Joseph. c. Ap.'' 1, 14). Mannert identifies it with what was afterward called Pelusium; for the name Abaris disappeared, when the shepherd-race retired from Egypt, and the situation of Pelusium coincides sufficiently with the site of Abaris, as far as authorities have reached us. Manetho, as cited by Josephus, says, that Salatis, the first shepherd-king, finding the position of Abaris well adapted to his purpose, rebuilt the city, and strongly fortified it with walls, garrisoning it with a force of 240,000 men. To this city Salatis repaired in summer time, in order to collect his tribute, and to pay his troops, and to exercise his soldiers with the view of striking terror into foreign states. Manetho also informs us, that the name of the city had an ancient theological reference (καλουμένην δ' ἀπό τινος ἀρχαίας θεολογίας Αὔαριν). Other writers make the term Abaris denote \"a pass,\" or \"crossing over,\" a name well adapted to a stronghold on the borders. Compare the Sanscrit ''upari'' (over, above), the Gothic ''ufar'', the Old High German ''ubar'', the Persian ''eber'', the Latin ''super'', the Greek ὑπέρ, &c.\n\n{{sc|Abarnis}}, or -{{sc|us}}, I. a name given to that part of Mysia in which Lampsacus was situate. Venus, according to the fable, here ''disowned'' (ἀπηνονήσατο) her offspring Priapus, whom she had just brought forth, being shocked at his deformity. Hence the appellation. The first form ''Aparnis'', was subsequently altered to ''Abarnis'' (''Steph. B.'').—II. A city in the above-mentioned district, lying south of Lampsacus (''Steph. B.'').\n\n{{sc|Abas}}, I. or {{sc|Abus}}, a mountain of Armenia Major; according to D'Anville, the modern ''Abi-dag'', according to Mannert (5, 196), ''Ararat''; giving rise to the southern branch of the Euphrates. (''Vid.'' Arsanias.)—II. A river of Albania, rising in the chain of Caucasus, and falling into the Caspian Sea. Ptolemy calls it Albanus. On its banks Pompey defeated the rebellious Albanians (''Plut. Vit. Pomp.'' 35).—III. The 12th king of Argos. (''Vid.'' Supplement.)—IV. A son of Metaneira, changed by Ceres into a lizard for having mocked the goddess in her distress. Others refer this to Ascalaphus.—V. A Latin chief who assisted Æneas against Turnus, and was killed by Lausus. (''Æn.'' 10, 170, &c.)—VI. A soothsayer, to whom the Spartans erected a statue for his services to Lysander, before the battle of Ægospotamos. He is called by some writers Hagias (Ἁγίας).\n\n{{sc|Abascantus}}. ''Vid.'' Supplement.\n\n{{sc|Abasītis}}, a district of Phrygia Epictetus, in the vicinity of Mysia; in it was the city of Ancyra, and here, according to Strabo (576), the Macestus or Megistus arose.\n\n{{sc|Abătos}}. ''Vid.'' Philæ.\n\n{{sc|Abdalonĭmus}}, one of the descendants of the kings of Sidon, so poor that, to maintain himself, he worked in a garden. When Alexander took Sidon, he made him king, and enlarged his possessions for his disinterestedness. (''Justin'', 11, 10.—''Curt.'' 4, 1.) Diodorus Siculus (17, 46) calls him Ballonymus, a corruption of the true name as given by Curtius and Justin. Wesseling (''ad Diod. S. l. c.'') considers the word equivalent, in the Phœnician tongue, to ''Abd-al-anim'', “ ''Ser-''<noinclude><references/></noinclude>"
+}
