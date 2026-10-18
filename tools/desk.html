@@ -87,9 +87,16 @@ details.help p { margin: .5em 0; }
 .zoom button { min-width: 2.2rem; padding: 2px 8px; }
 .zoom button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 700; }
 
+/* Greek in one face: Georgia has the plain Greek letters but none of the
+   polytonic ones (Ἄ, ὰ, ἀ), so a word such as Ἄβδηρα came out in two fonts,
+   its accented letters a fallback's.  This face holds only the Greek code
+   points, from a system font that has them all; everything else is Georgia's. */
+@font-face { font-family: "Polytonic Greek";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT"), local("Cambria"), local("Noto Serif"), local("DejaVu Serif");
+  unicode-range: U+0370-03FF, U+1F00-1FFF; }
 /* The reader's view: the edition's own article styles (wikikit.site viewer). */
 .render { background: var(--scan-bg); color: #2c2416; padding: 12px 16px;
-  font-family: Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
+  font-family: "Polytonic Greek", Georgia, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif; font-size: 1rem; line-height: 1.7; }
 .render p { margin: 0 0 .75em; }
 .render .small-caps { font-variant: small-caps; }
 .render .centered { text-align: center; margin: 0.5em 0; }
