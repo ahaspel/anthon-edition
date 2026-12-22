@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 52,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n51",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n51",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1372,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2714,
+     226
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     226,
+     1388,
+     1279
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1279,
+     1388,
+     2353
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2353,
+     1388,
+     3325
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3325,
+     1388,
+     4399
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     226,
+     2714,
+     1272
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1272,
+     2714,
+     2297
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2297,
+     2714,
+     3380
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3380,
+     2714,
+     4399
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "''ap. Syncell.'') Görres thinks that these thirty-seven kings, who are given as so many mortals, may have been nothing else but the thirty-seven Decans, with Menes at their head; so that, by rejecting this dynasty as a continuation of the divine dynasties, those of a strictly human nature, and, with them, the historical times of Egypt, will have commenced, according to the calculations of this ingenious and profound writer, 2712 years before the Christian era. (''Görres'', ''Mythengeschichte'', vol. 2, p. 412.—Compare ''Creuzer'', ''Symbolik'', 1, 469, ''seqq.'', and ''Guigniaut’s'' note, 1, 2, 841.) Be this, however, as it may, the common account makes ''Menes'' to have been the first human king of Egypt, and his name begins the dynasties of Thebes, of This, and of Memphis. Menes completed the work of the gods, by perfecting the arts of life, and dictating to men the laws he had received from the skies. This ''Menes'', or ''Menas'', or ''Mines'' (a name which Eratosthenes makes equivalent to ''Dionios'', i. e.,",
+   "c1s2": "''Jovialis''), can hardly be an historical personage. He resembles a sort of intermediate being between the gods and the human kings of the lands, a divine type of man, a symbol of intelligence descended from the skies, and creating human society upon earth; similar to the ''Menou'' or ''Manou'' of India, the ''Minos'' of Crete, &c. He is a conqueror, a legislator, and a benefactor of men, like Osiris-Bacchus; like him, he perishes under the blows of Typhon, for he was killed by a hippopotamus, the emblem of this evil genius; like him, moreover, he has the ox for his symbol, Mnevis the legislator being none other than the bull Mnevis of Heliopolis. (Compare ''Volney'', ''Recherches sur l’Hist. Anc.'' 3, 282, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 381.—''Creuzer’s Symbolik, par Guigniaut'', 1, 2, 780.) The successor of Menes was Thoth, or Athothes, to whom is ascribed the invention of writing, and many other useful arts. We have in the fragments of Manetho a full list of two dynasties seated at This, at the head of the first of which",
+   "c1s3": "we find these two names. These two dynasties include fifteen kings, and may therefore have continued about 400 years; the duration assigned to their collective reigns, in Eusebius’s version of Manetho, is 554 years, but this is probably too long, as it is a sum that far exceeds what would be the result of a similar series of generations of the usual length. From the time of Menes to that of Moeris, Herodotus leaves us entirely in the dark. He states merely (2, 100) that the priests enumerated between them 330 kings. Diodorus Siculus (1, 45) counts, in an interval of 1400 years between Menes and Busiris, eight kings, seven of whom are nameless, but the last was Busiris II. This prince is succeeded by eight descendants, six of whom are in like manner nameless, and the seventh and eighth are both called Uchoreus. From Uchoreus to Moeris he reckons twelve generations. Manetho, on the other hand reckons between Menes",
+   "c1s4": "and the time at which we may consider his history as becoming authentic, sixteen dynasties, which includes nearly three thousand years. But, whatever opinion we may form relative to these obscure and conflicting statements, whether we regard these early dynasties as collateral and contemporary reigns (''Creuzer’s Symbolik, par Guigniaut'', 1, 2, 780), or as belonging merely to the fabulous periods of Egyptian history, the following particulars may be regarded as tolerably authentic. Egypt, during this interval, had undergone numerous revolutions. She had detached herself from Ethiopia; the government, wrested from the priestly caste, had passed into the hands of the military order; Thebes, now become powerful in resources, and asserting her independence, had commenced under a line probably of native princes, her career of conquests and brilliant undertakings. On a sudden, in the time of a king called, by Manetho, Timaos, but who does not appear among the names in his list of",
+   "c2s1": "dynasties, a race of strangers entered from the east into Egypt. (''Josephus'', ''contra Ap.'' 1, 14.—Compare ''Eusebius'', ''Præp. Ev.'' 10, 13.) Everything yielded to these fierce invaders, who, having taken Memphis, and fortified Avaris (or Abaris), afterward Pelusium, organized a species of government, gave themselves kings, and, if we believe certain traditions, founded ''On'' (the city of the Sun; Heliopolis), to the east of the apex of the Delta. (''Juba'', cited by ''Pliny'', 6, 34. Compare ''Volney'', ''Recherches sur l’Hist. Anc.'' 3, 247, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 66, ''Append.''—''Creuzer'', ''Commentat. Herodot.'', p. 188, ''seqq.'') More than two centuries passed under the dominion of this race. They are commonly called the shepherd race, and their dynasty that of the ''Hycsos'', or Shepherd-kings. The sway of these invaders is said by Manetho to have been tyrannical and cruel. They exercised the utmost atrocity towards the native inhabitants, putting the males to the sword, and redu-",
+   "c2s2": "cing their wives and children to slavery. The conquest of Egypt by the Shepherds, as they are called, dates in the year 2082 B.C. Their dynasty continued to rule at Memphis 260 years, and their kings, six in number, were Salatis, Bœon, Apachnas, Apophis, Janias, and Asseth. It was during the rule of the shepherd race that Joseph was in Egypt. Thus we have it at once explained how strangers, of whom the Egyptians were so jealous, should be admitted into power; how the king should be even glad of new settlers, occupying considerable tracts of his territory; and how the circumstance of their being shepherds, though odious to the conquered people, would endear them to a sovereign whose family followed the same occupation. After the death of Joseph, the Scripture tells us that a king arose who knew not Joseph. This strong expression could hardly be applied to any lineal successor of a monarch who had received such signal benefits from him. It would lead us rather to suppose, that a",
+   "c2s3": "new dynasty, hostile to the preceding, had obtained possession of the throne. Now this is exactly the case. For a few years later, the Hycsos, or Shepherd-kings, were expelled from Egypt by Amosis, called on monuments Amenophtiph, the founder of the eighteenth, or Diospolitan dynasty. He would naturally refuse to recognise the services of Joseph, and would consider all his family as necessarily his enemies; and thus, too, we understand his fears lest they should join the enemies of Egypt, if any war fell out with them. (''Exod.'' 1, 10.) For the Hycsos, after their expulsion, continued long to harass the Egyptians by attempts to recover their lost dominion. (''Rosellini'', p. 291.) Oppression was, of course, the means employed to weaken first, and then extinguish, the Hebrew population. The children of Israel were employed in building up the cities of Egypt. It has been observed by Champollion, that many of the edifices erected by the eighteenth dynasty are upon the ruins of older buildings, which had been manifestly",
+   "c2s4": "destroyed. (''2de Lett.'', p. 7, 10, 17.) This circumstance, with the absence of older monuments in the parts of Egypt occupied by the Hycsos, confirms the testimony of historians, that these conquerors destroyed the monuments of native princes; and thus was an opportunity given to the restorers of a native sovereignty to employ those whom they considered their enemies' allies in repairing their injuries. To this period belong the magnificent edifices of Karnac, Luxor, and Medinet-Abou. At the same time we have the express testimony of Diodorus Siculus, that it was the boast of the Egyptian kings that no Egyptian had put his hand to the work, but that foreigners had been compelled to do it (1, 56). With regard to the opinion entertained by many learned men, that the children of Israel were themselves the shepherd race, it may be sufficient to remark that the Hycsos, as represented on monuments, have the features, colour, and other"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15764,
+    "output_tokens": 3251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>''ap. Syncell.'') Görres thinks that these thirty-seven kings, who are given as so many mortals, may have been nothing else but the thirty-seven Decans, with Menes at their head; so that, by rejecting this dynasty as a continuation of the divine dynasties, those of a strictly human nature, and, with them, the historical times of Egypt, will have commenced, according to the calculations of this ingenious and profound writer, 2712 years before the Christian era. (''Görres'', ''Mythengeschichte'', vol. 2, p. 412.—Compare ''Creuzer'', ''Symbolik'', 1, 469, ''seqq.'', and ''Guigniaut’s'' note, 1, 2, 841.) Be this, however, as it may, the common account makes ''Menes'' to have been the first human king of Egypt, and his name begins the dynasties of Thebes, of This, and of Memphis. Menes completed the work of the gods, by perfecting the arts of life, and dictating to men the laws he had received from the skies. This ''Menes'', or ''Menas'', or ''Mines'' (a name which Eratosthenes makes equivalent to ''Dionios'', i. e., ''Jovialis''), can hardly be an historical personage. He resembles a sort of intermediate being between the gods and the human kings of the lands, a divine type of man, a symbol of intelligence descended from the skies, and creating human society upon earth; similar to the ''Menou'' or ''Manou'' of India, the ''Minos'' of Crete, &c. He is a conqueror, a legislator, and a benefactor of men, like Osiris-Bacchus; like him, he perishes under the blows of Typhon, for he was killed by a hippopotamus, the emblem of this evil genius; like him, moreover, he has the ox for his symbol, Mnevis the legislator being none other than the bull Mnevis of Heliopolis. (Compare ''Volney'', ''Recherches sur l’Hist. Anc.'' 3, 282, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 381.—''Creuzer’s Symbolik, par Guigniaut'', 1, 2, 780.) The successor of Menes was Thoth, or Athothes, to whom is ascribed the invention of writing, and many other useful arts. We have in the fragments of Manetho a full list of two dynasties seated at This, at the head of the first of which we find these two names. These two dynasties include fifteen kings, and may therefore have continued about 400 years; the duration assigned to their collective reigns, in Eusebius’s version of Manetho, is 554 years, but this is probably too long, as it is a sum that far exceeds what would be the result of a similar series of generations of the usual length. From the time of Menes to that of Moeris, Herodotus leaves us entirely in the dark. He states merely (2, 100) that the priests enumerated between them 330 kings. Diodorus Siculus (1, 45) counts, in an interval of 1400 years between Menes and Busiris, eight kings, seven of whom are nameless, but the last was Busiris II. This prince is succeeded by eight descendants, six of whom are in like manner nameless, and the seventh and eighth are both called Uchoreus. From Uchoreus to Moeris he reckons twelve generations. Manetho, on the other hand reckons between Menes and the time at which we may consider his history as becoming authentic, sixteen dynasties, which includes nearly three thousand years. But, whatever opinion we may form relative to these obscure and conflicting statements, whether we regard these early dynasties as collateral and contemporary reigns (''Creuzer’s Symbolik, par Guigniaut'', 1, 2, 780), or as belonging merely to the fabulous periods of Egyptian history, the following particulars may be regarded as tolerably authentic. Egypt, during this interval, had undergone numerous revolutions. She had detached herself from Ethiopia; the government, wrested from the priestly caste, had passed into the hands of the military order; Thebes, now become powerful in resources, and asserting her independence, had commenced under a line probably of native princes, her career of conquests and brilliant undertakings. On a sudden, in the time of a king called, by Manetho, Timaos, but who does not appear among the names in his list of dynasties, a race of strangers entered from the east into Egypt. (''Josephus'', ''contra Ap.'' 1, 14.—Compare ''Eusebius'', ''Præp. Ev.'' 10, 13.) Everything yielded to these fierce invaders, who, having taken Memphis, and fortified Avaris (or Abaris), afterward Pelusium, organized a species of government, gave themselves kings, and, if we believe certain traditions, founded ''On'' (the city of the Sun; Heliopolis), to the east of the apex of the Delta. (''Juba'', cited by ''Pliny'', 6, 34. Compare ''Volney'', ''Recherches sur l’Hist. Anc.'' 3, 247, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 66, ''Append.''—''Creuzer'', ''Commentat. Herodot.'', p. 188, ''seqq.'') More than two centuries passed under the dominion of this race. They are commonly called the shepherd race, and their dynasty that of the ''Hycsos'', or Shepherd-kings. The sway of these invaders is said by Manetho to have been tyrannical and cruel. They exercised the utmost atrocity towards the native inhabitants, putting the males to the sword, and reducing their wives and children to slavery. The conquest of Egypt by the Shepherds, as they are called, dates in the year 2082 B.C. Their dynasty continued to rule at Memphis 260 years, and their kings, six in number, were Salatis, Bœon, Apachnas, Apophis, Janias, and Asseth. It was during the rule of the shepherd race that Joseph was in Egypt. Thus we have it at once explained how strangers, of whom the Egyptians were so jealous, should be admitted into power; how the king should be even glad of new settlers, occupying considerable tracts of his territory; and how the circumstance of their being shepherds, though odious to the conquered people, would endear them to a sovereign whose family followed the same occupation. After the death of Joseph, the Scripture tells us that a king arose who knew not Joseph. This strong expression could hardly be applied to any lineal successor of a monarch who had received such signal benefits from him. It would lead us rather to suppose, that a new dynasty, hostile to the preceding, had obtained possession of the throne. Now this is exactly the case. For a few years later, the Hycsos, or Shepherd-kings, were expelled from Egypt by Amosis, called on monuments Amenophtiph, the founder of the eighteenth, or Diospolitan dynasty. He would naturally refuse to recognise the services of Joseph, and would consider all his family as necessarily his enemies; and thus, too, we understand his fears lest they should join the enemies of Egypt, if any war fell out with them. (''Exod.'' 1, 10.) For the Hycsos, after their expulsion, continued long to harass the Egyptians by attempts to recover their lost dominion. (''Rosellini'', p. 291.) Oppression was, of course, the means employed to weaken first, and then extinguish, the Hebrew population. The children of Israel were employed in building up the cities of Egypt. It has been observed by Champollion, that many of the edifices erected by the eighteenth dynasty are upon the ruins of older buildings, which had been manifestly destroyed. (''2de Lett.'', p. 7, 10, 17.) This circumstance, with the absence of older monuments in the parts of Egypt occupied by the Hycsos, confirms the testimony of historians, that these conquerors destroyed the monuments of native princes; and thus was an opportunity given to the restorers of a native sovereignty to employ those whom they considered their enemies' allies in repairing their injuries. To this period belong the magnificent edifices of Karnac, Luxor, and Medinet-Abou. At the same time we have the express testimony of Diodorus Siculus, that it was the boast of the Egyptian kings that no Egyptian had put his hand to the work, but that foreigners had been compelled to do it (1, 56). With regard to the opinion entertained by many learned men, that the children of Israel were themselves the shepherd race, it may be sufficient to remark that the Hycsos, as represented on monuments, have the features, colour, and other<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 45,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n44",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n44",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1402,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2700,
+     264
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     264,
+     1415,
+     1268
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1268,
+     1415,
+     1429
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1429,
+     1415,
+     2452
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2452,
+     1415,
+     3041
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3041,
+     1415,
+     3634
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3634,
+     1415,
+     4427
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     256,
+     2700,
+     1315
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1315,
+     2700,
+     2290
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2290,
+     2700,
+     3100
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3100,
+     2700,
+     3585
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3585,
+     2700,
+     4427
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "also remarked on the banks of the Mississippi, the Po, part of the Borysthenes, and some other rivers. Near ''Beni-sooef'', the valley of the Nile, already much widened on the west, has on that side an opening, through which a view is obtained of the fertile plains of ''Faioom''. These plains form properly a sort of table-land, separated from the surrounding mountains on the north and west by a wide valley, of which a certain proportion, always laid under water, forms what the inhabitants call ''Birket-êl-Karoon''. (''Vid.'' Mœris.) Near Cairo, the chains which limit the valley of the Nile diverge on both sides. The one, under the name of ''Jibbel-al-Nairon'', runs northwest towards the Mediterranean: the other, called ''Jibbel-al-Attaka'', runs straight east of Suez. In front of these chains a vast plain extends, composed of sands, covered with the mud of the Nile. At the place called ''Batu-el-Bahara'', near the ancient Cercasorus, the river divides into",
+   "c1s2": "two branches; the one of which flowing to ''Rosetta'', near the ancient Ostium Bolbitinum, and the other to ''Damietta'', the ancient Tamiathis, at the Ostium Phat-",
+   "c1s3": "teticum, contain between them the present Delta. But this triangular piece of insulated land was in former times much larger, being bounded on the east by the Pelusian branch, which is now choked up with sand or converted into marshy pools; while on the west it was bounded by the Canopic branch, which is now partly confounded with the canal of Alexandrea, and partly lost in Lake ''Etko''. But the correspondence of the level of the surface with that of the present Delta, and its depression as compared with that of the adjoining desert, together with its greater verdure and fertility, still mark the limits of the ancient Delta, although irregular encroachments are made by shifting banks of drifting sand, which are at present on the increase. Egypt then, in general language, may be described as an immense valley or longitudinal basin, terminating in a Delta or triangular plain of alluvial formation; being altogether, from the heights of Syene to the shores of the Mediterranean, about 600 miles in",
+   "c1s4": "length, and of various width. (''Malte-Brun'', ''Geogr.'' vol. 4, p. 21, ''seqq.'')\n\n{{c|1. ''Fertility of Egypt.''}}\n\nAlmost the whole of the productive soil of Egypt consists of mud deposited by the Nile; and the Delta, as in all similar tracts of country, is entirely composed of alluvial earth and sand. To ascertain the depth of this bed, the French ''savans'', who accompanied the military expedition into Egypt, sank several wells at distant intervals; and from their observations have been",
+   "c1s5": "obtained the following results. ''First'', that the surface of the soil, as already mentioned, descends more or less rapidly towards the foot of the hills, which is the reverse of what occurs in most valleys: ''secondly'', that the depth of the bed of mud is unequal, being in general about five feet near the river, and increasing gradually as it recedes from it: ''thirdly'', that beneath the mud there is a bed of sand similar to that always brought down by the river. The first-mentioned peculiarity is satisfactorily explained by the absence of rain, which, in other countries, washes down the soil",
+   "c1s6": "from the hills, and, carrying it to the stream in the bottom of the valley, forms a basin, the sides of which have a concave surface; whereas, in Egypt, the soil is conveyed by the inundation from the river into the valley, and the deposites, therefore, will be greatest near its banks. The more rapid the current, also, the smaller will be the quantity of mud deposited. The bed of quartzose sand upon which it rests is about thirty-six feet in depth, and is superposed on the calcareous rock which forms the basis of the lower country. The waters of the river filter through this bed of sand, and springs are found as soon as the borer has reached any considerable depth. Ancient Egypt was remarkable for its fertility. The staple commodity",
+   "c2s1": "was its grain, the growth of which was so abundant as to afford at all times considerable supplies to the neighbouring countries, particularly Syria and Arabia; and in times of scarcity or famine, which were frequently felt in those countries, Egypt alone could save their numerous population from starving. Egypt, in fact, unlike every other country on the globe, brought forth its produce independent of the seasons and the skies; and while continued drought in the neighbouring countries brought one season of scarcity after another, the granaries of Egypt were full. Hence, too, Egypt became regarded as one of the granaries of Rome. (''Aurel. Victor.'', ''Epit. c.'' 1.) The Rev. Mr. Jewett has given a striking example of the extraordinary fertility of the soil of Egypt. “I picked up at random,” says he, “a few stalks out of the thick corn-fields. We counted the number of stalks which sprouted from single grains of seed; carefully pulling to pieces each root, in order to see that it was but one",
+   "c2s2": "plant. The first had seven stalks; the next three; the next nine; then eighteen; then fourteen. Each stalk would have been an ear.” Numerous canals served to carry the waters of the Nile to some of those parts which the inundation could not reach, while machinery was employed to convey the means of irrigation to others. Many of these canals still exist, many have long since disappeared, and not a few tracts of sandy country have displayed themselves in modern times where formerly all was smiling and fertile. Nearly the whole extent from the southern confines to the neighbourhood of Thebes is one barren and sandy waste. Assigning to Upper Egypt an average breadth of ten miles, and allowing for the lateral valleys stretching out from the Delta, it is supposed that the portion of territory, at the present day, in Egypt, capable of cultivation, may amount to about 16,000 square miles, or, in round numbers, ten millions of acres. The total",
+   "c2s3": "population is estimated at about two millions and a half, which would give about 156 to every square mile. Nearly one half of this territory, it is supposed, is either periodically inundated, or capable of artificial irrigation. The remaining part requires a more laborious cultivation, and yields a more scanty produce. The inundated lands, though they have successively borne one crop, and frequently two, year after year, without intermission, for more than 3000 years, still retain their ancient fertility, without any perceptible impoverishment, and without any farther tillage than the adventitious top-dressing of black, slimy mould by the overflowing of the river. Where the inundation does not reach, the crops are very scanty; wheat does not yield above five or six for one; but for maize and millet",
+   "c2s4": "the soil is particularly adapted, and these, with rice, lentils, and pulse, constitute the principal food of nine tenths of the inhabitants, allowing the exportation of the greater part of the wheat produced. Taking, then, into consideration the quantity of land once arable, which is now covered with sand, the double harvest, and, of some productions, more than semi-annual crops, the smaller quantity of food which is requisite to sustain life in southern latitudes, and the extent to which",
+   "c2s5": "the more barren soil was formerly rendered available by the cultivation of the olive, the fig-tree, the vine, and the date-palm, we shall no longer be at a loss to account for the immense fertility and populousness of ancient Egypt, a country said to have contained in former days 7,500,000 souls.—One of the most celebrated productions of Egypt is the ''lotus.'' The plant usually so denominated is a species of water-lily (''nymphæa lotus''), called by the Arabs ''nuphar'', which, on the disappearance of the inundation, covers all the canals and pools with its broad round leaves, amid which the flowers, in the form of cups of bright white or azure, expand on the surface, and have a most elegant appearance. Sonnini says, that its roots form a tubercle, which is gathered when the waters of the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15831,
+    "output_tokens": 3136,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>also remarked on the banks of the Mississippi, the Po, part of the Borysthenes, and some other rivers. Near ''Beni-sooef'', the valley of the Nile, already much widened on the west, has on that side an opening, through which a view is obtained of the fertile plains of ''Faioom''. These plains form properly a sort of table-land, separated from the surrounding mountains on the north and west by a wide valley, of which a certain proportion, always laid under water, forms what the inhabitants call ''Birket-êl-Karoon''. (''Vid.'' Mœris.) Near Cairo, the chains which limit the valley of the Nile diverge on both sides. The one, under the name of ''Jibbel-al-Nairon'', runs northwest towards the Mediterranean: the other, called ''Jibbel-al-Attaka'', runs straight east of Suez. In front of these chains a vast plain extends, composed of sands, covered with the mud of the Nile. At the place called ''Batu-el-Bahara'', near the ancient Cercasorus, the river divides into two branches; the one of which flowing to ''Rosetta'', near the ancient Ostium Bolbitinum, and the other to ''Damietta'', the ancient Tamiathis, at the Ostium Phatteticum, contain between them the present Delta. But this triangular piece of insulated land was in former times much larger, being bounded on the east by the Pelusian branch, which is now choked up with sand or converted into marshy pools; while on the west it was bounded by the Canopic branch, which is now partly confounded with the canal of Alexandrea, and partly lost in Lake ''Etko''. But the correspondence of the level of the surface with that of the present Delta, and its depression as compared with that of the adjoining desert, together with its greater verdure and fertility, still mark the limits of the ancient Delta, although irregular encroachments are made by shifting banks of drifting sand, which are at present on the increase. Egypt then, in general language, may be described as an immense valley or longitudinal basin, terminating in a Delta or triangular plain of alluvial formation; being altogether, from the heights of Syene to the shores of the Mediterranean, about 600 miles in length, and of various width. (''Malte-Brun'', ''Geogr.'' vol. 4, p. 21, ''seqq.'')\n\n{{c|1. ''Fertility of Egypt.''}}\n\nAlmost the whole of the productive soil of Egypt consists of mud deposited by the Nile; and the Delta, as in all similar tracts of country, is entirely composed of alluvial earth and sand. To ascertain the depth of this bed, the French ''savans'', who accompanied the military expedition into Egypt, sank several wells at distant intervals; and from their observations have been obtained the following results. ''First'', that the surface of the soil, as already mentioned, descends more or less rapidly towards the foot of the hills, which is the reverse of what occurs in most valleys: ''secondly'', that the depth of the bed of mud is unequal, being in general about five feet near the river, and increasing gradually as it recedes from it: ''thirdly'', that beneath the mud there is a bed of sand similar to that always brought down by the river. The first-mentioned peculiarity is satisfactorily explained by the absence of rain, which, in other countries, washes down the soil from the hills, and, carrying it to the stream in the bottom of the valley, forms a basin, the sides of which have a concave surface; whereas, in Egypt, the soil is conveyed by the inundation from the river into the valley, and the deposites, therefore, will be greatest near its banks. The more rapid the current, also, the smaller will be the quantity of mud deposited. The bed of quartzose sand upon which it rests is about thirty-six feet in depth, and is superposed on the calcareous rock which forms the basis of the lower country. The waters of the river filter through this bed of sand, and springs are found as soon as the borer has reached any considerable depth. Ancient Egypt was remarkable for its fertility. The staple commodity was its grain, the growth of which was so abundant as to afford at all times considerable supplies to the neighbouring countries, particularly Syria and Arabia; and in times of scarcity or famine, which were frequently felt in those countries, Egypt alone could save their numerous population from starving. Egypt, in fact, unlike every other country on the globe, brought forth its produce independent of the seasons and the skies; and while continued drought in the neighbouring countries brought one season of scarcity after another, the granaries of Egypt were full. Hence, too, Egypt became regarded as one of the granaries of Rome. (''Aurel. Victor.'', ''Epit. c.'' 1.) The Rev. Mr. Jewett has given a striking example of the extraordinary fertility of the soil of Egypt. “I picked up at random,” says he, “a few stalks out of the thick corn-fields. We counted the number of stalks which sprouted from single grains of seed; carefully pulling to pieces each root, in order to see that it was but one plant. The first had seven stalks; the next three; the next nine; then eighteen; then fourteen. Each stalk would have been an ear.” Numerous canals served to carry the waters of the Nile to some of those parts which the inundation could not reach, while machinery was employed to convey the means of irrigation to others. Many of these canals still exist, many have long since disappeared, and not a few tracts of sandy country have displayed themselves in modern times where formerly all was smiling and fertile. Nearly the whole extent from the southern confines to the neighbourhood of Thebes is one barren and sandy waste. Assigning to Upper Egypt an average breadth of ten miles, and allowing for the lateral valleys stretching out from the Delta, it is supposed that the portion of territory, at the present day, in Egypt, capable of cultivation, may amount to about 16,000 square miles, or, in round numbers, ten millions of acres. The total population is estimated at about two millions and a half, which would give about 156 to every square mile. Nearly one half of this territory, it is supposed, is either periodically inundated, or capable of artificial irrigation. The remaining part requires a more laborious cultivation, and yields a more scanty produce. The inundated lands, though they have successively borne one crop, and frequently two, year after year, without intermission, for more than 3000 years, still retain their ancient fertility, without any perceptible impoverishment, and without any farther tillage than the adventitious top-dressing of black, slimy mould by the overflowing of the river. Where the inundation does not reach, the crops are very scanty; wheat does not yield above five or six for one; but for maize and millet the soil is particularly adapted, and these, with rice, lentils, and pulse, constitute the principal food of nine tenths of the inhabitants, allowing the exportation of the greater part of the wheat produced. Taking, then, into consideration the quantity of land once arable, which is now covered with sand, the double harvest, and, of some productions, more than semi-annual crops, the smaller quantity of food which is requisite to sustain life in southern latitudes, and the extent to which the more barren soil was formerly rendered available by the cultivation of the olive, the fig-tree, the vine, and the date-palm, we shall no longer be at a loss to account for the immense fertility and populousness of ancient Egypt, a country said to have contained in former days 7,500,000 souls.—One of the most celebrated productions of Egypt is the ''lotus.'' The plant usually so denominated is a species of water-lily (''nymphæa lotus''), called by the Arabs ''nuphar'', which, on the disappearance of the inundation, covers all the canals and pools with its broad round leaves, amid which the flowers, in the form of cups of bright white or azure, expand on the surface, and have a most elegant appearance. Sonnini says, that its roots form a tubercle, which is gathered when the waters of the<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,210 @@
+{
+ "volume": 1,
+ "page_number": 58,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n57",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n57",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1348,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     178,
+     1,
+     2716,
+     236
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     236,
+     1382,
+     595
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     595,
+     1382,
+     1352
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     1352,
+     1382,
+     2149
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     2149,
+     1382,
+     2641
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     2641,
+     1382,
+     3558
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     178,
+     3558,
+     1382,
+     4426
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     217,
+     2716,
+     1183
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     1183,
+     2716,
+     2270
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     2270,
+     2716,
+     3098
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3098,
+     2716,
+     3721
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3721,
+     2716,
+     4426
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "science, certain practices which resulted merely from peculiarity of situation. Hence, on the one hand, the diversity of animals adored by the communities of Egypt. Had these been merely pure symbols, would the priests, who sought to impart a uniform character to their institutions, have ever introduced them? These",
+   "c1s2": "varieties in the objects of worship are only to be explained by the yielding, on the part of a sacerdotal order, to the antecedent habits of the people. (''Vogel'', ''Rel. der Æg.'', p. 97, ''seqq.'') Hence, too, on the other hand, those numerous allegories, heaped up together without being connected by any common bond, and forming, if the expression be allowed, so many layers of fable. Apis, for example, at first the manitou-prototype of his kind, afterward the depository of the soul of Osiris, is found to have a third meaning, which holds a middle place between the other two. He is the symbol of the Nile, the fertilizing stream of Egypt; and while his colour, the spots of white on his front, and the duration of his existence, which could not ex-",
+   "c1s3": "ceed twenty-five years, have a reference to astronomy, the festival of his reappearance was celebrated on the day when the river begins to rise. The result, then, of what we have here advanced, is simply this: The animal-worship of the Egyptians originated in fetichism. The sacerdotal caste, in allowing it to remain unmolested, arrayed it in a more imposing garb, and, while they permitted the mass of the people to indulge in this gross and humiliating species of adoration, reserved for themselves a secret and visionary system of pantheism or emanation. (''Constant'', ''de la Religion'', 3, 62, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 330, ''seqq.'')\n\n{{c|12. ''Egyptian Castes.''}}",
+   "c1s4": "¶\nAmong the institutions of Egypt, none was more important in its influence on the character of the nation, than the division of the people into tribes or families, who were obliged by the laws and superstitions of the country to follow, without deviation, the professions and habits of their forefathers. Such an institution could not fail of impressing the idea of abject servility on the lower classes ; and, by removing in a great measure the motive of emulation, it must have created,",
+   "c1s5": "in all, an apathy and indifference to improvement in their particular professions. Wherever the system of castes has existed, it has produced a remarkably permanent and uniform character in the nation; as in the example furnished by the natives of Hindustan. These people agree in almost every point with the description given of them by Megasthenes, who visited the court of an Indian king soon after the conquest of the East by the Macedonians. We have no very accurate and circumstantial account of the castes into which the Egyptian people were divided, and of the particular customs of each. It appears, indeed, that innovations on the old civil and religious constitution of Egypt had begun to be introduced as early as the time of Psammetichus, when the ancient aversion of the people to foreigners was first overcome. The various conflicts which the nation underwent, between that era and the time when",
+   "c1s6": "Herodotus visited Egypt, could not fail to break down many of the fences, which ancient priestcraft had established for maintaining the influence of superstition. Herodotus is the earliest writer who mentions the castes or hereditary classes of the Egyptians, and his account appears to be the result of his personal observation only. Had this historian understood the native language of the people; had he been able to read the books of Hermes, in which the old sacerdotal institutions were contained, we might have expected from him as correct and ample a description of the distribution of the castes in Egypt, as that which modern writers have gained in India from the code of Menu, respecting the orders and subdivisions of the community in Hindustan. Diodorus, who had more favourable",
+   "c2s1": "opportunities of information, and who seems to have made a very diligent use of them, may be supposed to be more accurate, in what refers to the internal polity of this nation, than Herodotus. Strabo has mentioned, in a very summary manner, the division of the Egyptians into classes. He distinguishes the two higher ranks, namely, the sacerdotal and the military classes, and includes all the remainder of the community under the designation of the agricultural class, to whom he assigns the employments of agriculture and the arts. Diodorus subdivides this latter class. After distinguishing from it the sacerdotal and military orders, he observes, that the remainder of the community is distributed into three divisions, which he terms ''Herdsmen'', ''Agriculturists'', and ''Artificers'', or men who laboured at trades. Herodotus very nearly agrees in his enumeration with that of Diodorus. His names for",
+   "c2s2": "the different classes are as follows: 1. ''Priests'', or the sacerdotal class. 2. ''Warriors'', or the military class. 3. ''Cowherds''. 4. ''Swineherds''. 5. ''Traders''. 6. ''Interpreters''. 7. ''Pilots''. In this catalogue the third and fourth classes are plainly subdivisions of the third of Diodorus, whom that writer includes under the general title of herdsmen. The caste of interpreters, as well as that of pilots, must have comprised a very small number of men, since the Egyptians had little intercourse with foreigners, and, until the time of the Greek dynasty, their navigation was principally confined to sailing up and down the Nile. The pilots were probably a tribe of the same class with the artificers or labouring artisans of Diodorus. The traders of Herodotus must be the same class who are called agriculturists by Diodorus. Thus, by comparing the different accounts, we are enabled to arrange the several branches of the Egyptian community into the following classes. 1. The ''Sacerdotal'' order. 2. The ''Military''. 3. The ''Herdsmen''. 4. The ''Agricultural'' and",
+   "c2s3": "''Commercial'' class. 5. The ''Artificers'', or labouring artisans. The employments of all these classes were hereditary, and no man was allowed by the law to engage in any occupation different from that in which he had been educated by his parents. It was accounted an honourable distinction to belong either to the sacerdotal or the military class. The other orders were considered greatly inferior in dignity, and no Egyptian could mount the throne who was not descended from the priesthood or the soldiery. (''Prichard’s Analysis of Egyptian Mythology'', p. 373, ''seqq.'') After death, however, no grade was regarded, and every good soul was supposed to become united to that essence from which it derived its origin. (''Wilkinson'', ''Manners and Customs'', &c., 1, 245.)",
+   "c2s4": "¶\n{{c|13. ''Egyptian Priesthood.''}}\n\nThe inquiry respecting the sacerdotal caste of Egypt is rendered a difficult one principally on the following account, because the writers, from whose statements we obtain our information, lived in an age when the Egyptian priesthood had already suffered many and important alterations, and had been deprived of a large portion of their former consideration and influence. Each successive revolution in the state must have had a direct bearing upon them, or, rather, they must have been the first with whom it came in con-",
+   "c2s5": "tact. Their political influence, therefore, must have been gradually diminished, and their sphere of action circumscribed. Under the Persian sway, in particular, their power must have been reduced to within but narrow limits, and our only wonder is, when we consider the strong hostility displayed by these conquerors towards the sacerdotal or ruling caste, that it did not fall entirely to the ground. Herodotus then, and still more the writers from whom Diodorus Siculus has received his information on this subject, saw merely the shadow of that extensive power and influence which the priests of Egypt had formerly possessed."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    398,
+    4369,
+    470,
+    4429
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 290,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15004,
+    "output_tokens": 2728,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>science, certain practices which resulted merely from peculiarity of situation. Hence, on the one hand, the diversity of animals adored by the communities of Egypt. Had these been merely pure symbols, would the priests, who sought to impart a uniform character to their institutions, have ever introduced them? These varieties in the objects of worship are only to be explained by the yielding, on the part of a sacerdotal order, to the antecedent habits of the people. (''Vogel'', ''Rel. der Æg.'', p. 97, ''seqq.'') Hence, too, on the other hand, those numerous allegories, heaped up together without being connected by any common bond, and forming, if the expression be allowed, so many layers of fable. Apis, for example, at first the manitou-prototype of his kind, afterward the depository of the soul of Osiris, is found to have a third meaning, which holds a middle place between the other two. He is the symbol of the Nile, the fertilizing stream of Egypt; and while his colour, the spots of white on his front, and the duration of his existence, which could not exceed twenty-five years, have a reference to astronomy, the festival of his reappearance was celebrated on the day when the river begins to rise. The result, then, of what we have here advanced, is simply this: The animal-worship of the Egyptians originated in fetichism. The sacerdotal caste, in allowing it to remain unmolested, arrayed it in a more imposing garb, and, while they permitted the mass of the people to indulge in this gross and humiliating species of adoration, reserved for themselves a secret and visionary system of pantheism or emanation. (''Constant'', ''de la Religion'', 3, 62, ''seqq.''—''Prichard’s Analysis of Egyptian Mythology'', p. 330, ''seqq.'')\n\n{{c|12. ''Egyptian Castes.''}}\n\nAmong the institutions of Egypt, none was more important in its influence on the character of the nation, than the division of the people into tribes or families, who were obliged by the laws and superstitions of the country to follow, without deviation, the professions and habits of their forefathers. Such an institution could not fail of impressing the idea of abject servility on the lower classes ; and, by removing in a great measure the motive of emulation, it must have created, in all, an apathy and indifference to improvement in their particular professions. Wherever the system of castes has existed, it has produced a remarkably permanent and uniform character in the nation; as in the example furnished by the natives of Hindustan. These people agree in almost every point with the description given of them by Megasthenes, who visited the court of an Indian king soon after the conquest of the East by the Macedonians. We have no very accurate and circumstantial account of the castes into which the Egyptian people were divided, and of the particular customs of each. It appears, indeed, that innovations on the old civil and religious constitution of Egypt had begun to be introduced as early as the time of Psammetichus, when the ancient aversion of the people to foreigners was first overcome. The various conflicts which the nation underwent, between that era and the time when Herodotus visited Egypt, could not fail to break down many of the fences, which ancient priestcraft had established for maintaining the influence of superstition. Herodotus is the earliest writer who mentions the castes or hereditary classes of the Egyptians, and his account appears to be the result of his personal observation only. Had this historian understood the native language of the people; had he been able to read the books of Hermes, in which the old sacerdotal institutions were contained, we might have expected from him as correct and ample a description of the distribution of the castes in Egypt, as that which modern writers have gained in India from the code of Menu, respecting the orders and subdivisions of the community in Hindustan. Diodorus, who had more favourable opportunities of information, and who seems to have made a very diligent use of them, may be supposed to be more accurate, in what refers to the internal polity of this nation, than Herodotus. Strabo has mentioned, in a very summary manner, the division of the Egyptians into classes. He distinguishes the two higher ranks, namely, the sacerdotal and the military classes, and includes all the remainder of the community under the designation of the agricultural class, to whom he assigns the employments of agriculture and the arts. Diodorus subdivides this latter class. After distinguishing from it the sacerdotal and military orders, he observes, that the remainder of the community is distributed into three divisions, which he terms ''Herdsmen'', ''Agriculturists'', and ''Artificers'', or men who laboured at trades. Herodotus very nearly agrees in his enumeration with that of Diodorus. His names for the different classes are as follows: 1. ''Priests'', or the sacerdotal class. 2. ''Warriors'', or the military class. 3. ''Cowherds''. 4. ''Swineherds''. 5. ''Traders''. 6. ''Interpreters''. 7. ''Pilots''. In this catalogue the third and fourth classes are plainly subdivisions of the third of Diodorus, whom that writer includes under the general title of herdsmen. The caste of interpreters, as well as that of pilots, must have comprised a very small number of men, since the Egyptians had little intercourse with foreigners, and, until the time of the Greek dynasty, their navigation was principally confined to sailing up and down the Nile. The pilots were probably a tribe of the same class with the artificers or labouring artisans of Diodorus. The traders of Herodotus must be the same class who are called agriculturists by Diodorus. Thus, by comparing the different accounts, we are enabled to arrange the several branches of the Egyptian community into the following classes. 1. The ''Sacerdotal'' order. 2. The ''Military''. 3. The ''Herdsmen''. 4. The ''Agricultural'' and ''Commercial'' class. 5. The ''Artificers'', or labouring artisans. The employments of all these classes were hereditary, and no man was allowed by the law to engage in any occupation different from that in which he had been educated by his parents. It was accounted an honourable distinction to belong either to the sacerdotal or the military class. The other orders were considered greatly inferior in dignity, and no Egyptian could mount the throne who was not descended from the priesthood or the soldiery. (''Prichard’s Analysis of Egyptian Mythology'', p. 373, ''seqq.'') After death, however, no grade was regarded, and every good soul was supposed to become united to that essence from which it derived its origin. (''Wilkinson'', ''Manners and Customs'', &c., 1, 245.)\n\n{{c|13. ''Egyptian Priesthood.''}}\n\nThe inquiry respecting the sacerdotal caste of Egypt is rendered a difficult one principally on the following account, because the writers, from whose statements we obtain our information, lived in an age when the Egyptian priesthood had already suffered many and important alterations, and had been deprived of a large portion of their former consideration and influence. Each successive revolution in the state must have had a direct bearing upon them, or, rather, they must have been the first with whom it came in contact. Their political influence, therefore, must have been gradually diminished, and their sphere of action circumscribed. Under the Persian sway, in particular, their power must have been reduced to within but narrow limits, and our only wonder is, when we consider the strong hostility displayed by these conquerors towards the sacerdotal or ruling caste, that it did not fall entirely to the ground. Herodotus then, and still more the writers from whom Diodorus Siculus has received his information on this subject, saw merely the shadow of that extensive power and influence which the priests of Egypt had formerly possessed.<noinclude><references/></noinclude>"
+}

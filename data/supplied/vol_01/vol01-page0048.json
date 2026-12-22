@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 48,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n47",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n47",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1363,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     142,
+     1,
+     2716,
+     223
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     223,
+     1338,
+     893
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     893,
+     1338,
+     1429
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     1429,
+     1338,
+     2451
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     2451,
+     1338,
+     3522
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     142,
+     3522,
+     1338,
+     4378
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1338,
+     209,
+     2716,
+     1273
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1338,
+     1273,
+     2716,
+     2349
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1338,
+     2349,
+     2716,
+     3426
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1338,
+     3426,
+     2716,
+     4378
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "¶\n{{c|5. ''Population of Egypt.''}}\n\nDiodorus Siculus (1, 31) states, on the authority of the ancient Egyptian records, that the land contained, in the time of the Pharaohs, more than 18,000 cities and villages. The same writer informs us, that, in the time of the first Ptolemy, the number was above 30,000. In this latter statement, however, there is an evident exaggeration. Theocritus (''Idyll.'' 17, 82, ''seqq.'') assigns to Ptolemy Philadelphus the sovereignty over 33,333 cities. In this also there is exaggeration, but not of so offensive a character as in the former case,",
+   "c1s2": "since the sway of Philadelphus did, in fact, extend over other countries besides Egypt; such as Syria, Phœnicia, Cyprus, Pamphylia, Caria, &c. Pomponius Mela (1, 9), and Pliny (5, 9), who frequently copies him, confine themselves with good reason to a more moderate number. According to them, the Egyptians occupied, in the time of Amasis, 20,000 cities. This number is borrowed from Herodotus (2, 77), and may be made to correspond with that first given from Diodorus Siculus, if we take into consideration that Ama-",
+   "c1s3": "sis had extended his sway over Cyrenaica also, and that this may serve to swell the number as given by Herodotus, Mela, and Pliny, leaving about 18,000 for Egypt itself. Diodorus Siculus (''l c.'') gives the ancient population of the country as seven millions, an estimate which does not appear excessive, when compared with that of other lands. The number would seem to have been somewhat increased during the reign of the Ptolemies, and to have continued so under the Roman sway, since we find Josephus (''Bell. Jud.'' 2, 16) estimating the population of Egypt, in the time of Vespasian, at 7,500,000, without counting that of Alexandrea, which, according to Diodorus (17, 52), was 300,000, exclusive of slaves. When we read, however, in the same Diodorus (1, 31), that in his days the inhabitants of Egypt amounted to “not less than ''three millions''” (οὐκ ἐλάττους εἶναι τριακοσίων ''sc.'' μυριάδων), we must regard this number as the interpolation of a scribe, and must consider Diodorus as mere-",
+   "c1s4": "ly wishing to convey this idea, that, in more ancient times, the population was said to have been seven millions, and that in his own days it was not inferior to this. (Τοῦ δὲ σύμπαντος λαοῦ τὸ μὲν παλαιόν φασι γεγονέναι περὶ ἑπτακοσίας μυριάδας, καὶ καθ’ ἡμᾶς δὲ οὐκ ἐλάττους εἶναι [τριακοσίων]. Compare ''Wesseling'', ''ad loc.''—''Mannert'', 10, 2, 309, ''seqq.'')\n\n{{c|6. ''Complexion and Physical Structure of the Egyptians.''}}\n\nA few remarks relative to the physical character of this singular people, may form no uninteresting prelude to their national history. There are two sources of information respecting the physical character of the ancient Egyptians. These are, first, the descriptions of their persons incidentally to be met with in the ancient writers; and, secondly, the numerous remains of paintings and sculptures, as well as of human bodies, preserved among the ruins of ancient Egypt. It is not easy to reconcile the evidence derived from these dif-",
+   "c1s5": "ferent quarters. The principal data from which a judgment is to be formed are as follows: 1. ''Accounts given by the ancients.'' If we were to judge from the remarks in some passages of the ancient writers alone, we should perhaps be led to the opinion that the Egyptians were a ''woolly-haired'' and ''black'' people, like the negroes of Guinea. There is a well-known passage of Herodotus (2, 104), which has often been cited to this purpose. The authority of this historian is of the more weight, as he had travelled in Egypt, and was, therefore, well acquainted, from his own observation, with the appearance of the people; and it is well known that he is in general very accurate and faithful in relating the facts and describing the objects which fell under his personal observation. In his account",
+   "c2s1": "of the people of Colchis, he says, that they were a colony of Egyptians, and he supports his opinion by this argument, that they were μελάγχροες καὶ οὐλότριχες, or, “black in complexion, and woolly-haired.” These are exactly the words used in the description of undoubted negroes. The same Colchians, it may be observed, are mentioned by Pindar (''Pyth.'' 4, 377) as being black, with the epithet of κελαινῶπες, on which passage the scholiast observes, that the Colchians were black, and that their dusky hue was attributed to their descent from the Egyptians, who were of the same complexion. Herodotus, in another place (2, 57), alludes to the complexion of the Egyptians, as if it was very strongly marked, and, indeed, as if they were quite black. After relating the fable of the foundation of the Dodonean oracle by a black pigeon, which had fled from Thebes in Egypt, and uttered its prophecies from the oaks at Dodona, he adds his conjecture respecting the true meaning of the tale. He",
+   "c2s2": "supposes the oracle to have been instituted by a female captive from the Thebaid, who was enigmatically described as a bird, and subjoins, that, “by representing the bird as black, they marked that the woman was an Egyptian.” Some other writers have left us expressions equally strong. Æschylus, in the Supplices (''v.'' 722, ''seqq.''), mentions the crew of an Egyptian bark, as seen from an eminence on shore. The person who espies them concludes them to be Egyptians from their black complexion:\n<poem>\nπρέπουσι δ' ἄνδρες νήϊοι μελαγχίμοις\nγυίοισι λευκῶν ἐκ πεπλωμάτων ἰδεῖν.\n</poem>\n\nThere are other passages in ancient writers, in which the Egyptians are mentioned as a swarthy people, which might with equal propriety be applied to a perfect black, or to a brown or dusky Nubian. We have, in one of the dialogues of Lucian (''Navigium seu Vota.''—vol. 8, 157, ''ed. Bip.''), a ludicrous description of a young Egyptian, who is represented as belong-",
+   "c2s3": "ing to the crew of a trading vessel at the Piræus. It is said of him, that, “besides being black, he had projecting lips, and was very slender in the legs, and that his hair and the curls bushed up behind marked him to be of servile rank.” The words of the original are, οὗτος δὲ πρὸς τῷ μελάγχρους εἶναι, καὶ πρόχειλός ἐστι, καὶ λεπτὸς ἄγαν τοῖν σκελοῖν, . . . . . . ἡ κόμη δὲ, καὶ ἐς τοὐπίσω ὁ πλόκαμος συνεσπειραμένος, οὐκ ἐλευθέριόν φησιν αὐτὸν εἶναι. The expression, however, which is here applied to the hair, seems rather to agree with the description of the bushy curls worn by the Nouba, than with the woolly heads of negroes. Mr. Legh, in speaking of the Barabras, near Syene, says, “The hair of the men is sometimes frizzled at the sides, and stiffened with grease, so as perfectly to resemble the extraordinary projection on the head of the Sphinx. But the make of the limbs corresponds with the negro.” (''Legh’s Travels in Egypt'', p. 98.) In another physical peculiarity the Egyptian race is described as resembling the negro. Ælian (''Hist.''",
+   "c2s4": "''Anim.'' 7, 12) informs us, that the Egyptians used to boast that their women, immediately after they were delivered, could rise from their beds, and go about their domestic labour. Some of these passages are very strongly expressed, as if the Egyptians were negroes; and yet it must be confessed, that if they really were such, it is singular we do not find more frequent allusion to the fact. The Hebrews were a fair people, fairer at least than the Arabs. Yet, in all the intercourse they had with Egypt, we never find in the sacred history the least intimation that the Egyptians were negroes; not even on the remarkable occasion of the marriage of Solomon with the daughter of Pharaoh. Were a modern historian to record the nuptials of a European monarch with the daughter of a negro king, such a circumstance would surely find its place. And since Egypt was so closely connected, first with"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14984,
+    "output_tokens": 4707,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>{{nop}}{{c|5. ''Population of Egypt.''}}\n\nDiodorus Siculus (1, 31) states, on the authority of the ancient Egyptian records, that the land contained, in the time of the Pharaohs, more than 18,000 cities and villages. The same writer informs us, that, in the time of the first Ptolemy, the number was above 30,000. In this latter statement, however, there is an evident exaggeration. Theocritus (''Idyll.'' 17, 82, ''seqq.'') assigns to Ptolemy Philadelphus the sovereignty over 33,333 cities. In this also there is exaggeration, but not of so offensive a character as in the former case, since the sway of Philadelphus did, in fact, extend over other countries besides Egypt; such as Syria, Phœnicia, Cyprus, Pamphylia, Caria, &c. Pomponius Mela (1, 9), and Pliny (5, 9), who frequently copies him, confine themselves with good reason to a more moderate number. According to them, the Egyptians occupied, in the time of Amasis, 20,000 cities. This number is borrowed from Herodotus (2, 77), and may be made to correspond with that first given from Diodorus Siculus, if we take into consideration that Amasis had extended his sway over Cyrenaica also, and that this may serve to swell the number as given by Herodotus, Mela, and Pliny, leaving about 18,000 for Egypt itself. Diodorus Siculus (''l c.'') gives the ancient population of the country as seven millions, an estimate which does not appear excessive, when compared with that of other lands. The number would seem to have been somewhat increased during the reign of the Ptolemies, and to have continued so under the Roman sway, since we find Josephus (''Bell. Jud.'' 2, 16) estimating the population of Egypt, in the time of Vespasian, at 7,500,000, without counting that of Alexandrea, which, according to Diodorus (17, 52), was 300,000, exclusive of slaves. When we read, however, in the same Diodorus (1, 31), that in his days the inhabitants of Egypt amounted to “not less than ''three millions''” (οὐκ ἐλάττους εἶναι τριακοσίων ''sc.'' μυριάδων), we must regard this number as the interpolation of a scribe, and must consider Diodorus as merely wishing to convey this idea, that, in more ancient times, the population was said to have been seven millions, and that in his own days it was not inferior to this. (Τοῦ δὲ σύμπαντος λαοῦ τὸ μὲν παλαιόν φασι γεγονέναι περὶ ἑπτακοσίας μυριάδας, καὶ καθ’ ἡμᾶς δὲ οὐκ ἐλάττους εἶναι [τριακοσίων]. Compare ''Wesseling'', ''ad loc.''—''Mannert'', 10, 2, 309, ''seqq.'')\n\n{{c|6. ''Complexion and Physical Structure of the Egyptians.''}}\n\nA few remarks relative to the physical character of this singular people, may form no uninteresting prelude to their national history. There are two sources of information respecting the physical character of the ancient Egyptians. These are, first, the descriptions of their persons incidentally to be met with in the ancient writers; and, secondly, the numerous remains of paintings and sculptures, as well as of human bodies, preserved among the ruins of ancient Egypt. It is not easy to reconcile the evidence derived from these different quarters. The principal data from which a judgment is to be formed are as follows: 1. ''Accounts given by the ancients.'' If we were to judge from the remarks in some passages of the ancient writers alone, we should perhaps be led to the opinion that the Egyptians were a ''woolly-haired'' and ''black'' people, like the negroes of Guinea. There is a well-known passage of Herodotus (2, 104), which has often been cited to this purpose. The authority of this historian is of the more weight, as he had travelled in Egypt, and was, therefore, well acquainted, from his own observation, with the appearance of the people; and it is well known that he is in general very accurate and faithful in relating the facts and describing the objects which fell under his personal observation. In his account of the people of Colchis, he says, that they were a colony of Egyptians, and he supports his opinion by this argument, that they were μελάγχροες καὶ οὐλότριχες, or, “black in complexion, and woolly-haired.” These are exactly the words used in the description of undoubted negroes. The same Colchians, it may be observed, are mentioned by Pindar (''Pyth.'' 4, 377) as being black, with the epithet of κελαινῶπες, on which passage the scholiast observes, that the Colchians were black, and that their dusky hue was attributed to their descent from the Egyptians, who were of the same complexion. Herodotus, in another place (2, 57), alludes to the complexion of the Egyptians, as if it was very strongly marked, and, indeed, as if they were quite black. After relating the fable of the foundation of the Dodonean oracle by a black pigeon, which had fled from Thebes in Egypt, and uttered its prophecies from the oaks at Dodona, he adds his conjecture respecting the true meaning of the tale. He supposes the oracle to have been instituted by a female captive from the Thebaid, who was enigmatically described as a bird, and subjoins, that, “by representing the bird as black, they marked that the woman was an Egyptian.” Some other writers have left us expressions equally strong. Æschylus, in the Supplices (''v.'' 722, ''seqq.''), mentions the crew of an Egyptian bark, as seen from an eminence on shore. The person who espies them concludes them to be Egyptians from their black complexion:\n<poem>\nπρέπουσι δ' ἄνδρες νήϊοι μελαγχίμοις\nγυίοισι λευκῶν ἐκ πεπλωμάτων ἰδεῖν.\n</poem>\n\nThere are other passages in ancient writers, in which the Egyptians are mentioned as a swarthy people, which might with equal propriety be applied to a perfect black, or to a brown or dusky Nubian. We have, in one of the dialogues of Lucian (''Navigium seu Vota.''—vol. 8, 157, ''ed. Bip.''), a ludicrous description of a young Egyptian, who is represented as belonging to the crew of a trading vessel at the Piræus. It is said of him, that, “besides being black, he had projecting lips, and was very slender in the legs, and that his hair and the curls bushed up behind marked him to be of servile rank.” The words of the original are, οὗτος δὲ πρὸς τῷ μελάγχρους εἶναι, καὶ πρόχειλός ἐστι, καὶ λεπτὸς ἄγαν τοῖν σκελοῖν, . . . . . . ἡ κόμη δὲ, καὶ ἐς τοὐπίσω ὁ πλόκαμος συνεσπειραμένος, οὐκ ἐλευθέριόν φησιν αὐτὸν εἶναι. The expression, however, which is here applied to the hair, seems rather to agree with the description of the bushy curls worn by the Nouba, than with the woolly heads of negroes. Mr. Legh, in speaking of the Barabras, near Syene, says, “The hair of the men is sometimes frizzled at the sides, and stiffened with grease, so as perfectly to resemble the extraordinary projection on the head of the Sphinx. But the make of the limbs corresponds with the negro.” (''Legh’s Travels in Egypt'', p. 98.) In another physical peculiarity the Egyptian race is described as resembling the negro. Ælian (''Hist. Anim.'' 7, 12) informs us, that the Egyptians used to boast that their women, immediately after they were delivered, could rise from their beds, and go about their domestic labour. Some of these passages are very strongly expressed, as if the Egyptians were negroes; and yet it must be confessed, that if they really were such, it is singular we do not find more frequent allusion to the fact. The Hebrews were a fair people, fairer at least than the Arabs. Yet, in all the intercourse they had with Egypt, we never find in the sacred history the least intimation that the Egyptians were negroes; not even on the remarkable occasion of the marriage of Solomon with the daughter of Pharaoh. Were a modern historian to record the nuptials of a European monarch with the daughter of a negro king, such a circumstance would surely find its place. And since Egypt was so closely connected, first with<noinclude><references/></noinclude>"
+}

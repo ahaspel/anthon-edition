@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 50,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n49",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n49",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1410,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2716,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     216,
+     1319,
+     1061
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1061,
+     1319,
+     2136
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2136,
+     1319,
+     3204
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3204,
+     1319,
+     4233
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4233,
+     1319,
+     4387
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     128,
+     2716,
+     1223
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     1223,
+     2716,
+     2192
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     2192,
+     2716,
+     3273
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     3273,
+     2716,
+     4365
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     4365,
+     2716,
+     4387
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "makes mention of the resemblance which the Copts bear to the human figures painted or sculptured among the ruins of ancient Egypt. He adds the following remarks. “As to the character of the human figure, as the Egyptians borrowed nothing from other nations, they could only copy from their own, which is rather delicate than fine. The female forms, however, resembled the figures of beautiful women of the present day; round and voluptuous; a small nose, the eyes long, half shut, and turned up at the outer angle like those of all persons whose sight is habitually fatigued by the burning heat of the sun or the dazzling whiteness of snow; the cheeks round and rather thick, the lips full, the mouth large, but cheerful and smiling; displaying, in short, the African character, of which",
+   "c1s2": "the negro is the exaggerated picture, though perhaps the original type.” The visages carved and painted on the heads of the sarcophagi may be supposed to give an idea of an Egyptian countenance. In these there is a certain roundness and flatness of the features, and the whole countenance, which strongly resembles the description of the Copts, and in some degree that of the Berberins. The colour of these visages is the red coppery hue of the last-mentioned people, and is nearly the same, though not always so dark, as that of the figures painted in the temples and catacombs. The most puzzling circumstance in this comparison refers to the hair. The Copts are said to have frizzled or somewhat crisp, though not woolly, hair. The old Egyptians, as well as the Ethiopians, are termed by the Greeks οὐλότριχες. But the hair found in mummies is generally, if not always, in flowing ringlets, as long and as smooth as that of any European. Its colour, which is often brown, may depend on art, or the substance used in embalming. But the texture is",
+   "c1s3": "different from what we should expect it to be, either from the statements of ancient writers, or from the description of the races now existing in the same countries.—''Conclusion.'' From what has been adduced, we may consider it as tolerably well proved, that the Egyptians and Ethiopians were nations of the same race, whose abode, from the earliest periods of history, were the regions bordering on the Nile. These nations were not negroes, such as the negroes of Guinea, though they bore some resemblance to that description of men, at least when compared with the people of Europe. This resemblance, however, did not extend to the shape of the scull, in any great degree at least, or in the majority of instances. It perhaps only depended on a complexion and physiognomy similar to those of the Copts and Nubians. These races partake, in a certain degree, of the African countenance. The hair in the Ethiopians and Egyptians must sometimes have been of a more crisp or bushy kind than that which is often found in mum-",
+   "c1s4": "mies; for such is the case in respect to the Copts, and the description of the Egyptians by all ancient writers obliges us to adopt this conclusion. In complexion it seems probable that this race was a counterpart of the Foulahs, in the west of Africa, nearly in the same latitude. The blacker Foulahs resemble in complexion the darkest people of the Nile; they are of a deep brown or mahogany colour. The fairest of the Foulahs are not darker than the Copts, or even than some Europeans. Other instances of as great a variety may be found among the African nations, within the limits of one race, as in the Bishuane Kaffers, who are of a clear brown colour, while the Kaffers of Natal on the coast are of a jet black. From some remarks of Diodorus and Plutarch, it would appear that the birth of fair, and even red-haired individuals, occasionally happened in the Egyptian race. Both these writers say, that Typhon was πυῤῥός, or ''red-haired''; the former adds that a few of the native",
+   "c1s5": "Egyptians were of that appearance: ὀλίγους τινὰς. (''Diod. Sic.'' 1, 88.—''Plut. de Is. et Os.'', p. 363.—",
+   "c2s1": "{{RunningHeader||ÆGYPTUS.|}}\n''Prichard’s Physical History of Mankind'', 1, 316, ''seqq''., ''2d ed.'')\n\n7. ''Origin of Egyptian Civilization.''\n\nThe question that now presents itself is one of a singularly interesting character. Whence arose the arts and civilization of Egypt ? Were they indigenous, or did they come to her as the gift of another land ? Everything seems to countenance the idea that civilization came gradually down the valley of the Nile, from the borders of Ethiopia to the shores of the Mediterranean. It would appear, that when the arts of civilized life were first introduced into Upper Egypt, the lower section of the country formed merely a vast morass or gulf of the sea, and that they followed in their progressive developement the course of the stream. (Compare ''Herodotus'', 2, 4.—''Id. ibid.'' 5.—''Id. ibid.'' 11, ''seqq.''—''Diod. Sic.'' 1, 34 ;—and the memoirs of ''Girard'',",
+   "c2s2": "''Andréossy'', &c., in the ''Description de l’Egypte.'' Compare also the remarks in the present volume under the article Delta.) Monuments, tradition, analogies of every kind, are here in accordance with natural probabilities. There was a period when the names of Ethiopia and Egypt were confounded together, when the two nations were thought to form but a single people. (Compare the proofs of this assertion, as collected and discussed by Creuzer, ''Commentat. Herodot.'', p. 178, ''seqq.'', in opposition to Champollion the younger; and also the remarks in the present volume, under the articles Æthiopia and Meroë.) In all the recitals and legends of the earliest antiquity the Egyptians are associated with the Ethiopians, and to the latter is assigned a distinguished character for wisdom, knowledge, and piety, which testifies to their priority in the order of civilization. (Compare ''Heeren'', ''Ideen'', 2, 1, 314, 405, &c.) We see also the common tradi-",
+   "c2s3": "tions of the two nations referring to Meroë the origin of most of the cities of Upper Egypt, and, among others, of Thebes. It is to Meroë, its ancient metropolis, that Thebes attaches itself, when, for the purpose of extending their commercial interests, they send a colony to found, in the midst of the deserts, a new city of Ammon. (''Herod.'' 2, 42.—''Diod. Sic.'' 2, 3.) The same institutions, a similar religion, language, and mode of writing, together with manners most strongly resembling one another, attest the primitive connexion that subsisted between these three sacred cities, though so widely apart. It appears, then, that a sacred caste, established from a remote period on the borders of the Nile, in the island, or, rather, peninsula formed by the Astapus and Astaboras, sent forth gradually its sacerdotal colonies, carrying with them agriculture and the first arts of civilized life, along the regions to the north, and that these, proceeding slowly onward, passed eventually the cataract of Syene, and entered upon the valley of Egypt. Placing commerce under the safe-",
+   "c2s4": "guard of religion, and subjugating the inhabitants of the regions to which they came, more by the benefits they conferred than by any exercise of force, these strangers became at last the controlling power of the land, and laid the foundation of that brilliant character in the annals of civilization which has acquired for Egypt so imperishable a name. (Compare ''Heeren'', ''Ideen.'' 2, 1, 363, ''seqq.''—''Id. ibid.'' 2, 532, ''seqq.''—''Goerres'', ''Mythengeschichte'', 2, 331, ''seqq.''—''Creuzer'', ''Commentat. Herodot.'', p. 178, ''seqq.''—''Id. Symbolik, par Guigniaut'', 1, 2, 778, ''seqq'' ) But whence came the civilization of Meroë ?—This question will be considered in a different article. (''Vid.'' Meroë.)\n\n{{c|8. ''Egyptian History.''}}\n\nThe Egyptians, like the Hindus and Persians, had allegorical traditions among them respecting the introduction of agriculture and the first beginnings of civilization in their country. Such were the ''Songs of Isis'', whose high antiquity is attested by Plato (''de Leg.''",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 108,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 16012,
+    "output_tokens": 3640,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>makes mention of the resemblance which the Copts bear to the human figures painted or sculptured among the ruins of ancient Egypt. He adds the following remarks. “As to the character of the human figure, as the Egyptians borrowed nothing from other nations, they could only copy from their own, which is rather delicate than fine. The female forms, however, resembled the figures of beautiful women of the present day; round and voluptuous; a small nose, the eyes long, half shut, and turned up at the outer angle like those of all persons whose sight is habitually fatigued by the burning heat of the sun or the dazzling whiteness of snow; the cheeks round and rather thick, the lips full, the mouth large, but cheerful and smiling; displaying, in short, the African character, of which the negro is the exaggerated picture, though perhaps the original type.” The visages carved and painted on the heads of the sarcophagi may be supposed to give an idea of an Egyptian countenance. In these there is a certain roundness and flatness of the features, and the whole countenance, which strongly resembles the description of the Copts, and in some degree that of the Berberins. The colour of these visages is the red coppery hue of the last-mentioned people, and is nearly the same, though not always so dark, as that of the figures painted in the temples and catacombs. The most puzzling circumstance in this comparison refers to the hair. The Copts are said to have frizzled or somewhat crisp, though not woolly, hair. The old Egyptians, as well as the Ethiopians, are termed by the Greeks οὐλότριχες. But the hair found in mummies is generally, if not always, in flowing ringlets, as long and as smooth as that of any European. Its colour, which is often brown, may depend on art, or the substance used in embalming. But the texture is different from what we should expect it to be, either from the statements of ancient writers, or from the description of the races now existing in the same countries.—''Conclusion.'' From what has been adduced, we may consider it as tolerably well proved, that the Egyptians and Ethiopians were nations of the same race, whose abode, from the earliest periods of history, were the regions bordering on the Nile. These nations were not negroes, such as the negroes of Guinea, though they bore some resemblance to that description of men, at least when compared with the people of Europe. This resemblance, however, did not extend to the shape of the scull, in any great degree at least, or in the majority of instances. It perhaps only depended on a complexion and physiognomy similar to those of the Copts and Nubians. These races partake, in a certain degree, of the African countenance. The hair in the Ethiopians and Egyptians must sometimes have been of a more crisp or bushy kind than that which is often found in mummies; for such is the case in respect to the Copts, and the description of the Egyptians by all ancient writers obliges us to adopt this conclusion. In complexion it seems probable that this race was a counterpart of the Foulahs, in the west of Africa, nearly in the same latitude. The blacker Foulahs resemble in complexion the darkest people of the Nile; they are of a deep brown or mahogany colour. The fairest of the Foulahs are not darker than the Copts, or even than some Europeans. Other instances of as great a variety may be found among the African nations, within the limits of one race, as in the Bishuane Kaffers, who are of a clear brown colour, while the Kaffers of Natal on the coast are of a jet black. From some remarks of Diodorus and Plutarch, it would appear that the birth of fair, and even red-haired individuals, occasionally happened in the Egyptian race. Both these writers say, that Typhon was πυῤῥός, or ''red-haired''; the former adds that a few of the native Egyptians were of that appearance: ὀλίγους τινὰς. (''Diod. Sic.'' 1, 88.—''Plut. de Is. et Os.'', p. 363.— {{RunningHeader||ÆGYPTUS.|}}\n''Prichard’s Physical History of Mankind'', 1, 316, ''seqq''., ''2d ed.'')\n\n7. ''Origin of Egyptian Civilization.''\n\nThe question that now presents itself is one of a singularly interesting character. Whence arose the arts and civilization of Egypt ? Were they indigenous, or did they come to her as the gift of another land ? Everything seems to countenance the idea that civilization came gradually down the valley of the Nile, from the borders of Ethiopia to the shores of the Mediterranean. It would appear, that when the arts of civilized life were first introduced into Upper Egypt, the lower section of the country formed merely a vast morass or gulf of the sea, and that they followed in their progressive developement the course of the stream. (Compare ''Herodotus'', 2, 4.—''Id. ibid.'' 5.—''Id. ibid.'' 11, ''seqq.''—''Diod. Sic.'' 1, 34 ;—and the memoirs of ''Girard'', ''Andréossy'', &c., in the ''Description de l’Egypte.'' Compare also the remarks in the present volume under the article Delta.) Monuments, tradition, analogies of every kind, are here in accordance with natural probabilities. There was a period when the names of Ethiopia and Egypt were confounded together, when the two nations were thought to form but a single people. (Compare the proofs of this assertion, as collected and discussed by Creuzer, ''Commentat. Herodot.'', p. 178, ''seqq.'', in opposition to Champollion the younger; and also the remarks in the present volume, under the articles Æthiopia and Meroë.) In all the recitals and legends of the earliest antiquity the Egyptians are associated with the Ethiopians, and to the latter is assigned a distinguished character for wisdom, knowledge, and piety, which testifies to their priority in the order of civilization. (Compare ''Heeren'', ''Ideen'', 2, 1, 314, 405, &c.) We see also the common traditions of the two nations referring to Meroë the origin of most of the cities of Upper Egypt, and, among others, of Thebes. It is to Meroë, its ancient metropolis, that Thebes attaches itself, when, for the purpose of extending their commercial interests, they send a colony to found, in the midst of the deserts, a new city of Ammon. (''Herod.'' 2, 42.—''Diod. Sic.'' 2, 3.) The same institutions, a similar religion, language, and mode of writing, together with manners most strongly resembling one another, attest the primitive connexion that subsisted between these three sacred cities, though so widely apart. It appears, then, that a sacred caste, established from a remote period on the borders of the Nile, in the island, or, rather, peninsula formed by the Astapus and Astaboras, sent forth gradually its sacerdotal colonies, carrying with them agriculture and the first arts of civilized life, along the regions to the north, and that these, proceeding slowly onward, passed eventually the cataract of Syene, and entered upon the valley of Egypt. Placing commerce under the safeguard of religion, and subjugating the inhabitants of the regions to which they came, more by the benefits they conferred than by any exercise of force, these strangers became at last the controlling power of the land, and laid the foundation of that brilliant character in the annals of civilization which has acquired for Egypt so imperishable a name. (Compare ''Heeren'', ''Ideen.'' 2, 1, 363, ''seqq.''—''Id. ibid.'' 2, 532, ''seqq.''—''Goerres'', ''Mythengeschichte'', 2, 331, ''seqq.''—''Creuzer'', ''Commentat. Herodot.'', p. 178, ''seqq.''—''Id. Symbolik, par Guigniaut'', 1, 2, 778, ''seqq'' ) But whence came the civilization of Meroë ?—This question will be considered in a different article. (''Vid.'' Meroë.)\n\n{{c|8. ''Egyptian History.''}}\n\nThe Egyptians, like the Hindus and Persians, had allegorical traditions among them respecting the introduction of agriculture and the first beginnings of civilization in their country. Such were the ''Songs of Isis'', whose high antiquity is attested by Plato (''de Leg.''<noinclude><references/></noinclude>"
+}

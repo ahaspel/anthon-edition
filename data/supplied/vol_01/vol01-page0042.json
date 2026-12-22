@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 42,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n41",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n41",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-21",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1351,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     26,
+     1,
+     2716,
+     246
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     26,
+     239,
+     1380,
+     1295
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     26,
+     1295,
+     1380,
+     2371
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     26,
+     2371,
+     1380,
+     3448
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     26,
+     3448,
+     1380,
+     4420
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     246,
+     2716,
+     1345
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     1345,
+     2716,
+     2369
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     2369,
+     2716,
+     3390
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     3390,
+     2716,
+     4420
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGI||ÆGI}}",
+   "c1s1": "Sinner'', ''ad loc.'')—III. The earliest name for the country along the northern shore of the Peloponnesus. (''Vid.'' Achaia, III.)\n\n{{sc|Ægiăleus}}, son of Adrastus, by Amphithea, daughter of Pronax, and a member of the expedition led by the Epigoni against Thebes. He was the only leader slain in this war, as his father had been the only one that survived the previous contest. (''Vid.'' Epigoni.) Compare the scholiast, ''ad Pind. Pyth.'' 8, 68.\n\n{{sc|Ægīdes}}, a patronymic of Theseus. (''Homer'', ''Il.'' 1, 265.)\n\n{{sc|Ægīla}}, a town in Laconia, where Ceres had a temple. Aristomenes, the Messenian leader, endeavoured on one occasion to seize a party of Laconian females who were celebrating here the rites of the goddess. The attempt failed, through the courageous resistance of the women, and Aristomenes himself was taken prisoner. He was released, however, the same night, by Archidamea, the priestess of Ceres, who had before",
+   "c1s2": "this cherished an affection for him. She pretended that he had burned off his bonds, by moving himself up towards the fire, and remaining near enough to have them consumed. (''Paus.'' 4, 17.)\n\n{{sc|Ægimĭus}}, a king of the Dorians, reigning at the time in Thessaly, near the range of Pindus. (''Heyne'', ''ad Apollod.'' 2, 7, 7.) He aided Hercules, according to the Doric legend, in his contest with the Lapithæ, and received, as a reward, the territory from which they were driven. (''Apollod. l. c.'') Ægimius is a conspicuous name among the founders of the Doric line, and mention is made by the ancient writers of an epic poem, entitled Αἰγίμιος, which is ascribed by some to Hesiod, by others to Cecrops the Milesian. (''Heyne'', ''l. c.'') The posterity of Ægimius formed part of the expedition against the Peloponnesus, and the Doric institutions of Ægimius are spoken of by Pindar (''Pyth.'' 1, 124), as forming the rule or model of government for the Doric race. (Compare ''Müller'', ''Dorians'', vol. 2, p. 12.)",
+   "c1s3": "¶\n{{sc|Ægimūrus}}, a small island in the Gulf of Carthage. There were two rocks near this island, called ''Aræ Ægimuri'', which were so named, because the Romans and Carthaginians concluded a treaty on them. The modern ''Zowamoore'' is the Ægimurus of antiquity.\n\n{{sc|Ægimus}}. ''Vid.'' Supplement.\n\n{{sc|Ægīna}}, I. a daugnter of the river Asopus, carried away by Jupiter, under the form of an eagle, from Phlius to the island of Œnone. (Compare ''Spanheim, ad Callim. Hymn. in Del. v.'' 77.—''Heyne, ad Apollod.'' 3, 12, 6.—''Sturz, ad Hellanic.'', p. 50.—''Id. ad Pherecyd.'', p. 178.) She gave her name to the island. Some authorities make Jupiter to have assumed, on this occasion, the appearance of a flame of fire; but this evidently is corrupted from another part of the same fable, which states that Asopus was struck with thunder by the god for presuming to pursue him. (''Apollod.'' 3, 12, 6.) The Asopus here alluded to, is the Sicyonian stream which flowed by the walls of Phlius. It must not be confounded with the Bœotian river of the same name.",
+   "c1s4": "(Compare ''Pindar'', ''Nem.'' 9, 9.—''Aristarch. ad N.'' 3, 1.—''Pausan.'' 2, 5, 2.)—II. An island in the Sinus Saronicus, near the coast of Argolis. The earliest accounts given by the Greeks make it to have been originally uninhabited, and to have been called, while in this state, by the name of Œnone; for such is evidently the meaning of the fable, which states, that Jupiter, in order to gratify Æacus, who was alone there, changed a swarm of ants into men, and thus peopled the island. (''Vid.'' Æacus, Myrmidones, and compare ''Pausan.'' 2, 29, and ''Apollod.'' 3, 12, 7.) It afterward took the name of Ægina, from the daughter of the Asopus. (''Vid.'' Ægina, I.) But, whoever may have been the earliest settlers on the island, it is evident that its stony and unproductive soil must have driven them at an early period to engage in maritime affairs. Hence they are said to have been the first who coined",
+   "c2s1": "money for the purposes of commerce, and used regular measures, a tradition which, though no doubt untrue, still points very clearly to their early commercial habits. (''Strabo'', 375.—''Ælian'', ''Var. Hist.'' 12, 10.—''Vid.'' Phidon.) It is more than probable, that their commercial relations caused the people of Ægina to be increased by colonies from abroad, and Strabo expressly mentions Cretans among the foreign inhabitants who had settled there. After the return of the Heraclidæ, this island received a Dorian colony from Epidaurus (''Pausan.'' 2, 29.—''Tzetz. ad Lyc.'' 176), and from this period the Dorians gradually gained the ascendency in it, until at last it became entirely Doric, both in language and form of government. Ægina, for a time, was the maritime rival of Athens, and the competition eventually terminated in open hostilities, in which the Athenians were only able to obtain advantages by the aid of the Corinthians, and by means of intestine divisions among their opponents. (''Herod.'' 8, 46, and 5, 83.) When Darius sent deputies into",
+   "c2s2": "Greece to demand earth and water, the people of Ægina, partly from hatred towards the Athenians, and partly from a wish to protect their extensive commerce along the coasts of the Persian monarchy, gave these tokens of submission. (''Herod.'' 6, 49.) For this conduct they were punished by the Spartans. In the war with Xerxes, therefore, they sided with their countrymen, and acted so brave a part in the battle of Salamis as to be able to contest the prize of valour with the Athenians themselves, and to bear it off, as well by the universal suffrages of the confederate Greeks (''Herod.'' 8, 93), as by the declaration of the Pythian oracle. (''Id. ibid.'' 122: compare ''Plut. Vit. Themist.'') After the termination of the Persian war, however, the strength of Athens proved too great for them. Their fleet of seventy sail was annihilated in a sea-fight by Pericles, and many of the inhabitants were driven from the island, while the remainder were reduced to the condition of tributaries. The fugitives settled at",
+   "c2s3": "Thyrea in Cynuria, under the protection of Sparta (''Thucyd.'' 1, 105, and 108.—''Id.'' 2, 27.—''Id.'' 4, 57), and it was not until after the battle of Ægos Potamos, and the fall of Athens, that they were able to regain possession of their native island. (''Xen. Hist. Gr.'' 2, 2, 5.—''Strabo'', 8, p. 376.) They never attained, however, to their former prosperity. The situation of Ægina made it subsequently a prize for each succeeding conqueror, until at last it totally disappeared from history. In modern times the island nearly retains its ancient name, being called ''Egĭna'', or with a slight corruption ''Engĭa'', and is represented by travellers as being beautiful, fertile, and well cultivated. As far back as the time of Pausanias, the ancient city would appear to have been in ruins. That writer makes mention of some temples that were standing, and of the large theatre built after the model of that in Epidaurus. The most remarkable remnant of antiquity which this island can boast of at the present day, is the",
+   "c2s4": "temple of Jupiter Panhellenius, situated on a mount of the same name, about four hours' distance from the port, and which is supposed to be one of the most ancient temples in Greece, and one of the oldest specimens of the Doric style of architecture. Mr. Dodwell pronounces it the most picturesque and interesting ruin in Greece. For a full account of the Ægina marbles, consult ''Quarterly Journal of Sciences'', No. 12, p. 327, ''seqq''., and No. 14, p. 229, ''seqq''.\n\n{{sc|Æginēta Paulus}}, I. or Paul of Ægina, a celebrated Greek physician, born in the island of Ægina. He appears to have lived, not in the fourth century, as René Moreau and Daniel Leclerc (Clericus) have asserted, but in the time of the conquests of the Calif Omar, and, consequently, in the seventh century. We have very few particulars of his life handed down to us. We know merely that he pursued his medical studies at Alexandrea some time before the taking of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15705,
+    "output_tokens": 3762,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGI||ÆGI}}</noinclude>Sinner'', ''ad loc.'')—III. The earliest name for the country along the northern shore of the Peloponnesus. (''Vid.'' Achaia, III.)\n\n{{sc|Ægiăleus}}, son of Adrastus, by Amphithea, daughter of Pronax, and a member of the expedition led by the Epigoni against Thebes. He was the only leader slain in this war, as his father had been the only one that survived the previous contest. (''Vid.'' Epigoni.) Compare the scholiast, ''ad Pind. Pyth.'' 8, 68.\n\n{{sc|Ægīdes}}, a patronymic of Theseus. (''Homer'', ''Il.'' 1, 265.)\n\n{{sc|Ægīla}}, a town in Laconia, where Ceres had a temple. Aristomenes, the Messenian leader, endeavoured on one occasion to seize a party of Laconian females who were celebrating here the rites of the goddess. The attempt failed, through the courageous resistance of the women, and Aristomenes himself was taken prisoner. He was released, however, the same night, by Archidamea, the priestess of Ceres, who had before this cherished an affection for him. She pretended that he had burned off his bonds, by moving himself up towards the fire, and remaining near enough to have them consumed. (''Paus.'' 4, 17.)\n\n{{sc|Ægimĭus}}, a king of the Dorians, reigning at the time in Thessaly, near the range of Pindus. (''Heyne'', ''ad Apollod.'' 2, 7, 7.) He aided Hercules, according to the Doric legend, in his contest with the Lapithæ, and received, as a reward, the territory from which they were driven. (''Apollod. l. c.'') Ægimius is a conspicuous name among the founders of the Doric line, and mention is made by the ancient writers of an epic poem, entitled Αἰγίμιος, which is ascribed by some to Hesiod, by others to Cecrops the Milesian. (''Heyne'', ''l. c.'') The posterity of Ægimius formed part of the expedition against the Peloponnesus, and the Doric institutions of Ægimius are spoken of by Pindar (''Pyth.'' 1, 124), as forming the rule or model of government for the Doric race. (Compare ''Müller'', ''Dorians'', vol. 2, p. 12.)\n\n{{sc|Ægimūrus}}, a small island in the Gulf of Carthage. There were two rocks near this island, called ''Aræ Ægimuri'', which were so named, because the Romans and Carthaginians concluded a treaty on them. The modern ''Zowamoore'' is the Ægimurus of antiquity.\n\n{{sc|Ægimus}}. ''Vid.'' Supplement.\n\n{{sc|Ægīna}}, I. a daugnter of the river Asopus, carried away by Jupiter, under the form of an eagle, from Phlius to the island of Œnone. (Compare ''Spanheim, ad Callim. Hymn. in Del. v.'' 77.—''Heyne, ad Apollod.'' 3, 12, 6.—''Sturz, ad Hellanic.'', p. 50.—''Id. ad Pherecyd.'', p. 178.) She gave her name to the island. Some authorities make Jupiter to have assumed, on this occasion, the appearance of a flame of fire; but this evidently is corrupted from another part of the same fable, which states that Asopus was struck with thunder by the god for presuming to pursue him. (''Apollod.'' 3, 12, 6.) The Asopus here alluded to, is the Sicyonian stream which flowed by the walls of Phlius. It must not be confounded with the Bœotian river of the same name. (Compare ''Pindar'', ''Nem.'' 9, 9.—''Aristarch. ad N.'' 3, 1.—''Pausan.'' 2, 5, 2.)—II. An island in the Sinus Saronicus, near the coast of Argolis. The earliest accounts given by the Greeks make it to have been originally uninhabited, and to have been called, while in this state, by the name of Œnone; for such is evidently the meaning of the fable, which states, that Jupiter, in order to gratify Æacus, who was alone there, changed a swarm of ants into men, and thus peopled the island. (''Vid.'' Æacus, Myrmidones, and compare ''Pausan.'' 2, 29, and ''Apollod.'' 3, 12, 7.) It afterward took the name of Ægina, from the daughter of the Asopus. (''Vid.'' Ægina, I.) But, whoever may have been the earliest settlers on the island, it is evident that its stony and unproductive soil must have driven them at an early period to engage in maritime affairs. Hence they are said to have been the first who coined money for the purposes of commerce, and used regular measures, a tradition which, though no doubt untrue, still points very clearly to their early commercial habits. (''Strabo'', 375.—''Ælian'', ''Var. Hist.'' 12, 10.—''Vid.'' Phidon.) It is more than probable, that their commercial relations caused the people of Ægina to be increased by colonies from abroad, and Strabo expressly mentions Cretans among the foreign inhabitants who had settled there. After the return of the Heraclidæ, this island received a Dorian colony from Epidaurus (''Pausan.'' 2, 29.—''Tzetz. ad Lyc.'' 176), and from this period the Dorians gradually gained the ascendency in it, until at last it became entirely Doric, both in language and form of government. Ægina, for a time, was the maritime rival of Athens, and the competition eventually terminated in open hostilities, in which the Athenians were only able to obtain advantages by the aid of the Corinthians, and by means of intestine divisions among their opponents. (''Herod.'' 8, 46, and 5, 83.) When Darius sent deputies into Greece to demand earth and water, the people of Ægina, partly from hatred towards the Athenians, and partly from a wish to protect their extensive commerce along the coasts of the Persian monarchy, gave these tokens of submission. (''Herod.'' 6, 49.) For this conduct they were punished by the Spartans. In the war with Xerxes, therefore, they sided with their countrymen, and acted so brave a part in the battle of Salamis as to be able to contest the prize of valour with the Athenians themselves, and to bear it off, as well by the universal suffrages of the confederate Greeks (''Herod.'' 8, 93), as by the declaration of the Pythian oracle. (''Id. ibid.'' 122: compare ''Plut. Vit. Themist.'') After the termination of the Persian war, however, the strength of Athens proved too great for them. Their fleet of seventy sail was annihilated in a sea-fight by Pericles, and many of the inhabitants were driven from the island, while the remainder were reduced to the condition of tributaries. The fugitives settled at Thyrea in Cynuria, under the protection of Sparta (''Thucyd.'' 1, 105, and 108.—''Id.'' 2, 27.—''Id.'' 4, 57), and it was not until after the battle of Ægos Potamos, and the fall of Athens, that they were able to regain possession of their native island. (''Xen. Hist. Gr.'' 2, 2, 5.—''Strabo'', 8, p. 376.) They never attained, however, to their former prosperity. The situation of Ægina made it subsequently a prize for each succeeding conqueror, until at last it totally disappeared from history. In modern times the island nearly retains its ancient name, being called ''Egĭna'', or with a slight corruption ''Engĭa'', and is represented by travellers as being beautiful, fertile, and well cultivated. As far back as the time of Pausanias, the ancient city would appear to have been in ruins. That writer makes mention of some temples that were standing, and of the large theatre built after the model of that in Epidaurus. The most remarkable remnant of antiquity which this island can boast of at the present day, is the temple of Jupiter Panhellenius, situated on a mount of the same name, about four hours' distance from the port, and which is supposed to be one of the most ancient temples in Greece, and one of the oldest specimens of the Doric style of architecture. Mr. Dodwell pronounces it the most picturesque and interesting ruin in Greece. For a full account of the Ægina marbles, consult ''Quarterly Journal of Sciences'', No. 12, p. 327, ''seqq''., and No. 14, p. 229, ''seqq''.\n\n{{sc|Æginēta Paulus}}, I. or Paul of Ægina, a celebrated Greek physician, born in the island of Ægina. He appears to have lived, not in the fourth century, as René Moreau and Daniel Leclerc (Clericus) have asserted, but in the time of the conquests of the Calif Omar, and, consequently, in the seventh century. We have very few particulars of his life handed down to us. We know merely that he pursued his medical studies at Alexandrea some time before the taking of<noinclude><references/></noinclude>"
+}
