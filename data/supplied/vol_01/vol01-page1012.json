@@ -8,18 +8,18 @@
   "model": "claude-opus-5-5",
   "transcribed": "2026-12-23",
   "fetched_by": "ahaspel",
-  "angle": -0.05,
-  "column_width": 1311,
+  "angle": 0.05,
+  "column_width": 1312,
   "items": [
    {
     "name": "head",
     "kind": "head",
     "column": 0,
     "box": [
-     106,
+     107,
      0,
      2716,
-     231
+     229
     ]
    },
    {
@@ -27,10 +27,10 @@
     "kind": "text",
     "column": 1,
     "box": [
-     106,
-     220,
-     1434,
-     2570
+     107,
+     218,
+     1440,
+     1276
     ]
    },
    {
@@ -38,10 +38,10 @@
     "kind": "text",
     "column": 1,
     "box": [
-     106,
-     2570,
-     1434,
-     2901
+     107,
+     1276,
+     1435,
+     2298
     ]
    },
    {
@@ -49,10 +49,32 @@
     "kind": "text",
     "column": 1,
     "box": [
-     106,
-     2901,
-     1434,
-     4490
+     107,
+     2298,
+     1436,
+     3170
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     3170,
+     1436,
+     3978
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     3978,
+     1436,
+     4489
     ]
    },
    {
@@ -60,10 +82,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1434,
-     236,
+     1427,
+     229,
      2716,
-     4426
+     1270
     ]
    },
    {
@@ -71,36 +93,59 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1434,
-     4426,
+     1425,
+     1270,
      2716,
-     4490
+     2358
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     2358,
+     2716,
+     3434
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     3434,
+     2716,
+     4489
     ]
    }
   ],
   "readings": {
    "head": "{{RunningHeader|PELOPIDAS.||PEL}}",
-   "c1s1": "Thebans took part as allies of the Lacedæmonians, under the Spartan king Agesipolis. In this battle, Pelopidas being wounded and thrown down, was saved from death by Epaminondas, who protected him with his shield, maintaining his ground against the Arcadians until the Lacedæmonians came to their relief, and saved both their lives. From that time a close friendship was formed between Epaminondas and Pelopidas, which lasted till the death of the latter. When the Lacedæmonians surprised the citadel of Thebes, and established the power of the aristocracy in that city, Pelopidas, who belonged to the popular party, retired to Athens, together with a number of other citizens. After a time, he and his brother exiles formed a plan, with their friends in Thebes, for surprising and overthrowing the oligarchy, and restoring the popular government. Pelopidas and some of his friends set off from Athens disguised as hunters, found means to enter Thebes unobserved, and concealed themselves in the house of a friend, whence they issued in the night, and, having surprised the leaders of the aristocratic party, put them to death. The people then rose in arms, and, having proclaimed Pelopidas their commander, they obliged the Spartan garrison to surrender the citadel by capitulation (B.C. 379). Pelopidas soon after contrived to excite a war between Sparta and Athens, and thus divide the attention of the former power. The war between the Thebans and the Lacedæmonians was carried on for some years in Bœotia by straggling parties, and Pelopidas, having obtained the advantage in several skirmishes, ventured to encounter the enemy in the open field at Tegyræ, near Orchomenus. The Lacedæmonians were defeated, and thus Pelopidas demonstrated, for the first time, that the armies of Sparta were not invincible; a fact which was afterward confirmed by the battle of Leuctra (B.C. 371), in which Pelopidas fought under the command of his friend Epaminondas. In the year 369 B.C., the two friends, being appointed two of the Bœotarchs (''Plut.'', ''Vit. Pelop.'', c. 24), marched into the Peloponnesus, obliged Argos, and Arcadia, and other states to renounce the alliance of Sparta, and carried their incursions into Laconia in the depth of",
-   "c1s2": "winter. Having conquered Messenia, they invited the descendants of its former inhabitants, who had gone into exile about two centuries before, to come and re-people their country. They thus confined the power of Sparta to the limits of Laconia. Pelopidas and Epaminondas, on their return to Thebes, were tried",
-   "c1s3": "for having retained the command after the expiration of the year of their office, but were acquitted; and Pelopidas was afterward employed against Alexander, tyrant of Pheræ, who was endeavouring to make himself master of all Thessaly. He defeated him. From Thessaly he was called into Macedonia, to settle a quarrel between Alexander, king of that country, and son of Amyntas II., and his natural brother Ptolemy. Having succeeded in this, he returned to Thebes, bringing with him Philip, brother of Alexander, and thirty youths of the chief families of Macedonia as hostages. A year after, however, Ptolemy murdered his brother Alexander, and took possession of the throne. Pelopidas, being applied to by the friends of the late king, enlisted a band of mercenaries, with which he marched against Ptolemy, who entered into an agreement to hold the government only in trust for Perdiccas, a younger brother of Alexander, till he was of age, and to keep the alliance of Thebes; and he gave to Pelopidas his own son Philoxenus and fifty of his companions as hostages. Some time after, Pelopidas, being in Thessaly, was treacherously surprised and made prisoner by Alexander of Pheræ, but the Thebans sent Epaminondas with an army, who obliged the tyrant to release him. The Thebans, soon after, having discovered that the Spartans and Athenians had sent ambassadors to conclude an alliance with Artaxerxes, king",
-   "c2s1": "of Persia, sent on their part Pelopidas to support their own interest at the same court. His fame had preceded him, and he was received by the Persians with great honour, and Artaxerxes showed him peculiar favour. Pelopidas obtained a treaty, in which the Thebans were styled the king’s hereditary friends, and in which the independence of each of the Greek states, including Messenia, was fully recognised. He thus disappointed the ambition of Sparta and of Athens, which aimed at the supremacy over the rest. The Athenians were so enraged at this, that they put their ambassador Timagoras to death on his return to Athens. Pelopidas, after his return, was appointed to march against Alexander of Pheræ, who had committed fresh encroachments in Thessaly. But, when the army was on the point of marching, an eclipse of the sun took place, which so dismayed the Thebans that Pelopidas was obliged to set off with only 300 volunteers, trusting to the Thessalians, who joined him on the route. Alexander met him with a large army at a place called Cynoscephalæ. Pelopidas, by great exertions, although his army was much inferior in numbers, obtained an advantage, and the troops of Alexander were retreating, when Pelopidas, venturing too far amid the enemy, was slain. The grief of both Thebans and Thessalians at his loss was unbounded: they paid splendid funeral honours to his remains. The Thebans avenged his death by sending a fresh army against Alexander, who was defeated, and was soon after murdered by his own wife.—Pelopidas was not only one of the most distinguished and successful commanders of his age, but he and his friend Epaminondas rank among the most estimable public men of ancient Greece. (''Plut.'', ''Vit. Pelop.''—''Xen.'', ''Hist. Gr.''—''Pausan.'', 9, 13, &c.—''Encycl. Us. Knowl.'', vol. 17, p. 388, ''seq.'')\n\n{{sc|Peloponnesiăcum Bellum}} is the name given to the great contest between Athens and her allies on the one side, and the Peloponnesian confederacy, headed by Sparta, on the other, which lasted from 431 to 404 B.C. The war was a consequence of the jealousy with which Sparta and Athens regarded each other, as states each of which was aiming at supremacy in Greece, as the heads respectively of the Dorian and Ionian races, and as patrons of the two opposite forms of civil government, oligarchy and democracy. The war was eagerly desired by a strong party in each of those states; but it was necessary to find an occasion for commencing hostilities, especially as a truce for thirty years had been concluded between Athens and Sparta in the year B.C. 445. Such an occasion was presented by the affairs of Corcyra and Potidæa. In a quarrel, which soon became a war, between Corinth and Corcyra, respecting Epidamnus, a colony of the latter state (B.C. 436), the Corcyreans applied to Athens for assistance. Their request was granted, as far as the conclusion of a defensive alliance between Athens and Corcyra, and an Athenian fleet was sent to their aid, which, however, soon engaged in active hostilities against the Corinthians. Potidæa, on the isthmus of Pallene, was a Corinthian colony, and, even after its subjection to Athens, continued to receive every year from Corinth certain functionaries or officers (ἐπιδημιουργοί). The Athenians, suspecting that the Potidæans were inclined to join in a revolt, to which Perdiccas, king of Macedon, was instigating the towns of Chalcidice, required them to dismiss the Corinthian functionaries, and to give other pledges of their fidelity. The Potidæans refused; and, with most of the other Chalcidian towns, revolted from Athens, and received aid from Corinth. The Athenians sent an expedition against them, and, after defeating them in battle, laid siege to Potidæa (B.C. 432). The Corinthians now obtained a meeting of the Peloponnesian confederacy at Sparta, in which they complained of the conduct of Athens with regard to Corcyra and Potidæa. After others of the allies had brought their charges against Athens, and",
-   "c2s2": ""
+   "c1s1": "Thebans took part as allies of the Lacedæmonians, under the Spartan king Agesipolis. In this battle, Pelopidas being wounded and thrown down, was saved from death by Epaminondas, who protected him with his shield, maintaining his ground against the Arcadians until the Lacedæmonians came to their relief, and saved both their lives. From that time a close friendship was formed between Epaminondas and Pelopidas, which lasted till the death of the latter. When the Lacedæmonians surprised the citadel of Thebes, and established the power of the aristocracy in that city, Pelopidas, who belonged to the popular party, retired to Athens, together with a number of other citizens. After a time, he and his brother exiles formed a plan, with their friends in Thebes, for surprising and overthrowing the oligarchy, and restoring the popular government. Pelopidas and some of his friends set off from Athens disguised as hunters, found means to enter Thebes unobserved, and concealed themselves in",
+   "c1s2": "the house of a friend, whence they issued in the night, and, having surprised the leaders of the aristocratic party, put them to death. The people then rose in arms, and, having proclaimed Pelopidas their commander, they obliged the Spartan garrison to surrender the citadel by capitulation (B.C. 379). Pelopidas soon after contrived to excite a war between Sparta and Athens, and thus divide the attention of the former power. The war between the Thebans and the Lacedæmonians was carried on for some years in Bœotia by straggling parties, and Pelopidas, having obtained the advantage in several skirmishes, ventured to encounter the enemy in the open field at Tegyræ, near Orchomenus. The Lacedæmonians were defeated, and thus Pelopidas demonstrated, for the first time, that the armies of Sparta were not invincible; a fact which was afterward confirmed by the battle of Leuctra (B.C. 371), in which Pelopidas fought under the command of his friend Epaminondas. In the year",
+   "c1s3": "369 B.C., the two friends, being appointed two of the Bœotarchs (''Plut.'', ''Vit. Pelop.'', c. 24), marched into the Peloponnesus, obliged Argos, and Arcadia, and other states to renounce the alliance of Sparta, and carried their incursions into Laconia in the depth of winter. Having conquered Messenia, they invited the descendants of its former inhabitants, who had gone into exile about two centuries before, to come and re-people their country. They thus confined the power of Sparta to the limits of Laconia. Pelopidas and Epaminondas, on their return to Thebes, were tried for having retained the command after the expiration of the year of their office, but were acquitted; and Pelopidas was afterward employed against Alexander, tyrant of Pheræ, who was endeavouring to make himself master of all Thessaly. He defeated him. From",
+   "c1s4": "Thessaly he was called into Macedonia, to settle a quarrel between Alexander, king of that country, and son of Amyntas II., and his natural brother Ptolemy. Having succeeded in this, he returned to Thebes, bringing with him Philip, brother of Alexander, and thirty youths of the chief families of Macedonia as hostages. A year after, however, Ptolemy murdered his brother Alexander, and took possession of the throne. Pelopidas, being applied to by the friends of the late king, enlisted a band of mercenaries, with which he marched against Ptolemy, who entered into an agreement to hold the government only in trust for Perdiccas, a younger brother of Alexander, till he was of age, and to keep the alliance of Thebes; and he gave to Pelopidas his own son Philoxenus and fifty of his compan-",
+   "c1s5": "ions as hostages. Some time after, Pelopidas, being in Thessaly, was treacherously surprised and made prisoner by Alexander of Pheræ, but the Thebans sent Epaminondas with an army, who obliged the tyrant to release him. The Thebans, soon after, having discovered that the Spartans and Athenians had sent ambassadors to conclude an alliance with Artaxerxes, king",
+   "c2s1": "of Persia, sent on their part Pelopidas to support their own interest at the same court. His fame had preceded him, and he was received by the Persians with great honour, and Artaxerxes showed him peculiar favour. Pelopidas obtained a treaty, in which the Thebans were styled the king’s hereditary friends, and in which the independence of each of the Greek states, including Messenia, was fully recognised. He thus disappointed the ambition of Sparta and of Athens, which aimed at the supremacy over the rest. The Athenians were so enraged at this, that they put their ambassador Timagoras to death on his return to Athens. Pelopidas, after his return, was appointed to march against Alexander of Pheræ, who had committed fresh encroachments in Thessaly. But, when the army was on the point of marching, an eclipse of the sun took place, which so dismayed the Thebans that Pelopidas was obliged to set off with only 300 volunteers, trusting to the Thessalians, who joined him on the route.",
+   "c2s2": "Alexander met him with a large army at a place called Cynoscephalæ. Pelopidas, by great exertions, although his army was much inferior in numbers, obtained an advantage, and the troops of Alexander were retreating, when Pelopidas, venturing too far amid the enemy, was slain. The grief of both Thebans and Thessalians at his loss was unbounded: they paid splendid funeral honours to his remains. The Thebans avenged his death by sending a fresh army against Alexander, who was defeated, and was soon after murdered by his own wife.—Pelopidas was not only one of the most distinguished and successful commanders of his age, but he and his friend Epaminondas rank among the most estimable public men of ancient Greece. (''Plut.'', ''Vit. Pelop.''—''Xen.'', ''Hist. Gr.''—''Pausan.'', 9, 13, &c.—''Encycl. Us. Knowl.'', vol. 17, p. 388, ''seq.'')\n\n{{sc|Peloponnesiăcum Bellum}} is the name given to the great contest between Athens and her allies on the one side, and the Peloponnesian confederacy, headed by Sparta, on the other, which lasted from 431 to 404",
+   "c2s3": "B.C. The war was a consequence of the jealousy with which Sparta and Athens regarded each other, as states each of which was aiming at supremacy in Greece, as the heads respectively of the Dorian and Ionian races, and as patrons of the two opposite forms of civil government, oligarchy and democracy. The war was eagerly desired by a strong party in each of those states; but it was necessary to find an occasion for commencing hostilities, especially as a truce for thirty years had been concluded between Athens and Sparta in the year B.C. 445. Such an occasion was presented by the affairs of Corcyra and Potidæa. In a quarrel, which soon became a war, between Corinth and Corcyra, respecting Epidamnus, a colony of the latter state (B.C. 436), the Corcyreans applied to Athens for assistance. Their request was granted, as far as the conclusion of a defensive alliance between Athens and Corcyra, and an Athenian fleet was sent to their aid, which, however, soon engaged in active hostilities against the Corinthians. Potidæa, on the isthmus of Pallene, was a",
+   "c2s4": "Corinthian colony, and, even after its subjection to Athens, continued to receive every year from Corinth certain functionaries or officers (ἐπιδημιουργοί). The Athenians, suspecting that the Potidæans were inclined to join in a revolt, to which Perdiccas, king of Macedon, was instigating the towns of Chalcidice, required them to dismiss the Corinthian functionaries, and to give other pledges of their fidelity. The Potidæans refused; and, with most of the other Chalcidian towns, revolted from Athens, and received aid from Corinth. The Athenians sent an expedition against them, and, after defeating them in battle, laid siege to Potidæa (B.C. 432). The Corinthians now obtained a meeting of the Peloponnesian confederacy at Sparta, in which they complained of the conduct of Athens with regard to Corcyra and Potidæa. After others of the allies had brought their charges against Athens, and"
   },
   "figure_files": {},
   "figures": [],
-  "across": [
-   [
-    440,
-    4348,
-    530,
-    4402
-   ]
-  ],
+  "across": [],
   "refused": [],
   "unread": {},
   "rejected": {},
   "disagreements": {
    "0": [
+    0,
+    1
+   ],
+   "2": [
     0,
     1
    ]
@@ -110,21 +155,21 @@
     "batch": true,
     "calls": 1,
     "input_tokens": 2402,
-    "output_tokens": 102,
+    "output_tokens": 14,
     "cache_creation_input_tokens": 0,
     "cache_read_input_tokens": 0
    },
    "text": {
     "batch": true,
-    "calls": 6,
-    "input_tokens": 11133,
-    "output_tokens": 3253,
+    "calls": 10,
+    "input_tokens": 15723,
+    "output_tokens": 3183,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 19002
+    "cache_read_input_tokens": 31670
    }
   },
   "captions_marked": true,
   "insets": {}
  },
- "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PELOPIDAS.||PEL}}</noinclude>Thebans took part as allies of the Lacedæmonians, under the Spartan king Agesipolis. In this battle, Pelopidas being wounded and thrown down, was saved from death by Epaminondas, who protected him with his shield, maintaining his ground against the Arcadians until the Lacedæmonians came to their relief, and saved both their lives. From that time a close friendship was formed between Epaminondas and Pelopidas, which lasted till the death of the latter. When the Lacedæmonians surprised the citadel of Thebes, and established the power of the aristocracy in that city, Pelopidas, who belonged to the popular party, retired to Athens, together with a number of other citizens. After a time, he and his brother exiles formed a plan, with their friends in Thebes, for surprising and overthrowing the oligarchy, and restoring the popular government. Pelopidas and some of his friends set off from Athens disguised as hunters, found means to enter Thebes unobserved, and concealed themselves in the house of a friend, whence they issued in the night, and, having surprised the leaders of the aristocratic party, put them to death. The people then rose in arms, and, having proclaimed Pelopidas their commander, they obliged the Spartan garrison to surrender the citadel by capitulation (B.C. 379). Pelopidas soon after contrived to excite a war between Sparta and Athens, and thus divide the attention of the former power. The war between the Thebans and the Lacedæmonians was carried on for some years in Bœotia by straggling parties, and Pelopidas, having obtained the advantage in several skirmishes, ventured to encounter the enemy in the open field at Tegyræ, near Orchomenus. The Lacedæmonians were defeated, and thus Pelopidas demonstrated, for the first time, that the armies of Sparta were not invincible; a fact which was afterward confirmed by the battle of Leuctra (B.C. 371), in which Pelopidas fought under the command of his friend Epaminondas. In the year 369 B.C., the two friends, being appointed two of the Bœotarchs (''Plut.'', ''Vit. Pelop.'', c. 24), marched into the Peloponnesus, obliged Argos, and Arcadia, and other states to renounce the alliance of Sparta, and carried their incursions into Laconia in the depth of winter. Having conquered Messenia, they invited the descendants of its former inhabitants, who had gone into exile about two centuries before, to come and re-people their country. They thus confined the power of Sparta to the limits of Laconia. Pelopidas and Epaminondas, on their return to Thebes, were tried for having retained the command after the expiration of the year of their office, but were acquitted; and Pelopidas was afterward employed against Alexander, tyrant of Pheræ, who was endeavouring to make himself master of all Thessaly. He defeated him. From Thessaly he was called into Macedonia, to settle a quarrel between Alexander, king of that country, and son of Amyntas II., and his natural brother Ptolemy. Having succeeded in this, he returned to Thebes, bringing with him Philip, brother of Alexander, and thirty youths of the chief families of Macedonia as hostages. A year after, however, Ptolemy murdered his brother Alexander, and took possession of the throne. Pelopidas, being applied to by the friends of the late king, enlisted a band of mercenaries, with which he marched against Ptolemy, who entered into an agreement to hold the government only in trust for Perdiccas, a younger brother of Alexander, till he was of age, and to keep the alliance of Thebes; and he gave to Pelopidas his own son Philoxenus and fifty of his companions as hostages. Some time after, Pelopidas, being in Thessaly, was treacherously surprised and made prisoner by Alexander of Pheræ, but the Thebans sent Epaminondas with an army, who obliged the tyrant to release him. The Thebans, soon after, having discovered that the Spartans and Athenians had sent ambassadors to conclude an alliance with Artaxerxes, king of Persia, sent on their part Pelopidas to support their own interest at the same court. His fame had preceded him, and he was received by the Persians with great honour, and Artaxerxes showed him peculiar favour. Pelopidas obtained a treaty, in which the Thebans were styled the king’s hereditary friends, and in which the independence of each of the Greek states, including Messenia, was fully recognised. He thus disappointed the ambition of Sparta and of Athens, which aimed at the supremacy over the rest. The Athenians were so enraged at this, that they put their ambassador Timagoras to death on his return to Athens. Pelopidas, after his return, was appointed to march against Alexander of Pheræ, who had committed fresh encroachments in Thessaly. But, when the army was on the point of marching, an eclipse of the sun took place, which so dismayed the Thebans that Pelopidas was obliged to set off with only 300 volunteers, trusting to the Thessalians, who joined him on the route. Alexander met him with a large army at a place called Cynoscephalæ. Pelopidas, by great exertions, although his army was much inferior in numbers, obtained an advantage, and the troops of Alexander were retreating, when Pelopidas, venturing too far amid the enemy, was slain. The grief of both Thebans and Thessalians at his loss was unbounded: they paid splendid funeral honours to his remains. The Thebans avenged his death by sending a fresh army against Alexander, who was defeated, and was soon after murdered by his own wife.—Pelopidas was not only one of the most distinguished and successful commanders of his age, but he and his friend Epaminondas rank among the most estimable public men of ancient Greece. (''Plut.'', ''Vit. Pelop.''—''Xen.'', ''Hist. Gr.''—''Pausan.'', 9, 13, &c.—''Encycl. Us. Knowl.'', vol. 17, p. 388, ''seq.'')\n\n{{sc|Peloponnesiăcum Bellum}} is the name given to the great contest between Athens and her allies on the one side, and the Peloponnesian confederacy, headed by Sparta, on the other, which lasted from 431 to 404 B.C. The war was a consequence of the jealousy with which Sparta and Athens regarded each other, as states each of which was aiming at supremacy in Greece, as the heads respectively of the Dorian and Ionian races, and as patrons of the two opposite forms of civil government, oligarchy and democracy. The war was eagerly desired by a strong party in each of those states; but it was necessary to find an occasion for commencing hostilities, especially as a truce for thirty years had been concluded between Athens and Sparta in the year B.C. 445. Such an occasion was presented by the affairs of Corcyra and Potidæa. In a quarrel, which soon became a war, between Corinth and Corcyra, respecting Epidamnus, a colony of the latter state (B.C. 436), the Corcyreans applied to Athens for assistance. Their request was granted, as far as the conclusion of a defensive alliance between Athens and Corcyra, and an Athenian fleet was sent to their aid, which, however, soon engaged in active hostilities against the Corinthians. Potidæa, on the isthmus of Pallene, was a Corinthian colony, and, even after its subjection to Athens, continued to receive every year from Corinth certain functionaries or officers (ἐπιδημιουργοί). The Athenians, suspecting that the Potidæans were inclined to join in a revolt, to which Perdiccas, king of Macedon, was instigating the towns of Chalcidice, required them to dismiss the Corinthian functionaries, and to give other pledges of their fidelity. The Potidæans refused; and, with most of the other Chalcidian towns, revolted from Athens, and received aid from Corinth. The Athenians sent an expedition against them, and, after defeating them in battle, laid siege to Potidæa (B.C. 432). The Corinthians now obtained a meeting of the Peloponnesian confederacy at Sparta, in which they complained of the conduct of Athens with regard to Corcyra and Potidæa. After others of the allies had brought their charges against Athens, and<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PELOPIDAS.||PEL}}</noinclude>Thebans took part as allies of the Lacedæmonians, under the Spartan king Agesipolis. In this battle, Pelopidas being wounded and thrown down, was saved from death by Epaminondas, who protected him with his shield, maintaining his ground against the Arcadians until the Lacedæmonians came to their relief, and saved both their lives. From that time a close friendship was formed between Epaminondas and Pelopidas, which lasted till the death of the latter. When the Lacedæmonians surprised the citadel of Thebes, and established the power of the aristocracy in that city, Pelopidas, who belonged to the popular party, retired to Athens, together with a number of other citizens. After a time, he and his brother exiles formed a plan, with their friends in Thebes, for surprising and overthrowing the oligarchy, and restoring the popular government. Pelopidas and some of his friends set off from Athens disguised as hunters, found means to enter Thebes unobserved, and concealed themselves in the house of a friend, whence they issued in the night, and, having surprised the leaders of the aristocratic party, put them to death. The people then rose in arms, and, having proclaimed Pelopidas their commander, they obliged the Spartan garrison to surrender the citadel by capitulation (B.C. 379). Pelopidas soon after contrived to excite a war between Sparta and Athens, and thus divide the attention of the former power. The war between the Thebans and the Lacedæmonians was carried on for some years in Bœotia by straggling parties, and Pelopidas, having obtained the advantage in several skirmishes, ventured to encounter the enemy in the open field at Tegyræ, near Orchomenus. The Lacedæmonians were defeated, and thus Pelopidas demonstrated, for the first time, that the armies of Sparta were not invincible; a fact which was afterward confirmed by the battle of Leuctra (B.C. 371), in which Pelopidas fought under the command of his friend Epaminondas. In the year 369 B.C., the two friends, being appointed two of the Bœotarchs (''Plut.'', ''Vit. Pelop.'', c. 24), marched into the Peloponnesus, obliged Argos, and Arcadia, and other states to renounce the alliance of Sparta, and carried their incursions into Laconia in the depth of winter. Having conquered Messenia, they invited the descendants of its former inhabitants, who had gone into exile about two centuries before, to come and re-people their country. They thus confined the power of Sparta to the limits of Laconia. Pelopidas and Epaminondas, on their return to Thebes, were tried for having retained the command after the expiration of the year of their office, but were acquitted; and Pelopidas was afterward employed against Alexander, tyrant of Pheræ, who was endeavouring to make himself master of all Thessaly. He defeated him. From Thessaly he was called into Macedonia, to settle a quarrel between Alexander, king of that country, and son of Amyntas II., and his natural brother Ptolemy. Having succeeded in this, he returned to Thebes, bringing with him Philip, brother of Alexander, and thirty youths of the chief families of Macedonia as hostages. A year after, however, Ptolemy murdered his brother Alexander, and took possession of the throne. Pelopidas, being applied to by the friends of the late king, enlisted a band of mercenaries, with which he marched against Ptolemy, who entered into an agreement to hold the government only in trust for Perdiccas, a younger brother of Alexander, till he was of age, and to keep the alliance of Thebes; and he gave to Pelopidas his own son Philoxenus and fifty of his companions as hostages. Some time after, Pelopidas, being in Thessaly, was treacherously surprised and made prisoner by Alexander of Pheræ, but the Thebans sent Epaminondas with an army, who obliged the tyrant to release him. The Thebans, soon after, having discovered that the Spartans and Athenians had sent ambassadors to conclude an alliance with Artaxerxes, king of Persia, sent on their part Pelopidas to support their own interest at the same court. His fame had preceded him, and he was received by the Persians with great honour, and Artaxerxes showed him peculiar favour. Pelopidas obtained a treaty, in which the Thebans were styled the king’s hereditary friends, and in which the independence of each of the Greek states, including Messenia, was fully recognised. He thus disappointed the ambition of Sparta and of Athens, which aimed at the supremacy over the rest. The Athenians were so enraged at this, that they put their ambassador Timagoras to death on his return to Athens. Pelopidas, after his return, was appointed to march against Alexander of Pheræ, who had committed fresh encroachments in Thessaly. But, when the army was on the point of marching, an eclipse of the sun took place, which so dismayed the Thebans that Pelopidas was obliged to set off with only 300 volunteers, trusting to the Thessalians, who joined him on the route. Alexander met him with a large army at a place called Cynoscephalæ. Pelopidas, by great exertions, although his army was much inferior in numbers, obtained an advantage, and the troops of Alexander were retreating, when Pelopidas, venturing too far amid the enemy, was slain. The grief of both Thebans and Thessalians at his loss was unbounded: they paid splendid funeral honours to his remains. The Thebans avenged his death by sending a fresh army against Alexander, who was defeated, and was soon after murdered by his own wife.—Pelopidas was not only one of the most distinguished and successful commanders of his age, but he and his friend Epaminondas rank among the most estimable public men of ancient Greece. (''Plut.'', ''Vit. Pelop.''—''Xen.'', ''Hist. Gr.''—''Pausan.'', 9, 13, &c.—''Encycl. Us. Knowl.'', vol. 17, p. 388, ''seq.'')\n\n{{sc|Peloponnesiăcum Bellum}} is the name given to the great contest between Athens and her allies on the one side, and the Peloponnesian confederacy, headed by Sparta, on the other, which lasted from 431 to 404 B.C. The war was a consequence of the jealousy with which Sparta and Athens regarded each other, as states each of which was aiming at supremacy in Greece, as the heads respectively of the Dorian and Ionian races, and as patrons of the two opposite forms of civil government, oligarchy and democracy. The war was eagerly desired by a strong party in each of those states; but it was necessary to find an occasion for commencing hostilities, especially as a truce for thirty years had been concluded between Athens and Sparta in the year B.C. 445. Such an occasion was presented by the affairs of Corcyra and Potidæa. In a quarrel, which soon became a war, between Corinth and Corcyra, respecting Epidamnus, a colony of the latter state (B.C. 436), the Corcyreans applied to Athens for assistance. Their request was granted, as far as the conclusion of a defensive alliance between Athens and Corcyra, and an Athenian fleet was sent to their aid, which, however, soon engaged in active hostilities against the Corinthians. Potidæa, on the isthmus of Pallene, was a Corinthian colony, and, even after its subjection to Athens, continued to receive every year from Corinth certain functionaries or officers (ἐπιδημιουργοί). The Athenians, suspecting that the Potidæans were inclined to join in a revolt, to which Perdiccas, king of Macedon, was instigating the towns of Chalcidice, required them to dismiss the Corinthian functionaries, and to give other pledges of their fidelity. The Potidæans refused; and, with most of the other Chalcidian towns, revolted from Athens, and received aid from Corinth. The Athenians sent an expedition against them, and, after defeating them in battle, laid siege to Potidæa (B.C. 432). The Corinthians now obtained a meeting of the Peloponnesian confederacy at Sparta, in which they complained of the conduct of Athens with regard to Corcyra and Potidæa. After others of the allies had brought their charges against Athens, and<noinclude><references/></noinclude>"
 }

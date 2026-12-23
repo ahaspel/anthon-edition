@@ -1,0 +1,206 @@
+{
+ "volume": 1,
+ "page_number": 516,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n515",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n515",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1365,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     16,
+     0,
+     2716,
+     192
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     192,
+     1368,
+     906
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     906,
+     1366,
+     1564
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     1564,
+     1368,
+     2211
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     2211,
+     1370,
+     3187
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     3187,
+     1377,
+     4050
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     16,
+     4050,
+     1378,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     179,
+     2716,
+     1235
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     1235,
+     2716,
+     2266
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     2266,
+     2716,
+     3181
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3181,
+     2716,
+     3990
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     3990,
+     2716,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EUR|EURIPIDES.|}}",
+   "c1s1": "be true that he owed his unrestrained license of speech to the patronage of that celebrated minister. His death was generally ascribed to the vengeance of Alcibiades, whom he had lampooned, probably in the Βαπταί. (''Cicero'', ''ad Att.'', 6, 1.) By his orders, according to the common account, Eupolis was thrown overboard during the passage of the Athenian armament to Sicily (B.C. 415). Cicero, however, calls this story a vulgar error; since Eratosthenes, the Alexandrean librarian, had shown that several comedies were composed by Eupolis some time after the date assigned to this pseudo-assassination. His tomb, too, according to Pausanias, was erected on the banks of the Aso-",
+   "c1s2": "pus by the Sicyonians, which makes it most probable that this was the place of his death. (''Theatre of the Greeks'', p. 102, ''seq.'', ''4th ed.'')\n\n{{sc|Euripĭdes}}, I. a celebrated Athenian tragic poet, son of Mnesarchus and Clito, of the borough Phlya, and the tribe Cecropis. (''Diog. Laert.'', 2, 45.—''Suidas'', ''s. v.'' Εὐριπ.—Compare the Life by Thom. Magister, and the anonymous Life published by Elmsley.) He was born Olymp. 75, 1, B.C. 480, in Salamis, on the very day of the Grecian victory near that island. (''Plut.'', ''Symp.'', 8, 1.) His mother Clito had been sent over to Salamis, with the other Athenian women, when",
+   "c1s3": "Attica was given up to the invading army of Xerxes; and the name of the poet, which is formed like a patronymic from the Euripus, the scene of the first successful resistance to the Persian navy, shows that the minds of his parents were full of the stirring events of that momentous crisis. Aristophanes repeatedly imputes meanness of extraction, by the mother’s side, to Euripides. (''Thesmoph.'', v. 386.—''Ibid.'', v. 455.—''Acharn.'', v. 478.—''Equit.'', v. 17.—''Ranæ'', v. 840.) He asserts that she was an herb-seller; and, according to Aulus Gellius (15, 20), Theophrastus confirms the comedian’s sarcastic insinuations. Philochorus, on",
+   "c1s4": "the contrary, in a work no longer extant, endeavoured to prove that the mother of our poet was a lady of noble ancestry. (''Suidas'', ''s. v.'' Εὐριπ.) Moschopulus also, in his life of Euripides, quotes this testimony of Philochorus. A presumptive argument in favour of the respectability of Euripides, in regard to birth, is given in Athenæus (10, p. 424), where he tells us Ωἰνοχόουν τε παρὰ τοῖς ἀρχαίοις οἱ εὐγενέστατοι παῖδες· a fact which he instances in the son of Menelaus and in ''Euripides'', who, according to Theophrastus, officiated, when a boy, as cup-bearer to a chorus composed of the most distinguished Athenians in the festival of the Delian Apollo. Whatever one or both his parents might ''originally'' have been, the costly education which the young Euripides received intimates a certain degree of wealth and consequence as ''then'' at least possessed by his family. The pupil of Anaxagoras, Protagoras, and Prodicus (an instructer so notorious",
+   "c1s5": "for the extravagant terms which he demanded for his lessons), could not have been the son of persons at that time very mean or poor. It is most probable, therefore, that his father was a man of property, and made a marriage of disparagement. In early life we are told that his father made Euripides direct his attention chiefly to gymnastic exercises, and that, in his seventeenth year, he was crowned in the Eleusinian and Thesean contests. (''Aul. Gell.'', 15, 20.) The scholiast memoirs of Euripides ascribe this determination of the father to an oracle, which was given him when his wife was pregnant of the future dramatist, wherein he was assured that the child\n<poem>\n—ἐς κλέος ἐσθλὸν ὀρούσει,\nΚαὶ στεφέων ἱερῶν γλυκερὴν χάριν ἀμφιβαλεῖται.\n</poem>",
+   "c1s6": "This he interpreted of gymnastic glory and garlands. It does not appear, however, that Euripides was ever actually a candidate in the Olympic games.—The genius of the young poet was not dormant while he was occupied in these mere bodily accomplishments; and even",
+   "c2s1": "at this early age he is said to have attempted dramatic composition. (''Aul. Gell.'', 15, 20.) He seems to have also cultivated a natural taste for painting. (''Thom. Mag. in Vit.''—''Vit. Anonym.''—''Vit. Moschop.'') Some of his pictures were long afterward preserved at Megara. At length, quitting the gymnasium, he applied himself to philosophy and literature. Under the celebrated rhetorician Prodicus, one of the instructers of Pericles, he acquired that oratorical skill for which his dramas are so remarkably distinguished. It is on this account that Aristophanes tauntingly terms him ποιητὴν ῥηματίων δικανικῶν (''Pax.'', 534). He likewise repeatedly ridicules him for his ἀντιλογίαι, λογισμοί, and στροφαί (''Ranæ'', 775); his περιπατοί, σοφίσματα, &c. Quintilian, however, in comparing Sophocles with Euripides, strongly recommends the latter to the young pleader as an excellent instructer. Cicero, too, was a great admirer of Euripides, perhaps more particularly so for the oratorical excellence commended by",
+   "c2s2": "Quintilian. He was no less a favourite with his brother Quintus. (''Ep. ad Fam.'', 16, 8.)—From Anaxagoras he imbibed those philosophical notions which are occasionally brought forward in his works. (Compare ''Valckenaer'', ''Diatrib.'', 4, 5, 6.—''Bouterweck'', ''de Philosophia Euripidea'', published in ''Miscell. Græc. Dramat.'', p. 163, ''seqq.'', Grant, Cambridge.) Here, too, Pericles was his fellow-disciple. With Socrates, who had studied under the same master, Euripides was on terms of the closest intimacy, and from him he derived those moral gnomæ so frequently interwoven into his speeches and narrations. Indeed, Socrates was even suspected of largely assisting the tragedian in the composition of his plays.—Euripides began his public career as a dramatic writer, Olymp. 81, 2, B.C. 455, in the twenty-fifth year of his age. On this occasion he was the third with a play called the ''Pleiades.'' In Olymp. 84, 4, B.C. 441, he won the prize. In Olymp. 87, 2, B.C. 431, he was third with the ''Medea'', the ''Philoctetes'', the",
+   "c2s3": "''Dictys'', and the ''Theristæ'', a satyric drama. His competitors were Euphorion and Sophocles. He was first with the ''Hippolytus'', Olymp. 88, 1, B.C. 428, the year of his master’s (Anaxagoras’s) death: second, Olymp. 91, 2, B.C. 415, with the ''Alexander'' (or ''Paris''), the ''Palamedes'', the ''Troades'', and the ''Sisyphus'', a satyric drama. It was in this contest that Xenocles was first. (''Ælian.'', ''V. H.'', 2, 8.) Two years after this the Athenians sustained the total loss of their armament before Syracuse. In his narration of this disaster, Plutarch gives an anecdote (''Vit. Nic.''), which, if true, bears a splendid testimony to the high reputation which Euripides then enjoyed. Those among the captives, he tells us, who could repeat any portion of that poet’s works, were treated with kindness, and even set at liberty. The same author also informs us, that Euripides honoured the soldiers who had fallen in that",
+   "c2s4": "siege with a funeral poem, two lines of which he has preserved. The ''Andromeda'' was exhibited Olymp. 92, 1, B.C. 412; the ''Orestes'', Olymp. 93, 1, B.C. 408. Soon after this time the poet retired into Magnesia, and from thence into Macedonia, to the court of Archelaüs. As in the case of Æschylus, the motives for this self-exile are obscure and uncertain. We know, indeed, that Athens was by no means the most favourable residence for distinguished literary merit. The virulence of rivalry raged unchecked in a licentious democracy, and the caprice of a petulant multitude would not afford the most satisfactory patronage to a high-minded and talented man. Report, too, insinuates that Euripides was unhappy in his own family. His first wife, Melito, he divorced for adul-",
+   "c2s5": "tery; and in his second, Chœrila, he was not more fortunate on the same score. To the poet’s unhappiness in his matrimonial connexions Aristophanes refers in his ''Ranæ'' (v. 1045, ''seqq.''). Envy and enmity among his fellow-citizens, infidelity and domestic vexations at home, would prove no small inducements to"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    389,
+    4330,
+    479,
+    4378
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 16188,
+    "output_tokens": 4099,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EUR|EURIPIDES.|}}</noinclude>be true that he owed his unrestrained license of speech to the patronage of that celebrated minister. His death was generally ascribed to the vengeance of Alcibiades, whom he had lampooned, probably in the Βαπταί. (''Cicero'', ''ad Att.'', 6, 1.) By his orders, according to the common account, Eupolis was thrown overboard during the passage of the Athenian armament to Sicily (B.C. 415). Cicero, however, calls this story a vulgar error; since Eratosthenes, the Alexandrean librarian, had shown that several comedies were composed by Eupolis some time after the date assigned to this pseudo-assassination. His tomb, too, according to Pausanias, was erected on the banks of the Asopus by the Sicyonians, which makes it most probable that this was the place of his death. (''Theatre of the Greeks'', p. 102, ''seq.'', ''4th ed.'')\n\n{{sc|Euripĭdes}}, I. a celebrated Athenian tragic poet, son of Mnesarchus and Clito, of the borough Phlya, and the tribe Cecropis. (''Diog. Laert.'', 2, 45.—''Suidas'', ''s. v.'' Εὐριπ.—Compare the Life by Thom. Magister, and the anonymous Life published by Elmsley.) He was born Olymp. 75, 1, B.C. 480, in Salamis, on the very day of the Grecian victory near that island. (''Plut.'', ''Symp.'', 8, 1.) His mother Clito had been sent over to Salamis, with the other Athenian women, when Attica was given up to the invading army of Xerxes; and the name of the poet, which is formed like a patronymic from the Euripus, the scene of the first successful resistance to the Persian navy, shows that the minds of his parents were full of the stirring events of that momentous crisis. Aristophanes repeatedly imputes meanness of extraction, by the mother’s side, to Euripides. (''Thesmoph.'', v. 386.—''Ibid.'', v. 455.—''Acharn.'', v. 478.—''Equit.'', v. 17.—''Ranæ'', v. 840.) He asserts that she was an herb-seller; and, according to Aulus Gellius (15, 20), Theophrastus confirms the comedian’s sarcastic insinuations. Philochorus, on the contrary, in a work no longer extant, endeavoured to prove that the mother of our poet was a lady of noble ancestry. (''Suidas'', ''s. v.'' Εὐριπ.) Moschopulus also, in his life of Euripides, quotes this testimony of Philochorus. A presumptive argument in favour of the respectability of Euripides, in regard to birth, is given in Athenæus (10, p. 424), where he tells us Ωἰνοχόουν τε παρὰ τοῖς ἀρχαίοις οἱ εὐγενέστατοι παῖδες· a fact which he instances in the son of Menelaus and in ''Euripides'', who, according to Theophrastus, officiated, when a boy, as cup-bearer to a chorus composed of the most distinguished Athenians in the festival of the Delian Apollo. Whatever one or both his parents might ''originally'' have been, the costly education which the young Euripides received intimates a certain degree of wealth and consequence as ''then'' at least possessed by his family. The pupil of Anaxagoras, Protagoras, and Prodicus (an instructer so notorious for the extravagant terms which he demanded for his lessons), could not have been the son of persons at that time very mean or poor. It is most probable, therefore, that his father was a man of property, and made a marriage of disparagement. In early life we are told that his father made Euripides direct his attention chiefly to gymnastic exercises, and that, in his seventeenth year, he was crowned in the Eleusinian and Thesean contests. (''Aul. Gell.'', 15, 20.) The scholiast memoirs of Euripides ascribe this determination of the father to an oracle, which was given him when his wife was pregnant of the future dramatist, wherein he was assured that the child\n<poem>\n—ἐς κλέος ἐσθλὸν ὀρούσει,\nΚαὶ στεφέων ἱερῶν γλυκερὴν χάριν ἀμφιβαλεῖται.\n</poem>\nThis he interpreted of gymnastic glory and garlands. It does not appear, however, that Euripides was ever actually a candidate in the Olympic games.—The genius of the young poet was not dormant while he was occupied in these mere bodily accomplishments; and even at this early age he is said to have attempted dramatic composition. (''Aul. Gell.'', 15, 20.) He seems to have also cultivated a natural taste for painting. (''Thom. Mag. in Vit.''—''Vit. Anonym.''—''Vit. Moschop.'') Some of his pictures were long afterward preserved at Megara. At length, quitting the gymnasium, he applied himself to philosophy and literature. Under the celebrated rhetorician Prodicus, one of the instructers of Pericles, he acquired that oratorical skill for which his dramas are so remarkably distinguished. It is on this account that Aristophanes tauntingly terms him ποιητὴν ῥηματίων δικανικῶν (''Pax.'', 534). He likewise repeatedly ridicules him for his ἀντιλογίαι, λογισμοί, and στροφαί (''Ranæ'', 775); his περιπατοί, σοφίσματα, &c. Quintilian, however, in comparing Sophocles with Euripides, strongly recommends the latter to the young pleader as an excellent instructer. Cicero, too, was a great admirer of Euripides, perhaps more particularly so for the oratorical excellence commended by Quintilian. He was no less a favourite with his brother Quintus. (''Ep. ad Fam.'', 16, 8.)—From Anaxagoras he imbibed those philosophical notions which are occasionally brought forward in his works. (Compare ''Valckenaer'', ''Diatrib.'', 4, 5, 6.—''Bouterweck'', ''de Philosophia Euripidea'', published in ''Miscell. Græc. Dramat.'', p. 163, ''seqq.'', Grant, Cambridge.) Here, too, Pericles was his fellow-disciple. With Socrates, who had studied under the same master, Euripides was on terms of the closest intimacy, and from him he derived those moral gnomæ so frequently interwoven into his speeches and narrations. Indeed, Socrates was even suspected of largely assisting the tragedian in the composition of his plays.—Euripides began his public career as a dramatic writer, Olymp. 81, 2, B.C. 455, in the twenty-fifth year of his age. On this occasion he was the third with a play called the ''Pleiades.'' In Olymp. 84, 4, B.C. 441, he won the prize. In Olymp. 87, 2, B.C. 431, he was third with the ''Medea'', the ''Philoctetes'', the ''Dictys'', and the ''Theristæ'', a satyric drama. His competitors were Euphorion and Sophocles. He was first with the ''Hippolytus'', Olymp. 88, 1, B.C. 428, the year of his master’s (Anaxagoras’s) death: second, Olymp. 91, 2, B.C. 415, with the ''Alexander'' (or ''Paris''), the ''Palamedes'', the ''Troades'', and the ''Sisyphus'', a satyric drama. It was in this contest that Xenocles was first. (''Ælian.'', ''V. H.'', 2, 8.) Two years after this the Athenians sustained the total loss of their armament before Syracuse. In his narration of this disaster, Plutarch gives an anecdote (''Vit. Nic.''), which, if true, bears a splendid testimony to the high reputation which Euripides then enjoyed. Those among the captives, he tells us, who could repeat any portion of that poet’s works, were treated with kindness, and even set at liberty. The same author also informs us, that Euripides honoured the soldiers who had fallen in that siege with a funeral poem, two lines of which he has preserved. The ''Andromeda'' was exhibited Olymp. 92, 1, B.C. 412; the ''Orestes'', Olymp. 93, 1, B.C. 408. Soon after this time the poet retired into Magnesia, and from thence into Macedonia, to the court of Archelaüs. As in the case of Æschylus, the motives for this self-exile are obscure and uncertain. We know, indeed, that Athens was by no means the most favourable residence for distinguished literary merit. The virulence of rivalry raged unchecked in a licentious democracy, and the caprice of a petulant multitude would not afford the most satisfactory patronage to a high-minded and talented man. Report, too, insinuates that Euripides was unhappy in his own family. His first wife, Melito, he divorced for adultery; and in his second, Chœrila, he was not more fortunate on the same score. To the poet’s unhappiness in his matrimonial connexions Aristophanes refers in his ''Ranæ'' (v. 1045, ''seqq.''). Envy and enmity among his fellow-citizens, infidelity and domestic vexations at home, would prove no small inducements to<noinclude><references/></noinclude>"
+}

@@ -19,7 +19,7 @@
      0,
      0,
      2536,
-     236
+     233
     ]
    },
    {
@@ -28,9 +28,9 @@
     "column": 1,
     "box": [
      0,
-     236,
-     1326,
-     1336
+     233,
+     1328,
+     1274
     ]
    },
    {
@@ -39,9 +39,9 @@
     "column": 1,
     "box": [
      0,
-     1336,
-     1326,
-     2407
+     1274,
+     1327,
+     1655
     ]
    },
    {
@@ -50,9 +50,9 @@
     "column": 1,
     "box": [
      0,
-     2407,
-     1326,
-     3323
+     1655,
+     1328,
+     2462
     ]
    },
    {
@@ -61,9 +61,9 @@
     "column": 1,
     "box": [
      0,
-     3323,
-     1326,
-     3538
+     2462,
+     1330,
+     3536
     ]
    },
    {
@@ -72,9 +72,9 @@
     "column": 1,
     "box": [
      0,
-     3538,
-     1326,
-     4489
+     3536,
+     1334,
+     4385
     ]
    },
    {
@@ -82,7 +82,7 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1326,
+     1318,
      232,
      2536,
      1176
@@ -93,7 +93,7 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1326,
+     1319,
      1176,
      2536,
      1763
@@ -104,7 +104,7 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1326,
+     1320,
      1763,
      2536,
      2515
@@ -115,7 +115,7 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1326,
+     1319,
      2515,
      2536,
      3375
@@ -126,37 +126,25 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1326,
+     1320,
      3375,
      2536,
-     4435
-    ]
-   },
-   {
-    "name": "c2s6",
-    "kind": "text",
-    "column": 2,
-    "box": [
-     1326,
-     4435,
-     2536,
-     4489
+     4385
     ]
    }
   ],
   "readings": {
    "head": "{{RunningHeader|PERDICCAS.||PER}}",
-   "c1s1": "archs, and begin with the dynasty of the Temenidæ. (Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 221.) Little is known of the reign of Perdiccas. On his deathbed he is said to have given directions to his son and successor Argæus, where he wished his remains to be interred; and to have told him also, that, as long as the remains of the Macedonian kings should be deposited in the same place, so long the crown would remain in his family. (''Justin'', 7, 2.—''Vid.'' Edessa II.)—II. The second of the name, was son of Alexander I. of Macedon, and succeeded his father about 463 B.C. He was a fickle and dishonourable prince, who took an active part in the Peloponnesian war, and alternately assisted Athens and Sparta, as his interests or policy dictated. (''Thucyd.'', 1, 57, ''seqq.''—''Id.'', 4, 79.—''Id.'', 2, 99, &c.) There is great uncertainty about the beginning and the length of this monarch’s reign. Dodwell makes it commence within B.C. 454; but Alexander I. lived at least to B.C. 463, when Cimon recovered Thasos. (''Plut.'', ''Vit. Cim.'', 14.) Mr. Clin-",
-   "c1s2": "ton makes the last year of Perdiccas to have been the third of the 91st Olympiad, or B.C. 414. (''Fast. Hell.'', vol. 1, p. 223.)—III. The third of the name, who succeeded Alexander II., after having cut off Ptolemy Alorites, who was acting as regent, but who had abused his trust. Perdiccas, after a reign of five years, fell in battle against the Illyrians, B.C. 359. (''Diod. Sic.'', 16, 2.—''Clinton'', ''Fast. Hell.'', vol. 1, p. 227.)—IV. Son of Orontes, was one of the generals of Alexander the Great, to whom that conqueror, on his deathbed, delivered his royal signet, thus apparently intending to designate him as protector or regent of his vast empire. Alexander’s wife Roxana was then far advanced in pregnancy, and his other wife, Statira, the daughter of Darius, was supposed to be in the same situation. In the mean time, the Macedonian generals agreed to recognise as king, Aridæus, a natural son of Philip, a youth of weak intellects, with the understanding that, if the child of Roxana should prove a son, he should be associated in the throne with Aridæus. Per-",
-   "c1s3": "diccas contented himself with the command of the household troops which guarded the person of King Aridæus; but in that capacity he was in reality the guardian of the weak king and the minister of the whole empire. He distributed among the chief generals the government of the various provinces, or, rather, kingdoms, subject to Alexander’s sway. Roxana being soon after delivered of a son, who was called Alexander, became jealous of Statira, from fear that the child she was pregnant with might prove a rival to her own son; and, in order to remove her apprehensions, Perdiccas did not scruple to put Statira to death. He endeavoured to strengthen himself by an alliance with Antipater, whose daughter he asked in marriage, while, at the same time, he was aspiring to the hand of Cleopatra, Alexander’s sister. Olympias, Alexander’s mother, who hated Antipater, favoured this last alli-",
-   "c1s4": "ance. Antipater, having discovered this intrigue, refused to give his daughter to Perdiccas, who, in the end, obtained neither. The other generals, who had become satraps of extensive countries, considered",
+   "c1s1": "archs, and begin with the dynasty of the Temenidæ. (Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 221.) Little is known of the reign of Perdiccas. On his deathbed he is said to have given directions to his son and successor Argæus, where he wished his remains to be interred; and to have told him also, that, as long as the remains of the Macedonian kings should be deposited in the same place, so long the crown would remain in his family. (''Justin'', 7, 2.—''Vid.'' Edessa II.)—II. The second of the name, was son of Alexander I. of Macedon, and succeeded his father about 463 B.C. He was a fickle and dishonourable prince, who took an active part in the Peloponnesian war, and alternately assisted Athens and Sparta, as his interests or policy dictated. (''Thucyd.'', 1, 57, ''seqq.''—''Id.'', 4, 79.—''Id.'', 2, 99, &c.) There is great uncertainty about the beginning and the length of this monarch’s reign. Dodwell makes it commence within B.C. 454; but Alexander I. lived at least to B.C. 463, when Cimon re-",
+   "c1s2": "covered Thasos. (''Plut.'', ''Vit. Cim.'', 14.) Mr. Clinton makes the last year of Perdiccas to have been the third of the 91st Olympiad, or B.C. 414. (''Fast. Hell.'', vol. 1, p. 223.)—III. The third of the name, who succeeded Alexander II., after having cut off Ptolemy Alorites, who was acting as regent, but who had abused his trust. Perdiccas, after a reign of five",
+   "c1s3": "years, fell in battle against the Illyrians, B.C. 359. (''Diod. Sic.'', 16, 2.—''Clinton'', ''Fast. Hell.'', vol. 1, p. 227.)—IV. Son of Orontes, was one of the generals of Alexander the Great, to whom that conqueror, on his deathbed, delivered his royal signet, thus apparently intending to designate him as protector or regent of his vast empire. Alexander’s wife Roxana was then far advanced in pregnancy, and his other wife, Statira, the daughter of Darius, was supposed to be in the same situation. In the mean time, the Macedonian generals agreed to recognise as king, Aridæus, a natural son of Philip, a youth of weak intellects, with the understanding that, if the child of Roxana should prove a son, he should be associated in the throne with Aridæus. Perdiccas contented himself with the command of the",
+   "c1s4": "household troops which guarded the person of King Aridæus; but in that capacity he was in reality the guardian of the weak king and the minister of the whole empire. He distributed among the chief generals the government of the various provinces, or, rather, kingdoms, subject to Alexander’s sway. Roxana being soon after delivered of a son, who was called Alexander, became jealous of Statira, from fear that the child she was pregnant with might prove a rival to her own son; and, in order to remove her apprehensions, Perdiccas did not scruple to put Statira to death. He endeavoured to strengthen himself by an alliance with Antipater, whose daughter he asked in marriage, while, at the same time, he was aspiring to the hand of Cleopatra, Alexander’s sister. Olympias, Alexander’s mother, who hated Antipater, favoured this last alliance. Antipater, having discovered this intrigue, refused to give his daughter to Perdiccas, who, in the end, obtained neither. The other generals, who had become satraps of extensive countries, considered",
    "c1s5": "themselves independent, and refused to submit to Perdiccas and his puppet-king. Perdiccas, above all, fearing Antigonus as the one most likely to thwart his views, sought to destroy him; but Antigonus escaped to Antipater in Macedonia, and represented to him the necessity of uniting against the ambitious views of Perdiccas. Antipater, having just brought to a successful termination a war against the Athenians, prepared to march into Asia, and Ptolemy joined the confederacy against Perdiccas. The latter, who was then in Cappadocia, with Aridæus and Alexander the infant son of Roxana, held a council, in which Antipater, Antigonus, and Ptolemy being declared rebels against the royal authority, the plan of the campaign against them was arranged. Eumenes, who remained faithful to",
    "c2s1": "Perdiccas, was appointed to make head against Antipater and Antigonus, while Perdiccas, having with him the two kings, marched to attack Ptolemy in Egypt. He was, however, unsuccessful, owing to his ill-concerted measures; he lost a number of men in crossing a branch of the Nile, and the rest became discontented, and, in the end, Perdiccas was murdered in his tent, B.C. 321, after holding his power for two years from the death of Alexander. (''Encycl. Useful Knowl.'', vol. 17, p. 435.)\n\n{{sc|Perdix}}, nephew of Dædalus. He is said to have shown a great genius for mechanics; having, from the contemplation of a serpent’s teeth, or, according to some, of the back bone of a fish, invented the saw. He also discovered the compasses. Dædalus, jealous of his skill, and apprehensive of the rivalry of the young man, cast him down from the Acropolis at Athens and",
-   "c2s2": "killed him. The poets fabled that he was changed after death into the bird called ''Perdix'' or “partridge.” (''Hygin.'', ''fab.'', 274.—''Ovid'', ''Met.'', 8, 241, ''seqq.'') The cry of the partridge resembles very much the noise made by a saw in cutting wood, and this circumstance, in all likelihood, gave rise to the fable. (''Buffon'', ''Hist. Nat.'', vol. 6, n. 25.—''Gierig'', ''ad Ovid'', ''l. c.'')\n\n{{sc|Perenna}}. ''Vid.'' Anna Perenna.\n\n{{sc|Perga}} or {{sc|Perge}} (Πέργα or Πέργη), a city of Pamphylia, at the distance of sixty stadia inland from the mouth of the river Cestrus. It was renowned for the",
+   "c2s2": "killed him. The poets fabled that he was changed after death into the bird called ''Perdix'' or “partridge.” (''Hygin.'', ''fab.'', 274.—''Ovid'', ''Met.'', 8, 241, ''seqq.'') The cry of the partridge resembles very much the noise made by a saw in cutting wood, and this circumstance, in all likelihood, gave rise to the fable. (''Buffon'', ''Hist. Nat.'', vol. 6, n. 25.—''Gierig'', ''ad Ovid'', ''l. c.'')\n\n{{sc|Perenna}}. ''Vid.'' Anna Perenna.\n\n{{sc|Perga or Perge}} (Πέργα or Πέργη), a city of Pamphylia, at the distance of sixty stadia inland from the mouth of the river Cestrus. It was renowned for the",
    "c2s3": "worship of Diana Pergæa. The temple of the goddess stood on a hill near the city, and a festival was annually celebrated in her honour. (''Callim.'', ''H. in Dian.'', 187.—''Strab.'', 667.) Alexander occupied Perga with part of his army after quitting Phaselis; and we are informed by Arrian that the road between these two places was long and difficult. (''Exp. Al.'', 1, 26.) Polybius leads us to suppose that Perga belonged rather to Pisidia than Pamphylia (5, 72, 9.—Compare 22, 25.—''Liv.'', 38, 37). We learn from the Acts of the Apostles (14, 24, ''seq.''), that Paul and Barnabas, having “passed throughout Pisidia, came to Pamphylia. And when they had preached the word in Perga, they went down into Attalia.” This was their second visit to",
    "c2s4": "the place, since they had come thither from Cyprus. It was here that John, surnamed Mark, departed from them; for which he incurred the censure of St. Paul. (''Acts'' 13, 13.) Perga, in the Ecclesiastical Notices, and in Hierocles (p. 679), stands as the metropolis of Pamphylia. (Compare ''Plin.'', 5, 28.—''Steph. Byz.'', ''s. v.'' Πέργη.) The ruins of this city are probably those noticed by General Köhler, under the name of ''Eski Kelesi'', between ''Stauros'' and ''Adalia''. (''Leake’s Asia Minor'', p. 132.) Mr. Fellows says, “The first object that strikes the traveller on arriving here (at Perga) is the extreme beauty of the situation of the ancient town, lying between and upon the sides of two hills, with an extensive valley in front, watered by the river Cestrus, and backed by the mountains of Taurus.” He speaks also of the ruins here of an immense and beautiful the-",
-   "c2s5": "atre; and likewise of the remains of an enormous building, which he thinks can have been nothing but a palace of great extent. (''Fellows’ Asia Minor'', p. 191.—''Cramer’s Asia Minor'', vol. 2, p. 279.)\n\n¶\n{{sc|Pergămus}} (gen. ''-i'', in the plural ''Pergama'', gen. ''-orum''), the citadel or acropolis of Ilium (''Hom.'', ''Il.'', 4, 508), and sometimes used by the poets as a term for the city itself. (''Senec.'', ''Troad.'', 14.—''Id.'', ''Agam.'', 421.—''Virg.'', ''Æn.'', 1, 466, &c.) The relationship of the word Pergamus to the Greek πύργος and the Teutonic ''berg'', is obvious. The names of the towns Berge in Thrace and Perge in Pamphylia, contain the same element ''berg''. (Compare the Gothic ''baurgs;'' the German ''burg'', “a castle, fort, citadel;” the Irish ''brog'' and ''brug'', “a grand house or building; a fortified place; a palace or royal residence,” &c.) The writers on Linguistic seek to trace these and other cognate expressions to the Sanscrit root ''pār'' or ''pūr'', “to fill,” “to",
-   "c2s6": ""
+   "c2s5": "atre; and likewise of the remains of an enormous building, which he thinks can have been nothing but a palace of great extent. (''Fellows' Asia Minor'', p. 191.—''Cramer’s Asia Minor'', vol. 2, p. 279.)\n\n{{sc|Pergămus}} (gen. ''-i'', in the plural ''Pergama'', gen. ''-orum''), the citadel or acropolis of Ilium (''Hom.'', ''Il.'', 4, 508), and sometimes used by the poets as a term for the city itself. (''Senec.'', ''Troad.'', 14.—''Id.'', ''Agam.'', 421.—''Virg.'', ''Æn.'', 1, 466, &c.) The relationship of the word Pergamus to the Greek πύργος and the Teutonic ''berg'', is obvious. The names of the towns Berge in Thrace and Perge in Pamphylia, contain the same element ''berg''. (Compare the Gothic ''baurgs''; the German ''burg'', “a castle, fort, citadel;” the Irish ''brog'' and ''brug'', “a grand house or building; a fortified place; a palace or royal residence,” &c.) The writers on Linguistic seek to trace these and other cognate expressions to the Sanscrit root ''pār'' or ''pūr'', “to fill,” “to"
   },
   "figure_files": {},
   "figures": [],
@@ -167,11 +155,7 @@
   "disagreements": {
    "0": [
     0,
-    1
-   ],
-   "1": [
-    0,
-    1
+    2
    ]
   },
   "usage": {
@@ -185,15 +169,15 @@
    },
    "text": {
     "batch": true,
-    "calls": 12,
-    "input_tokens": 15248,
-    "output_tokens": 3946,
+    "calls": 11,
+    "input_tokens": 14947,
+    "output_tokens": 3650,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 38004
+    "cache_read_input_tokens": 34837
    }
   },
   "captions_marked": true,
   "insets": {}
  },
- "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PERDICCAS.||PER}}</noinclude>archs, and begin with the dynasty of the Temenidæ. (Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 221.) Little is known of the reign of Perdiccas. On his deathbed he is said to have given directions to his son and successor Argæus, where he wished his remains to be interred; and to have told him also, that, as long as the remains of the Macedonian kings should be deposited in the same place, so long the crown would remain in his family. (''Justin'', 7, 2.—''Vid.'' Edessa II.)—II. The second of the name, was son of Alexander I. of Macedon, and succeeded his father about 463 B.C. He was a fickle and dishonourable prince, who took an active part in the Peloponnesian war, and alternately assisted Athens and Sparta, as his interests or policy dictated. (''Thucyd.'', 1, 57, ''seqq.''—''Id.'', 4, 79.—''Id.'', 2, 99, &c.) There is great uncertainty about the beginning and the length of this monarch’s reign. Dodwell makes it commence within B.C. 454; but Alexander I. lived at least to B.C. 463, when Cimon recovered Thasos. (''Plut.'', ''Vit. Cim.'', 14.) Mr. Clinton makes the last year of Perdiccas to have been the third of the 91st Olympiad, or B.C. 414. (''Fast. Hell.'', vol. 1, p. 223.)—III. The third of the name, who succeeded Alexander II., after having cut off Ptolemy Alorites, who was acting as regent, but who had abused his trust. Perdiccas, after a reign of five years, fell in battle against the Illyrians, B.C. 359. (''Diod. Sic.'', 16, 2.—''Clinton'', ''Fast. Hell.'', vol. 1, p. 227.)—IV. Son of Orontes, was one of the generals of Alexander the Great, to whom that conqueror, on his deathbed, delivered his royal signet, thus apparently intending to designate him as protector or regent of his vast empire. Alexander’s wife Roxana was then far advanced in pregnancy, and his other wife, Statira, the daughter of Darius, was supposed to be in the same situation. In the mean time, the Macedonian generals agreed to recognise as king, Aridæus, a natural son of Philip, a youth of weak intellects, with the understanding that, if the child of Roxana should prove a son, he should be associated in the throne with Aridæus. Perdiccas contented himself with the command of the household troops which guarded the person of King Aridæus; but in that capacity he was in reality the guardian of the weak king and the minister of the whole empire. He distributed among the chief generals the government of the various provinces, or, rather, kingdoms, subject to Alexander’s sway. Roxana being soon after delivered of a son, who was called Alexander, became jealous of Statira, from fear that the child she was pregnant with might prove a rival to her own son; and, in order to remove her apprehensions, Perdiccas did not scruple to put Statira to death. He endeavoured to strengthen himself by an alliance with Antipater, whose daughter he asked in marriage, while, at the same time, he was aspiring to the hand of Cleopatra, Alexander’s sister. Olympias, Alexander’s mother, who hated Antipater, favoured this last alliance. Antipater, having discovered this intrigue, refused to give his daughter to Perdiccas, who, in the end, obtained neither. The other generals, who had become satraps of extensive countries, considered themselves independent, and refused to submit to Perdiccas and his puppet-king. Perdiccas, above all, fearing Antigonus as the one most likely to thwart his views, sought to destroy him; but Antigonus escaped to Antipater in Macedonia, and represented to him the necessity of uniting against the ambitious views of Perdiccas. Antipater, having just brought to a successful termination a war against the Athenians, prepared to march into Asia, and Ptolemy joined the confederacy against Perdiccas. The latter, who was then in Cappadocia, with Aridæus and Alexander the infant son of Roxana, held a council, in which Antipater, Antigonus, and Ptolemy being declared rebels against the royal authority, the plan of the campaign against them was arranged. Eumenes, who remained faithful to Perdiccas, was appointed to make head against Antipater and Antigonus, while Perdiccas, having with him the two kings, marched to attack Ptolemy in Egypt. He was, however, unsuccessful, owing to his ill-concerted measures; he lost a number of men in crossing a branch of the Nile, and the rest became discontented, and, in the end, Perdiccas was murdered in his tent, B.C. 321, after holding his power for two years from the death of Alexander. (''Encycl. Useful Knowl.'', vol. 17, p. 435.)\n\n{{sc|Perdix}}, nephew of Dædalus. He is said to have shown a great genius for mechanics; having, from the contemplation of a serpent’s teeth, or, according to some, of the back bone of a fish, invented the saw. He also discovered the compasses. Dædalus, jealous of his skill, and apprehensive of the rivalry of the young man, cast him down from the Acropolis at Athens and killed him. The poets fabled that he was changed after death into the bird called ''Perdix'' or “partridge.” (''Hygin.'', ''fab.'', 274.—''Ovid'', ''Met.'', 8, 241, ''seqq.'') The cry of the partridge resembles very much the noise made by a saw in cutting wood, and this circumstance, in all likelihood, gave rise to the fable. (''Buffon'', ''Hist. Nat.'', vol. 6, n. 25.—''Gierig'', ''ad Ovid'', ''l. c.'')\n\n{{sc|Perenna}}. ''Vid.'' Anna Perenna.\n\n{{sc|Perga}} or {{sc|Perge}} (Πέργα or Πέργη), a city of Pamphylia, at the distance of sixty stadia inland from the mouth of the river Cestrus. It was renowned for the worship of Diana Pergæa. The temple of the goddess stood on a hill near the city, and a festival was annually celebrated in her honour. (''Callim.'', ''H. in Dian.'', 187.—''Strab.'', 667.) Alexander occupied Perga with part of his army after quitting Phaselis; and we are informed by Arrian that the road between these two places was long and difficult. (''Exp. Al.'', 1, 26.) Polybius leads us to suppose that Perga belonged rather to Pisidia than Pamphylia (5, 72, 9.—Compare 22, 25.—''Liv.'', 38, 37). We learn from the Acts of the Apostles (14, 24, ''seq.''), that Paul and Barnabas, having “passed throughout Pisidia, came to Pamphylia. And when they had preached the word in Perga, they went down into Attalia.” This was their second visit to the place, since they had come thither from Cyprus. It was here that John, surnamed Mark, departed from them; for which he incurred the censure of St. Paul. (''Acts'' 13, 13.) Perga, in the Ecclesiastical Notices, and in Hierocles (p. 679), stands as the metropolis of Pamphylia. (Compare ''Plin.'', 5, 28.—''Steph. Byz.'', ''s. v.'' Πέργη.) The ruins of this city are probably those noticed by General Köhler, under the name of ''Eski Kelesi'', between ''Stauros'' and ''Adalia''. (''Leake’s Asia Minor'', p. 132.) Mr. Fellows says, “The first object that strikes the traveller on arriving here (at Perga) is the extreme beauty of the situation of the ancient town, lying between and upon the sides of two hills, with an extensive valley in front, watered by the river Cestrus, and backed by the mountains of Taurus.” He speaks also of the ruins here of an immense and beautiful theatre; and likewise of the remains of an enormous building, which he thinks can have been nothing but a palace of great extent. (''Fellows’ Asia Minor'', p. 191.—''Cramer’s Asia Minor'', vol. 2, p. 279.)\n\n{{sc|Pergămus}} (gen. ''-i'', in the plural ''Pergama'', gen. ''-orum''), the citadel or acropolis of Ilium (''Hom.'', ''Il.'', 4, 508), and sometimes used by the poets as a term for the city itself. (''Senec.'', ''Troad.'', 14.—''Id.'', ''Agam.'', 421.—''Virg.'', ''Æn.'', 1, 466, &c.) The relationship of the word Pergamus to the Greek πύργος and the Teutonic ''berg'', is obvious. The names of the towns Berge in Thrace and Perge in Pamphylia, contain the same element ''berg''. (Compare the Gothic ''baurgs;'' the German ''burg'', “a castle, fort, citadel;” the Irish ''brog'' and ''brug'', “a grand house or building; a fortified place; a palace or royal residence,” &c.) The writers on Linguistic seek to trace these and other cognate expressions to the Sanscrit root ''pār'' or ''pūr'', “to fill,” “to<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PERDICCAS.||PER}}</noinclude>archs, and begin with the dynasty of the Temenidæ. (Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 221.) Little is known of the reign of Perdiccas. On his deathbed he is said to have given directions to his son and successor Argæus, where he wished his remains to be interred; and to have told him also, that, as long as the remains of the Macedonian kings should be deposited in the same place, so long the crown would remain in his family. (''Justin'', 7, 2.—''Vid.'' Edessa II.)—II. The second of the name, was son of Alexander I. of Macedon, and succeeded his father about 463 B.C. He was a fickle and dishonourable prince, who took an active part in the Peloponnesian war, and alternately assisted Athens and Sparta, as his interests or policy dictated. (''Thucyd.'', 1, 57, ''seqq.''—''Id.'', 4, 79.—''Id.'', 2, 99, &c.) There is great uncertainty about the beginning and the length of this monarch’s reign. Dodwell makes it commence within B.C. 454; but Alexander I. lived at least to B.C. 463, when Cimon recovered Thasos. (''Plut.'', ''Vit. Cim.'', 14.) Mr. Clinton makes the last year of Perdiccas to have been the third of the 91st Olympiad, or B.C. 414. (''Fast. Hell.'', vol. 1, p. 223.)—III. The third of the name, who succeeded Alexander II., after having cut off Ptolemy Alorites, who was acting as regent, but who had abused his trust. Perdiccas, after a reign of five years, fell in battle against the Illyrians, B.C. 359. (''Diod. Sic.'', 16, 2.—''Clinton'', ''Fast. Hell.'', vol. 1, p. 227.)—IV. Son of Orontes, was one of the generals of Alexander the Great, to whom that conqueror, on his deathbed, delivered his royal signet, thus apparently intending to designate him as protector or regent of his vast empire. Alexander’s wife Roxana was then far advanced in pregnancy, and his other wife, Statira, the daughter of Darius, was supposed to be in the same situation. In the mean time, the Macedonian generals agreed to recognise as king, Aridæus, a natural son of Philip, a youth of weak intellects, with the understanding that, if the child of Roxana should prove a son, he should be associated in the throne with Aridæus. Perdiccas contented himself with the command of the household troops which guarded the person of King Aridæus; but in that capacity he was in reality the guardian of the weak king and the minister of the whole empire. He distributed among the chief generals the government of the various provinces, or, rather, kingdoms, subject to Alexander’s sway. Roxana being soon after delivered of a son, who was called Alexander, became jealous of Statira, from fear that the child she was pregnant with might prove a rival to her own son; and, in order to remove her apprehensions, Perdiccas did not scruple to put Statira to death. He endeavoured to strengthen himself by an alliance with Antipater, whose daughter he asked in marriage, while, at the same time, he was aspiring to the hand of Cleopatra, Alexander’s sister. Olympias, Alexander’s mother, who hated Antipater, favoured this last alliance. Antipater, having discovered this intrigue, refused to give his daughter to Perdiccas, who, in the end, obtained neither. The other generals, who had become satraps of extensive countries, considered themselves independent, and refused to submit to Perdiccas and his puppet-king. Perdiccas, above all, fearing Antigonus as the one most likely to thwart his views, sought to destroy him; but Antigonus escaped to Antipater in Macedonia, and represented to him the necessity of uniting against the ambitious views of Perdiccas. Antipater, having just brought to a successful termination a war against the Athenians, prepared to march into Asia, and Ptolemy joined the confederacy against Perdiccas. The latter, who was then in Cappadocia, with Aridæus and Alexander the infant son of Roxana, held a council, in which Antipater, Antigonus, and Ptolemy being declared rebels against the royal authority, the plan of the campaign against them was arranged. Eumenes, who remained faithful to Perdiccas, was appointed to make head against Antipater and Antigonus, while Perdiccas, having with him the two kings, marched to attack Ptolemy in Egypt. He was, however, unsuccessful, owing to his ill-concerted measures; he lost a number of men in crossing a branch of the Nile, and the rest became discontented, and, in the end, Perdiccas was murdered in his tent, B.C. 321, after holding his power for two years from the death of Alexander. (''Encycl. Useful Knowl.'', vol. 17, p. 435.)\n\n{{sc|Perdix}}, nephew of Dædalus. He is said to have shown a great genius for mechanics; having, from the contemplation of a serpent’s teeth, or, according to some, of the back bone of a fish, invented the saw. He also discovered the compasses. Dædalus, jealous of his skill, and apprehensive of the rivalry of the young man, cast him down from the Acropolis at Athens and killed him. The poets fabled that he was changed after death into the bird called ''Perdix'' or “partridge.” (''Hygin.'', ''fab.'', 274.—''Ovid'', ''Met.'', 8, 241, ''seqq.'') The cry of the partridge resembles very much the noise made by a saw in cutting wood, and this circumstance, in all likelihood, gave rise to the fable. (''Buffon'', ''Hist. Nat.'', vol. 6, n. 25.—''Gierig'', ''ad Ovid'', ''l. c.'')\n\n{{sc|Perenna}}. ''Vid.'' Anna Perenna.\n\n{{sc|Perga or Perge}} (Πέργα or Πέργη), a city of Pamphylia, at the distance of sixty stadia inland from the mouth of the river Cestrus. It was renowned for the worship of Diana Pergæa. The temple of the goddess stood on a hill near the city, and a festival was annually celebrated in her honour. (''Callim.'', ''H. in Dian.'', 187.—''Strab.'', 667.) Alexander occupied Perga with part of his army after quitting Phaselis; and we are informed by Arrian that the road between these two places was long and difficult. (''Exp. Al.'', 1, 26.) Polybius leads us to suppose that Perga belonged rather to Pisidia than Pamphylia (5, 72, 9.—Compare 22, 25.—''Liv.'', 38, 37). We learn from the Acts of the Apostles (14, 24, ''seq.''), that Paul and Barnabas, having “passed throughout Pisidia, came to Pamphylia. And when they had preached the word in Perga, they went down into Attalia.” This was their second visit to the place, since they had come thither from Cyprus. It was here that John, surnamed Mark, departed from them; for which he incurred the censure of St. Paul. (''Acts'' 13, 13.) Perga, in the Ecclesiastical Notices, and in Hierocles (p. 679), stands as the metropolis of Pamphylia. (Compare ''Plin.'', 5, 28.—''Steph. Byz.'', ''s. v.'' Πέργη.) The ruins of this city are probably those noticed by General Köhler, under the name of ''Eski Kelesi'', between ''Stauros'' and ''Adalia''. (''Leake’s Asia Minor'', p. 132.) Mr. Fellows says, “The first object that strikes the traveller on arriving here (at Perga) is the extreme beauty of the situation of the ancient town, lying between and upon the sides of two hills, with an extensive valley in front, watered by the river Cestrus, and backed by the mountains of Taurus.” He speaks also of the ruins here of an immense and beautiful theatre; and likewise of the remains of an enormous building, which he thinks can have been nothing but a palace of great extent. (''Fellows' Asia Minor'', p. 191.—''Cramer’s Asia Minor'', vol. 2, p. 279.)\n\n{{sc|Pergămus}} (gen. ''-i'', in the plural ''Pergama'', gen. ''-orum''), the citadel or acropolis of Ilium (''Hom.'', ''Il.'', 4, 508), and sometimes used by the poets as a term for the city itself. (''Senec.'', ''Troad.'', 14.—''Id.'', ''Agam.'', 421.—''Virg.'', ''Æn.'', 1, 466, &c.) The relationship of the word Pergamus to the Greek πύργος and the Teutonic ''berg'', is obvious. The names of the towns Berge in Thrace and Perge in Pamphylia, contain the same element ''berg''. (Compare the Gothic ''baurgs''; the German ''burg'', “a castle, fort, citadel;” the Irish ''brog'' and ''brug'', “a grand house or building; a fortified place; a palace or royal residence,” &c.) The writers on Linguistic seek to trace these and other cognate expressions to the Sanscrit root ''pār'' or ''pūr'', “to fill,” “to<noinclude><references/></noinclude>"
 }

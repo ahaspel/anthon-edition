@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 520,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n519",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n519",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1378,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     30,
+     0,
+     2716,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     30,
+     203,
+     1327,
+     1263
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     30,
+     1263,
+     1330,
+     2127
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     30,
+     2127,
+     1330,
+     3207
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     30,
+     3207,
+     1327,
+     3799
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     30,
+     3799,
+     1330,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1318,
+     207,
+     2716,
+     1259
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     1259,
+     2716,
+     2289
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1318,
+     2289,
+     2716,
+     3373
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1318,
+     3373,
+     2716,
+     4422
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     4422,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EURIPIDES.||EURIPIDES.}}",
+   "c1s1": "we have remaining at the present day only eighteen tragedies and one satyric piece. The following are the titles and subjects: 1. Ἑκάβη, ''Hecuba.'' The sacrifice of Polyxena, whom the Greeks immolate to the manes of Achilles, and the vengeance which Hecuba, doubly unfortunate in having been reduced to captivity and deprived of her children, takes upon Polymnestor, the murderer of her son Polydorus, form the subject of this tragedy. The scene is laid in the Grecian camp in the Thracian Chersonese. The shade of Polydorus, whose body remains without the rites of sepulture, has the prologue assigned it. Ennius and L. Accius, and in modern times Erasmus of Rotterdam, have translated this play into Latin verse. Ludovico Dolce has given an Italian version of it; several passages have been rendered into French by La Harpe; Racine owes to it some fine verses in his Andromache and Iphigenia, and Voltaire has imitated some parts in his Mérope.—2. Ὀρέστης, ''Orestes.'' The scene of this play is laid",
+   "c1s2": "at Argos, the seventh day after the murder of Clytemnestra. It is on this day that the people, in full assembly, are to sit in judgment upon Orestes and Electra. The only hope of the accused is in Menelaus, who has just arrived; but this prince, who secretly aims at the succession, stirs up the people in private to pronounce sentence of condemnation against the parricides. The sentence is accordingly pronounced, but the execution of it is left to the culprits themselves. They meditate taking vengeance by slaying Helen; but this princess is saved by the intervention of Apollo, who brings about a double marriage, by uniting Orestes with Hermione, the daughter of Helen, and Electra with Pylades. This dénoûement is unworthy of the tragedy. The piece, moreover, is full of comic and satiric traits. Some commentators think they rec-",
+   "c1s3": "ognise the portrait of Socrates in that of the simple and virtuous citizen who, in the assembly of the people, undertakes the defence of Orestes. This play is ascribed by some to Euripides the younger, nephew of the former.—3. Φοινίσσαι, ''Phœnissæ.'' The subject of this piece is the death of Eteocles and Polynices. The chorus is composed of young ''Phœnician females'', sent, according to the custom established by Agenor, to the city of Thebes, in order to be consecrated to the service of the temple at Delphi. The prologue is assigned to Jocasta. Grotius regards the Phœnissæ as the chef-d’œuvre of Euripides: a more elevated and heroic tone prevails throughout it than is to be found in any other of his pieces. The subject of the Phœnissæ is that also of the Thebais of Seneca. Statius has likewise imitated it in his epic poem, and Rotrou in the first two acts of his Antigone.—4. Μήδεια, ''Medea.'' The vengeance taken by Medea on the ungrateful Jason, to whom she has sacrificed all, and who, on his arrival at Corinth, abandons her for a royal bride, forms",
+   "c1s4": "the subject of this tragedy. What constitutes the principal charm of the piece is the simplicity and clearness of the action, and the force and natural cast of the characters. The exposition of the play is made in a monologue by the nurse; the chorus is composed of Corinthian females, a circumstance which does not fail to give an air of great improbability to this portion of the plot. It is said that Euripides gave to the world two editions of this tragedy, and that, in the first, the children of Medea were put to death by the Corinthians, while in the second, which has come down to us, it",
+   "c1s5": "is their mother herself who slays them. According to this hypothesis, the 1378th verse and those immediately following, in which Medea says that she will impose on Corinth, contemptuously styled by her the land of Sisyphus, an expiatory festival for this crime, have been retained by mistake in the revision in which they should have disappeared. Medea has no expiation to demand of the Corinthians, if they are not guilty of the murder of her sons. (Compare ''Böttiger'', ''de Medea Euripidea'', &c.—''Matthiæ'', ''Misc.'', vol. 1, p. 1,",
+   "c2s1": "''seqq.''—''Böckh'', ''Græcæ Tragœdiæ Principum num ea quæ supersunt genuina'', &c., p. 165.) Ælian informs us (''V. H.'', 5, 21), that the Corinthians prevailed upon Euripides to alter the tradition in question: he makes no mention, however, of any change in the piece itself. According to others, they purchased this compliance for the sum of five talents. The subject of the Medea was a favourite one with the dramatic writers of former times, and has proved no less so with the moderns. Among the former may be mentioned Neophron of Sicyonia, Ennius, Pacuvius, Accius, Ovid, and Seneca; among the latter, Ludovico Dolce, Glover, Corneille, &c.—5. Ἱππόλυτος στεφανοφόρος, ''Hippolytus Coronifer'', “Hippolytus wearing a crown.” The subject of this tragedy is the same with that which Racine has taken for the basis of his Phèdre, a subject eminently tragical. It presents to our view a female, a feeble-minded woman, the victim of the resentment of Venus, who has inspired her with a criminal pas-",
+   "c2s2": "sion. An object of horror to him whom she loves, and not daring to reveal her own shame, she dies, after having engaged Theseus, by her misrepresentations, to become the destroyer of his own son. The title of this tragedy is probably derived from the crown which Hippolytus offers to Diana. Euripides at first gave it the name of Ἱππόλυτος καλυπτόμενος. He afterward retouched it, and, changing the catastrophe and the title, reproduced it in the year that Pericles died. It gained the prize over the pieces of Iophon and Ion, which had competed with it in the contest. It is sometimes cited under the title of the Phædra, and the celebrated chef-d’œuvre of Racine is an imitation of it, as well as the tragedy of Seneca, which last, however, rather merits the name of a parody. A comparison between the Hippolytus of Euripides and the Phèdre of Racine, is given by Louis Racine, in the ''Memoires de l’Academie des Inscrip. et Belles-Lettres'', vol. 8, p. 300; and by the Abbé Batteux in the same collec-",
+   "c2s3": "tion, vol. 42, p. 452. Consult also the work of Aug. Wilhelm Schlegel, ''Paris'', 1805, 8vo, “''Comparaison entre la Phedre de Racine et celle d’Euripide.''”—6. Ἄλκηστις, ''Alcestis.'' The subject of this tragedy is moral and affecting. It is a wife who dies for the sake of prolonging her husband’s existence. Its object is to show, that conjugal affection and an observance of the rites of hospitality are not suffered to go without their reward. Hercules, whom Admetus had kindly received while unfortunate, having learned that Alcestis, the wife of the monarch, had consummated her mournful sacrifice, seeks her in the shades, and restores her to her husband. In this piece, as in some others of Euripides, the introduction of comic traits into a tragic subject is open to just criticism. Although the character of Hercules is interesting and well-drawn, and though the play, in general, offers many beauties, it is, notwithstanding, regarded as one of the most feeble productions of our author.—7. Ἀνδρομάχη, ''Andromache.'' The death of the son of Achil-",
+   "c2s4": "les, whom Orestes slays, after having carried off from him Hermione, forms the subject of the piece. The scene is laid in Thetidium, a city of Thessaly, near Pharsalus. Some have pretended, that the aim of Euripides in writing this tragedy was to render odious the law of the Athenians which permitted bigamy. (Consult ''Reflexions sur l’Andromaque d’Euripide et sur l’Andromaque de Racine, par Louis Racine'', in the ''Mem. de l’Acad des Inscrip.'', &c., vol. 10, p. 311.) Racine, in the preface to his ''Andromaque'', holds the following language in relation to the mode of treating the subject which he has adopted in his own piece. “Andromaque, dans Euripide, craint pour la vie de Molossus, qui est un fils qu’elle a eu de Pyrrhus, et qu’Hermione veut faire mourir avec sa mère. Mais ici il ne s’agit point de Molossus. Andromaque ne connoit pas d’autre mari qu’Hector, ni d’autre fils qu’Astyanax. J’ai cru en cela me conformer à l’idée",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 16051,
+    "output_tokens": 3592,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|EURIPIDES.||EURIPIDES.}}</noinclude>we have remaining at the present day only eighteen tragedies and one satyric piece. The following are the titles and subjects: 1. Ἑκάβη, ''Hecuba.'' The sacrifice of Polyxena, whom the Greeks immolate to the manes of Achilles, and the vengeance which Hecuba, doubly unfortunate in having been reduced to captivity and deprived of her children, takes upon Polymnestor, the murderer of her son Polydorus, form the subject of this tragedy. The scene is laid in the Grecian camp in the Thracian Chersonese. The shade of Polydorus, whose body remains without the rites of sepulture, has the prologue assigned it. Ennius and L. Accius, and in modern times Erasmus of Rotterdam, have translated this play into Latin verse. Ludovico Dolce has given an Italian version of it; several passages have been rendered into French by La Harpe; Racine owes to it some fine verses in his Andromache and Iphigenia, and Voltaire has imitated some parts in his Mérope.—2. Ὀρέστης, ''Orestes.'' The scene of this play is laid at Argos, the seventh day after the murder of Clytemnestra. It is on this day that the people, in full assembly, are to sit in judgment upon Orestes and Electra. The only hope of the accused is in Menelaus, who has just arrived; but this prince, who secretly aims at the succession, stirs up the people in private to pronounce sentence of condemnation against the parricides. The sentence is accordingly pronounced, but the execution of it is left to the culprits themselves. They meditate taking vengeance by slaying Helen; but this princess is saved by the intervention of Apollo, who brings about a double marriage, by uniting Orestes with Hermione, the daughter of Helen, and Electra with Pylades. This dénoûement is unworthy of the tragedy. The piece, moreover, is full of comic and satiric traits. Some commentators think they recognise the portrait of Socrates in that of the simple and virtuous citizen who, in the assembly of the people, undertakes the defence of Orestes. This play is ascribed by some to Euripides the younger, nephew of the former.—3. Φοινίσσαι, ''Phœnissæ.'' The subject of this piece is the death of Eteocles and Polynices. The chorus is composed of young ''Phœnician females'', sent, according to the custom established by Agenor, to the city of Thebes, in order to be consecrated to the service of the temple at Delphi. The prologue is assigned to Jocasta. Grotius regards the Phœnissæ as the chef-d’œuvre of Euripides: a more elevated and heroic tone prevails throughout it than is to be found in any other of his pieces. The subject of the Phœnissæ is that also of the Thebais of Seneca. Statius has likewise imitated it in his epic poem, and Rotrou in the first two acts of his Antigone.—4. Μήδεια, ''Medea.'' The vengeance taken by Medea on the ungrateful Jason, to whom she has sacrificed all, and who, on his arrival at Corinth, abandons her for a royal bride, forms the subject of this tragedy. What constitutes the principal charm of the piece is the simplicity and clearness of the action, and the force and natural cast of the characters. The exposition of the play is made in a monologue by the nurse; the chorus is composed of Corinthian females, a circumstance which does not fail to give an air of great improbability to this portion of the plot. It is said that Euripides gave to the world two editions of this tragedy, and that, in the first, the children of Medea were put to death by the Corinthians, while in the second, which has come down to us, it is their mother herself who slays them. According to this hypothesis, the 1378th verse and those immediately following, in which Medea says that she will impose on Corinth, contemptuously styled by her the land of Sisyphus, an expiatory festival for this crime, have been retained by mistake in the revision in which they should have disappeared. Medea has no expiation to demand of the Corinthians, if they are not guilty of the murder of her sons. (Compare ''Böttiger'', ''de Medea Euripidea'', &c.—''Matthiæ'', ''Misc.'', vol. 1, p. 1, ''seqq.''—''Böckh'', ''Græcæ Tragœdiæ Principum num ea quæ supersunt genuina'', &c., p. 165.) Ælian informs us (''V. H.'', 5, 21), that the Corinthians prevailed upon Euripides to alter the tradition in question: he makes no mention, however, of any change in the piece itself. According to others, they purchased this compliance for the sum of five talents. The subject of the Medea was a favourite one with the dramatic writers of former times, and has proved no less so with the moderns. Among the former may be mentioned Neophron of Sicyonia, Ennius, Pacuvius, Accius, Ovid, and Seneca; among the latter, Ludovico Dolce, Glover, Corneille, &c.—5. Ἱππόλυτος στεφανοφόρος, ''Hippolytus Coronifer'', “Hippolytus wearing a crown.” The subject of this tragedy is the same with that which Racine has taken for the basis of his Phèdre, a subject eminently tragical. It presents to our view a female, a feeble-minded woman, the victim of the resentment of Venus, who has inspired her with a criminal passion. An object of horror to him whom she loves, and not daring to reveal her own shame, she dies, after having engaged Theseus, by her misrepresentations, to become the destroyer of his own son. The title of this tragedy is probably derived from the crown which Hippolytus offers to Diana. Euripides at first gave it the name of Ἱππόλυτος καλυπτόμενος. He afterward retouched it, and, changing the catastrophe and the title, reproduced it in the year that Pericles died. It gained the prize over the pieces of Iophon and Ion, which had competed with it in the contest. It is sometimes cited under the title of the Phædra, and the celebrated chef-d’œuvre of Racine is an imitation of it, as well as the tragedy of Seneca, which last, however, rather merits the name of a parody. A comparison between the Hippolytus of Euripides and the Phèdre of Racine, is given by Louis Racine, in the ''Memoires de l’Academie des Inscrip. et Belles-Lettres'', vol. 8, p. 300; and by the Abbé Batteux in the same collection, vol. 42, p. 452. Consult also the work of Aug. Wilhelm Schlegel, ''Paris'', 1805, 8vo, “''Comparaison entre la Phedre de Racine et celle d’Euripide.''”—6. Ἄλκηστις, ''Alcestis.'' The subject of this tragedy is moral and affecting. It is a wife who dies for the sake of prolonging her husband’s existence. Its object is to show, that conjugal affection and an observance of the rites of hospitality are not suffered to go without their reward. Hercules, whom Admetus had kindly received while unfortunate, having learned that Alcestis, the wife of the monarch, had consummated her mournful sacrifice, seeks her in the shades, and restores her to her husband. In this piece, as in some others of Euripides, the introduction of comic traits into a tragic subject is open to just criticism. Although the character of Hercules is interesting and well-drawn, and though the play, in general, offers many beauties, it is, notwithstanding, regarded as one of the most feeble productions of our author.—7. Ἀνδρομάχη, ''Andromache.'' The death of the son of Achilles, whom Orestes slays, after having carried off from him Hermione, forms the subject of the piece. The scene is laid in Thetidium, a city of Thessaly, near Pharsalus. Some have pretended, that the aim of Euripides in writing this tragedy was to render odious the law of the Athenians which permitted bigamy. (Consult ''Reflexions sur l’Andromaque d’Euripide et sur l’Andromaque de Racine, par Louis Racine'', in the ''Mem. de l’Acad des Inscrip.'', &c., vol. 10, p. 311.) Racine, in the preface to his ''Andromaque'', holds the following language in relation to the mode of treating the subject which he has adopted in his own piece. “Andromaque, dans Euripide, craint pour la vie de Molossus, qui est un fils qu’elle a eu de Pyrrhus, et qu’Hermione veut faire mourir avec sa mère. Mais ici il ne s’agit point de Molossus. Andromaque ne connoit pas d’autre mari qu’Hector, ni d’autre fils qu’Astyanax. J’ai cru en cela me conformer à l’idée<noinclude><references/></noinclude>"
+}

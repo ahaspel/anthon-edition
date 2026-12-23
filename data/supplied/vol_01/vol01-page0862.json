@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 862,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n861",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n861",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1335,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     182,
+     1,
+     2716,
+     219
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     219,
+     1395,
+     951
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     951,
+     1396,
+     1705
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     1705,
+     1400,
+     2790
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     2790,
+     1403,
+     3867
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     3867,
+     1405,
+     4392
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1387,
+     215,
+     2716,
+     1224
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1387,
+     1224,
+     2716,
+     2081
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     2081,
+     2716,
+     2842
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1392,
+     2842,
+     2716,
+     3914
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     3914,
+     2716,
+     4392
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MILETUS.||MIL}}",
+   "c1s1": "¶\n{{sc|Milētus}}, I. a son of Apollo, who fled from Crete to avoid falling into the hands of Minos. (''Apollod.'', 3, 1, 2.) He came to Caria, and was said to have been the founder of the city of Miletus. (''Apollod.'', ''l. c.''—Compare ''Heyne'', ''ad loc.'')—II. The most celebrated of the cities of Ionia, situate on the southern shore of the bay into which the river Latmus emptied, and, according to Strabo, eighty stadia south of the embouchure of the Mæander. (''Strab.'', 634.) The origin of this city falls in the period of the first Greek emigrations from home; but the circumstances connected with its founding are involved in great uncertainty. As far as any opinion can be formed from various accounts that",
+   "c1s2": "are given of this event, it would appear that the place was first settled by natives of the country; that to these came Sarpedon from Miletus in Crete, and after him Neleus from Attica, together with other settlers in process of time. (''Strab.'', ''l. c.''—''Pausan.'', 7, 2.—''Apollod.'', 3, 1.—''Eustath. ad Dionys.'', v. 825.) Miletus was already large and flourishing when the cities of the parent country were but just beginning to emerge from obscurity. The admirable situation of the place, and the convenience of having four harbours, one of which was capable of containing a large fleet, gave it an early and great preponderance in maritime affairs. It carried on an active and extensive commerce with the shores of the Euxine on the one hand, and the dis-",
+   "c1s3": "tant coast of Spain on the other, to say nothing of the principal ports of the Mediterranean, which were likewise frequented by the Milesian vessels. Its most important trade, however, was with the shores of the Euxine. Almost all the Greek cities along the coast of this inland sea, which were found there at the period of the Persian power, were of Milesian origin. As, however, many of those cities were themselves conspicuous for size and population, one can hardly comprehend how Miletus, in the midst of so active a traffic, which of itself must have required the attention of considerable numbers, could command a superfluous population, sufficiently extensive for the establishment of so many colonies, which Pliny makes to have been eighty in number, and Seneca seventy-five. (''Plin.'', 29.—''Senec.'', ''Consol. ad Helv.'', c. 6.—Consult ''Rambach'', ''de Mileto ejusque Coloniis'', ''Hal. Sax.'', 1790.—''Larcher'', ''Hist. d’Hérod.'', vol. 8, p. 344, 359.) It is more than probable, that, in sending out these colonies, the natives of the country, the Lydians, Carians, and",
+   "c1s4": "Leleges, were invited to join, and did so.—Miletus was already a powerful city when the Lydian monarchy rose into consequence. The kings of Lydia, possessors of all the surrounding territory, could not brook the independence of the Ionian city; they accordingly carried on war against it for many years, and were at times powerful enough to advance even to the city walls, and to destroy or carry off the produce of the neighbouring country; but they were unable to mar the prosperity of a city which had the control of the sea, and consequently bade defiance to their power. The Milesians appear subsequently to have made a treaty with Crœsus, in which they probably acknowledged that sovereign as their liege lord, and consented to pay him tribute. The same treaty was also agreed upon between them and Cyrus, when the latter had conquered Lydia; and this saved Miletus from the disasters which befell at that time the other Ionian states. (''Herod.'', 1, 141, 143.) But it was not always equally fortunate. In the reign of Darius, the whole of Ionia was excited",
+   "c1s5": "to revolt by the intrigues and ambitious schemes of Histiæus, who had been raised to the sovereignty of Miletus, his native city, by the Persian monarch, in recompense for the services he had rendered in the Scythian expedition. Aristagoras, his deputy and kinsman, also greatly contributed to inflame the minds of his countrymen. At his instigation, the Athenians sent a force to Asia Minor, which surprised and burned Sardis; but this insult was speedily avenged by the",
+   "c2s1": "Persian satraps, and, after repeated defeats, Miletus was besieged by land and sea, and finally taken by storm. This beautiful and opulent city, the pride and ornament of Asia, was thus plunged into the greatest calamity; the surviving inhabitants were carried to Susa, and settled, by order of Darius, at Ampe, near the mouth of the Tigris. The town itself was given up by the Persian commanders to the Carians. The Athenians are said to have been so much affected by this event, that when Phrynichus, the tragic writer, introduced on the stage his play of “the Capture of Miletus,” the whole house burst into tears, and the people fined the poet 1000 drachmas, and forbade the performance for the future. (''Herod.'', 6, 6, ''seqq.''—''Callisth.'', ''ap. Strab.'', 635.)—When Alexander, after the battle of the Granicus, appeared before Miletus, the inhabitants, encouraged by the presence of a Persian army and fleet stationed at Mycale, refused to submit",
+   "c2s2": "to that prince, and open their gates to his forces; upon which he immediately commenced a most vigorous at tack on their walls, and finally took the city by assault. He however forgave the surviving inhabitants, and granted them their liberty. (''Arrian'', ''Exp. Al.'', 1, 18, ''seqq.'') The Milesians sided with the Romans during the war with Antiochus. (''Liv.'', 37, 16.—''Id.'', 43, 6.) This city was yet flourishing when Strabo wrote (''Strabo, l. c.''—Compare ''Tacit.'', ''Ann.'', 4, 55 ''et'' 63), and still later, in the time of Pliny (5, 29) and Pausanias (7, 2). It appears from the Acts of the Apostles, that St. Paul sojourned here a few days on his return from Macedonia and Troas, and summoned hither the elders of the Ephesian Church, to whom he delivered an affectionate farewell address. (''Acts'', 20, 17, ''seqq.'') The Milesian Church was under the direction of bish-",
+   "c2s3": "ops, who sat in several councils, and ranked as metropolitans of Caria. (''Hierocl.'', ''Synecd.'', p. 687.) This continued as late as the decline of the Byzantine empire (''Mich. Duc.'', p. 41); at which time, however, the town itself was nearly in ruins, from the ravages of the Turks and other barbarians, and the alluvial deposites caused by the Mæander. Miletus deserves farther mention as the birthplace of Thales, the celebrated mathematician and philosopher; and his successors Anaximander and Anaximenes; also of Cadmus and Hecatæus, two of the earliest historians of Greece. (''Strab.'', 635.—''Plin.'', 5, 39.—''Suid.'', ''s. v.'' Κάδμος.) The Milesians were in repute for their manufactures of couches and other furniture; and their woollen cloths",
+   "c2s4": "and carpets were especially esteemed. (''Athenæus'', 1, p. 28.—''Id.'', 11, p. 428.—''Id.'', 12, p. 540, &c.) The modern village of ''Palatscha'' occupies part of the site of the ancient city. The coast, however, has undergone great changes, for some remarks on which consult the article Mæander. (''Cramer’s Asia Minor'', vol. 1, p. 385, ''seqq.'')\n\n{{sc|Milo}}, I. a celebrated athlete of Crotona in Italy. He accustomed himself from early life to bear burdens, the weight of which he successively augmented, and at last became so conspicuous for strength as to carry the most surprising loads with the utmost ease. Many curious stories are related by the ancients concerning his wonderful strength. He could hold a pomegranate in his hand, with his fingers closed over it, and yet, without either crushing or even pressing on the fruit, could keep his fingers so firmly bent as to render it impossible for any one to take the fruit from him. He could place himself on a discus, some say a shield, covered over with oil or other unctuous sub-",
+   "c2s5": "stances, and rendered, of course, very slippery, and yet he could retain so firm a foothold that no one was able to dislodge him. He could encircle his brow with a cord, and break this asunder by holding his breath and causing the veins of the head to distend. He could hold his right arm behind his back, with the hand open and the thumb raised, and a man could not then separate his little finger from the rest. The account that is"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    407,
+    4345,
+    503,
+    4396
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 134,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14996,
+    "output_tokens": 3646,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MILETUS.||MIL}}</noinclude>{{nop}}{{sc|Milētus}}, I. a son of Apollo, who fled from Crete to avoid falling into the hands of Minos. (''Apollod.'', 3, 1, 2.) He came to Caria, and was said to have been the founder of the city of Miletus. (''Apollod.'', ''l. c.''—Compare ''Heyne'', ''ad loc.'')—II. The most celebrated of the cities of Ionia, situate on the southern shore of the bay into which the river Latmus emptied, and, according to Strabo, eighty stadia south of the embouchure of the Mæander. (''Strab.'', 634.) The origin of this city falls in the period of the first Greek emigrations from home; but the circumstances connected with its founding are involved in great uncertainty. As far as any opinion can be formed from various accounts that are given of this event, it would appear that the place was first settled by natives of the country; that to these came Sarpedon from Miletus in Crete, and after him Neleus from Attica, together with other settlers in process of time. (''Strab.'', ''l. c.''—''Pausan.'', 7, 2.—''Apollod.'', 3, 1.—''Eustath. ad Dionys.'', v. 825.) Miletus was already large and flourishing when the cities of the parent country were but just beginning to emerge from obscurity. The admirable situation of the place, and the convenience of having four harbours, one of which was capable of containing a large fleet, gave it an early and great preponderance in maritime affairs. It carried on an active and extensive commerce with the shores of the Euxine on the one hand, and the distant coast of Spain on the other, to say nothing of the principal ports of the Mediterranean, which were likewise frequented by the Milesian vessels. Its most important trade, however, was with the shores of the Euxine. Almost all the Greek cities along the coast of this inland sea, which were found there at the period of the Persian power, were of Milesian origin. As, however, many of those cities were themselves conspicuous for size and population, one can hardly comprehend how Miletus, in the midst of so active a traffic, which of itself must have required the attention of considerable numbers, could command a superfluous population, sufficiently extensive for the establishment of so many colonies, which Pliny makes to have been eighty in number, and Seneca seventy-five. (''Plin.'', 29.—''Senec.'', ''Consol. ad Helv.'', c. 6.—Consult ''Rambach'', ''de Mileto ejusque Coloniis'', ''Hal. Sax.'', 1790.—''Larcher'', ''Hist. d’Hérod.'', vol. 8, p. 344, 359.) It is more than probable, that, in sending out these colonies, the natives of the country, the Lydians, Carians, and Leleges, were invited to join, and did so.—Miletus was already a powerful city when the Lydian monarchy rose into consequence. The kings of Lydia, possessors of all the surrounding territory, could not brook the independence of the Ionian city; they accordingly carried on war against it for many years, and were at times powerful enough to advance even to the city walls, and to destroy or carry off the produce of the neighbouring country; but they were unable to mar the prosperity of a city which had the control of the sea, and consequently bade defiance to their power. The Milesians appear subsequently to have made a treaty with Crœsus, in which they probably acknowledged that sovereign as their liege lord, and consented to pay him tribute. The same treaty was also agreed upon between them and Cyrus, when the latter had conquered Lydia; and this saved Miletus from the disasters which befell at that time the other Ionian states. (''Herod.'', 1, 141, 143.) But it was not always equally fortunate. In the reign of Darius, the whole of Ionia was excited to revolt by the intrigues and ambitious schemes of Histiæus, who had been raised to the sovereignty of Miletus, his native city, by the Persian monarch, in recompense for the services he had rendered in the Scythian expedition. Aristagoras, his deputy and kinsman, also greatly contributed to inflame the minds of his countrymen. At his instigation, the Athenians sent a force to Asia Minor, which surprised and burned Sardis; but this insult was speedily avenged by the Persian satraps, and, after repeated defeats, Miletus was besieged by land and sea, and finally taken by storm. This beautiful and opulent city, the pride and ornament of Asia, was thus plunged into the greatest calamity; the surviving inhabitants were carried to Susa, and settled, by order of Darius, at Ampe, near the mouth of the Tigris. The town itself was given up by the Persian commanders to the Carians. The Athenians are said to have been so much affected by this event, that when Phrynichus, the tragic writer, introduced on the stage his play of “the Capture of Miletus,” the whole house burst into tears, and the people fined the poet 1000 drachmas, and forbade the performance for the future. (''Herod.'', 6, 6, ''seqq.''—''Callisth.'', ''ap. Strab.'', 635.)—When Alexander, after the battle of the Granicus, appeared before Miletus, the inhabitants, encouraged by the presence of a Persian army and fleet stationed at Mycale, refused to submit to that prince, and open their gates to his forces; upon which he immediately commenced a most vigorous at tack on their walls, and finally took the city by assault. He however forgave the surviving inhabitants, and granted them their liberty. (''Arrian'', ''Exp. Al.'', 1, 18, ''seqq.'') The Milesians sided with the Romans during the war with Antiochus. (''Liv.'', 37, 16.—''Id.'', 43, 6.) This city was yet flourishing when Strabo wrote (''Strabo, l. c.''—Compare ''Tacit.'', ''Ann.'', 4, 55 ''et'' 63), and still later, in the time of Pliny (5, 29) and Pausanias (7, 2). It appears from the Acts of the Apostles, that St. Paul sojourned here a few days on his return from Macedonia and Troas, and summoned hither the elders of the Ephesian Church, to whom he delivered an affectionate farewell address. (''Acts'', 20, 17, ''seqq.'') The Milesian Church was under the direction of bishops, who sat in several councils, and ranked as metropolitans of Caria. (''Hierocl.'', ''Synecd.'', p. 687.) This continued as late as the decline of the Byzantine empire (''Mich. Duc.'', p. 41); at which time, however, the town itself was nearly in ruins, from the ravages of the Turks and other barbarians, and the alluvial deposites caused by the Mæander. Miletus deserves farther mention as the birthplace of Thales, the celebrated mathematician and philosopher; and his successors Anaximander and Anaximenes; also of Cadmus and Hecatæus, two of the earliest historians of Greece. (''Strab.'', 635.—''Plin.'', 5, 39.—''Suid.'', ''s. v.'' Κάδμος.) The Milesians were in repute for their manufactures of couches and other furniture; and their woollen cloths and carpets were especially esteemed. (''Athenæus'', 1, p. 28.—''Id.'', 11, p. 428.—''Id.'', 12, p. 540, &c.) The modern village of ''Palatscha'' occupies part of the site of the ancient city. The coast, however, has undergone great changes, for some remarks on which consult the article Mæander. (''Cramer’s Asia Minor'', vol. 1, p. 385, ''seqq.'')\n\n{{sc|Milo}}, I. a celebrated athlete of Crotona in Italy. He accustomed himself from early life to bear burdens, the weight of which he successively augmented, and at last became so conspicuous for strength as to carry the most surprising loads with the utmost ease. Many curious stories are related by the ancients concerning his wonderful strength. He could hold a pomegranate in his hand, with his fingers closed over it, and yet, without either crushing or even pressing on the fruit, could keep his fingers so firmly bent as to render it impossible for any one to take the fruit from him. He could place himself on a discus, some say a shield, covered over with oil or other unctuous substances, and rendered, of course, very slippery, and yet he could retain so firm a foothold that no one was able to dislodge him. He could encircle his brow with a cord, and break this asunder by holding his breath and causing the veins of the head to distend. He could hold his right arm behind his back, with the hand open and the thumb raised, and a man could not then separate his little finger from the rest. The account that is<noinclude><references/></noinclude>"
+}

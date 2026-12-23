@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 888,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n887",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n887",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     152,
+     1,
+     2716,
+     248
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     152,
+     245,
+     1385,
+     1308
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     152,
+     1308,
+     1379,
+     1954
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     152,
+     1954,
+     1375,
+     3010
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     152,
+     3010,
+     1369,
+     3573
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     152,
+     3573,
+     1370,
+     4423
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1371,
+     248,
+     2716,
+     1307
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     1307,
+     2716,
+     2389
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     2389,
+     2716,
+     3309
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3309,
+     2716,
+     4402
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     4402,
+     2716,
+     4423
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NAH||NAR}}",
+   "c1s1": "ter comic than tragic poet. Cicero has given us some specimens of his jests, with which he appears to have been greatly amused; but they consist rather in unexpected turns of expression, or a play of words, than in genuine humour. Nævius, in some of his comedies, indulged too much in personal invective and satire, especially against the elder Scipio. Encouraged by the silence of this illustrious individual, he next attacked the patrician family of the Metelli. The poet was thrown into prison for this last offence, where he wrote his comedies, the ''Hariolus'' and ''Leontes''. These being in some measure intended as a recantation of his former invectives, he was liberated by the tribunes of the commons. Relapsing soon after, however, into his former courses, and continuing to satirize the nobility, he was driven from Rome by their influence, and retired to Carthage, where he died, according to Cicero, A.U.C. 550, B C. 204; but Varro fixes his death somewhat later.—Besides his comedies, Nævius",
+   "c1s2": "was also author of the Cyprian Iliad, a translation from a Greek poem called the ''Cyprian Epic.'' Whoever may have written this Cyprian Epic, it contained 12 books, and was probably a work of amorous and romantic fiction. It commenced with the nuptials of Thetis and Peleus; it related the contention of the three goddesses on Mount Ida; the fables concerning Palamedes; the story of the daughters of Anius; and the love adventures of the Phrygian fair during the early period of the siege of Troy; and it terminated with the council of the gods, at which it was resolved that Achilles should be withdrawn from the",
+   "c1s3": "war, by sowing dissensions between him and Atrides.—Some modern critics think that the Cyprian Iliad was rather the work of Lævius, a poet who lived some time after Nævius, since the lines preserved from the Cyprian Iliad are hexameters; a measure not elsewhere used by Nævius, nor introduced into Italy, according to their supposition, before the time of Ennius. (''Osann.'', ''Analect. Crit.'', p. 36.—''Hermann'', ''Elem. Doctr. Metr.'', p. 210, ''ed. Glasg.'')—A metrical chronicle, which chiefly related the events of the first Punic war, was another, and probably the last work of Nævius, since Cicero says (''De Senect.'', c. 14) that in writing it he filled up the leisure of his latter days with wonderful complacency and satisfaction. It was originally undivided; but, after his death, was separated into seven books. (''Suet.'', ''de Illustr. Gramm.'')—Although the first Punic war was the principal subject, as appears from its announcement,\n<poem>“''Qui terraï Latiaï hemones tuserunt''</poem>",
+   "c1s4": "<poem>''Vires fraudesque Poinicas fabor'',”</poem>\nyet it also afforded a rapid sketch of the preceding incidents of Roman history.—Cicero mentions (''Brutus'', c. 19) that Ennius, though he classes Nævius among the fauns and rustic bards, had borrowed, or, if he refused to acknowledge his obligations, had pilfered many ornaments from his predecessor. In the same passage, Cicero, while he admits that Ennius was the more finished and elegant writer, bears testimony to the merit of the older bard, and declares that the Punic war of",
+   "c1s5": "this antiquated poet afforded him a pleasure as exquisite as the finest statue that was ever formed by Myron. To judge, however, from the lines that remain, though in general too much broken to enable us even to divine their meaning, the style and language of Nævius in this work were more rugged and remote from modern Latin than his plays or satires, and infinitely more so than the dramas of Livius Andronicus. The whole, too, is written in the rough Saturnian verse. (''Dunlop'', ''Roman Literature'', vol. 1, p. 74, ''seqq.'')—II. An augur in the reign of Tarquin, more correctly Navius. (''Vid.'' Attus Navius.)\n\n{{sc|Naharvăli}}, a people of Germany, ranked by Tacitus under the Lygii (''Germ.'', 43). According to Kruse (''Archiv für alte Geographie'') and Wersebe (''über die''",
+   "c2s1": "''Völker des Alten Teutschlands''), they dwelt in what is now ''Upper Lusatia'' and ''Silesia''. Wilhelm, however (''Germanien und Seine Bewohner''), places them in ''Poland'' on the ''Vistula'', and Reichard between the ''Wartha'' and ''Vistula''.\n\n{{sc|Naiădes}}, certain inferior deities who presided over rivers, brooks, springs, and fountains. Their name is derived from ναίω, “''to flow'',” as indicative of the gentle motion of water. The Naiades are generally represented as young and beautiful virgins, leaning upon an urn, from which flows a stream of water. They were held in great veneration among the ancients, and sacrifices of goats and lambs were offered them, with libations of wine, honey, and oil. Sometimes they received only offerings of milk, fruit, and flowers. (''Vid.'' Nymphæ.)\n\n{{sc|Naissus}}, a city of Dacia Mediterranea, southwest of Ratiaria. It was the birthplace of Constantine the Great. Reichard identifies it with the modern ''Nezza''",
+   "c2s2": "or ''Nissa'', in the southern part of ''Servia''. The name is sometimes written Naisus and Naesus. (''Const. Porphyr.'', ''de Them.'', 2, 9.—''Zosim.'', 3, 11.—''Anton.'', ''Itin.'', p. 134.—''Amm. Marcell.'', 21, 10.)\n\n{{sc|Namnētes}} or {{sc|Nannētes}} (''Strab.'' Ναμνιταί.—''Ptol.'' Ναμνηταί), a people of Gallia Celtica, on the north bank of the Liger or ''Loire'', near its mouth. Their capital was Condivicnum, afterward Namnetes, now ''Nantes'' (''Nantz''). Their city is sometimes (as in ''Greg. Tur.'', 6, 15) called Civitas Namnetica.\n\n{{sc|Nantuātes}}, a people of Gallia Narbonensis, on the south of the Lacus Lemanus or ''Lake of Geneva''. (''Cæs.'', ''B. G.'', 4, 10.)\n\n{{sc|Napææ}}, certain divinities among the ancients who presided over the forests and groves. Their name is derived from νάπη, “''a grove.''” (''Virgil. Georg.'', 4, 535.)\n\n{{sc|Nar}}, a river of Italy, rising at the foot of Mount Fiscellus, in that part of the chain of the Apennines which separates the Sabines from Picenum (''Plin.'', 3,",
+   "c2s3": "12), and, after receiving the Velinus and several other smaller rivers, falling into the Tiber near Ocriculum. (''Virg.'', ''Æn.'', 7, 516.—''Sil. Ital.'', 8, 453.) The modern name is the ''Nera''. It was noted for its sulphurous stream and the whitish colour of its waters. (''Virg.'', ''l. c.''—''Sil. Ital.'', ''l. c.''—''Plin.'', 3, 5, 12.) “The ''Nera'',” says Eustace, “forms the southern boundary of Umbria, and traverses, in its way to ''Narni'', about nine miles distant, a vale of most delightful appearance. The Apennine, in its mildest form, “coruscis ilicibus fremens,” bounds this plain; the ''milky'' Nar intersects it; and fertility, equal to that of the neighbouring vale of Clitumnus, adorns it on all sides with vegetation and beauty.” (''Classical Tour'', vol. 1, p. 334.)\n\n{{sc|Narbo Martius}}, a city of Gaul, in the southern section of the country, and southwest of the mouths of the Rhone. It was situate on the river Atax (or ''Aude''),",
+   "c2s4": "and became, by means of this stream, a seaport and a place of great trade. Narbo was one of the oldest cities of the land, and had a very extensive commerce long before the Romans established themselves in this quarter. Avienus (''Or. Marit.'', v. 585) makes it the capital of the unknown tribe of the Elesyces. The situation of this place appeared so favourable to the Romans, that they sent a colony to it before they had even firmly established themselves in the surrounding country, A.U.C. 636. (''Vell. Paterc.'', 1, 15.—''Eutrop.'', 4, 3.) The immediate cause of this settlement was the want of a good harbour on this coast, and of a place also that might afford the necessary supplies to their armies when marching along the Gallic shore into Spain. (''Polyb.'', 3, 39.) At a later period, after the time of Cæsar, Narbo became the capital of the entire province, which took from it the appellation of ''Narbonensis''. This distinction probably would not have been obtained by it had not Massilia (''Marseille'') been declared a free and independent community by",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15233,
+    "output_tokens": 3927,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|NAH||NAR}}</noinclude>ter comic than tragic poet. Cicero has given us some specimens of his jests, with which he appears to have been greatly amused; but they consist rather in unexpected turns of expression, or a play of words, than in genuine humour. Nævius, in some of his comedies, indulged too much in personal invective and satire, especially against the elder Scipio. Encouraged by the silence of this illustrious individual, he next attacked the patrician family of the Metelli. The poet was thrown into prison for this last offence, where he wrote his comedies, the ''Hariolus'' and ''Leontes''. These being in some measure intended as a recantation of his former invectives, he was liberated by the tribunes of the commons. Relapsing soon after, however, into his former courses, and continuing to satirize the nobility, he was driven from Rome by their influence, and retired to Carthage, where he died, according to Cicero, A.U.C. 550, B C. 204; but Varro fixes his death somewhat later.—Besides his comedies, Nævius was also author of the Cyprian Iliad, a translation from a Greek poem called the ''Cyprian Epic.'' Whoever may have written this Cyprian Epic, it contained 12 books, and was probably a work of amorous and romantic fiction. It commenced with the nuptials of Thetis and Peleus; it related the contention of the three goddesses on Mount Ida; the fables concerning Palamedes; the story of the daughters of Anius; and the love adventures of the Phrygian fair during the early period of the siege of Troy; and it terminated with the council of the gods, at which it was resolved that Achilles should be withdrawn from the war, by sowing dissensions between him and Atrides.—Some modern critics think that the Cyprian Iliad was rather the work of Lævius, a poet who lived some time after Nævius, since the lines preserved from the Cyprian Iliad are hexameters; a measure not elsewhere used by Nævius, nor introduced into Italy, according to their supposition, before the time of Ennius. (''Osann.'', ''Analect. Crit.'', p. 36.—''Hermann'', ''Elem. Doctr. Metr.'', p. 210, ''ed. Glasg.'')—A metrical chronicle, which chiefly related the events of the first Punic war, was another, and probably the last work of Nævius, since Cicero says (''De Senect.'', c. 14) that in writing it he filled up the leisure of his latter days with wonderful complacency and satisfaction. It was originally undivided; but, after his death, was separated into seven books. (''Suet.'', ''de Illustr. Gramm.'')—Although the first Punic war was the principal subject, as appears from its announcement,\n<poem>“''Qui terraï Latiaï hemones tuserunt''</poem>\n<poem>''Vires fraudesque Poinicas fabor'',”</poem>\nyet it also afforded a rapid sketch of the preceding incidents of Roman history.—Cicero mentions (''Brutus'', c. 19) that Ennius, though he classes Nævius among the fauns and rustic bards, had borrowed, or, if he refused to acknowledge his obligations, had pilfered many ornaments from his predecessor. In the same passage, Cicero, while he admits that Ennius was the more finished and elegant writer, bears testimony to the merit of the older bard, and declares that the Punic war of this antiquated poet afforded him a pleasure as exquisite as the finest statue that was ever formed by Myron. To judge, however, from the lines that remain, though in general too much broken to enable us even to divine their meaning, the style and language of Nævius in this work were more rugged and remote from modern Latin than his plays or satires, and infinitely more so than the dramas of Livius Andronicus. The whole, too, is written in the rough Saturnian verse. (''Dunlop'', ''Roman Literature'', vol. 1, p. 74, ''seqq.'')—II. An augur in the reign of Tarquin, more correctly Navius. (''Vid.'' Attus Navius.)\n\n{{sc|Naharvăli}}, a people of Germany, ranked by Tacitus under the Lygii (''Germ.'', 43). According to Kruse (''Archiv für alte Geographie'') and Wersebe (''über die Völker des Alten Teutschlands''), they dwelt in what is now ''Upper Lusatia'' and ''Silesia''. Wilhelm, however (''Germanien und Seine Bewohner''), places them in ''Poland'' on the ''Vistula'', and Reichard between the ''Wartha'' and ''Vistula''.\n\n{{sc|Naiădes}}, certain inferior deities who presided over rivers, brooks, springs, and fountains. Their name is derived from ναίω, “''to flow'',” as indicative of the gentle motion of water. The Naiades are generally represented as young and beautiful virgins, leaning upon an urn, from which flows a stream of water. They were held in great veneration among the ancients, and sacrifices of goats and lambs were offered them, with libations of wine, honey, and oil. Sometimes they received only offerings of milk, fruit, and flowers. (''Vid.'' Nymphæ.)\n\n{{sc|Naissus}}, a city of Dacia Mediterranea, southwest of Ratiaria. It was the birthplace of Constantine the Great. Reichard identifies it with the modern ''Nezza'' or ''Nissa'', in the southern part of ''Servia''. The name is sometimes written Naisus and Naesus. (''Const. Porphyr.'', ''de Them.'', 2, 9.—''Zosim.'', 3, 11.—''Anton.'', ''Itin.'', p. 134.—''Amm. Marcell.'', 21, 10.)\n\n{{sc|Namnētes}} or {{sc|Nannētes}} (''Strab.'' Ναμνιταί.—''Ptol.'' Ναμνηταί), a people of Gallia Celtica, on the north bank of the Liger or ''Loire'', near its mouth. Their capital was Condivicnum, afterward Namnetes, now ''Nantes'' (''Nantz''). Their city is sometimes (as in ''Greg. Tur.'', 6, 15) called Civitas Namnetica.\n\n{{sc|Nantuātes}}, a people of Gallia Narbonensis, on the south of the Lacus Lemanus or ''Lake of Geneva''. (''Cæs.'', ''B. G.'', 4, 10.)\n\n{{sc|Napææ}}, certain divinities among the ancients who presided over the forests and groves. Their name is derived from νάπη, “''a grove.''” (''Virgil. Georg.'', 4, 535.)\n\n{{sc|Nar}}, a river of Italy, rising at the foot of Mount Fiscellus, in that part of the chain of the Apennines which separates the Sabines from Picenum (''Plin.'', 3, 12), and, after receiving the Velinus and several other smaller rivers, falling into the Tiber near Ocriculum. (''Virg.'', ''Æn.'', 7, 516.—''Sil. Ital.'', 8, 453.) The modern name is the ''Nera''. It was noted for its sulphurous stream and the whitish colour of its waters. (''Virg.'', ''l. c.''—''Sil. Ital.'', ''l. c.''—''Plin.'', 3, 5, 12.) “The ''Nera'',” says Eustace, “forms the southern boundary of Umbria, and traverses, in its way to ''Narni'', about nine miles distant, a vale of most delightful appearance. The Apennine, in its mildest form, “coruscis ilicibus fremens,” bounds this plain; the ''milky'' Nar intersects it; and fertility, equal to that of the neighbouring vale of Clitumnus, adorns it on all sides with vegetation and beauty.” (''Classical Tour'', vol. 1, p. 334.)\n\n{{sc|Narbo Martius}}, a city of Gaul, in the southern section of the country, and southwest of the mouths of the Rhone. It was situate on the river Atax (or ''Aude''), and became, by means of this stream, a seaport and a place of great trade. Narbo was one of the oldest cities of the land, and had a very extensive commerce long before the Romans established themselves in this quarter. Avienus (''Or. Marit.'', v. 585) makes it the capital of the unknown tribe of the Elesyces. The situation of this place appeared so favourable to the Romans, that they sent a colony to it before they had even firmly established themselves in the surrounding country, A.U.C. 636. (''Vell. Paterc.'', 1, 15.—''Eutrop.'', 4, 3.) The immediate cause of this settlement was the want of a good harbour on this coast, and of a place also that might afford the necessary supplies to their armies when marching along the Gallic shore into Spain. (''Polyb.'', 3, 39.) At a later period, after the time of Cæsar, Narbo became the capital of the entire province, which took from it the appellation of ''Narbonensis''. This distinction probably would not have been obtained by it had not Massilia (''Marseille'') been declared a free and independent community by<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 518,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n517",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n517",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1359,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     1,
+     2716,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     193,
+     1388,
+     1220
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1220,
+     1382,
+     2195
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2195,
+     1379,
+     3278
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3278,
+     1375,
+     4029
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     4029,
+     1376,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     210,
+     2716,
+     623
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     623,
+     2716,
+     1646
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1646,
+     2716,
+     2680
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     2680,
+     2716,
+     3334
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     3334,
+     2716,
+     4426
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     4426,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EURIPIDES.||EURIPIDES.}}",
+   "c1s1": "an unessential ornament; its songs are often altogether episodical, without reference to the action; more glittering than energetic or really inspired. ‘The chorus,’ says Aristotle (''Poet.'', 18, 21), ‘must be considered as one of the actors, and as a part of the whole; t must endeavour to assist the others; not as Euripides, but as Sophocles, employs it.’ The ancient comic writers enjoyed the privilege of sometimes making the chorus address the audience in their own name; this was called a Parabasis. Although it by no means belongs to tragedy, yet Euripides, according to the testimony of Julius Pollux, often employed it, and so far forgot himself in it, that, in the piece called ‘''The Daughters of Danaus'',’ he made the chorus, consisting of women, use grammatical forms which belonged to the masculine gender alone. Thus our poet took away the internal essence of tragedy, and injured the beautiful symmetry of its exterior structure. He",
+   "c1s2": "generally sacrifices the whole to parts, and in these, again, he rather seeks after extraneous attractions than genuine poetic beauty. In the music of the accompaniments he adopted all the innovations of which Timotheus was the author, and selected those measures which are most suitable to the effeminacy of his poetry. He acted in a similar way as regarded prosody; the construction of his verses is luxuriant, and approaches irregularity. This melting and unmanly turn would indubitably, on a close examination, show itself in the rhythm of his choruses. He everywhere superfluously brings in those merely corporeal charms, which Winckelmann calls a flattery of the coarse outward sense; everything which is stimulating or striking, or, in a word, which has a lively effect, without any real intrinsic value for the mind and the feelings. He strives after effect in a degree which cannot be conceded even to a dramatic poet. Thus, for example,",
+   "c1s3": "he seldom lets any opportunity escape of having his personages seized with sudden and groundless terror; his old men always complain of the infirmities of old age, and are particularly given to mount, with tottering knees, the ascent from the orchestra to the stage, which frequently, too, represented the declivity of a mountain, while they lament their wretchedness. His object throughout is emotion, for the sake of which he not only offends against decorum, but sacrifices the connexion of his pieces. He is forcible in his delineations of misfortune; but he often lays claim to our pity, not for some internal pain of the soul, a pain too retiring in its nature, and borne in a manly manner, but for mere corporeal suffering. He likes to reduce his heroes to a state of beggary; makes them suffer hunger and want, and brings them on the stage with all the exterior signs of indigence, covered with rags, as Aristophanes so humorously throws in his teeth in the Acharnians (v. 410–448).—Euripides had visited the schools of the philosophers, and takes a pride in allu-",
+   "c1s4": "ding to all sorts of philosophical theories; in my opinion, in a very imperfect manner, so that one cannot understand these instructions unless one knows them beforehand. He thinks it too vulgar to believe in the gods in the simple way of the common people, and therefore takes care, on every opportunity, to insinuate something of an allegorical meaning, and to give the world to understand what an equivocal sort of creed he has to boast of. We can distinguish in him a twofold personage: the poet, whose productions were dedicated to a religious solemnity, who stood under the protection of religion, and must therefore honour it on that account likewise, and the sophist, with philosophical pretensions, who, in the midst of the fabulous mir-",
+   "c1s5": "acles connected with religion, from which he drew the subjects of his pieces, endeavoured to bring out his sceptical opinions and doubts. While on the one hand he shakes the foundations of religion, on the other hand he plays the part of a moralist; in order to become popular, he applies to the heroic ages what would hold",
+   "c2s1": "good only of the social relations of his contemporaries. He strews up and down a multitude of moral maxims, in which he contradicts himself, that are generally trite and often entirely false. With all this ostentation of morality, the intention of his pieces, and the impression which, on the whole, they produce, is sometimes extremely immoral. It is related of him, that he made",
+   "c2s2": "Bellerophon come on the stage with a contemptible panegyric on riches, in which he preferred them before every domestic joy; and said, at last, ‘If Venus (who had the epithet of golden) shone like gold, she would indeed deserve the love of men.’ (''Seneca'', ''Epist.'', 115.) The audience, enraged at this, raised a great tumult, and were proceeding to stone the orator as well as the poet. Euripides, on this, rushed forward and exclaimed, ‘Wait patiently till the end; he will fare accordingly.’ Thus also he is said to have excused himself against the accusation, that his Ixion spoke too abominably and blasphemously, by replying, that, in return, he had not concluded the piece without making him revolve on the wheel. But this shift of poetic justice, to atone for the representation of wickedness, does not take place in all his dramas. The bad frequently escape; lies and other knavish tricks are openly taken into protection, especially when he falsely attributes to them noble motives. He has also",
+   "c2s3": "great command of that treacherous sophistry of the passions which gives things only one appearance. The following verse (''Hippol.'', 608) is notorious for its apology for perjury; indeed, it seems to express what casuists call mental reservation:\n‘My tongue took an oath, but my mind is unsworn.’\nIn the connexion in which this verse is spoken, it may indeed be justified, as far as regards the reason for which Aristophanes ridicules it in so many ways; but still the formula is pernicious on account of the turn which may be given it. Another sentiment of Euripides (''Phœniss.'', 534), ‘It is worth while committing injustice for the sake of empire, in other things it is proper to be just,’ was continually in the mouth of Cæsar, in order to make a wrong application of it. (''Sueton.'', ''Vit. Cæs.'', 30.—Compare ''Cic.'', ''de Off.'', 3, 21.)—Seductive enticements to the enjoyment of sensual love were another article of accusation against",
+   "c2s4": "Euripides among the ancients. Thus, for example, it must excite our indignation when Hecuba, in order to stir up Agamemnon to punish Polymnestor, reminds him of the joys Cassandra had afforded him; who, having been taken in war, was his slave, according to the law of the heroic ages: she is willing to purchase revenge for a murdered son, by consenting to and ratifying the degradation of a daughter who is still alive. This poet was the first to take for the principal subjec- of a drama the wild passion of a Medea, or the unnatural love of a Phædra; as, otherwise, it may be easily understood, from the manners of the ancients, why",
+   "c2s5": "love, which among them was far less ennobled by delicate feelings, played merely a subordinate part in their earlier tragedies. Notwithstanding the importance imparted to female characters, he is notorious for his hatred of women; and it cannot be denied, that he brings out a great multitude of sayings concerning the weaknesses of the female sex, and the superiority of men, as well as a great deal drawn from his experience in domestic relations, by which he doubtlessly intended to pay court to the men, who, although they did not compose the whole of the public to which he addressed himself, yet formed the most powerful portion of it. A cutting saying, as well as an epigram, of Sophocles (''Athen.'', 13, p. 558.—''Id. ib.'', p. 605), have been handed down to us, in which he explains the pretended hatred of Euripides for women by supposing that he had the opportunity of learning their frailty through his own unhallowed desires. In the whole of Euripides' method of delineating women, we may perceive, indeed,",
+   "c2s6": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 16334,
+    "output_tokens": 3402,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|EURIPIDES.||EURIPIDES.}}</noinclude>an unessential ornament; its songs are often altogether episodical, without reference to the action; more glittering than energetic or really inspired. ‘The chorus,’ says Aristotle (''Poet.'', 18, 21), ‘must be considered as one of the actors, and as a part of the whole; t must endeavour to assist the others; not as Euripides, but as Sophocles, employs it.’ The ancient comic writers enjoyed the privilege of sometimes making the chorus address the audience in their own name; this was called a Parabasis. Although it by no means belongs to tragedy, yet Euripides, according to the testimony of Julius Pollux, often employed it, and so far forgot himself in it, that, in the piece called ‘''The Daughters of Danaus'',’ he made the chorus, consisting of women, use grammatical forms which belonged to the masculine gender alone. Thus our poet took away the internal essence of tragedy, and injured the beautiful symmetry of its exterior structure. He generally sacrifices the whole to parts, and in these, again, he rather seeks after extraneous attractions than genuine poetic beauty. In the music of the accompaniments he adopted all the innovations of which Timotheus was the author, and selected those measures which are most suitable to the effeminacy of his poetry. He acted in a similar way as regarded prosody; the construction of his verses is luxuriant, and approaches irregularity. This melting and unmanly turn would indubitably, on a close examination, show itself in the rhythm of his choruses. He everywhere superfluously brings in those merely corporeal charms, which Winckelmann calls a flattery of the coarse outward sense; everything which is stimulating or striking, or, in a word, which has a lively effect, without any real intrinsic value for the mind and the feelings. He strives after effect in a degree which cannot be conceded even to a dramatic poet. Thus, for example, he seldom lets any opportunity escape of having his personages seized with sudden and groundless terror; his old men always complain of the infirmities of old age, and are particularly given to mount, with tottering knees, the ascent from the orchestra to the stage, which frequently, too, represented the declivity of a mountain, while they lament their wretchedness. His object throughout is emotion, for the sake of which he not only offends against decorum, but sacrifices the connexion of his pieces. He is forcible in his delineations of misfortune; but he often lays claim to our pity, not for some internal pain of the soul, a pain too retiring in its nature, and borne in a manly manner, but for mere corporeal suffering. He likes to reduce his heroes to a state of beggary; makes them suffer hunger and want, and brings them on the stage with all the exterior signs of indigence, covered with rags, as Aristophanes so humorously throws in his teeth in the Acharnians (v. 410–448).—Euripides had visited the schools of the philosophers, and takes a pride in alluding to all sorts of philosophical theories; in my opinion, in a very imperfect manner, so that one cannot understand these instructions unless one knows them beforehand. He thinks it too vulgar to believe in the gods in the simple way of the common people, and therefore takes care, on every opportunity, to insinuate something of an allegorical meaning, and to give the world to understand what an equivocal sort of creed he has to boast of. We can distinguish in him a twofold personage: the poet, whose productions were dedicated to a religious solemnity, who stood under the protection of religion, and must therefore honour it on that account likewise, and the sophist, with philosophical pretensions, who, in the midst of the fabulous miracles connected with religion, from which he drew the subjects of his pieces, endeavoured to bring out his sceptical opinions and doubts. While on the one hand he shakes the foundations of religion, on the other hand he plays the part of a moralist; in order to become popular, he applies to the heroic ages what would hold good only of the social relations of his contemporaries. He strews up and down a multitude of moral maxims, in which he contradicts himself, that are generally trite and often entirely false. With all this ostentation of morality, the intention of his pieces, and the impression which, on the whole, they produce, is sometimes extremely immoral. It is related of him, that he made Bellerophon come on the stage with a contemptible panegyric on riches, in which he preferred them before every domestic joy; and said, at last, ‘If Venus (who had the epithet of golden) shone like gold, she would indeed deserve the love of men.’ (''Seneca'', ''Epist.'', 115.) The audience, enraged at this, raised a great tumult, and were proceeding to stone the orator as well as the poet. Euripides, on this, rushed forward and exclaimed, ‘Wait patiently till the end; he will fare accordingly.’ Thus also he is said to have excused himself against the accusation, that his Ixion spoke too abominably and blasphemously, by replying, that, in return, he had not concluded the piece without making him revolve on the wheel. But this shift of poetic justice, to atone for the representation of wickedness, does not take place in all his dramas. The bad frequently escape; lies and other knavish tricks are openly taken into protection, especially when he falsely attributes to them noble motives. He has also great command of that treacherous sophistry of the passions which gives things only one appearance. The following verse (''Hippol.'', 608) is notorious for its apology for perjury; indeed, it seems to express what casuists call mental reservation:\n‘My tongue took an oath, but my mind is unsworn.’\nIn the connexion in which this verse is spoken, it may indeed be justified, as far as regards the reason for which Aristophanes ridicules it in so many ways; but still the formula is pernicious on account of the turn which may be given it. Another sentiment of Euripides (''Phœniss.'', 534), ‘It is worth while committing injustice for the sake of empire, in other things it is proper to be just,’ was continually in the mouth of Cæsar, in order to make a wrong application of it. (''Sueton.'', ''Vit. Cæs.'', 30.—Compare ''Cic.'', ''de Off.'', 3, 21.)—Seductive enticements to the enjoyment of sensual love were another article of accusation against Euripides among the ancients. Thus, for example, it must excite our indignation when Hecuba, in order to stir up Agamemnon to punish Polymnestor, reminds him of the joys Cassandra had afforded him; who, having been taken in war, was his slave, according to the law of the heroic ages: she is willing to purchase revenge for a murdered son, by consenting to and ratifying the degradation of a daughter who is still alive. This poet was the first to take for the principal subjec- of a drama the wild passion of a Medea, or the unnatural love of a Phædra; as, otherwise, it may be easily understood, from the manners of the ancients, why love, which among them was far less ennobled by delicate feelings, played merely a subordinate part in their earlier tragedies. Notwithstanding the importance imparted to female characters, he is notorious for his hatred of women; and it cannot be denied, that he brings out a great multitude of sayings concerning the weaknesses of the female sex, and the superiority of men, as well as a great deal drawn from his experience in domestic relations, by which he doubtlessly intended to pay court to the men, who, although they did not compose the whole of the public to which he addressed himself, yet formed the most powerful portion of it. A cutting saying, as well as an epigram, of Sophocles (''Athen.'', 13, p. 558.—''Id. ib.'', p. 605), have been handed down to us, in which he explains the pretended hatred of Euripides for women by supposing that he had the opportunity of learning their frailty through his own unhallowed desires. In the whole of Euripides' method of delineating women, we may perceive, indeed,<noinclude><references/></noinclude>"
+}
