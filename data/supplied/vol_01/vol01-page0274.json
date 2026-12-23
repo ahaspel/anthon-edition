@@ -29,7 +29,7 @@
     "box": [
      128,
      188,
-     1378,
+     1387,
      1131
     ]
    },
@@ -40,7 +40,7 @@
     "box": [
      128,
      1131,
-     1378,
+     1381,
      2105
     ]
    },
@@ -51,7 +51,7 @@
     "box": [
      128,
      2105,
-     1378,
+     1380,
      3071
     ]
    },
@@ -62,7 +62,7 @@
     "box": [
      128,
      3071,
-     1378,
+     1381,
      3828
     ]
    },
@@ -73,7 +73,7 @@
     "box": [
      128,
      3828,
-     1378,
+     1385,
      4383
     ]
    },
@@ -82,10 +82,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1378,
-     181,
+     1373,
+     180,
      2712,
-     215
+     1249
     ]
    },
    {
@@ -93,8 +93,30 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1378,
-     215,
+     1372,
+     1249,
+     2712,
+     2261
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     2261,
+     2712,
+     3341
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     3341,
      2712,
      4383
     ]
@@ -103,23 +125,27 @@
   "readings": {
    "head": "{{RunningHeader|BEL||BEL}}",
    "c1s1": "gica. The Belgæ were of German extraction, and, according to Cæsar, the most warlike of the Gauls. The name ''Belgæ'' belongs to the Kymric idiom, in which, under the form ''Belgiaidd'', the radical of which is ''Belg'', it signifies “warlike.” (Compare ''Thicrry'', ''Histoire des Gaulois'', vol. 1, p. xxxvii., ''Introd.'')\n\n{{sc|Belgĭca}}, one of the four provinces of Gaul near the Rhine. (''Vid.'' Gallia.)\n\n{{sc|Belgĭum}}, a canton of Gallia Belgica, from which it is distinguished by Cæsar (''B. G.'', 5, 24), as a part from the whole, and to which he assigns the Bellovaci, to whom Hirtius adds the Atrebates. As the Ambiani were situated between the other two, they must also be included. These three tribes were the genuine Belgæ. (''Cæs.'', ''B. G.'', 5, 24.—''Hirt.'', 8, 46.)\n\n{{sc|Belĭdes}}, a surname given to the daughtersof Belus. (''Ovid'', ''Met.'', 4, 463.)",
-   "c1s2": "¶\n{{sc|Belīdes}}, a name applied to Palamedes, as descended from Belus. (''Virg.'', ''Æn.'', 2, 82.)\n\n{{sc|Belisāna}}, a Gallic deity, analogous to the Minerva of the Romans. (Compare ''Mone'', ''Geschichte der Heidenthums im Nordlichen Europa'', vol. 2, p. 419, ''in notis''.)\n\n{{sc|Belisarĭus}}, one of the greatest generals of his time, to whom the Emperor Justinian chiefly owed the splendour of his reign. Sprung from an obscure family in Thrace, Belisarius first served in the bodyguard of the emperor, but soon obtained the chief command of an army of 25,000 men, stationed on the Persian frontiers, and, A.D. 530, gained a complete victory over a Persian army not less than 40,000 strong. The next year, however, he lost a battle against the same enemy, wno had forced their way into Syria; the only battle which he lost during his whole career. He was recalled from the army, and",
+   "c1s2": "¶\n{{sc|Belīdes}}, a name applied to Palamedes, as descended from Belus. (''Virg.'', ''Æn.'', 2, 82.)\n\n{{sc|Belisāna}}, a Gallic deity, analogous to the Minerva of the Romans. (Compare ''Mone'', ''Geschichte der Heidenthums im Nordlichen Europa'', vol. 2, p. 419, ''in notis''.)\n\n{{sc|Belisarĭus}}, one of the greatest generals of his time, to whom the Emperor Justinian chiefly owed the splendour of his reign. Sprung from an obscure family in Thrace, Belisarius first served in the body-guard of the emperor, but soon obtained the chief command of an army of 25,000 men, stationed on the Persian frontiers, and, A.D. 530, gained a complete victory over a Persian army not less than 40,000 strong. The next year, however, he lost a battle against the same enemy, wno had forced their way into Syria; the only battle which he lost during his whole career. He was recalled from the army, and",
    "c1s3": "soon became, at home, the support of his master. In the year 532, civil commotions, proceeding from two rival parties, who called themselves the ''green'' and the ''blue'', and who caused great disorders in Constantinople, brought the life and reign of Justinian in the utmost peril, and Hypatius was already chosen emperor, when Belisarius, with a small body of faithful adherents, restored order. Justinian, with a view of conquering the dominions of Gelimer, king of the Vandals, sent Belisarius, with an army of 15,000 men, to Africa. After two victories, he secured the person and the treasures of the Vandal king. Gelimer was led in triumph through the streets of Constantinople, and Justinian ordered a medal to be struck, with the inscription ''Belisarius Gloria Romanorum'', which has descended to our times. By the dissensions existing in the royal family of the Ostrogoths in Italy, Justinian was induced to attempt the reduction of Italy and",
    "c1s4": "Rome under his sceptre. Belisarius vanquished Vitiges, king of the Goths, made him prisoner at Ravenna (A.D. 540), and conducted him, together with many other Goths, to Constantinople. The war in Italy against the Goths continued; but Belisarius, not being sufficiently supplied with money and troops by the emperor, demanded his recall (A.D. 548). He afterward commanded in the war against the Bulgarians, whom he conquered in the year 559. Upon his return to Constantinople, he was accused of having taken part in a conspiracy. But Justinian was convinced of his innocence, and is said to have restored to him his property and dignities, of which he had been deprived. Belisarius died A.D. 565. His history",
    "c1s5": "has been much coloured by the poets, and particularly by Marmontel, in his otherwise admirable politico-philosophical romance. According to his narrative, the emperor caused the eyes of the hero to be struck out, and Belisarius was compelled to beg his bread in the streets of Constantinople. Other writers say, that Justinian had him thrown into a prison, which is still shown under the appellation of the ''tower of Belisarius.'' From this tower he is reported to have let",
-   "c2s1": "",
-   "c2s2": ""
+   "c2s1": "down a bag fastened to a rope, and to have addressed the passengers in these words: “Give an obolus to Belisarius, whom virtue exalted, and envy has oppressed.” Of this, however, no contemporary writer makes any mention. Tzetzes, a slightly-esteemed writer of the 12th century, was the first who related this fable. Certain it is, that, through too great indulgence towards his wife Antonia, Belisarius was impelled to many acts of injustice, and that he evinced a servile submissiveness to the detestable Theodora, the wife of Justinian. (''Encyclop. Americ.'', vol. 1, p. 39, ''seqq.''—''Biogr. Univ.'', vol. 4, p. 82, ''seqq.'')\n\n{{sc|Bellerŏphon}} (Greek form {{sc|Bellerophontes}}), son of Glaucus and grandson of Sisyphus. His adventures form a pleasing episode in the Iliad (6, 144, ''seqq.''), where they are related to Diomede by Glaucus the grandson of Bellerophon. The gods had endowed this hero with manly vigour and beauty. Antea, the wife of Prœtus, king of Argos, fixed her",
+   "c2s2": "love upon him, and sought a corresponding return. But the virtuous youth rejecting all her advances, hate occupied the place of love in the bosom of the disappointed queen. She accused him to Prœtus of an attempt on her honour. The credulous king gave ear to her falsehood, but would not incur the reproach of putting to death a guest. He therefore sent Bellerophon to Lycia, to his father-in-law, the king of that country, giving him “deadly characters,” written in a sealed package, which he was to present to the king of Lycia, and which were to cause his death. Beneath the potent guidance of the gods, Bellerophon came to Lycia and the flowing Xanthus. Nine days the king entertained him, and slew nine oxen; and on the tenth he asked to see the token (σῆμα) which he had received from his son-in-law. When he had seen this, he resolved to comply with the desire of Prœtus; and he first sent his guest to slay the Chimæra, a monster, with the upper part a lion, the lower a ser-",
+   "c2s3": "pent, the middle a goat (χίμαιρα), and which breathed forth flaming fire. Depending on the aid of the gods, Bellerophon slew this monster, and then was ordered to go and fight the Solymi, and this, he said, was the severest combat he ever fought. He lastly slew the “manlike Amazons,” and, as he was returning, the king laid an ambush for him, composed of the bravest men of Lycia, of whom not one returned home, for Bellerophon slew them all. The king, now perceiving him to be of the race of the gods, kept him in Lycia, giving him his daughter and half the royal dignity, and the people bestowed upon him an ample temenus (τέμενος) of arable and plantation land. Falling at length under the displeasure of all the gods, he wandered alone in “the Plain of Wandering” (πεδίον ἀλήϊον), “consuming his soul, shunning the path of men.”—Later authorities tells us, that Bellerophon was at first named Hipponoös; but, having accidentally killed one of his relatives, some say a brother, named Bellerus, he thence derived his second name, which",
+   "c2s4": "meant “Slayer of Bellerus.” He was purified of the bloodshed by Prœtus, whose wife is also called Sthenobæa, and the king of Lycia is named Iobates. By the aid of the winged steed Pegasus, Bellerophon gained the victory over all whom Iobates sent him to encounter. Sthenobæa, hearing of his success, hung herself. Bellerophon at last attempted, by means of Pegasus, to ascend to heaven; but Jupiter, incensed at his boldness, sent an insect to sting the steed, which flung its rider to earth, where he wandered in solitude and melancholy until his death. (''Apollod.'', 2, 3, 1, ''seqq.''—''Pind.'', ''Isthm.'', 7, 63, ''seqq.''—''Hygin.'', ''fab.'', 57.—''Id.'', ''Poet. Astron.'', 2, 18.—''Schol. ad Il.'', 6, 155.—''Tzetz. ad Lycophr.'', 17.)—Though Homer makes no mention of Pegasus, this steed forms an essential part of the legend of Bellerophon. In the Theogony (v. 325) it is said of the Chimæra, that she was killed by Pegasus and the “good” (ἐσθλός),"
   },
   "figure_files": {},
   "figures": [],
   "across": [],
   "refused": [],
-  "unread": {
-   "c2s2": "errored: ErrorResponse(error=InvalidRequestError(message='messages.0.content.0.image.source.base64: image exceeds 10 MB maximum: 11135344 bytes > 10485760 bytes', type='invalid_request_error', details=None), request_id=None, type='error')"
-  },
+  "unread": {},
   "rejected": {},
   "disagreements": {
    "0": [
+    0,
+    1
+   ],
+   "2": [
     0,
     1
    ]
@@ -135,15 +161,15 @@
    },
    "text": {
     "batch": true,
-    "calls": 7,
-    "input_tokens": 7760,
-    "output_tokens": 2002,
+    "calls": 10,
+    "input_tokens": 15083,
+    "output_tokens": 4206,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 22169
+    "cache_read_input_tokens": 31670
    }
   },
   "captions_marked": true,
   "insets": {}
  },
- "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|BEL||BEL}}</noinclude>gica. The Belgæ were of German extraction, and, according to Cæsar, the most warlike of the Gauls. The name ''Belgæ'' belongs to the Kymric idiom, in which, under the form ''Belgiaidd'', the radical of which is ''Belg'', it signifies “warlike.” (Compare ''Thicrry'', ''Histoire des Gaulois'', vol. 1, p. xxxvii., ''Introd.'')\n\n{{sc|Belgĭca}}, one of the four provinces of Gaul near the Rhine. (''Vid.'' Gallia.)\n\n{{sc|Belgĭum}}, a canton of Gallia Belgica, from which it is distinguished by Cæsar (''B. G.'', 5, 24), as a part from the whole, and to which he assigns the Bellovaci, to whom Hirtius adds the Atrebates. As the Ambiani were situated between the other two, they must also be included. These three tribes were the genuine Belgæ. (''Cæs.'', ''B. G.'', 5, 24.—''Hirt.'', 8, 46.)\n\n{{sc|Belĭdes}}, a surname given to the daughtersof Belus. (''Ovid'', ''Met.'', 4, 463.)\n\n{{sc|Belīdes}}, a name applied to Palamedes, as descended from Belus. (''Virg.'', ''Æn.'', 2, 82.)\n\n{{sc|Belisāna}}, a Gallic deity, analogous to the Minerva of the Romans. (Compare ''Mone'', ''Geschichte der Heidenthums im Nordlichen Europa'', vol. 2, p. 419, ''in notis''.)\n\n{{sc|Belisarĭus}}, one of the greatest generals of his time, to whom the Emperor Justinian chiefly owed the splendour of his reign. Sprung from an obscure family in Thrace, Belisarius first served in the bodyguard of the emperor, but soon obtained the chief command of an army of 25,000 men, stationed on the Persian frontiers, and, A.D. 530, gained a complete victory over a Persian army not less than 40,000 strong. The next year, however, he lost a battle against the same enemy, wno had forced their way into Syria; the only battle which he lost during his whole career. He was recalled from the army, and soon became, at home, the support of his master. In the year 532, civil commotions, proceeding from two rival parties, who called themselves the ''green'' and the ''blue'', and who caused great disorders in Constantinople, brought the life and reign of Justinian in the utmost peril, and Hypatius was already chosen emperor, when Belisarius, with a small body of faithful adherents, restored order. Justinian, with a view of conquering the dominions of Gelimer, king of the Vandals, sent Belisarius, with an army of 15,000 men, to Africa. After two victories, he secured the person and the treasures of the Vandal king. Gelimer was led in triumph through the streets of Constantinople, and Justinian ordered a medal to be struck, with the inscription ''Belisarius Gloria Romanorum'', which has descended to our times. By the dissensions existing in the royal family of the Ostrogoths in Italy, Justinian was induced to attempt the reduction of Italy and Rome under his sceptre. Belisarius vanquished Vitiges, king of the Goths, made him prisoner at Ravenna (A.D. 540), and conducted him, together with many other Goths, to Constantinople. The war in Italy against the Goths continued; but Belisarius, not being sufficiently supplied with money and troops by the emperor, demanded his recall (A.D. 548). He afterward commanded in the war against the Bulgarians, whom he conquered in the year 559. Upon his return to Constantinople, he was accused of having taken part in a conspiracy. But Justinian was convinced of his innocence, and is said to have restored to him his property and dignities, of which he had been deprived. Belisarius died A.D. 565. His history has been much coloured by the poets, and particularly by Marmontel, in his otherwise admirable politico-philosophical romance. According to his narrative, the emperor caused the eyes of the hero to be struck out, and Belisarius was compelled to beg his bread in the streets of Constantinople. Other writers say, that Justinian had him thrown into a prison, which is still shown under the appellation of the ''tower of Belisarius.'' From this tower he is reported to have let<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|BEL||BEL}}</noinclude>gica. The Belgæ were of German extraction, and, according to Cæsar, the most warlike of the Gauls. The name ''Belgæ'' belongs to the Kymric idiom, in which, under the form ''Belgiaidd'', the radical of which is ''Belg'', it signifies “warlike.” (Compare ''Thicrry'', ''Histoire des Gaulois'', vol. 1, p. xxxvii., ''Introd.'')\n\n{{sc|Belgĭca}}, one of the four provinces of Gaul near the Rhine. (''Vid.'' Gallia.)\n\n{{sc|Belgĭum}}, a canton of Gallia Belgica, from which it is distinguished by Cæsar (''B. G.'', 5, 24), as a part from the whole, and to which he assigns the Bellovaci, to whom Hirtius adds the Atrebates. As the Ambiani were situated between the other two, they must also be included. These three tribes were the genuine Belgæ. (''Cæs.'', ''B. G.'', 5, 24.—''Hirt.'', 8, 46.)\n\n{{sc|Belĭdes}}, a surname given to the daughtersof Belus. (''Ovid'', ''Met.'', 4, 463.)\n\n{{sc|Belīdes}}, a name applied to Palamedes, as descended from Belus. (''Virg.'', ''Æn.'', 2, 82.)\n\n{{sc|Belisāna}}, a Gallic deity, analogous to the Minerva of the Romans. (Compare ''Mone'', ''Geschichte der Heidenthums im Nordlichen Europa'', vol. 2, p. 419, ''in notis''.)\n\n{{sc|Belisarĭus}}, one of the greatest generals of his time, to whom the Emperor Justinian chiefly owed the splendour of his reign. Sprung from an obscure family in Thrace, Belisarius first served in the body-guard of the emperor, but soon obtained the chief command of an army of 25,000 men, stationed on the Persian frontiers, and, A.D. 530, gained a complete victory over a Persian army not less than 40,000 strong. The next year, however, he lost a battle against the same enemy, wno had forced their way into Syria; the only battle which he lost during his whole career. He was recalled from the army, and soon became, at home, the support of his master. In the year 532, civil commotions, proceeding from two rival parties, who called themselves the ''green'' and the ''blue'', and who caused great disorders in Constantinople, brought the life and reign of Justinian in the utmost peril, and Hypatius was already chosen emperor, when Belisarius, with a small body of faithful adherents, restored order. Justinian, with a view of conquering the dominions of Gelimer, king of the Vandals, sent Belisarius, with an army of 15,000 men, to Africa. After two victories, he secured the person and the treasures of the Vandal king. Gelimer was led in triumph through the streets of Constantinople, and Justinian ordered a medal to be struck, with the inscription ''Belisarius Gloria Romanorum'', which has descended to our times. By the dissensions existing in the royal family of the Ostrogoths in Italy, Justinian was induced to attempt the reduction of Italy and Rome under his sceptre. Belisarius vanquished Vitiges, king of the Goths, made him prisoner at Ravenna (A.D. 540), and conducted him, together with many other Goths, to Constantinople. The war in Italy against the Goths continued; but Belisarius, not being sufficiently supplied with money and troops by the emperor, demanded his recall (A.D. 548). He afterward commanded in the war against the Bulgarians, whom he conquered in the year 559. Upon his return to Constantinople, he was accused of having taken part in a conspiracy. But Justinian was convinced of his innocence, and is said to have restored to him his property and dignities, of which he had been deprived. Belisarius died A.D. 565. His history has been much coloured by the poets, and particularly by Marmontel, in his otherwise admirable politico-philosophical romance. According to his narrative, the emperor caused the eyes of the hero to be struck out, and Belisarius was compelled to beg his bread in the streets of Constantinople. Other writers say, that Justinian had him thrown into a prison, which is still shown under the appellation of the ''tower of Belisarius.'' From this tower he is reported to have let down a bag fastened to a rope, and to have addressed the passengers in these words: “Give an obolus to Belisarius, whom virtue exalted, and envy has oppressed.” Of this, however, no contemporary writer makes any mention. Tzetzes, a slightly-esteemed writer of the 12th century, was the first who related this fable. Certain it is, that, through too great indulgence towards his wife Antonia, Belisarius was impelled to many acts of injustice, and that he evinced a servile submissiveness to the detestable Theodora, the wife of Justinian. (''Encyclop. Americ.'', vol. 1, p. 39, ''seqq.''—''Biogr. Univ.'', vol. 4, p. 82, ''seqq.'')\n\n{{sc|Bellerŏphon}} (Greek form {{sc|Bellerophontes}}), son of Glaucus and grandson of Sisyphus. His adventures form a pleasing episode in the Iliad (6, 144, ''seqq.''), where they are related to Diomede by Glaucus the grandson of Bellerophon. The gods had endowed this hero with manly vigour and beauty. Antea, the wife of Prœtus, king of Argos, fixed her love upon him, and sought a corresponding return. But the virtuous youth rejecting all her advances, hate occupied the place of love in the bosom of the disappointed queen. She accused him to Prœtus of an attempt on her honour. The credulous king gave ear to her falsehood, but would not incur the reproach of putting to death a guest. He therefore sent Bellerophon to Lycia, to his father-in-law, the king of that country, giving him “deadly characters,” written in a sealed package, which he was to present to the king of Lycia, and which were to cause his death. Beneath the potent guidance of the gods, Bellerophon came to Lycia and the flowing Xanthus. Nine days the king entertained him, and slew nine oxen; and on the tenth he asked to see the token (σῆμα) which he had received from his son-in-law. When he had seen this, he resolved to comply with the desire of Prœtus; and he first sent his guest to slay the Chimæra, a monster, with the upper part a lion, the lower a serpent, the middle a goat (χίμαιρα), and which breathed forth flaming fire. Depending on the aid of the gods, Bellerophon slew this monster, and then was ordered to go and fight the Solymi, and this, he said, was the severest combat he ever fought. He lastly slew the “manlike Amazons,” and, as he was returning, the king laid an ambush for him, composed of the bravest men of Lycia, of whom not one returned home, for Bellerophon slew them all. The king, now perceiving him to be of the race of the gods, kept him in Lycia, giving him his daughter and half the royal dignity, and the people bestowed upon him an ample temenus (τέμενος) of arable and plantation land. Falling at length under the displeasure of all the gods, he wandered alone in “the Plain of Wandering” (πεδίον ἀλήϊον), “consuming his soul, shunning the path of men.”—Later authorities tells us, that Bellerophon was at first named Hipponoös; but, having accidentally killed one of his relatives, some say a brother, named Bellerus, he thence derived his second name, which meant “Slayer of Bellerus.” He was purified of the bloodshed by Prœtus, whose wife is also called Sthenobæa, and the king of Lycia is named Iobates. By the aid of the winged steed Pegasus, Bellerophon gained the victory over all whom Iobates sent him to encounter. Sthenobæa, hearing of his success, hung herself. Bellerophon at last attempted, by means of Pegasus, to ascend to heaven; but Jupiter, incensed at his boldness, sent an insect to sting the steed, which flung its rider to earth, where he wandered in solitude and melancholy until his death. (''Apollod.'', 2, 3, 1, ''seqq.''—''Pind.'', ''Isthm.'', 7, 63, ''seqq.''—''Hygin.'', ''fab.'', 57.—''Id.'', ''Poet. Astron.'', 2, 18.—''Schol. ad Il.'', 6, 155.—''Tzetz. ad Lycophr.'', 17.)—Though Homer makes no mention of Pegasus, this steed forms an essential part of the legend of Bellerophon. In the Theogony (v. 325) it is said of the Chimæra, that she was killed by Pegasus and the “good” (ἐσθλός),<noinclude><references/></noinclude>"
 }

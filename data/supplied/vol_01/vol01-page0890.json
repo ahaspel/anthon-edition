@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 890,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n889",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n889",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1388,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     127,
+     1,
+     2716,
+     233
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     127,
+     228,
+     1346,
+     860
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     127,
+     860,
+     1344,
+     1562
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     127,
+     1562,
+     1344,
+     2374
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     127,
+     2374,
+     1349,
+     3344
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     127,
+     3344,
+     1355,
+     4413
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     233,
+     2716,
+     1130
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     1130,
+     2716,
+     2210
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     2210,
+     2716,
+     3129
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1340,
+     3129,
+     2716,
+     3771
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     3771,
+     2716,
+     4413
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NAS||NAU}}",
+   "c1s1": "app ies the epithet “Narycian” to the Locri who settled in Italy, as having been of the Opuntian stock. (''Æn.'', 3, 396.)\n\n{{sc|Nasamōnes}}, a people of Africa, to the southeast of Cyrenaïca, and extending along the coast as far as the middle of the Syrtis Major. (Compare ''Herod.'', 4, 172.) They were a roving race, uncivilized in their habits, and noted for their robberies in the case of all vessels thrown on the quicksands. They plundered the cargoes and sold the crews as slaves, and hence Lucan (9, 444) remarks of them, that, without a sin-",
+   "c1s2": "gle vessel ever seeking their shores, they yet carried on a traffic with all the world. Augustus ordered an expedition to be sent against them, both in consequence of their numerous robberies, and because they had put to death a Roman prefect. They were soon conquered; and Dionysius Periegetes (v. 208) speaks of the “deserted dwellings of the destroyed Nasamones” (ἐρημωθέντα μέλαθρα ἀποφθιμένων Νασαμώνων). They were not, however, completely destroyed, for we find the race again appearing in their former places of abode, and resuming their former habits of plunder, until in the reign of Domitian they were completely chased away from the coast into the desert. (''Euseb.'', ''Chron.'', ''Ol.'',",
+   "c1s3": "216, 2.—''Josephus'', ''Bell.'', 2, 16.)—Some mention has been made, in another part of this work (''vid.'' Africa, page 81, col. 1), of a journey performed through part of the interior of Africa by certain young men of the Nasamones; and the opinions of some able writers have been given on this subject. The following remarks, however, of a late critic may be compared with what is stated under the article Niger. “Herodotus says that the Nasamones went through the deserts of Libya; and that he may not be misunderstood as to what he means by Libya, which is sometimes put for Africa, he states distinctly that it extends from Egypt to the promontory of Soloeis, where it terminates; that it is inhabited by various nations besides the Grecians and Phœnicians; that, next to this, the country is abandon-",
+   "c1s4": "ed to beasts of prey, and that all beyond is desert; that the young Nasamones, having passed the desert of Libya (not Sahara), came to a region with trees, on which were perched men of little stature; that they were conducted by them over morasses to a city on a great river, running from the west towards the rising sun; that the people were black, and enchanters, &c. Now it is perfectly clear to us that the country alluded to by Herodotus was no other than Mauritania, and that the notion of their having crossed the great desert, and reached the Niger about Timbuctoo, is founded entirely on a misrepresentation of his quoters and editors, some of whom make the course of the young men to have been ''southwest'', contrary to what Herodotus says, and for no other reason that we can devise but that such a course was required to bring them to a predetermined city and river, known to the moderns, but not to Herodotus. Herodotus, however, sanctions no",
+   "c1s5": "such notion; he distinctly states, on the contrary, that they proceeded to the west, πρὸς Ζέφυρον ἄνεμον, words that are never applied to any portion of the compass lying between west and south, the word ''Zephyrus'', in Latin as well as in Greek, being used exclusively for west, and Λίψ generally for ''southwest.'' If we will only let Herodotus tell his own story, we shall find in those parts of the Emperor of Morocco’s dominions, situated between the Great Atlas and the Sahara, plenty of rivers, two of them, the ''Tafilet'' and the ''Ad-judi'', both running to the east, and both ''great'' rivers in the eyes of men who had never witnessed a running stream; we shall also find cities and towns, intervening deserts, morasses, sands, and black men of small stature, the modern Berbers, the ancient Melanogætuli, ''omnes colore nigri'', to answer the description of Herodotus; who says, moreover, that ''his'' river, which he calls the Nile, not only descends from Libya, but traverses ''all'' Libya, dividing that country in",
+   "c2s1": "the midst. Pliny’s information is still more explicit, and tends to corroborate our suggestion. He tells us that Suetonius Paulinus, the Roman general, after crossing the western Atlas, and a black, dirty plain beyond it (dry morass or peat-moss, of which we understand there is plenty), fell in with a river running to the eastward, which he (Pliny) calls the Niger, probably from the black people or the black soil, and which is stated to lose itself in the sands; and which, according to Pliny, emerging again, flows on to the eastward, divides the Libyans from the Ethiopians, and finally falls into the Nile. Now the ''Tafilet'', which flows from the southern side of the snowy Atlas, crossed by the Roman general, runs in an eastern course, and loses itself in the sands; and the ''Ad-judi'', which rises from the same side, or the Central Atlas",
+   "c2s2": "(in Mauritania Cæsariensis), and runs easterly into the lake Melgig, might very well be considered by Pliny as the continuation of the ''Tafilet'' or his Niger; and it is sufficiently remarkable that this river, or some other of the numerous streams in the neighbourhood, should, according to Leo Africanus, be called the Ghir, which, it seems, is a native name. Here, then, we have at once the foundation for the Geir and Nigeir of Ptolemy, supplied to him by Pliny.” (''Quarterly Review'', No. 82, p. 233, ''seqq.'')\n\n{{sc|Nasīca}}, I. a surname of one of the Scipios. (''Vid.'' Scipio V.)—II. A character delineated by Horace in one of his satires. Nasica, a mean and avaricious man, marries his daughter to Coranus, who was a creditor of his, in the hope that his new son-in-law will either forgive him the debt at once, or else will leave him a legacy to that amount in his will, which would, of course, be a virtual release. He is disappointed in both these expectations. Coranus makes his will and hands it to his father-in-law, with a re-",
+   "c2s3": "quest that he will read it: the latter, after repeatedly declining so to do, at last consents, and finds, to his surprise and mortification, no mention made in the instrument of any bequest to him or his. (''Horat.'', ''Sat.'', 2, 5, 65.)\n\n{{sc|Nasidiēnus}} (by synæresis Nasid-yenus, a quadrisyllable), a character satirized by Horace. Under this feigned name the poet describes an entertainer of bad taste and mean habits affecting the manners of the higher classes. (''Sat.'', 2, 8.)\n\n{{sc|Naso}}. ''Vid.'' Ovidius.\n\n{{sc|Nasus}} or {{sc|Nesus}}, a town or fortress near Œniadæ in Acarnania. The name evidently implies an insular situation. Livy (26, 24; 38, 11) writes it Naxos; but that is probably a false reading. From the accounts of ancient writers, Nasos seems always to have been included with Œniadæ in the cessions of",
+   "c2s4": "the latter place, made by the Romans first to the Ætolians, and afterward to the Acarnanians. (''Polyb.'', 9, 2.) If ''Trigardon'' be not Œniadæ, it may represent Nasos, which was probably the port and arsenal of Œniadæ; and, though now joined to the continent, might very well have been an island in ancient times. (''Cramer’s Anc. Greece'', vol. 2, p. 26.)\n\n{{sc|Natĭso}}, a river of Venetia, in Cisalpine Gaul, rising in the Alps, and falling into the Adriatic near Aquileia. It is now the ''Natisone''. Modern critics, however, are divided in opinion as to the identity of the ''Natisone'' with the Natiso, which Strabo and other ancient wri-",
+   "c2s5": "ters place close to Aquileia; as the ''Natisone'' is now some miles distant from the ruins of that city. The most probable supposition is, that some change has taken place in the bed of the river. (''Cramer’s Anc. Italy'', vol. 2, p. 129.)\n\n{{sc|Naucrătis}}, a city of Egypt, in the Delta, and belonging to the Saïtic nome. It was situate on the Canopic arm of the Nile, to the south of Metelis and northwest of Saïs. Strabo informs us (802) that, in the time of Psammitichus, a body of Milesians landed at the Bolbitine mouth of the river, and built there a"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15323,
+    "output_tokens": 3147,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|NAS||NAU}}</noinclude>app ies the epithet “Narycian” to the Locri who settled in Italy, as having been of the Opuntian stock. (''Æn.'', 3, 396.)\n\n{{sc|Nasamōnes}}, a people of Africa, to the southeast of Cyrenaïca, and extending along the coast as far as the middle of the Syrtis Major. (Compare ''Herod.'', 4, 172.) They were a roving race, uncivilized in their habits, and noted for their robberies in the case of all vessels thrown on the quicksands. They plundered the cargoes and sold the crews as slaves, and hence Lucan (9, 444) remarks of them, that, without a single vessel ever seeking their shores, they yet carried on a traffic with all the world. Augustus ordered an expedition to be sent against them, both in consequence of their numerous robberies, and because they had put to death a Roman prefect. They were soon conquered; and Dionysius Periegetes (v. 208) speaks of the “deserted dwellings of the destroyed Nasamones” (ἐρημωθέντα μέλαθρα ἀποφθιμένων Νασαμώνων). They were not, however, completely destroyed, for we find the race again appearing in their former places of abode, and resuming their former habits of plunder, until in the reign of Domitian they were completely chased away from the coast into the desert. (''Euseb.'', ''Chron.'', ''Ol.'', 216, 2.—''Josephus'', ''Bell.'', 2, 16.)—Some mention has been made, in another part of this work (''vid.'' Africa, page 81, col. 1), of a journey performed through part of the interior of Africa by certain young men of the Nasamones; and the opinions of some able writers have been given on this subject. The following remarks, however, of a late critic may be compared with what is stated under the article Niger. “Herodotus says that the Nasamones went through the deserts of Libya; and that he may not be misunderstood as to what he means by Libya, which is sometimes put for Africa, he states distinctly that it extends from Egypt to the promontory of Soloeis, where it terminates; that it is inhabited by various nations besides the Grecians and Phœnicians; that, next to this, the country is abandoned to beasts of prey, and that all beyond is desert; that the young Nasamones, having passed the desert of Libya (not Sahara), came to a region with trees, on which were perched men of little stature; that they were conducted by them over morasses to a city on a great river, running from the west towards the rising sun; that the people were black, and enchanters, &c. Now it is perfectly clear to us that the country alluded to by Herodotus was no other than Mauritania, and that the notion of their having crossed the great desert, and reached the Niger about Timbuctoo, is founded entirely on a misrepresentation of his quoters and editors, some of whom make the course of the young men to have been ''southwest'', contrary to what Herodotus says, and for no other reason that we can devise but that such a course was required to bring them to a predetermined city and river, known to the moderns, but not to Herodotus. Herodotus, however, sanctions no such notion; he distinctly states, on the contrary, that they proceeded to the west, πρὸς Ζέφυρον ἄνεμον, words that are never applied to any portion of the compass lying between west and south, the word ''Zephyrus'', in Latin as well as in Greek, being used exclusively for west, and Λίψ generally for ''southwest.'' If we will only let Herodotus tell his own story, we shall find in those parts of the Emperor of Morocco’s dominions, situated between the Great Atlas and the Sahara, plenty of rivers, two of them, the ''Tafilet'' and the ''Ad-judi'', both running to the east, and both ''great'' rivers in the eyes of men who had never witnessed a running stream; we shall also find cities and towns, intervening deserts, morasses, sands, and black men of small stature, the modern Berbers, the ancient Melanogætuli, ''omnes colore nigri'', to answer the description of Herodotus; who says, moreover, that ''his'' river, which he calls the Nile, not only descends from Libya, but traverses ''all'' Libya, dividing that country in the midst. Pliny’s information is still more explicit, and tends to corroborate our suggestion. He tells us that Suetonius Paulinus, the Roman general, after crossing the western Atlas, and a black, dirty plain beyond it (dry morass or peat-moss, of which we understand there is plenty), fell in with a river running to the eastward, which he (Pliny) calls the Niger, probably from the black people or the black soil, and which is stated to lose itself in the sands; and which, according to Pliny, emerging again, flows on to the eastward, divides the Libyans from the Ethiopians, and finally falls into the Nile. Now the ''Tafilet'', which flows from the southern side of the snowy Atlas, crossed by the Roman general, runs in an eastern course, and loses itself in the sands; and the ''Ad-judi'', which rises from the same side, or the Central Atlas (in Mauritania Cæsariensis), and runs easterly into the lake Melgig, might very well be considered by Pliny as the continuation of the ''Tafilet'' or his Niger; and it is sufficiently remarkable that this river, or some other of the numerous streams in the neighbourhood, should, according to Leo Africanus, be called the Ghir, which, it seems, is a native name. Here, then, we have at once the foundation for the Geir and Nigeir of Ptolemy, supplied to him by Pliny.” (''Quarterly Review'', No. 82, p. 233, ''seqq.'')\n\n{{sc|Nasīca}}, I. a surname of one of the Scipios. (''Vid.'' Scipio V.)—II. A character delineated by Horace in one of his satires. Nasica, a mean and avaricious man, marries his daughter to Coranus, who was a creditor of his, in the hope that his new son-in-law will either forgive him the debt at once, or else will leave him a legacy to that amount in his will, which would, of course, be a virtual release. He is disappointed in both these expectations. Coranus makes his will and hands it to his father-in-law, with a request that he will read it: the latter, after repeatedly declining so to do, at last consents, and finds, to his surprise and mortification, no mention made in the instrument of any bequest to him or his. (''Horat.'', ''Sat.'', 2, 5, 65.)\n\n{{sc|Nasidiēnus}} (by synæresis Nasid-yenus, a quadrisyllable), a character satirized by Horace. Under this feigned name the poet describes an entertainer of bad taste and mean habits affecting the manners of the higher classes. (''Sat.'', 2, 8.)\n\n{{sc|Naso}}. ''Vid.'' Ovidius.\n\n{{sc|Nasus}} or {{sc|Nesus}}, a town or fortress near Œniadæ in Acarnania. The name evidently implies an insular situation. Livy (26, 24; 38, 11) writes it Naxos; but that is probably a false reading. From the accounts of ancient writers, Nasos seems always to have been included with Œniadæ in the cessions of the latter place, made by the Romans first to the Ætolians, and afterward to the Acarnanians. (''Polyb.'', 9, 2.) If ''Trigardon'' be not Œniadæ, it may represent Nasos, which was probably the port and arsenal of Œniadæ; and, though now joined to the continent, might very well have been an island in ancient times. (''Cramer’s Anc. Greece'', vol. 2, p. 26.)\n\n{{sc|Natĭso}}, a river of Venetia, in Cisalpine Gaul, rising in the Alps, and falling into the Adriatic near Aquileia. It is now the ''Natisone''. Modern critics, however, are divided in opinion as to the identity of the ''Natisone'' with the Natiso, which Strabo and other ancient writers place close to Aquileia; as the ''Natisone'' is now some miles distant from the ruins of that city. The most probable supposition is, that some change has taken place in the bed of the river. (''Cramer’s Anc. Italy'', vol. 2, p. 129.)\n\n{{sc|Naucrătis}}, a city of Egypt, in the Delta, and belonging to the Saïtic nome. It was situate on the Canopic arm of the Nile, to the south of Metelis and northwest of Saïs. Strabo informs us (802) that, in the time of Psammitichus, a body of Milesians landed at the Bolbitine mouth of the river, and built there a<noinclude><references/></noinclude>"
+}

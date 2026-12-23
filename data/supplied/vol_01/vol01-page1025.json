@@ -8,8 +8,8 @@
   "model": "claude-opus-5-5",
   "transcribed": "2026-12-23",
   "fetched_by": "ahaspel",
-  "angle": -0.1,
-  "column_width": 1357,
+  "angle": -0.2,
+  "column_width": 1354,
   "items": [
    {
     "name": "head",
@@ -18,8 +18,8 @@
     "box": [
      0,
      0,
-     2661,
-     238
+     2659,
+     230
     ]
    },
    {
@@ -28,9 +28,9 @@
     "column": 1,
     "box": [
      0,
-     238,
-     1320,
-     4360
+     229,
+     1325,
+     1157
     ]
    },
    {
@@ -39,9 +39,42 @@
     "column": 1,
     "box": [
      0,
-     4360,
+     1157,
+     1322,
+     2018
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2018,
      1320,
-     4488
+     2874
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2874,
+     1322,
+     3303
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3303,
+     1334,
+     4392
     ]
    },
    {
@@ -49,10 +82,10 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1320,
-     237,
-     2661,
-     4365
+     1314,
+     230,
+     2659,
+     1321
     ]
    },
    {
@@ -60,19 +93,46 @@
     "kind": "text",
     "column": 2,
     "box": [
-     1320,
-     4365,
-     2661,
-     4488
+     1312,
+     1321,
+     2659,
+     2395
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1312,
+     2395,
+     2659,
+     3468
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1317,
+     3468,
+     2659,
+     4392
     ]
    }
   ],
   "readings": {
    "head": "{{RunningHeader|PERSEUS.||PERSEUS.}}",
-   "c1s1": "erated Andromeda from the sea-monster, and then returned with the Gorgon’s head to the island of Seriphus. This head he gave to Minerva, who set it in the middle of her shield. The remainder of his history, up to the death of Acrisius, is given elsewhere. (''Vid.'' Danaë, and Acrisius.) After the unlooked-for fulfilment of the oracle, in the accidental homicide of his grandfather, Perseus, feeling ashamed to take the inheritance of one who had died by his means, proposed an exchange of dominions with Megapenthes, the son of Proetus, and thenceforward reigned at Tiryns. He afterward built and fortified Mycenæ and Midea. (''Apollod.'', 2, 4, 2, ''seqq.''—''Schol. ad Apoll. Rhod.'', 4, 1091, 1515.—''Keightley’s Mythology'', p. 415, ''seqq.'')—We now come to the explanation of the whole legend. The Perseus of the Greeks is nothing more than a modification of the Persian Mithras (''Creuzer, Symbolik, par Guigniaut'', vol. 1, p. 368, ''in notis''), and a piece of ancient sculpture on one of the gates of the citadel of Mycenæ fully confirms the analogy. (''Guigniaut, l. c.''—''Gell, Specimens of Ancient Sculpture, Lond.'', 1810.—''Id.'', ''Itinerary of Greece'', p. 35, ''seqq.''—''Knight, Carm. Homeric. Prolegom'', 58, p. 31.)—Perseus, however, if we consult his genealogy as transmitted to us by the mythographers, will appear to have still more relation to Egypt than to Asia. Descended from the ancient Inachus, the father of Phoroneus and Io, we see his family divide itself at first into two branches. From Phoroneus sprang Sparton, Apis-Serapis, and the Argive Niobe. The union of Io and Jupiter produced Epaphus, Belus, Danaüs, and, omitting some intermediate names, Acrisius, Danaë, and the heroic Perseus. If we examine closely the import of the names that form both branches of this completely mythic genealogy, we shall discover an evident allusion to Mithriac ideas and symbols. For example, ''Sparton'' has reference to the sowing of seed; ''Apis'', become ''Serapis'', is the god-bull upon or under the earth; ''Io'' is the lowing heifer, wandering over the whole earth, and at last held captive; ''Epaphus'', another and Græcised name of Apis, is the sacred bull, the representative of all the bulls in Egypt; Belus is the Sun king both in Asia and Egypt, &c. It is in the person, however, of Perseus that all these scattered rays are in some degree concentrated. The name of his mother Danaë would seem to have reference to the earth in a dry and arid state. Jupiter, descending in a shower of gold, impregnating and rendering her the mother of Perseus, is Mithras, or the golden Sun, fertilizing the earth. Perseus, coming forth from the court of the king of the shades (''Polydectes'', the “all-recipient;” πολὺς and δέχομαι), proceeds under the protection of the goddess Minerva, holding in his hand the ''harpé'' (ἅρπη), symbol of fertility, to combat in the West the impure and steril Gorgons: after this, returning to the East, he delivers Andromeda from the sea-monster, and becomes the parent of a hero of light, another Perses, a son resembling his sire. Having returned victorious to Argolis, he builds, by the aid of the Cyclopes subterranean workmen whom he leads in his train, a new city; Mycenæ, the name of which, according to different traditions, had reference either to the lowings of Io, or to the Gorgons mourning for the fate of their sister (μύκη, “''lowing'':” μυκάομαι, -ῶμαι, “''to low.''”—Μυκῆναι). Others, again, derive the appellation from the scabbard (μύκης) of the hero’s sword, which fell upon the spot; and others, again, from a mushroom (μύκης) torn up by Perseus when suffering from thirst, and which yielded a refreshing supply of water in the place it had occupied. (''Pausan.'', 2, 16.—''Plut.'', ''de flum.'', 18, p. 1034, ''ed. Wytt.'') In all these there is more or less of mystic meaning, the leading idea being still that of the earth; just as in the legend which makes Perseus to have killed Acrisius (the “confused,” “dark,” or “gloomy one,” ἀ and κρίνω), there is an evident allu-",
-   "c1s2": "I output nothing, since the strip is blank paper with no printed text.",
-   "c2s1": "sion in the discus, by which the blow was given, to the orb of the sun.—If now we closely compare the principal features of these legends with the essential symbols presented by the Mithriac bas-reliefs, we cannot but discover, as well in the myths as in the sculptures of Mycenæ, a wonderful accordance with these symbols. The Argive fables tell of a heifer, a heifer lowing and distracted by pain. An allusion to the sword plunged into the bosom of the earth (represented by the heifer and by the Mithriac bull) is preserved in the legend of the scabbard that fell to the earth, and gave name to the city of which it presaged the founding. The shower of gold, the mushroom, and the never-ending stream of water, of which this last is the pledge, are emblems of the solar emanations, the signs of terrestrial fertility, and all Mithriac ideas. The Gorgons have reference to the moon, regarded as a dark body; and in the early language of Greece the moon was called γοργόνιον, in allusion to the dark face believed to be seen in it. (''Clem. Alex.'', ''Strom.'', 5, p. 667.) They typify the natural impurity of this planet, and which the energies of the sun (Mithras-Perseus, armed with his golden sword) are to remove, and to give purity in its stead. Here, then, at the very foundation of the mythus, we find ideas of purification. Perseus, and Hercules who descends from him, are purifiers in heaven and on earth. They purify the stains of evil by force and by the shedding of blood. They are just murderers; and the wings given in preference to Perseus enter into this general conception. (''Olympiodor.'', ''Comment. in Alcib.'', 1, p. 156, ''seqq.'', ''ed. Creuzer.'') Both, assuming an aspect more and more moral, end with intermingling themselves in human history; and thus Perseus, according to one tradition, put to death the sensual and voluptuous Sardanapalus. (''Malal.'', ''Chron.'', 21, ''Oxon.''—''Suid.'', ''s. v.'' Σαρδαν.—''Reines.'', ''Obs. in Suid.'', p. 222, ''ed. Müller.'') This brings us to consider the numerous points of approximation, acknowledged to exist even by the ancient writers themselves, between the Greek hero Perseus and various countries of antiquity, such as Asia Minor, Colchis, Assyria, and Persia. At Tarsus in Cilicia, of which city both Perseus and Sardanapalus passed as the founders, the first was worshipped as a god, and very probably the second also. (''Hellanic.'', ''frag.'', p. 92, ''ed. Sturz'', ''ad loc.''—''Dio Chrysost.'', ''Orat.'', 32, p. 24, ''seqq.'', ''ed. Reiske.''—''Amm. Marcell.'', 14, 8.) The name of Perseus (or Perses) is found in the solar genealogies of Colchis. (''Hesiod'', ''Theog.'', tab. 5, p. 164, ''ed. Wolf.''—''Apollod.'', 1, 9, 1.—''Diod. Sic.'', 4, 45.) Perses, the son of Perseus and Andromeda, was, according to Hellanicus, the author of civilization in the district of Persia called Artæa. (''Fragm.'', p. 94.) Herodotus also was acquainted with the traditions which, emanating originally from Persia itself, claimed Perseus for Assyria (6, 54). Finally, in the place of Perses, it is Achæmenes (Djemschid) whom the ancient expounders of Plato make to have sprung from Perseus and Andromeda. (''Olympiodor.'', ''l. c.'', p. 151, ''Coll.'', 157.—''Schol. Plat.'', ''Alcib.'', 1, p. 75, ''ed. Ruhnken.'') We have here, under the form of a Greek genealogy, the fundamental idea of the worship of Mithras: the beam of fire which the sun plunges into the bosom of the earth, produces a solar hero, who in his turn becomes the parent of one connected with agriculture. Djemschid-Perses, the chief and model of the dynasty of the Achæmenides, was the first to open the soil of Persia with the same golden sword wielded by Perseus and Mithras, and which is nothing else but an emblem of the penetrating and fertilizing rays of the luminary of day. If Perseus, however, seems, by his father or his primitive type, to have reference to Asia, on the mother’s side he is connected with Egypt, the native country of Danaüs and the Danaïdes. (''Herod.'', 2, 91, 171.—''Apollod.'', 2, 1, 4.) At Chemmis he had a temple and statue; and as Tarsus, where he was",
-   "c2s2": ""
+   "c1s1": "erated Andromeda from the sea-monster, and then returned with the Gorgon’s head to the island of Seriphus. This head he gave to Minerva, who set it in the middle of her shield. The remainder of his history, up to the death of Acrisius, is given elsewhere. (''Vid.'' Danaë, and Acrisius.) After the unlooked-for fulfilment of the oracle, in the accidental homicide of his grandfather, Perseus, feeling ashamed to take the inheritance of one who had died by his means, proposed an exchange of dominions with Megapenthes, the son of Proetus, and thenceforward reigned at Tiryns. He afterward built and fortified Mycenæ and Midea. (''Apollod.'', 2, 4, 2, ''seqq.''—''Schol. ad Apoll. Rhod.'', 4, 1091, 1515.—''Keightley’s Mythology'', p. 415, ''seqq.'')—We now come to the explanation of the whole legend. The Perseus of the Greeks is nothing more than a modification of the Persian Mithras (''Creu-''",
+   "c1s2": "''zer'', ''Symbolik'', ''par Guigniaut'', vol. 1, p. 368, ''in notis''), and a piece of ancient sculpture on one of the gates of the citadel of Mycenæ fully confirms the analogy. (''Guigniaut'', ''l. c.''—''Gell'', ''Specimens of Ancient Sculpture'', ''Lond.'', 1810.—''Id.'', ''Itinerary of Greece'', p. 35, ''seqq.''—''Knight'', ''Carm. Homeric. Prolegom'', 58, p. 31.)—Perseus, however, if we consult his genealogy as transmitted to us by the mythographers, will appear to have still more relation to Egypt than to Asia. Descended from the ancient Inachus, the father of Phoroneus and Io, we see his family divide itself at first into two branches. From Phoroneus sprang Sparton, Apis-Serapis, and the Argive Niobe. The union of Io and Jupiter produced Epaphus, Belus, Danaüs, and, omitting some intermediate names, Acrisius, Danaë, and the heroic Perseus. If we examine",
+   "c1s3": "closely the import of the names that form both branches of this completely mythic genealogy, we shall discover an evident allusion to Mithriac ideas and symbols. For example, ''Sparton'' has reference to the sowing of seed; ''Apis'', become ''Serapis'', is the god-bull upon or under the earth; ''Io'' is the lowing heifer, wandering over the whole earth, and at last held captive; ''Epaphus'', another and Græcised name of Apis, is the sacred bull, the representative of all the bulls in Egypt; Belus is the Sun king both in Asia and Egypt, &c. It is in the person, however, of Perseus that all these scattered rays are in some degree concentrated. The name of his mother Danaë would seem to have reference to the earth in a dry and arid state. Jupiter, descending in a shower of gold, impregnating and rendering her the mother of Perseus, is Mithras,",
+   "c1s4": "or the golden Sun, fertilizing the earth. Perseus, coming forth from the court of the king of the shades (''Polydectes'', the “all-recipient ;” πολύς and δέχομαι), proceeds under the protection of the goddess Minerva, holding in his hand the ''harpé'' (ἅρπη), symbol of fertility, to combat in the West the impure and steril Gorgons : after this, returning to the East, he delivers Andromeda from the sea-monster, and becomes the pa-",
+   "c1s5": "rent of a hero of light, another Perses, a son resembling his sire. Having returned victorious to Argolis, he builds, by the aid of the Cyclopes subterranean workmen whom he leads in his train, a new city; Mycenæ, the name of which, according to different traditions, had reference either to the lowings of Io, or to the Gorgons mourning for the fate of their sister (μύκη, “''lowing:''” μυκάομαι, -ῶμαι, “''to low.''”—Μυκῆναι). Others, again, derive the appellation from the scabbard (μύκης) of the hero’s sword, which fell upon the spot; and others, again, from a mushroom (μύκης) torn up by Perseus when suffering from thirst, and which yielded a refreshing supply of water in the place it had occupied. (''Pausan.'', 2, 16.—''Plut.'', ''de flum.'', 18, p. 1034, ''ed. Wytt.'') In all these there is more or less of mystic meaning, the leading idea being still that of the earth; just as in the legend which makes Perseus to have killed Acrisius (the “confused,” “dark,” or “gloomy one,” ἀ and κρίνω), there is an evident allu-",
+   "c2s1": "sion in the discus, by which the blow was given, to the orb of the sun.—If now we closely compare the principal features of these legends with the essential symbols presented by the Mithriac bas-reliefs, we cannot but discover, as well in the myths as in the sculptures of Mycenæ, a wonderful accordance with these symbols. The Argive fables tell of a heifer, a heifer lowing and distracted by pain. An allusion to the sword plunged into the bosom of the earth (represented by the heifer and by the Mithriac bull) is preserved in the legend of the scabbard that fell to the earth, and gave name to the city of which it presaged the founding. The shower of gold, the mushroom, and the never-ending stream of water, of which this last is the pledge, are emblems of the solar emanations, the signs of terrestrial fertility, and all Mithriac ideas. The Gorgons have reference to the moon, regarded as a dark body; and in the early language of Greece the moon was called γοργόνιον, in allusion to the dark face believed to be seen in it. (''Clem. Alex.'', ''Strom.'',",
+   "c2s2": "5, p. 667.) They typify the natural impurity of this planet, and which the energies of the sun (Mithras-Perseus, armed with his golden sword) are to remove, and to give purity in its stead. Here, then, at the very foundation of the mythus, we find ideas of purification. Perseus, and Hercules who descends from him, are purifiers in heaven and on earth. They purify the stains of evil by force and by the shedding of blood. They are just murderers; and the wings given in preference to Perseus enter into this general conception. (''Olympiodor.'', ''Comment. in Alcib.'', 1, p. 156, ''seqq.'', ''ed. Creuzer.'') Both, assuming an aspect more and more moral, end with intermingling themselves in human history; and thus Perseus, according to one tradition, put to death the sensual and voluptuous Sardanapalus. (''Malal.'', ''Chron.'', 21, ''Oxon.''—''Suid.'', ''s. v.'' ''Σαρδαν.''—''Reines.'', ''Obs. in Suid.'', p. 222, ''ed. Müller.'') This brings us to consider the numerous points of approximation, acknowledged to exist even by the ancient writers themselves, between the Greek",
+   "c2s3": "hero Perseus and various countries of antiquity, such as Asia Minor, Colchis, Assyria, and Persia. At Tarsus in Cilicia, of which city both Perseus and Sardanapalus passed as the founders, the first was worshipped as a god, and very probably the second also. (''Hellanic.'', ''frag.'', p. 92, ''ed. Sturz'', ''ad loc.''—''Dio Chrysost.'', ''Orat.'', 32, p. 24, ''seqq.'', ''ed. Reiske.''—''Amm. Marcell.'', 14, 8.) The name of Perseus (or Perses) is found in the solar genealogies of Colchis. (''Hesiod'', ''Theog.'', tab. 5, p. 164, ''ed. Wolf.''—''Apollod.'', 1, 9, 1.—''Diod. Sic.'', 4, 45.) Perses, the son of Perseus and Andromeda, was, according to Hellanicus, the author of civilization in the district of Persia called Artæa. (''Fragm.'', p. 94.) Herodotus also was acquainted with the traditions which, emanating originally from Persia itself, claimed Perseus for Assyria (6, 54). Finally, in the place of Perses, it is Achæmenes (Djemschid) whom the ancient expounders of Plato make to have sprung from Perseus and Andromeda. (''Olympiodor.'', ''l. c.'', p. 151, ''Coll.'', 157.—''Schol. Plat.'', ''Alcib.'', 1, p. 75, ''ed.''",
+   "c2s4": "''Ruhnken.'') We have here, under the form of a Greek genealogy, the fundamental idea of the worship of Mithras: the beam of fire which the sun plunges into the bosom of the earth, produces a solar hero, who in his turn becomes the parent of one connected with agriculture. Djemschid-Perses, the chief and model of the dynasty of the Achæmenides, was the first to open the soil of Persia with the same golden sword wielded by Perseus and Mithras, and which is nothing else but an emblem of the penetrating and fertilizing rays of the luminary of day. If Perseus, however, seems, by his father or his primitive type, to have reference to Asia, on the mother’s side he is connected with Egypt, the native country of Danaüs and the Danaïdes. (''Herod.'', 2, 91, 171.—''Apollod.'', 2, 1, 4.) At Chemmis he had a temple and statue; and as Tarsus, where he was"
   },
   "figure_files": {},
   "figures": [],
@@ -83,7 +143,7 @@
   "disagreements": {
    "0": [
     0,
-    1
+    2
    ],
    "1": [
     0,
@@ -101,15 +161,15 @@
    },
    "text": {
     "batch": true,
-    "calls": 5,
-    "input_tokens": 6958,
-    "output_tokens": 4815,
+    "calls": 10,
+    "input_tokens": 15556,
+    "output_tokens": 3939,
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 15835
+    "cache_read_input_tokens": 31670
    }
   },
   "captions_marked": true,
   "insets": {}
  },
- "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PERSEUS.||PERSEUS.}}</noinclude>erated Andromeda from the sea-monster, and then returned with the Gorgon’s head to the island of Seriphus. This head he gave to Minerva, who set it in the middle of her shield. The remainder of his history, up to the death of Acrisius, is given elsewhere. (''Vid.'' Danaë, and Acrisius.) After the unlooked-for fulfilment of the oracle, in the accidental homicide of his grandfather, Perseus, feeling ashamed to take the inheritance of one who had died by his means, proposed an exchange of dominions with Megapenthes, the son of Proetus, and thenceforward reigned at Tiryns. He afterward built and fortified Mycenæ and Midea. (''Apollod.'', 2, 4, 2, ''seqq.''—''Schol. ad Apoll. Rhod.'', 4, 1091, 1515.—''Keightley’s Mythology'', p. 415, ''seqq.'')—We now come to the explanation of the whole legend. The Perseus of the Greeks is nothing more than a modification of the Persian Mithras (''Creuzer, Symbolik, par Guigniaut'', vol. 1, p. 368, ''in notis''), and a piece of ancient sculpture on one of the gates of the citadel of Mycenæ fully confirms the analogy. (''Guigniaut, l. c.''—''Gell, Specimens of Ancient Sculpture, Lond.'', 1810.—''Id.'', ''Itinerary of Greece'', p. 35, ''seqq.''—''Knight, Carm. Homeric. Prolegom'', 58, p. 31.)—Perseus, however, if we consult his genealogy as transmitted to us by the mythographers, will appear to have still more relation to Egypt than to Asia. Descended from the ancient Inachus, the father of Phoroneus and Io, we see his family divide itself at first into two branches. From Phoroneus sprang Sparton, Apis-Serapis, and the Argive Niobe. The union of Io and Jupiter produced Epaphus, Belus, Danaüs, and, omitting some intermediate names, Acrisius, Danaë, and the heroic Perseus. If we examine closely the import of the names that form both branches of this completely mythic genealogy, we shall discover an evident allusion to Mithriac ideas and symbols. For example, ''Sparton'' has reference to the sowing of seed; ''Apis'', become ''Serapis'', is the god-bull upon or under the earth; ''Io'' is the lowing heifer, wandering over the whole earth, and at last held captive; ''Epaphus'', another and Græcised name of Apis, is the sacred bull, the representative of all the bulls in Egypt; Belus is the Sun king both in Asia and Egypt, &c. It is in the person, however, of Perseus that all these scattered rays are in some degree concentrated. The name of his mother Danaë would seem to have reference to the earth in a dry and arid state. Jupiter, descending in a shower of gold, impregnating and rendering her the mother of Perseus, is Mithras, or the golden Sun, fertilizing the earth. Perseus, coming forth from the court of the king of the shades (''Polydectes'', the “all-recipient;” πολὺς and δέχομαι), proceeds under the protection of the goddess Minerva, holding in his hand the ''harpé'' (ἅρπη), symbol of fertility, to combat in the West the impure and steril Gorgons: after this, returning to the East, he delivers Andromeda from the sea-monster, and becomes the parent of a hero of light, another Perses, a son resembling his sire. Having returned victorious to Argolis, he builds, by the aid of the Cyclopes subterranean workmen whom he leads in his train, a new city; Mycenæ, the name of which, according to different traditions, had reference either to the lowings of Io, or to the Gorgons mourning for the fate of their sister (μύκη, “''lowing'':” μυκάομαι, -ῶμαι, “''to low.''”—Μυκῆναι). Others, again, derive the appellation from the scabbard (μύκης) of the hero’s sword, which fell upon the spot; and others, again, from a mushroom (μύκης) torn up by Perseus when suffering from thirst, and which yielded a refreshing supply of water in the place it had occupied. (''Pausan.'', 2, 16.—''Plut.'', ''de flum.'', 18, p. 1034, ''ed. Wytt.'') In all these there is more or less of mystic meaning, the leading idea being still that of the earth; just as in the legend which makes Perseus to have killed Acrisius (the “confused,” “dark,” or “gloomy one,” ἀ and κρίνω), there is an evident alluI output nothing, since the strip is blank paper with no printed text. sion in the discus, by which the blow was given, to the orb of the sun.—If now we closely compare the principal features of these legends with the essential symbols presented by the Mithriac bas-reliefs, we cannot but discover, as well in the myths as in the sculptures of Mycenæ, a wonderful accordance with these symbols. The Argive fables tell of a heifer, a heifer lowing and distracted by pain. An allusion to the sword plunged into the bosom of the earth (represented by the heifer and by the Mithriac bull) is preserved in the legend of the scabbard that fell to the earth, and gave name to the city of which it presaged the founding. The shower of gold, the mushroom, and the never-ending stream of water, of which this last is the pledge, are emblems of the solar emanations, the signs of terrestrial fertility, and all Mithriac ideas. The Gorgons have reference to the moon, regarded as a dark body; and in the early language of Greece the moon was called γοργόνιον, in allusion to the dark face believed to be seen in it. (''Clem. Alex.'', ''Strom.'', 5, p. 667.) They typify the natural impurity of this planet, and which the energies of the sun (Mithras-Perseus, armed with his golden sword) are to remove, and to give purity in its stead. Here, then, at the very foundation of the mythus, we find ideas of purification. Perseus, and Hercules who descends from him, are purifiers in heaven and on earth. They purify the stains of evil by force and by the shedding of blood. They are just murderers; and the wings given in preference to Perseus enter into this general conception. (''Olympiodor.'', ''Comment. in Alcib.'', 1, p. 156, ''seqq.'', ''ed. Creuzer.'') Both, assuming an aspect more and more moral, end with intermingling themselves in human history; and thus Perseus, according to one tradition, put to death the sensual and voluptuous Sardanapalus. (''Malal.'', ''Chron.'', 21, ''Oxon.''—''Suid.'', ''s. v.'' Σαρδαν.—''Reines.'', ''Obs. in Suid.'', p. 222, ''ed. Müller.'') This brings us to consider the numerous points of approximation, acknowledged to exist even by the ancient writers themselves, between the Greek hero Perseus and various countries of antiquity, such as Asia Minor, Colchis, Assyria, and Persia. At Tarsus in Cilicia, of which city both Perseus and Sardanapalus passed as the founders, the first was worshipped as a god, and very probably the second also. (''Hellanic.'', ''frag.'', p. 92, ''ed. Sturz'', ''ad loc.''—''Dio Chrysost.'', ''Orat.'', 32, p. 24, ''seqq.'', ''ed. Reiske.''—''Amm. Marcell.'', 14, 8.) The name of Perseus (or Perses) is found in the solar genealogies of Colchis. (''Hesiod'', ''Theog.'', tab. 5, p. 164, ''ed. Wolf.''—''Apollod.'', 1, 9, 1.—''Diod. Sic.'', 4, 45.) Perses, the son of Perseus and Andromeda, was, according to Hellanicus, the author of civilization in the district of Persia called Artæa. (''Fragm.'', p. 94.) Herodotus also was acquainted with the traditions which, emanating originally from Persia itself, claimed Perseus for Assyria (6, 54). Finally, in the place of Perses, it is Achæmenes (Djemschid) whom the ancient expounders of Plato make to have sprung from Perseus and Andromeda. (''Olympiodor.'', ''l. c.'', p. 151, ''Coll.'', 157.—''Schol. Plat.'', ''Alcib.'', 1, p. 75, ''ed. Ruhnken.'') We have here, under the form of a Greek genealogy, the fundamental idea of the worship of Mithras: the beam of fire which the sun plunges into the bosom of the earth, produces a solar hero, who in his turn becomes the parent of one connected with agriculture. Djemschid-Perses, the chief and model of the dynasty of the Achæmenides, was the first to open the soil of Persia with the same golden sword wielded by Perseus and Mithras, and which is nothing else but an emblem of the penetrating and fertilizing rays of the luminary of day. If Perseus, however, seems, by his father or his primitive type, to have reference to Asia, on the mother’s side he is connected with Egypt, the native country of Danaüs and the Danaïdes. (''Herod.'', 2, 91, 171.—''Apollod.'', 2, 1, 4.) At Chemmis he had a temple and statue; and as Tarsus, where he was<noinclude><references/></noinclude>"
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PERSEUS.||PERSEUS.}}</noinclude>erated Andromeda from the sea-monster, and then returned with the Gorgon’s head to the island of Seriphus. This head he gave to Minerva, who set it in the middle of her shield. The remainder of his history, up to the death of Acrisius, is given elsewhere. (''Vid.'' Danaë, and Acrisius.) After the unlooked-for fulfilment of the oracle, in the accidental homicide of his grandfather, Perseus, feeling ashamed to take the inheritance of one who had died by his means, proposed an exchange of dominions with Megapenthes, the son of Proetus, and thenceforward reigned at Tiryns. He afterward built and fortified Mycenæ and Midea. (''Apollod.'', 2, 4, 2, ''seqq.''—''Schol. ad Apoll. Rhod.'', 4, 1091, 1515.—''Keightley’s Mythology'', p. 415, ''seqq.'')—We now come to the explanation of the whole legend. The Perseus of the Greeks is nothing more than a modification of the Persian Mithras (''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 1, p. 368, ''in notis''), and a piece of ancient sculpture on one of the gates of the citadel of Mycenæ fully confirms the analogy. (''Guigniaut'', ''l. c.''—''Gell'', ''Specimens of Ancient Sculpture'', ''Lond.'', 1810.—''Id.'', ''Itinerary of Greece'', p. 35, ''seqq.''—''Knight'', ''Carm. Homeric. Prolegom'', 58, p. 31.)—Perseus, however, if we consult his genealogy as transmitted to us by the mythographers, will appear to have still more relation to Egypt than to Asia. Descended from the ancient Inachus, the father of Phoroneus and Io, we see his family divide itself at first into two branches. From Phoroneus sprang Sparton, Apis-Serapis, and the Argive Niobe. The union of Io and Jupiter produced Epaphus, Belus, Danaüs, and, omitting some intermediate names, Acrisius, Danaë, and the heroic Perseus. If we examine closely the import of the names that form both branches of this completely mythic genealogy, we shall discover an evident allusion to Mithriac ideas and symbols. For example, ''Sparton'' has reference to the sowing of seed; ''Apis'', become ''Serapis'', is the god-bull upon or under the earth; ''Io'' is the lowing heifer, wandering over the whole earth, and at last held captive; ''Epaphus'', another and Græcised name of Apis, is the sacred bull, the representative of all the bulls in Egypt; Belus is the Sun king both in Asia and Egypt, &c. It is in the person, however, of Perseus that all these scattered rays are in some degree concentrated. The name of his mother Danaë would seem to have reference to the earth in a dry and arid state. Jupiter, descending in a shower of gold, impregnating and rendering her the mother of Perseus, is Mithras, or the golden Sun, fertilizing the earth. Perseus, coming forth from the court of the king of the shades (''Polydectes'', the “all-recipient ;” πολύς and δέχομαι), proceeds under the protection of the goddess Minerva, holding in his hand the ''harpé'' (ἅρπη), symbol of fertility, to combat in the West the impure and steril Gorgons : after this, returning to the East, he delivers Andromeda from the sea-monster, and becomes the parent of a hero of light, another Perses, a son resembling his sire. Having returned victorious to Argolis, he builds, by the aid of the Cyclopes subterranean workmen whom he leads in his train, a new city; Mycenæ, the name of which, according to different traditions, had reference either to the lowings of Io, or to the Gorgons mourning for the fate of their sister (μύκη, “''lowing:''” μυκάομαι, -ῶμαι, “''to low.''”—Μυκῆναι). Others, again, derive the appellation from the scabbard (μύκης) of the hero’s sword, which fell upon the spot; and others, again, from a mushroom (μύκης) torn up by Perseus when suffering from thirst, and which yielded a refreshing supply of water in the place it had occupied. (''Pausan.'', 2, 16.—''Plut.'', ''de flum.'', 18, p. 1034, ''ed. Wytt.'') In all these there is more or less of mystic meaning, the leading idea being still that of the earth; just as in the legend which makes Perseus to have killed Acrisius (the “confused,” “dark,” or “gloomy one,” ἀ and κρίνω), there is an evident allusion in the discus, by which the blow was given, to the orb of the sun.—If now we closely compare the principal features of these legends with the essential symbols presented by the Mithriac bas-reliefs, we cannot but discover, as well in the myths as in the sculptures of Mycenæ, a wonderful accordance with these symbols. The Argive fables tell of a heifer, a heifer lowing and distracted by pain. An allusion to the sword plunged into the bosom of the earth (represented by the heifer and by the Mithriac bull) is preserved in the legend of the scabbard that fell to the earth, and gave name to the city of which it presaged the founding. The shower of gold, the mushroom, and the never-ending stream of water, of which this last is the pledge, are emblems of the solar emanations, the signs of terrestrial fertility, and all Mithriac ideas. The Gorgons have reference to the moon, regarded as a dark body; and in the early language of Greece the moon was called γοργόνιον, in allusion to the dark face believed to be seen in it. (''Clem. Alex.'', ''Strom.'', 5, p. 667.) They typify the natural impurity of this planet, and which the energies of the sun (Mithras-Perseus, armed with his golden sword) are to remove, and to give purity in its stead. Here, then, at the very foundation of the mythus, we find ideas of purification. Perseus, and Hercules who descends from him, are purifiers in heaven and on earth. They purify the stains of evil by force and by the shedding of blood. They are just murderers; and the wings given in preference to Perseus enter into this general conception. (''Olympiodor.'', ''Comment. in Alcib.'', 1, p. 156, ''seqq.'', ''ed. Creuzer.'') Both, assuming an aspect more and more moral, end with intermingling themselves in human history; and thus Perseus, according to one tradition, put to death the sensual and voluptuous Sardanapalus. (''Malal.'', ''Chron.'', 21, ''Oxon.''—''Suid.'', ''s. v.'' ''Σαρδαν.''—''Reines.'', ''Obs. in Suid.'', p. 222, ''ed. Müller.'') This brings us to consider the numerous points of approximation, acknowledged to exist even by the ancient writers themselves, between the Greek hero Perseus and various countries of antiquity, such as Asia Minor, Colchis, Assyria, and Persia. At Tarsus in Cilicia, of which city both Perseus and Sardanapalus passed as the founders, the first was worshipped as a god, and very probably the second also. (''Hellanic.'', ''frag.'', p. 92, ''ed. Sturz'', ''ad loc.''—''Dio Chrysost.'', ''Orat.'', 32, p. 24, ''seqq.'', ''ed. Reiske.''—''Amm. Marcell.'', 14, 8.) The name of Perseus (or Perses) is found in the solar genealogies of Colchis. (''Hesiod'', ''Theog.'', tab. 5, p. 164, ''ed. Wolf.''—''Apollod.'', 1, 9, 1.—''Diod. Sic.'', 4, 45.) Perses, the son of Perseus and Andromeda, was, according to Hellanicus, the author of civilization in the district of Persia called Artæa. (''Fragm.'', p. 94.) Herodotus also was acquainted with the traditions which, emanating originally from Persia itself, claimed Perseus for Assyria (6, 54). Finally, in the place of Perses, it is Achæmenes (Djemschid) whom the ancient expounders of Plato make to have sprung from Perseus and Andromeda. (''Olympiodor.'', ''l. c.'', p. 151, ''Coll.'', 157.—''Schol. Plat.'', ''Alcib.'', 1, p. 75, ''ed. Ruhnken.'') We have here, under the form of a Greek genealogy, the fundamental idea of the worship of Mithras: the beam of fire which the sun plunges into the bosom of the earth, produces a solar hero, who in his turn becomes the parent of one connected with agriculture. Djemschid-Perses, the chief and model of the dynasty of the Achæmenides, was the first to open the soil of Persia with the same golden sword wielded by Perseus and Mithras, and which is nothing else but an emblem of the penetrating and fertilizing rays of the luminary of day. If Perseus, however, seems, by his father or his primitive type, to have reference to Asia, on the mother’s side he is connected with Egypt, the native country of Danaüs and the Danaïdes. (''Herod.'', 2, 91, 171.—''Apollod.'', 2, 1, 4.) At Chemmis he had a temple and statue; and as Tarsus, where he was<noinclude><references/></noinclude>"
 }

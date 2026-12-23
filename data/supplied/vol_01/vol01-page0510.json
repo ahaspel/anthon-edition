@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 510,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n509",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n509",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1381,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     113,
+     0,
+     2716,
+     205
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     113,
+     203,
+     1328,
+     941
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     113,
+     941,
+     1324,
+     1973
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     113,
+     1973,
+     1322,
+     3002
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     113,
+     3002,
+     1322,
+     3538
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     113,
+     3538,
+     1326,
+     4475
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1314,
+     205,
+     2716,
+     1216
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1313,
+     1216,
+     2716,
+     2292
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1313,
+     2292,
+     2716,
+     3381
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1314,
+     3381,
+     2716,
+     4475
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EUBŒA.||EUC}}",
+   "c1s1": "had unguardedly cemented that impolitic union. This was peculiarly the case with the Eubœan cities, since we learn from Thucydides (1, 114), that the whole island acknowledged the supremacy and sway of Athens prior to the Peloponnesian war; but neither that historian nor Herodotus has informed us precisely when, and in what manner, their subjugation was effected. On the Athenians being compelled, after their defeat at Coronea, to evacuate Bœotia, of which they had been for some time masters, the Eubœans took advantage of that circumstance to attempt emancipating themselves from a foreign yoke. But success did not attend their efforts. As soon as the news of the revolt",
+   "c1s2": "had reached Athens, Pericles was despatched at the head of a considerable force to quell the insurrection, in which he succeeded so effectually, notwithstanding the frequent diversions made by the Peloponnesians in favour of the islanders, that they were reduced to a more abject state of subjection than ever (''Thucyd.'', 1, 114); and it was not till the unfortunate Sicilian expedition had compelled Athens to fight for existence rather than conquest, that the Eubœans ventured once more to assert their right to independence (''Thucyd.'', 8, 5); but such was the want of zeal and energy displayed by the Lacedæmonian government, that they obtained no aid from that quarter until nearly the termination of the twenty-first year of the war, when at length Hegesandridas, a Spartan admiral, came to their support, and gained a victory over the Athenian fleet; the Eretrians then openly revolted, and their example being quickly followed by the other towns, the whole of Eubœa recovered its independence. This island,",
+   "c1s3": "however, derived but little advantage from the change which then took place. Each city, being left to its own direction, soon became a prey to faction and civil broil, which ended in a more complete slavery under the dominion of tyrants. Towards the commence ment of the war between the Bœotians and Spartans, we are told by Diodorus (15, 30), that the Eubœans manifested a desire to place themselves once more under the protection of Athens. Another party, however, having declared in favour of the Thebans, a civil war ensued, which equally exhausted both factions, and forced them to make peace (16, 7). By the ability and judgment of Timotheus, the Athenian general, a preponderance of opinion was decidedly created in favour of that state (''Demosth.'', ''de Cor.'', p. 108.—''Æsch. contr. Ctes.'', p. 479.—''Mitford’s Greece'', vol. 7, p. 384), which continued until overthrown by the arts and machinations of Philip. Phocion was empowered by the Macedonian government to take all",
+   "c1s4": "the requisite measures for restoring tranquillity, and he obtained some important successes over the Eubœan forces; but it does not appear that much advantage was ultimately derived from his victory. After this period Eubœa became attached to the Macedonian interests, until it was once more restored to freedom by the Romans, who wrested it from Philip, the son of Demetrius. (''Liv.'', 34, 51.)—This island, according to Strabo (444), extends from the Maliac Gulf along the coast of Locris, Bœotia, and Attica, a distance of",
+   "c1s5": "about one thousand two hundred stadia; its greatest breadth nowhere exceeds one hundred and fifty stadia. (Compare ''Scylax'', p. 23.) “Torn from the coast of Bœotia,” says Pliny, “it is separated by the Euripus, the breadth of which is so insignificant as to allow a bridge to be thrown across. Of its two southern promontories, Geræstus looks towards Attica, Caphareus towards the Hellespont; Cenæum fronts the north. In breadth this island never exceeds twenty miles, but it is nowhere less than two. Reaching from Attica to Thessaly, it extends for one hundred and twenty miles in length. Its circuit is three hundred and sixty-five. On the side of Caphareus it is two hundred and twenty-five miles from the Hellespont.”—The abundance and fertility of this extensive island in ancient times are",
+   "c2s1": "sufficiently attested by Herodotus, who compares it with Cyprus (5, 31), and also by Thucydides (7, 28, and 8, 96). Its opulence is also apparent from the designation and value affixed to the talent, so frequently referred to by classic writers under the name of Euboïcum. From Strabo we learn that it was subject to frequent earthquakes, which he ascribes to the subterranean cavities with which the whole island abounds (447). The modern name of Eubœa is ''Negropont'', formed, by a series of corruptions, from the word Euripus, which designated the narrow channel separating the island from the Bœotian coast. (''Cramer’s Ancient Greece'', vol. 2, p. 121, ''seqq.'')\n\n{{sc|Euboĭcus}}, ''belonging to Eubœa.'' The epithet is also applied to Cumæ, because that city was built by a colony from Chalcis, a town of Eubœa. (''Ovid'', ''Fast.'', 4, 257.—''Virg.'', ''Æn.'', 6, 2; 9, 710.)\n\n{{sc|Eubulĭdes}}, a native of Miletus, and successor of",
+   "c2s2": "Euclid in the Megaric school. He was a strong opponent of Aristotle, and seized every opportunity of censuring his writings and calumniating his character. He introduced new subtleties into the art of disputation, several of which, though often mentioned as proof of great ingenuity, deserve only to be remembered as examples of egregious trifling. Of these sophistical modes of reasoning, called by Aristotle Eristic syllogisms, a few examples may suffice. 1. Of the sophism, called from the example, ''The Lying'': if, when you speak the truth, you say, you lie, you lie: but you say you lie when you speak the truth; therefore, in speaking the truth, you lie. 2. ''The Occult.'' Do you know your father? Yes. Do you know this man who is veiled? No. Then you do not know your father, for it is your father who is veiled. 3. ''Electra.'' Electra, the daughter of Agamemnon, knew her brother and did not know him: she knew Orestes to be her brother, but she did not know that person to be her brother who was conversing with her. 4. ''Sorites.'' Is",
+   "c2s3": "one grain a heap? No. Two grains? No. Three grains? No. Go on, adding one by one; and if one grain be not a heap, it will be impossible to say what number of grains make a heap. 5. ''The Horned.'' You have what you have not lost; you have not lost horns; therefore you have horns.—In such high repute were these silly inventions for perplexing plain truth, that Chrysippus wrote six books on the first of these sophisms; and Philetas, a Coan, died of a consumption, which he contracted by the close study which he bestowed upon it. (''Diog. Laert.'', 7, § 196—''Enfield’s History of Philosophy'', vol. 1, p. 199).\n\n{{sc|Eubūlus}}, a comic poet of Athens, born in the borough of Atarnea. He exhibited about B.C. 375. Eubulus, from his date, stood on the debateable ground between the first and second species of comedy; and to judge from the fragments in Athenæus, who quotes more than fifty of his comedies by name, he must have written plays of both sorts. He composed, in all, 104 comedies. (''Theatre of the Greeks'', p. 119, 4th ''ed.'')",
+   "c2s4": "¶\n{{sc|Euchir}}, I. a painter, related, as is said, to Dædalus, and who, according to Theophrastus (''ap. Plin.'', 7, 56), introduced painting into Greece. The name, in truth, however, is merely a figurative one for a skilful artist generally. (Εὔχειρ, “''skilful'',” “''dexterous.''”)—II. A modeller, styled also Euchirus (''Pausan.'', 6, 4, 2), and one of the most ancient. He and Eugrammus are said to have accompanied Demaratus in his flight from Corinth to Etruria. (''Plin.'', 35, 12, 43.) Here again both names are figurative.—III. An Athenian sculptor. He made a statue of Mercury, which was placed at Phenea. (''Pausanias'', 8, 14, 7.) Pliny (34, 8. 19) places him among those artists who excelled in forming brazen statues of combatants at the public games, armed men, huntsmen, &c. On this account, Thiersch correctly infers that he flourished in a later age. (''Epoch.'' 11, ''Adnot.'', p. 33.)\n\n{{sc|Euclīdes}}, I. a native of Megara, founder of the Me-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    341,
+    4345,
+    434,
+    4393
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15716,
+    "output_tokens": 3934,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EUBŒA.||EUC}}</noinclude>had unguardedly cemented that impolitic union. This was peculiarly the case with the Eubœan cities, since we learn from Thucydides (1, 114), that the whole island acknowledged the supremacy and sway of Athens prior to the Peloponnesian war; but neither that historian nor Herodotus has informed us precisely when, and in what manner, their subjugation was effected. On the Athenians being compelled, after their defeat at Coronea, to evacuate Bœotia, of which they had been for some time masters, the Eubœans took advantage of that circumstance to attempt emancipating themselves from a foreign yoke. But success did not attend their efforts. As soon as the news of the revolt had reached Athens, Pericles was despatched at the head of a considerable force to quell the insurrection, in which he succeeded so effectually, notwithstanding the frequent diversions made by the Peloponnesians in favour of the islanders, that they were reduced to a more abject state of subjection than ever (''Thucyd.'', 1, 114); and it was not till the unfortunate Sicilian expedition had compelled Athens to fight for existence rather than conquest, that the Eubœans ventured once more to assert their right to independence (''Thucyd.'', 8, 5); but such was the want of zeal and energy displayed by the Lacedæmonian government, that they obtained no aid from that quarter until nearly the termination of the twenty-first year of the war, when at length Hegesandridas, a Spartan admiral, came to their support, and gained a victory over the Athenian fleet; the Eretrians then openly revolted, and their example being quickly followed by the other towns, the whole of Eubœa recovered its independence. This island, however, derived but little advantage from the change which then took place. Each city, being left to its own direction, soon became a prey to faction and civil broil, which ended in a more complete slavery under the dominion of tyrants. Towards the commence ment of the war between the Bœotians and Spartans, we are told by Diodorus (15, 30), that the Eubœans manifested a desire to place themselves once more under the protection of Athens. Another party, however, having declared in favour of the Thebans, a civil war ensued, which equally exhausted both factions, and forced them to make peace (16, 7). By the ability and judgment of Timotheus, the Athenian general, a preponderance of opinion was decidedly created in favour of that state (''Demosth.'', ''de Cor.'', p. 108.—''Æsch. contr. Ctes.'', p. 479.—''Mitford’s Greece'', vol. 7, p. 384), which continued until overthrown by the arts and machinations of Philip. Phocion was empowered by the Macedonian government to take all the requisite measures for restoring tranquillity, and he obtained some important successes over the Eubœan forces; but it does not appear that much advantage was ultimately derived from his victory. After this period Eubœa became attached to the Macedonian interests, until it was once more restored to freedom by the Romans, who wrested it from Philip, the son of Demetrius. (''Liv.'', 34, 51.)—This island, according to Strabo (444), extends from the Maliac Gulf along the coast of Locris, Bœotia, and Attica, a distance of about one thousand two hundred stadia; its greatest breadth nowhere exceeds one hundred and fifty stadia. (Compare ''Scylax'', p. 23.) “Torn from the coast of Bœotia,” says Pliny, “it is separated by the Euripus, the breadth of which is so insignificant as to allow a bridge to be thrown across. Of its two southern promontories, Geræstus looks towards Attica, Caphareus towards the Hellespont; Cenæum fronts the north. In breadth this island never exceeds twenty miles, but it is nowhere less than two. Reaching from Attica to Thessaly, it extends for one hundred and twenty miles in length. Its circuit is three hundred and sixty-five. On the side of Caphareus it is two hundred and twenty-five miles from the Hellespont.”—The abundance and fertility of this extensive island in ancient times are sufficiently attested by Herodotus, who compares it with Cyprus (5, 31), and also by Thucydides (7, 28, and 8, 96). Its opulence is also apparent from the designation and value affixed to the talent, so frequently referred to by classic writers under the name of Euboïcum. From Strabo we learn that it was subject to frequent earthquakes, which he ascribes to the subterranean cavities with which the whole island abounds (447). The modern name of Eubœa is ''Negropont'', formed, by a series of corruptions, from the word Euripus, which designated the narrow channel separating the island from the Bœotian coast. (''Cramer’s Ancient Greece'', vol. 2, p. 121, ''seqq.'')\n\n{{sc|Euboĭcus}}, ''belonging to Eubœa.'' The epithet is also applied to Cumæ, because that city was built by a colony from Chalcis, a town of Eubœa. (''Ovid'', ''Fast.'', 4, 257.—''Virg.'', ''Æn.'', 6, 2; 9, 710.)\n\n{{sc|Eubulĭdes}}, a native of Miletus, and successor of Euclid in the Megaric school. He was a strong opponent of Aristotle, and seized every opportunity of censuring his writings and calumniating his character. He introduced new subtleties into the art of disputation, several of which, though often mentioned as proof of great ingenuity, deserve only to be remembered as examples of egregious trifling. Of these sophistical modes of reasoning, called by Aristotle Eristic syllogisms, a few examples may suffice. 1. Of the sophism, called from the example, ''The Lying'': if, when you speak the truth, you say, you lie, you lie: but you say you lie when you speak the truth; therefore, in speaking the truth, you lie. 2. ''The Occult.'' Do you know your father? Yes. Do you know this man who is veiled? No. Then you do not know your father, for it is your father who is veiled. 3. ''Electra.'' Electra, the daughter of Agamemnon, knew her brother and did not know him: she knew Orestes to be her brother, but she did not know that person to be her brother who was conversing with her. 4. ''Sorites.'' Is one grain a heap? No. Two grains? No. Three grains? No. Go on, adding one by one; and if one grain be not a heap, it will be impossible to say what number of grains make a heap. 5. ''The Horned.'' You have what you have not lost; you have not lost horns; therefore you have horns.—In such high repute were these silly inventions for perplexing plain truth, that Chrysippus wrote six books on the first of these sophisms; and Philetas, a Coan, died of a consumption, which he contracted by the close study which he bestowed upon it. (''Diog. Laert.'', 7, § 196—''Enfield’s History of Philosophy'', vol. 1, p. 199).\n\n{{sc|Eubūlus}}, a comic poet of Athens, born in the borough of Atarnea. He exhibited about B.C. 375. Eubulus, from his date, stood on the debateable ground between the first and second species of comedy; and to judge from the fragments in Athenæus, who quotes more than fifty of his comedies by name, he must have written plays of both sorts. He composed, in all, 104 comedies. (''Theatre of the Greeks'', p. 119, 4th ''ed.'')\n\n{{sc|Euchir}}, I. a painter, related, as is said, to Dædalus, and who, according to Theophrastus (''ap. Plin.'', 7, 56), introduced painting into Greece. The name, in truth, however, is merely a figurative one for a skilful artist generally. (Εὔχειρ, “''skilful'',” “''dexterous.''”)—II. A modeller, styled also Euchirus (''Pausan.'', 6, 4, 2), and one of the most ancient. He and Eugrammus are said to have accompanied Demaratus in his flight from Corinth to Etruria. (''Plin.'', 35, 12, 43.) Here again both names are figurative.—III. An Athenian sculptor. He made a statue of Mercury, which was placed at Phenea. (''Pausanias'', 8, 14, 7.) Pliny (34, 8. 19) places him among those artists who excelled in forming brazen statues of combatants at the public games, armed men, huntsmen, &c. On this account, Thiersch correctly infers that he flourished in a later age. (''Epoch.'' 11, ''Adnot.'', p. 33.)\n\n{{sc|Euclīdes}}, I. a native of Megara, founder of the Me-<noinclude><references/></noinclude>"
+}

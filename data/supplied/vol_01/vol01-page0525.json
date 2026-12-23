@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 525,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n524",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n524",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1351,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2663,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     215,
+     1366,
+     1311
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1311,
+     1372,
+     2132
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2132,
+     1374,
+     2832
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2832,
+     1378,
+     3694
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3694,
+     1383,
+     4393
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     216,
+     2663,
+     782
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     782,
+     2663,
+     1859
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     1859,
+     2663,
+     2884
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     2884,
+     2663,
+     3692
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     3692,
+     2663,
+     4393
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EUROPA.||EUROPA.}}",
+   "c1s1": "sufficiently attractive to occupy the attention of many of the later Greek and Roman authors. Hence we find it reappearing, after some lapse of time, in Moschus (''Idyll.'', 2), Lucian (''Dial. Mar.''—''Opp.'', vol. 2, p. 125, ''ed. Bip.''), and Achilles Tatius (''de Am. Clit. et Leuc.'', 1, 1.—Compare also ''Anacreon'', ''Od.'', 35.—''Horat.'', ''Od.'', 3, 27.—''Ovid'', ''Met.'', 2, 833.—''Id.'', ''Fast.'', 5, 605.—''Germanici Arat. Phœn.'', 533.)—The ancient writers themselves attempt an explanation of the fable, with which the mythological expounders of later days are in full accordance, as we have already observed. Thus Palæphatus (p. 72, ''ed. Fisch.'') makes the individual who carried off Europa to have been called Taurus (compare ''Tzetzes'', ''ad Lycophr.'', v. 1299, and ''Meursius'', p. 250), and Julius Pollux says (''Onomast.'', 1, 83) the ship in which she was carried away had a bull for its παράσημον. If there be any ancient fable which requires, in its explanation, a careful separating of the earlier and original portions from what is of later addition, it is this of Europa. If we follow",
+   "c1s2": "the narrative of Apollodorus, we will find the legend dividing itself into two distinct parts; the carrying off of Europa, and the search made for her by Cadmus, Cilix, &c. These two portions, however, are not necessarily connected with each other, as evidently appears from the former of the two having alone been handled by many writers.—What, now, were the ideas entertained by the earlier mythologists on the subject of this fable? Homer, in the well-known passage (''Il.'', 14, 315) where he speaks of the reunion of Jupiter and Juno on Mount Ida, merely mentions the daughter of Phœnix as having been one of the objects of Jupiter’s love. This, most probably, was the earliest form of the legend; at least the bearing away of Europa by that deity appears to have been a later addition.",
+   "c1s3": "According to Acusilaus (''ap. Apollod.'', 2, 5, 7), it was a real bull that brought Europa to Crete; and, according to another authority, the animal was selected by Neptune for this purpose, and was sent to Sidon by Jupiter, for the purpose of carrying off the maiden (''Nigidius'', ''ap. Schol. ad Germ. Arat. Phœn.'', ''ed. Buhle'', 2, p. 55), for which service he was afterward placed among the stars. (''Eurip.'', ''Phryx. ap. Eratosth.'', ''cat.'' 14.—''Theognis'', ''Schol. ad Arat.'', p. 48, ''ed. Buhle.''—''Hygin.'', ''Poet. Astr.'', 21.) It is easy to perceive, that this mythus loses all its meaning the moment this bull becomes the transformed Jupiter. (Compare ''Gruber’s Lexicon'', 2, p. 9.) We find, it is true, that even as",
+   "c1s4": "early a writer as Hesiod is acquainted with the metamorphosis of Jupiter into a bull (''Schol. ad Hom.'', ''Il.'', 12, 397, ''ed. Ald.'', 1521, p. 215), but this only shows at how early a period the addition to which we allude was made to the original fable. The germe of that fable, however, still remained, and was, in effect, simply this, Jove indulged his passion with Europa in Crete. The elucidation of the mythus mainly depends upon the clearing up of another question: what means the term Europa ''primitively'', a land or a person? The former of these interpretations can in no way whatever be the true one. Homer and Hesiod, to whom Europa is known as the daughter of Phœnix, have no acquaintance with ''Asia'' and ''Europe'' as ''parts of the world''. The Asian meadow or field (Ἄσιος λειμών) in Homer (''Iliad'', 2, 461), is merely a small tract of land in",
+   "c1s5": "the vicinity of the Caÿster. The name of Asia only began to be more extensively applied as the interior of Lower Asia began to be better known to the Greeks. (Compare ''Hermann'', ''ad Hymn. in Apoll.'', 250.) Europe, as a land, is entirely unknown to Homer: the first traces of the name are found in the Hymn to Apollo (v. 250, ''seqq.'', and 290, ''seqq.''), where it is used in opposition to the Peloponnesus and the islands, and seems to indicate the remaining portion of what was subsequently called Hellas. It is more than probable that the appellation itself originated in Lower Asia.\n\nCompare the remarks of Buttmann, “''Ueber die my-''",
+   "c2s1": "''thische Verbindung von Griechenland mit Asien'',” in the Memoirs of the Berlin Academy for 1818, p. 219, ''seqq.'') In Euripides (''Iph. in Taur.'', v. 627), the epithet εὐρωπός occurs in the sense of “dark,” and with this the explanation of Hesychius coincides: Εὐρώπη, χώρα τῆς δύσεως, ἡ σκοτεινή. The name Europe, then, will have been given by the Asiatics to the country which lay west of them, towards the ''evening'' (Ereb) sun, or the quarter of ''darkness''. At what period this appellation was extended to the whole continent can-",
+   "c2s2": "not now be ascertained (''Ukert’s Geogr.'', vol. 2, p. 210); as, however, Pherecydes already divided the earth into two hemispheres (''Schol. ad Apoll. Rhod.'', 4, 1396), placing Europe in the north, and Asia, including Africa, in the south, we may suppose this arrangement to have been generally received about the time of the Logographers. Now it is manifest, from what has just been stated, that the original mythus of Europa had no symbolical reference whatever to the continent of that name. Before, however, proceeding farther in the examination of this fable, it becomes important to consider the lineage assigned to the female in question. Homer (''Il.'', 14, 321) names her as the daughter of Phœnix; so also Hesiod, Bacchylides (''Schol. Didymi, ed. Ald.'', 1521, p. 215), Asius (''Pausan.'', 7, 4), and Moschus (''Idyll.'', 2, 40). With the Logographers a discrepance presents itself. Some regard her as a daughter of Agenor, others still as the offspring of Phœnix (''Schol. ad Apoll. Rhod.'', 3, 1186): that the former of these two accounts, however, is the",
+   "c2s3": "more commonly-received one, appears in the extracts from the Logographers as made by Apollodorus (3, 1). In the original mythus, therefore, Europa is the daughter of Phœnix, in the later and altered legend she is the child of Agenor. Phœnix now, according to the custom observed in similar fables, of naming a land after its first monarch, becomes the king of Phœnicia, and hence the leading idea involved in the legend, that Europa came from Phœnicia. Let us now turn our attention more immediately to the being and person of Europa. The first passage that arrests our notice is one occurring in the treatise on the “Syrian Goddess,” ascribed to Lucian (''Opp.'', ''ed. Bip.'', vol. 9, p. 87.) “There is in Phœnicia,” says the writer, “another large temple also, which is in the possession of the Sidonians, and which, as they say, is the temple of Astarte. Astarte I suppose to be the same with the moon. As, however, one of the priests told me, it was the temple of Europa, the sister of Cadmus.",
+   "c2s4": "This daughter of King Agenor was honoured with a temple after her disappearance; and they have a sacred tradition (λόγον ἱερόν) respecting her, that, being very beautiful, she was beloved by Jupiter, who changed himself into a bull and carried her away into Crete. I heard this also from other Phœnicians; and, moreover, the Sidonian money has represented on it Europa sitting upon the back of a bull, that is, of Jupiter. They do not all agree, however, in making the temple to be that of Europa.” In the case of so early a worship as that connected with the Sidonian temple, it is no won der if the accounts of later days exhibit some discrepances. According to the more common statement, the temple was that of Astarte, whom the writer just quoted makes identical with the moon. Creuzer has",
+   "c2s5": "shown with great ability (''Symbolik'', vol. 2, p. 65), that the greater part of the Syro-Phœnician goddesses conveyed the idea of the humid, receiving, fruit-yielding Earth, and the impregnated and in turn impregnating Moon. This last idea shows itself very clearly in the attributes of the Phœnician Astarte. Not only is she regarded by Lucian and others (''Selden'', ''de Diis Syr.'', p. 244) as identical with Selene, but she is even styled, on that account, the Queen of Heaven (''Jerem.'', 7, 17); and the etymology given by Herodian, though of no value in itself, yet is of importance to the present discussion as showing the union of idea with re-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15640,
+    "output_tokens": 3592,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EUROPA.||EUROPA.}}</noinclude>sufficiently attractive to occupy the attention of many of the later Greek and Roman authors. Hence we find it reappearing, after some lapse of time, in Moschus (''Idyll.'', 2), Lucian (''Dial. Mar.''—''Opp.'', vol. 2, p. 125, ''ed. Bip.''), and Achilles Tatius (''de Am. Clit. et Leuc.'', 1, 1.—Compare also ''Anacreon'', ''Od.'', 35.—''Horat.'', ''Od.'', 3, 27.—''Ovid'', ''Met.'', 2, 833.—''Id.'', ''Fast.'', 5, 605.—''Germanici Arat. Phœn.'', 533.)—The ancient writers themselves attempt an explanation of the fable, with which the mythological expounders of later days are in full accordance, as we have already observed. Thus Palæphatus (p. 72, ''ed. Fisch.'') makes the individual who carried off Europa to have been called Taurus (compare ''Tzetzes'', ''ad Lycophr.'', v. 1299, and ''Meursius'', p. 250), and Julius Pollux says (''Onomast.'', 1, 83) the ship in which she was carried away had a bull for its παράσημον. If there be any ancient fable which requires, in its explanation, a careful separating of the earlier and original portions from what is of later addition, it is this of Europa. If we follow the narrative of Apollodorus, we will find the legend dividing itself into two distinct parts; the carrying off of Europa, and the search made for her by Cadmus, Cilix, &c. These two portions, however, are not necessarily connected with each other, as evidently appears from the former of the two having alone been handled by many writers.—What, now, were the ideas entertained by the earlier mythologists on the subject of this fable? Homer, in the well-known passage (''Il.'', 14, 315) where he speaks of the reunion of Jupiter and Juno on Mount Ida, merely mentions the daughter of Phœnix as having been one of the objects of Jupiter’s love. This, most probably, was the earliest form of the legend; at least the bearing away of Europa by that deity appears to have been a later addition. According to Acusilaus (''ap. Apollod.'', 2, 5, 7), it was a real bull that brought Europa to Crete; and, according to another authority, the animal was selected by Neptune for this purpose, and was sent to Sidon by Jupiter, for the purpose of carrying off the maiden (''Nigidius'', ''ap. Schol. ad Germ. Arat. Phœn.'', ''ed. Buhle'', 2, p. 55), for which service he was afterward placed among the stars. (''Eurip.'', ''Phryx. ap. Eratosth.'', ''cat.'' 14.—''Theognis'', ''Schol. ad Arat.'', p. 48, ''ed. Buhle.''—''Hygin.'', ''Poet. Astr.'', 21.) It is easy to perceive, that this mythus loses all its meaning the moment this bull becomes the transformed Jupiter. (Compare ''Gruber’s Lexicon'', 2, p. 9.) We find, it is true, that even as early a writer as Hesiod is acquainted with the metamorphosis of Jupiter into a bull (''Schol. ad Hom.'', ''Il.'', 12, 397, ''ed. Ald.'', 1521, p. 215), but this only shows at how early a period the addition to which we allude was made to the original fable. The germe of that fable, however, still remained, and was, in effect, simply this, Jove indulged his passion with Europa in Crete. The elucidation of the mythus mainly depends upon the clearing up of another question: what means the term Europa ''primitively'', a land or a person? The former of these interpretations can in no way whatever be the true one. Homer and Hesiod, to whom Europa is known as the daughter of Phœnix, have no acquaintance with ''Asia'' and ''Europe'' as ''parts of the world''. The Asian meadow or field (Ἄσιος λειμών) in Homer (''Iliad'', 2, 461), is merely a small tract of land in the vicinity of the Caÿster. The name of Asia only began to be more extensively applied as the interior of Lower Asia began to be better known to the Greeks. (Compare ''Hermann'', ''ad Hymn. in Apoll.'', 250.) Europe, as a land, is entirely unknown to Homer: the first traces of the name are found in the Hymn to Apollo (v. 250, ''seqq.'', and 290, ''seqq.''), where it is used in opposition to the Peloponnesus and the islands, and seems to indicate the remaining portion of what was subsequently called Hellas. It is more than probable that the appellation itself originated in Lower Asia.\n\nCompare the remarks of Buttmann, “''Ueber die mythische Verbindung von Griechenland mit Asien'',” in the Memoirs of the Berlin Academy for 1818, p. 219, ''seqq.'') In Euripides (''Iph. in Taur.'', v. 627), the epithet εὐρωπός occurs in the sense of “dark,” and with this the explanation of Hesychius coincides: Εὐρώπη, χώρα τῆς δύσεως, ἡ σκοτεινή. The name Europe, then, will have been given by the Asiatics to the country which lay west of them, towards the ''evening'' (Ereb) sun, or the quarter of ''darkness''. At what period this appellation was extended to the whole continent cannot now be ascertained (''Ukert’s Geogr.'', vol. 2, p. 210); as, however, Pherecydes already divided the earth into two hemispheres (''Schol. ad Apoll. Rhod.'', 4, 1396), placing Europe in the north, and Asia, including Africa, in the south, we may suppose this arrangement to have been generally received about the time of the Logographers. Now it is manifest, from what has just been stated, that the original mythus of Europa had no symbolical reference whatever to the continent of that name. Before, however, proceeding farther in the examination of this fable, it becomes important to consider the lineage assigned to the female in question. Homer (''Il.'', 14, 321) names her as the daughter of Phœnix; so also Hesiod, Bacchylides (''Schol. Didymi, ed. Ald.'', 1521, p. 215), Asius (''Pausan.'', 7, 4), and Moschus (''Idyll.'', 2, 40). With the Logographers a discrepance presents itself. Some regard her as a daughter of Agenor, others still as the offspring of Phœnix (''Schol. ad Apoll. Rhod.'', 3, 1186): that the former of these two accounts, however, is the more commonly-received one, appears in the extracts from the Logographers as made by Apollodorus (3, 1). In the original mythus, therefore, Europa is the daughter of Phœnix, in the later and altered legend she is the child of Agenor. Phœnix now, according to the custom observed in similar fables, of naming a land after its first monarch, becomes the king of Phœnicia, and hence the leading idea involved in the legend, that Europa came from Phœnicia. Let us now turn our attention more immediately to the being and person of Europa. The first passage that arrests our notice is one occurring in the treatise on the “Syrian Goddess,” ascribed to Lucian (''Opp.'', ''ed. Bip.'', vol. 9, p. 87.) “There is in Phœnicia,” says the writer, “another large temple also, which is in the possession of the Sidonians, and which, as they say, is the temple of Astarte. Astarte I suppose to be the same with the moon. As, however, one of the priests told me, it was the temple of Europa, the sister of Cadmus. This daughter of King Agenor was honoured with a temple after her disappearance; and they have a sacred tradition (λόγον ἱερόν) respecting her, that, being very beautiful, she was beloved by Jupiter, who changed himself into a bull and carried her away into Crete. I heard this also from other Phœnicians; and, moreover, the Sidonian money has represented on it Europa sitting upon the back of a bull, that is, of Jupiter. They do not all agree, however, in making the temple to be that of Europa.” In the case of so early a worship as that connected with the Sidonian temple, it is no won der if the accounts of later days exhibit some discrepances. According to the more common statement, the temple was that of Astarte, whom the writer just quoted makes identical with the moon. Creuzer has shown with great ability (''Symbolik'', vol. 2, p. 65), that the greater part of the Syro-Phœnician goddesses conveyed the idea of the humid, receiving, fruit-yielding Earth, and the impregnated and in turn impregnating Moon. This last idea shows itself very clearly in the attributes of the Phœnician Astarte. Not only is she regarded by Lucian and others (''Selden'', ''de Diis Syr.'', p. 244) as identical with Selene, but she is even styled, on that account, the Queen of Heaven (''Jerem.'', 7, 17); and the etymology given by Herodian, though of no value in itself, yet is of importance to the present discussion as showing the union of idea with re-<noinclude><references/></noinclude>"
+}

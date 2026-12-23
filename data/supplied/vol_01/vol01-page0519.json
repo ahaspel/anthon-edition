@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 519,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n518",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n518",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1401,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2628,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     213,
+     1414,
+     891
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     891,
+     1418,
+     1704
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1704,
+     1421,
+     2786
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2786,
+     1421,
+     3752
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3752,
+     1423,
+     4395
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     216,
+     2628,
+     1274
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     1274,
+     2628,
+     2357
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1410,
+     2357,
+     2628,
+     3276
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1410,
+     3276,
+     2628,
+     3542
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     3542,
+     2628,
+     4395
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EURIPIDES.||EURIPIDES.}}",
+   "c1s1": "great susceptibility even for the more lofty charms of womanly virtue, but no real respect.—That independent freedom in the method of treating the story, which was one of the privileges of the tragic art, frequently, in Euripides, degenerates into unbounded caprice. It is well known that the fables of Hyginus, which differ so much from the relations of other writers, are partly extracted from his pieces. As he often overturned what had hitherto been well known and generally received, he was obliged to use prologues, in which he announces the situation of affairs according to his acceptation, and makes known the course of",
+   "c1s2": "events. (Compare the amusing scene in Aristophanes, ''Ranæ'', 1177, ''seqq.'', and Porson’s explanation of the employment of such prologues by Euripides, ''Prælect. in Eurip.'', p. 8, ''seqq.'') These prologues make the beginnings of the plays of Euripides very uniform; it has the appearance of great deficiency of art when somebody comes out and says, ‘I am so and so; such and such things have already happened, and this is what is going to happen.’ This method may be compared to the labels coming out of the mouths of the figures in old pictures, which can only be excused by the great simplicity of their antique style. But then, all the rest must harmonize with it, which is by no means the case with Euripides, whose personages discourse according to the newest fashion of the manners of his time. In",
+   "c1s3": "his prologues, as well as in the dénoûement of his plots, he is very lavish of unmeaning appearances of gods, who are elevated above men only by being suspended in a machine, and might very easily be spared. He pushes to excess the method which the ancient tragic writers have of treating the action, by throwing everything into large masses, with repose and motion following at stated intervals. At one time he unreasonably prolongs, with too great fondness for vivacity of dialogue, that change of speakers at every verse which was usual even with his predecessors, in which questions and answers, or reproaches and replies, are shot to and fro like darts; and this he sometimes does so arbitrarily, that half of the lines might be dispensed with. At another time he pours forth long, endless speeches; he endeavours to show his skill as an orator in its utmost brilliancy, by ingenious syllogisms, or by exciting pity. Many of his scenes resemble a suit at law, in which two persons, who are the parties opposed to one another, or sometimes in the presence of a third per-",
+   "c1s4": "son as judge, do not confine themselves to what their present situation requires; but, beginning their story at the most remote period, accuse their adversary and justify themselves, doing all this with those turns which are familiar to pleaders, and frequently with those which are usual among sycophants. Thus the poet attempted to make his poetry entertaining to the Athenians by its resemblance to their daily and favourite pursuit, carrying on and deciding, or at least listening to, lawsuits. On this account Quintilian particularly recommends him to the young orator, who may learn more by studying him than the older tragedians; an opinion marked with his usual accuracy. But it is easy to see that such a recommendation conveys no high eulogium, since eloquence may indeed find place in the drama when it is suitable to the capacity and object of the person who is speaking; but when rhetoric steps into the place of the immediate expression",
+   "c1s5": "of the soul, it is no longer poetical.—The style of Euripides is, on the whole, not compressed enough, although it presents us with some very happily-drawn pictures and ingenious turns of language; it has neither the dignity and energy of Æschylus, nor the chaste grace of Sophocles. In his expressions he frequently aims at the extraordinary and strange, and, on the other hand, loses himself in commonplace; and too often the tone of his speeches becomes quite every-day, and descends from the height of the buskin to level ground. For these reasons, as well as on account of",
+   "c2s1": "his almost ludicrous delineation of many characteristic peculiarities (such as the clumsy deportment of Pentheus in a female garb, when befooled by Bacchus (''Bacchæ'', v. 782, ''seqq.''), or the greediness of Hercules (''Alcestis'', v. 764, ''seqq.''), and his boisterous demands on the hospitality of Admetus), Euripides was a forerunner of the new comedy; for which he has an evident inclination, since, under the names belonging to the age of heroes, he frequently paints real personages of his own time. Menander also expressed an extraordinary admiration for him, and declared himself to be his scholar; and there is a fragment of Philemon, full of such extravagant admiration of him that it almost seems to be intended as a jest. ‘If the dead,’ he says, or makes one of his personages say, ‘really possessed sensation, as some suppose, I would hang myself in order to see Euripides.’ The sentiments of the more ancient Aristophanes, his contemporary, form a striking contrast to the veneration which the",
+   "c2s2": "later comic writers had for him. Aristophanes reproaches or banters him for his lowering the dignity of tragedy, by exhibiting so many heroes as whining and tattered beggars (''Ranæ'', v. 841, 1063.—''Acharn.'', 395, ''seqq.''—''Pax'', v. 147); by introducing the vulgar affairs of ordinary life (''Ranæ'', v. 959); by the sonorous unmeaningness of his choral odes, and the feebleness of his verses (''Ranæ'', v. 1300, ''seqq.''—''Pax'', v. 532); and by the loquacity of all his personages, however low their rank or unsuitable their character might be. He charges his dramas with an immoral tendency (''Ranæ'', v. 850, 1043, 1068.—''Nubes'', v. 1371), and himself with contempt for the gods and fondness for newfangled doctrines. (''Ranæ'', v. 887, ''seqq.'') He laughs at his affectation of philosophy and rhetoric. (''Ranæ'', v. 815, 826, 966, 970, 1073, 1076.) Aristophanes, indeed, persecutes him indefatigably and inexorably; he was ordained to be, as it were, his perpetual scourge, that none of his vagaries in morals or in art might remain uncensured. Although Aristophanes, as a comic",
+   "c2s3": "dramatist, is, by means of his parodies, the foe of the tragic poets in general, yet he nowhere attacks Sophocles; and even in the places in which he fastens on the weak side of Æschylus, his reverence for him is manifest, and he everywhere opposes his gigantic proportions to the petty ingenuity of Euripides. He has laid open, with immense understanding and inexhaustible wit, his sophistical subtlety, his rhetorical and philosophical pretensions, his immorality and seductive effeminacy, and the merely sensual emotions he excites. As modern judges of art have for the most part esteemed Aristophanes to be nothing better than an extravagant and slanderous buffoon, and, moreover, have not understood the art of translating the humourous dress he gives subjects into the truths which lie at the bottom, they have attached but little importance to his opinion.—After all that has gone before, we must",
+   "c2s4": "not lose sight of the fact, that Euripides was yet a Greek, and a contemporary, too, of many of the greatest men that Greece possessed in politics, philosophy, history, and the graphic art. If, when compared with his predecessors, he stands far below them, when com-",
+   "c2s5": "pared with many moderns he is far superior to them. He is particularly strong in the representation of a distempered and erring mind, given up to its passions to a degree of phrensy. (''Longinus'', 15, 3.) He is excellent when the subject leads principally to emotion, and has no higher claims; and still more on occasions when even moral beauty demands pathos. Few of his pieces are without single passages that are charmingly beautiful. Take him altogether, it is by no means my intention to deny that he possesses extraordinary talents; I only maintain that they were not united to a disposition honouring the rigour of moral principles and the holiness of religious feelings above everything else.” (''Theatre of the Greeks'', ''2d ed.'', p. 133, ''seqq.'')—Of the 120 dramas which Euripides is said to have composed,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15412,
+    "output_tokens": 2776,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EURIPIDES.||EURIPIDES.}}</noinclude>great susceptibility even for the more lofty charms of womanly virtue, but no real respect.—That independent freedom in the method of treating the story, which was one of the privileges of the tragic art, frequently, in Euripides, degenerates into unbounded caprice. It is well known that the fables of Hyginus, which differ so much from the relations of other writers, are partly extracted from his pieces. As he often overturned what had hitherto been well known and generally received, he was obliged to use prologues, in which he announces the situation of affairs according to his acceptation, and makes known the course of events. (Compare the amusing scene in Aristophanes, ''Ranæ'', 1177, ''seqq.'', and Porson’s explanation of the employment of such prologues by Euripides, ''Prælect. in Eurip.'', p. 8, ''seqq.'') These prologues make the beginnings of the plays of Euripides very uniform; it has the appearance of great deficiency of art when somebody comes out and says, ‘I am so and so; such and such things have already happened, and this is what is going to happen.’ This method may be compared to the labels coming out of the mouths of the figures in old pictures, which can only be excused by the great simplicity of their antique style. But then, all the rest must harmonize with it, which is by no means the case with Euripides, whose personages discourse according to the newest fashion of the manners of his time. In his prologues, as well as in the dénoûement of his plots, he is very lavish of unmeaning appearances of gods, who are elevated above men only by being suspended in a machine, and might very easily be spared. He pushes to excess the method which the ancient tragic writers have of treating the action, by throwing everything into large masses, with repose and motion following at stated intervals. At one time he unreasonably prolongs, with too great fondness for vivacity of dialogue, that change of speakers at every verse which was usual even with his predecessors, in which questions and answers, or reproaches and replies, are shot to and fro like darts; and this he sometimes does so arbitrarily, that half of the lines might be dispensed with. At another time he pours forth long, endless speeches; he endeavours to show his skill as an orator in its utmost brilliancy, by ingenious syllogisms, or by exciting pity. Many of his scenes resemble a suit at law, in which two persons, who are the parties opposed to one another, or sometimes in the presence of a third person as judge, do not confine themselves to what their present situation requires; but, beginning their story at the most remote period, accuse their adversary and justify themselves, doing all this with those turns which are familiar to pleaders, and frequently with those which are usual among sycophants. Thus the poet attempted to make his poetry entertaining to the Athenians by its resemblance to their daily and favourite pursuit, carrying on and deciding, or at least listening to, lawsuits. On this account Quintilian particularly recommends him to the young orator, who may learn more by studying him than the older tragedians; an opinion marked with his usual accuracy. But it is easy to see that such a recommendation conveys no high eulogium, since eloquence may indeed find place in the drama when it is suitable to the capacity and object of the person who is speaking; but when rhetoric steps into the place of the immediate expression of the soul, it is no longer poetical.—The style of Euripides is, on the whole, not compressed enough, although it presents us with some very happily-drawn pictures and ingenious turns of language; it has neither the dignity and energy of Æschylus, nor the chaste grace of Sophocles. In his expressions he frequently aims at the extraordinary and strange, and, on the other hand, loses himself in commonplace; and too often the tone of his speeches becomes quite every-day, and descends from the height of the buskin to level ground. For these reasons, as well as on account of his almost ludicrous delineation of many characteristic peculiarities (such as the clumsy deportment of Pentheus in a female garb, when befooled by Bacchus (''Bacchæ'', v. 782, ''seqq.''), or the greediness of Hercules (''Alcestis'', v. 764, ''seqq.''), and his boisterous demands on the hospitality of Admetus), Euripides was a forerunner of the new comedy; for which he has an evident inclination, since, under the names belonging to the age of heroes, he frequently paints real personages of his own time. Menander also expressed an extraordinary admiration for him, and declared himself to be his scholar; and there is a fragment of Philemon, full of such extravagant admiration of him that it almost seems to be intended as a jest. ‘If the dead,’ he says, or makes one of his personages say, ‘really possessed sensation, as some suppose, I would hang myself in order to see Euripides.’ The sentiments of the more ancient Aristophanes, his contemporary, form a striking contrast to the veneration which the later comic writers had for him. Aristophanes reproaches or banters him for his lowering the dignity of tragedy, by exhibiting so many heroes as whining and tattered beggars (''Ranæ'', v. 841, 1063.—''Acharn.'', 395, ''seqq.''—''Pax'', v. 147); by introducing the vulgar affairs of ordinary life (''Ranæ'', v. 959); by the sonorous unmeaningness of his choral odes, and the feebleness of his verses (''Ranæ'', v. 1300, ''seqq.''—''Pax'', v. 532); and by the loquacity of all his personages, however low their rank or unsuitable their character might be. He charges his dramas with an immoral tendency (''Ranæ'', v. 850, 1043, 1068.—''Nubes'', v. 1371), and himself with contempt for the gods and fondness for newfangled doctrines. (''Ranæ'', v. 887, ''seqq.'') He laughs at his affectation of philosophy and rhetoric. (''Ranæ'', v. 815, 826, 966, 970, 1073, 1076.) Aristophanes, indeed, persecutes him indefatigably and inexorably; he was ordained to be, as it were, his perpetual scourge, that none of his vagaries in morals or in art might remain uncensured. Although Aristophanes, as a comic dramatist, is, by means of his parodies, the foe of the tragic poets in general, yet he nowhere attacks Sophocles; and even in the places in which he fastens on the weak side of Æschylus, his reverence for him is manifest, and he everywhere opposes his gigantic proportions to the petty ingenuity of Euripides. He has laid open, with immense understanding and inexhaustible wit, his sophistical subtlety, his rhetorical and philosophical pretensions, his immorality and seductive effeminacy, and the merely sensual emotions he excites. As modern judges of art have for the most part esteemed Aristophanes to be nothing better than an extravagant and slanderous buffoon, and, moreover, have not understood the art of translating the humourous dress he gives subjects into the truths which lie at the bottom, they have attached but little importance to his opinion.—After all that has gone before, we must not lose sight of the fact, that Euripides was yet a Greek, and a contemporary, too, of many of the greatest men that Greece possessed in politics, philosophy, history, and the graphic art. If, when compared with his predecessors, he stands far below them, when compared with many moderns he is far superior to them. He is particularly strong in the representation of a distempered and erring mind, given up to its passions to a degree of phrensy. (''Longinus'', 15, 3.) He is excellent when the subject leads principally to emotion, and has no higher claims; and still more on occasions when even moral beauty demands pathos. Few of his pieces are without single passages that are charmingly beautiful. Take him altogether, it is by no means my intention to deny that he possesses extraordinary talents; I only maintain that they were not united to a disposition honouring the rigour of moral principles and the holiness of religious feelings above everything else.” (''Theatre of the Greeks'', ''2d ed.'', p. 133, ''seqq.'')—Of the 120 dramas which Euripides is said to have composed,<noinclude><references/></noinclude>"
+}
