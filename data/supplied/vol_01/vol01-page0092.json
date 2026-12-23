@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 92,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n91",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n91",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1349,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     165,
+     0,
+     2712,
+     263
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     262,
+     1378,
+     1268
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     1268,
+     1378,
+     2348
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     2348,
+     1378,
+     3418
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     3418,
+     1378,
+     4435
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     263,
+     2712,
+     1320
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     1320,
+     2712,
+     2128
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     2128,
+     2712,
+     3094
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     3094,
+     2712,
+     4164
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     4164,
+     2712,
+     4435
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AFRICA.||AFR}}",
+   "c1s1": "to give rise, one thing is sufficiently evident, that the Romans knew only a third part of Africa. Pliny, moreover, gives us an account of two Roman expeditions into the interior of Africa. The first is that of Suetonius Paulinus. (''Plin.'', 5, 1.) This officer, having set out from the river Lixus with some Roman troops, arrived in ten days at Mount Atlas, passed over some miles of the chain, and met, in a desert of black sand, with a river called Ger. This appears to have been the ''Gyr'' of ''Segelmessa''. The second expedition was that of Cornelius Balbus. “We have subdued,” says Pliny (5, 5), “the nation of the Phazanii, together with their cities Alcle and Cillaba: and likewise Cydamus. From these a chain of mountains, called the Black by reason of their colour, extends in a direction from east to west. Then come deserts, and afterward Matelgæ, a town of the Garamantes, the celebrated fountain of Debris, whose waters are hot from midday",
+   "c1s2": "to midnight, and cold from midnight to midday; and also Garama, the capital of the nation. All these countries have been subjugated by the Roman arms, and over them did Cornelius Balbus triumph.” Pliny then enumerates a large crowd of cities and tribes, whose names were said to have adorned the triumph. Malte-Brun, after a fair discussion of this subject, is of opinion that Balbus must have penetrated as far as ''Bornou'' and ''Dongala'', which appear to coincide with the Boin and Daunagi of Pliny. The black mountains were probably those of ''Tibesti''. (''Malte-Brun'', 1, p. 85, ''Brussels ed.'')—Marinus of Tyre, who came before Ptolemy, pretended to have read the itinerary of a Roman expedition under Septimius Flaccus and Julius Maternus. (''Ptol.'', 1, 8, ''seqq.'') These officers set out from Leptis Magna for Garama, the capital of the Garamantes, which they found to be 5400 stadia from the former city. Septimius, after this, marched directly south for the space of three months, and came to a country called Agyzimba, inhabited by negroes.",
+   "c1s3": "Marinus, after some reasoning, fixes the position of this country at 24° south of the equator. A strict application of the laws of historical criticism will consign to the regions of fable this Roman expedition, unknown even to the Romans themselves. How can we possibly admit, that a general executed a march more astonishing than even that of Alexander, and that no contemporary writer has preserved the least mention of it! At what epoch, or under what reign, are we to place this event? How, moreover, could an army, in three months, traverse a space equal to eleven hundred French leagues? (''Malte-Brun'', 1, p. 128, ''Brussels ed.'')—The form of Africa was totally changed by Ptolemy. We have seen that Strabo and Pliny regarded this part of the world as an island, terminating within the equinoctial line. The Atlantic Ocean was thought to join the Indian Sea under the torrid zone, the heats of which were regarded as the most powerful barrier to the circumnavigation of Africa. Ptolemy, who did not admit the communication of the Atlantic",
+   "c1s4": "with the Erythrean or Indian Sea, thought, on the contrary, that the western coast of Africa, after having formed a gulf of moderate depth, which he calls ''Hespericus'' (Ἑσπερικός), extended indefinitely between south and west, while he believed that the eastern coast, after Cape Prasum, proceeded to join the coast of Asia below Catigara. (''Ptol.'', 7, 3.) This opinion, which made the Atlantic and Indian Oceans only large basins, separated the one from the other, had been supported by Hipparchus. The interior of Africa presents, in the pages of Ptolemy, a mass of confused notions. And yet he is the first ancient writer that announces with certainty the existence of the Niger, obscurely indicated by Pliny. The most difficult point to explain in the Central Africa of Ptolemy, is to know what river he means by the ''Gyr''. (''Ptol.'', 4, 6.) Some are in favour of the river of Bornou, or the ''Bahr-al-Gazel''. (''D’Anville, Mem. sur les fleuves de l’inte-''",
+   "c2s1": "''rieur de l’Afrique'', ''Acad. des Inscr.'', vol. 26, p. 64.) Others declare for the ''Bahr-el-Misselad.'' (''Rennell'', ''Geogr. of Herod.'', p. 418.) Neither, however, of these rivers suits the description of Claudian (''Laud. Stilich.'', 1, ''v.'' 253), reproducing the image of the Nile by the abundance of its waters: “''simili mentitus gurgite Nilum.''” In the midst of so many contradictions, and in a region still almost unknown, the boldness of ignorance may hazard any assertion, and pretend to decide any point, while the modesty of true science resigns itself to doubt.\n\n{{sc|Africānus}}, I. Sextus Julius, a native of Palestine, belonging to a family that had come originally from Africa. He lived under the Emperor Heliogabalus, and fixed his residence at Emmaüs. This city having been ruined, he was deputed to wait on the emperor and obtain an order for rebuilding it, in which mission he succeeded, and the new city took the name of Nicopolis. (''Chron. Paschale'', ''ann.'' 223.) About",
+   "c2s2": "A.D. 231, Julius Africanus visited Alexandrea to hear the public discourses of Heraclas. He had been brought up in paganism, but he subsequently embraced the Christian faith, attained the priesthood, and died at an advanced age. He was acquainted with the Hebrew tongue, applied himself to various branches of scientific study, but devoted himself particularly to the perusal and investigation of the sacred writings, on which he published a commentary. The work, however, that most contributed to his reputation, was a ''Chronography'' in five books (Πεντάβιβλιον χρονολογικόν), commencing with the Creation, which he fixes at 5499 B.C., and continued down to A.D. 221. This calculation forms the basis of a particular era, of which use is made in the Eastern Church, and which",
+   "c2s3": "is styled the Historical Era, or that of the Historians of Alexandrea. Fragments of this work are preserved by Eusebius, Syncellus, Joannes Malala, Theophanes, Cedrenus, and in the Chronicon Paschale. Photius says of this production, that, though concise, it omits nothing important. (''Biblioth.'', vol. 1, p. 7, ''ed. Bekker.'') Eusebius has most profited by it, and, in his Chronography, often copies him. He has preserved for us also a letter of Africanus, addressed to Aristides, the object of which is to reconcile the discrepance between St. Matthew and St. Luke on the question of our Saviour’s genealogy. We have also another letter of his, addressed to Origen, in which he contests the authenticity of the story of Susanna. Africanus likewise composed a large work in nine, or, according to others, in fourteen, or even twenty-four books, entitled Κεστοι, “Cestuses.” This name was given it by the author, because, like the Cestus of Venus, his collection con-",
+   "c2s4": "tained a mingled variety of pleasing things selected from numerous works. In it were discussed questions of natural history, medicine, agriculture, chemistry, &c. In the part that principally remains to us, and which appears to have been extracted from the main work in the eighth century, the art of war forms the topic of consideration. It is printed in the ''Mathematici veteres'', Paris, 1693, fol., and also in the seventh volume of the works of Meursius, Florence, 1746. It has also been translated by Guisehardt in his ''Mémoires Militaires des Grecs et des Romains'', 1758, 4''to.'' From some scattered fragments of other portions of the same work, it would appear to have been, in general, of no very valuable character. For example, in order to prevent wine from turning, we are directed to write on the bottom of the vessel the words of the psalmist, “Taste and see how sweet is the Lord!” Again, in order to drink a good deal of wine with impunity, we must repeat, on taking the first glass, the 170th verse of the 8th book of the Iliad, “Jove thundered thrice",
+   "c2s5": "from the summits of Olympus.” He gives us also other precepts for things less useful than curious in their natures, and which may serve to amuse an agriculturist; as, for example, how to force fruits to as-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    389,
+    4393,
+    461,
+    4444
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 252,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15057,
+    "output_tokens": 3770,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AFRICA.||AFR}}</noinclude>to give rise, one thing is sufficiently evident, that the Romans knew only a third part of Africa. Pliny, moreover, gives us an account of two Roman expeditions into the interior of Africa. The first is that of Suetonius Paulinus. (''Plin.'', 5, 1.) This officer, having set out from the river Lixus with some Roman troops, arrived in ten days at Mount Atlas, passed over some miles of the chain, and met, in a desert of black sand, with a river called Ger. This appears to have been the ''Gyr'' of ''Segelmessa''. The second expedition was that of Cornelius Balbus. “We have subdued,” says Pliny (5, 5), “the nation of the Phazanii, together with their cities Alcle and Cillaba: and likewise Cydamus. From these a chain of mountains, called the Black by reason of their colour, extends in a direction from east to west. Then come deserts, and afterward Matelgæ, a town of the Garamantes, the celebrated fountain of Debris, whose waters are hot from midday to midnight, and cold from midnight to midday; and also Garama, the capital of the nation. All these countries have been subjugated by the Roman arms, and over them did Cornelius Balbus triumph.” Pliny then enumerates a large crowd of cities and tribes, whose names were said to have adorned the triumph. Malte-Brun, after a fair discussion of this subject, is of opinion that Balbus must have penetrated as far as ''Bornou'' and ''Dongala'', which appear to coincide with the Boin and Daunagi of Pliny. The black mountains were probably those of ''Tibesti''. (''Malte-Brun'', 1, p. 85, ''Brussels ed.'')—Marinus of Tyre, who came before Ptolemy, pretended to have read the itinerary of a Roman expedition under Septimius Flaccus and Julius Maternus. (''Ptol.'', 1, 8, ''seqq.'') These officers set out from Leptis Magna for Garama, the capital of the Garamantes, which they found to be 5400 stadia from the former city. Septimius, after this, marched directly south for the space of three months, and came to a country called Agyzimba, inhabited by negroes. Marinus, after some reasoning, fixes the position of this country at 24° south of the equator. A strict application of the laws of historical criticism will consign to the regions of fable this Roman expedition, unknown even to the Romans themselves. How can we possibly admit, that a general executed a march more astonishing than even that of Alexander, and that no contemporary writer has preserved the least mention of it! At what epoch, or under what reign, are we to place this event? How, moreover, could an army, in three months, traverse a space equal to eleven hundred French leagues? (''Malte-Brun'', 1, p. 128, ''Brussels ed.'')—The form of Africa was totally changed by Ptolemy. We have seen that Strabo and Pliny regarded this part of the world as an island, terminating within the equinoctial line. The Atlantic Ocean was thought to join the Indian Sea under the torrid zone, the heats of which were regarded as the most powerful barrier to the circumnavigation of Africa. Ptolemy, who did not admit the communication of the Atlantic with the Erythrean or Indian Sea, thought, on the contrary, that the western coast of Africa, after having formed a gulf of moderate depth, which he calls ''Hespericus'' (Ἑσπερικός), extended indefinitely between south and west, while he believed that the eastern coast, after Cape Prasum, proceeded to join the coast of Asia below Catigara. (''Ptol.'', 7, 3.) This opinion, which made the Atlantic and Indian Oceans only large basins, separated the one from the other, had been supported by Hipparchus. The interior of Africa presents, in the pages of Ptolemy, a mass of confused notions. And yet he is the first ancient writer that announces with certainty the existence of the Niger, obscurely indicated by Pliny. The most difficult point to explain in the Central Africa of Ptolemy, is to know what river he means by the ''Gyr''. (''Ptol.'', 4, 6.) Some are in favour of the river of Bornou, or the ''Bahr-al-Gazel''. (''D’Anville, Mem. sur les fleuves de l’interieur de l’Afrique'', ''Acad. des Inscr.'', vol. 26, p. 64.) Others declare for the ''Bahr-el-Misselad.'' (''Rennell'', ''Geogr. of Herod.'', p. 418.) Neither, however, of these rivers suits the description of Claudian (''Laud. Stilich.'', 1, ''v.'' 253), reproducing the image of the Nile by the abundance of its waters: “''simili mentitus gurgite Nilum.''” In the midst of so many contradictions, and in a region still almost unknown, the boldness of ignorance may hazard any assertion, and pretend to decide any point, while the modesty of true science resigns itself to doubt.\n\n{{sc|Africānus}}, I. Sextus Julius, a native of Palestine, belonging to a family that had come originally from Africa. He lived under the Emperor Heliogabalus, and fixed his residence at Emmaüs. This city having been ruined, he was deputed to wait on the emperor and obtain an order for rebuilding it, in which mission he succeeded, and the new city took the name of Nicopolis. (''Chron. Paschale'', ''ann.'' 223.) About A.D. 231, Julius Africanus visited Alexandrea to hear the public discourses of Heraclas. He had been brought up in paganism, but he subsequently embraced the Christian faith, attained the priesthood, and died at an advanced age. He was acquainted with the Hebrew tongue, applied himself to various branches of scientific study, but devoted himself particularly to the perusal and investigation of the sacred writings, on which he published a commentary. The work, however, that most contributed to his reputation, was a ''Chronography'' in five books (Πεντάβιβλιον χρονολογικόν), commencing with the Creation, which he fixes at 5499 B.C., and continued down to A.D. 221. This calculation forms the basis of a particular era, of which use is made in the Eastern Church, and which is styled the Historical Era, or that of the Historians of Alexandrea. Fragments of this work are preserved by Eusebius, Syncellus, Joannes Malala, Theophanes, Cedrenus, and in the Chronicon Paschale. Photius says of this production, that, though concise, it omits nothing important. (''Biblioth.'', vol. 1, p. 7, ''ed. Bekker.'') Eusebius has most profited by it, and, in his Chronography, often copies him. He has preserved for us also a letter of Africanus, addressed to Aristides, the object of which is to reconcile the discrepance between St. Matthew and St. Luke on the question of our Saviour’s genealogy. We have also another letter of his, addressed to Origen, in which he contests the authenticity of the story of Susanna. Africanus likewise composed a large work in nine, or, according to others, in fourteen, or even twenty-four books, entitled Κεστοι, “Cestuses.” This name was given it by the author, because, like the Cestus of Venus, his collection contained a mingled variety of pleasing things selected from numerous works. In it were discussed questions of natural history, medicine, agriculture, chemistry, &c. In the part that principally remains to us, and which appears to have been extracted from the main work in the eighth century, the art of war forms the topic of consideration. It is printed in the ''Mathematici veteres'', Paris, 1693, fol., and also in the seventh volume of the works of Meursius, Florence, 1746. It has also been translated by Guisehardt in his ''Mémoires Militaires des Grecs et des Romains'', 1758, 4''to.'' From some scattered fragments of other portions of the same work, it would appear to have been, in general, of no very valuable character. For example, in order to prevent wine from turning, we are directed to write on the bottom of the vessel the words of the psalmist, “Taste and see how sweet is the Lord!” Again, in order to drink a good deal of wine with impunity, we must repeat, on taking the first glass, the 170th verse of the 8th book of the Iliad, “Jove thundered thrice from the summits of Olympus.” He gives us also other precepts for things less useful than curious in their natures, and which may serve to amuse an agriculturist; as, for example, how to force fruits to as-<noinclude><references/></noinclude>"
+}

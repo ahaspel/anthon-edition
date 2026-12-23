@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 803,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n802",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n802",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1407,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2609,
+     212
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     205,
+     1395,
+     1272
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1272,
+     1395,
+     2349
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2349,
+     1395,
+     3421
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3421,
+     1395,
+     4378
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     212,
+     2609,
+     1272
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     1272,
+     2609,
+     2073
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     2073,
+     2609,
+     2614
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     2614,
+     2609,
+     3524
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     3524,
+     2609,
+     4378
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MAG||MAGO.}}",
+   "c1s1": "nesia, according to Pliny (5, 29), was fifteen miles, according to Artemidorus (''ap. Strab.'', 663), 120 stadia, from Ephesus. Strabo makes it a city of Æolian origin, which is not contradicted by another statement of the same writer, when he makes the Magnetes to have been descended from the Delphians who occupied the Montes Didymi of Thessaly.—Magnesia was sacked by the Cimmerians during their inroads into Asia Minor. It was afterward held by the Milesians, and was one of the cities assigned, for his support, to Themistocles, by the King of Persia. The modern ''Ghiuzel-hissar'' (Beautiful Castle) had been generally thought to occupy the site of the ancient Magnesia. M. Barbié du Bocage, however, in the notes to his translation of Chandler, gave convincing reasons for thinking that ''Ghiuzel-hissar'' occupied the position of Tralles; but it was not until Mr. Hamilton explored the ruins of Magnesia at ''Inekbazar'', and discovered the remains of the celebrated temple of Diana Leuco-",
+   "c1s2": "phryene, that the question could be considered as satisfactorily determined in favour of the latter place. (''Leake’s Journal'', p. 242, ''seqq.'')—II. A city in the northern part of Lydia, southeast of Cumæ, and in the immediate vicinity of the Hermus. It lay close to the foot of Mount Sipylus, and hence, for distinction' sake from the other Magnesia, was called “''Magnesia near Sipylus''” (Μαγνησία πρὸς Σιπύλῳ). Its founder is not known, nor its earlier history. It was first brought into notice by the battle fought in its neighbourhood between Antiochus and the Romans (187 B.C.). It was not a place of much importance under the Roman dominion, as the main road from Pergamus to Sardis passed on one side of it. At the close of the Mithradatic war the Romans gave it its freedom. It was frequently injured by earthquakes, and was one of the twelve cities destroyed by the earthquake in the reign of Tiberius, which that emperor, however, quickly rebuilt. (''Tacit.'', ''Ann.'', 2, 47.—''Plin.'', 2, 84.) It became afterward the seat of a bishopric. The modern name is",
+   "c1s3": "''Magnisa''. (''Tavernier'', 1, 7.—''Mannert'', ''Geogr.'', vol. 6, pt. 3, p. 373.)—III. A district of Thessaly. The Greeks gave the name of Magnesia to that narrow portion of Thessaly which is confined between the Peneus and Pagasæan Bay to the north and south, and between the chain of Ossa and the sea on the west and east (''Strabo'', 441,—''Scyl.'', ''Peripl.'', p. 24.—''Pliny'', 4, 9.) The people of this district were called Magnetes, and appear to have been in possession of it from the remotest period. (''Hom.'', ''Il.'', 2, 756.—''Pind.'', ''Pyth.'', 4, 140.—''Id.'', ''Nem.'', 5, 50.) They are also universally allowed to have formed part of the Amphictyonic body. (''Æschin.'', ''de fals. leg.'', p. 122.—''Pausan.'', 10, 8.—''Harpocrat.'', ''s. v.'' Ἀμφικτύονες.) The Magnesians submitted to Xerxes, giving earth and water in token of subjection. (''Herod.'', 7, 132.) Thucydides leads us to suppose they were in his time dependant on the Thessalians (2, 10). They passed with the rest of that nation under the dominion of the kings of Macedon who succeeded Alexander, and",
+   "c1s4": "were declared free by the Romans after the battle of Cynoscephalæ. (''Polyb.'', ''Excerpt.'', 18, 29, 5.—''Livy'', 33, 32.) Their government was then republican, affairs being directed by a general council, and a chief magistrate called Magnetarch. (''Liv.'', 34, 31.—''Strab.'', 9, 442.—''Xen.'', ''Anab.'', 6, 1.—''Cramer’s Anc. Greece'', vol. 1, p. 419, ''seqq.'')—IV. A city of Magnesia, on the coast, opposite the island of Sciathus. It was conquered by Philip, son of Amyntas. (''Cramer’s Anc. Greece'', vol. 1, p. 427.)\n\n{{sc|Mago}}, I. a Carthaginian admiral, who gained a naval victory over Leptines, the commander of Dionysius the elder, off Catana, in which the latter lost 100 vessels, and more than 20,000 men. (''Diod. Sic.'', 14, 90.) Some years after this we find him at the head of a land force, endeavouring to make head against Dionysius in person; but, being defeated, he was com-",
+   "c2s1": "pelled to take shelter in the neighbouring town of Abacænum. (''Diod. Sic.'', 14, 90.) Being subsequently placed at the head of another expedition into Sicily, he met with equal ill success. (''Diod. Sic.'', 14, 95.) He fell at last in battle against Dionysius, B.C. 383. (''Diod. Sic.'', 15, 15.)—II. Son of the preceding, succeeded him in the command of the Carthaginian fleet B.C. 383. He defeated Dionysius in a great battle, in which the latter lost more than 14,000 men, and compelled him to sue for peace and pay 1000 talents to the Carthaginians. A considerable time after this, he came, at the head of 150 vessels, with 60,000 men, to take possession of Syracuse, which was, according to agreement, delivered up to him by Icetes, excepting the citadel, which was held by the forces of Timoleon. No final advantage, however, accrued to Carthage; for Mago, suspecting treachery on the part of his new ally, and having long wished for a pretence to depart, weighed anchor on a",
+   "c2s2": "sudden and sailed back to Africa, “shamefully and unaccountably,” says Plutarch, “suffering Sicily to slip out of his hands.” (''Plut.'', ''Vit. Timol.'')—III. Grandfather of the great Hannibal. He succeeded Mago in the command of the Carthaginian fleet, and made himself conspicuous for the rigid discipline which he introduced. The Carthaginian senate, fearing lest Pyrrhus might quit Italy in order to seize upon Sicily, sent Mago, at the head of 120 vessels, to offer aid to the Romans, in order that the King of Epirus might find sufficient employment for his arms in Italy. The offer, however, was declined. Mago was succeeded by his two sons Hasdrubal and Hamilcar. (''Justin'', 18, 2, ''seqq.''—''Id.'', 19, 1.)—IV. Son of Hamilcar and brother of Hannibal. He commanded an ambuscade",
+   "c2s3": "at the battle of Trebia (''Liv.'', 21, 54), and was also present at the battle of Cannæ, B.C. 216. Having been sent to Carthage to carry the news of the latter victory, he is said to have poured out in the vestibule of the senate-house the golden rings obtained from the fingers of the Roman knights who had fallen in the battle. These, when measured, filled, according to the common account, three modii and a half; though Livy, with true national feeling, states that there was another and more correct tradition, which",
+   "c2s4": "made the rings to have filled not much more than a single modius. (''Liv.'', 23, 12.) The modius contained a little over one gallon, three quarts dry measure. Mago was subsequently sent into Spain, where he was defeated by the Scipios at Iliturgis (''Liv.'', 23, 49), but he afterward joined his forces with those of Asdrubal the son of Gisgo, and defeated and slew Publius Scipio. At a later period, he was himself again defeated along with Hanno, Asdrubal’s successor, by Silanus, the lieutenant of Scipio. (''Livy'', 28, 2.) On fleeing to Gades, he was ordered by the Carthaginian senate to cross over with a fleet to Sicily, and carry succours to Hannibal. He conceived thereupon the bold design of seizing upon Carthago Nova as he sailed along. Failing, however, in this, he was obliged to stop at the Balearic Islands in order to procure new levies. Here he made himself master of the smaller",
+   "c2s5": "island of the two (the modern ''Minorca''), and fortified and gave his name to the harbour. (''Vid.'' Magonis Portus.) The following summer Mago landed on the coast of Liguria, with 12,000 foot and 200 horse, took Genua by surprise, and made himself master also of the harbour and town of Savo, and was soon at the head of a numerous army, by the junction of a powerful body of Gauls and Ligurians with his forces. Held, however, in check by the consul Cethegus, who prevented him from uniting with Hannibal, he turned his arms in a different direction, and penetrated into Insubria, but he was severely wounded in battle with the Romans. He reached, however, Liguria by an able retreat, and there met an order from the senate at home, requiring him to return immediately to Carthage, then menaced"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15235,
+    "output_tokens": 4302,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MAG||MAGO.}}</noinclude>nesia, according to Pliny (5, 29), was fifteen miles, according to Artemidorus (''ap. Strab.'', 663), 120 stadia, from Ephesus. Strabo makes it a city of Æolian origin, which is not contradicted by another statement of the same writer, when he makes the Magnetes to have been descended from the Delphians who occupied the Montes Didymi of Thessaly.—Magnesia was sacked by the Cimmerians during their inroads into Asia Minor. It was afterward held by the Milesians, and was one of the cities assigned, for his support, to Themistocles, by the King of Persia. The modern ''Ghiuzel-hissar'' (Beautiful Castle) had been generally thought to occupy the site of the ancient Magnesia. M. Barbié du Bocage, however, in the notes to his translation of Chandler, gave convincing reasons for thinking that ''Ghiuzel-hissar'' occupied the position of Tralles; but it was not until Mr. Hamilton explored the ruins of Magnesia at ''Inekbazar'', and discovered the remains of the celebrated temple of Diana Leucophryene, that the question could be considered as satisfactorily determined in favour of the latter place. (''Leake’s Journal'', p. 242, ''seqq.'')—II. A city in the northern part of Lydia, southeast of Cumæ, and in the immediate vicinity of the Hermus. It lay close to the foot of Mount Sipylus, and hence, for distinction' sake from the other Magnesia, was called “''Magnesia near Sipylus''” (Μαγνησία πρὸς Σιπύλῳ). Its founder is not known, nor its earlier history. It was first brought into notice by the battle fought in its neighbourhood between Antiochus and the Romans (187 B.C.). It was not a place of much importance under the Roman dominion, as the main road from Pergamus to Sardis passed on one side of it. At the close of the Mithradatic war the Romans gave it its freedom. It was frequently injured by earthquakes, and was one of the twelve cities destroyed by the earthquake in the reign of Tiberius, which that emperor, however, quickly rebuilt. (''Tacit.'', ''Ann.'', 2, 47.—''Plin.'', 2, 84.) It became afterward the seat of a bishopric. The modern name is ''Magnisa''. (''Tavernier'', 1, 7.—''Mannert'', ''Geogr.'', vol. 6, pt. 3, p. 373.)—III. A district of Thessaly. The Greeks gave the name of Magnesia to that narrow portion of Thessaly which is confined between the Peneus and Pagasæan Bay to the north and south, and between the chain of Ossa and the sea on the west and east (''Strabo'', 441,—''Scyl.'', ''Peripl.'', p. 24.—''Pliny'', 4, 9.) The people of this district were called Magnetes, and appear to have been in possession of it from the remotest period. (''Hom.'', ''Il.'', 2, 756.—''Pind.'', ''Pyth.'', 4, 140.—''Id.'', ''Nem.'', 5, 50.) They are also universally allowed to have formed part of the Amphictyonic body. (''Æschin.'', ''de fals. leg.'', p. 122.—''Pausan.'', 10, 8.—''Harpocrat.'', ''s. v.'' Ἀμφικτύονες.) The Magnesians submitted to Xerxes, giving earth and water in token of subjection. (''Herod.'', 7, 132.) Thucydides leads us to suppose they were in his time dependant on the Thessalians (2, 10). They passed with the rest of that nation under the dominion of the kings of Macedon who succeeded Alexander, and were declared free by the Romans after the battle of Cynoscephalæ. (''Polyb.'', ''Excerpt.'', 18, 29, 5.—''Livy'', 33, 32.) Their government was then republican, affairs being directed by a general council, and a chief magistrate called Magnetarch. (''Liv.'', 34, 31.—''Strab.'', 9, 442.—''Xen.'', ''Anab.'', 6, 1.—''Cramer’s Anc. Greece'', vol. 1, p. 419, ''seqq.'')—IV. A city of Magnesia, on the coast, opposite the island of Sciathus. It was conquered by Philip, son of Amyntas. (''Cramer’s Anc. Greece'', vol. 1, p. 427.)\n\n{{sc|Mago}}, I. a Carthaginian admiral, who gained a naval victory over Leptines, the commander of Dionysius the elder, off Catana, in which the latter lost 100 vessels, and more than 20,000 men. (''Diod. Sic.'', 14, 90.) Some years after this we find him at the head of a land force, endeavouring to make head against Dionysius in person; but, being defeated, he was compelled to take shelter in the neighbouring town of Abacænum. (''Diod. Sic.'', 14, 90.) Being subsequently placed at the head of another expedition into Sicily, he met with equal ill success. (''Diod. Sic.'', 14, 95.) He fell at last in battle against Dionysius, B.C. 383. (''Diod. Sic.'', 15, 15.)—II. Son of the preceding, succeeded him in the command of the Carthaginian fleet B.C. 383. He defeated Dionysius in a great battle, in which the latter lost more than 14,000 men, and compelled him to sue for peace and pay 1000 talents to the Carthaginians. A considerable time after this, he came, at the head of 150 vessels, with 60,000 men, to take possession of Syracuse, which was, according to agreement, delivered up to him by Icetes, excepting the citadel, which was held by the forces of Timoleon. No final advantage, however, accrued to Carthage; for Mago, suspecting treachery on the part of his new ally, and having long wished for a pretence to depart, weighed anchor on a sudden and sailed back to Africa, “shamefully and unaccountably,” says Plutarch, “suffering Sicily to slip out of his hands.” (''Plut.'', ''Vit. Timol.'')—III. Grandfather of the great Hannibal. He succeeded Mago in the command of the Carthaginian fleet, and made himself conspicuous for the rigid discipline which he introduced. The Carthaginian senate, fearing lest Pyrrhus might quit Italy in order to seize upon Sicily, sent Mago, at the head of 120 vessels, to offer aid to the Romans, in order that the King of Epirus might find sufficient employment for his arms in Italy. The offer, however, was declined. Mago was succeeded by his two sons Hasdrubal and Hamilcar. (''Justin'', 18, 2, ''seqq.''—''Id.'', 19, 1.)—IV. Son of Hamilcar and brother of Hannibal. He commanded an ambuscade at the battle of Trebia (''Liv.'', 21, 54), and was also present at the battle of Cannæ, B.C. 216. Having been sent to Carthage to carry the news of the latter victory, he is said to have poured out in the vestibule of the senate-house the golden rings obtained from the fingers of the Roman knights who had fallen in the battle. These, when measured, filled, according to the common account, three modii and a half; though Livy, with true national feeling, states that there was another and more correct tradition, which made the rings to have filled not much more than a single modius. (''Liv.'', 23, 12.) The modius contained a little over one gallon, three quarts dry measure. Mago was subsequently sent into Spain, where he was defeated by the Scipios at Iliturgis (''Liv.'', 23, 49), but he afterward joined his forces with those of Asdrubal the son of Gisgo, and defeated and slew Publius Scipio. At a later period, he was himself again defeated along with Hanno, Asdrubal’s successor, by Silanus, the lieutenant of Scipio. (''Livy'', 28, 2.) On fleeing to Gades, he was ordered by the Carthaginian senate to cross over with a fleet to Sicily, and carry succours to Hannibal. He conceived thereupon the bold design of seizing upon Carthago Nova as he sailed along. Failing, however, in this, he was obliged to stop at the Balearic Islands in order to procure new levies. Here he made himself master of the smaller island of the two (the modern ''Minorca''), and fortified and gave his name to the harbour. (''Vid.'' Magonis Portus.) The following summer Mago landed on the coast of Liguria, with 12,000 foot and 200 horse, took Genua by surprise, and made himself master also of the harbour and town of Savo, and was soon at the head of a numerous army, by the junction of a powerful body of Gauls and Ligurians with his forces. Held, however, in check by the consul Cethegus, who prevented him from uniting with Hannibal, he turned his arms in a different direction, and penetrated into Insubria, but he was severely wounded in battle with the Romans. He reached, however, Liguria by an able retreat, and there met an order from the senate at home, requiring him to return immediately to Carthage, then menaced<noinclude><references/></noinclude>"
+}

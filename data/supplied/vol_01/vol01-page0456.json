@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 456,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n455",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n455",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1430,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     14,
+     1,
+     2716,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     14,
+     183,
+     1299,
+     1246
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     14,
+     1246,
+     1299,
+     1787
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     14,
+     1787,
+     1299,
+     2703
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     14,
+     2703,
+     1299,
+     3670
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     14,
+     3670,
+     1299,
+     4369
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     171,
+     2716,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     1249,
+     2716,
+     2218
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     2218,
+     2716,
+     3298
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     3298,
+     2716,
+     4369
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DID||DIN}}",
+   "c1s1": "considers to have arisen from the word ''Cacabe'' (one of the names of Carthage), signifying also, in Punic, “the head of a horse.” (''Geog. Sacr.'', col. 471, 583, 743.) But the point on which the Mantuan poet and the historians most essentially differ, is the manner of Dido’s death. Virgil attributes this to grief on her being abandoned by Æneas, whom she had hospitably received when wrecked on her coast. Opinions vary also relative to the time of Dido’s death; but it is generally agreed, that she lived some centuries later than the Trojan hero. Her subjects, after her death, paid her divine honours.—The whole question relative to Dido is discussed by Heyne in the first Excursus to the fourth Æneid. He divides the earlier history of Carthage into three epochs: the first commences fifty years before the taking of Troy; the second, 173 years after the former; and the third, 190 years still later. At the commencement of this third epoch he makes Dido to have flourished, and to have improved, not,",
+   "c1s2": "however, to have founded, the city, which, in fact, existed long before.—On the episode of Dido, as introduced by Virgil into his Æneid, Dunlop (''History Rom. Lit.'', vol. 3, p. 167) has the following remarks: “Our poet has just so far availed himself of ancient traditions as to give probability to his narration, and to support it by the ''prisca fides facto''. He wrote, however, at such a distance of time from the events which formed the groundwork of his poem, and the events themselves were so obscure, that he could de-",
+   "c1s3": "part from history without violating probability. Thus, it appears from chronology, that Dido lived many hundred years after the Trojan war; but the point was one of obscure antiquity, known perhaps to few readers, and not very precisely ascertained. Hence, so far was the violence offered to chronology from revolting his countrymen, that Ovid, who was so knowing in ancient histories and fables, wrote an heroic epistle as addressed by Dido to Æneas.”—In giving the narrative of Dido, we have given also the etymology of the name, as assigned by some of the ancient writers. The derivation, however, appears to be an erroneous one. ''Dido'' neither denotes “the heroine,” as Servius maintains (''ad Æn.'', 4, 36), and as we have already given it; nor “the man-slayer” (ἀνδροφόνος), as Eustathius pretends (compare ''Bochart'', col. 746); nor “the wanderer” (ἡ πλανῆτις), as we find it stated in",
+   "c1s4": "the Etymologicon Magnum. The name ''Dido'' means nothing more than “''the beloved'',” whether the reference be to Baal or to her husband: “''amor'', ''deliciæ ejus'', sive Baalis, sive mariti.” (''Gesenius'', ''Phœn. Mon.'', p. 406.) The other appellation, ''Elissa'' (more correctly, perhaps, ''Elisa''), means “''the exulting''” or “''joyous one''” (''Gesen.'', ''l. c.''), and not, as Bochart makes it, “''the divine maiden''.” (''Bochart'', ''Geogr. Sacr.'', col. 472.)\n\n{{sc|Didymāon}}, an artist, mentioned in Virgil. (''Æn.'', 5, 359.) The name, of course, is imaginary.\n\n{{sc|Didy̆mus}}, a famous grammarian, the son of a seller of fish at Alexandrea, was born in the consulship of Antonius and Cicero, B.C. 63, and flourished in the reign of Augustus. Macrobius calls him the greatest grammarian of his own or any other time. (''Sat.'', 5, 22.) According to Athenæus (4, p. 139, ''c.''), he published 3500 volumes, and had written so much that he",
+   "c1s5": "was called “''the forgetter of books''” (βιβλιολάθας), for he often forgot what he had written himself; and also “''the man with brazen bowels''” (χαλκέντερος), from his unwearied industry. To judge from the specimens of his writings given by Athenæus, we need not much regret the loss of them. His criticisms were, according to Suidas, of the Aristarchean school. He wrote, among other things, an explanation of the Agamemnon of Ion (''Athen.'', 11, p. 418, ''d.''); and also of the plays of Phrynichus (''Id.'', 9, p. 371, ''f.''); several treatises against Juba, king of Mauretania (''Suid.'', ''s. v.'' Ἰόβας); a book on the corruption of diction (''Athen.'', 9,",
+   "c2s1": "p. 368, ''b.''), &c. The ''Scholia Minora'' on Homer have been attributed to him, but incorrectly, for Didymus himself is quoted in these notes. The collection of proverbs extant under the name of Zenobius, was partly taken from a previous collection made by Didymus; and about sixty fragments of his fifteen books on agriculture are preserved in the collection of Cassianus Bassus.\n\n{{sc|Diespĭter}}, a name given to Jupiter as “the Father of Light.” (''Vid.'' Jupiter.)\n\n{{sc|Digentĭa}}, a small stream, watering the vale of Ustica, near the Tiburtine villa of Horace. It is celebrated by the poet for the refreshing coolness of its waters, and the beautiful scenery along its banks. The modern name is ''La Licenza.'' (''Horat.'', ''Epit.'', 1, 18, 104.)\n\n{{sc|Dinarchus}}, one of the ten Greek orators, for the explanation of whose orations Harpocration compiled his lexicon. He was a Corinthian by birth, but set-",
+   "c2s2": "tled at Athens, and became intimate with Theophrastus and Demetrius Phalereus. Dionysius of Halicarnassus fixes his birth at B.C. 361. The time of his highest reputation was after the death of Alexander, when Demosthenes and other great orators were dead or banished. He seems to have got his living by writing speeches for those who were in want of them, and he carried on apparently a profitable business in this way. Having always been a friend to the aristocratical party, he was involved in a charge of conspiracy against the democracy, and withdrew to Chalcis in Eubœa. He was allowed to return to Athens by Demetrius Poliorcetes, after an absence of fifteen years. On his return, Dinarchus, who had brought all his money back with him, lodged with one Proxenus, an Athenian, a friend of his, who, however, if the story be true, proved to be a knave, and robbed the old man of his money, or, at least, colluded with the thieves. Di-",
+   "c2s3": "narchus brought an action against him, and, for the first time in his life, made his appearance in a court of justice. The charge against Proxenus, which is drawn up with a kind of legal formality, is preserved by Dionysius of Halicarnassus. Of the numerous orations of Dinarchus, only three remain, and these are not entitled to any very high praise. One of them is against Demosthenes, touching the affair of Harpalus. Dionysius passes rather a severe judgment on Dinarchus. He considers him merely an imitator of Lysias, Hyperides, and Demosthenes, and though succeeding, to a certain extent, in copying the several styles of these three great orators, yet failing, as all copiers from models must fail, in that natural expression and charm which are the characteristics of originality. The extant orations of Dinarchus are found in the usual collections of the Attic orators. (''Dion. Hal.'', ''de Dinarch. Jud.''—''Op.'', ''ed. Reiske'', vol. 5, p. 629, ''seqq.'')\n\n{{sc|Dindy̆mus}} or {{sc|a}} (''orum''), I. a mountain of Galatia in Asia Minor, placed by Ptolemy southeast of Pessinus,",
+   "c2s4": "while Strabo says that the city lay upon it. The latter writer names it Dindymus, which is generally followed by subsequent geographers. Mannert, however, considers the true name to have been Didymus, from the Greek δίδυμος (''twin''), and supposes this appellation to have been given to it from its double summit. One of these summits had the name of Agdistis; and on this, according to Pausanius, Atys was buried. Mannert makes Dindymus to have been at the northern extremity of a chain of mountains known by the name of Olympus, not to be confounded, however, with the mountain named Olympus near Prusa in Bithynia, nor with another Olympus in Galatia, on which the Tolistoboii collected their forces to resist the proconsul Manlius. The whole march of the Roman army, as described by Livy, shows that the last-mentioned mountain lay about ten geographical miles northwest of Ancyra. The goddess Cybele was worshipped at Pessinus and on Mount Dindymus, and hence was"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    323,
+    4312,
+    413,
+    4366
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15597,
+    "output_tokens": 3943,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DID||DIN}}</noinclude>considers to have arisen from the word ''Cacabe'' (one of the names of Carthage), signifying also, in Punic, “the head of a horse.” (''Geog. Sacr.'', col. 471, 583, 743.) But the point on which the Mantuan poet and the historians most essentially differ, is the manner of Dido’s death. Virgil attributes this to grief on her being abandoned by Æneas, whom she had hospitably received when wrecked on her coast. Opinions vary also relative to the time of Dido’s death; but it is generally agreed, that she lived some centuries later than the Trojan hero. Her subjects, after her death, paid her divine honours.—The whole question relative to Dido is discussed by Heyne in the first Excursus to the fourth Æneid. He divides the earlier history of Carthage into three epochs: the first commences fifty years before the taking of Troy; the second, 173 years after the former; and the third, 190 years still later. At the commencement of this third epoch he makes Dido to have flourished, and to have improved, not, however, to have founded, the city, which, in fact, existed long before.—On the episode of Dido, as introduced by Virgil into his Æneid, Dunlop (''History Rom. Lit.'', vol. 3, p. 167) has the following remarks: “Our poet has just so far availed himself of ancient traditions as to give probability to his narration, and to support it by the ''prisca fides facto''. He wrote, however, at such a distance of time from the events which formed the groundwork of his poem, and the events themselves were so obscure, that he could depart from history without violating probability. Thus, it appears from chronology, that Dido lived many hundred years after the Trojan war; but the point was one of obscure antiquity, known perhaps to few readers, and not very precisely ascertained. Hence, so far was the violence offered to chronology from revolting his countrymen, that Ovid, who was so knowing in ancient histories and fables, wrote an heroic epistle as addressed by Dido to Æneas.”—In giving the narrative of Dido, we have given also the etymology of the name, as assigned by some of the ancient writers. The derivation, however, appears to be an erroneous one. ''Dido'' neither denotes “the heroine,” as Servius maintains (''ad Æn.'', 4, 36), and as we have already given it; nor “the man-slayer” (ἀνδροφόνος), as Eustathius pretends (compare ''Bochart'', col. 746); nor “the wanderer” (ἡ πλανῆτις), as we find it stated in the Etymologicon Magnum. The name ''Dido'' means nothing more than “''the beloved'',” whether the reference be to Baal or to her husband: “''amor'', ''deliciæ ejus'', sive Baalis, sive mariti.” (''Gesenius'', ''Phœn. Mon.'', p. 406.) The other appellation, ''Elissa'' (more correctly, perhaps, ''Elisa''), means “''the exulting''” or “''joyous one''” (''Gesen.'', ''l. c.''), and not, as Bochart makes it, “''the divine maiden''.” (''Bochart'', ''Geogr. Sacr.'', col. 472.)\n\n{{sc|Didymāon}}, an artist, mentioned in Virgil. (''Æn.'', 5, 359.) The name, of course, is imaginary.\n\n{{sc|Didy̆mus}}, a famous grammarian, the son of a seller of fish at Alexandrea, was born in the consulship of Antonius and Cicero, B.C. 63, and flourished in the reign of Augustus. Macrobius calls him the greatest grammarian of his own or any other time. (''Sat.'', 5, 22.) According to Athenæus (4, p. 139, ''c.''), he published 3500 volumes, and had written so much that he was called “''the forgetter of books''” (βιβλιολάθας), for he often forgot what he had written himself; and also “''the man with brazen bowels''” (χαλκέντερος), from his unwearied industry. To judge from the specimens of his writings given by Athenæus, we need not much regret the loss of them. His criticisms were, according to Suidas, of the Aristarchean school. He wrote, among other things, an explanation of the Agamemnon of Ion (''Athen.'', 11, p. 418, ''d.''); and also of the plays of Phrynichus (''Id.'', 9, p. 371, ''f.''); several treatises against Juba, king of Mauretania (''Suid.'', ''s. v.'' Ἰόβας); a book on the corruption of diction (''Athen.'', 9, p. 368, ''b.''), &c. The ''Scholia Minora'' on Homer have been attributed to him, but incorrectly, for Didymus himself is quoted in these notes. The collection of proverbs extant under the name of Zenobius, was partly taken from a previous collection made by Didymus; and about sixty fragments of his fifteen books on agriculture are preserved in the collection of Cassianus Bassus.\n\n{{sc|Diespĭter}}, a name given to Jupiter as “the Father of Light.” (''Vid.'' Jupiter.)\n\n{{sc|Digentĭa}}, a small stream, watering the vale of Ustica, near the Tiburtine villa of Horace. It is celebrated by the poet for the refreshing coolness of its waters, and the beautiful scenery along its banks. The modern name is ''La Licenza.'' (''Horat.'', ''Epit.'', 1, 18, 104.)\n\n{{sc|Dinarchus}}, one of the ten Greek orators, for the explanation of whose orations Harpocration compiled his lexicon. He was a Corinthian by birth, but settled at Athens, and became intimate with Theophrastus and Demetrius Phalereus. Dionysius of Halicarnassus fixes his birth at B.C. 361. The time of his highest reputation was after the death of Alexander, when Demosthenes and other great orators were dead or banished. He seems to have got his living by writing speeches for those who were in want of them, and he carried on apparently a profitable business in this way. Having always been a friend to the aristocratical party, he was involved in a charge of conspiracy against the democracy, and withdrew to Chalcis in Eubœa. He was allowed to return to Athens by Demetrius Poliorcetes, after an absence of fifteen years. On his return, Dinarchus, who had brought all his money back with him, lodged with one Proxenus, an Athenian, a friend of his, who, however, if the story be true, proved to be a knave, and robbed the old man of his money, or, at least, colluded with the thieves. Dinarchus brought an action against him, and, for the first time in his life, made his appearance in a court of justice. The charge against Proxenus, which is drawn up with a kind of legal formality, is preserved by Dionysius of Halicarnassus. Of the numerous orations of Dinarchus, only three remain, and these are not entitled to any very high praise. One of them is against Demosthenes, touching the affair of Harpalus. Dionysius passes rather a severe judgment on Dinarchus. He considers him merely an imitator of Lysias, Hyperides, and Demosthenes, and though succeeding, to a certain extent, in copying the several styles of these three great orators, yet failing, as all copiers from models must fail, in that natural expression and charm which are the characteristics of originality. The extant orations of Dinarchus are found in the usual collections of the Attic orators. (''Dion. Hal.'', ''de Dinarch. Jud.''—''Op.'', ''ed. Reiske'', vol. 5, p. 629, ''seqq.'')\n\n{{sc|Dindy̆mus}} or {{sc|a}} (''orum''), I. a mountain of Galatia in Asia Minor, placed by Ptolemy southeast of Pessinus, while Strabo says that the city lay upon it. The latter writer names it Dindymus, which is generally followed by subsequent geographers. Mannert, however, considers the true name to have been Didymus, from the Greek δίδυμος (''twin''), and supposes this appellation to have been given to it from its double summit. One of these summits had the name of Agdistis; and on this, according to Pausanius, Atys was buried. Mannert makes Dindymus to have been at the northern extremity of a chain of mountains known by the name of Olympus, not to be confounded, however, with the mountain named Olympus near Prusa in Bithynia, nor with another Olympus in Galatia, on which the Tolistoboii collected their forces to resist the proconsul Manlius. The whole march of the Roman army, as described by Livy, shows that the last-mentioned mountain lay about ten geographical miles northwest of Ancyra. The goddess Cybele was worshipped at Pessinus and on Mount Dindymus, and hence was<noinclude><references/></noinclude>"
+}

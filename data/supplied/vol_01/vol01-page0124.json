@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 124,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n123",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n123",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1386,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     21,
+     0,
+     2699,
+     248
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     248,
+     1422,
+     819
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     819,
+     1422,
+     1901
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     1901,
+     1422,
+     2968
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     2968,
+     1422,
+     3730
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     3730,
+     1422,
+     4418
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     244,
+     2699,
+     1305
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     1305,
+     2699,
+     2275
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     2275,
+     2699,
+     2976
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     2976,
+     2699,
+     3511
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     3511,
+     2699,
+     4418
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ALEXANDER.||ALEXANDER.}}",
+   "c1s1": "geance of his father, but he soon obtained pardon and returned. He afterward accompanied Philip on an expedition against the Triballi, and saved his life in a battle. Philip, having been elected chief commander of the Greeks, was preparing for a war against Persia, when he was assassinated, B.C. 336. This occurrence, at an eventful crisis, excited some suspicion against Alexander and Olympias; but as it was one of his first acts to execute justice on those of his father’s assassins who fell into his hands, several of the",
+   "c1s2": "nobility being implicated in the plot, this imputation rests on little beyond surmise. It is more than probable that the conspirators were in correspondence with the Persian court, and that ample promises of protection and support were given to men undertaking to deliver the empire from the impending invasion of the captain-general of Greece. Alexander, who succeeded without opposition, was at this time in his twentieth year; and his youth, in the first instance, excited several of the states of Greece to endeavour to set aside the Macedonian ascendency. By a sudden march into Thessaly he, however, soon overawed the most active; and when, on a report of his death, chiefly at the instigation of Demosthenes and his party, the various states were excited to great commotion, he punished the open revolt of Thebes with a severity which effectually prevented any imitation of its example. Induced to stand a siege, that unhappy city, after being mastered with dreadful slaughter, was razed to the ground, with the ostentatious exception of the house",
+   "c1s3": "of the poet Pindar alone; while the unfortunate surviving inhabitants were stripped of all their possessions and sold indiscriminately into slavery. Intimidating by this cruel policy, the Macedonian party gained the ascendency in every state throughout Greece, and Athens particularly disgraced itself by the meanness of its submission. Alexander then proceeded to Corinth, where, in a general assembly of the states, his office of superior commander was recognised and defined; and in the twenty-second year of his age, leaving Antipater, his viceroy, in Macedon, he passed the Hellespont, to overturn the Persian empire, with an army not exceeding four thousand five hundred horse and thirty thousand foot. To secure the protection of Minerva, he sacrificed to her on the plain of Ilium, crowned the tomb of Achilles, and congratulated this hero, from whom he was descended through his mother, on his good fortune in having had such a friend as Patroclus, and such a poet as Homer to celebrate his fame. The rapid movements of Alex-",
+   "c1s4": "ander had evidently taken the Persian satraps by surprise. They had, without making a single attempt to molest his passage, allowed him, with a far inferior fleet, to convey his troops into Asia. They now resolved to advance and contest the passage of the river Granicus. A force of twenty thousand cavalry was drawn up on the right bank of the stream, while an equal number of Greek mercenaries crowned the hills in the rear. Unintimidated, however, by this array, Alexander led his army across, and, after a severe conflict, gained a decisive victory. The loss on the Persian side was heavy, on that of their conquerors so extremely slight (only eighty-five horsemen and thirty foot-soldiers) as to lead at once to the belief, that the",
+   "c1s5": "general, who wrote the account of Alexander’s campaigns, mentioned the loss of only the native-born Macedonians. Splendid funeral obsequies were performed in honour of those of his army who had fallen; various privileges were granted to their fathers and children; and as twenty-five of the cavalry that had been slain on the Macedonian side belonged to the royal troop of the “Companions,” these were honoured with monumental statues of bronze, the workmanship of the celebrated Lysippus. The immediate consequence of this victory was the freedom and restoration of all the Greek cities in Asia Minor, and its sub-",
+   "c2s1": "sequent results were shown in the reduction of almost the whole of that country. A dangerous sickness, however, brought on by bathing in the Cydnus, checked for a time his career. He received a letter from Parmenio, saying that Philip, his physician, had been bribed by Darius to poison him. Alexander gave the letter to the physician, and at the same time drank the potion which the latter had prepared for him. Scarcely was he restored to health when he advanced towards the defiles of Cilicia, whither Darius had imprudently betaken himself with an immense army, instead of awaiting his adversary on the plains of Assyria. The second battle took place near Issus, between the sea and the mountains, and victory again declared for the Macedonian monarch. The Macedonians conquered on this day, not the Persians alone, but the united efforts of southern Greece and Persia; for the army of Darius, besides its eastern troops, contained thirty thousand Greek mercenaries, the largest Greek force",
+   "c2s2": "of that denomination mentioned in history. It was this galling truth that, among other causes, rendered the republican Greeks so hostile to Alexander. All the active partisans of that faction were at Issus, nor were the survivers dispirited by their defeat. Agis, king of Sparta, gathered eight thousand who had returned to Greece by various ways, and fought with them a bloody battle against Antipater, who with difficulty defeated the Spartans and their allies. Without taking these facts into consideration, it is impossible duly to estimate the difficulties surmounted by Alexander. After the defeat at Issus, the treasures and family of Darius fell into the hands of the conqueror The latter were treated most magnanimously. Alexander did not pursue the Persian monarch, who fled towards the Euphrates, but, in order to cut him off from the sea, turned towards Cœle-Syria and Phœnicia. Here he received a letter from Darius,",
+   "c2s3": "proposing peace. Alexander answered, that if he would come to him he would restore, not only his mother, wife, and children, without ransom, but also his empire. This reply produced no effect. The victory at Issus had opened the whole country to the Macedonians. Alexander took possession of Damascus, which contained a large portion of the royal treasures, and secured all the towns along the Mediterranean Sea. Tyre, imboldened by the strength of its insular situation, resisted, but was taken, after seven months of incredible exertion, and destroyed. The capture of Tyre was perhaps the greatest military achievement of the Macedonian monarch; but it was",
+   "c2s4": "tarnished by his cruel severity towards the conquered, thirty thousand of the inhabitants having been sold by him as slaves. Some excuse, however, may be found in the excited feelings of the Macedonian army, occasioned by numerous insults on the part of the Tyrians; by acts of cruelty towards some of their Macedonian captives; and also by the length and obstinacy of the siege; for more men were slain in winning Tyre, than in achieving the three great victories over Darius. Alexander continued his victorious march",
+   "c2s5": "through Palestine, where all the towns surrendered except Gaza, which shared the fate of Tyre. Egypt, wearied of the Persian yoke, received him as a deliverer. In order to confirm his power, he restored the former customs and religious rites, and founded Alexandrea, which became one of the first cities of ancient times. Hence he went through the desert of Libya, to consult the oracle of Jupiter Ammon, an adventure resembling more the wildness of romance than the soberness of history, and which has on this very account been regarded by some with an eye of incredulity. It rests, however, on too firm a basis to be invalidated. After having been acknowledged, say the ancient writers, as the son of the god (''vid.'' Ammon), Alexander, at the return of spring, marched against Darius, who in the mean time had collected an army in Assyria,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    443,
+    4369,
+    539,
+    4426
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 222,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15852,
+    "output_tokens": 2697,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ALEXANDER.||ALEXANDER.}}</noinclude>geance of his father, but he soon obtained pardon and returned. He afterward accompanied Philip on an expedition against the Triballi, and saved his life in a battle. Philip, having been elected chief commander of the Greeks, was preparing for a war against Persia, when he was assassinated, B.C. 336. This occurrence, at an eventful crisis, excited some suspicion against Alexander and Olympias; but as it was one of his first acts to execute justice on those of his father’s assassins who fell into his hands, several of the nobility being implicated in the plot, this imputation rests on little beyond surmise. It is more than probable that the conspirators were in correspondence with the Persian court, and that ample promises of protection and support were given to men undertaking to deliver the empire from the impending invasion of the captain-general of Greece. Alexander, who succeeded without opposition, was at this time in his twentieth year; and his youth, in the first instance, excited several of the states of Greece to endeavour to set aside the Macedonian ascendency. By a sudden march into Thessaly he, however, soon overawed the most active; and when, on a report of his death, chiefly at the instigation of Demosthenes and his party, the various states were excited to great commotion, he punished the open revolt of Thebes with a severity which effectually prevented any imitation of its example. Induced to stand a siege, that unhappy city, after being mastered with dreadful slaughter, was razed to the ground, with the ostentatious exception of the house of the poet Pindar alone; while the unfortunate surviving inhabitants were stripped of all their possessions and sold indiscriminately into slavery. Intimidating by this cruel policy, the Macedonian party gained the ascendency in every state throughout Greece, and Athens particularly disgraced itself by the meanness of its submission. Alexander then proceeded to Corinth, where, in a general assembly of the states, his office of superior commander was recognised and defined; and in the twenty-second year of his age, leaving Antipater, his viceroy, in Macedon, he passed the Hellespont, to overturn the Persian empire, with an army not exceeding four thousand five hundred horse and thirty thousand foot. To secure the protection of Minerva, he sacrificed to her on the plain of Ilium, crowned the tomb of Achilles, and congratulated this hero, from whom he was descended through his mother, on his good fortune in having had such a friend as Patroclus, and such a poet as Homer to celebrate his fame. The rapid movements of Alexander had evidently taken the Persian satraps by surprise. They had, without making a single attempt to molest his passage, allowed him, with a far inferior fleet, to convey his troops into Asia. They now resolved to advance and contest the passage of the river Granicus. A force of twenty thousand cavalry was drawn up on the right bank of the stream, while an equal number of Greek mercenaries crowned the hills in the rear. Unintimidated, however, by this array, Alexander led his army across, and, after a severe conflict, gained a decisive victory. The loss on the Persian side was heavy, on that of their conquerors so extremely slight (only eighty-five horsemen and thirty foot-soldiers) as to lead at once to the belief, that the general, who wrote the account of Alexander’s campaigns, mentioned the loss of only the native-born Macedonians. Splendid funeral obsequies were performed in honour of those of his army who had fallen; various privileges were granted to their fathers and children; and as twenty-five of the cavalry that had been slain on the Macedonian side belonged to the royal troop of the “Companions,” these were honoured with monumental statues of bronze, the workmanship of the celebrated Lysippus. The immediate consequence of this victory was the freedom and restoration of all the Greek cities in Asia Minor, and its subsequent results were shown in the reduction of almost the whole of that country. A dangerous sickness, however, brought on by bathing in the Cydnus, checked for a time his career. He received a letter from Parmenio, saying that Philip, his physician, had been bribed by Darius to poison him. Alexander gave the letter to the physician, and at the same time drank the potion which the latter had prepared for him. Scarcely was he restored to health when he advanced towards the defiles of Cilicia, whither Darius had imprudently betaken himself with an immense army, instead of awaiting his adversary on the plains of Assyria. The second battle took place near Issus, between the sea and the mountains, and victory again declared for the Macedonian monarch. The Macedonians conquered on this day, not the Persians alone, but the united efforts of southern Greece and Persia; for the army of Darius, besides its eastern troops, contained thirty thousand Greek mercenaries, the largest Greek force of that denomination mentioned in history. It was this galling truth that, among other causes, rendered the republican Greeks so hostile to Alexander. All the active partisans of that faction were at Issus, nor were the survivers dispirited by their defeat. Agis, king of Sparta, gathered eight thousand who had returned to Greece by various ways, and fought with them a bloody battle against Antipater, who with difficulty defeated the Spartans and their allies. Without taking these facts into consideration, it is impossible duly to estimate the difficulties surmounted by Alexander. After the defeat at Issus, the treasures and family of Darius fell into the hands of the conqueror The latter were treated most magnanimously. Alexander did not pursue the Persian monarch, who fled towards the Euphrates, but, in order to cut him off from the sea, turned towards Cœle-Syria and Phœnicia. Here he received a letter from Darius, proposing peace. Alexander answered, that if he would come to him he would restore, not only his mother, wife, and children, without ransom, but also his empire. This reply produced no effect. The victory at Issus had opened the whole country to the Macedonians. Alexander took possession of Damascus, which contained a large portion of the royal treasures, and secured all the towns along the Mediterranean Sea. Tyre, imboldened by the strength of its insular situation, resisted, but was taken, after seven months of incredible exertion, and destroyed. The capture of Tyre was perhaps the greatest military achievement of the Macedonian monarch; but it was tarnished by his cruel severity towards the conquered, thirty thousand of the inhabitants having been sold by him as slaves. Some excuse, however, may be found in the excited feelings of the Macedonian army, occasioned by numerous insults on the part of the Tyrians; by acts of cruelty towards some of their Macedonian captives; and also by the length and obstinacy of the siege; for more men were slain in winning Tyre, than in achieving the three great victories over Darius. Alexander continued his victorious march through Palestine, where all the towns surrendered except Gaza, which shared the fate of Tyre. Egypt, wearied of the Persian yoke, received him as a deliverer. In order to confirm his power, he restored the former customs and religious rites, and founded Alexandrea, which became one of the first cities of ancient times. Hence he went through the desert of Libya, to consult the oracle of Jupiter Ammon, an adventure resembling more the wildness of romance than the soberness of history, and which has on this very account been regarded by some with an eye of incredulity. It rests, however, on too firm a basis to be invalidated. After having been acknowledged, say the ancient writers, as the son of the god (''vid.'' Ammon), Alexander, at the return of spring, marched against Darius, who in the mean time had collected an army in Assyria,<noinclude><references/></noinclude>"
+}

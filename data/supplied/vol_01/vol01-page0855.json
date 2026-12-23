@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 855,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n854",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n854",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1384,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2610,
+     175
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     159,
+     1398,
+     1178
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1178,
+     1398,
+     2252
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2252,
+     1398,
+     3219
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3219,
+     1398,
+     4310
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     175,
+     2610,
+     905
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     905,
+     2610,
+     1444
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     1444,
+     2610,
+     2306
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     2306,
+     2610,
+     2733
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     2733,
+     2610,
+     3650
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     3650,
+     2610,
+     4326
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MESSENIA.||MESSENIA.}}",
+   "c1s1": "(''Strab.'', 350.—''Pausan.'', 4, 3.) In the division of the Peloponnesus, made after the return of the Heraclidæ, Messenia fell to the share of Cresphontes, son of Aristodemus, with whom commenced the Dorian line, which continued without interruption for many generations. In the middle of the eighth century before the Christian era, a series of disputes and skirmishes arose on the borders of Messenia and Laconia, which gave rise to a confirmed hatred between the two nations. Prompted by this feeling, the Spartans are said to have bound themselves by an oath never to return home till Messenia was subdued; and they commenced the contest by a midnight attack on Ampheia, a frontier town, which they took, and put the inhabitants to the sword. This was the commencement of what was called the ''First Messenian War'', the date of which is usually given, though it cannot be believed with certainty, as B.C. 743.",
+   "c1s2": "Euphaës, the Messenian king, had wisdom, however, and courage sufficient for the crisis. Aware of the Lacedæmonian superiority in the field, he protracted the war, avoiding battles and defending the towns. In the fourth year, however, a battle was fought with great slaughter and doubtful success. But the Messenians were suffering from garrison-confinement and the constant plundering of their lands. New measures were taken. The people were collected from the inland posts at Ithome, a place of great natural strength, and open to supplies by sea, the Lacedæmonians having no fleet. Meanwhile they asked advice of the Delphic oracle, which bade them sacrifice to the infernal deities a virgin of the blood of Æpytus, son of the Heracleid Cresphontes. Impelled by patriotism or ambition, Aristodemus offered his own daughter; and, when it was intended to save her by falsely denying her virginity, in his rage he slew her with his own hand. The fame of the obedience paid to the oracle so far disheartened the enemy, that",
+   "c1s3": "the war languished for five years; in the sixth an invasion took place, and a battle, bloody and indecisive like the former. Euphaēs was killed, and left no issue, and Aristodemus was elected to succeed him. The new prince was brave and able, and the Lacedæmonians, weakened by the battle, confined themselves for four years to predatory incursions. At last they again invaded Messenia, and were defeated; but, in the midst of his success, Aristodemus was so possessed with remorse for his daughter’s death, that he slew himself on her tomb, and deprived his country of the only leader able to defend her. Ithome was besieged. The famished inhabitants found means to pass the Lacedæmonian lines, and fled for shelter and subsistence, some to neighbouring states where they had claims of hospitality, others to their ruined homes and about their desolated country. Ithome was dismantled; and those who remained of the Messenians",
+   "c1s4": "were allowed to occupy most of the lands, paying half the produce to Sparta.—The absence from home to which the Lacedæmonians had bound themselves, became, by the protraction of the war, an evil threatening the existence of the state, no children being born to supply the waste of war and natural decay. The remedy said to have been adopted was a strange one, highly characteristic of Lacedæmon, and such as no other people would have used. The young men who had come to maturity since the beginning of the war were free from the oath, and they were sent home to cohabit promiscuously with the marriageable virgins. But even at Sparta this expedient, in some degree, ran counter to the popular feelings. When the war was ended, and the children of this irregular intercourse were grown to manhood, though bred in all the discipline of Lycurgus, they found themselves generally slighted. Their spirit was high, their discontent dangerous; and it was thought prudent to offer them the means of settling out of Peloponnesus. They",
+   "c2s1": "willingly emigrated, and, under Phalanthus, one of their own number, they founded the city of Tarentum in Italy. (''Vid.'' Parthenii.)—During forty years Messenia bore the yoke. But the oppression of the inhabitants was grievous, and imbittered with every circumstance of insult, and the Grecian spirit of independence was yet strong in them; they only wanted a leader, and a leader was found in Aristomenes, a youth of the royal line. Support being promised from Argos and Arcadia, allies of his country in a former war, Aristomenes attacked a body of Lacedæmonians, and, though not completely successful, did such feats of valour that the Messenians would have chosen him",
+   "c2s2": "king; but he declined it, and was made general-in-chief. His next adventure was an attempt to practise on the superstitious fears of the enemy. Sparta having neither walls nor watch, he easily entered it alone by night, and hung against the Brazen House (a singularly venerated temple of Minerva) a shield, with an inscription declaring that Aristomenes, from the spoils of the Spartans, dedicated that shield to the goddess. Alarmed lest their protecting goddess should be won from them, the Lacedæmonians sent to consult the",
+   "c2s3": "Delphian oracle, and were directed to take an Athenian adviser. The Athenians, though far from wishing the subjugation of Messenia, yet feared to offend the god if they refused compliance; but, in granting what was asked, they hoped to make it useless, and sent Tyrtæus, a poet, and supposed to be of no ability. The choice proved better than they intended, since the poetry of Tyrtæus being very popular, kept up the spirit of the people in all reverses.—The Messenian army had now been re-enforced from Argos, Elis, Arcadia, and Sicyon, and Messenian refugees came in daily: the Lacedæmonians had been joined by the Corinthians alone. They met at Caprusema, where, by the desperate courage of the Messenians, and the conduct and extraordinary personal exertions of their leader, the Lacedæmonians were routed with such",
+   "c2s4": "slaughter that they were on the point of suing for peace. Tyrtæus diverted them from this submission, and persuaded them to recruit their numbers by associating some Helots, a measure very galling to Spartan pride. Meanwhile Aristomenes was ever harassing them with incursions. In one of these he carried off from Caryæ a number of Spartan virgins assembled to celebrate the festival of Diana. He had form-",
+   "c2s5": "ed a body-guard of young and noble Messenians, who always fought by his side, and to their charge he gave the captives. Heated with wine, the young men attempted to violate their chastity, and Aristomenes, after vainly remonstrating, killed the most refractory with his own hand, and, on receiving their ransom, restored the girls uninjured to their parents. Another time, in an assault on Ægila, he is said to have been made prisoner by some Spartan women there assembled, who repelled the assault with a vigour equal to that of the men; but one of them who had previously loved him favoured his escape.—In the third year of the war, another battle took place at Megaletaphrus, the Messenians being joined by the Arcadians alone. Through the treachery of Aristocrates, prince of Orchomenus, the Arcadian leader, the Messenians were surrounded and cut to",
+   "c2s6": "pieces, and Aristomenes, escaping with a scanty remnant, was obliged to give up the defence of his country, and collect his forces at Ira, a stronghold near the sea. Here he supplied the garrison by plundering excursions, so ably conducted as to foil every precaution of the besiegers, insomuch that they forbade all culture of the conquered territory, and even of part of Laconia. At last, falling in with a large body of Lacedæmonians under both their kings, after an obstinate defence he was struck down and taken, with about fifty of his band. The prisoners were thrown as rebels into a deep cavern, and all were killed by the fall except"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15112,
+    "output_tokens": 2832,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MESSENIA.||MESSENIA.}}</noinclude>(''Strab.'', 350.—''Pausan.'', 4, 3.) In the division of the Peloponnesus, made after the return of the Heraclidæ, Messenia fell to the share of Cresphontes, son of Aristodemus, with whom commenced the Dorian line, which continued without interruption for many generations. In the middle of the eighth century before the Christian era, a series of disputes and skirmishes arose on the borders of Messenia and Laconia, which gave rise to a confirmed hatred between the two nations. Prompted by this feeling, the Spartans are said to have bound themselves by an oath never to return home till Messenia was subdued; and they commenced the contest by a midnight attack on Ampheia, a frontier town, which they took, and put the inhabitants to the sword. This was the commencement of what was called the ''First Messenian War'', the date of which is usually given, though it cannot be believed with certainty, as B.C. 743. Euphaës, the Messenian king, had wisdom, however, and courage sufficient for the crisis. Aware of the Lacedæmonian superiority in the field, he protracted the war, avoiding battles and defending the towns. In the fourth year, however, a battle was fought with great slaughter and doubtful success. But the Messenians were suffering from garrison-confinement and the constant plundering of their lands. New measures were taken. The people were collected from the inland posts at Ithome, a place of great natural strength, and open to supplies by sea, the Lacedæmonians having no fleet. Meanwhile they asked advice of the Delphic oracle, which bade them sacrifice to the infernal deities a virgin of the blood of Æpytus, son of the Heracleid Cresphontes. Impelled by patriotism or ambition, Aristodemus offered his own daughter; and, when it was intended to save her by falsely denying her virginity, in his rage he slew her with his own hand. The fame of the obedience paid to the oracle so far disheartened the enemy, that the war languished for five years; in the sixth an invasion took place, and a battle, bloody and indecisive like the former. Euphaēs was killed, and left no issue, and Aristodemus was elected to succeed him. The new prince was brave and able, and the Lacedæmonians, weakened by the battle, confined themselves for four years to predatory incursions. At last they again invaded Messenia, and were defeated; but, in the midst of his success, Aristodemus was so possessed with remorse for his daughter’s death, that he slew himself on her tomb, and deprived his country of the only leader able to defend her. Ithome was besieged. The famished inhabitants found means to pass the Lacedæmonian lines, and fled for shelter and subsistence, some to neighbouring states where they had claims of hospitality, others to their ruined homes and about their desolated country. Ithome was dismantled; and those who remained of the Messenians were allowed to occupy most of the lands, paying half the produce to Sparta.—The absence from home to which the Lacedæmonians had bound themselves, became, by the protraction of the war, an evil threatening the existence of the state, no children being born to supply the waste of war and natural decay. The remedy said to have been adopted was a strange one, highly characteristic of Lacedæmon, and such as no other people would have used. The young men who had come to maturity since the beginning of the war were free from the oath, and they were sent home to cohabit promiscuously with the marriageable virgins. But even at Sparta this expedient, in some degree, ran counter to the popular feelings. When the war was ended, and the children of this irregular intercourse were grown to manhood, though bred in all the discipline of Lycurgus, they found themselves generally slighted. Their spirit was high, their discontent dangerous; and it was thought prudent to offer them the means of settling out of Peloponnesus. They willingly emigrated, and, under Phalanthus, one of their own number, they founded the city of Tarentum in Italy. (''Vid.'' Parthenii.)—During forty years Messenia bore the yoke. But the oppression of the inhabitants was grievous, and imbittered with every circumstance of insult, and the Grecian spirit of independence was yet strong in them; they only wanted a leader, and a leader was found in Aristomenes, a youth of the royal line. Support being promised from Argos and Arcadia, allies of his country in a former war, Aristomenes attacked a body of Lacedæmonians, and, though not completely successful, did such feats of valour that the Messenians would have chosen him king; but he declined it, and was made general-in-chief. His next adventure was an attempt to practise on the superstitious fears of the enemy. Sparta having neither walls nor watch, he easily entered it alone by night, and hung against the Brazen House (a singularly venerated temple of Minerva) a shield, with an inscription declaring that Aristomenes, from the spoils of the Spartans, dedicated that shield to the goddess. Alarmed lest their protecting goddess should be won from them, the Lacedæmonians sent to consult the Delphian oracle, and were directed to take an Athenian adviser. The Athenians, though far from wishing the subjugation of Messenia, yet feared to offend the god if they refused compliance; but, in granting what was asked, they hoped to make it useless, and sent Tyrtæus, a poet, and supposed to be of no ability. The choice proved better than they intended, since the poetry of Tyrtæus being very popular, kept up the spirit of the people in all reverses.—The Messenian army had now been re-enforced from Argos, Elis, Arcadia, and Sicyon, and Messenian refugees came in daily: the Lacedæmonians had been joined by the Corinthians alone. They met at Caprusema, where, by the desperate courage of the Messenians, and the conduct and extraordinary personal exertions of their leader, the Lacedæmonians were routed with such slaughter that they were on the point of suing for peace. Tyrtæus diverted them from this submission, and persuaded them to recruit their numbers by associating some Helots, a measure very galling to Spartan pride. Meanwhile Aristomenes was ever harassing them with incursions. In one of these he carried off from Caryæ a number of Spartan virgins assembled to celebrate the festival of Diana. He had formed a body-guard of young and noble Messenians, who always fought by his side, and to their charge he gave the captives. Heated with wine, the young men attempted to violate their chastity, and Aristomenes, after vainly remonstrating, killed the most refractory with his own hand, and, on receiving their ransom, restored the girls uninjured to their parents. Another time, in an assault on Ægila, he is said to have been made prisoner by some Spartan women there assembled, who repelled the assault with a vigour equal to that of the men; but one of them who had previously loved him favoured his escape.—In the third year of the war, another battle took place at Megaletaphrus, the Messenians being joined by the Arcadians alone. Through the treachery of Aristocrates, prince of Orchomenus, the Arcadian leader, the Messenians were surrounded and cut to pieces, and Aristomenes, escaping with a scanty remnant, was obliged to give up the defence of his country, and collect his forces at Ira, a stronghold near the sea. Here he supplied the garrison by plundering excursions, so ably conducted as to foil every precaution of the besiegers, insomuch that they forbade all culture of the conquered territory, and even of part of Laconia. At last, falling in with a large body of Lacedæmonians under both their kings, after an obstinate defence he was struck down and taken, with about fifty of his band. The prisoners were thrown as rebels into a deep cavern, and all were killed by the fall except<noinclude><references/></noinclude>"
+}

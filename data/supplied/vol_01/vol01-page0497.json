@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 497,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n496",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n496",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2606,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     206,
+     1386,
+     1270
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1270,
+     1386,
+     1810
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1810,
+     1386,
+     2731
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2731,
+     1386,
+     3816
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3816,
+     1386,
+     4393
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     206,
+     2606,
+     1269
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     1269,
+     2606,
+     2080
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     2080,
+     2606,
+     2621
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     2621,
+     2606,
+     3488
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     3488,
+     2606,
+     4393
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EPI||EPICURUS.}}",
+   "c1s1": "ant; until he benevolently adopted a child whom a friend had been compelled by poverty to expose, and hired a nurse for its sake.—Epictetus was a teacher of the Stoic philosophy, and the chief of those who lived during the period of the Roman empire. His lessons were principally, if not solely, directed to practical morality. His favourite maxim, and that into which he resolved all practical morality, was “''bear and forbear'',” ἀνέχου καὶ ἀπέχου. He appears to have differed from the Stoics on the subject of suicide. (''Arrian'', ''Epict.'', 1, 8.) We are told by Arrian, in his Preface to the “Discourses,” that he was a powerful and exciting lecturer; and, according to Origen (''c. Cels.'', 7, ''ad init.''), his style was superior to that of Plato. It is a proof of the estimation in which Epictetus was held, that, on his death, his lamp was purchased by some more eager than wise aspirant after philosophy for three thousand drachmas, or over five hundred dollars of our currency. (''Lucian'', ''adv. In-''",
+   "c1s2": "''doct. libr. ement.'', vol. 8, p. 15, ''ed Bip.'') Though it is said by Suidas that Epictetus wrote much, there is good reason to believe that he himself wrote nothing. His Discourses were taken down by his pupil Arrian, and published after his death in six books, of which four remain. The same Arrian compiled the Enchiridion, and wrote a life of Epictetus, which is lost. Some fragments have been preserved, however, by Stobæus. Simplicius has also left a commentary on his doctrine, in the Eclectic manner. The best edi-",
+   "c1s3": "tion of the remains of Epictetus is that of Schweighaeuser, 6 vols. 8vo, ''Lips.'', 1799. The same editor has published the Enchiridion, together with the Tablet of Cebes, in a separate volume (''Lips.'', 1797, 8vo). There is an English version of the Enchiridion or Manual by Mrs. Carter. (''Fabric.'', ''Bibl. Græc.'', ''ed. Harles'', vol. 5, p. 64.—''Enfield'', ''Hist. Philos.'', vol. 2, p. 121.—''Encycl. Us. Knowl.'', vol. 9, p. 471.)\n\n{{sc|Epicūrus}}, a celebrated philosopher, born in the year 341 B.C., seven years after the death of Plato. He was a native of the Island of Samos, whither his father had gone from Athens, in the year 352 B.C., among 2000 colonists then sent out by the Athenians. (''Strabo'', 638.) Yet he was an Athenian by right, belonging to the borough Gargettus, and to the tribe Ægeis. His father Neocles is said to have been a schoolmaster, and his mother Chæristrata to have practised arts",
+   "c1s4": "of magic, in which it was afterward made a charge against Epicurus, that, when he was young, he assisted her. (''Diog. Laert.'', 10, 4.) Having passed his early years in Samos and Teos, he went to Athens at the age of eighteen. We are told that he had begun to study philosophy when only fourteen, having been incited thereto by a desire, which the teachers to whom he had applied had failed to satisfy, of understanding Hesiod’s description of chaos; and that he began with the writings of Democritus. In Samos he is said to have received lessons from Pamphilus, a follower of Plato. (''Suid.''—''Cic.'', ''N. D.'', 1, 26.)—On the occasion of this his first visit to Athens, Epicurus stayed there for a very short time. He left it in consequence of the measures taken by Perdiccas after the death of Alexander the Great, and went to Colophon to join his father. In his 32d year, 310 B.C., he went to Mytilene, where he set up a school. Staying only one year at this latter place, he next proceeded to Lampsacus, where he taught for four years. He returned to Athens",
+   "c1s5": "in the year 306 B.C., and now founded the school, which ever after was named from him the Epicurēan. He purchased a garden for 80 minæ (about 1400 dollars), wherein he might live with his disciples and deliver his lectures, and henceforth remained in Athens, with the exception only of two or three visits to his friends in Asia Minor, until his death, B.C. 270. The disease which brought him to his death was the stone. He was in his seventy-second year when he died, and he had then been settled in Athens as a teacher for 36",
+   "c2s1": "years. Epicurus is said by Diogenes Laertius (10, 9) to have had so many pupils that even whole cities could not contain them. Hearers came to him from distant places; very many from Lampsacus; and while men often deserted other schools to join that of Epicurus, there were only two instances, at most, of Epicurus being deserted for any other teacher. Epicurus and his pupils lived together in the garden of which we have spoken, in a state of friendship, which, as it is usually represented, could not be surpassed; abstaining from putting their property together and enjoying it in common, for the quaint yet significant reason that such a plan implied mutual distrust. The friendship subsisting between Epicurus and his pupils is commemorated by Cicero (''de Fin.'', 1, 20). In this garden, too, they lived in the most frugal and virtuous manner, though it was the delight of the enemies of Epicurus to represent it differently, and though Timocrates, who had once been his pupil, and had abandoned",
+   "c2s2": "him, spread such stories as that Epicurus used to vomit twice a day after a surfeit, and that many immodest women were inmates of the garden. (''Vid.'' Leontium.) An inscription over the gate of the garden told him who might be disposed to enter, that barley-cakes and water would be the fare provided for him (''Senec.'', ''Ep.'', 31); and such was the chastity of Epicurus, that one of his principal opponents, Chrysippus, endeavoured to account for it, so as to deny him any merit, by saying that he was without passions. (''Stob.'', ''Serm.'', 117.) Epicurus did not marry, in order that he might be able to prosecute philosophy without interruption. His most attached friends and pupils were Hermachus of Mytilene, whom he appointed by will to succeed him as master of the school; Metrodorus, who wrote",
+   "c2s3": "several books in defence of his system, and Polyænus. Epicurus’s three brothers, Neocles, Chæredemus, and Aristobulus, also followed his philosophy, as also one of his servants, Mys, whom at his death he made free. Besides the garden in Athens, from which the followers of Epicurus, in succeeding time, came to be named the philosophers of the garden (''Juv.'', ''Sat.'', 13, 122.—''Id.'', 14, 319), Epicurus possessed a house in Melite, a village near Athens, to which he used often to retire with his friends. On his death he left this house, to-",
+   "c2s4": "gether with the garden, to Hermachus, as head of the school, to be left by him again to whosoever might be his successor.—In physics Epicurus trod pretty closely in the footsteps of Democritus; so much so, indeed, that he was accused of taking his atomic cosmology from that philosopher without acknowledgment. He made very few, and these unimportant, alterations. (''Cic.'', ''de Fin.'', 1, 6.) According to Epicurus, as also to Democritus and Leucippus before him, the universe consists of two parts, matter and space, or vacuum in which matter exists and moves; and all matter, of every kind and form, is reducible to certain indivisible particles or atoms, which are eternal. These atoms, moving, according to a natural tendency, straight downward, and also obliquely, have thereby come to form the different bodies which are found in the world, and",
+   "c2s5": "which differ in kind and shape, according as the atoms are differently placed in respect to one another. It is clear that, in this system, a creator is dispensed with; and indeed Epicurus, here again following Democritus, set about to prove, in an ''à priori'' way, that this creator could not exist, inasmuch as nothing could arise out of nothing, any more than it could utterly perish and become nothing. The atoms have existed always, and always will exist; and all the various physical phenomena are brought about, from time to time, by their various motions.—It remains to speak of the Epi curean system of ethics. Setting out from the two facts that man is susceptible of pleasure and pain, and that he seeks the one and avoids the other, Epicurus propounded, that it is a man’s duty to endeavour to increase to the utmost his pleasures, and diminish to"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15210,
+    "output_tokens": 3593,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EPI||EPICURUS.}}</noinclude>ant; until he benevolently adopted a child whom a friend had been compelled by poverty to expose, and hired a nurse for its sake.—Epictetus was a teacher of the Stoic philosophy, and the chief of those who lived during the period of the Roman empire. His lessons were principally, if not solely, directed to practical morality. His favourite maxim, and that into which he resolved all practical morality, was “''bear and forbear'',” ἀνέχου καὶ ἀπέχου. He appears to have differed from the Stoics on the subject of suicide. (''Arrian'', ''Epict.'', 1, 8.) We are told by Arrian, in his Preface to the “Discourses,” that he was a powerful and exciting lecturer; and, according to Origen (''c. Cels.'', 7, ''ad init.''), his style was superior to that of Plato. It is a proof of the estimation in which Epictetus was held, that, on his death, his lamp was purchased by some more eager than wise aspirant after philosophy for three thousand drachmas, or over five hundred dollars of our currency. (''Lucian'', ''adv. Indoct. libr. ement.'', vol. 8, p. 15, ''ed Bip.'') Though it is said by Suidas that Epictetus wrote much, there is good reason to believe that he himself wrote nothing. His Discourses were taken down by his pupil Arrian, and published after his death in six books, of which four remain. The same Arrian compiled the Enchiridion, and wrote a life of Epictetus, which is lost. Some fragments have been preserved, however, by Stobæus. Simplicius has also left a commentary on his doctrine, in the Eclectic manner. The best edition of the remains of Epictetus is that of Schweighaeuser, 6 vols. 8vo, ''Lips.'', 1799. The same editor has published the Enchiridion, together with the Tablet of Cebes, in a separate volume (''Lips.'', 1797, 8vo). There is an English version of the Enchiridion or Manual by Mrs. Carter. (''Fabric.'', ''Bibl. Græc.'', ''ed. Harles'', vol. 5, p. 64.—''Enfield'', ''Hist. Philos.'', vol. 2, p. 121.—''Encycl. Us. Knowl.'', vol. 9, p. 471.)\n\n{{sc|Epicūrus}}, a celebrated philosopher, born in the year 341 B.C., seven years after the death of Plato. He was a native of the Island of Samos, whither his father had gone from Athens, in the year 352 B.C., among 2000 colonists then sent out by the Athenians. (''Strabo'', 638.) Yet he was an Athenian by right, belonging to the borough Gargettus, and to the tribe Ægeis. His father Neocles is said to have been a schoolmaster, and his mother Chæristrata to have practised arts of magic, in which it was afterward made a charge against Epicurus, that, when he was young, he assisted her. (''Diog. Laert.'', 10, 4.) Having passed his early years in Samos and Teos, he went to Athens at the age of eighteen. We are told that he had begun to study philosophy when only fourteen, having been incited thereto by a desire, which the teachers to whom he had applied had failed to satisfy, of understanding Hesiod’s description of chaos; and that he began with the writings of Democritus. In Samos he is said to have received lessons from Pamphilus, a follower of Plato. (''Suid.''—''Cic.'', ''N. D.'', 1, 26.)—On the occasion of this his first visit to Athens, Epicurus stayed there for a very short time. He left it in consequence of the measures taken by Perdiccas after the death of Alexander the Great, and went to Colophon to join his father. In his 32d year, 310 B.C., he went to Mytilene, where he set up a school. Staying only one year at this latter place, he next proceeded to Lampsacus, where he taught for four years. He returned to Athens in the year 306 B.C., and now founded the school, which ever after was named from him the Epicurēan. He purchased a garden for 80 minæ (about 1400 dollars), wherein he might live with his disciples and deliver his lectures, and henceforth remained in Athens, with the exception only of two or three visits to his friends in Asia Minor, until his death, B.C. 270. The disease which brought him to his death was the stone. He was in his seventy-second year when he died, and he had then been settled in Athens as a teacher for 36 years. Epicurus is said by Diogenes Laertius (10, 9) to have had so many pupils that even whole cities could not contain them. Hearers came to him from distant places; very many from Lampsacus; and while men often deserted other schools to join that of Epicurus, there were only two instances, at most, of Epicurus being deserted for any other teacher. Epicurus and his pupils lived together in the garden of which we have spoken, in a state of friendship, which, as it is usually represented, could not be surpassed; abstaining from putting their property together and enjoying it in common, for the quaint yet significant reason that such a plan implied mutual distrust. The friendship subsisting between Epicurus and his pupils is commemorated by Cicero (''de Fin.'', 1, 20). In this garden, too, they lived in the most frugal and virtuous manner, though it was the delight of the enemies of Epicurus to represent it differently, and though Timocrates, who had once been his pupil, and had abandoned him, spread such stories as that Epicurus used to vomit twice a day after a surfeit, and that many immodest women were inmates of the garden. (''Vid.'' Leontium.) An inscription over the gate of the garden told him who might be disposed to enter, that barley-cakes and water would be the fare provided for him (''Senec.'', ''Ep.'', 31); and such was the chastity of Epicurus, that one of his principal opponents, Chrysippus, endeavoured to account for it, so as to deny him any merit, by saying that he was without passions. (''Stob.'', ''Serm.'', 117.) Epicurus did not marry, in order that he might be able to prosecute philosophy without interruption. His most attached friends and pupils were Hermachus of Mytilene, whom he appointed by will to succeed him as master of the school; Metrodorus, who wrote several books in defence of his system, and Polyænus. Epicurus’s three brothers, Neocles, Chæredemus, and Aristobulus, also followed his philosophy, as also one of his servants, Mys, whom at his death he made free. Besides the garden in Athens, from which the followers of Epicurus, in succeeding time, came to be named the philosophers of the garden (''Juv.'', ''Sat.'', 13, 122.—''Id.'', 14, 319), Epicurus possessed a house in Melite, a village near Athens, to which he used often to retire with his friends. On his death he left this house, together with the garden, to Hermachus, as head of the school, to be left by him again to whosoever might be his successor.—In physics Epicurus trod pretty closely in the footsteps of Democritus; so much so, indeed, that he was accused of taking his atomic cosmology from that philosopher without acknowledgment. He made very few, and these unimportant, alterations. (''Cic.'', ''de Fin.'', 1, 6.) According to Epicurus, as also to Democritus and Leucippus before him, the universe consists of two parts, matter and space, or vacuum in which matter exists and moves; and all matter, of every kind and form, is reducible to certain indivisible particles or atoms, which are eternal. These atoms, moving, according to a natural tendency, straight downward, and also obliquely, have thereby come to form the different bodies which are found in the world, and which differ in kind and shape, according as the atoms are differently placed in respect to one another. It is clear that, in this system, a creator is dispensed with; and indeed Epicurus, here again following Democritus, set about to prove, in an ''à priori'' way, that this creator could not exist, inasmuch as nothing could arise out of nothing, any more than it could utterly perish and become nothing. The atoms have existed always, and always will exist; and all the various physical phenomena are brought about, from time to time, by their various motions.—It remains to speak of the Epi curean system of ethics. Setting out from the two facts that man is susceptible of pleasure and pain, and that he seeks the one and avoids the other, Epicurus propounded, that it is a man’s duty to endeavour to increase to the utmost his pleasures, and diminish to<noinclude><references/></noinclude>"
+}

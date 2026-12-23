@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 378,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n377",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n377",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     39,
+     0,
+     2716,
+     212
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     212,
+     1361,
+     1216
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     1216,
+     1361,
+     2026
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     2026,
+     1361,
+     2947
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     2947,
+     1361,
+     3589
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     3589,
+     1361,
+     4472
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     209,
+     2716,
+     1268
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     1268,
+     2716,
+     2295
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     2295,
+     2716,
+     3378
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3378,
+     2716,
+     4472
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CLEOPATRA.||CLE}}",
+   "c1s1": "married her eldest brother Ptolemy XII., and began to reign with him in her seventeenth year. Both she and her husband, being minors, were placed by the will of their father under the guardianship of Rome, an office which the senate transferred to Pompey. An insurrection breaking out in the Egyptian capital soon after the commencement of this reign, Cleopatra was compelled to yield to the tide of popular fury, and to flee into Syria, where she sought protection in temporary exile. The flight of this princess, though mainly arising from the tumult just mentioned, was unquestionably accelerated by the designs of the young king and his ambitious ministers. Their object became manifest when Cleopatra, after a few months' residence in Syria, returned towards her native country to resume her seat on the throne. Ptolemy prepared to oppose her by force of arms, and a civil war would inevitably have ensued, had not Cæsar at that very juncture",
+   "c1s2": "sailed to the coast of Egypt in pursuit of Pompey. A secret interview soon took place between Cleopatra and the Roman general. She placed herself on board a small skiff, under the protection of Apollodorus, a Sicilian Greek, set sail from the coast of Syria, reached the harbour of Alexandrea in safety, and had herself conveyed into the chamber of the Roman commander in the form of a large package of goods. The stratagem proved completely successful. Cleopatra was now in her twentieth year, distinguished by extraordinary personal charms, and surrounded with all the graces which give to those charms their greatest power. Her voice sounded like the sweetest music; and she spoke a variety of languages with propriety and ease. She could, it is said, assume all characters at",
+   "c1s3": "will, which all alike became her, and the impression that was made by her beauty was confirmed by the fascinating brilliancy of her conversation. The day after this singular meeting, Cæsar summoned before him the king, as well as the citizens of Alexandrea, and made arrangements for the restoration of peace, procuring Cleopatra, at the same time, her share of the throne. Pothinus, however, one of Ptolemy’s ministers, in whose intriguing spirit all the dissensions of the court had originated, soon stirred up a second revolt, upon which the Alexandrean war commenced, in which Ptolemy was defeated, and lost his life by drowning. Cæsar now proclaimed Cleopatra queen of Egypt; but she was compelled to take her brother, the younger Ptolemy, who was only eleven years old, as her husband and colleague on the throne. The Roman general continued for some time at her court, and she bore him a son,",
+   "c1s4": "called, from the name of his father, Cæsarion. During the six years which immediately followed these events, the reign of Cleopatra seems not to have been disturbed by insurrection, nor to have been assailed by foreign war. When her brother, at the age of fourteen, demanded his share in the government, Cleopatra poisoned him, and remained sole possessor of the regal authority. The dissensions among the rival leaders who divided the power of Cæsar, had no doubt nearly involved her in a contest with both parties; but the decisive issue of the battle of Philippi relieved her from the hesitation under which some of her measures",
+   "c1s5": "appear to have been adopted, and determined her inclinations, as well as her interests, in favour of the conquerors. To afford her an opportunity of explaining her conduct, Antony summoned her to attend him in Cilicia, and the meeting which she gave him on the river Cydnus has employed the pen, not only of the historian, but of the prince of English dramatists. (''Shakspeare'', ''Antony and Cleopatra'', act 1, scene 1.) The artifices of this fascinating princess, now in her twenty-fifth year, so far gained upon Antony, as not only to divert his thoughts from his original purpose of subjecting her kingdom to the payment of tribute, but entirely to lull his ambition to sleep, and make him sacrifice his great stake as a candidate for the em-",
+   "c2s1": "pire of the world. After a fruitless attack upon the territory of Palmyra, he hastened to forget his disgrace in the society of the Egyptian queen, passing several months at Alexandrea in the most foolish and puerile dissipation. The death of his wife, and his subsequent marriage with Octavia, delayed for a time the crisis which his ungoverned passions were preparing for him. But, though he had thus extricated himself from the snares of Alexandrea, his inclinations too soon returned to that unhappy city; for we find that when he left Rome to proceed against the Parthians, he despatched in advance his friend Fonteius Capito, to conduct Cleopatra into Syria. On his return from this disgraceful campaign, he encountered still deeper disgrace by once more willingly submitting to that bondage which had rendered him contemptible in the eyes of most of his followers.—Passing over events which have been alluded to elsewhere (''Vid.'' Augustus), we come to the period that followed the battle of Ac-",
+   "c2s2": "tium. When Octavius advanced against Egypt, and Antony had been a second time defeated under the walls of Alexandrea, Cleopatra shut herself up with a few attendants, and the most valuable part of her treasures, in a strong building which appears to have been intended for a royal sepulchre. To prevent intrusion by friend or enemy, she caused a report to be circulated that she had retired into the monument to put herself to death. Antony resolved to follow her example, and threw himself upon his sword; but being informed, before he expired, that Cleopatra was still living, he caused himself to be carried into her presence, and breathed his last in her arms. Octavius, after this, succeeded in getting Cleopatra into his power, and the queen at first hoped to subdue him by her attractions; but finding at last that her efforts were unavailing, and suspecting that her life was spared only that she might grace the conqueror’s triumph, she ended her days, if the common account is to be cred-",
+   "c2s3": "ited, by the bite of an asp. A small puncture in the arm was the only mark of violence which could be detected on the body of Cleopatra; and it was therefore believed that she had procured death either by the bite of a venomous reptile, or by the scratch of a poisoned bodkin. She was in her thirty-ninth year, having reigned twenty-two years from the death of her father. Octavius, it is said, though deprived by this act of suicide of the greatest ornament of his approaching triumph, gave orders that she should have a magnificent funeral, and that her body, as she desired, should be laid by that of Antony.—In the grave of Cleopatra was deposited the last of the royal race of the Ptolemies, a family which had swayed the sceptre of Egypt for two hundred and ninety-four years. Of the real character of this celebrated queen herself, it is not possible to speak, at this distance of time, with any degree of confidence. That she had beauty and talents of the highest order, is admitted by every historian who has undertaken to give the annals of her",
+   "c2s4": "reign; and that she was accomplished in no ordinary degree, is established by the fact of her being a great proficient in music, and mistress of nearly all the languages which were cultivated in her age. She was well skilled, for example, in Greek and Latin, and she could converse with Ethiopians, Jews, Arabians, Syrians, Medes, and Persians, without an interpreter. If her conduct was not at all times strictly pure, we must seek for an apology in the religion and manners of her country, and must ascribe the most glaring of her frailties to the absurd institutions which regulated the matrimonial connexions of the Græco-Egyptian princes, and which paid no respect to the age, affections, or temper of the parties. (''Plut.'', ''Vit. Cæs.''—''Id.'', ''Vit. Ant.''—''Encyclop. Metropol.'', div. 3, vol. 2, p. 345.)\n\n{{sc|Cleopatris}}, a city of Egypt, at the head of the Sinus Arabicus, and in the immediate vicinity of Arsinoë. (''Vid.'' Arsinoë, VI.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15881,
+    "output_tokens": 3066,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CLEOPATRA.||CLE}}</noinclude>married her eldest brother Ptolemy XII., and began to reign with him in her seventeenth year. Both she and her husband, being minors, were placed by the will of their father under the guardianship of Rome, an office which the senate transferred to Pompey. An insurrection breaking out in the Egyptian capital soon after the commencement of this reign, Cleopatra was compelled to yield to the tide of popular fury, and to flee into Syria, where she sought protection in temporary exile. The flight of this princess, though mainly arising from the tumult just mentioned, was unquestionably accelerated by the designs of the young king and his ambitious ministers. Their object became manifest when Cleopatra, after a few months' residence in Syria, returned towards her native country to resume her seat on the throne. Ptolemy prepared to oppose her by force of arms, and a civil war would inevitably have ensued, had not Cæsar at that very juncture sailed to the coast of Egypt in pursuit of Pompey. A secret interview soon took place between Cleopatra and the Roman general. She placed herself on board a small skiff, under the protection of Apollodorus, a Sicilian Greek, set sail from the coast of Syria, reached the harbour of Alexandrea in safety, and had herself conveyed into the chamber of the Roman commander in the form of a large package of goods. The stratagem proved completely successful. Cleopatra was now in her twentieth year, distinguished by extraordinary personal charms, and surrounded with all the graces which give to those charms their greatest power. Her voice sounded like the sweetest music; and she spoke a variety of languages with propriety and ease. She could, it is said, assume all characters at will, which all alike became her, and the impression that was made by her beauty was confirmed by the fascinating brilliancy of her conversation. The day after this singular meeting, Cæsar summoned before him the king, as well as the citizens of Alexandrea, and made arrangements for the restoration of peace, procuring Cleopatra, at the same time, her share of the throne. Pothinus, however, one of Ptolemy’s ministers, in whose intriguing spirit all the dissensions of the court had originated, soon stirred up a second revolt, upon which the Alexandrean war commenced, in which Ptolemy was defeated, and lost his life by drowning. Cæsar now proclaimed Cleopatra queen of Egypt; but she was compelled to take her brother, the younger Ptolemy, who was only eleven years old, as her husband and colleague on the throne. The Roman general continued for some time at her court, and she bore him a son, called, from the name of his father, Cæsarion. During the six years which immediately followed these events, the reign of Cleopatra seems not to have been disturbed by insurrection, nor to have been assailed by foreign war. When her brother, at the age of fourteen, demanded his share in the government, Cleopatra poisoned him, and remained sole possessor of the regal authority. The dissensions among the rival leaders who divided the power of Cæsar, had no doubt nearly involved her in a contest with both parties; but the decisive issue of the battle of Philippi relieved her from the hesitation under which some of her measures appear to have been adopted, and determined her inclinations, as well as her interests, in favour of the conquerors. To afford her an opportunity of explaining her conduct, Antony summoned her to attend him in Cilicia, and the meeting which she gave him on the river Cydnus has employed the pen, not only of the historian, but of the prince of English dramatists. (''Shakspeare'', ''Antony and Cleopatra'', act 1, scene 1.) The artifices of this fascinating princess, now in her twenty-fifth year, so far gained upon Antony, as not only to divert his thoughts from his original purpose of subjecting her kingdom to the payment of tribute, but entirely to lull his ambition to sleep, and make him sacrifice his great stake as a candidate for the empire of the world. After a fruitless attack upon the territory of Palmyra, he hastened to forget his disgrace in the society of the Egyptian queen, passing several months at Alexandrea in the most foolish and puerile dissipation. The death of his wife, and his subsequent marriage with Octavia, delayed for a time the crisis which his ungoverned passions were preparing for him. But, though he had thus extricated himself from the snares of Alexandrea, his inclinations too soon returned to that unhappy city; for we find that when he left Rome to proceed against the Parthians, he despatched in advance his friend Fonteius Capito, to conduct Cleopatra into Syria. On his return from this disgraceful campaign, he encountered still deeper disgrace by once more willingly submitting to that bondage which had rendered him contemptible in the eyes of most of his followers.—Passing over events which have been alluded to elsewhere (''Vid.'' Augustus), we come to the period that followed the battle of Actium. When Octavius advanced against Egypt, and Antony had been a second time defeated under the walls of Alexandrea, Cleopatra shut herself up with a few attendants, and the most valuable part of her treasures, in a strong building which appears to have been intended for a royal sepulchre. To prevent intrusion by friend or enemy, she caused a report to be circulated that she had retired into the monument to put herself to death. Antony resolved to follow her example, and threw himself upon his sword; but being informed, before he expired, that Cleopatra was still living, he caused himself to be carried into her presence, and breathed his last in her arms. Octavius, after this, succeeded in getting Cleopatra into his power, and the queen at first hoped to subdue him by her attractions; but finding at last that her efforts were unavailing, and suspecting that her life was spared only that she might grace the conqueror’s triumph, she ended her days, if the common account is to be credited, by the bite of an asp. A small puncture in the arm was the only mark of violence which could be detected on the body of Cleopatra; and it was therefore believed that she had procured death either by the bite of a venomous reptile, or by the scratch of a poisoned bodkin. She was in her thirty-ninth year, having reigned twenty-two years from the death of her father. Octavius, it is said, though deprived by this act of suicide of the greatest ornament of his approaching triumph, gave orders that she should have a magnificent funeral, and that her body, as she desired, should be laid by that of Antony.—In the grave of Cleopatra was deposited the last of the royal race of the Ptolemies, a family which had swayed the sceptre of Egypt for two hundred and ninety-four years. Of the real character of this celebrated queen herself, it is not possible to speak, at this distance of time, with any degree of confidence. That she had beauty and talents of the highest order, is admitted by every historian who has undertaken to give the annals of her reign; and that she was accomplished in no ordinary degree, is established by the fact of her being a great proficient in music, and mistress of nearly all the languages which were cultivated in her age. She was well skilled, for example, in Greek and Latin, and she could converse with Ethiopians, Jews, Arabians, Syrians, Medes, and Persians, without an interpreter. If her conduct was not at all times strictly pure, we must seek for an apology in the religion and manners of her country, and must ascribe the most glaring of her frailties to the absurd institutions which regulated the matrimonial connexions of the Græco-Egyptian princes, and which paid no respect to the age, affections, or temper of the parties. (''Plut.'', ''Vit. Cæs.''—''Id.'', ''Vit. Ant.''—''Encyclop. Metropol.'', div. 3, vol. 2, p. 345.)\n\n{{sc|Cleopatris}}, a city of Egypt, at the head of the Sinus Arabicus, and in the immediate vicinity of Arsinoë. (''Vid.'' Arsinoë, VI.)<noinclude><references/></noinclude>"
+}

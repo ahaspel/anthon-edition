@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 658,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n657",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n657",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1342,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     172,
+     1,
+     2716,
+     165
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     164,
+     1389,
+     1222
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     1222,
+     1389,
+     2302
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     2302,
+     1389,
+     3325
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     3325,
+     1389,
+     4340
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     165,
+     2716,
+     1222
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     1222,
+     2716,
+     2139
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     2139,
+     2716,
+     3221
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     3221,
+     2716,
+     4318
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     4318,
+     2716,
+     4340
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HOMERUS.||HOMERUS.}}",
+   "c1s1": "tivated in the Homeric age. It has likewise been urged, that the structure of the Homeric verses furnishes a decisive proof, that the state of the Greek language, at the time when these poems were written, was different from that in which they must have been composed. And by others it has been thought inconsistent with the law of continual change, to which all languages are subject, that the form in which these works now appear should differ so slightly as it does from that of the Greek literature, if it really belonged to the early period in which they were first recited. These difficulties are, it must be owned, in a great measure removed by the hypothesis that each poem is an aggregate of parts composed by different authors; for then the poet’s memory might not be too severely taxed in retaining his work during its progress, and might be aided by more frequent recitations. But this hypothesis has been met by a number of objections, some of which are not very easily satisfied. The ori-",
+   "c1s2": "ginal unity of each poem is maintained by arguments derived partly from the uniformity of the poetical character, and partly from the apparent singleness of plan which each of them exhibits. Even those who do not think it necessary to suppose an original unity of design in the Iliad, still conceive that all its parts are stamped with the style of the same author. (''Clinton'', ''Fast. Hellen.'', vol. 3, p. 375, 379.) But with others, from the time of Aristotle to our own day, the plan itself has been an object of the warmest admiration; and it is still contended, that the intimate coherence of the parts is such as to exclude the hypothesis of a multiplicity of authors. (''Vid.'' Ilias.) If the parts out of which the Iliad or the Odyssey was formed are supposed to have been at first wholly independent of each other, the supposition that they could have been so pieced together as to assume their present appearance is involved in almost insurmountable difficulties. For how, it may be asked, did the different poets in each instance happen to confine themselves to the",
+   "c1s3": "same circle of subjects, as to the battles before Troy, and the return of Ulysses? Must we suppose, with a modern critic (''Hermann'', ''Wiener-Jahrbücher'', vol. 54), that in the Iliad and Odyssey we see the joint labours of several bards, who drew their subjects from an earlier Iliad and an earlier Odyssey, which contained no more than short narratives of the same events, but yet had gained such celebrity for their author, that the greatest poets of the succeeding period were forced to adopt his name, and to content themselves with filling up his outline? This would be an expedient only to be resorted to in the last emergency. Or must we adopt the form which this hypothesis, by giving it a different turn, has been made by others to assume, that the Iliad and Odyssey, after the main event in each had formed the subject of a shorter poem, grew under the hands of successive poets, who, guided in part by popular tradition, supplied what had been left wanting by their predecessors, until in each case the",
+   "c1s4": "curiosity of their hearers had been gratified by a finished whole? (''Thirlwall’s Greece'', vol. 1, p. 246.) This supposition is involved in still greater difficulty than the former, for we have here a race of bards, who, though living at different periods, and though the language was, during all this time, undergoing changes of some kind or other, yet write all of them in a manner so similar, and display so few, if any, discrepances, that their various productions, when collected together, wear all the appearance of a poem by a single bard.—According to every hypothesis, the origin of the Homeric poetry is wrapped in mystery; as must be the case with the beginning of a new period, when that which precedes it is very obscure. And it would certainly be no unparalleled or surprising coincidence, if the production of a great work, which formed the most momentous epoch in the history of Greek literature, should have concurred with either the",
+   "c2s1": "first introduction, or a new application of the most important of all inventions. Still, however, we are not driven to the necessity of adopting such a view of the subject. It is true, we are perpetually met with difficulties in endeavouring to form a notion of the manner in which these great epic poems were composed, at a time anterior to the use of writing. But these difficulties arise much more from our own ignorance of the period, and our own incapability of conceiving a creation of the mind without those appliances of which the use has become to us a second nature, than in the general laws of the human intellect. Who can determine how many thousand verses a person, thoroughly impregnated with his subject, and absorbed in the contemplation of it, might produce in a year, and confide to the faithful memory of disciples, devoted to their master and his art? Wherever a creative genius has appeared, it has met with persons of congenial taste, and has found assistants, by whose means it has com-",
+   "c2s2": "pleted astonishing works in a comparatively short period of time. Thus the old bard may have been followed by a number of younger minstrels, to whom it was both a pleasure and a duty to collect and diffuse the honey which flowed from his lips. But it is at least certain, that it would be unintelligible how these great epics were composed, unless there had been ''occasions'' on which they actually appeared in their integrity, and could charm an attentive hearer with the full force and effect of a complete poem. Without a connected and continuous recitation, they were not finished works; they were mere disjointed fragments, which might, by ''possibility'', form a whole. But where were there meals or festivals long enough for such recitations? What attention, it has been asked, could be sufficiently sustained, in order to follow so many thousand verses?—If, however, the Athenians could",
+   "c2s3": "at ''one'' festival hear in succession about nine tragedies, three satyric dramas, and as many comedies, without ever thinking that it might be better to distribute this enjoyment over the whole year, why should not the Greeks of earlier times have been able to listen to the Iliad and Odyssey, and perhaps other poems, at the same festival? At a later date, indeed, when the rhapsodist was rivalled by the player on the lyre, the dithyrambic minstrel, and by many other kinds of poetry and music, these latter necessarily abridged the time allowed to the epic reciter; but, in early times, when the epic style reigned without a competitor, it would have received an undivided attention. Let us beware of measuring, by our loose and desultory reading, the intension of mind with which a people enthusiastically devoted to such enjoyments, hung with delight on the flowing strains of the minstrel. In short, there was a time (and the Iliad and Odyssey are the records of it) when the Greek people, not indeed at meals, but at festivals, and under the patronage of",
+   "c2s4": "their hereditary princes, heard and enjoyed these and other less excellent poems as they were intended to be heard and enjoyed, namely, as ''complete wholes.'' Whether they were at this early period ever recited for a prize, and in competition with others, is doubtful, though there is nothing improbable in the supposition. But when the conflux of rhapsodists to the contests became perpetually greater; when, at the same time, more weight was laid on the art of the reciter than on the beauty of the well-known poem which he recited; and when, lastly, in addition to the rhapsodizing, a number of other musical and poetical performances claimed a place, then the rhapsodists were permitted to repeat separate parts of poems, in which they hoped to excel; and the Iliad and Odyssey (as they had not yet been reduced to writing) existed for a time only as ''scattered'' and ''unconnected fragments.'' (''Wolf’s Prolegomena'', p. cxliii.) And we are still indebted to the regulator of the contest of rhapsodists at the Panathenæa (whether it was Solon or Pisistratus) for having",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14693,
+    "output_tokens": 2722,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|HOMERUS.||HOMERUS.}}</noinclude>tivated in the Homeric age. It has likewise been urged, that the structure of the Homeric verses furnishes a decisive proof, that the state of the Greek language, at the time when these poems were written, was different from that in which they must have been composed. And by others it has been thought inconsistent with the law of continual change, to which all languages are subject, that the form in which these works now appear should differ so slightly as it does from that of the Greek literature, if it really belonged to the early period in which they were first recited. These difficulties are, it must be owned, in a great measure removed by the hypothesis that each poem is an aggregate of parts composed by different authors; for then the poet’s memory might not be too severely taxed in retaining his work during its progress, and might be aided by more frequent recitations. But this hypothesis has been met by a number of objections, some of which are not very easily satisfied. The original unity of each poem is maintained by arguments derived partly from the uniformity of the poetical character, and partly from the apparent singleness of plan which each of them exhibits. Even those who do not think it necessary to suppose an original unity of design in the Iliad, still conceive that all its parts are stamped with the style of the same author. (''Clinton'', ''Fast. Hellen.'', vol. 3, p. 375, 379.) But with others, from the time of Aristotle to our own day, the plan itself has been an object of the warmest admiration; and it is still contended, that the intimate coherence of the parts is such as to exclude the hypothesis of a multiplicity of authors. (''Vid.'' Ilias.) If the parts out of which the Iliad or the Odyssey was formed are supposed to have been at first wholly independent of each other, the supposition that they could have been so pieced together as to assume their present appearance is involved in almost insurmountable difficulties. For how, it may be asked, did the different poets in each instance happen to confine themselves to the same circle of subjects, as to the battles before Troy, and the return of Ulysses? Must we suppose, with a modern critic (''Hermann'', ''Wiener-Jahrbücher'', vol. 54), that in the Iliad and Odyssey we see the joint labours of several bards, who drew their subjects from an earlier Iliad and an earlier Odyssey, which contained no more than short narratives of the same events, but yet had gained such celebrity for their author, that the greatest poets of the succeeding period were forced to adopt his name, and to content themselves with filling up his outline? This would be an expedient only to be resorted to in the last emergency. Or must we adopt the form which this hypothesis, by giving it a different turn, has been made by others to assume, that the Iliad and Odyssey, after the main event in each had formed the subject of a shorter poem, grew under the hands of successive poets, who, guided in part by popular tradition, supplied what had been left wanting by their predecessors, until in each case the curiosity of their hearers had been gratified by a finished whole? (''Thirlwall’s Greece'', vol. 1, p. 246.) This supposition is involved in still greater difficulty than the former, for we have here a race of bards, who, though living at different periods, and though the language was, during all this time, undergoing changes of some kind or other, yet write all of them in a manner so similar, and display so few, if any, discrepances, that their various productions, when collected together, wear all the appearance of a poem by a single bard.—According to every hypothesis, the origin of the Homeric poetry is wrapped in mystery; as must be the case with the beginning of a new period, when that which precedes it is very obscure. And it would certainly be no unparalleled or surprising coincidence, if the production of a great work, which formed the most momentous epoch in the history of Greek literature, should have concurred with either the first introduction, or a new application of the most important of all inventions. Still, however, we are not driven to the necessity of adopting such a view of the subject. It is true, we are perpetually met with difficulties in endeavouring to form a notion of the manner in which these great epic poems were composed, at a time anterior to the use of writing. But these difficulties arise much more from our own ignorance of the period, and our own incapability of conceiving a creation of the mind without those appliances of which the use has become to us a second nature, than in the general laws of the human intellect. Who can determine how many thousand verses a person, thoroughly impregnated with his subject, and absorbed in the contemplation of it, might produce in a year, and confide to the faithful memory of disciples, devoted to their master and his art? Wherever a creative genius has appeared, it has met with persons of congenial taste, and has found assistants, by whose means it has completed astonishing works in a comparatively short period of time. Thus the old bard may have been followed by a number of younger minstrels, to whom it was both a pleasure and a duty to collect and diffuse the honey which flowed from his lips. But it is at least certain, that it would be unintelligible how these great epics were composed, unless there had been ''occasions'' on which they actually appeared in their integrity, and could charm an attentive hearer with the full force and effect of a complete poem. Without a connected and continuous recitation, they were not finished works; they were mere disjointed fragments, which might, by ''possibility'', form a whole. But where were there meals or festivals long enough for such recitations? What attention, it has been asked, could be sufficiently sustained, in order to follow so many thousand verses?—If, however, the Athenians could at ''one'' festival hear in succession about nine tragedies, three satyric dramas, and as many comedies, without ever thinking that it might be better to distribute this enjoyment over the whole year, why should not the Greeks of earlier times have been able to listen to the Iliad and Odyssey, and perhaps other poems, at the same festival? At a later date, indeed, when the rhapsodist was rivalled by the player on the lyre, the dithyrambic minstrel, and by many other kinds of poetry and music, these latter necessarily abridged the time allowed to the epic reciter; but, in early times, when the epic style reigned without a competitor, it would have received an undivided attention. Let us beware of measuring, by our loose and desultory reading, the intension of mind with which a people enthusiastically devoted to such enjoyments, hung with delight on the flowing strains of the minstrel. In short, there was a time (and the Iliad and Odyssey are the records of it) when the Greek people, not indeed at meals, but at festivals, and under the patronage of their hereditary princes, heard and enjoyed these and other less excellent poems as they were intended to be heard and enjoyed, namely, as ''complete wholes.'' Whether they were at this early period ever recited for a prize, and in competition with others, is doubtful, though there is nothing improbable in the supposition. But when the conflux of rhapsodists to the contests became perpetually greater; when, at the same time, more weight was laid on the art of the reciter than on the beauty of the well-known poem which he recited; and when, lastly, in addition to the rhapsodizing, a number of other musical and poetical performances claimed a place, then the rhapsodists were permitted to repeat separate parts of poems, in which they hoped to excel; and the Iliad and Odyssey (as they had not yet been reduced to writing) existed for a time only as ''scattered'' and ''unconnected fragments.'' (''Wolf’s Prolegomena'', p. cxliii.) And we are still indebted to the regulator of the contest of rhapsodists at the Panathenæa (whether it was Solon or Pisistratus) for having<noinclude><references/></noinclude>"
+}

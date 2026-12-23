@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 140,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n139",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n139",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     47,
+     0,
+     2714,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     203,
+     1396,
+     1259
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     1259,
+     1396,
+     2120
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     2120,
+     1396,
+     2988
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     2988,
+     1396,
+     3850
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     3850,
+     1396,
+     4376
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     207,
+     2714,
+     1152
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1152,
+     2714,
+     1689
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1689,
+     2714,
+     2494
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     2494,
+     2714,
+     3196
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     3196,
+     2714,
+     3942
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     3942,
+     2714,
+     4376
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AMB||AMBROSIUS.}}",
+   "c1s1": "''Ambluareti.'' The ancient geographical writers are silent respecting them.\n\n{{sc|Ambivarīti}}, a tribe of Gallia Belgica, a short distance beyond the Mosa or ''Meuse.'' (''Cæs.'', ''B. G.'', 4, 9.)\n\n{{sc|Ambracĭa}}, a celebrated city of Epirus, the capital of the country, and the royal residence of Pyrrhus and his descendants. It was situate on the banks of the Aracthus or Arethon, a short distance from the waters of the Ambracian Gulf. The founders of the place were said to have been a colony of Corinthians, headed by Tolgus or Torgus, 650 B.C., who was either the brother or the son of Cypselus, chief of Corinth. (''Strabo.'' 325.—''Scymn.'', ''Ch.'', v. 452.) It early acquired some maritime celebrity, by reason of its advantageous position, and was a powerful and independent city towards the commencement of the Peloponnesian war, in which it espoused the cause of Corinth and Sparta. At a later period we find its independence threatened by Philip, who seems to have",
+   "c1s2": "entertained the project of annexing it to the dominions of his brother-in-law, Alexander, king of the Molossians. (''Demosth.'', ''Phil.'', 3, 85.) Whether it actually fell into the possession of that monarch is uncertain, but there can be no doubt of its having been in the occupation of Philip, since Diodorus Siculus (17, 3) asserts, that the Ambraciots, on the accession of Alexander the Great to the throne, ejected the Macedonian garrison stationed in their city. Ambracia, however, did not long enjoy the freedom which it thus regained, for, having fallen into the hands of Pyrrhus, we are told that it was selected by that prince as his usual place of residence. (''Strabo'', 325.—''Liv.'', 38, 9.) Ovid (''Ibis'', v. 306) seems to imply that he was interred there. Many years after, being under the dominion of the Ætolians, who were at that time involved",
+   "c1s3": "in hostilities with the Romans, this city sustained a siege against the latter, almost unequalled in the annals of ancient warfare for the gallantry and perseverance displayed in defence of the place. (''Polyb.'', ''frag'', 22, 13.) Ambracia, at last, opened its gates to the foe, on a truce being concluded, and was stripped by the Roman consul, M. Fulvius Nobilior, of all the statues and pictures with which it had been so richly adorned by Pyrrhus. From this time Ambracia began to sink into a state of insignificance, and Augustus, by transferring its inhabitants to Nicopolis, completed its desolation. (''Strabo'', 325.—''Pausan.'', 5, 23.) In regard to the topography of this ancient city, most travellers and antiquaries are of opinion, that it must have stood near the town of ''Arta'', which now gives its name to the gulf. (''Cramer’s Ancient Greece'', vol.",
+   "c1s4": "1, p. 145, ''seqq.'')\n\n{{sc|Ambracĭus Sinus}}, a gulf of the Ionian Sea, between Epirus and Acarnania. Scylax (''Peripl.'', p. 13) calls it the Bay of Anactorium, and observes, that the distance from its mouth to the farthest extremity was one hundred and twenty stadia, while the entrance was scarcely four stadia broad. Strabo (325) makes the whole circuit three hundred stadia. (''Cramer’s Ancient Greece'', vol. 1, p. 153.)\n\n{{sc|Ambrōnes}}, a Gallic horde, who invaded the Roman territories along with the Teutones and Cimbri, and were defeated with great slaughter by Marius. The name is thought to mean, “dwellers on the Rhone” (Amb-rones). So Ambidravii, “dwellers on the Draave;” Sigambri, “dwellers on the Sieg,” &c. (Compare ''Pfister'', ''Gesch. der Teutschen'', vol. 1, p",
+   "c1s5": "35.)\n\n{{sc|Ambrosĭa}}, the celestial food on which the gods were supposed to subsist, and to which, along with nectar, they were believed to owe their immortality. The name is derived from ἄμβροτος, “immortal.” (Compare ''Heyne'', ''Excurs.'' 9, ''ad Il.'', 1.—''Id.'', ''Obs. ad Hom.'', ''Il.'', 1, 190). There is a striking resemblance between the Grecian and Hindoo mythology in this respect. The ''Amrita'', or water of life, recalls imme-",
+   "c2s1": "diately to mind the Ambrosia of Olympus. (Compare ''Hom.'', ''Od.'', 1, 359, where ambrosia and nectar appear to be used as synonymous terms.—''Heyne'', ''Excurs.'' 9, ''ad Il.'', 1, and consult the remarks of Buttmann in his ''Lexilogus'', ''s. v.'' Ἀμβρόσιος, &c.)\n\n{{sc|Ambrosĭus}}, bishop of Milan in the fourth century, and one of the latest and most distinguished of what are denominated the Fathers of the Christian Church. He was born at Arelate (''Arles''), then the metropolis of Gallia Narbonensis, according to some authorities A.D. 333, according to others, 340. His father was the emperor’s lieutenant in that district, and, after his death, Ambrose, who was the youngest of three children, returned with the widow and family to Rome. Here, under the instructions of his mother and his sister Marcellina, who had vowed virginity, he received a highly religious education, and that bias in favour of",
+   "c2s2": "Catholic orthodoxy by which he was subsequently so much distinguished. Having studied law, he pleaded causes in the court of the prætorian prefect, and was in due time appointed proconsul of Liguria. He thereupon took up his residence at Milan, where a circumstance occurred which produced a sudden change in his fortunes, and transformed him from a civil governor into a bishop. Auxentius, bishop of Milan, the Arian leader in the west, died, and left that see vacant, when a warm contest for the succession ensued",
+   "c2s3": "between the Arians and Catholics. In the midst of a tumultuous dispute, Ambrose appeared in the midst of the assembly, and exhorted them to conduct the election peaceably. At the conclusion of his address, a child in the crowd exclaimed, “Ambrose is bishop!” and, whether accidentally or by management, the result throws a curious light upon the nature of the times; for the superstitious multitude, regarding the exclamation as a providential and miraculous suggestion, by general acclamation declared Ambrose to be elected. After various attempts to decline the episcopal office, Ambrose at length entered upon the discharge of its duties, and rendered himself conspicuous by his decided and unremitting opposition to the tenets of Arianism. To his zealous endeavours also was",
+   "c2s4": "owing the failure of the attempt made by the remains of a pagan party to re-establish the worship of paganism. The strength and ability of Ambrose were such, that, although opposed to him on ecclesiastical points, Valentinian and his mother respected his talents, and in moments of political exigency required his assistance. The most conspicuous act on the part of Ambrose was his treatment of Theodosius for the massacre at Thessalonica. The emperor was consigned to a retirement of eight months, and not absolved ever then until he had signed an edict, which ordained that an interval of thirty days should pass before any sentence of death, or even of confiscation, should be",
+   "c2s5": "executed. After having paid the funeral honours to Theodosius, who died soon after obtaining peaceable possession of the entire Roman empire, the bishop departed from this world with a composure worthy of his firm character, in the year 397. It is evident, that Ambrose was one of those men of great energy of mind and temperament, who, in the adoption of a theory or a party, hold no middle course, but act with determination towards the fulfilment of their purposes. Regarded within their own circles, there is generally something in such characters to admire; and, beyond that, as certainly much to condemn. It must be conceded, however, that men resembling Ambrose effected much to advance the Roman Catholic Church to the",
+   "c2s6": "power to which it afterward attained, and, by necessary sequence, to the abuse of it which produced the Reformation. The writings of this father are numerous, and the great object of almost all of them was to maintain the faith and discipline of the Catholic Church, while some of them are written to recommend celibacy as the summit of Christian perfection. His"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15687,
+    "output_tokens": 3852,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AMB||AMBROSIUS.}}</noinclude>''Ambluareti.'' The ancient geographical writers are silent respecting them.\n\n{{sc|Ambivarīti}}, a tribe of Gallia Belgica, a short distance beyond the Mosa or ''Meuse.'' (''Cæs.'', ''B. G.'', 4, 9.)\n\n{{sc|Ambracĭa}}, a celebrated city of Epirus, the capital of the country, and the royal residence of Pyrrhus and his descendants. It was situate on the banks of the Aracthus or Arethon, a short distance from the waters of the Ambracian Gulf. The founders of the place were said to have been a colony of Corinthians, headed by Tolgus or Torgus, 650 B.C., who was either the brother or the son of Cypselus, chief of Corinth. (''Strabo.'' 325.—''Scymn.'', ''Ch.'', v. 452.) It early acquired some maritime celebrity, by reason of its advantageous position, and was a powerful and independent city towards the commencement of the Peloponnesian war, in which it espoused the cause of Corinth and Sparta. At a later period we find its independence threatened by Philip, who seems to have entertained the project of annexing it to the dominions of his brother-in-law, Alexander, king of the Molossians. (''Demosth.'', ''Phil.'', 3, 85.) Whether it actually fell into the possession of that monarch is uncertain, but there can be no doubt of its having been in the occupation of Philip, since Diodorus Siculus (17, 3) asserts, that the Ambraciots, on the accession of Alexander the Great to the throne, ejected the Macedonian garrison stationed in their city. Ambracia, however, did not long enjoy the freedom which it thus regained, for, having fallen into the hands of Pyrrhus, we are told that it was selected by that prince as his usual place of residence. (''Strabo'', 325.—''Liv.'', 38, 9.) Ovid (''Ibis'', v. 306) seems to imply that he was interred there. Many years after, being under the dominion of the Ætolians, who were at that time involved in hostilities with the Romans, this city sustained a siege against the latter, almost unequalled in the annals of ancient warfare for the gallantry and perseverance displayed in defence of the place. (''Polyb.'', ''frag'', 22, 13.) Ambracia, at last, opened its gates to the foe, on a truce being concluded, and was stripped by the Roman consul, M. Fulvius Nobilior, of all the statues and pictures with which it had been so richly adorned by Pyrrhus. From this time Ambracia began to sink into a state of insignificance, and Augustus, by transferring its inhabitants to Nicopolis, completed its desolation. (''Strabo'', 325.—''Pausan.'', 5, 23.) In regard to the topography of this ancient city, most travellers and antiquaries are of opinion, that it must have stood near the town of ''Arta'', which now gives its name to the gulf. (''Cramer’s Ancient Greece'', vol. 1, p. 145, ''seqq.'')\n\n{{sc|Ambracĭus Sinus}}, a gulf of the Ionian Sea, between Epirus and Acarnania. Scylax (''Peripl.'', p. 13) calls it the Bay of Anactorium, and observes, that the distance from its mouth to the farthest extremity was one hundred and twenty stadia, while the entrance was scarcely four stadia broad. Strabo (325) makes the whole circuit three hundred stadia. (''Cramer’s Ancient Greece'', vol. 1, p. 153.)\n\n{{sc|Ambrōnes}}, a Gallic horde, who invaded the Roman territories along with the Teutones and Cimbri, and were defeated with great slaughter by Marius. The name is thought to mean, “dwellers on the Rhone” (Amb-rones). So Ambidravii, “dwellers on the Draave;” Sigambri, “dwellers on the Sieg,” &c. (Compare ''Pfister'', ''Gesch. der Teutschen'', vol. 1, p 35.)\n\n{{sc|Ambrosĭa}}, the celestial food on which the gods were supposed to subsist, and to which, along with nectar, they were believed to owe their immortality. The name is derived from ἄμβροτος, “immortal.” (Compare ''Heyne'', ''Excurs.'' 9, ''ad Il.'', 1.—''Id.'', ''Obs. ad Hom.'', ''Il.'', 1, 190). There is a striking resemblance between the Grecian and Hindoo mythology in this respect. The ''Amrita'', or water of life, recalls immediately to mind the Ambrosia of Olympus. (Compare ''Hom.'', ''Od.'', 1, 359, where ambrosia and nectar appear to be used as synonymous terms.—''Heyne'', ''Excurs.'' 9, ''ad Il.'', 1, and consult the remarks of Buttmann in his ''Lexilogus'', ''s. v.'' Ἀμβρόσιος, &c.)\n\n{{sc|Ambrosĭus}}, bishop of Milan in the fourth century, and one of the latest and most distinguished of what are denominated the Fathers of the Christian Church. He was born at Arelate (''Arles''), then the metropolis of Gallia Narbonensis, according to some authorities A.D. 333, according to others, 340. His father was the emperor’s lieutenant in that district, and, after his death, Ambrose, who was the youngest of three children, returned with the widow and family to Rome. Here, under the instructions of his mother and his sister Marcellina, who had vowed virginity, he received a highly religious education, and that bias in favour of Catholic orthodoxy by which he was subsequently so much distinguished. Having studied law, he pleaded causes in the court of the prætorian prefect, and was in due time appointed proconsul of Liguria. He thereupon took up his residence at Milan, where a circumstance occurred which produced a sudden change in his fortunes, and transformed him from a civil governor into a bishop. Auxentius, bishop of Milan, the Arian leader in the west, died, and left that see vacant, when a warm contest for the succession ensued between the Arians and Catholics. In the midst of a tumultuous dispute, Ambrose appeared in the midst of the assembly, and exhorted them to conduct the election peaceably. At the conclusion of his address, a child in the crowd exclaimed, “Ambrose is bishop!” and, whether accidentally or by management, the result throws a curious light upon the nature of the times; for the superstitious multitude, regarding the exclamation as a providential and miraculous suggestion, by general acclamation declared Ambrose to be elected. After various attempts to decline the episcopal office, Ambrose at length entered upon the discharge of its duties, and rendered himself conspicuous by his decided and unremitting opposition to the tenets of Arianism. To his zealous endeavours also was owing the failure of the attempt made by the remains of a pagan party to re-establish the worship of paganism. The strength and ability of Ambrose were such, that, although opposed to him on ecclesiastical points, Valentinian and his mother respected his talents, and in moments of political exigency required his assistance. The most conspicuous act on the part of Ambrose was his treatment of Theodosius for the massacre at Thessalonica. The emperor was consigned to a retirement of eight months, and not absolved ever then until he had signed an edict, which ordained that an interval of thirty days should pass before any sentence of death, or even of confiscation, should be executed. After having paid the funeral honours to Theodosius, who died soon after obtaining peaceable possession of the entire Roman empire, the bishop departed from this world with a composure worthy of his firm character, in the year 397. It is evident, that Ambrose was one of those men of great energy of mind and temperament, who, in the adoption of a theory or a party, hold no middle course, but act with determination towards the fulfilment of their purposes. Regarded within their own circles, there is generally something in such characters to admire; and, beyond that, as certainly much to condemn. It must be conceded, however, that men resembling Ambrose effected much to advance the Roman Catholic Church to the power to which it afterward attained, and, by necessary sequence, to the abuse of it which produced the Reformation. The writings of this father are numerous, and the great object of almost all of them was to maintain the faith and discipline of the Catholic Church, while some of them are written to recommend celibacy as the summit of Christian perfection. His<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 269,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n268",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n268",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1372,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2691,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     210,
+     1388,
+     1245
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1245,
+     1388,
+     2162
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2162,
+     1388,
+     3022
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3022,
+     1388,
+     3991
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3991,
+     1388,
+     4353
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     203,
+     2691,
+     1297
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1297,
+     2691,
+     2378
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2378,
+     2691,
+     3455
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3455,
+     2691,
+     4353
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|BAC||BAG}}",
+   "c1s1": "chylides are found in the collections of Neander, H. Stephens, Orsini, and Brunck. A more complete edition of them appeared in 1822, from the Berlin press, by C. F. Neue, in 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 1, p. 287.—''Mohnike'', ''Lit. der Gr. und R.'', p. 336.—''Lit. Anc. Gr.'', c. 14, § 13, ''in Libr. Us. Knowl.'')\n\n{{sc|Bacēnis}}, a wood in Germany, generally supposed to be a part of the Hercynia Silva, and to have been situate in the vicinity of the Fulda, or ''Vol'', which flows into the Visurgis. It separated the territories of the Catti from those of the Cherusci, and appears to be the same with the Buchonia of later writers. (''Cæs.'', ''B. G.'', 6, 10.—''Mannert'', ''Geogr.'', vol. 3, p. 183, 417.)\n\n{{sc|Bactra}}, the capital of Bactria, situate on the river Bactrus, a tributary of the Oxus. It is now ''Balkh'', in the country of the Usbeck Tatars. It was likewise called Zariaspe and Zariaspa. (''Plin.'', 6, 16.) This place has been a rendezvous of caravans from the",
+   "c1s2": "remotest antiquity, and at this point it is probable that commerce united Eastern and Western Asia. To this place the natives of Little Thibet, which Herodotus and Ctesias call Northern India, brought the valuable woollens of their country, and likewise the gold which they procured from the great desert of Cobi. The tales which they told to the Western Asiatics of these wonderful regions might be a little exaggerated, or perverted through the medium of an interpreter. (''Long’s Anc. Geogr.'', p. 13.—Compare ''Heeren'', ''Ideen'', vol. 1, pt. 3, p. 408, ''seqq.'')—On the origin of the Bactrians and their connexion with the great Zend race, consult the remarks of ''Rhode'', in his ''Heilige Sage der Baktrer'', &c., p. 60, ''seqq.''\n\n{{sc|Bactrĭa}} and {{sc|Bactriāna}}, a country of Asia, bounded by Aria on the west, the mountains of Paropamisus on the south; the Emodi Montes on the east; and",
+   "c1s3": "Sogdiana on the north. Bactriana now belongs to the kingdom of the Afghauns, or Caubulistan. Its proximity to Northern India, and the possession of a large river, the Oxus, with fertile lands, made it, in very remote ages, the centre of Asiatic commerce, and the point of union for all the natives of this vast continent. (''Vid.'' Bactra.) It would seem also, in very early times, to have been the seat of a powerful empire long prior to that of the Medes or Persians. (Compare ''Bähr'', ''ad Ctes.'', p. 93.)—This country became remarkable at a later age for the Greek kingdom which was founded in it. The Bactrian kingdom arose almost at the same time with the Parthian, B.C. 254; yet the mode of its origin was not only different (for it was here the Grecian governor himself, who made himself independent, and therefore had Grecians for his successors), but also",
+   "c1s4": "the duration, which was much less. Solitary fragments of the history of this kingdom have only been preserved, and yet it seems at one time to have extended to the banks of the Ganges and the borders of China. The founder of this kingdom was Diodatus or Theodotus I. (B.C. 254), as he broke from the Syrian sway in the time of Antiochus II. He appears to have been master of Sogdiana as well as Bactria. He also threatened Parthia, but after his death (B.C. 243) his son and successor, Theodotus II., closed a peace and alliance with Arsaces II., but was deprived of his throne by Euthydemus of Magnesia, about B.C. 221. The attack of Antiochus the Great, after the termination of the Parthian war, was directed against him, but ended in a peace, in which Euthydemus, on giving up his elephants, retained his crown, and a marriage between his son Demetrius and a daughter of Antiochus was agreed upon. Demetrius, although he",
+   "c1s5": "was a great conqueror, appears not to have been king of Bactria, but of Northern India and Malabar, of which countries the history is now closely connected with that of Bactria, although all the accounts are but fragmentary. To the throne of Bactria, Menander succeeded, who extended his conquests to Serica, as De-",
+   "c2s1": "metrius established his dominion in India, where, about this time (perhaps as a consequence of the expedition of Antiochus III., B.C. 205), there appear to have been several Greek states. Menander was followed, about B.C. 181, by Eucratidas, under whom the Bactrian kingdom acquired its greatest extent; for, after defeating the Indian king Demetrius, who had attacked him, he, with the assistance of the Parthian conqueror Mithradates (Arsaces VI.), took India from Demetrius and annexed it to the Bactrian kingdom, B.C. 148. He was, however, on his return, murdered by his son, who is probably the Eucratidas who is afterward named. This latter was the ally and chief adviser of the expedition of Demetrius II. of Syria against the Parthians, B.C. 142; and therefore, on the victorious resistance of Arsaces VI., robbed of a part of his territory, and soon after overpowered by the nomadic nations of Middle Asia; upon which the Bactrian kingdom became, as such, extinct, and Bactria itself, with the other countries on this side the Oxus, became a",
+   "c2s2": "booty to the Parthians. (Compare ''Bayer'', ''Historia regni Græcorum Bactriani'', ''Petrop.'' 1738, 4to.—''Heeren’s Anc. History'', p. 315, ''seqq.'', ''Bancroft’s transl.'')\n\n{{sc|Bactrus}}, a river of Bactria, running into the Oxus. It flowed by the capital Bactra, and is supposed to be the same with the modern ''Anderab''. (''Curt.'', 7, 4.—''Polyæn.'', ''Strat.'', 7, 11.)\n\n{{sc|Bacuntius}}, a river of Pannonia, in the immediate vicinity of Sirmium. It fell into the Savus or ''Save.'' The modern name is ''Bosset'' or ''Bossut''. (''Plin.'', 3, 25.)\n\n{{sc|Badia}}, a town of Hispania Bætica, supposed to be the present ''Badajoz''. (''Mannert'', ''Geogr.'', vol. 1, p. 447.—''Cellarius'', ''Geogr. Antiq.'', vol. 1, p. 67.)\n\n{{sc|Baduhennæ}} ''Lucus'', a grove in the country of the Frisii, where 900 Romans were killed. (''Tacit.'', ''Ann.'', 4, 73.) It is thought to have been situated in modern ''West Friesland''. The name is supposed to be derived from that of the goddess Pada, and the modern name is given by some as ''Holt Pade''. (''Alting'', ''Not. Batav. et Fris. Ant.'', vol. 1, p. 14.)",
+   "c2s3": "¶\n{{sc|Bæbia lex}}, I. was enacted for the election of six prætors and four during alternate years. (''Liv.'', 40, 44.)—II. Another law by M. Bæbius, a tribune of the people, against largesses and bribery. (''Non. Marcell.'', ''de propr. Serm.'', c. 7, n. 19, p. 749.—''Liv.'', 40, 19.)\n\n{{sc|Bætica}}. ''Vid.'' Hispania.\n\n{{sc|Bætis}}, a river of Spain, from which a part of the country received the name of ''Bætica''. (''Vid.'' Hispania.) Its sources were surrounded by the chain of Mons Orospeda. At its mouth was the island of Tartessus, the name of which was anciently also applied to the river, previous to that of Bætis. (''Strab.'', 148.) According to Steph. Byz.. the natives called this river ''Perkes'' (Πέρκης); but according to Livy (28, 22), ''Certis''. Bochart derives the name Bætis from the Punic ''Bitsi'', “marshy.” So also ''Perkes'' is deduced by him from ''Berca'', “a marsh,” in the same language. In illustration of these etymologies, he states that the Bætis forms marshes three times in its course. The appellation ''Certis'', as found in Livy, he considers a mere",
+   "c2s4": "corruption from ''Perkes''. (''Bochart'', ''Geogr. Sacr.'', 1, 34.) Others, however, derive ''Certis'' from the Oriental ''Kiriath'', “a town,” from the great number which it watered in its course. (Consult ''Oberlin.'', ''ad Vib. Sequest.'', p. 15.—''Tzschucke'', ''ad Mel.'', 3, 1, vol. 3, pt. 3, p. 15.) The modern name of the Bætis is the ''Guadalquiver'', which is a corruption from the Arabic ''Wadi-al-Kiber'', or “the Great River.” (''Plin.'', 3, 1.—''Lucan'', ''Phars.'', 2, 589.—''Stat. Sylv.'',7, 34, &c.)\n\n{{sc|Bagistănus}}, a mountain of Media, southwest of Ecbatana, and sacred to Jupiter. Here Semiramis formed a park or garden of twelve stadia in circumference, and cut her image on the face of the rock. (''Diod. Sic.'', 2, 13.—''Isid.'', ''Charac.'', p. 6.) Alexander is said to have visited the spot. (''Diod. Sic.'', 17, 110.) It will be observed that the first part of the name, ''Bagis'',"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15538,
+    "output_tokens": 4295,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|BAC||BAG}}</noinclude>chylides are found in the collections of Neander, H. Stephens, Orsini, and Brunck. A more complete edition of them appeared in 1822, from the Berlin press, by C. F. Neue, in 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 1, p. 287.—''Mohnike'', ''Lit. der Gr. und R.'', p. 336.—''Lit. Anc. Gr.'', c. 14, § 13, ''in Libr. Us. Knowl.'')\n\n{{sc|Bacēnis}}, a wood in Germany, generally supposed to be a part of the Hercynia Silva, and to have been situate in the vicinity of the Fulda, or ''Vol'', which flows into the Visurgis. It separated the territories of the Catti from those of the Cherusci, and appears to be the same with the Buchonia of later writers. (''Cæs.'', ''B. G.'', 6, 10.—''Mannert'', ''Geogr.'', vol. 3, p. 183, 417.)\n\n{{sc|Bactra}}, the capital of Bactria, situate on the river Bactrus, a tributary of the Oxus. It is now ''Balkh'', in the country of the Usbeck Tatars. It was likewise called Zariaspe and Zariaspa. (''Plin.'', 6, 16.) This place has been a rendezvous of caravans from the remotest antiquity, and at this point it is probable that commerce united Eastern and Western Asia. To this place the natives of Little Thibet, which Herodotus and Ctesias call Northern India, brought the valuable woollens of their country, and likewise the gold which they procured from the great desert of Cobi. The tales which they told to the Western Asiatics of these wonderful regions might be a little exaggerated, or perverted through the medium of an interpreter. (''Long’s Anc. Geogr.'', p. 13.—Compare ''Heeren'', ''Ideen'', vol. 1, pt. 3, p. 408, ''seqq.'')—On the origin of the Bactrians and their connexion with the great Zend race, consult the remarks of ''Rhode'', in his ''Heilige Sage der Baktrer'', &c., p. 60, ''seqq.''\n\n{{sc|Bactrĭa}} and {{sc|Bactriāna}}, a country of Asia, bounded by Aria on the west, the mountains of Paropamisus on the south; the Emodi Montes on the east; and Sogdiana on the north. Bactriana now belongs to the kingdom of the Afghauns, or Caubulistan. Its proximity to Northern India, and the possession of a large river, the Oxus, with fertile lands, made it, in very remote ages, the centre of Asiatic commerce, and the point of union for all the natives of this vast continent. (''Vid.'' Bactra.) It would seem also, in very early times, to have been the seat of a powerful empire long prior to that of the Medes or Persians. (Compare ''Bähr'', ''ad Ctes.'', p. 93.)—This country became remarkable at a later age for the Greek kingdom which was founded in it. The Bactrian kingdom arose almost at the same time with the Parthian, B.C. 254; yet the mode of its origin was not only different (for it was here the Grecian governor himself, who made himself independent, and therefore had Grecians for his successors), but also the duration, which was much less. Solitary fragments of the history of this kingdom have only been preserved, and yet it seems at one time to have extended to the banks of the Ganges and the borders of China. The founder of this kingdom was Diodatus or Theodotus I. (B.C. 254), as he broke from the Syrian sway in the time of Antiochus II. He appears to have been master of Sogdiana as well as Bactria. He also threatened Parthia, but after his death (B.C. 243) his son and successor, Theodotus II., closed a peace and alliance with Arsaces II., but was deprived of his throne by Euthydemus of Magnesia, about B.C. 221. The attack of Antiochus the Great, after the termination of the Parthian war, was directed against him, but ended in a peace, in which Euthydemus, on giving up his elephants, retained his crown, and a marriage between his son Demetrius and a daughter of Antiochus was agreed upon. Demetrius, although he was a great conqueror, appears not to have been king of Bactria, but of Northern India and Malabar, of which countries the history is now closely connected with that of Bactria, although all the accounts are but fragmentary. To the throne of Bactria, Menander succeeded, who extended his conquests to Serica, as Demetrius established his dominion in India, where, about this time (perhaps as a consequence of the expedition of Antiochus III., B.C. 205), there appear to have been several Greek states. Menander was followed, about B.C. 181, by Eucratidas, under whom the Bactrian kingdom acquired its greatest extent; for, after defeating the Indian king Demetrius, who had attacked him, he, with the assistance of the Parthian conqueror Mithradates (Arsaces VI.), took India from Demetrius and annexed it to the Bactrian kingdom, B.C. 148. He was, however, on his return, murdered by his son, who is probably the Eucratidas who is afterward named. This latter was the ally and chief adviser of the expedition of Demetrius II. of Syria against the Parthians, B.C. 142; and therefore, on the victorious resistance of Arsaces VI., robbed of a part of his territory, and soon after overpowered by the nomadic nations of Middle Asia; upon which the Bactrian kingdom became, as such, extinct, and Bactria itself, with the other countries on this side the Oxus, became a booty to the Parthians. (Compare ''Bayer'', ''Historia regni Græcorum Bactriani'', ''Petrop.'' 1738, 4to.—''Heeren’s Anc. History'', p. 315, ''seqq.'', ''Bancroft’s transl.'')\n\n{{sc|Bactrus}}, a river of Bactria, running into the Oxus. It flowed by the capital Bactra, and is supposed to be the same with the modern ''Anderab''. (''Curt.'', 7, 4.—''Polyæn.'', ''Strat.'', 7, 11.)\n\n{{sc|Bacuntius}}, a river of Pannonia, in the immediate vicinity of Sirmium. It fell into the Savus or ''Save.'' The modern name is ''Bosset'' or ''Bossut''. (''Plin.'', 3, 25.)\n\n{{sc|Badia}}, a town of Hispania Bætica, supposed to be the present ''Badajoz''. (''Mannert'', ''Geogr.'', vol. 1, p. 447.—''Cellarius'', ''Geogr. Antiq.'', vol. 1, p. 67.)\n\n{{sc|Baduhennæ}} ''Lucus'', a grove in the country of the Frisii, where 900 Romans were killed. (''Tacit.'', ''Ann.'', 4, 73.) It is thought to have been situated in modern ''West Friesland''. The name is supposed to be derived from that of the goddess Pada, and the modern name is given by some as ''Holt Pade''. (''Alting'', ''Not. Batav. et Fris. Ant.'', vol. 1, p. 14.)\n\n{{sc|Bæbia lex}}, I. was enacted for the election of six prætors and four during alternate years. (''Liv.'', 40, 44.)—II. Another law by M. Bæbius, a tribune of the people, against largesses and bribery. (''Non. Marcell.'', ''de propr. Serm.'', c. 7, n. 19, p. 749.—''Liv.'', 40, 19.)\n\n{{sc|Bætica}}. ''Vid.'' Hispania.\n\n{{sc|Bætis}}, a river of Spain, from which a part of the country received the name of ''Bætica''. (''Vid.'' Hispania.) Its sources were surrounded by the chain of Mons Orospeda. At its mouth was the island of Tartessus, the name of which was anciently also applied to the river, previous to that of Bætis. (''Strab.'', 148.) According to Steph. Byz.. the natives called this river ''Perkes'' (Πέρκης); but according to Livy (28, 22), ''Certis''. Bochart derives the name Bætis from the Punic ''Bitsi'', “marshy.” So also ''Perkes'' is deduced by him from ''Berca'', “a marsh,” in the same language. In illustration of these etymologies, he states that the Bætis forms marshes three times in its course. The appellation ''Certis'', as found in Livy, he considers a mere corruption from ''Perkes''. (''Bochart'', ''Geogr. Sacr.'', 1, 34.) Others, however, derive ''Certis'' from the Oriental ''Kiriath'', “a town,” from the great number which it watered in its course. (Consult ''Oberlin.'', ''ad Vib. Sequest.'', p. 15.—''Tzschucke'', ''ad Mel.'', 3, 1, vol. 3, pt. 3, p. 15.) The modern name of the Bætis is the ''Guadalquiver'', which is a corruption from the Arabic ''Wadi-al-Kiber'', or “the Great River.” (''Plin.'', 3, 1.—''Lucan'', ''Phars.'', 2, 589.—''Stat. Sylv.'',7, 34, &c.)\n\n{{sc|Bagistănus}}, a mountain of Media, southwest of Ecbatana, and sacred to Jupiter. Here Semiramis formed a park or garden of twelve stadia in circumference, and cut her image on the face of the rock. (''Diod. Sic.'', 2, 13.—''Isid.'', ''Charac.'', p. 6.) Alexander is said to have visited the spot. (''Diod. Sic.'', 17, 110.) It will be observed that the first part of the name, ''Bagis'',<noinclude><references/></noinclude>"
+}

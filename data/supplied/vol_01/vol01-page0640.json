@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 640,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n639",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n639",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     149,
+     2,
+     2715,
+     209
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     149,
+     209,
+     1357,
+     941
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     149,
+     941,
+     1357,
+     1623
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     149,
+     1623,
+     1357,
+     2710
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     149,
+     2710,
+     1357,
+     3354
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     149,
+     3354,
+     1357,
+     4370
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     205,
+     2715,
+     1149
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     1149,
+     2715,
+     2229
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     2229,
+     2715,
+     3302
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     3302,
+     2715,
+     4370
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HETRURIA.||HETRURIA.}}",
+   "c1s1": "''tici''. That they were really mirrors we have little doubt; Inghirami easily finds a mystical meaning for everything belonging to them. The metal of which they are invariably composed, brass, alludes to the firmament, conceived by the ancients to be a χαλκοβατὲς δῶ, “spread out like a molten mirror” (''Job'', xxvii., 18); their circular form to the perfection of which this figure is an emblem. If they had happened to be oval, he would still have been at no loss, for he explains the usually elliptical forms of the fictile vases as alluding to that deterioration of its nature which the soul undergoes when it enters into union with the body. As many articles of female ornament have been found in",
+   "c1s2": "sepulchres—fibulæ, hair-bodkins, collars, bracelets—it is an obvious conjecture, that the mirrors were a real part of the toilet of the deceased, consigned to the same grave with her; on the principle that what was most used and valued in life should be the companion in death. Yet to this supposition it is an objection, that the slight convexity which some of them have is on the polished side, a circumstance which, as it would interfere with their use as real mirrors, suggests that they may have been emblematical of the sacerdotal office borne by the female with whom they were interred.\n\n{{c|''Etrurian Language and Literature.''}}",
+   "c1s3": "¶\nThe literature of the Etrurians presents the singular phenomenon of an alphabet perfectly deciphered, along with a language completely unintelligible. Such a combination is so strange, that we find more than one writer alleging that the language is Greek, and appealing in proof to the alphabet, without suspecting the want of connexion between premises and conclusions. When the Eugubine tables were discovered in 1444, they were supposed to be in the Egyptian character; Reinesius suspected them to be Punic; and, though they gradually acquired the name of Etruscan, the real force of the letters was not discovered till 1732, when Bourguet ascertained it by comparing the two tables which are in the Latin character with one in the Etruscan, which he had happily divined to be nearly equivalent in sense. Gori, a few years later, published his alphabet, which, in all important points, has been confirmed by subsequent inquiries: the great improvement made in it by Lanzi was, that he detected a Σ in the letter M, which till then had been taken",
+   "c1s4": "for an ''m''. The principles of Greek paleography have been lately established, on a more solid basis than before, by Böckh; and by the help of these and the labours of his predecessors, Müller has arrived at the conclusion, that the Etruscan alphabet has not been derived immediately from the Phœnicians, but from the Greeks. Very few forms occur in it which are not found in the early Greek inscriptions: while, on the other hand, it does not contain some of those which the Greeks retained a considerable time after they received them from the Phœnicians; and, again, the Etruscans have some letters which the Greeks added",
+   "c1s5": "to their Phœnician alphabet. Other Etruscan letters have never yet been found in any Greek inscription, so that it is impossible to point out any specific age or form of the Greek alphabet which the Etruscans may be supposed to have adopted once for all. The Phrygian inscription from the tomb of Midas (''Walpole'', vol. 2, p. 207) bears no closer resemblance to the Etruscan than other very old Greek inscriptions: in the Carian inscription (''Ib.'', p. 530) there are many letters which differ from the Etruscan. The letters Β, Γ, Δ do not appear to have had any corresponding sounds in the Etruscan language, and the first and last never occur. Γ is found in the form C, in which it appears on the coins of Magna Græcia. The digamma F occurs both in this form and in that of ב, which is found in Greek inscriptions and on coins; they had also for the same sound the character 8, for which a circular square with crossing lines is also used, as in the oldest Greek in-",
+   "c2s1": "scriptions. It is remarkable that the Etruscan F, in proper names, always answers to the Latin V, as Fipi to Vibius, Felethri to Volaterra, Menarfe to Minerva; whence Müller (vol. 2, p. 300) takes occasion to dispute the opinion of Bishop Marsh, that the Latin F represented the digamma, observing that it is only before R that the digamma becomes F. The same character was also used for H and Th. So that there seems in fact to have been one letter for the labial, dental, and guttural aspirate. The vowel O appears to have been unknown to the Tuscan language; for Q they used ''chf'' and ''cf.'' Of the Greek forms V and Y, which both occur on early monuments, they have chiefly used the former, but not exclusively. For X they have the form which is frequent in Bœotian inscriptions, resembling an inverted anchor; for Ξ a double cross; Ψ, Z, and the long vowels H and Ω, are unknown to their",
+   "c2s2": "alphabet. With very few exceptions, their writing is from right to left; and as this mode had been departed from by the Greeks in their earliest extant inscriptions, which may, perhaps, ascend to the fortieth Olympiad (620 B.C.), it seems reasonable to admit that the introduction of writing into Etruria was something earlier. Demaratus, who is said to have brought both painting and letters from Corinth, if really expelled by Cypselus, must have lived about the thirtieth Olympiad. A more recent character, which is commonly found in sepulchral inscriptions, seems to have been introduced about the end of the third century after the building of Rome; at which time, according to Müller (vol. 2, p. 301), the Latin alphabet was also formed; but from the Greek, not from the Etruscan. The Umbrians appear to have adopted the Etruscan alphabet, though their language was essentially different, and more resembling the Oscan than the Latin. The Oscan alphabet also appears to have been borrowed from the Etruscan, not immediately from the Greek. It is dif-",
+   "c2s3": "ficult to say when the Etruscan character fell into entire disuse; the style of ornament on some of the urns on which it is found refers them to the times of the Roman empire. The language of Etruria never having been polished by the influence of literature (for its histories were probably mere chronicles, and its theological writings, liturgies and manuals of a gloomy superstition), remained harsh to the ear and uncouth to the eye. Such combinations of letters as ''aplc'', ''srancxl'', ''thunchulthl'' (''Müller'', vol. 2, p. 288), can scarcely have been pronounced at all without the intervention of a short vowel, after the manner of the Oriental languages. In regard to the interpretation of the language, it must be acknowledged, that all the labour which has hitherto been bestowed upon it, though valuable for its collateral results, has been nearly fruitless in respect to its direct object. When Lanzi, abandoning the former method of Oriental and Northern etymology, endeavoured to explain the Etruscan from the Pelasgic, it was natural to expect a more favourable issue: a",
+   "c2s4": "close affinity, if not identity, of the two nations, was maintained by many of the ancients, and the alphabets were visibly the same. For many years after the appearance of his ''Saggio di Lingua Etrusca'' (3 vols. 8vo, 1789), his explanations were generally acquiesced in, and made the basis of other etymological speculations. But, when time had been given for examination, it could not but be perceived that his modes of proceeding were too arbitrary to warrant confidence; that he could produce no evidence of the actual existence of many of the words and forms which he supposed to be Greek, in order to identify them with the Etruscan; and that other monuments, discovered since his time, could not be in any way explained by his system. Niebuhr, in his Roman history, avers that, among all the Etruscan words of which explanations have been pretended, only two, ''avil ril'' (“''vixit annos''”), seem to have been really explained; and of these Müller assures us (vol. 1, p. 64), and apparently with goad rea-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15034,
+    "output_tokens": 3171,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HETRURIA.||HETRURIA.}}</noinclude>''tici''. That they were really mirrors we have little doubt; Inghirami easily finds a mystical meaning for everything belonging to them. The metal of which they are invariably composed, brass, alludes to the firmament, conceived by the ancients to be a χαλκοβατὲς δῶ, “spread out like a molten mirror” (''Job'', xxvii., 18); their circular form to the perfection of which this figure is an emblem. If they had happened to be oval, he would still have been at no loss, for he explains the usually elliptical forms of the fictile vases as alluding to that deterioration of its nature which the soul undergoes when it enters into union with the body. As many articles of female ornament have been found in sepulchres—fibulæ, hair-bodkins, collars, bracelets—it is an obvious conjecture, that the mirrors were a real part of the toilet of the deceased, consigned to the same grave with her; on the principle that what was most used and valued in life should be the companion in death. Yet to this supposition it is an objection, that the slight convexity which some of them have is on the polished side, a circumstance which, as it would interfere with their use as real mirrors, suggests that they may have been emblematical of the sacerdotal office borne by the female with whom they were interred.\n\n{{c|''Etrurian Language and Literature.''}}\n\nThe literature of the Etrurians presents the singular phenomenon of an alphabet perfectly deciphered, along with a language completely unintelligible. Such a combination is so strange, that we find more than one writer alleging that the language is Greek, and appealing in proof to the alphabet, without suspecting the want of connexion between premises and conclusions. When the Eugubine tables were discovered in 1444, they were supposed to be in the Egyptian character; Reinesius suspected them to be Punic; and, though they gradually acquired the name of Etruscan, the real force of the letters was not discovered till 1732, when Bourguet ascertained it by comparing the two tables which are in the Latin character with one in the Etruscan, which he had happily divined to be nearly equivalent in sense. Gori, a few years later, published his alphabet, which, in all important points, has been confirmed by subsequent inquiries: the great improvement made in it by Lanzi was, that he detected a Σ in the letter M, which till then had been taken for an ''m''. The principles of Greek paleography have been lately established, on a more solid basis than before, by Böckh; and by the help of these and the labours of his predecessors, Müller has arrived at the conclusion, that the Etruscan alphabet has not been derived immediately from the Phœnicians, but from the Greeks. Very few forms occur in it which are not found in the early Greek inscriptions: while, on the other hand, it does not contain some of those which the Greeks retained a considerable time after they received them from the Phœnicians; and, again, the Etruscans have some letters which the Greeks added to their Phœnician alphabet. Other Etruscan letters have never yet been found in any Greek inscription, so that it is impossible to point out any specific age or form of the Greek alphabet which the Etruscans may be supposed to have adopted once for all. The Phrygian inscription from the tomb of Midas (''Walpole'', vol. 2, p. 207) bears no closer resemblance to the Etruscan than other very old Greek inscriptions: in the Carian inscription (''Ib.'', p. 530) there are many letters which differ from the Etruscan. The letters Β, Γ, Δ do not appear to have had any corresponding sounds in the Etruscan language, and the first and last never occur. Γ is found in the form C, in which it appears on the coins of Magna Græcia. The digamma F occurs both in this form and in that of ב, which is found in Greek inscriptions and on coins; they had also for the same sound the character 8, for which a circular square with crossing lines is also used, as in the oldest Greek inscriptions. It is remarkable that the Etruscan F, in proper names, always answers to the Latin V, as Fipi to Vibius, Felethri to Volaterra, Menarfe to Minerva; whence Müller (vol. 2, p. 300) takes occasion to dispute the opinion of Bishop Marsh, that the Latin F represented the digamma, observing that it is only before R that the digamma becomes F. The same character was also used for H and Th. So that there seems in fact to have been one letter for the labial, dental, and guttural aspirate. The vowel O appears to have been unknown to the Tuscan language; for Q they used ''chf'' and ''cf.'' Of the Greek forms V and Y, which both occur on early monuments, they have chiefly used the former, but not exclusively. For X they have the form which is frequent in Bœotian inscriptions, resembling an inverted anchor; for Ξ a double cross; Ψ, Z, and the long vowels H and Ω, are unknown to their alphabet. With very few exceptions, their writing is from right to left; and as this mode had been departed from by the Greeks in their earliest extant inscriptions, which may, perhaps, ascend to the fortieth Olympiad (620 B.C.), it seems reasonable to admit that the introduction of writing into Etruria was something earlier. Demaratus, who is said to have brought both painting and letters from Corinth, if really expelled by Cypselus, must have lived about the thirtieth Olympiad. A more recent character, which is commonly found in sepulchral inscriptions, seems to have been introduced about the end of the third century after the building of Rome; at which time, according to Müller (vol. 2, p. 301), the Latin alphabet was also formed; but from the Greek, not from the Etruscan. The Umbrians appear to have adopted the Etruscan alphabet, though their language was essentially different, and more resembling the Oscan than the Latin. The Oscan alphabet also appears to have been borrowed from the Etruscan, not immediately from the Greek. It is difficult to say when the Etruscan character fell into entire disuse; the style of ornament on some of the urns on which it is found refers them to the times of the Roman empire. The language of Etruria never having been polished by the influence of literature (for its histories were probably mere chronicles, and its theological writings, liturgies and manuals of a gloomy superstition), remained harsh to the ear and uncouth to the eye. Such combinations of letters as ''aplc'', ''srancxl'', ''thunchulthl'' (''Müller'', vol. 2, p. 288), can scarcely have been pronounced at all without the intervention of a short vowel, after the manner of the Oriental languages. In regard to the interpretation of the language, it must be acknowledged, that all the labour which has hitherto been bestowed upon it, though valuable for its collateral results, has been nearly fruitless in respect to its direct object. When Lanzi, abandoning the former method of Oriental and Northern etymology, endeavoured to explain the Etruscan from the Pelasgic, it was natural to expect a more favourable issue: a close affinity, if not identity, of the two nations, was maintained by many of the ancients, and the alphabets were visibly the same. For many years after the appearance of his ''Saggio di Lingua Etrusca'' (3 vols. 8vo, 1789), his explanations were generally acquiesced in, and made the basis of other etymological speculations. But, when time had been given for examination, it could not but be perceived that his modes of proceeding were too arbitrary to warrant confidence; that he could produce no evidence of the actual existence of many of the words and forms which he supposed to be Greek, in order to identify them with the Etruscan; and that other monuments, discovered since his time, could not be in any way explained by his system. Niebuhr, in his Roman history, avers that, among all the Etruscan words of which explanations have been pretended, only two, ''avil ril'' (“''vixit annos''”), seem to have been really explained; and of these Müller assures us (vol. 1, p. 64), and apparently with goad rea-<noinclude><references/></noinclude>"
+}

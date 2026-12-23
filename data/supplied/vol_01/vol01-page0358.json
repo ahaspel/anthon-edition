@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 358,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n357",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n357",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2716,
+     212
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     212,
+     1357,
+     623
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     623,
+     1357,
+     1646
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1646,
+     1357,
+     2623
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2623,
+     1357,
+     3433
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3433,
+     1357,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     208,
+     2716,
+     1273
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     1273,
+     2716,
+     2358
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     2358,
+     2716,
+     3322
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     3322,
+     2716,
+     4348
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     4348,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CHI||CHŒ}}",
+   "c1s1": "The best edition of these letters is that of Hoffmann, which is joined to the edition of the fragments of Memnon, by Orelli, ''Lips.'', 1816.—Consult, in relation to Chion, and the authenticity of these letters, the prolegomena of Hoffmann, p. 131, ''seqq.'' (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 281.)\n\n{{sc|Chionĭdes}}, said to have been the earliest writer of",
+   "c1s2": "the old Athenian comedy. (Compare ''Aristot.'', ''Poet.'', 3, 5.—''Suidas'', ''s. v.'' Χιων.) His representations date from Olymp. 73, 2, or 487 B.C. The names of three of his comedies are recorded, Ἥρωες, Περσαὶ ἢ Ἀσσυριοί, and Πτωχοί. To judge from these titles, we should conclude that his comedies had a political reference, and were full of personal satire; and from an allusion in Vitruvius (''Præf. in lib.'', 6) we may infer, that they were gnomic, like those of Epicharmus. (''Theatre of the Greeks'', p. 99, 4th ed.)\n\n{{sc|Chios}}, now ''Scio'', an island in the Ægean Sea, between Lesbos and Samos, on the coast of Asia Minor. It is about 900 leagues in circuit, and was probably once connected with the main land, from which it is separated only by a strait three leagues wide. (''Strabo'', 645) It was known by the names of Æthalia, Macris, and Pityusa, but its most prevalent name was Chios, derived, according to some, from χιών, ''snow'', because its mountains were often covered with it.",
+   "c1s3": "Isidorus, however, deduces the name from a Syriac term signifying ''mastich'', with which the island abounds. (Compare ''Dioscorides'', 1, 90.—''Plin.'', 12, 16.) It was well inhabited, and could once equip a hundred ships; and its chief town, called Chios, had a beautiful harbour which could contain eighty ships. (''Herodot.'', 6, 8, and 31.—''Thucyd.'', 8, 15.) The wine of this island, so much celebrated by the ancients, is still in esteem. The Chians are said to have first known the art of cultivating the vine, taught them by Œnopion, the son of Bacchus, and by them communicated to the rest of mankind. The first red wine was made here. The marble of Chios was also in repute. It was one of the places which contended for the honour of having given birth to Homer, and his school was shown in the island. Modern ''Scio'', until the dreadful ravages of the Turks, contained 115,000 inhabitants, nearly all Greeks, and was the best cultivated and most flour-",
+   "c1s4": "ishing island in the Archipelago. (Compare ''Malte-Brun'', ''Geogr.'', vol. 2, p. 86, ''Am. ed.'')\n\n{{sc|Chīron}}, the most celebrated of the Centaurs (''vid.'' Centauri), and son of Saturn and the nymph Philyra. Dreading the jealousy of his wife Rhea, the god is said to have transformed Philyra into a mare, and himself into a steed: the offspring of this union was Chiron, half man and half horse. This legend first appeared in the poem of the Gigantomachia. (''Schol. ad Apoll. Rh.'', 3, 554.) It is also noticed by Pindar. (''Pyth.'', 3, 1, ''seqq.'') Probably the praise of Chiron, by Homer (''Il.'', 11, 832), for his love of justice, led to the making him the offspring of the god who ruled over the golden race of men; and if, as it would appear, he was skilled in music, a more suitable mother could not have",
+   "c1s5": "been assigned him than the nymph “Lyre-loving.” (Φιλύρα, quasi Φιλίλυρα.—''Welcker'', ''Nachtrag zur Tril.'', p. 53, ''not.'') Unto Chiron was intrusted the rearing and educating of Jason and his son Medeus, Hercules, Æsculapius, and Achilles. Besides his knowledge of the musical art, which he imparted to his heroic pupils, he was also skilled in surgery, which he taught to the last two of the number. In the contest between Hercules and the Centaurs, Chiron was accidentally wounded in the knee by one of the arrows of the hero. Grieved at this unhappy event, Hercules ran up, drew out the arrow, and applied to the wound a remedy given by Chiron himself; but in vain; the venom of the hydra was not to be overcome. Chiron retired into his cave longing to die, but unable on account of his immortality, till, on his expressing his willingness to die for Prometheus, he was released by",
+   "c2s1": "death from his misery. According to another account, he was, on his prayer to Jove for relief, raised to the sky and made the constellation of Sagittarius. (''Ovid'', ''Fast.'', 5, 379, ''seqq.''—''Hygin.'', ''Poet. Astron.'', 2, 38.—''Keightley’s Mythology''; p. 69, 317, 356.)\n\n{{sc|Chloe}}, I. a surname of Ceres at Athens. Her yearly festival, called Chloeia, was celebrated with much mirth and rejoicing on the 6th of the month Thargelion (a month corresponding to the middle of our May and June), and a ram, together with young garden plants, was offered to her. She had a temple near the citadel. (''Pausan.'', 1, 22.—''Schol. ad Soph.'', ''Œd. Col.'', 1600.) The name Chloë (χλόη) embraces the double idea of “green” or “verdant,” as referring to the young blade of corn coming forth and gradually increasing, and also “golden-coloured” or “yellow,” as applicable to the ripened harvest. In this latter sense it bears a direct relation to the Homeric ξανθὴ Δημήτηρ, and the Roman “''Flava Ceres''.” (Consult ''Creu-''",
+   "c2s2": "zer'', ''Symbolik'', vol. 4, p. 314, ''not.'')—II. A female name of frequent occurrence, and denoting “the blooming one,” “the fresh in youthful beauty,” &c. It comes from χλόη, “the young blade of grass, corn,” &c.\n\n{{sc|Chloris}}, I. the goddess of flowers, who married Zephyrus. The name is derived from the Greek χλωρός, “verdant,” and, according to Ovid, she is the same as Flora. (''Ovid'', ''Fast.'', 5, 195.)—II. A daughter of Amphion son of Jason and Persephone, who married Neleus, king of Pylos, by whom she had one daughter and twelve sons, who all, except Nestor, were killed by Hercules. (''Pausan.'', 2, 21, 9, 36.)\n\n{{sc|Chlorus}}. ''Vid.'' Constantius Chlorus.\n\n{{sc|Choaspes}}, I. an Indian river. (''Vid.'' Suastus.)—II. A river of Susiana. (''Vid.'' Eulæus.)\n\n{{sc|Chobus}}, a river of Colchis, falling into the Euxine, north of the mouth of the Phasis. (''Arrian'', ''Peripl.'', ''Pont. Eux.'', p. 122, ''ed. Blancard.'') Mannert supposes it to be the same with the modern ''Schijani''. (''Geogr.'',",
+   "c2s3": "vol. 4, p. 394.)\n\n{{sc|Chœrădes}}, islands in the Ionian Sea, off the coast of Iapygia. (''Thucyd.'', 7, 33.) D’Anville follows Cluverius in placing them near the harbour of Tarentum. (Compare ''Haack'', ''ad Thucyd.'', ''l. c.'')\n\n{{sc|Chœrĕæ}}, islands off the coast of Eubœa, near Styra. They coincide with the ''Cavalleri'' of modern maps. (''Herodot.'', 6, 101.)\n\n{{sc|Chœrĭlus}}, I. an Athenian tragic poet, the contemporary of Phrynichus, and, like him, the competitor of Æschylus. With Pratinas and the last-mentioned dramatist he contended Olymp. 70, 2, or B.C. 499, the time when Æschylus first exhibited. It is stated that he contended with Sophocles also, but the difference in their ages renders this extremely improbable; and the mistake may easily have arisen from the way in which Suidas mentions the book on the chorus which Sophocles wrote against him and Thespis.",
+   "c2s4": "(''Chœrilus'', ''ed. Näke'', p. 7.) It would seem that tragedy had not altogether departed from its original form in his time, and that the chorus was still satyric. Chœrilus is said to have written 150 pieces, but no fragments have come down to us. The disparaging remarks of Hermeas and Proclus do not refer to him, but to his Samian namesake (''Chœrilus'', ''ed. Näke'', p. 92), and he is mentioned by Alexis in such goodly company (''Athenæus'', 4, p. 164, ''c''.) that we cannot believe his poetry to have been altogether contemptible. One of his plays was called the Alope, and appears to have been of a strictly mythical character. (''Pausan.'', 1, 14.) Some improvements in theatrical costume are ascribed to him by Suidas and Eudocia. (''Theatre of the Greeks'', p. 59, 4th ed.)—II. A native of Samos, born in a state of slavery, from which condition he subsequently found means to extricate himself. Suidas, from whom we obtain this fact, makes him to have been the pupil and favourite of Herodotus; but",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 16206,
+    "output_tokens": 4520,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|CHI||CHŒ}}</noinclude>The best edition of these letters is that of Hoffmann, which is joined to the edition of the fragments of Memnon, by Orelli, ''Lips.'', 1816.—Consult, in relation to Chion, and the authenticity of these letters, the prolegomena of Hoffmann, p. 131, ''seqq.'' (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 281.)\n\n{{sc|Chionĭdes}}, said to have been the earliest writer of the old Athenian comedy. (Compare ''Aristot.'', ''Poet.'', 3, 5.—''Suidas'', ''s. v.'' Χιων.) His representations date from Olymp. 73, 2, or 487 B.C. The names of three of his comedies are recorded, Ἥρωες, Περσαὶ ἢ Ἀσσυριοί, and Πτωχοί. To judge from these titles, we should conclude that his comedies had a political reference, and were full of personal satire; and from an allusion in Vitruvius (''Præf. in lib.'', 6) we may infer, that they were gnomic, like those of Epicharmus. (''Theatre of the Greeks'', p. 99, 4th ed.)\n\n{{sc|Chios}}, now ''Scio'', an island in the Ægean Sea, between Lesbos and Samos, on the coast of Asia Minor. It is about 900 leagues in circuit, and was probably once connected with the main land, from which it is separated only by a strait three leagues wide. (''Strabo'', 645) It was known by the names of Æthalia, Macris, and Pityusa, but its most prevalent name was Chios, derived, according to some, from χιών, ''snow'', because its mountains were often covered with it. Isidorus, however, deduces the name from a Syriac term signifying ''mastich'', with which the island abounds. (Compare ''Dioscorides'', 1, 90.—''Plin.'', 12, 16.) It was well inhabited, and could once equip a hundred ships; and its chief town, called Chios, had a beautiful harbour which could contain eighty ships. (''Herodot.'', 6, 8, and 31.—''Thucyd.'', 8, 15.) The wine of this island, so much celebrated by the ancients, is still in esteem. The Chians are said to have first known the art of cultivating the vine, taught them by Œnopion, the son of Bacchus, and by them communicated to the rest of mankind. The first red wine was made here. The marble of Chios was also in repute. It was one of the places which contended for the honour of having given birth to Homer, and his school was shown in the island. Modern ''Scio'', until the dreadful ravages of the Turks, contained 115,000 inhabitants, nearly all Greeks, and was the best cultivated and most flourishing island in the Archipelago. (Compare ''Malte-Brun'', ''Geogr.'', vol. 2, p. 86, ''Am. ed.'')\n\n{{sc|Chīron}}, the most celebrated of the Centaurs (''vid.'' Centauri), and son of Saturn and the nymph Philyra. Dreading the jealousy of his wife Rhea, the god is said to have transformed Philyra into a mare, and himself into a steed: the offspring of this union was Chiron, half man and half horse. This legend first appeared in the poem of the Gigantomachia. (''Schol. ad Apoll. Rh.'', 3, 554.) It is also noticed by Pindar. (''Pyth.'', 3, 1, ''seqq.'') Probably the praise of Chiron, by Homer (''Il.'', 11, 832), for his love of justice, led to the making him the offspring of the god who ruled over the golden race of men; and if, as it would appear, he was skilled in music, a more suitable mother could not have been assigned him than the nymph “Lyre-loving.” (Φιλύρα, quasi Φιλίλυρα.—''Welcker'', ''Nachtrag zur Tril.'', p. 53, ''not.'') Unto Chiron was intrusted the rearing and educating of Jason and his son Medeus, Hercules, Æsculapius, and Achilles. Besides his knowledge of the musical art, which he imparted to his heroic pupils, he was also skilled in surgery, which he taught to the last two of the number. In the contest between Hercules and the Centaurs, Chiron was accidentally wounded in the knee by one of the arrows of the hero. Grieved at this unhappy event, Hercules ran up, drew out the arrow, and applied to the wound a remedy given by Chiron himself; but in vain; the venom of the hydra was not to be overcome. Chiron retired into his cave longing to die, but unable on account of his immortality, till, on his expressing his willingness to die for Prometheus, he was released by death from his misery. According to another account, he was, on his prayer to Jove for relief, raised to the sky and made the constellation of Sagittarius. (''Ovid'', ''Fast.'', 5, 379, ''seqq.''—''Hygin.'', ''Poet. Astron.'', 2, 38.—''Keightley’s Mythology''; p. 69, 317, 356.)\n\n{{sc|Chloe}}, I. a surname of Ceres at Athens. Her yearly festival, called Chloeia, was celebrated with much mirth and rejoicing on the 6th of the month Thargelion (a month corresponding to the middle of our May and June), and a ram, together with young garden plants, was offered to her. She had a temple near the citadel. (''Pausan.'', 1, 22.—''Schol. ad Soph.'', ''Œd. Col.'', 1600.) The name Chloë (χλόη) embraces the double idea of “green” or “verdant,” as referring to the young blade of corn coming forth and gradually increasing, and also “golden-coloured” or “yellow,” as applicable to the ripened harvest. In this latter sense it bears a direct relation to the Homeric ξανθὴ Δημήτηρ, and the Roman “''Flava Ceres''.” (Consult ''Creuzer'''', ''Symbolik'', vol. 4, p. 314, ''not.'')—II. A female name of frequent occurrence, and denoting “the blooming one,” “the fresh in youthful beauty,” &c. It comes from χλόη, “the young blade of grass, corn,” &c.\n\n{{sc|Chloris}}, I. the goddess of flowers, who married Zephyrus. The name is derived from the Greek χλωρός, “verdant,” and, according to Ovid, she is the same as Flora. (''Ovid'', ''Fast.'', 5, 195.)—II. A daughter of Amphion son of Jason and Persephone, who married Neleus, king of Pylos, by whom she had one daughter and twelve sons, who all, except Nestor, were killed by Hercules. (''Pausan.'', 2, 21, 9, 36.)\n\n{{sc|Chlorus}}. ''Vid.'' Constantius Chlorus.\n\n{{sc|Choaspes}}, I. an Indian river. (''Vid.'' Suastus.)—II. A river of Susiana. (''Vid.'' Eulæus.)\n\n{{sc|Chobus}}, a river of Colchis, falling into the Euxine, north of the mouth of the Phasis. (''Arrian'', ''Peripl.'', ''Pont. Eux.'', p. 122, ''ed. Blancard.'') Mannert supposes it to be the same with the modern ''Schijani''. (''Geogr.'', vol. 4, p. 394.)\n\n{{sc|Chœrădes}}, islands in the Ionian Sea, off the coast of Iapygia. (''Thucyd.'', 7, 33.) D’Anville follows Cluverius in placing them near the harbour of Tarentum. (Compare ''Haack'', ''ad Thucyd.'', ''l. c.'')\n\n{{sc|Chœrĕæ}}, islands off the coast of Eubœa, near Styra. They coincide with the ''Cavalleri'' of modern maps. (''Herodot.'', 6, 101.)\n\n{{sc|Chœrĭlus}}, I. an Athenian tragic poet, the contemporary of Phrynichus, and, like him, the competitor of Æschylus. With Pratinas and the last-mentioned dramatist he contended Olymp. 70, 2, or B.C. 499, the time when Æschylus first exhibited. It is stated that he contended with Sophocles also, but the difference in their ages renders this extremely improbable; and the mistake may easily have arisen from the way in which Suidas mentions the book on the chorus which Sophocles wrote against him and Thespis. (''Chœrilus'', ''ed. Näke'', p. 7.) It would seem that tragedy had not altogether departed from its original form in his time, and that the chorus was still satyric. Chœrilus is said to have written 150 pieces, but no fragments have come down to us. The disparaging remarks of Hermeas and Proclus do not refer to him, but to his Samian namesake (''Chœrilus'', ''ed. Näke'', p. 92), and he is mentioned by Alexis in such goodly company (''Athenæus'', 4, p. 164, ''c''.) that we cannot believe his poetry to have been altogether contemptible. One of his plays was called the Alope, and appears to have been of a strictly mythical character. (''Pausan.'', 1, 14.) Some improvements in theatrical costume are ascribed to him by Suidas and Eudocia. (''Theatre of the Greeks'', p. 59, 4th ed.)—II. A native of Samos, born in a state of slavery, from which condition he subsequently found means to extricate himself. Suidas, from whom we obtain this fact, makes him to have been the pupil and favourite of Herodotus; but<noinclude><references/></noinclude>"
+}

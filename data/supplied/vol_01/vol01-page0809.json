@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 809,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n808",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n808",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1412,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2638,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     180,
+     1426,
+     1122
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1122,
+     1426,
+     2201
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2201,
+     1426,
+     3277
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3277,
+     1426,
+     4330
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     184,
+     2638,
+     1234
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     1234,
+     2638,
+     2309
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     2309,
+     2638,
+     3383
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     3383,
+     2638,
+     4330
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MARATHON.||MAR}}",
+   "c1s1": "while the Athenians, who had eleven generals including the polemarch, were for the day under the orders of Miltiades. According to Cornelius Nepos (''Vit. Miltiad.''), the Persians were a hundred thousand effective foot and ten thousand horse; yet Plato, meaning probably to include the seamen and the various multitude of attendants upon Asiatic troops, calls the whole armament five hundred thousand; and Trogus Pompeius, according to his epitomizer Justin (2, 9), did not scruple to add a hundred thousand more. These writers, however, did not perceive that, by encumbering the Persians with such useless and unmanageable crowds, they were not heightening, but diminishing, the glory of the conquerors. The Athenians numbered six-and-forty different nations in the barbarian host; and the Ethiopian arrows, remains of which are still found at Marathon, seem to attest the",
+   "c1s2": "fact that Darius drew troops from the remotest provinces of the empire. Yet our calculations must be kept down by the remark, that the whole invading army was transported over the sea, according to Herodotus, in 600 ships. This, on the footing which he fixes elsewhere, of 200 men to each trireme, would give 120,000: and we ought probably to consider this as the utmost limit to which the numbers of the invaders can reasonably be carried. Those of the Athenians, including the Platæans, are uniformly rated at about 10,000. It is possible that the number of the tribes had some share in grounding this tradition: it probably falls short of the truth, and certainly does not take the slaves into account, who served most likely as light-armed troops. When all these allowances are made, the numerical inequality will be reduced to a proportion of five to one.—It is remarkable, that, though Herodotus represents the Persians as induced to land at Marathon with a view to the operations of their calvary, he does not say a word either of its movements in the battle, or of",
+   "c1s3": "any cause that prevented them. It seems not to have come into action; but perhaps he could not learn by what means it was kept motionless. Yet there was a tradition on the subject, probably of some antiquity, which appears to have assumed various forms, one of which was adopted by Nepos, who relates, that Miltiades protected his flanks from the enemy’s cavalry by an abattis: a fact which it may be thought Herodotus could scarcely have passed over in silence if it had been known to him, but which might have been the foundation of a very obscure account of the matter, which is given by another author. In the explanation of the proverb, χωρὶς ἱππεῖς (''Suidas.''—''Cent.'', 14, 73, ''Schott''), we read, that when Datis invaded Attica, the Ionians got upon the trees (?), and made signals to the Athenians that the cavalry had gone away (ὡς εἶεν χωρὶς οἱ ἱππεῖς), and that Miltiades, on learning its retreat, joined battle and gained the victory; which was the origin of the proverb, ἐπὶ τῶν τὴν τάξιν διαλυόντων. (''Thirlwall’s Greece'', vol. 2, p. 241, ''seq.'')—The",
+   "c1s4": "Persians lost in all six thousand four hundred men. Of the Athenians only one hundred and ninety-two fell; but among them were the polemarch Callimachus; Stesibius, one of the ten generals; Cynægirus, brother of the poet Æschylus, and other men of rank, who had been earnest to set an example of valour on this trying occasion. Cornelius Nepos observes that Marathon was ten miles from Athens; but as, in fact, it is nearly double that distance, it is probable that we ought to read twenty instead of ten. Pausanias affirms it was half way from Athens to Carystus in Eubœa. In the plain was erected the tumulus of those Athenians who fell in the battle, their names being inscribed on sepulchral pillars. Another tumulus was raised for the Platæans and the slaves.—Still, however, after the defeat at Marathon, the Persian armament was very formidable; nor was Athens immediately, by its glorious victory, delivered from the danger of that subversion with which it had been threatened. The",
+   "c2s1": "Persian commanders, doubling the promontory of Sunium, coasted along the southern shore of Attica, not without hope of carrying that city by a sudden assault. But Miltiades made a rapid march with a large part of his forces; and when the Persians arrived off the port of Phalerus, they saw an Athenian army encamped on the hill of Cynosarges which overlooks it. They cast anchor, but, without attempting anything, weighed again and steered for Asia.—Marathon, which still preserves its ancient name, is situated, according to a modern traveller, “at the northwestern extremity of a valley, which opens towards the southeast into the great plain in which the battle was fought. This extends along the coast from the northeast to the southwest. At the extremity and near the sea is seen the conspicuous tomb raised over the bodies of the Athenians who fell in the battle; and close to the coast upon the right is a marsh, wherein the remains of trophies and marble monuments are yet visible.”",
+   "c2s2": "(''Clarke’s Travels'', vol. 7, p. 23, ''Lond. ed.'') From a memoir of Col. Squire, inserted in ''Walpole’s Memoirs'' (vol. 1, p. 328), we farther learn, that “the land bordering on the Bay of Marathon is an uninterrupted plain about two miles and a half in width, and bounded by rocky, difficult heights, which enclose it at either extremity. About the centre of the bay a small stream, which flows from the upper part of the valley of Marathon, discharges itself into the sea by three shallow channels. A narrow rocky point, projecting from the shore, forms the northeast part of the bay, close to which is a salt stream connected with a shallow lake, and a great extent of marsh land. The village of Marathon is rather more than three miles from the sea. Towards the middle of the plain may be seen a large tumulus of earth, twenty-five feet in height, resembling those on the plain of Troy.” (''Cramer’s Anc. Greece'', vol. 2, p. 385, ''seqq.'')\n\n{{sc|Marcella}}, I. daughter of Claudius Marcellus by his wife Octavia, and sister to Marcus Marcellus.",
+   "c2s3": "She was first married to Apuleius, and afterward to Valerius Messala. (''Sueton.'', ''Vit. Aug.'', 53.)—II. The younger, daughter of Claudius Marcellus by his wife Octavia, and sister of the preceding. She was first married to M. Vipsanius Agrippa, and afterward to M. Julius Antonius. (''Sueton.'', ''Vit. Aug.'', 63.)\n\n{{sc|Marcellīnus, Ammiānus}}, the last Latin writer that merits the title of an historian. He was born at Antioch, and lived under Justinian and his successors down to the reign of Valentinian II. A large portion of his life was spent in military service in the Roman armies. He performed campaigns in Gaul, Germany, and Mesopotamia, and accompanied Julian on his expedition against the Persians. The modesty of Ammianus, which gives us but little information relative to himself, prevents us from determining what rank he held in the army, or what employment he pursued after quitting the profession of arms. It appears that he was invested with the dignity of ''Comes rei privatæ:'' we find, in fact, in the Theodosian Code (l. xli.,",
+   "c2s4": "''de appellat.''), a rescript of the emperors Gratian, Valentinian, and Theodosius, addressed to a certain Ammianus, who is decorated with this title. He died at Rome subsequent to A.D. 390. It was probably in this city that, at the age of fifty years, he composed his history of the Roman emperors, which he entitled “''Rerum gestarum libri'' xxxi.” It commenced with the accession of Nerva, A.D. 96, and consequently at the period where the history of Tacitus terminated. It is not known whether Ammianus pretended to write a continuation of that history, or if any other motive induced him to select the time when this historian brought his work to a close. It is very probable that he had no intention whatever of continuing Tacitus, as he not only does not mention him, although he cites Sallust and other Roman writers, but also as his work shows no imitation whatever of the peculiar manner"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15124,
+    "output_tokens": 3327,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MARATHON.||MAR}}</noinclude>while the Athenians, who had eleven generals including the polemarch, were for the day under the orders of Miltiades. According to Cornelius Nepos (''Vit. Miltiad.''), the Persians were a hundred thousand effective foot and ten thousand horse; yet Plato, meaning probably to include the seamen and the various multitude of attendants upon Asiatic troops, calls the whole armament five hundred thousand; and Trogus Pompeius, according to his epitomizer Justin (2, 9), did not scruple to add a hundred thousand more. These writers, however, did not perceive that, by encumbering the Persians with such useless and unmanageable crowds, they were not heightening, but diminishing, the glory of the conquerors. The Athenians numbered six-and-forty different nations in the barbarian host; and the Ethiopian arrows, remains of which are still found at Marathon, seem to attest the fact that Darius drew troops from the remotest provinces of the empire. Yet our calculations must be kept down by the remark, that the whole invading army was transported over the sea, according to Herodotus, in 600 ships. This, on the footing which he fixes elsewhere, of 200 men to each trireme, would give 120,000: and we ought probably to consider this as the utmost limit to which the numbers of the invaders can reasonably be carried. Those of the Athenians, including the Platæans, are uniformly rated at about 10,000. It is possible that the number of the tribes had some share in grounding this tradition: it probably falls short of the truth, and certainly does not take the slaves into account, who served most likely as light-armed troops. When all these allowances are made, the numerical inequality will be reduced to a proportion of five to one.—It is remarkable, that, though Herodotus represents the Persians as induced to land at Marathon with a view to the operations of their calvary, he does not say a word either of its movements in the battle, or of any cause that prevented them. It seems not to have come into action; but perhaps he could not learn by what means it was kept motionless. Yet there was a tradition on the subject, probably of some antiquity, which appears to have assumed various forms, one of which was adopted by Nepos, who relates, that Miltiades protected his flanks from the enemy’s cavalry by an abattis: a fact which it may be thought Herodotus could scarcely have passed over in silence if it had been known to him, but which might have been the foundation of a very obscure account of the matter, which is given by another author. In the explanation of the proverb, χωρὶς ἱππεῖς (''Suidas.''—''Cent.'', 14, 73, ''Schott''), we read, that when Datis invaded Attica, the Ionians got upon the trees (?), and made signals to the Athenians that the cavalry had gone away (ὡς εἶεν χωρὶς οἱ ἱππεῖς), and that Miltiades, on learning its retreat, joined battle and gained the victory; which was the origin of the proverb, ἐπὶ τῶν τὴν τάξιν διαλυόντων. (''Thirlwall’s Greece'', vol. 2, p. 241, ''seq.'')—The Persians lost in all six thousand four hundred men. Of the Athenians only one hundred and ninety-two fell; but among them were the polemarch Callimachus; Stesibius, one of the ten generals; Cynægirus, brother of the poet Æschylus, and other men of rank, who had been earnest to set an example of valour on this trying occasion. Cornelius Nepos observes that Marathon was ten miles from Athens; but as, in fact, it is nearly double that distance, it is probable that we ought to read twenty instead of ten. Pausanias affirms it was half way from Athens to Carystus in Eubœa. In the plain was erected the tumulus of those Athenians who fell in the battle, their names being inscribed on sepulchral pillars. Another tumulus was raised for the Platæans and the slaves.—Still, however, after the defeat at Marathon, the Persian armament was very formidable; nor was Athens immediately, by its glorious victory, delivered from the danger of that subversion with which it had been threatened. The Persian commanders, doubling the promontory of Sunium, coasted along the southern shore of Attica, not without hope of carrying that city by a sudden assault. But Miltiades made a rapid march with a large part of his forces; and when the Persians arrived off the port of Phalerus, they saw an Athenian army encamped on the hill of Cynosarges which overlooks it. They cast anchor, but, without attempting anything, weighed again and steered for Asia.—Marathon, which still preserves its ancient name, is situated, according to a modern traveller, “at the northwestern extremity of a valley, which opens towards the southeast into the great plain in which the battle was fought. This extends along the coast from the northeast to the southwest. At the extremity and near the sea is seen the conspicuous tomb raised over the bodies of the Athenians who fell in the battle; and close to the coast upon the right is a marsh, wherein the remains of trophies and marble monuments are yet visible.” (''Clarke’s Travels'', vol. 7, p. 23, ''Lond. ed.'') From a memoir of Col. Squire, inserted in ''Walpole’s Memoirs'' (vol. 1, p. 328), we farther learn, that “the land bordering on the Bay of Marathon is an uninterrupted plain about two miles and a half in width, and bounded by rocky, difficult heights, which enclose it at either extremity. About the centre of the bay a small stream, which flows from the upper part of the valley of Marathon, discharges itself into the sea by three shallow channels. A narrow rocky point, projecting from the shore, forms the northeast part of the bay, close to which is a salt stream connected with a shallow lake, and a great extent of marsh land. The village of Marathon is rather more than three miles from the sea. Towards the middle of the plain may be seen a large tumulus of earth, twenty-five feet in height, resembling those on the plain of Troy.” (''Cramer’s Anc. Greece'', vol. 2, p. 385, ''seqq.'')\n\n{{sc|Marcella}}, I. daughter of Claudius Marcellus by his wife Octavia, and sister to Marcus Marcellus. She was first married to Apuleius, and afterward to Valerius Messala. (''Sueton.'', ''Vit. Aug.'', 53.)—II. The younger, daughter of Claudius Marcellus by his wife Octavia, and sister of the preceding. She was first married to M. Vipsanius Agrippa, and afterward to M. Julius Antonius. (''Sueton.'', ''Vit. Aug.'', 63.)\n\n{{sc|Marcellīnus, Ammiānus}}, the last Latin writer that merits the title of an historian. He was born at Antioch, and lived under Justinian and his successors down to the reign of Valentinian II. A large portion of his life was spent in military service in the Roman armies. He performed campaigns in Gaul, Germany, and Mesopotamia, and accompanied Julian on his expedition against the Persians. The modesty of Ammianus, which gives us but little information relative to himself, prevents us from determining what rank he held in the army, or what employment he pursued after quitting the profession of arms. It appears that he was invested with the dignity of ''Comes rei privatæ:'' we find, in fact, in the Theodosian Code (l. xli., ''de appellat.''), a rescript of the emperors Gratian, Valentinian, and Theodosius, addressed to a certain Ammianus, who is decorated with this title. He died at Rome subsequent to A.D. 390. It was probably in this city that, at the age of fifty years, he composed his history of the Roman emperors, which he entitled “''Rerum gestarum libri'' xxxi.” It commenced with the accession of Nerva, A.D. 96, and consequently at the period where the history of Tacitus terminated. It is not known whether Ammianus pretended to write a continuation of that history, or if any other motive induced him to select the time when this historian brought his work to a close. It is very probable that he had no intention whatever of continuing Tacitus, as he not only does not mention him, although he cites Sallust and other Roman writers, but also as his work shows no imitation whatever of the peculiar manner<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1000,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n999",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n999",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1252,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     200,
+     8,
+     2652,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     204,
+     1413,
+     1270
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     1270,
+     1413,
+     2302
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     2302,
+     1413,
+     3382
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     3382,
+     1413,
+     4393
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     206,
+     2652,
+     895
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     895,
+     2652,
+     1978
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     1978,
+     2652,
+     2894
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     2894,
+     2652,
+     3700
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     3700,
+     2652,
+     4393
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PARTHENON.||PARTHENON.}}",
+   "c1s1": "other buildings of the kind, and was constructed entirely of Pentelic marble. It was built during the splendid era of Pericles, and the expense of its erection was estimated at six thousand talents. The architects were Ictinus and Callistratus, and the work was adorned with sculptures from the hand of Phidias and his scholars. The following animated description, by a modern scholar, may afford some idea of the appearance presented by this splendid edifice in the days of its glory.—“Let us here suppose ourselves as joining that splendid procession of minstrels, priests, and victims, of horsemen and of chariots, which ascended the Acropolis at the quinquennial solemnity of the great Panathenæa. Aloft, above the heads of the train, the sacred Peplus, raised and stretched like a sail upon a mast, waves in the air: it is variegated with an embroidered tissue of battles, of giants, and of gods: it will be carried to the temple of the Minerva Polias in the citadel, whose statue it",
+   "c1s2": "is intended to adorn. In the bright season of summer, on the twenty-eighth day of the Athenian month Hecatombæon, let us mount with this procession to the western slope of the Acropolis. Towards the termination of its course we are brought in face of a colossal fabric of white marble, which crowns the brow of the steep, and stretches itself from north to south across the whole western part of the citadel, which is about 170 feet in breadth. The centre of this fabric consists of a portico 60 feet broad, and formed of six fluted columns of the Doric order, raised upon four steps, and intersected by a road passing through the midst of the columns, which are 30 feet in height, and support a noble pediment. From this portico two wings project about 30 feet to the west, each having three columns on the side nearest the portico in the centre. The architectural mouldings of the fabric glitter in the sun with brilliant tints of red and blue: in the centre the coffers of its soffits are span-",
+   "c1s3": "gled with stars, and the antæ of the wings are fringed with an azure embroidery of ivy-leaf. We pass along the avenue lying between the two central columns of the portico, and through a corridor leading from it, and formed by three Ionic columns on each hand, and are brought in front of five doors of bronze; the central one, which is the loftiest and broadest, being immediately before us. This structure which we are describing is the ''Propylæa'', or vestibule of the Athenian citadel. It is built of Pentelic marble. In the year B.C. 437 it was commenced, and was completed by the architect Mnesicles in five years from that time. Its termination, therefore, coincides very nearly with the commencement of the Peloponnesian war. We will now imagine that the great bronze doors of which we have spoken are thrown back upon their hinges, to admit the riders and charioteers, and all that long and magnificent array of the Panathenaic procession, which stretches back from this spot to the area of the Agora, at the western foot of the citadel.",
+   "c1s4": "We behold through this vista the ''Interior of the Athenian Acropolis.'' We pass under the gateway before us, and enter its precincts, surrounded on all sides by massive walls: we tread the soil on which the greatest men of the ancient world have walked, and behold buildings ever admired and imitated, but never equalled in beauty. We behold before and around us almost a city of statues, raised upon marble pedestals, the works of noble sculptors, of Phidias and Polycletus, of Alcamenes, and Praxiteles, and Myron; and commemorating the virtues of benefactors of Athens, or representing the objects of her worship: we see innumerable altars dedicated to heroes and gods; we perceive large slabs of white marble inscribed with the records of Athenian history, with civil contracts and articles of peace, with memorials of honours awarded to patriotic citizens or munificent strangers. Proceeding a little farther, we have, on our",
+   "c2s1": "left, raised on a high base, a huge statue of bronze, the labour of Phidias. It is seventy feet in height, and looks towards the west, upon the Areopagus, the Agora, and the Pnyx, and far away over the Ægean Sea. It is armed with a long spear and oval shield, and bears a helmet on its head; the point of the lance and the crest of the casque, appearing above the loftiest building of the Acropolis, are visible to the sailor who approaches Athens from Sunium. This is ''Minerva Promachus'', the champion of Athens, who, looking down from her lofty eminence in the citadel, seems, by her attitude and her accoutrements, to",
+   "c2s2": "promise protection to the city beneath her, and to bid defiance to its enemies. Passing onward to the right, we arrive in front of the great marble temple, which stands on the most elevated ground of the Acropolis. We see eight Doric columns of huge dimensions elevated on a platform, ascended by three steps at its western front. It has the same number of columns on the east, and seventeen on each side. At either end, above the eight columns, is a lofty pediment, extending to a length of eighty feet, and furnished with nearly twenty figures of superhuman size. The group which we see before us, at the western end, represents the contest of Minerva with Neptune for the soil of Athens; the other, above the eastern front, exhibits the birth of the Athenian goddess. Beneath the cornice, which ranges on all sides of the temple, is the frieze, divided into compartments by an alternating series of triglyphs and metopes, the latter of which are ninety-two in number, namely, fourteen on either front, and thirty-two on each flank; they are",
+   "c2s3": "a little more than four feet square, and are occupied by one or more figures in high relief; they represent the actions of the goddess, to whom the temple is dedicated, and of the heroes, especially those that were natives of Athens, who fought under her protection and conquered by her assistance. They are the works of Phidias and his scholars; and, together with the pediments at the two fronts, may be regarded as offering a history in sculpture of the most remarkable subjects contained in the mythology of Athens. Attached to the temple, beneath each of the metopes on the eastern front, hang round shields covered with gold; below them are inscribed the names of those who dedicated them as offerings to Minerva, in testimony of their gratitude for the victories they had won; the spoils of which they shared with her, as she partook in the labours which achieved them. The mem-",
+   "c2s4": "bers of the building above specified are enriched with a profusion of vivid colours, which throw around the fabric a joyful and festive beauty, admirably harmonizing with the brightness and transparency of the atmosphere that encircles it. The cornice of the pediments is decorated with painted ovoli and arrows; coloured mæanders twine along its annulets and beads; and honeysuckle ornaments wind beneath them; the pediments themselves are studded with disks of various hues; the triglyphs of the frieze are streaked with tints which terminate in plate-bands and guttæ of azure dye; gilded festoons hang on the architrave below them. It would, therefore, be a very erroneous idea to regard this temple which we are describing merely as the best school of architecture in the world. It was also",
+   "c2s5": "the noblest museum of sculpture, and the richest gallery of painting. We ascend by three steps, which lead to the door of the temple at the posticum or west end, and stand beneath the roof of the peristyle. Here, before the end of the cella, and also at the pronaos or eastern front, is a range of six columns, standing upon a level raised above that of the peristyle by two steps. The cella itself is entered by one door at the west and another at the east: it is divided into two compartments of unequal size, by a wall running from north to south; of which, the western or smaller chamber is called the Opisthodomus, and serves as"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14442,
+    "output_tokens": 2703,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PARTHENON.||PARTHENON.}}</noinclude>other buildings of the kind, and was constructed entirely of Pentelic marble. It was built during the splendid era of Pericles, and the expense of its erection was estimated at six thousand talents. The architects were Ictinus and Callistratus, and the work was adorned with sculptures from the hand of Phidias and his scholars. The following animated description, by a modern scholar, may afford some idea of the appearance presented by this splendid edifice in the days of its glory.—“Let us here suppose ourselves as joining that splendid procession of minstrels, priests, and victims, of horsemen and of chariots, which ascended the Acropolis at the quinquennial solemnity of the great Panathenæa. Aloft, above the heads of the train, the sacred Peplus, raised and stretched like a sail upon a mast, waves in the air: it is variegated with an embroidered tissue of battles, of giants, and of gods: it will be carried to the temple of the Minerva Polias in the citadel, whose statue it is intended to adorn. In the bright season of summer, on the twenty-eighth day of the Athenian month Hecatombæon, let us mount with this procession to the western slope of the Acropolis. Towards the termination of its course we are brought in face of a colossal fabric of white marble, which crowns the brow of the steep, and stretches itself from north to south across the whole western part of the citadel, which is about 170 feet in breadth. The centre of this fabric consists of a portico 60 feet broad, and formed of six fluted columns of the Doric order, raised upon four steps, and intersected by a road passing through the midst of the columns, which are 30 feet in height, and support a noble pediment. From this portico two wings project about 30 feet to the west, each having three columns on the side nearest the portico in the centre. The architectural mouldings of the fabric glitter in the sun with brilliant tints of red and blue: in the centre the coffers of its soffits are spangled with stars, and the antæ of the wings are fringed with an azure embroidery of ivy-leaf. We pass along the avenue lying between the two central columns of the portico, and through a corridor leading from it, and formed by three Ionic columns on each hand, and are brought in front of five doors of bronze; the central one, which is the loftiest and broadest, being immediately before us. This structure which we are describing is the ''Propylæa'', or vestibule of the Athenian citadel. It is built of Pentelic marble. In the year B.C. 437 it was commenced, and was completed by the architect Mnesicles in five years from that time. Its termination, therefore, coincides very nearly with the commencement of the Peloponnesian war. We will now imagine that the great bronze doors of which we have spoken are thrown back upon their hinges, to admit the riders and charioteers, and all that long and magnificent array of the Panathenaic procession, which stretches back from this spot to the area of the Agora, at the western foot of the citadel. We behold through this vista the ''Interior of the Athenian Acropolis.'' We pass under the gateway before us, and enter its precincts, surrounded on all sides by massive walls: we tread the soil on which the greatest men of the ancient world have walked, and behold buildings ever admired and imitated, but never equalled in beauty. We behold before and around us almost a city of statues, raised upon marble pedestals, the works of noble sculptors, of Phidias and Polycletus, of Alcamenes, and Praxiteles, and Myron; and commemorating the virtues of benefactors of Athens, or representing the objects of her worship: we see innumerable altars dedicated to heroes and gods; we perceive large slabs of white marble inscribed with the records of Athenian history, with civil contracts and articles of peace, with memorials of honours awarded to patriotic citizens or munificent strangers. Proceeding a little farther, we have, on our left, raised on a high base, a huge statue of bronze, the labour of Phidias. It is seventy feet in height, and looks towards the west, upon the Areopagus, the Agora, and the Pnyx, and far away over the Ægean Sea. It is armed with a long spear and oval shield, and bears a helmet on its head; the point of the lance and the crest of the casque, appearing above the loftiest building of the Acropolis, are visible to the sailor who approaches Athens from Sunium. This is ''Minerva Promachus'', the champion of Athens, who, looking down from her lofty eminence in the citadel, seems, by her attitude and her accoutrements, to promise protection to the city beneath her, and to bid defiance to its enemies. Passing onward to the right, we arrive in front of the great marble temple, which stands on the most elevated ground of the Acropolis. We see eight Doric columns of huge dimensions elevated on a platform, ascended by three steps at its western front. It has the same number of columns on the east, and seventeen on each side. At either end, above the eight columns, is a lofty pediment, extending to a length of eighty feet, and furnished with nearly twenty figures of superhuman size. The group which we see before us, at the western end, represents the contest of Minerva with Neptune for the soil of Athens; the other, above the eastern front, exhibits the birth of the Athenian goddess. Beneath the cornice, which ranges on all sides of the temple, is the frieze, divided into compartments by an alternating series of triglyphs and metopes, the latter of which are ninety-two in number, namely, fourteen on either front, and thirty-two on each flank; they are a little more than four feet square, and are occupied by one or more figures in high relief; they represent the actions of the goddess, to whom the temple is dedicated, and of the heroes, especially those that were natives of Athens, who fought under her protection and conquered by her assistance. They are the works of Phidias and his scholars; and, together with the pediments at the two fronts, may be regarded as offering a history in sculpture of the most remarkable subjects contained in the mythology of Athens. Attached to the temple, beneath each of the metopes on the eastern front, hang round shields covered with gold; below them are inscribed the names of those who dedicated them as offerings to Minerva, in testimony of their gratitude for the victories they had won; the spoils of which they shared with her, as she partook in the labours which achieved them. The members of the building above specified are enriched with a profusion of vivid colours, which throw around the fabric a joyful and festive beauty, admirably harmonizing with the brightness and transparency of the atmosphere that encircles it. The cornice of the pediments is decorated with painted ovoli and arrows; coloured mæanders twine along its annulets and beads; and honeysuckle ornaments wind beneath them; the pediments themselves are studded with disks of various hues; the triglyphs of the frieze are streaked with tints which terminate in plate-bands and guttæ of azure dye; gilded festoons hang on the architrave below them. It would, therefore, be a very erroneous idea to regard this temple which we are describing merely as the best school of architecture in the world. It was also the noblest museum of sculpture, and the richest gallery of painting. We ascend by three steps, which lead to the door of the temple at the posticum or west end, and stand beneath the roof of the peristyle. Here, before the end of the cella, and also at the pronaos or eastern front, is a range of six columns, standing upon a level raised above that of the peristyle by two steps. The cella itself is entered by one door at the west and another at the east: it is divided into two compartments of unequal size, by a wall running from north to south; of which, the western or smaller chamber is called the Opisthodomus, and serves as<noinclude><references/></noinclude>"
+}

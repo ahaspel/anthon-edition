@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 966,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n965",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n965",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1320,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     83,
+     26,
+     2713,
+     242
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     242,
+     1379,
+     1131
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     1131,
+     1379,
+     2216
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     2216,
+     1379,
+     3294
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     3294,
+     1379,
+     4203
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     83,
+     4203,
+     1379,
+     4412
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     235,
+     2713,
+     1298
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     1298,
+     2713,
+     2375
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     2375,
+     2713,
+     3448
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     3448,
+     2713,
+     4412
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OVIDIUS.||OVIDIUS.}}",
+   "c1s1": "to the time of Manutius, various other theories have been devised to account for the exile of Ovid. Dryden, in the Preface to his translation of Ovid’s Epistles, thinks it probable that “he had stumbled by some inadvertency on the privacies of Livia, and had seen her in a bath; for the words ‘''sine veste Dianam'',’ he remarks, agree better with Livia, who had the fame of chastity, than with either of the Julias.” It would no doubt appear that our poet had a practice of breaking in unseasonably on such occasions (''A. A.'', 3, 245). But it is not probable that Augustus would have punished such an offence so severely, or that it would have affected him so deeply. Livia, at the time of Ovid’s banishment, had reached the age of sixty-four, and was doubtless the only person in the empire who would consider such an intrusion as intentional.—Ti-",
+   "c1s2": "raboschi has maintained, at great length, that he had been the involuntary and accidental witness of some moral turpitude committed by one of the imperial family, most probably Julia, the granddaughter of Augustus, who had inherited the licentious disposition of her mother, and was banished from Rome on account of her misconduct, nearly at the same time that the sentence of exile was pronounced on Ovid. This theory, on the whole, seems the most plausible, and most consistent with the hints dropped by the poet himself. He repeatedly says, that the offence for which he had been banished was a folly, an error, an imprudence rather than a crime: using the words ''stultitia'' and ''error'' in opposition to ''crimen'' and ''facinus.'' (''Tristia'', 1, 2, 100, ''et passim.'') He invariably talks of what he had seen as the cause of his misfortunes (''Tristia'', 2, 103, ''seqq.''), and he admits that what he had seen was a fault. But he farther signifies, that the fault he had witnessed was of a description which offended modesty, and which, therefore, ought to be",
+   "c1s3": "covered with the veil of night. (''Tristia'', 3, 6.) It is by no means improbable that he should have detected the granddaughter of the emperor in some disgraceful intrigue. Neither of the Julias confined their amours to the recesses of their palaces, so that the most dissolute frequenter of the lowest scenes of debauchery may have became the witness of her turpitude. Farther, it is evident that it was something of a private nature, and which wounded the most tender feelings of Augustus, who, we know from history, was peculiarly sensitive with regard to the honour of his family. Lastly, it appears, that, after being a witness of the shameful transgression of Julia, Ovid had fallen into some indiscretion through timidity (''Ep. e Ponto'', 2, 2), which might have been avoided, had he enjoyed the benefit of good advice (''Tristia'', 3, 6, 13); and it seems extremely probable, that the imprudence he committed was in revealing to others the discovery he had made, and concealing it from Augustus.—It is not likely that any better guess will now be formed on",
+   "c1s4": "the subject. Another, however, has been recently attempted by M. Villenave, in a life of Ovid prefixed to a French translation of the ''Metamorphoses''. His opinion, which has also been adopted by Schöll (''Hist. Lit. Rom.'', vol. 1, p. 240), is, that Ovid, from accident or indiscretion, had become possessed of some state secret concerning Agrippa Posthumus, the son of Agrippa and Julia, and grandson of Augustus. The existence of the family of Julia long formed the great obstacle to the ambition of Livia and her son Tiberius. Agrippa Posthumus, the last surviver of the race, was banished from Rome to the island of Planasia, near Corsica, in 758; but considerable apprehensions seem to have been entertained by Livia that he might one day be recalled. Ovid, in a poetical epistle from Pontus, written in the fifth year of his exile, accuses himself as the cause of the death of his friend Fabius",
+   "c1s5": "Maximus; and this Fabius Maximus, it appears, was the chief confidant of the emperor in all that related to the affairs of Agrippa, which he wished concealed",
+   "c2s1": "from Livia. A few months before his own death, Augustus, attended by Fabius Maximus alone, privately visited Agrippa in his retirement of Planasia; and the object of his journey from Rome having been discovered by Livia, the death of this counsellor followed shortly after. It will be remarked, however, that this voyage was undertaken in 666, four years subsequently to the exile of Ovid, and was disclosed through the indiscretion of the wife of Fabius. (''Tacit.'', ''Ann.'', 1, 5.) But the French author conjectures, that the scene to which Ovid alludes in his writings as having witnessed, had some close connexion with the ensuing visit to Planasia, and gave a commencement to those suspicions which terminated in the death of his friend. His chief objection to the theory of Tiraboschi is, that Augustus would not have banished Ovid for discovering or revealing the disgrace of Julia, when, by her exile, he had already proclaimed her licentiousness to the whole Roman people. But, in fact, Ovid was not",
+   "c2s2": "banished for the sake of concealment. The discovery which proved so fatal to himself was no secret at Rome; and, had secrecy been the emperor’s object, banishment was the very worst expedient to which he could have resorted. Ovid might better have been bribed to silence; or, if sentence of death could have served the purpose more effectually, the old triumvir would not have scrupled to pronounce it. The secret, however, was already divulged, and was in the mouths of the citizens. Ovid was therefore exiled as a punishment for his temerity, as a precaution against farther discoveries, and to remove from the imperial eye the sight of one whose presence must have reminded Augustus of his disgrace both as a sovereign and parent.—Whatever may have been the real cause of the exile of Ovid, the pretext for it was the licentious verses he had written. (''Ep. e Ponto'', 2, 9.) Augustus affected a regard for public morals; and concealing, on this occasion, the true motive by which he was actuated, he claimed a merit with the senate, and all",
+   "c2s3": "who were zealous for a reformation of manners, in thus driving from the capital a poet who had reduced licentiousness to a system, by furnishing precepts, deduced from his own practice, which might aid the inexperienced in the successful prosecution of lawless love. He carefully excluded from the public libraries not merely the “''Art of Love'',” but all the other writings of Ovid. (''Tristia'', 3, 1, 65.) It is evident, however, that this was all colour and pretext. Ovid himself ventures gently to hint, that Augustus was not so strict a moralist that he would seriously have thought of punishing the composition of a few licentious verses with interminable exile. (''Tristia'', 2, 524.) In point of expression, too, the lines of Ovid are delicate compared with those of Horace, whom the emperor had always publicly favoured and supported. Nor was his sentence of banishment passed until many years after their composition; yet, though so long an interval had elapsed, it was suddenly pronounced, as on the discovery of some recent crime,",
+   "c2s4": "and was most rapidly carried into execution. The mandate for his exile arrived unexpectedly in the evening. The night preceding his departure from Rome was one of the utmost grief to his family, and of consternation and dismay to himself. In a fit of despair, he burned the copy of the ''Metamorphoses'' which he was then employed in correcting, and some others of his poems. He made no farther preparations for his journey, but passed the time in loud complaints, and in adjuration to the gods of the Capitol. His chief patron, Fabius Maximus, was absent at the time, and his only daughter was with her husband in Africa; but several of his friends came to his house, where they remained part of the night, and endeavoured, though in vain, to console him. After much irresolution, he at length departed on the approach of dawn, his dress neglected and his hair dishevelled."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 269,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15336,
+    "output_tokens": 2815,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OVIDIUS.||OVIDIUS.}}</noinclude>to the time of Manutius, various other theories have been devised to account for the exile of Ovid. Dryden, in the Preface to his translation of Ovid’s Epistles, thinks it probable that “he had stumbled by some inadvertency on the privacies of Livia, and had seen her in a bath; for the words ‘''sine veste Dianam'',’ he remarks, agree better with Livia, who had the fame of chastity, than with either of the Julias.” It would no doubt appear that our poet had a practice of breaking in unseasonably on such occasions (''A. A.'', 3, 245). But it is not probable that Augustus would have punished such an offence so severely, or that it would have affected him so deeply. Livia, at the time of Ovid’s banishment, had reached the age of sixty-four, and was doubtless the only person in the empire who would consider such an intrusion as intentional.—Tiraboschi has maintained, at great length, that he had been the involuntary and accidental witness of some moral turpitude committed by one of the imperial family, most probably Julia, the granddaughter of Augustus, who had inherited the licentious disposition of her mother, and was banished from Rome on account of her misconduct, nearly at the same time that the sentence of exile was pronounced on Ovid. This theory, on the whole, seems the most plausible, and most consistent with the hints dropped by the poet himself. He repeatedly says, that the offence for which he had been banished was a folly, an error, an imprudence rather than a crime: using the words ''stultitia'' and ''error'' in opposition to ''crimen'' and ''facinus.'' (''Tristia'', 1, 2, 100, ''et passim.'') He invariably talks of what he had seen as the cause of his misfortunes (''Tristia'', 2, 103, ''seqq.''), and he admits that what he had seen was a fault. But he farther signifies, that the fault he had witnessed was of a description which offended modesty, and which, therefore, ought to be covered with the veil of night. (''Tristia'', 3, 6.) It is by no means improbable that he should have detected the granddaughter of the emperor in some disgraceful intrigue. Neither of the Julias confined their amours to the recesses of their palaces, so that the most dissolute frequenter of the lowest scenes of debauchery may have became the witness of her turpitude. Farther, it is evident that it was something of a private nature, and which wounded the most tender feelings of Augustus, who, we know from history, was peculiarly sensitive with regard to the honour of his family. Lastly, it appears, that, after being a witness of the shameful transgression of Julia, Ovid had fallen into some indiscretion through timidity (''Ep. e Ponto'', 2, 2), which might have been avoided, had he enjoyed the benefit of good advice (''Tristia'', 3, 6, 13); and it seems extremely probable, that the imprudence he committed was in revealing to others the discovery he had made, and concealing it from Augustus.—It is not likely that any better guess will now be formed on the subject. Another, however, has been recently attempted by M. Villenave, in a life of Ovid prefixed to a French translation of the ''Metamorphoses''. His opinion, which has also been adopted by Schöll (''Hist. Lit. Rom.'', vol. 1, p. 240), is, that Ovid, from accident or indiscretion, had become possessed of some state secret concerning Agrippa Posthumus, the son of Agrippa and Julia, and grandson of Augustus. The existence of the family of Julia long formed the great obstacle to the ambition of Livia and her son Tiberius. Agrippa Posthumus, the last surviver of the race, was banished from Rome to the island of Planasia, near Corsica, in 758; but considerable apprehensions seem to have been entertained by Livia that he might one day be recalled. Ovid, in a poetical epistle from Pontus, written in the fifth year of his exile, accuses himself as the cause of the death of his friend Fabius Maximus; and this Fabius Maximus, it appears, was the chief confidant of the emperor in all that related to the affairs of Agrippa, which he wished concealed from Livia. A few months before his own death, Augustus, attended by Fabius Maximus alone, privately visited Agrippa in his retirement of Planasia; and the object of his journey from Rome having been discovered by Livia, the death of this counsellor followed shortly after. It will be remarked, however, that this voyage was undertaken in 666, four years subsequently to the exile of Ovid, and was disclosed through the indiscretion of the wife of Fabius. (''Tacit.'', ''Ann.'', 1, 5.) But the French author conjectures, that the scene to which Ovid alludes in his writings as having witnessed, had some close connexion with the ensuing visit to Planasia, and gave a commencement to those suspicions which terminated in the death of his friend. His chief objection to the theory of Tiraboschi is, that Augustus would not have banished Ovid for discovering or revealing the disgrace of Julia, when, by her exile, he had already proclaimed her licentiousness to the whole Roman people. But, in fact, Ovid was not banished for the sake of concealment. The discovery which proved so fatal to himself was no secret at Rome; and, had secrecy been the emperor’s object, banishment was the very worst expedient to which he could have resorted. Ovid might better have been bribed to silence; or, if sentence of death could have served the purpose more effectually, the old triumvir would not have scrupled to pronounce it. The secret, however, was already divulged, and was in the mouths of the citizens. Ovid was therefore exiled as a punishment for his temerity, as a precaution against farther discoveries, and to remove from the imperial eye the sight of one whose presence must have reminded Augustus of his disgrace both as a sovereign and parent.—Whatever may have been the real cause of the exile of Ovid, the pretext for it was the licentious verses he had written. (''Ep. e Ponto'', 2, 9.) Augustus affected a regard for public morals; and concealing, on this occasion, the true motive by which he was actuated, he claimed a merit with the senate, and all who were zealous for a reformation of manners, in thus driving from the capital a poet who had reduced licentiousness to a system, by furnishing precepts, deduced from his own practice, which might aid the inexperienced in the successful prosecution of lawless love. He carefully excluded from the public libraries not merely the “''Art of Love'',” but all the other writings of Ovid. (''Tristia'', 3, 1, 65.) It is evident, however, that this was all colour and pretext. Ovid himself ventures gently to hint, that Augustus was not so strict a moralist that he would seriously have thought of punishing the composition of a few licentious verses with interminable exile. (''Tristia'', 2, 524.) In point of expression, too, the lines of Ovid are delicate compared with those of Horace, whom the emperor had always publicly favoured and supported. Nor was his sentence of banishment passed until many years after their composition; yet, though so long an interval had elapsed, it was suddenly pronounced, as on the discovery of some recent crime, and was most rapidly carried into execution. The mandate for his exile arrived unexpectedly in the evening. The night preceding his departure from Rome was one of the utmost grief to his family, and of consternation and dismay to himself. In a fit of despair, he burned the copy of the ''Metamorphoses'' which he was then employed in correcting, and some others of his poems. He made no farther preparations for his journey, but passed the time in loud complaints, and in adjuration to the gods of the Capitol. His chief patron, Fabius Maximus, was absent at the time, and his only daughter was with her husband in Africa; but several of his friends came to his house, where they remained part of the night, and endeavoured, though in vain, to console him. After much irresolution, he at length departed on the approach of dawn, his dress neglected and his hair dishevelled.<noinclude><references/></noinclude>"
+}

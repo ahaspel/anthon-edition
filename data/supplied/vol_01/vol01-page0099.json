@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 99,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n98",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n98",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1444,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2668,
+     267
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     263,
+     1455,
+     1321
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1321,
+     1455,
+     2398
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2398,
+     1455,
+     3479
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3479,
+     1455,
+     4486
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1455,
+     267,
+     2668,
+     1323
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1455,
+     1323,
+     2668,
+     2344
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1455,
+     2344,
+     2668,
+     3422
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1455,
+     3422,
+     2668,
+     4486
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AGESILAUS.||AGESIPOLIS.}}",
+   "c1s1": "joint, if not sole commander at the battle of Mantineia. To the ensuing winter must probably be referred his embassy to the coast of Asia, and negotiations for money with the revolted satraps, alluded to in an obscure passage of Xenophon (''Agesilaus'', 2, 26, 27); and, in performance, perhaps, of some stipulation then made, he crossed, in the spring of 361, with a body of Lacedæmonian mercenaries, into Egypt. Here, after displaying much of his ancient skill, he died, while preparing for his voyage home, in the winter of 361–60, after a life of above eighty years, and a reign of thirty-eight. His body was embalmed in wax, and splendidly buried at Sparta.\n\nReferring to our sketch of Spartan history, we find Agesilaus shining most in its first and last period, as commencing and surrendering a glorious career in Asia, and as, in extreme age, maintaining his prostrate country. From Coroneia to Leuctra we see him partly unemployed, at times yielding to weak motives, at",
+   "c1s2": "times joining in wanton acts of public injustice. No one of Sparta’s great defeats, but some of her bad policy belongs to him. In what others do, we miss him; in what he does, we miss the greatness and consistency belonging to unity of purpose and sole command. No doubt he was hampered at home; perhaps, too, from a man withdrawn, when now near fifty, from his chosen career, great action in a new one of any kind could not be looked for. Plutarch gives, among numerous apophthegmata, his letter to the ephors on his recall: “We have reduced most of Asia, driven back the barbarians, made arms abundant in Ionia. But since you bid me, according to the decree, come home, I shall follow my letter, may perhaps be even before it. For my command is not mine, but my country’s and her allies'. And a commander then commands truly according to right when he sees his own commander in the laws and ephors, or others holding office in the state.” Also, an exclamation on hearing of the battle of Corinth: “Alas for Greece! she has killed enough",
+   "c1s3": "of her sons to have conquered all the barbarians.” Of his courage, temperance, and hardiness, many instances are given: to these he added, even in excess, the less Spartan qualities of kindliness and tenderness as a father and a friend. Thus we have the story of his riding across a stick with his children; and, to gratify his son’s affection for Cleonymus, son of the culprit, he saved Sphodrias from the punishment due, in right and policy, for his incursion into Attica in 378. So, too, the appointment of Pisander. (''Vid.'' Pisander.) A letter of his runs, “If Nicias is innocent, acquit him for that; if guilty, for my sake; any how, acquit him.” From Spartan cupidity and dishonesty, and mostly, even in public life, from ill faith, his character is clear. In person he was small, mean-looking, and lame, on which last ground objection had been made to his accession, an oracle, curiously fulfilled, having warned Sparta of evils awaiting her under a “lame sovereignty.” In his reign, indeed, her fall took place, but not through him. Agesilaus himself was Sparta’s most",
+   "c1s4": "perfect citizen and most consummate general; in many ways, perhaps, her greatest man. (''Xen.'', ''Hell.'', 3, 3, to the end; ''Agesilaus.''—''Diod.'', 14, 15.—''Paus.'', 3, 9, 10.—''Plut.'' and ''C. Nepos'', ''in Vita.''—''Plut.'', ''Apophthegm.'')—III. A Greek historian, who wrote a work on the early history of Italy (Ἰταλικά), fragments of which are preserved in Plutarch (''Parallela'', p. 312) and Stobæus. (''Florileg.'', 9, 27, 54, 49, 65, 10, ed. Gaisf.)—IV. A brother of Themistocles, who went into the Persian camp, and stabbed one of the body-guards instead of Xerxes, whom he intended to assassinate, but knew not. Upon being arraigned before Xerxes, he thrust his hand into the fire, and informed the monarch that all his countrymen were prepared to do the same. Plutarch cites this incident on the authority of Agatharchides, in his Parallels. (''Op.'', ''ed. Reiske'', vol. 7, p. 217.) If the story be true, it shows the source whence",
+   "c2s1": "the Roman fable of Mucius Scævola was borrowed. (''Vid.'' Agatharchides, II.)\n\n{{sc|Agesipŏlis}}, I. king of Sparta, the twenty-first of the Agids beginning with Eurysthenes, succeeded his father Pausanias, while yet a minor, in B.C. 394, and reigned fourteen years. He was placed under the guardianship of Aristodemus, his nearest of kin. He came to the crown just about the time that the confederacy (partly brought about by the intrigues of the Persian satrap Tithraustes), which was formed by Thebes, Athens, Corinth, and Argos, against Sparta, rendered it necessary to recall his colleague, Agesilaus II., from Asia; and the first military operation of his reign was the expedition to Corinth, where the forces of the confederates were then assembled. The Spartan army was led by Aristodemus, and gained a signal victory over the allies. (''Xen.'', ''Hell.'', 4, 2, § 9.) In the year B.C. 390, Agesipolis, who had now reached his majority, was intrusted with the command of an army for the",
+   "c2s2": "invasion of Argolis. Having procured the sanction of the Olympic and Delphic gods for disregarding any attempt which the Argives might make to stop his march, on the pretext of a religious truce, he carried his ravages still farther than Agesilaus had done in B.C. 393; but, as he suffered the aspect of the victims to deter him from occupying a permanent post, the expedition yielded no fruit but the plunder. (''Xen.'', ''Hell.'', 4, 7, § 2–6.—''Paus.'', 3, 5, § 8.) In B.C. 385 the Spartans, seizing upon some frivolous pretexts, sent an expedition against Mantineia, in which Agesipolis undertook the command, after it had been declined by Agesilaus. In this expedition the Spartans were assisted by Thebes, and in a battle with the Mantineans, Epaminondas and Pelopidas, who were fighting side by side, narrowly escaped death. He took the town by diverting the river Ophis, so as to lay the low grounds at the foot of the walls under water. The basements, being made of unbaked bricks, were unable to resist the ac-",
+   "c2s3": "tion of the water. The walls soon began to totter, and the Mantineans were forced to surrender. They were admitted to terms on condition that the population should be dispersed among the four hamlets, out of which it had been collected to form the capital. The democratical leaders were permitted to go into exile. (''Xen.'', ''Hell.'', 5, 2, § 1–7.—''Paus.'', 8, 8, § 5.—''Diod.'', 15, 5, &c.—''Plut.'', ''Pelop.'', 4.—''Isocr.'', ''Paneg.'', p. 67, a, ''De Pace'', p. 179, c.)\n\nEarly in B.C. 382, an embassy came to Sparta from the cities of Acanthus and Apollonia, requesting assistance against the Olynthians, who were endeavouring to compel them to join their confederacy. The Spartans granted it, but were not at first very successful. After the defeat and death of Teleutias in the second campaign (B.C. 381), Agesipolis took the command. He set out in 381, but did not begin operations till the spring of 380. He then acted with great vigour, and took Torone by storm; but in the midst of his successes he was seized with a fever, which car-",
+   "c2s4": "ried him off in seven days. He died at Aphytis, in the peninsula of Pallene. His body was immersed in honey, and conveyed home to Sparta for burial. Though Agesipolis did not share the ambitious views of foreign conquest cherished by Agesilaus, his loss was deeply regretted by that prince, who seems to have had a sincere regard for him. (''Xen.'', ''Hell.'', 5, 3, § 8–9, 18–19.—''Diod.'', 15, 22.—''Thirlwall'', ''Hist. of Greece'', 4, p. 405, 428, &c.; 5, p. 5, &c., 20.)—II. Son of Cleombrotus, was the 23d king of the Agid line. He ascended the throne B.C. 371, and reigned one year. (''Paus.'', 3, 6, § 1.—''Diod.'', 15, 60.)—III. The 31st of the Agid line, was the son of Agesipolis, and grandson of Cleombrotus II. After the death of Cleomenes he was elected king while still a minor, and placed under the guardianship of his uncle Cleomenes. (''Polyb.'', 4, 35.) He was, however, soon deposed by his colleague Lycurgus, after the death of Cleomenes. We hear of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15742,
+    "output_tokens": 3721,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AGESILAUS.||AGESIPOLIS.}}</noinclude>joint, if not sole commander at the battle of Mantineia. To the ensuing winter must probably be referred his embassy to the coast of Asia, and negotiations for money with the revolted satraps, alluded to in an obscure passage of Xenophon (''Agesilaus'', 2, 26, 27); and, in performance, perhaps, of some stipulation then made, he crossed, in the spring of 361, with a body of Lacedæmonian mercenaries, into Egypt. Here, after displaying much of his ancient skill, he died, while preparing for his voyage home, in the winter of 361–60, after a life of above eighty years, and a reign of thirty-eight. His body was embalmed in wax, and splendidly buried at Sparta.\n\nReferring to our sketch of Spartan history, we find Agesilaus shining most in its first and last period, as commencing and surrendering a glorious career in Asia, and as, in extreme age, maintaining his prostrate country. From Coroneia to Leuctra we see him partly unemployed, at times yielding to weak motives, at times joining in wanton acts of public injustice. No one of Sparta’s great defeats, but some of her bad policy belongs to him. In what others do, we miss him; in what he does, we miss the greatness and consistency belonging to unity of purpose and sole command. No doubt he was hampered at home; perhaps, too, from a man withdrawn, when now near fifty, from his chosen career, great action in a new one of any kind could not be looked for. Plutarch gives, among numerous apophthegmata, his letter to the ephors on his recall: “We have reduced most of Asia, driven back the barbarians, made arms abundant in Ionia. But since you bid me, according to the decree, come home, I shall follow my letter, may perhaps be even before it. For my command is not mine, but my country’s and her allies'. And a commander then commands truly according to right when he sees his own commander in the laws and ephors, or others holding office in the state.” Also, an exclamation on hearing of the battle of Corinth: “Alas for Greece! she has killed enough of her sons to have conquered all the barbarians.” Of his courage, temperance, and hardiness, many instances are given: to these he added, even in excess, the less Spartan qualities of kindliness and tenderness as a father and a friend. Thus we have the story of his riding across a stick with his children; and, to gratify his son’s affection for Cleonymus, son of the culprit, he saved Sphodrias from the punishment due, in right and policy, for his incursion into Attica in 378. So, too, the appointment of Pisander. (''Vid.'' Pisander.) A letter of his runs, “If Nicias is innocent, acquit him for that; if guilty, for my sake; any how, acquit him.” From Spartan cupidity and dishonesty, and mostly, even in public life, from ill faith, his character is clear. In person he was small, mean-looking, and lame, on which last ground objection had been made to his accession, an oracle, curiously fulfilled, having warned Sparta of evils awaiting her under a “lame sovereignty.” In his reign, indeed, her fall took place, but not through him. Agesilaus himself was Sparta’s most perfect citizen and most consummate general; in many ways, perhaps, her greatest man. (''Xen.'', ''Hell.'', 3, 3, to the end; ''Agesilaus.''—''Diod.'', 14, 15.—''Paus.'', 3, 9, 10.—''Plut.'' and ''C. Nepos'', ''in Vita.''—''Plut.'', ''Apophthegm.'')—III. A Greek historian, who wrote a work on the early history of Italy (Ἰταλικά), fragments of which are preserved in Plutarch (''Parallela'', p. 312) and Stobæus. (''Florileg.'', 9, 27, 54, 49, 65, 10, ed. Gaisf.)—IV. A brother of Themistocles, who went into the Persian camp, and stabbed one of the body-guards instead of Xerxes, whom he intended to assassinate, but knew not. Upon being arraigned before Xerxes, he thrust his hand into the fire, and informed the monarch that all his countrymen were prepared to do the same. Plutarch cites this incident on the authority of Agatharchides, in his Parallels. (''Op.'', ''ed. Reiske'', vol. 7, p. 217.) If the story be true, it shows the source whence the Roman fable of Mucius Scævola was borrowed. (''Vid.'' Agatharchides, II.)\n\n{{sc|Agesipŏlis}}, I. king of Sparta, the twenty-first of the Agids beginning with Eurysthenes, succeeded his father Pausanias, while yet a minor, in B.C. 394, and reigned fourteen years. He was placed under the guardianship of Aristodemus, his nearest of kin. He came to the crown just about the time that the confederacy (partly brought about by the intrigues of the Persian satrap Tithraustes), which was formed by Thebes, Athens, Corinth, and Argos, against Sparta, rendered it necessary to recall his colleague, Agesilaus II., from Asia; and the first military operation of his reign was the expedition to Corinth, where the forces of the confederates were then assembled. The Spartan army was led by Aristodemus, and gained a signal victory over the allies. (''Xen.'', ''Hell.'', 4, 2, § 9.) In the year B.C. 390, Agesipolis, who had now reached his majority, was intrusted with the command of an army for the invasion of Argolis. Having procured the sanction of the Olympic and Delphic gods for disregarding any attempt which the Argives might make to stop his march, on the pretext of a religious truce, he carried his ravages still farther than Agesilaus had done in B.C. 393; but, as he suffered the aspect of the victims to deter him from occupying a permanent post, the expedition yielded no fruit but the plunder. (''Xen.'', ''Hell.'', 4, 7, § 2–6.—''Paus.'', 3, 5, § 8.) In B.C. 385 the Spartans, seizing upon some frivolous pretexts, sent an expedition against Mantineia, in which Agesipolis undertook the command, after it had been declined by Agesilaus. In this expedition the Spartans were assisted by Thebes, and in a battle with the Mantineans, Epaminondas and Pelopidas, who were fighting side by side, narrowly escaped death. He took the town by diverting the river Ophis, so as to lay the low grounds at the foot of the walls under water. The basements, being made of unbaked bricks, were unable to resist the action of the water. The walls soon began to totter, and the Mantineans were forced to surrender. They were admitted to terms on condition that the population should be dispersed among the four hamlets, out of which it had been collected to form the capital. The democratical leaders were permitted to go into exile. (''Xen.'', ''Hell.'', 5, 2, § 1–7.—''Paus.'', 8, 8, § 5.—''Diod.'', 15, 5, &c.—''Plut.'', ''Pelop.'', 4.—''Isocr.'', ''Paneg.'', p. 67, a, ''De Pace'', p. 179, c.)\n\nEarly in B.C. 382, an embassy came to Sparta from the cities of Acanthus and Apollonia, requesting assistance against the Olynthians, who were endeavouring to compel them to join their confederacy. The Spartans granted it, but were not at first very successful. After the defeat and death of Teleutias in the second campaign (B.C. 381), Agesipolis took the command. He set out in 381, but did not begin operations till the spring of 380. He then acted with great vigour, and took Torone by storm; but in the midst of his successes he was seized with a fever, which carried him off in seven days. He died at Aphytis, in the peninsula of Pallene. His body was immersed in honey, and conveyed home to Sparta for burial. Though Agesipolis did not share the ambitious views of foreign conquest cherished by Agesilaus, his loss was deeply regretted by that prince, who seems to have had a sincere regard for him. (''Xen.'', ''Hell.'', 5, 3, § 8–9, 18–19.—''Diod.'', 15, 22.—''Thirlwall'', ''Hist. of Greece'', 4, p. 405, 428, &c.; 5, p. 5, &c., 20.)—II. Son of Cleombrotus, was the 23d king of the Agid line. He ascended the throne B.C. 371, and reigned one year. (''Paus.'', 3, 6, § 1.—''Diod.'', 15, 60.)—III. The 31st of the Agid line, was the son of Agesipolis, and grandson of Cleombrotus II. After the death of Cleomenes he was elected king while still a minor, and placed under the guardianship of his uncle Cleomenes. (''Polyb.'', 4, 35.) He was, however, soon deposed by his colleague Lycurgus, after the death of Cleomenes. We hear of<noinclude><references/></noinclude>"
+}

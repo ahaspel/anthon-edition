@@ -1,0 +1,199 @@
+{
+ "volume": 1,
+ "page_number": 948,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n947",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n947",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1237,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     183,
+     54,
+     2619,
+     229
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     226,
+     1395,
+     1021
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     1021,
+     1395,
+     1668
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     1668,
+     1395,
+     2579
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     2579,
+     1395,
+     3065
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     3065,
+     1395,
+     3923
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     3923,
+     1395,
+     4401
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     229,
+     2619,
+     1184
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     1184,
+     2619,
+     2261
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     2261,
+     2619,
+     3278
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     3278,
+     2619,
+     4377
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     4377,
+     2619,
+     4401
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ORACULUM.||ORC}}",
+   "c1s1": "that it was no longer a matter of interest to maintain them. Towards this consummation Christianity powerfully contributed, by the superior enlightenment which it carried along with it wherever it was introduced, and by the display which it made of the falsehood and folly of the superstitions which it was destined to overthrow. (''Encycl. Us. Knowl.'', vol. 16, p. 464, ''seq.'')—The Grecian oracles, or, at least, the most celebrated of them, were of foreign origin, and were established either by Egyptian or Phœnician strangers. (''Heeren'', ''Ideen'', vol. 6, p. 94.—Compare ''Knight’s Inquiry'', § 43, 71, 223.) But it was impossible for these sacerdotal settlements to assume in Greece the aspect which they took in Africa. The character of the coun-",
+   "c1s2": "try and the spirit of the people were alike opposed to it. For though the popular religion in Greece was not wholly unconnected with politics, the state, having never, as in Egypt, been founded entirely upon religion, never made a temple its central point, these settlements, however, continued as oracles, of which the Greek stood in need both in public and private life. (''Heeren'', ''Ideen'', ''l. c.''—''Politics of Ancient Greece'', p. p. 78.) Somewhat analogous to this view of the subject is the position assumed by the advocates for the existence of early sacerdotal castes or colleges in Greece; and they consider the oracles as a remnant",
+   "c1s3": "surviving the overthrow of sacerdotal power. Hence they undertake to explain why the oracles play so subordinate a part, and exercise so little influence in the earlier periods of Grecian history; for the struggle between the sacerdotal caste and the warlike portion of the population had been too recent for this, and the hatred of the latter was still ardent against those who had endeavoured to reduce them under their sway. (''Constant'', ''de la Religion'', vol. 3, p. 369.) Homer speaks of no oracle except Dodona, and of that indirectly; no mention is made of Delphi in either of his poems. What had, however, been wrested by force from the sacerdotal caste, was in a great measure regained by the influence of these very oracles on the weak and superstitious. Everything that could tend to keep up a feeling of awe in the visiter was carefully exhibited. The seats of the oracles were established in the bosoms",
+   "c1s4": "of forests, by the lonely sources of rivers, on wild and craggy mountains, in gloomy caves, but, above all, near the mansions of the dead; and, notwithstanding the efforts of philosophy, and the raillery and sarcasm of the comic muse, they succeeded in acquiring a power which often placed in the hands of their expounders the common fortunes of Greece.—The ambiguity of the oracular responses has always been a subject of remark: in this, indeed, all the artifice and adroitness",
+   "c1s5": "of the priests directly centred. Every prediction was susceptible of a double meaning, and the veracity of the gods in this way remained safe from impeachment. It must be remarked, however, that this fatal ambiguity on the part of the oracles does not confine itself merely to the ages of tradition and fable. On the contrary, it becomes more frequent the more men part with the improper and degrading notions of the deity which they had originally entertained. As long as men are still sufficiently rude and ignorant to believe the gods capable of voluntary falsehood, the predictions of oracles need be marked by no ambiguity; a deviation from truth on the part of the deity is in such a condition of society regarded merely as a mark of divine anger. But when the character of the gods is better understood, and when their attributes are",
+   "c1s6": "made to assume a more perfect and becoming form, their honour is consulted, and the hypothesis of intentional falsehood on their part is no longer admitted. The predictions of Jupiter in the Iliad are false, but not obscure, whereas the oracles mentioned in Herodotus are obscure in order not to be false. Thus it is not merely Laïus who, by exposing his newly-born child, prepares the accomplishment of the very",
+   "c2s1": "prediction which he believed he was eluding: it is not Crœsus alone who rushes to his own destruction by marching against the King of Persia, because the gods had announced to him that, by crossing a certain river, he would overthrow a great empire; at a much later period than all this we find the Pythoness inducing the Lacedæmonians by a response of similar ambiguity to engage in a war with the Tegæans, who put them to the rout (''Herod.'', 1, 66); and again we see the oracle of Dodona, in counselling the Athenians to establish themselves in Sicily, excite them to engage in a war with Syracuse, which proved the primary cause of their downfall and ruin, while all the time the Sicily indicated by the oracle was merely a small hill in the neighbourhood of Athens. (''Pausan.'', 8, 2.) In fine, it was at a period characterized by the general diffusion of mental culture that Epaminondas, who had",
+   "c2s2": "always avoided maritime expeditions, because the gods had warned him to beware of ''pelagos'', that is, as he thought, the sea, died in a wood which bore this name in the vicinity of Mantinea. These anecdotes, whether we regard the occurrences connected with them as authentic facts or otherwise, serve nevertheless to show the prolongation of popular belief on this all-engrossing topic.—When a religion has fallen and been succeeded by another, the more zealous advocates of the new belief sometimes find themselves in a curious state of embarrassment. So it is with regard to the heathen system and the Christian code. Among the numerous oracles given to the world in former days, some have chanced to find a remarkable accomplishment; and the pious but ill-judging Christian, unable to ascribe them to deities in whom man no longer believes, is driven to create for them a different origin. “God,” says Rollin, “in order to punish the blindness of the heathen, sometimes permits evil spirits to give responses conformable to the truth.” (''Hist. Anc.'',",
+   "c2s3": "1, 387.) The only evil spirit which had an agency in the oracular responses of antiquity was that spirit of crafty imposture which finds so congenial a home among an artful and cunning priesthood. (''Constant'', ''de la Religion'', vol. 3, p. 369, ''seqq.'')\n\n{{sc|Orbilĭus Pupillus}}, a grammarian of Beneventum, who was the first instructor of the poet Horace. He came to Rome in his 50th year, in the consulship of Cicero. From the account which Suetonius gives of him, as well as from the epithet “''plagosus''” applied to him by Horace, he appears to have been what we would call at the present day a rigid disciplinarian. Orbilius, in early life, had served as a soldier. On settling at Rome he acquired more fame than profit, and is said to have alluded to his poverty in one of his writings. He published also a work entitled “''Perialogos'',” containing complaints against parents on account of the treatment which instructors of youth were accustomed to receive at their hands. Orbilius",
+   "c2s4": "reached nearly his 100th year, and for a long time before his death had completely lost his memory. A statue was erected to him at Beneventum. He left a son, named also Orbilius, who, like himself, was an instructor. (''Sueton.'', ''de Illustr. Gramm.'', 9.—''Horat.'', ''Epist.'', 2, 1, 71.)\n\n{{sc|Orcădes}}, islands to the north of Britain, answering to the modern ''Orkney'' and ''Shetland'' isles. They are supposed to have been first discovered by the fleet of Germanicus when driven in this direction by a storm. Agricola afterward made the Romans better acquainted with their existence as islands, separate from the mainland of Britain, when he circumnavigated the northern coast of that country. Mela (3, 6), following the oldest accounts, makes the number of these islands to be thirty, and this statement is received by subsequent writers, with the exception of Pliny (4, 16), who gives forty as the amount, provided the reading be correct. Orosius, in a later age, would seem to have had more recent information on this point, since",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14334,
+    "output_tokens": 3361,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|ORACULUM.||ORC}}</noinclude>that it was no longer a matter of interest to maintain them. Towards this consummation Christianity powerfully contributed, by the superior enlightenment which it carried along with it wherever it was introduced, and by the display which it made of the falsehood and folly of the superstitions which it was destined to overthrow. (''Encycl. Us. Knowl.'', vol. 16, p. 464, ''seq.'')—The Grecian oracles, or, at least, the most celebrated of them, were of foreign origin, and were established either by Egyptian or Phœnician strangers. (''Heeren'', ''Ideen'', vol. 6, p. 94.—Compare ''Knight’s Inquiry'', § 43, 71, 223.) But it was impossible for these sacerdotal settlements to assume in Greece the aspect which they took in Africa. The character of the country and the spirit of the people were alike opposed to it. For though the popular religion in Greece was not wholly unconnected with politics, the state, having never, as in Egypt, been founded entirely upon religion, never made a temple its central point, these settlements, however, continued as oracles, of which the Greek stood in need both in public and private life. (''Heeren'', ''Ideen'', ''l. c.''—''Politics of Ancient Greece'', p. p. 78.) Somewhat analogous to this view of the subject is the position assumed by the advocates for the existence of early sacerdotal castes or colleges in Greece; and they consider the oracles as a remnant surviving the overthrow of sacerdotal power. Hence they undertake to explain why the oracles play so subordinate a part, and exercise so little influence in the earlier periods of Grecian history; for the struggle between the sacerdotal caste and the warlike portion of the population had been too recent for this, and the hatred of the latter was still ardent against those who had endeavoured to reduce them under their sway. (''Constant'', ''de la Religion'', vol. 3, p. 369.) Homer speaks of no oracle except Dodona, and of that indirectly; no mention is made of Delphi in either of his poems. What had, however, been wrested by force from the sacerdotal caste, was in a great measure regained by the influence of these very oracles on the weak and superstitious. Everything that could tend to keep up a feeling of awe in the visiter was carefully exhibited. The seats of the oracles were established in the bosoms of forests, by the lonely sources of rivers, on wild and craggy mountains, in gloomy caves, but, above all, near the mansions of the dead; and, notwithstanding the efforts of philosophy, and the raillery and sarcasm of the comic muse, they succeeded in acquiring a power which often placed in the hands of their expounders the common fortunes of Greece.—The ambiguity of the oracular responses has always been a subject of remark: in this, indeed, all the artifice and adroitness of the priests directly centred. Every prediction was susceptible of a double meaning, and the veracity of the gods in this way remained safe from impeachment. It must be remarked, however, that this fatal ambiguity on the part of the oracles does not confine itself merely to the ages of tradition and fable. On the contrary, it becomes more frequent the more men part with the improper and degrading notions of the deity which they had originally entertained. As long as men are still sufficiently rude and ignorant to believe the gods capable of voluntary falsehood, the predictions of oracles need be marked by no ambiguity; a deviation from truth on the part of the deity is in such a condition of society regarded merely as a mark of divine anger. But when the character of the gods is better understood, and when their attributes are made to assume a more perfect and becoming form, their honour is consulted, and the hypothesis of intentional falsehood on their part is no longer admitted. The predictions of Jupiter in the Iliad are false, but not obscure, whereas the oracles mentioned in Herodotus are obscure in order not to be false. Thus it is not merely Laïus who, by exposing his newly-born child, prepares the accomplishment of the very prediction which he believed he was eluding: it is not Crœsus alone who rushes to his own destruction by marching against the King of Persia, because the gods had announced to him that, by crossing a certain river, he would overthrow a great empire; at a much later period than all this we find the Pythoness inducing the Lacedæmonians by a response of similar ambiguity to engage in a war with the Tegæans, who put them to the rout (''Herod.'', 1, 66); and again we see the oracle of Dodona, in counselling the Athenians to establish themselves in Sicily, excite them to engage in a war with Syracuse, which proved the primary cause of their downfall and ruin, while all the time the Sicily indicated by the oracle was merely a small hill in the neighbourhood of Athens. (''Pausan.'', 8, 2.) In fine, it was at a period characterized by the general diffusion of mental culture that Epaminondas, who had always avoided maritime expeditions, because the gods had warned him to beware of ''pelagos'', that is, as he thought, the sea, died in a wood which bore this name in the vicinity of Mantinea. These anecdotes, whether we regard the occurrences connected with them as authentic facts or otherwise, serve nevertheless to show the prolongation of popular belief on this all-engrossing topic.—When a religion has fallen and been succeeded by another, the more zealous advocates of the new belief sometimes find themselves in a curious state of embarrassment. So it is with regard to the heathen system and the Christian code. Among the numerous oracles given to the world in former days, some have chanced to find a remarkable accomplishment; and the pious but ill-judging Christian, unable to ascribe them to deities in whom man no longer believes, is driven to create for them a different origin. “God,” says Rollin, “in order to punish the blindness of the heathen, sometimes permits evil spirits to give responses conformable to the truth.” (''Hist. Anc.'', 1, 387.) The only evil spirit which had an agency in the oracular responses of antiquity was that spirit of crafty imposture which finds so congenial a home among an artful and cunning priesthood. (''Constant'', ''de la Religion'', vol. 3, p. 369, ''seqq.'')\n\n{{sc|Orbilĭus Pupillus}}, a grammarian of Beneventum, who was the first instructor of the poet Horace. He came to Rome in his 50th year, in the consulship of Cicero. From the account which Suetonius gives of him, as well as from the epithet “''plagosus''” applied to him by Horace, he appears to have been what we would call at the present day a rigid disciplinarian. Orbilius, in early life, had served as a soldier. On settling at Rome he acquired more fame than profit, and is said to have alluded to his poverty in one of his writings. He published also a work entitled “''Perialogos'',” containing complaints against parents on account of the treatment which instructors of youth were accustomed to receive at their hands. Orbilius reached nearly his 100th year, and for a long time before his death had completely lost his memory. A statue was erected to him at Beneventum. He left a son, named also Orbilius, who, like himself, was an instructor. (''Sueton.'', ''de Illustr. Gramm.'', 9.—''Horat.'', ''Epist.'', 2, 1, 71.)\n\n{{sc|Orcădes}}, islands to the north of Britain, answering to the modern ''Orkney'' and ''Shetland'' isles. They are supposed to have been first discovered by the fleet of Germanicus when driven in this direction by a storm. Agricola afterward made the Romans better acquainted with their existence as islands, separate from the mainland of Britain, when he circumnavigated the northern coast of that country. Mela (3, 6), following the oldest accounts, makes the number of these islands to be thirty, and this statement is received by subsequent writers, with the exception of Pliny (4, 16), who gives forty as the amount, provided the reading be correct. Orosius, in a later age, would seem to have had more recent information on this point, since<noinclude><references/></noinclude>"
+}

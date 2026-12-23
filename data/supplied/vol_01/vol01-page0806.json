@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 806,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n805",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n805",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     124,
+     1,
+     2716,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     184,
+     1332,
+     1252
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     1252,
+     1332,
+     2331
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     2331,
+     1332,
+     3408
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     124,
+     3408,
+     1332,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     184,
+     2716,
+     1252
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     1252,
+     2716,
+     2278
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     2278,
+     2716,
+     3356
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     3356,
+     2716,
+     4321
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     4321,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MANETHO.||MAN}}",
+   "c1s1": "phus against Apion; but still greater portions in the “Chronicles” of George Syncellus, a monk of the ninth century. The “Chronicles” of Syncellus were principally compiled from the “Chronicles” of Julius Africanus and from Eusebius, both of whom made great use of Manetho’s “History.” The work of Africanus is lost; and we only possess a Latin version of that of Eusebius, which was translated out of the Armenian version of the Greek text preserved at Constantinople. Manetho indicates as his principal sources of information certain ancient Egyptian chronicles, and also, if Syncellus has rightly comprehended his meaning, the inscriptions which Thoth, or the first Hermes, had traced, according to him, in the sacred language, on columns. We say, if Syncellus has rightly comprehended him, because it appears that the passage, in which Manetho speaks of the columns of Egypt, has not been taken from his history of Egypt, but from another work of a mystic character, entitled Sothis. The inscriptions",
+   "c1s2": "just referred to, as having been written in the sacred dialect, Agathodæmon, son of the second Hermes, and father of Taut, had translated into the vulgar dialect, and placed among the writings deposited in the sanctuary of a temple. Manetho gives the list of thirty dynasties or successions of kings who reigned in the same city; for thus are we to understand the word ''dynasty'', which, in Manetho, is not synonymous with ''reigning family''. Hence some of his dynasties are composed of several families. The thirty-one lists of Manetho contain the names of 113 kings, who, according to them, reigned in Egypt during the space of 4465 years. As we cannot reconcile this long duration of the Egyptian monarchy with the chronology of the Scriptures, some writers have hence taken occasion to throw discredit on Manetho, and have placed him in the class of fabulous historians. (Compare, in particular, ''Petav.'', ''Doctr. Temp.'', lib. 9, c. 15.) A circumstance, however, which would seem to claim for this historian some degree of confidence is, that the succession",
+   "c1s3": "of kings, as given by him, does not by any means correspond to the pretensions of the more ancient priests of Egypt, who enumerated to Herodotus a list of monarchs which would make the duration of the kingdom of Egypt exceed 30,000 years! We know also, from Josephus, that Manetho corrected many things in Herodotus which betrayed a want of exactness. Larcher accuses Manetho of having been a mere flatterer of the Ptolemies. (''Hist. d’Herod.'', vol. 7, p. 323.) But the latter has found a defender in M. Dubois-Aymé. (''Description de l’Egypte'', vol. 1, p. 301.) Other and more equitable critics, such as Calvisius, Usher, and Capellus, have endeavoured to reconcile the chronology of Manetho with that of the Scriptures, by rejecting as fabulous merely the first fourteen, fifteen, or sixteen dynasties. Marsham, however, was the first to accomplish this end, and that, too, without retrenching any part of Manetho’s catalogue. (''Chronicus Canon Ægyptiacus'', ''Hebraicus'', ''Græcus'', ''Lond.'', 1672, fol.) He has made it appear, that the first sev-",
+   "c1s4": "enteen dynasties of Manetho might have reigned simultaneously in different parts of Egypt, and that thus the interval of time between Menes (whom Marsham believes to have been Ham, the son of Noah), and the end of the reign of Amasis, is only 1819 years. Two great men of the 17th century, Newton and Bossuet, have approved of the system of Marsham : and yet it would certainly seem to be faulty, in placing, contrary to all probability, the commencement of the Egyptian monarchy immediately after the deluge, and in limiting to 1400 years the period that elapsed between Menes and Sesostris. To remove these inconveniences, Pezron, giving the preference to the chronology of the Septuagint, modified the system of Manetho, by reckoning 2619 years from Menes to Nectanebus, the last king of the 30th dynasty of Manetho. He places Menes 648 years after the deluge, at the epoch",
+   "c2s1": "of Debora. Whichever of these systems may be the true one, it would seem that even though the chronology of Manetho presents some difficulties, we ought not for that reason to refuse him all confidence as an historian. As Cambyses had destroyed, or transported into Persia, the ancient documents of Egyptian history, it is more than probable that the priests of Egypt replaced them by new chronicles, in which they must necessarily have committed, without intending it, some very great errors. It is from these erroneous sources that Manetho would appear to have drawn, in good faith, his means of information. It is no easy matter, however, after all, to ascertain the real value of Manetho’s “History,” in the form in which it has come down to us. The reader may judge of the use that has been made of it for Egyptian chronology, by referring to Rask’s ''Alte Ægyptische Zeitrechnung'' (''Altona'', 1830); to the works of Champollion, Wilkinson’s ''Topography of Thebes'', and",
+   "c2s2": "the other authorities which will be indicated by a reference to these works. (''Encycl. Us. Knowl.'', vol. 14, p. 379.)—Besides this work, Manetho wrote some others, which are lost. These were, 1. Ἱερὰ Βίβλος (“''Sacred Book''”), treating of Egyptian theology.—2. Βίβλος τῆς Σώθεως (“''Book of Sothis''”), an astronomical, or, rather, astrological work, addressed to Ptolemy Philadelphus.—3. Φυσικῶν ἐπιτομή (“''Epitome of Physics''”).—4. A poem, in six cantos, which has come down to us under the title of Ἀποτελεσματικά, and treats of the influence of the stars. It is evidently the production of a much later age, as Holstensius thought, and as Tyrwhitt has demonstrated. (Compare ''Heyne'', ''Opusc. Acad.'', vol. 1, p. 95.) Among the works published by the credulous Nanni, of Viterbo, there is a Latin one ascribed to Manetho, and entitled “''De Regibus Ægypti.''”—The fragments of Manetho have been collected by Joseph Scaliger, and published in his treatise “''De Emendatione Tempo-''",
+   "c2s3": "''rum.''” (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 215, ''seqq.'') The Ἀποτελεσματικά were first edited by Gronovius, ''Lugd. Bat.'', 1608, 4to. There is a later edition, by Axtius and Rigler, ''Colon.'', 1832, 8vo. In Ruperti’s and Schlichthorst’s “''Neues Magazin für Schullehrer'',” ''Götting.'', 1793 (vol. 2, pt. 1, p. 90, ''seqq.''), there is a dissertation of Ziegler’s on the Ἀποτελεσματικά, in which he undertakes to show that this poem was written after the time of Augustus. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 76.)\n\n{{sc|Manilĭa Lex}}, I. by Manilius the tribune, A.U.C. 687, for conferring on Pompey the charge of the war against Mithradates. Its passage was supported by Cicero, who was then prætor, and also by Julius Cæsar, but from different views. (''Vid.'' Pompeius.)—II. Another, by the same, that freedmen might vote in all the tribes, whereas formerly they voted in some one of the four city tribes only. This law, however, did not pass. (''Cic.'', ''pro Muræn.'', 23.—''Ernesti'', ''Ind. Lex.'', ''s. v.'')",
+   "c2s4": "¶\n{{sc|Manilĭus}}, I. Marcus or Caius, a Latin poet, known only by his poem entitled ''Astronomica'', in five books. The manuscripts do not agree about the name of this poet; some of them calling him Manlius, others Mallius. Bentley believed him to have been born in Asia. Two reasons led him to entertain this opinion; the strange construction which appears in some of the verses of Manilius, and the improbability that, at the period when this poet appeared, the Romans paid any great attention to the phenomena of the heavens and the lessons of astrology. It is true, the fourth book of the poem contains two verses (the 41st and 776th) in which Manilius speaks of Rome as ''his city''; but these two lines are boldly declared by the great English critic to be interpolated. He endeavours to make it appear that the author of the Astronomica is neither the astrologer Manilius of whom Pliny speaks (35, 17), nor the mathematician of the same name, of whom, on",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15613,
+    "output_tokens": 4436,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|MANETHO.||MAN}}</noinclude>phus against Apion; but still greater portions in the “Chronicles” of George Syncellus, a monk of the ninth century. The “Chronicles” of Syncellus were principally compiled from the “Chronicles” of Julius Africanus and from Eusebius, both of whom made great use of Manetho’s “History.” The work of Africanus is lost; and we only possess a Latin version of that of Eusebius, which was translated out of the Armenian version of the Greek text preserved at Constantinople. Manetho indicates as his principal sources of information certain ancient Egyptian chronicles, and also, if Syncellus has rightly comprehended his meaning, the inscriptions which Thoth, or the first Hermes, had traced, according to him, in the sacred language, on columns. We say, if Syncellus has rightly comprehended him, because it appears that the passage, in which Manetho speaks of the columns of Egypt, has not been taken from his history of Egypt, but from another work of a mystic character, entitled Sothis. The inscriptions just referred to, as having been written in the sacred dialect, Agathodæmon, son of the second Hermes, and father of Taut, had translated into the vulgar dialect, and placed among the writings deposited in the sanctuary of a temple. Manetho gives the list of thirty dynasties or successions of kings who reigned in the same city; for thus are we to understand the word ''dynasty'', which, in Manetho, is not synonymous with ''reigning family''. Hence some of his dynasties are composed of several families. The thirty-one lists of Manetho contain the names of 113 kings, who, according to them, reigned in Egypt during the space of 4465 years. As we cannot reconcile this long duration of the Egyptian monarchy with the chronology of the Scriptures, some writers have hence taken occasion to throw discredit on Manetho, and have placed him in the class of fabulous historians. (Compare, in particular, ''Petav.'', ''Doctr. Temp.'', lib. 9, c. 15.) A circumstance, however, which would seem to claim for this historian some degree of confidence is, that the succession of kings, as given by him, does not by any means correspond to the pretensions of the more ancient priests of Egypt, who enumerated to Herodotus a list of monarchs which would make the duration of the kingdom of Egypt exceed 30,000 years! We know also, from Josephus, that Manetho corrected many things in Herodotus which betrayed a want of exactness. Larcher accuses Manetho of having been a mere flatterer of the Ptolemies. (''Hist. d’Herod.'', vol. 7, p. 323.) But the latter has found a defender in M. Dubois-Aymé. (''Description de l’Egypte'', vol. 1, p. 301.) Other and more equitable critics, such as Calvisius, Usher, and Capellus, have endeavoured to reconcile the chronology of Manetho with that of the Scriptures, by rejecting as fabulous merely the first fourteen, fifteen, or sixteen dynasties. Marsham, however, was the first to accomplish this end, and that, too, without retrenching any part of Manetho’s catalogue. (''Chronicus Canon Ægyptiacus'', ''Hebraicus'', ''Græcus'', ''Lond.'', 1672, fol.) He has made it appear, that the first seventeen dynasties of Manetho might have reigned simultaneously in different parts of Egypt, and that thus the interval of time between Menes (whom Marsham believes to have been Ham, the son of Noah), and the end of the reign of Amasis, is only 1819 years. Two great men of the 17th century, Newton and Bossuet, have approved of the system of Marsham : and yet it would certainly seem to be faulty, in placing, contrary to all probability, the commencement of the Egyptian monarchy immediately after the deluge, and in limiting to 1400 years the period that elapsed between Menes and Sesostris. To remove these inconveniences, Pezron, giving the preference to the chronology of the Septuagint, modified the system of Manetho, by reckoning 2619 years from Menes to Nectanebus, the last king of the 30th dynasty of Manetho. He places Menes 648 years after the deluge, at the epoch of Debora. Whichever of these systems may be the true one, it would seem that even though the chronology of Manetho presents some difficulties, we ought not for that reason to refuse him all confidence as an historian. As Cambyses had destroyed, or transported into Persia, the ancient documents of Egyptian history, it is more than probable that the priests of Egypt replaced them by new chronicles, in which they must necessarily have committed, without intending it, some very great errors. It is from these erroneous sources that Manetho would appear to have drawn, in good faith, his means of information. It is no easy matter, however, after all, to ascertain the real value of Manetho’s “History,” in the form in which it has come down to us. The reader may judge of the use that has been made of it for Egyptian chronology, by referring to Rask’s ''Alte Ægyptische Zeitrechnung'' (''Altona'', 1830); to the works of Champollion, Wilkinson’s ''Topography of Thebes'', and the other authorities which will be indicated by a reference to these works. (''Encycl. Us. Knowl.'', vol. 14, p. 379.)—Besides this work, Manetho wrote some others, which are lost. These were, 1. Ἱερὰ Βίβλος (“''Sacred Book''”), treating of Egyptian theology.—2. Βίβλος τῆς Σώθεως (“''Book of Sothis''”), an astronomical, or, rather, astrological work, addressed to Ptolemy Philadelphus.—3. Φυσικῶν ἐπιτομή (“''Epitome of Physics''”).—4. A poem, in six cantos, which has come down to us under the title of Ἀποτελεσματικά, and treats of the influence of the stars. It is evidently the production of a much later age, as Holstensius thought, and as Tyrwhitt has demonstrated. (Compare ''Heyne'', ''Opusc. Acad.'', vol. 1, p. 95.) Among the works published by the credulous Nanni, of Viterbo, there is a Latin one ascribed to Manetho, and entitled “''De Regibus Ægypti.''”—The fragments of Manetho have been collected by Joseph Scaliger, and published in his treatise “''De Emendatione Temporum.''” (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 215, ''seqq.'') The Ἀποτελεσματικά were first edited by Gronovius, ''Lugd. Bat.'', 1608, 4to. There is a later edition, by Axtius and Rigler, ''Colon.'', 1832, 8vo. In Ruperti’s and Schlichthorst’s “''Neues Magazin für Schullehrer'',” ''Götting.'', 1793 (vol. 2, pt. 1, p. 90, ''seqq.''), there is a dissertation of Ziegler’s on the Ἀποτελεσματικά, in which he undertakes to show that this poem was written after the time of Augustus. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 76.)\n\n{{sc|Manilĭa Lex}}, I. by Manilius the tribune, A.U.C. 687, for conferring on Pompey the charge of the war against Mithradates. Its passage was supported by Cicero, who was then prætor, and also by Julius Cæsar, but from different views. (''Vid.'' Pompeius.)—II. Another, by the same, that freedmen might vote in all the tribes, whereas formerly they voted in some one of the four city tribes only. This law, however, did not pass. (''Cic.'', ''pro Muræn.'', 23.—''Ernesti'', ''Ind. Lex.'', ''s. v.'')\n\n{{sc|Manilĭus}}, I. Marcus or Caius, a Latin poet, known only by his poem entitled ''Astronomica'', in five books. The manuscripts do not agree about the name of this poet; some of them calling him Manlius, others Mallius. Bentley believed him to have been born in Asia. Two reasons led him to entertain this opinion; the strange construction which appears in some of the verses of Manilius, and the improbability that, at the period when this poet appeared, the Romans paid any great attention to the phenomena of the heavens and the lessons of astrology. It is true, the fourth book of the poem contains two verses (the 41st and 776th) in which Manilius speaks of Rome as ''his city''; but these two lines are boldly declared by the great English critic to be interpolated. He endeavours to make it appear that the author of the Astronomica is neither the astrologer Manilius of whom Pliny speaks (35, 17), nor the mathematician of the same name, of whom, on<noinclude><references/></noinclude>"
+}

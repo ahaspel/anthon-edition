@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 483,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n482",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n482",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1394,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2631,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     197,
+     1408,
+     1255
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1255,
+     1408,
+     2121
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2121,
+     1408,
+     3204
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3204,
+     1408,
+     4065
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4065,
+     1408,
+     4377
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     197,
+     2631,
+     1255
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     1255,
+     2631,
+     2340
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     2340,
+     2631,
+     2934
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     2934,
+     2631,
+     3857
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     3857,
+     2631,
+     4377
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ELEUSINIA.||ELE}}",
+   "c1s1": "Eleusis and Athens were long independent of each other. (''Aglaoph.'', p. 214, 1351.—''Müller'', ''Dorians'', vol. 1, p. 201.) The worship of Ceres and Proserpina was the national and secret religion of the Eleusinians, from which the Athenians were of course excluded, as well as all other Greeks. But when Eleusis was conquered, and the two states coalesced, the Athenians became participators in the worship of these deities; which, however, remained so long confined to them, as to have given rise to a proverb (Ἀττικοὶ τὰ Ἐλευσίνια), applied to those who met together in secret for the performance of any matter. (''Aglaoph.'', p. 271.) Gradually, with the advance of knowledge, and the decline of superstition and national illiberality, admission to witness the solemn rites celebrated each year at Eleusis was extended to all Greeks of either sex and of every rank, provided they came at the proper time, had committed no inexpiable offence, had performed the requisite previous ceremonies, and were",
+   "c1s2": "introduced by an Athenian citizen. (''Aglaoph.'', p. 14, 28, 31.) These mysteries, as they were termed, were performed with a considerable degree of splendour, at the charge of the state, and under the superintendence of the magistrates; whence it follows, as a necessary consequence, that the rites could have contained nothing that was grossly immoral or indecent. (''Aglaoph.'', p. 116.) There does not appear to be any valid reason for supposing, as many do, that a public discourse on the origin of things and that of the gods, and on other high and important matters, was delivered by the Hierophant, whose name would rather seem to be derived from his ''exhibiting the sacred things'', ancient statues probably of the goddesses, which were kept carefully covered up, and only shown on these solemn occasions. The delivery of a public",
+   "c1s3": "discourse would, in fact, have been quite repugnant to the usages of the Greeks in their worship of the gods; and the evidence offered in support of this supposition is extremely feeble. But the singing of sacred hymns, in honour of the goddess, always formed a part of the service. (''Aglaoph.'', p. 63, 193.—''Müller'', ''Prolegom.'', p. 250, ''seq.'') The ancient writers are full of the praises of the Eleusinian mysteries, of the advantage of being ''initiated'', i. e., admitted to participate in them, and of the favour of the gods in life, and the cheerful hopes in death, which were the consequence of it. Hence occasion has been taken to assert, that a system of religion little inferior to pure Christianity was taught in them. But these hopes, and this tranquillity of mind and favour of heaven, are easy to be accounted for without having recourse to so absurd a supposition. Every act performed in obedience to the will of Heaven is believed to draw down its favour on the performer. The Mussulman makes his pilgrimage to the Kaaba at Mecca, the Catholic to Loretto, Compostella, or else-",
+   "c1s4": "where; and each is persuaded that, by having done so, he has secured the divine favour. (''Aglaoph.'', p. 70, ''seq.'') So the Greek who was initiated at Eleusis (the mysteries of which place, owing to the fame in which Athens stood, and the splendour and magnificence with which they were performed, eclipsed all others) retained ever after a lively sense of the happiness which he had enjoyed, when admitted to view the interior of the illuminated temple, and the sacred relics which it contained, when, to his excited imagination, the very gods themselves seemed visibly to descend from their Olympian abodes, amid the solemn hymns of the officiating priests. Hence there naturally arose a persuasion, that the benign regards of the gods were bent upon him through after life; and, as man can never divest himself of the belief of his continued",
+   "c1s5": "existence after death, a vivid hope of enjoying bliss in the life to come. It was evidently the principle already stated, of seeking to discover the causes of remarkable appearances, which gave origin to most of the ideas respecting the recondite sense of the actions",
+   "c2s1": "and ceremonies which took place in the Eleusinian mysteries. The stranger, dazzled and awed by his own conception of the sacredness and importance of all he beheld, conceived that nothing there could be without some mysterious meaning. What this might be he inquired of the officiating ministers, who, as various passages in Herodotus and Pausanias show, were seldom without a legend or ''Sacred Account'' (ἱερὸς λόγος), as it was called, to explain the dress or ceremony, which owed, perhaps, its true origin to the caprice or sportive humour of a ruder period. Or if the initiated person was himself endowed with inventive power, he explained the appearances according, in general, to the system of philosophy which he himself had embraced. (''Aglaoph.'', p. 180, ''scq.'') It was thus that Porphyry conceived the Hierophant to represent the Platonic Demiurgus or creator of the world; the torch-bearer (δᾳδοῦχος) the sun; the altar-man (ὁ ἐπὶ βωμῷ) the moon; the herald (κῆρυξ) Hermes; and the other",
+   "c2s2": "minister the inferior stars. These fancies of priests and philosophers have been formed by modern writers into a complete system, and Saint-Croix in particular describes the Eleusinian mysteries with as much minuteness as if he had been actually himself initiated. (Compare ''Warburton’s Div. Legation.''—''Saint-Croix'', ''Recherches sur les Mystères'', &c.)—It is to be observed, in conclusion, with respect to the charges of impiety and immorality brought against the Eleusinian mysteries by some Fathers of the Church, that this arose from their confounding them with the Bacchic, Isiac, Mithraic, and other ''private'' mysteries, mostly imported from Asia, which were undoubtedly liable to that imputation. It must always be remembered, that those of Eleusis were ''public'', and celebrated by the state. (''Aglaoph.'', p. 116, 197, 202, 1263.—''Müller'', ''Proleg.'', p. 248, ''seq.''—''Keightley’s Mythology'', p. 181, ''seqq.'')\n\n{{sc|Eleusis or Eleusin}}, I. an ancient city of Bœotia, which stood, according to tradition, near Copæ and",
+   "c2s3": "the Lake Copaïs, and was, together with another ancient city, named Athenæ, inundated by the waters of that lake. (''Strab.'', 407.) Stephanus of Byzantium reports, that when Crates drained the waters which had overspread the plains, the city of Athenæ became visible (''s. v.'' Ἀθῆναι). Compare ''Müller'', ''Gesch. Hellenisch. Stämme und Städte'', vol. 1, p. 57, ''seqq.''—II. A city of Attica, equidistant from Megara and the Piræus, and famed for the celebration of the mysteries of Ceres. According to some writers, it derived its name from a hero, whom some affirmed to be the son",
+   "c2s4": "of Mercury, but others of Ogyges. (''Pausan.'', 1, 38.—Compare ''Aristid.'', ''Rhet. Eleus.'', vol. 1, p. 257.) Its origin is certainly of the highest antiquity, as it appears to have already existed in the time of Cecrops (''Strabo'', 387), but we are not informed by whom, or at what period, the worship of Ceres was introduced there. Eusebius places the building of the first temple in the reign of Pandion (''Chron.'', 2, p. 66); but, according to other authors, it is more ancient. (''Clem. Alex.'', ''Strom.'', 1, p. 381.—''Tatian, ad Græc.'', c. 61.) Celeus is said to have been king of Eleusis when Ceres first arrived there. (''Hom.'', ''Hymn. in Cer.'', 96.—''Id. ibid.'', 356.—''Id. ibid.'', 474.) Some etymologists suppose that Eleusis was so called, because Ceres, after traversing the whole world in pursuit of her daughter, ''came'' here (ἐλεύθω, ''venio''), and ended her search. Diodorus Siculus (5, 69) makes the name",
+   "c2s5": "Eleusis to have been given this city, as a monument to posterity, that corn and the art of cultivating it were brought from abroad into Attica; or, to use the words of the historian, “because the person who brought thither the seed of corn ''came'' from foreign parts.” At one period Eleusis was powerful enough to contend with Athens for the sovereignty of Attica. This was in the time of Eumolpus. The controversy was ended by a treaty, wherein it was stipulated that Eleusis"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15269,
+    "output_tokens": 3932,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ELEUSINIA.||ELE}}</noinclude>Eleusis and Athens were long independent of each other. (''Aglaoph.'', p. 214, 1351.—''Müller'', ''Dorians'', vol. 1, p. 201.) The worship of Ceres and Proserpina was the national and secret religion of the Eleusinians, from which the Athenians were of course excluded, as well as all other Greeks. But when Eleusis was conquered, and the two states coalesced, the Athenians became participators in the worship of these deities; which, however, remained so long confined to them, as to have given rise to a proverb (Ἀττικοὶ τὰ Ἐλευσίνια), applied to those who met together in secret for the performance of any matter. (''Aglaoph.'', p. 271.) Gradually, with the advance of knowledge, and the decline of superstition and national illiberality, admission to witness the solemn rites celebrated each year at Eleusis was extended to all Greeks of either sex and of every rank, provided they came at the proper time, had committed no inexpiable offence, had performed the requisite previous ceremonies, and were introduced by an Athenian citizen. (''Aglaoph.'', p. 14, 28, 31.) These mysteries, as they were termed, were performed with a considerable degree of splendour, at the charge of the state, and under the superintendence of the magistrates; whence it follows, as a necessary consequence, that the rites could have contained nothing that was grossly immoral or indecent. (''Aglaoph.'', p. 116.) There does not appear to be any valid reason for supposing, as many do, that a public discourse on the origin of things and that of the gods, and on other high and important matters, was delivered by the Hierophant, whose name would rather seem to be derived from his ''exhibiting the sacred things'', ancient statues probably of the goddesses, which were kept carefully covered up, and only shown on these solemn occasions. The delivery of a public discourse would, in fact, have been quite repugnant to the usages of the Greeks in their worship of the gods; and the evidence offered in support of this supposition is extremely feeble. But the singing of sacred hymns, in honour of the goddess, always formed a part of the service. (''Aglaoph.'', p. 63, 193.—''Müller'', ''Prolegom.'', p. 250, ''seq.'') The ancient writers are full of the praises of the Eleusinian mysteries, of the advantage of being ''initiated'', i. e., admitted to participate in them, and of the favour of the gods in life, and the cheerful hopes in death, which were the consequence of it. Hence occasion has been taken to assert, that a system of religion little inferior to pure Christianity was taught in them. But these hopes, and this tranquillity of mind and favour of heaven, are easy to be accounted for without having recourse to so absurd a supposition. Every act performed in obedience to the will of Heaven is believed to draw down its favour on the performer. The Mussulman makes his pilgrimage to the Kaaba at Mecca, the Catholic to Loretto, Compostella, or elsewhere; and each is persuaded that, by having done so, he has secured the divine favour. (''Aglaoph.'', p. 70, ''seq.'') So the Greek who was initiated at Eleusis (the mysteries of which place, owing to the fame in which Athens stood, and the splendour and magnificence with which they were performed, eclipsed all others) retained ever after a lively sense of the happiness which he had enjoyed, when admitted to view the interior of the illuminated temple, and the sacred relics which it contained, when, to his excited imagination, the very gods themselves seemed visibly to descend from their Olympian abodes, amid the solemn hymns of the officiating priests. Hence there naturally arose a persuasion, that the benign regards of the gods were bent upon him through after life; and, as man can never divest himself of the belief of his continued existence after death, a vivid hope of enjoying bliss in the life to come. It was evidently the principle already stated, of seeking to discover the causes of remarkable appearances, which gave origin to most of the ideas respecting the recondite sense of the actions and ceremonies which took place in the Eleusinian mysteries. The stranger, dazzled and awed by his own conception of the sacredness and importance of all he beheld, conceived that nothing there could be without some mysterious meaning. What this might be he inquired of the officiating ministers, who, as various passages in Herodotus and Pausanias show, were seldom without a legend or ''Sacred Account'' (ἱερὸς λόγος), as it was called, to explain the dress or ceremony, which owed, perhaps, its true origin to the caprice or sportive humour of a ruder period. Or if the initiated person was himself endowed with inventive power, he explained the appearances according, in general, to the system of philosophy which he himself had embraced. (''Aglaoph.'', p. 180, ''scq.'') It was thus that Porphyry conceived the Hierophant to represent the Platonic Demiurgus or creator of the world; the torch-bearer (δᾳδοῦχος) the sun; the altar-man (ὁ ἐπὶ βωμῷ) the moon; the herald (κῆρυξ) Hermes; and the other minister the inferior stars. These fancies of priests and philosophers have been formed by modern writers into a complete system, and Saint-Croix in particular describes the Eleusinian mysteries with as much minuteness as if he had been actually himself initiated. (Compare ''Warburton’s Div. Legation.''—''Saint-Croix'', ''Recherches sur les Mystères'', &c.)—It is to be observed, in conclusion, with respect to the charges of impiety and immorality brought against the Eleusinian mysteries by some Fathers of the Church, that this arose from their confounding them with the Bacchic, Isiac, Mithraic, and other ''private'' mysteries, mostly imported from Asia, which were undoubtedly liable to that imputation. It must always be remembered, that those of Eleusis were ''public'', and celebrated by the state. (''Aglaoph.'', p. 116, 197, 202, 1263.—''Müller'', ''Proleg.'', p. 248, ''seq.''—''Keightley’s Mythology'', p. 181, ''seqq.'')\n\n{{sc|Eleusis or Eleusin}}, I. an ancient city of Bœotia, which stood, according to tradition, near Copæ and the Lake Copaïs, and was, together with another ancient city, named Athenæ, inundated by the waters of that lake. (''Strab.'', 407.) Stephanus of Byzantium reports, that when Crates drained the waters which had overspread the plains, the city of Athenæ became visible (''s. v.'' Ἀθῆναι). Compare ''Müller'', ''Gesch. Hellenisch. Stämme und Städte'', vol. 1, p. 57, ''seqq.''—II. A city of Attica, equidistant from Megara and the Piræus, and famed for the celebration of the mysteries of Ceres. According to some writers, it derived its name from a hero, whom some affirmed to be the son of Mercury, but others of Ogyges. (''Pausan.'', 1, 38.—Compare ''Aristid.'', ''Rhet. Eleus.'', vol. 1, p. 257.) Its origin is certainly of the highest antiquity, as it appears to have already existed in the time of Cecrops (''Strabo'', 387), but we are not informed by whom, or at what period, the worship of Ceres was introduced there. Eusebius places the building of the first temple in the reign of Pandion (''Chron.'', 2, p. 66); but, according to other authors, it is more ancient. (''Clem. Alex.'', ''Strom.'', 1, p. 381.—''Tatian, ad Græc.'', c. 61.) Celeus is said to have been king of Eleusis when Ceres first arrived there. (''Hom.'', ''Hymn. in Cer.'', 96.—''Id. ibid.'', 356.—''Id. ibid.'', 474.) Some etymologists suppose that Eleusis was so called, because Ceres, after traversing the whole world in pursuit of her daughter, ''came'' here (ἐλεύθω, ''venio''), and ended her search. Diodorus Siculus (5, 69) makes the name Eleusis to have been given this city, as a monument to posterity, that corn and the art of cultivating it were brought from abroad into Attica; or, to use the words of the historian, “because the person who brought thither the seed of corn ''came'' from foreign parts.” At one period Eleusis was powerful enough to contend with Athens for the sovereignty of Attica. This was in the time of Eumolpus. The controversy was ended by a treaty, wherein it was stipulated that Eleusis<noinclude><references/></noinclude>"
+}

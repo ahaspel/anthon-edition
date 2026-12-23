@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 474,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n473",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n473",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     132,
+     1,
+     2716,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     191,
+     1368,
+     1253
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1253,
+     1368,
+     2166
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     2166,
+     1368,
+     3189
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     3189,
+     1368,
+     3619
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     3619,
+     1368,
+     4369
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     197,
+     2716,
+     1201
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     1201,
+     2716,
+     2220
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     2220,
+     2716,
+     3304
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     3304,
+     2716,
+     4369
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DRU||DRUIDÆ.}}",
+   "c1s1": "Constantine the Great, Hellenopolis.—III. A promontory on the Sinus Arabicus, below Arsinoë: it is now ''Ras-Zafrané.''\n\n{{sc|Drilo}}, a river of Illyricum, which falls into the Adriatic at Lissus. This is the largest of the Illyrian streams. Strabo (316) informs us, that it was navigable as far as the country of the Dardanii, which is a considerable distance from the sea, as they inhabited the southern part of what is now ''Servia.'' This river is formed principally by the junction of two others, the one distinguished in modern geography by the name of the white ''Drino'', which rises in the chain of Mount Bertiscus (''Strabon.'', ''Chrestom. ap. Geogr. Min.'', vol. 2, p. 99); the other flows from the south, out of the great lake of ''Ochrida'', the ancient Lychnitis Palus, and unites with the former after a course of nearly sixty miles: this is commonly termed the Black ''Drino.'' (''Cramer’s Ancient Greece'', vol. 1, p. 41.)\n\n{{sc|Dromus Achillis}}, a promontory near the mouth",
+   "c1s2": "of the Borysthenes. (''Strabo'', 307.—''Arrian'', ''Peripl.'', p. 21.—''Peripl. Anonym.'', p. 8.—''Mela'', 2, 1.—''Plin.'', 4, 26.) According to the old geographers, Achilles, having entered the Euxine with a hostile fleet, after ravaging the coast, landed on this promontory, and exercised himself and his followers in ''running'' and other gymnastics sports. (''Mannert'', ''Geogr.'', vol. 4, p. 234.) It is a low, sandy, and uninhabited neck of land, resembling somewhat a sword in its shape. Strabo evidently exceeds the true measurement, when he states it to be one thousand stadia. Pliny only makes it eighty miles. Its modern name is said to be ''Kossa-Oscharigatsh.'' (''Vid.'' Leuce.)\n\n{{sc|Druentius}} and {{sc|Druentia}} (ὁ Δρουέντιος, ''Ptol.''—ὁ Δρουέντιας, ''Strabo''), a river of Gaul, rising among the Alpes Cottiæ, north of Brigantio or ''Briançon.'' It falls into the Rhodanus or ''Rhone'', about three miles",
+   "c1s3": "below Avenio or ''Avignon'', after a course of one hundred and eighty miles, and is now called the ''Durance''. Is is an extremely rapid river, and below the modern town of ''Sisteron'' it has been found impracticable to throw a bridge over it. Its inundations are frequent and very destructive. (''Strab.'', 185.—''Mannert'', ''Geogr.'', vol. 2, p. 78.)\n\n{{sc|Druĭdæ}}, the ministers of religion among the ancient Gauls and Britons. Britain, according to Cæsar, was the great school of the Druids, and their chief settlement was in the island called Mona by Tacitus, now ''Anglesey''. The natives of Gaul and Germany, who wished to be thoroughly versed in the mysteries of Druidism, resorted to this island to complete their studies.—Many opinions have been formed respecting the origin of the name. The common derivation is from δρῦς, ''an oak'', either from their inhabiting and teaching in forests, or, as Pliny states, because they never sacrificed but under an oak. But it is hard to",
+   "c1s4": "imagine how the Druids should come to speak Greek. Some deduce the name from the old British word ''dru'' or ''drew'', an oak, whence they take δρῦς to be derived. This last derivation receives considerable support from a passage in Diodorus Siculus (5, 31), who, speaking of the philosophers and priests of Gaul, the same with the Druids, says that they were called Σαρωνίδαι, a term which some of the commentators trace to the old Greek",
+   "c1s5": "form σάρωνις (ιδος), ''a hollow oak.'' Wesseling, however, it must be acknowledged, condemns this reading, and is in favour of receiving into the text the form Δρουΐδαι, where others read Σαρουΐδαι. Among the many Oriental derivations which have been given, a favourite one is that from the Sanscrit term ''Druwidh'', signifying ''poor'', ''indigent.'' In historical conformity with this derivation, it has been urged that, among the Hindus, we may observe in the Sanniassi the professional mendicant, while among the Druids poverty was rather a merit than a disgrace.—The arguments in favour of the Oriental origin of the Druids are deserving of great attention, although too numerous to be here all",
+   "c2s1": "detailed. Diogenes Laertius and Aristotle class the Druids with the Chaldeans, Persian Magi, and Indians, in which they are followed by other writers. The deities of the Sanscrit school are closely to be traced in the names of the Druidical gods. The importance which the Druids attached to bulls and oxen forms another very striking mark of coincidence. The Druidical mysteries also are said by Davies to have been nearly parallel to the rites of Bhawanee and Eleusis. In the magic rod of the Druids we likewise discern the sacred staff of the Brahmins. Both possessed consecrated beads; both made almost endless lustrations; both wore linen tiaras: and Maurice remarks that the circle, Brahma’s symbol, and the crescent, that of Siva, were both Druidical ornaments. So also there was a striking resemblance between the notion entertained by the Druids of a Supreme Being, and that found in the sacred writings of the Hindus.—The Druids",
+   "c2s2": "formed a distinct caste, possessing the greatest authority, being the learned men and philosophers of the nation, and having also very great authority in the government of the state. Julius Cæsar has left more information concerning them than any other writer. According to him, they performed all public and private sacrifices, explained the doctrines of religion, distributed all kinds of rewards, administered justice at stated times, and determined the punishment which should be inflicted on offenders. Whoever opposed their decisions was excommunicated by them, and was thereby deprived of all share in public worship. They could even pronounce this curse against a whole people; and, in fact, their power had hardly any limits. They appointed the highest officers in all the cities, and these dared not undertake anything without their advice and direction. They were freed from taxes and all public burdens. Instruction in religious and all other kinds of knowledge, the art of war alone",
+   "c2s3": "excepted, was intrusted entirely to them. They gave oral instruction in the form of verses, which often had a hidden meaning, and which, though amounting to many thousands, were committed to memory by their pupils. According to Cæsar, they believed in the immortality of the soul, and its transmigration through different bodies. They taught, moreover, the nature and motions of the heavenly bodies, the magnitude of the universe and the earth, the nature of things, and the power of the gods. They also practised astrology, magic, and soothsaying. According to Pliny, they were not ignorant of natural philosophy and physic. They had a wonderful reverence for the mistletoe, a parasitical plant, which grows, not from the earth, but on other plants, particularly the oak. This they looked upon as the holiest object in nature. They likewise esteemed the oak sacred. The Druids had a common superior, who was elected by a majority of votes from their own number, and who enjoyed his dignity for life. In their sacrifices, the Druids often",
+   "c2s4": "immolated human victims. (''Cæs.'', ''B. G.'', 6, 13, ''seqq.''—''Plin.'', 16, 44.) Cæsar states that the members of the Gallic nobility might alone enter the order of the Druids. Porphyry, on the other hand (''de Abstin.'', 4, 17), makes admission into this priesthood to have been open to all who could obtain the consent of their fellow-citizens. The severity, however, of a long and rigorous novitiate, occupying many years, would operate as an effectual barrier to the admission of many.—As regards the wisdom of which the Druids were the depositaries, it may be remarked, that, among all the early nations of antiquity, a sacerdotal caste of some kind or other appear, by observation of the stars and the phenomena of nature, to have formed for themselves a species of scientific religion, if it may be so termed, which was carefully treasured up by the sacred order, and rendered inaccessible to the people at large. Hence those oral traditions which were always confined to the limits of the sanctuary, and those sacred"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15093,
+    "output_tokens": 3137,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DRU||DRUIDÆ.}}</noinclude>Constantine the Great, Hellenopolis.—III. A promontory on the Sinus Arabicus, below Arsinoë: it is now ''Ras-Zafrané.''\n\n{{sc|Drilo}}, a river of Illyricum, which falls into the Adriatic at Lissus. This is the largest of the Illyrian streams. Strabo (316) informs us, that it was navigable as far as the country of the Dardanii, which is a considerable distance from the sea, as they inhabited the southern part of what is now ''Servia.'' This river is formed principally by the junction of two others, the one distinguished in modern geography by the name of the white ''Drino'', which rises in the chain of Mount Bertiscus (''Strabon.'', ''Chrestom. ap. Geogr. Min.'', vol. 2, p. 99); the other flows from the south, out of the great lake of ''Ochrida'', the ancient Lychnitis Palus, and unites with the former after a course of nearly sixty miles: this is commonly termed the Black ''Drino.'' (''Cramer’s Ancient Greece'', vol. 1, p. 41.)\n\n{{sc|Dromus Achillis}}, a promontory near the mouth of the Borysthenes. (''Strabo'', 307.—''Arrian'', ''Peripl.'', p. 21.—''Peripl. Anonym.'', p. 8.—''Mela'', 2, 1.—''Plin.'', 4, 26.) According to the old geographers, Achilles, having entered the Euxine with a hostile fleet, after ravaging the coast, landed on this promontory, and exercised himself and his followers in ''running'' and other gymnastics sports. (''Mannert'', ''Geogr.'', vol. 4, p. 234.) It is a low, sandy, and uninhabited neck of land, resembling somewhat a sword in its shape. Strabo evidently exceeds the true measurement, when he states it to be one thousand stadia. Pliny only makes it eighty miles. Its modern name is said to be ''Kossa-Oscharigatsh.'' (''Vid.'' Leuce.)\n\n{{sc|Druentius}} and {{sc|Druentia}} (ὁ Δρουέντιος, ''Ptol.''—ὁ Δρουέντιας, ''Strabo''), a river of Gaul, rising among the Alpes Cottiæ, north of Brigantio or ''Briançon.'' It falls into the Rhodanus or ''Rhone'', about three miles below Avenio or ''Avignon'', after a course of one hundred and eighty miles, and is now called the ''Durance''. Is is an extremely rapid river, and below the modern town of ''Sisteron'' it has been found impracticable to throw a bridge over it. Its inundations are frequent and very destructive. (''Strab.'', 185.—''Mannert'', ''Geogr.'', vol. 2, p. 78.)\n\n{{sc|Druĭdæ}}, the ministers of religion among the ancient Gauls and Britons. Britain, according to Cæsar, was the great school of the Druids, and their chief settlement was in the island called Mona by Tacitus, now ''Anglesey''. The natives of Gaul and Germany, who wished to be thoroughly versed in the mysteries of Druidism, resorted to this island to complete their studies.—Many opinions have been formed respecting the origin of the name. The common derivation is from δρῦς, ''an oak'', either from their inhabiting and teaching in forests, or, as Pliny states, because they never sacrificed but under an oak. But it is hard to imagine how the Druids should come to speak Greek. Some deduce the name from the old British word ''dru'' or ''drew'', an oak, whence they take δρῦς to be derived. This last derivation receives considerable support from a passage in Diodorus Siculus (5, 31), who, speaking of the philosophers and priests of Gaul, the same with the Druids, says that they were called Σαρωνίδαι, a term which some of the commentators trace to the old Greek form σάρωνις (ιδος), ''a hollow oak.'' Wesseling, however, it must be acknowledged, condemns this reading, and is in favour of receiving into the text the form Δρουΐδαι, where others read Σαρουΐδαι. Among the many Oriental derivations which have been given, a favourite one is that from the Sanscrit term ''Druwidh'', signifying ''poor'', ''indigent.'' In historical conformity with this derivation, it has been urged that, among the Hindus, we may observe in the Sanniassi the professional mendicant, while among the Druids poverty was rather a merit than a disgrace.—The arguments in favour of the Oriental origin of the Druids are deserving of great attention, although too numerous to be here all detailed. Diogenes Laertius and Aristotle class the Druids with the Chaldeans, Persian Magi, and Indians, in which they are followed by other writers. The deities of the Sanscrit school are closely to be traced in the names of the Druidical gods. The importance which the Druids attached to bulls and oxen forms another very striking mark of coincidence. The Druidical mysteries also are said by Davies to have been nearly parallel to the rites of Bhawanee and Eleusis. In the magic rod of the Druids we likewise discern the sacred staff of the Brahmins. Both possessed consecrated beads; both made almost endless lustrations; both wore linen tiaras: and Maurice remarks that the circle, Brahma’s symbol, and the crescent, that of Siva, were both Druidical ornaments. So also there was a striking resemblance between the notion entertained by the Druids of a Supreme Being, and that found in the sacred writings of the Hindus.—The Druids formed a distinct caste, possessing the greatest authority, being the learned men and philosophers of the nation, and having also very great authority in the government of the state. Julius Cæsar has left more information concerning them than any other writer. According to him, they performed all public and private sacrifices, explained the doctrines of religion, distributed all kinds of rewards, administered justice at stated times, and determined the punishment which should be inflicted on offenders. Whoever opposed their decisions was excommunicated by them, and was thereby deprived of all share in public worship. They could even pronounce this curse against a whole people; and, in fact, their power had hardly any limits. They appointed the highest officers in all the cities, and these dared not undertake anything without their advice and direction. They were freed from taxes and all public burdens. Instruction in religious and all other kinds of knowledge, the art of war alone excepted, was intrusted entirely to them. They gave oral instruction in the form of verses, which often had a hidden meaning, and which, though amounting to many thousands, were committed to memory by their pupils. According to Cæsar, they believed in the immortality of the soul, and its transmigration through different bodies. They taught, moreover, the nature and motions of the heavenly bodies, the magnitude of the universe and the earth, the nature of things, and the power of the gods. They also practised astrology, magic, and soothsaying. According to Pliny, they were not ignorant of natural philosophy and physic. They had a wonderful reverence for the mistletoe, a parasitical plant, which grows, not from the earth, but on other plants, particularly the oak. This they looked upon as the holiest object in nature. They likewise esteemed the oak sacred. The Druids had a common superior, who was elected by a majority of votes from their own number, and who enjoyed his dignity for life. In their sacrifices, the Druids often immolated human victims. (''Cæs.'', ''B. G.'', 6, 13, ''seqq.''—''Plin.'', 16, 44.) Cæsar states that the members of the Gallic nobility might alone enter the order of the Druids. Porphyry, on the other hand (''de Abstin.'', 4, 17), makes admission into this priesthood to have been open to all who could obtain the consent of their fellow-citizens. The severity, however, of a long and rigorous novitiate, occupying many years, would operate as an effectual barrier to the admission of many.—As regards the wisdom of which the Druids were the depositaries, it may be remarked, that, among all the early nations of antiquity, a sacerdotal caste of some kind or other appear, by observation of the stars and the phenomena of nature, to have formed for themselves a species of scientific religion, if it may be so termed, which was carefully treasured up by the sacred order, and rendered inaccessible to the people at large. Hence those oral traditions which were always confined to the limits of the sanctuary, and those sacred<noinclude><references/></noinclude>"
+}

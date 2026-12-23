@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 364,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n363",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n363",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     101,
+     1,
+     2716,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     183,
+     1396,
+     527
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     527,
+     1396,
+     1439
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     1439,
+     1396,
+     1982
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     1982,
+     1396,
+     2901
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     2901,
+     1396,
+     3439
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     101,
+     3439,
+     1396,
+     4367
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     176,
+     2716,
+     1232
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1232,
+     2716,
+     2314
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     2314,
+     2716,
+     3283
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     3283,
+     2716,
+     4367
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CICERO.||CICERO.}}",
+   "c1s1": "the seacoast, and embarked. Contrary winds, however, drove him back to the shore. At the request of his slaves he embarked a second time, but soon returned again to await his fate at his country-seat near Formiæ. “I will die,” said he, “in that country which I have so often saved.” Here, then, he was dis-",
+   "c1s2": "posed to remain, and to meet his death; but his slaves, who were warmly attached to him, could not bear to see him thus sacrificed; and when the party of soldiers sent to murder him was advancing towards the villa, they almost forced him to put himself into his litter, and to allow them to carry him once more on board of the vessel, which was still lying at Caieta. But, as they were bearing the litter towards the sea, they were overtaken in the walks of his own grounds by the soldiers who were in search of him, and who were headed by one Herennius, a centurion, and by C. Popilius Lænas. Popilius was a native of Picenum, and had, on a former occasion, been successfully defended by Cicero, when brought to trial for some offence before the courts at Rome. As the assistance of advocates was given gratuitously, the connexion between them and their clients was esteemed",
+   "c1s3": "very differently from what it is among us; and it was therefore an instance of peculiar atrocity, that Popilius offered his services to Antony to murder his patron, from no other motive than the hope of gaining his favour, by showing such readiness to destroy his greatest enemy. The slaves of Cicero, undismayed at the appearance of the soldiers, prepared to defend their master; but he refused to allow any blood to be shed on his account, and commanded them to set down the litter and await the issue in silence. He was",
+   "c1s4": "obeyed; and when the soldiers came up, he stretched out his head with perfect calmness, and submitted his neck to the sword of Popilius. He died in his sixty-fourth year, B.C. 43. When the murder was accomplished, the soldiers cut off his two hands also, as the instruments with which he had written his Philippic Orations; and the head and hands were carried to Rome, and exposed together at the ''Rostra''. Men crowded to see the mournful sight, and testified by their tears the compassion and affection which his unworthy death, and his pure and amiable character, had so justly deserved. On the whole, antiquity may be challenged to produce an individual so virtuous, so perfectly amiable as Cicero. None interest more in their lives, none excite more painful emotions in their deaths. Others, it is true, may be found of loftier and more heroic character, who awe and subdue the",
+   "c1s5": "mind by the grandeur of their views or the intensity of their exertions. But Cicero engages our affections by the integrity of his public conduct, the purity of his private life, the generosity, placability, and kindness of his heart, the playfulness of his temper, the warmth of his domestic attachments. In this respect his letters are invaluable. Here we see the man without disguise or affectation, especially in his letters to Atticus, to whom he unbosomed every thought, and talked with the same frankness as to himself. It",
+   "c1s6": "must, however, be confessed, that the publication of this same correspondence has laid open the defects of his political character. Everything seemed to point out Cicero as the fittest person of the day to be a mediator beween contending factions. And yet, after the eventful period of his consulship, we see him resigning the high station in the republic which he himself might have filled, to the younger Cato, who, with only half his abilities, little foresight, and no address, possessed that first requisite for a statesman, firmness. Cicero, on the contrary, was irresolute, timid, and inconsistent. (''Montesquieu'', ''Grand. des Rom.'', c. 12.) He talked, indeed, largely of preserving a middle course (''Ep. ad Att.'', 1, 19), but he was continually vacillating from one to the other extreme; always too confident or too dejected; incorrigibly vain of success,",
+   "c2s1": "yet meanly panegyrizing the government of a usurper. His foresight, sagacity, practical good sense, and singular tact in directing men’s measures, were lost for want of that strength of mind which points them steadily to one object. He was never decided, never (as has sometimes been observed) took an important step without afterward repenting of it. Nor can we account for the firmness and resolution of his consulate, unless we discriminate between the ease of resisting a party and that of balancing contending interests. Boldness in opposition differs widely from steadiness in mediation; the latter implying a coolness of judgment, which a direct attack is so far from requiring, that it ever inspires minds naturally timid with unusual excitement.—Let us now pass to Cicero as a public speaker and writer. The orations he is known to have composed amount in all to about eighty, of which fifty-nine, either entire or in part, are preserved. All those pronounced by him during the five",
+   "c2s2": "years intervening between his election to the quæstorship and ædileship have perished, except that for M. Tullius, the ''exordium'' and ''narratio'' of which were brought to light by the discoveries of Maio, in the Ambrosian library at Milan. From the same quarter have been obtained many other reliques of the eloquence of Cicero, among the most important of which are, a large fragment of the oration for Scaurus, and detached portions of that delivered against Clodius for his profanation of the mysteries of the Bona Dea. Of all the lost orations, the two most regretted are, that in defence of Cornelius, and the speech delivered by him in the temple of Bellona, in quelling the disturbance excited by the law of Otho. This last is said to have been one of the most signal victories of eloquence over the turbulence of human passions, while to the former Cicero himself frequently alludes as among the most finished of his compositions. The oration for Marcellus is maintained by many to be a spurious performance. It would seem, however, after weigh-",
+   "c2s3": "ing all the arguments adduced by modern critics, that a part is actually genuine, but that much has been subsequently interpolated by some rhetorician or declaimer. Of the ''rhetorical'' works of Cicero, the most admired and finished is the dialogue ''De Oratore'', of which Cicero himself highly approved, and which his friends were accustomed to regard as one of the happiest of his productions. In the ''Oratoriæ Partitiones'', the subject is the art of arranging and distributing the parts of an oration so as to adapt them in the best manner to their proper end, that of moving and persuading an audience. In the dialogue on famous orators, entitled ''Brutus'', he gives a short character of all who had ever flourished in Greece or Rome, with any considerable reputation for eloquence, down to his own time. It was intended as a fourth and supplemental book to the treatise ''De Oratore''. The ''Orator'', addressed to Brutus, and written at his solicita-",
+   "c2s4": "tion, was intended to complete the two works just mentioned. It enlarges on the favourite topic of Cicero, which had already been partially discussed in the treatise ''De Oratore'', the character of the perfect orator, and seeks to confirm his favourite proposition, that perfection in oratory requires an extensive acquaintance with every art. It is on the merits of this work in particular that Cicero, in a letter to a friend, asserts his perfect willingness that his reputation should be staked. The ''Topica'' are a compend of the Topica of Aristotle. The treatise ''De optimo genere Oratorum'' was originally intended as a preface to a translation of the celebrated orations of Demosthenes and Æschines ''De Corona.'' The work ''De Inventione'' was a youthful performance, and that addressed to Herennius, according to the best authorities, never proceeded from his pen. In all Cicero’s rhetorical works, except, perhaps, the ''Orator'', he professes to have digested the principles of the Aristotelic and Iso-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15363,
+    "output_tokens": 2783,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CICERO.||CICERO.}}</noinclude>the seacoast, and embarked. Contrary winds, however, drove him back to the shore. At the request of his slaves he embarked a second time, but soon returned again to await his fate at his country-seat near Formiæ. “I will die,” said he, “in that country which I have so often saved.” Here, then, he was disposed to remain, and to meet his death; but his slaves, who were warmly attached to him, could not bear to see him thus sacrificed; and when the party of soldiers sent to murder him was advancing towards the villa, they almost forced him to put himself into his litter, and to allow them to carry him once more on board of the vessel, which was still lying at Caieta. But, as they were bearing the litter towards the sea, they were overtaken in the walks of his own grounds by the soldiers who were in search of him, and who were headed by one Herennius, a centurion, and by C. Popilius Lænas. Popilius was a native of Picenum, and had, on a former occasion, been successfully defended by Cicero, when brought to trial for some offence before the courts at Rome. As the assistance of advocates was given gratuitously, the connexion between them and their clients was esteemed very differently from what it is among us; and it was therefore an instance of peculiar atrocity, that Popilius offered his services to Antony to murder his patron, from no other motive than the hope of gaining his favour, by showing such readiness to destroy his greatest enemy. The slaves of Cicero, undismayed at the appearance of the soldiers, prepared to defend their master; but he refused to allow any blood to be shed on his account, and commanded them to set down the litter and await the issue in silence. He was obeyed; and when the soldiers came up, he stretched out his head with perfect calmness, and submitted his neck to the sword of Popilius. He died in his sixty-fourth year, B.C. 43. When the murder was accomplished, the soldiers cut off his two hands also, as the instruments with which he had written his Philippic Orations; and the head and hands were carried to Rome, and exposed together at the ''Rostra''. Men crowded to see the mournful sight, and testified by their tears the compassion and affection which his unworthy death, and his pure and amiable character, had so justly deserved. On the whole, antiquity may be challenged to produce an individual so virtuous, so perfectly amiable as Cicero. None interest more in their lives, none excite more painful emotions in their deaths. Others, it is true, may be found of loftier and more heroic character, who awe and subdue the mind by the grandeur of their views or the intensity of their exertions. But Cicero engages our affections by the integrity of his public conduct, the purity of his private life, the generosity, placability, and kindness of his heart, the playfulness of his temper, the warmth of his domestic attachments. In this respect his letters are invaluable. Here we see the man without disguise or affectation, especially in his letters to Atticus, to whom he unbosomed every thought, and talked with the same frankness as to himself. It must, however, be confessed, that the publication of this same correspondence has laid open the defects of his political character. Everything seemed to point out Cicero as the fittest person of the day to be a mediator beween contending factions. And yet, after the eventful period of his consulship, we see him resigning the high station in the republic which he himself might have filled, to the younger Cato, who, with only half his abilities, little foresight, and no address, possessed that first requisite for a statesman, firmness. Cicero, on the contrary, was irresolute, timid, and inconsistent. (''Montesquieu'', ''Grand. des Rom.'', c. 12.) He talked, indeed, largely of preserving a middle course (''Ep. ad Att.'', 1, 19), but he was continually vacillating from one to the other extreme; always too confident or too dejected; incorrigibly vain of success, yet meanly panegyrizing the government of a usurper. His foresight, sagacity, practical good sense, and singular tact in directing men’s measures, were lost for want of that strength of mind which points them steadily to one object. He was never decided, never (as has sometimes been observed) took an important step without afterward repenting of it. Nor can we account for the firmness and resolution of his consulate, unless we discriminate between the ease of resisting a party and that of balancing contending interests. Boldness in opposition differs widely from steadiness in mediation; the latter implying a coolness of judgment, which a direct attack is so far from requiring, that it ever inspires minds naturally timid with unusual excitement.—Let us now pass to Cicero as a public speaker and writer. The orations he is known to have composed amount in all to about eighty, of which fifty-nine, either entire or in part, are preserved. All those pronounced by him during the five years intervening between his election to the quæstorship and ædileship have perished, except that for M. Tullius, the ''exordium'' and ''narratio'' of which were brought to light by the discoveries of Maio, in the Ambrosian library at Milan. From the same quarter have been obtained many other reliques of the eloquence of Cicero, among the most important of which are, a large fragment of the oration for Scaurus, and detached portions of that delivered against Clodius for his profanation of the mysteries of the Bona Dea. Of all the lost orations, the two most regretted are, that in defence of Cornelius, and the speech delivered by him in the temple of Bellona, in quelling the disturbance excited by the law of Otho. This last is said to have been one of the most signal victories of eloquence over the turbulence of human passions, while to the former Cicero himself frequently alludes as among the most finished of his compositions. The oration for Marcellus is maintained by many to be a spurious performance. It would seem, however, after weighing all the arguments adduced by modern critics, that a part is actually genuine, but that much has been subsequently interpolated by some rhetorician or declaimer. Of the ''rhetorical'' works of Cicero, the most admired and finished is the dialogue ''De Oratore'', of which Cicero himself highly approved, and which his friends were accustomed to regard as one of the happiest of his productions. In the ''Oratoriæ Partitiones'', the subject is the art of arranging and distributing the parts of an oration so as to adapt them in the best manner to their proper end, that of moving and persuading an audience. In the dialogue on famous orators, entitled ''Brutus'', he gives a short character of all who had ever flourished in Greece or Rome, with any considerable reputation for eloquence, down to his own time. It was intended as a fourth and supplemental book to the treatise ''De Oratore''. The ''Orator'', addressed to Brutus, and written at his solicitation, was intended to complete the two works just mentioned. It enlarges on the favourite topic of Cicero, which had already been partially discussed in the treatise ''De Oratore'', the character of the perfect orator, and seeks to confirm his favourite proposition, that perfection in oratory requires an extensive acquaintance with every art. It is on the merits of this work in particular that Cicero, in a letter to a friend, asserts his perfect willingness that his reputation should be staked. The ''Topica'' are a compend of the Topica of Aristotle. The treatise ''De optimo genere Oratorum'' was originally intended as a preface to a translation of the celebrated orations of Demosthenes and Æschines ''De Corona.'' The work ''De Inventione'' was a youthful performance, and that addressed to Herennius, according to the best authorities, never proceeded from his pen. In all Cicero’s rhetorical works, except, perhaps, the ''Orator'', he professes to have digested the principles of the Aristotelic and Iso-<noinclude><references/></noinclude>"
+}

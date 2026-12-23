@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 66,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n65",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n65",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1377,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     1,
+     2716,
+     229
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     229,
+     1353,
+     1122
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1122,
+     1353,
+     2093
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2093,
+     1353,
+     3167
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3167,
+     1353,
+     4246
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     4246,
+     1353,
+     4398
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     225,
+     2716,
+     1069
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     1069,
+     2716,
+     2149
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     2149,
+     2716,
+     3223
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3223,
+     2716,
+     3976
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3976,
+     2716,
+     4398
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆNEAS.||ÆNEAS.}}",
+   "c1s1": "Roman people. It was this individual to whom a civic crown was given when a youth of 15, for having saved the life of a citizen, an allusion to which is made on the medals of the Æmilian family. (''Liv.'', 41, 42.—''Epit.'' 48.)—VIII. Lepidus, the triumvir. (''Vid.'' Lepidus.)\n\n{{sc|Æmonĭa}}. ''Vid.'' Hæmonia.\n\n{{sc|Ænarĭa}}, an island off the coast of Campania, at the entrance of the Bay of Naples. Properly speaking, there are two islands, and hence the plural form of the name which the Greeks applied to them, αἱ Πιθηκοῦσαι (''Pithecusæ''). This latter appellation, according to Pliny (3, 6), was not derived from the number of ''apes'' (πιθῆκοι) which the islands were supposed to contain, but from the earthen ''casks'' or ''barrels'' (πιθάκιον, ''doliolum'') which were made there. The Romans called",
+   "c1s2": "the largest of the two islands ''Ænaria'', probably from the copper which they found in it. Ænaria was a volcanic island, and Virgil (''Æn.'', 9, 716) gives it the name of Inarime, in accordance with the old traditions which made the body of Typhoëus to have been placed under this island and the Phlegræan plain. Homer, however (''Il.'', 2, 783), describes Typhoëus as lying in Arima (εἰν Ἀρίμοις). The modern name of Ænaria is ''Ischia''.\n\n{{sc|Ænēa}} or {{sc|Æneia}}, a town of Macedonia, on the coast of the Sinus Thermaicus, northwest from Olynthus, and almost due south from Thessalonica. It was founded by a colony of Corinthians and Potidæans. The inhabitants themselves, however, affected to believe that Æneas was its founder, and consequently offered to him an annual sacrifice. Ænea was a place of some importance in the war between the Macedonians and Romans. Soon afterward, however, it dis-",
+   "c1s3": "appeared from history. (''Scymnus'', ''v.'' 627.—''Liv.'', 40, 4, and 44, 10.—''Strabo'', ''epit.'' 7.)\n\n{{sc|Æneădæ}}, I. the companions of Æneas, a name given them in Virgil. (''Æn.'', 1, 157, &c.)—II. The descendants of Æneas, an appellation given by the poets to the whole Roman nation. Hence Venus is called by Lucretius (1, 1), ''Æneadûm genetrix.''\n\n{{sc|Ænēas}}, a celebrated Trojan warrior, son of Anchises and Venus, whose wanderings and adventures form the subject of Virgil’s Æneid, and from whose final settlement in Italy the Romans traced their origin. He was born, according to the poets, on Mount Ida, or, as some legends stated, on the banks of the Simois, and was nurtured by the Dryads until he had reached his fifth year, when he was brought to Anchises. The remainder of his early life was spent under the care of his brother-in-law Alcathous, in the city of Dardanus, his father’s place of residence, at the foot of Ida. He first took part in the Trojan war when Achilles had despoiled him of his flocks and herds. Priam, however,",
+   "c1s4": "gave him a cold reception, either because the great Trojan families were at variance with each other, from the influence of ambitious feelings, or, what is more probable, because an oracle had declared, that Æneas and his posterity should rule over the Trojans. Hence, although he married Creusa, the daughter of Priam, he never lived, according to Homer (''Il.'', 13, 460) on very friendly terms with that monarch. Æneas was regarded as the bravest and boldest of the Trojan leaders after Hector, and is even brought by Homer in contact with Achilles. (''Il.'', 20, 175, ''seqq.'') He was also conspicuous for his piety and justice, and was therefore the only Trojan whom the otherwise angry Neptune protected in the fight. The posthomeric bards assign him a conspicuous part in the scenes that took place on the capture of Troy, and Virgil, taking these for his guides, has done the same in his Æneid. Æneas fought manfully in the midst of the blazing city until all was lost, and then retired with a large number of the inhabitants, accompanied by their wives",
+   "c1s5": "and children, to the neighbouring mountains of Ida. It was on this occasion that he signalized his piety, by",
+   "c2s1": "bearing away on his shoulders his aged parent Anchises. His wife Creusa, however, was lost in the hurried flight. From this period the legends respecting Æneas differ. While, according to one tradition, of which there are traces even in the Homeric poems, he remained in Troas, and ruled over the remnant of the Trojan population, he wandered from his native land according to another account, and settled in Italy. This latter tradition is adopted by the Roman writers, who trace to him the origin of their nation, and it forms the basis of the Æneid, in which poem his various wanderings are related, until he is brought to the Italian shores. Following the account of Virgil and the poets from whom he has copied, as far as any remains of these last have come down to us, we find that",
+   "c2s2": "Æneas, in the second year after the destruction of Troy, set sail, with a newly-constructed fleet of twenty vessels, from the Trojan shores, and visited, first Thrace, and then the island of Sicily. From this latter island he proceeded with his ships for Italy, in the seventh year of his wanderings, but was driven by a storm on the coast of Africa, near Carthage. After a residence of some time at the court of Dido, he set sail for Italy, and reached eventually, after many dangers and adventures, the harbour of Cumæ. From Cumæ he proceeded along the shore and entered the mouth of the Tiber. After a war with the neighbouring nations, in which he proved successful, and slew Turnus, the leader of the foe, Æneas received in marriage Lavinia, the daughter of King Latinus, and built the city of Lavinium. The Trojans and native inhabitants became one people, under the common name of ''Latini.'' The flourishing state of the new community excited, however, the jealousy of the neighbouring nations, and war was declared by them against the sub-",
+   "c2s3": "jects of Æneas, Mezentius, king of Etruria, being placed at the head of the coalition. The arms of Æneas proved successful, but he lost his life in the conflict. According to another account, he was drowned during the action in the river Numicus. Divine honours were paid him after death by his subjects, and the Romans also in a later age regarded him as one of the ''Dii Indigetes''. The tale of Æneas and his Trojan colony is utterly rejected by Niebuhr, but he thinks it a question worth discussion, whether it was domestic or transported. Having shown that several Hellenic poets had supposed Æneas to have escaped from Troy, and that Stesichorus had even expressly represented him as having sailed to Hesperia, i. e., the west; and then noticed the general belief among the Greeks, of Trojan colonies in different parts, he still regards all this as quite insufficient to account for the belief in a Trojan descent becoming an article of state-faith, with so proud a people as the Romans. The fancied descent must have been domes-",
+   "c2s4": "tic, like that of the Britons from Brute and Troy, the Hungarians from the Huns, &c., all of which have been related with confidence by native writers. The only difficulty is to account for its origin, on which Niebuhr advances the following hypothesis: Everything contained in mythic tales respecting the affinity of nations indicates the affinity between the Trojans and those of the Pelasgian stem, as the Arcadians, Epirotes, Œnotrians, and especially the Tyrrhenian Pelasgians. Such tales are those of the wanderings of Dardanus from Corythus to Samothrace and thence to the Simois, the coming of the Trojans to Latium, of the Tyrrhenians to Lemnos. Now, that the Penates at Lavinium, which some of the Lavinians told",
+   "c2s5": "Timæus were ''Trojan'' images, were the Samothracian gods, is acknowledged, and the Romans recognised the affinity of the people of that island. From this national as well as religious unity, and the identity of language, it may have happened that various branches of the nation may have been called Trojans, or have claimed a descent from Troy, and have boasted the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15863,
+    "output_tokens": 3145,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆNEAS.||ÆNEAS.}}</noinclude>Roman people. It was this individual to whom a civic crown was given when a youth of 15, for having saved the life of a citizen, an allusion to which is made on the medals of the Æmilian family. (''Liv.'', 41, 42.—''Epit.'' 48.)—VIII. Lepidus, the triumvir. (''Vid.'' Lepidus.)\n\n{{sc|Æmonĭa}}. ''Vid.'' Hæmonia.\n\n{{sc|Ænarĭa}}, an island off the coast of Campania, at the entrance of the Bay of Naples. Properly speaking, there are two islands, and hence the plural form of the name which the Greeks applied to them, αἱ Πιθηκοῦσαι (''Pithecusæ''). This latter appellation, according to Pliny (3, 6), was not derived from the number of ''apes'' (πιθῆκοι) which the islands were supposed to contain, but from the earthen ''casks'' or ''barrels'' (πιθάκιον, ''doliolum'') which were made there. The Romans called the largest of the two islands ''Ænaria'', probably from the copper which they found in it. Ænaria was a volcanic island, and Virgil (''Æn.'', 9, 716) gives it the name of Inarime, in accordance with the old traditions which made the body of Typhoëus to have been placed under this island and the Phlegræan plain. Homer, however (''Il.'', 2, 783), describes Typhoëus as lying in Arima (εἰν Ἀρίμοις). The modern name of Ænaria is ''Ischia''.\n\n{{sc|Ænēa}} or {{sc|Æneia}}, a town of Macedonia, on the coast of the Sinus Thermaicus, northwest from Olynthus, and almost due south from Thessalonica. It was founded by a colony of Corinthians and Potidæans. The inhabitants themselves, however, affected to believe that Æneas was its founder, and consequently offered to him an annual sacrifice. Ænea was a place of some importance in the war between the Macedonians and Romans. Soon afterward, however, it disappeared from history. (''Scymnus'', ''v.'' 627.—''Liv.'', 40, 4, and 44, 10.—''Strabo'', ''epit.'' 7.)\n\n{{sc|Æneădæ}}, I. the companions of Æneas, a name given them in Virgil. (''Æn.'', 1, 157, &c.)—II. The descendants of Æneas, an appellation given by the poets to the whole Roman nation. Hence Venus is called by Lucretius (1, 1), ''Æneadûm genetrix.''\n\n{{sc|Ænēas}}, a celebrated Trojan warrior, son of Anchises and Venus, whose wanderings and adventures form the subject of Virgil’s Æneid, and from whose final settlement in Italy the Romans traced their origin. He was born, according to the poets, on Mount Ida, or, as some legends stated, on the banks of the Simois, and was nurtured by the Dryads until he had reached his fifth year, when he was brought to Anchises. The remainder of his early life was spent under the care of his brother-in-law Alcathous, in the city of Dardanus, his father’s place of residence, at the foot of Ida. He first took part in the Trojan war when Achilles had despoiled him of his flocks and herds. Priam, however, gave him a cold reception, either because the great Trojan families were at variance with each other, from the influence of ambitious feelings, or, what is more probable, because an oracle had declared, that Æneas and his posterity should rule over the Trojans. Hence, although he married Creusa, the daughter of Priam, he never lived, according to Homer (''Il.'', 13, 460) on very friendly terms with that monarch. Æneas was regarded as the bravest and boldest of the Trojan leaders after Hector, and is even brought by Homer in contact with Achilles. (''Il.'', 20, 175, ''seqq.'') He was also conspicuous for his piety and justice, and was therefore the only Trojan whom the otherwise angry Neptune protected in the fight. The posthomeric bards assign him a conspicuous part in the scenes that took place on the capture of Troy, and Virgil, taking these for his guides, has done the same in his Æneid. Æneas fought manfully in the midst of the blazing city until all was lost, and then retired with a large number of the inhabitants, accompanied by their wives and children, to the neighbouring mountains of Ida. It was on this occasion that he signalized his piety, by bearing away on his shoulders his aged parent Anchises. His wife Creusa, however, was lost in the hurried flight. From this period the legends respecting Æneas differ. While, according to one tradition, of which there are traces even in the Homeric poems, he remained in Troas, and ruled over the remnant of the Trojan population, he wandered from his native land according to another account, and settled in Italy. This latter tradition is adopted by the Roman writers, who trace to him the origin of their nation, and it forms the basis of the Æneid, in which poem his various wanderings are related, until he is brought to the Italian shores. Following the account of Virgil and the poets from whom he has copied, as far as any remains of these last have come down to us, we find that Æneas, in the second year after the destruction of Troy, set sail, with a newly-constructed fleet of twenty vessels, from the Trojan shores, and visited, first Thrace, and then the island of Sicily. From this latter island he proceeded with his ships for Italy, in the seventh year of his wanderings, but was driven by a storm on the coast of Africa, near Carthage. After a residence of some time at the court of Dido, he set sail for Italy, and reached eventually, after many dangers and adventures, the harbour of Cumæ. From Cumæ he proceeded along the shore and entered the mouth of the Tiber. After a war with the neighbouring nations, in which he proved successful, and slew Turnus, the leader of the foe, Æneas received in marriage Lavinia, the daughter of King Latinus, and built the city of Lavinium. The Trojans and native inhabitants became one people, under the common name of ''Latini.'' The flourishing state of the new community excited, however, the jealousy of the neighbouring nations, and war was declared by them against the subjects of Æneas, Mezentius, king of Etruria, being placed at the head of the coalition. The arms of Æneas proved successful, but he lost his life in the conflict. According to another account, he was drowned during the action in the river Numicus. Divine honours were paid him after death by his subjects, and the Romans also in a later age regarded him as one of the ''Dii Indigetes''. The tale of Æneas and his Trojan colony is utterly rejected by Niebuhr, but he thinks it a question worth discussion, whether it was domestic or transported. Having shown that several Hellenic poets had supposed Æneas to have escaped from Troy, and that Stesichorus had even expressly represented him as having sailed to Hesperia, i. e., the west; and then noticed the general belief among the Greeks, of Trojan colonies in different parts, he still regards all this as quite insufficient to account for the belief in a Trojan descent becoming an article of state-faith, with so proud a people as the Romans. The fancied descent must have been domestic, like that of the Britons from Brute and Troy, the Hungarians from the Huns, &c., all of which have been related with confidence by native writers. The only difficulty is to account for its origin, on which Niebuhr advances the following hypothesis: Everything contained in mythic tales respecting the affinity of nations indicates the affinity between the Trojans and those of the Pelasgian stem, as the Arcadians, Epirotes, Œnotrians, and especially the Tyrrhenian Pelasgians. Such tales are those of the wanderings of Dardanus from Corythus to Samothrace and thence to the Simois, the coming of the Trojans to Latium, of the Tyrrhenians to Lemnos. Now, that the Penates at Lavinium, which some of the Lavinians told Timæus were ''Trojan'' images, were the Samothracian gods, is acknowledged, and the Romans recognised the affinity of the people of that island. From this national as well as religious unity, and the identity of language, it may have happened that various branches of the nation may have been called Trojans, or have claimed a descent from Troy, and have boasted the<noinclude><references/></noinclude>"
+}

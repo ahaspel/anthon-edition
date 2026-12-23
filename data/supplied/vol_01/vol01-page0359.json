@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 359,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n358",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n358",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1394,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2611,
+     228
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     228,
+     1408,
+     1283
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1283,
+     1408,
+     2193
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2193,
+     1408,
+     2625
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2625,
+     1408,
+     3589
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3589,
+     1408,
+     4425
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     219,
+     2611,
+     899
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     899,
+     2611,
+     1705
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     1705,
+     2611,
+     2786
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     2786,
+     2611,
+     3749
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     3749,
+     2611,
+     4425
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CHŒRILUS.||CHO}}",
+   "c1s1": "in what this same lexicographer adds, that Chœrilus was a young man when Xerxes invaded Greece, there is a contradiction to the previous assertion, since Herodotus was at this time but just born. Plutarch states, that Lysander of Sparta was very fond of the poet’s society: this would fix the period when he flourished between the peace of Cimon and the commencement of the Peloponnesian war, or between 460 and 431 B.C. (''Chœrilus, ed. Näke'', p. 21, ''seqq''.) In his old age Chœrilus was invited to the court of Macedonia by King Archelaus, who allowed him, it is said, three minæ daily. At the court of this prince he died. Chœrilus perceived that a poet could no longer please by following the footsteps of Homer, since a people arrived at the degree of civilization in which the Greeks then were, seemed no longer capable of relishing, in a modern work, the simplicity which possesses so many charms in the earlier national poetry. Chœrilus selected, in consequence, an historical sub-",
+   "c1s2": "ject, the victory of his countrymen over the arms of Xerxes. In this, however, he was unfortunate, since so recent an event was incompatible with the employment of fiction, and fiction is an important part of the machinery of every epic poem. According to Stobæus, he entitled his poem Περσηΐς, “the Perseïd.” We have so few fragments remaining of this poem of his, that we are unable to ascertain whether he ended it with the battle of Salamis, or carried it on to the close of the war with Xerxes. This poem was a monument raised to the glory of the Athenians. An ancient law of Solon’s relative to Homer, was revived in honour of Chœrilus, and the people decreed that the poem should be publicly read, every year, at the festival of the Panathenæa. Suidas, it is true, merely states, that “it was decreed that this poem should be read with those of Homer.” But such a",
+   "c1s3": "resolve could only proceed from the Athenians, and could only have reference to the great celebration just mentioned, which periodically reunited the tribes of Attica. Suidas adds, that the author received a piece of gold for every verse; a recompense but little in unison with the spirit of a republic, and still less probable in the case of a long epic poem. It would seem, in fact, that Suidas is here mistaken, and re-",
+   "c1s4": "lates of the Samian Chœrilus what happened to another poet of the same name, who composed an effusion in honour of Alexander the Great. (''Chœrilus'', ''ed. Näke'', p. 78, ''seqq.'') Whatever the reputation of Chœrilus may have been, one thing at least is certain, that the Alexandrean critics excluded him from their canon, in which they assigned the fifth and last place to his rival Antimachus. A certain want of elegance with which the style of Chœrilus was reproached, as well as the predilection of Plato for Antimachus, may have been the primary causes of this disgraceful exclusion of the Athenian poet.—Among the fragments of the Perseïd which have come down to us, there are some verses that have given rise to a curious discussion. The lines in question are preserved for us by Josephus (''contra Apion.'', 1, p. 454.—vol. 2, ''ed. Havercamp''), as the most ancient profane document in which mention is made of the Jews. In the enu-",
+   "c1s5": "meration of the forces composing the army of Xerxes, Chœrilus speaks of the inhabitants of the mountains of Solymi, in the vicinity of a large lake. (Ὤικεον δ' ἐν Σολύμοις ὄρεσιν, πλατέῃ ἐπὶ λίμνῃ.) Josephus is convinced that the poet means Jerusalem, but some critics of modern days insist that the Solymi in Lycia are meant, because Chœrilus speaks of these troops as τροχοκουράδες, i. e., having the hair cut in a circular form; a usage which the Levitical law (''Levit.'', 19, 27) forbade, with the express view of distinguishing the Jews from the neighbouring nations. All doubt, however, is removed with regard to the poet’s meaning, by his adding, that the troops in question spoke the Phœnician tongue, of which the Hebrew is",
+   "c2s1": "only a dialect (Γλῶσσαν μὲν Φοίνισσαν ἀπὸ στομάτων ἀφιέντες). It is probable, therefore, that Chœrilus knew the inhabitants of these countries had in general the custom of cutting the hair of the head in this way, and that his means of information had not put him in possession of the fact, that one community of Syria deviated from this custom. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 125, ''seqq.'')—III. A poet of Iassus in Asia Minor, of whom Horace (''Epist.'', 2, 1, 233.—''Epist. ad Pis.'', 357), Quintus Curtius (8, 5, 8), and Ausonius (''Ep.'' 16), as well as Acron and Porphyrion, the scholiasts on Horace, make mention. It was to this",
+   "c2s2": "poet that Alexander the Great is said to have promised a piece of gold for every good verse which he should compose in his praise. The commentator, known under the name of the scholiast of Cruquius, informs us, that Chœrilus could only produce seven lines that were deemed worthy of the price offered by the monarch. Porphyrion, however, remarks in more general terms, “''Hujus omnino septem versus laudabantur.''” Now Strabo (672), and also Athenæus (8, 356), have preserved for us a translation, by Chœrilus, into ''seven'' hexameters, of the Assyrian inscription on the tomb of Sardanapalus; and hence it has been supposed that these are the seven verses to which the scholiasts refer.—It is also stated of Chœrilus that he consented to receive a blow for",
+   "c2s3": "every verse of his encomiums on Alexander which should be rejected by the judges, and that he paid dearly, in consequence, for his foolish presumption. It is probable that he was the author of the poem on the Lamiac war (Λαμιακά), which Suidas erroneously ascribes to the Samian Chœrilus. (''Chœrilus'', ''ed. Näke'', p. 101, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 75.)\n\n{{sc|Chorasmii}}, a people of Asia, between Sogdiana and the northeastern shore of the Caspian, whose capital was Gorgo, now ''Urgheng''. Their country is now ''Kharasm''. Ritter has some curious speculations on the name ''Khorasan'', as indicating a country in which the worship of the sun anciently prevailed (''Khor-Asan.''—''Ritter'', ''Vorhalle'', p. 90.)\n\n{{sc|Chorœbus}}. ''Vid.'' Corœbus.\n\n{{sc|Chosroes}}, I. (more correctly Khosrou), king of Persia, surnamed the Great, was the twenty-first monarch of the line of the Sassanides, and succeeded his father Kobad, A.D. 531. The Orientals, even after the lapse of twelve centuries, are accustomed to cite him as a",
+   "c2s4": "model for kings, and the glorious surname of the “Just” is one which he frequently bears in history. Chosroes manifested even in early life the germes of those virtues which were afterward so brilliantly developed by him on coming to the throne. At the period of his accession Persia was involved in a war with Justinian, but Chosroes succeeded in negotiating a favourable peace, by the terms of which the Roman emperor had to pay 11,000 pounds of gold, and forego various advantages. Not long after (A.D. 540), having become powerful by reason of various Asiatic conquests, and regarding the Romans as usurpers of many of the ancient provinces of Persia, he invaded Syria, laid Antioch in ashes, and only drew off his forces from the territories of the empire on the payment of a considerable sum. After several other victorious expeditions, he renewed the war with Justin, the successor of Justinian, whom he compelled to solicit a truce, but was",
+   "c2s5": "soon after driven back across the Euphrates by Tiberius, the new emperor, and the Romans took up their winter-quarters in the Persian provinces. Chosroes died A.D. 579, after a glorious reign of forty-eight years. He encouraged the arts, founded schools, and is said to have made considerable proficiency in philosophy himself. (''Saint-Martin, in Biogr. Univ.'', vol. 22, p. 380, ''seqq.''—''Encycl. Am.'', vol. 3, p. 162.)—II. The second of the name, grandson of the preceding, ascended the Persian throne A.D. 590. The earlier part of his career was marked by great reverses of for-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15439,
+    "output_tokens": 3705,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CHŒRILUS.||CHO}}</noinclude>in what this same lexicographer adds, that Chœrilus was a young man when Xerxes invaded Greece, there is a contradiction to the previous assertion, since Herodotus was at this time but just born. Plutarch states, that Lysander of Sparta was very fond of the poet’s society: this would fix the period when he flourished between the peace of Cimon and the commencement of the Peloponnesian war, or between 460 and 431 B.C. (''Chœrilus, ed. Näke'', p. 21, ''seqq''.) In his old age Chœrilus was invited to the court of Macedonia by King Archelaus, who allowed him, it is said, three minæ daily. At the court of this prince he died. Chœrilus perceived that a poet could no longer please by following the footsteps of Homer, since a people arrived at the degree of civilization in which the Greeks then were, seemed no longer capable of relishing, in a modern work, the simplicity which possesses so many charms in the earlier national poetry. Chœrilus selected, in consequence, an historical subject, the victory of his countrymen over the arms of Xerxes. In this, however, he was unfortunate, since so recent an event was incompatible with the employment of fiction, and fiction is an important part of the machinery of every epic poem. According to Stobæus, he entitled his poem Περσηΐς, “the Perseïd.” We have so few fragments remaining of this poem of his, that we are unable to ascertain whether he ended it with the battle of Salamis, or carried it on to the close of the war with Xerxes. This poem was a monument raised to the glory of the Athenians. An ancient law of Solon’s relative to Homer, was revived in honour of Chœrilus, and the people decreed that the poem should be publicly read, every year, at the festival of the Panathenæa. Suidas, it is true, merely states, that “it was decreed that this poem should be read with those of Homer.” But such a resolve could only proceed from the Athenians, and could only have reference to the great celebration just mentioned, which periodically reunited the tribes of Attica. Suidas adds, that the author received a piece of gold for every verse; a recompense but little in unison with the spirit of a republic, and still less probable in the case of a long epic poem. It would seem, in fact, that Suidas is here mistaken, and relates of the Samian Chœrilus what happened to another poet of the same name, who composed an effusion in honour of Alexander the Great. (''Chœrilus'', ''ed. Näke'', p. 78, ''seqq.'') Whatever the reputation of Chœrilus may have been, one thing at least is certain, that the Alexandrean critics excluded him from their canon, in which they assigned the fifth and last place to his rival Antimachus. A certain want of elegance with which the style of Chœrilus was reproached, as well as the predilection of Plato for Antimachus, may have been the primary causes of this disgraceful exclusion of the Athenian poet.—Among the fragments of the Perseïd which have come down to us, there are some verses that have given rise to a curious discussion. The lines in question are preserved for us by Josephus (''contra Apion.'', 1, p. 454.—vol. 2, ''ed. Havercamp''), as the most ancient profane document in which mention is made of the Jews. In the enumeration of the forces composing the army of Xerxes, Chœrilus speaks of the inhabitants of the mountains of Solymi, in the vicinity of a large lake. (Ὤικεον δ' ἐν Σολύμοις ὄρεσιν, πλατέῃ ἐπὶ λίμνῃ.) Josephus is convinced that the poet means Jerusalem, but some critics of modern days insist that the Solymi in Lycia are meant, because Chœrilus speaks of these troops as τροχοκουράδες, i. e., having the hair cut in a circular form; a usage which the Levitical law (''Levit.'', 19, 27) forbade, with the express view of distinguishing the Jews from the neighbouring nations. All doubt, however, is removed with regard to the poet’s meaning, by his adding, that the troops in question spoke the Phœnician tongue, of which the Hebrew is only a dialect (Γλῶσσαν μὲν Φοίνισσαν ἀπὸ στομάτων ἀφιέντες). It is probable, therefore, that Chœrilus knew the inhabitants of these countries had in general the custom of cutting the hair of the head in this way, and that his means of information had not put him in possession of the fact, that one community of Syria deviated from this custom. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 125, ''seqq.'')—III. A poet of Iassus in Asia Minor, of whom Horace (''Epist.'', 2, 1, 233.—''Epist. ad Pis.'', 357), Quintus Curtius (8, 5, 8), and Ausonius (''Ep.'' 16), as well as Acron and Porphyrion, the scholiasts on Horace, make mention. It was to this poet that Alexander the Great is said to have promised a piece of gold for every good verse which he should compose in his praise. The commentator, known under the name of the scholiast of Cruquius, informs us, that Chœrilus could only produce seven lines that were deemed worthy of the price offered by the monarch. Porphyrion, however, remarks in more general terms, “''Hujus omnino septem versus laudabantur.''” Now Strabo (672), and also Athenæus (8, 356), have preserved for us a translation, by Chœrilus, into ''seven'' hexameters, of the Assyrian inscription on the tomb of Sardanapalus; and hence it has been supposed that these are the seven verses to which the scholiasts refer.—It is also stated of Chœrilus that he consented to receive a blow for every verse of his encomiums on Alexander which should be rejected by the judges, and that he paid dearly, in consequence, for his foolish presumption. It is probable that he was the author of the poem on the Lamiac war (Λαμιακά), which Suidas erroneously ascribes to the Samian Chœrilus. (''Chœrilus'', ''ed. Näke'', p. 101, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 75.)\n\n{{sc|Chorasmii}}, a people of Asia, between Sogdiana and the northeastern shore of the Caspian, whose capital was Gorgo, now ''Urgheng''. Their country is now ''Kharasm''. Ritter has some curious speculations on the name ''Khorasan'', as indicating a country in which the worship of the sun anciently prevailed (''Khor-Asan.''—''Ritter'', ''Vorhalle'', p. 90.)\n\n{{sc|Chorœbus}}. ''Vid.'' Corœbus.\n\n{{sc|Chosroes}}, I. (more correctly Khosrou), king of Persia, surnamed the Great, was the twenty-first monarch of the line of the Sassanides, and succeeded his father Kobad, A.D. 531. The Orientals, even after the lapse of twelve centuries, are accustomed to cite him as a model for kings, and the glorious surname of the “Just” is one which he frequently bears in history. Chosroes manifested even in early life the germes of those virtues which were afterward so brilliantly developed by him on coming to the throne. At the period of his accession Persia was involved in a war with Justinian, but Chosroes succeeded in negotiating a favourable peace, by the terms of which the Roman emperor had to pay 11,000 pounds of gold, and forego various advantages. Not long after (A.D. 540), having become powerful by reason of various Asiatic conquests, and regarding the Romans as usurpers of many of the ancient provinces of Persia, he invaded Syria, laid Antioch in ashes, and only drew off his forces from the territories of the empire on the payment of a considerable sum. After several other victorious expeditions, he renewed the war with Justin, the successor of Justinian, whom he compelled to solicit a truce, but was soon after driven back across the Euphrates by Tiberius, the new emperor, and the Romans took up their winter-quarters in the Persian provinces. Chosroes died A.D. 579, after a glorious reign of forty-eight years. He encouraged the arts, founded schools, and is said to have made considerable proficiency in philosophy himself. (''Saint-Martin, in Biogr. Univ.'', vol. 22, p. 380, ''seqq.''—''Encycl. Am.'', vol. 3, p. 162.)—II. The second of the name, grandson of the preceding, ascended the Persian throne A.D. 590. The earlier part of his career was marked by great reverses of for-<noinclude><references/></noinclude>"
+}

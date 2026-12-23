@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 220,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n219",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n219",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1361,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2716,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     216,
+     1376,
+     1214
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1214,
+     1376,
+     1806
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1806,
+     1376,
+     2567
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2567,
+     1376,
+     3482
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3482,
+     1376,
+     4400
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     208,
+     2716,
+     1213
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     1213,
+     2716,
+     2126
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2126,
+     2716,
+     2457
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2457,
+     2716,
+     3534
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     3534,
+     2716,
+     4400
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARISTOTELES.||ARISTOTELES.}}",
+   "c1s1": "position of the principal part of his written works. To this period also must be assigned his important labours in experimental knowledge, especially in the history of animals, wherein he was assisted, as we have already said, by the munificent liberality of Alexander. Subsequently, however, the philosopher appears to have fallen under the displeasure of his royal pupil and patron, in consequence of having expressed, in rather free terms, his disapprobation of the changed habits of the king. (''Diog. Laert.'', 5, 10.—''Plut.'', ''Vit. Alex.'', 55.) The charge has even been brought against him, that he furnished Antipater with the poison by which Alexander was believed to have been taken off. (''Plut.'', ''Vit. Alex.'', 77.)—At the close of this period, Aristotle retired to Chalcis with a few of his disciples, in order, it is said, to escape a fate similar to that of Socrates, a charge of impiety having been, in like manner, brought against him. (''Ritter'', p. 10, ''note''.) He died at Chal-",
+   "c1s2": "cis not long after this, at the age of 63. It is pretended by some that he took poison, from the fear of being pursued by the Athenians; while others relate a still more idle tale, of his having thrown himself into the waters of the Euripus (''vid.'' Euripus); it is most probable, however, that his death was the effect of premature decay, in consequence of excessive watchfulness and application. His body was interred at Stagira, where his memory was honoured with an altar and a tomb. Aristotle was twice married. By his second wife he had a son named Nicomachus, to whom he",
+   "c1s3": "addressed his “Greater Morals.” His person was slender; he had small eyes, and a shrill voice; and when he was young, hesitated in his speech. He endeavoured to supply the defects of his natural form by an attention to dress, and commonly appeared in a costly habit, with his beard shaven, his hair cut, and rings on his fingers. (''Diog. Laert.'', 5, 1.—''Vit. Aristot.'', ''ap. Menag.'', ''fin.'') Concerning his character, nothing can be more contradictory than the accounts of different writers; some making him a model of every virtue, others the most infamous of human beings. (''Athen.'', 13, p. 566, ''e.''—''Ritter'', p. 8, ''note.'') The truth appears to be, that his virtues were neither of that exalted kind which command admiration, nor his faults so",
+   "c1s4": "highly criminal as not to admit of some apology.—Aristotle possessed in a high degree the talents of discrimination and analysis, added to the most astonishing knowledge of books and the works of nature. To the latter, more especially, he devoted himself. He rejected the doctrine of ideas, maintaining that all our impressions and thoughts, and even the highest efforts of the understanding, are the fruit of experience. The Peripatetic is the great intellectual school of antiquity. In Aristotle we see the calm and sober inquirer, who does not, like Plato, pursue a lofty ideal, but keeps carefully in view the proximately practicable, and is not easily misled into any extravagance either of language or thought. In Aristotle we have the cold inquirer, and little more. Rarely, if ever, does he step aside to consider the bond which connects the science of the universal and of nature with the human intellect",
+   "c1s5": "and will. Consequently, his works have none of that impressiveness which constitutes the principal charm of Plato’s writings. It is true, we only possess a portion of his writings, and the very portion which is designedly free from all accessory matter and embellishment. Nevertheless, the very manner in which this portion is treated, sufficiently proves that Aristotle, even if his mind were not wholly alien from every poetical element, was unable to combine the sober results of science with a lively imagination.—The school of Aristotle has been termed the ''intellectual'' school, with reference to his doctrines; the school of ''experience'', as looking without; and, in a moral point of view, the school of ''expediency'' or ''prudence'', as finding the rule of moral conduct in the result of actions.—Philosophy, according to Aristotle, is science arising out of the love of",
+   "c2s1": "knowledge, or knowledge according to certain principles. These principles cannot, of themselves, be regarded as objects of science, in so far as they are known previously to science (''Anal. Post.'', 1, 1.—''Eth. Nic.'', 5, 3); but they must be viewed as certain and fixed, and unable to be subjected to any scientific procedure. Accordingly, he assumes an immediate cognition, which he distinguishes from science in the strict sense, though he calls it certainty, and assigns it to science in a wider sense, or, rather, to wisdom and to reason. Aristotle’s mode of deriving knowledge is from externals, Plato’s from internals. According to the former, we obtain the knowledge of ''particulars'' immediately through the senses, while we acquire the ''universal'' (τὰ καθ' ὅλου) mediately through experience and logic. Plato, on the contrary, began with universals, and reasoned downward. In this we have the leading difference between the two schools.",
+   "c2s2": "In the system of Aristotle, logic is the ὄργανον, the instrument by which all general knowledge is obtained. Hence the importance of logic in the peripatetic school. Logic, however, is only the instrument of science or philosophy, ''quoad formam'', for it is experience that must supply the matter to be worked upon, and wrought into general principles. By his works comprehended under the title of ''Organum'', Aristotle has rendered the greatest service to logic, as the science which would establish the ''formal'' part of reasoning, and elucidate its theory; and he ought not to be made responsible for the abuse, which afterward prevailed, of this same art among his later followers, the schoolmen. The error into which they fell was to make logic capable of supplying not only the ''form'', but even the ''matter'', of argumentation; in other words, to consider it an instrument that could of itself discover the truth.—",
+   "c2s3": "Aristotle, more than any other philosopher, enlarged the limits of philosophy. He comprised therein all the sciences (rational, empirical, or mixed), with the single exception of history; and he appears to have divided it, as a whole, into Logic, Physics, and Ethics, or speculative and practical. Aristotle’s τὰ Φυσικά is not",
+   "c2s4": "equivalent to ''Physics'' in the modern acceptation of the term, but has a much wider range, comprehending the nature of all beings, and not confined to mere material ones. Under this head, therefore, the nature of Deity comes in for consideration. But, in treating this topic, Aristotle fell from the high and lofty teaching of his master Plato, and taught the existence of deity in a lower sense, without any of those attributes which may be said to constitute his very nature. With him, Nature is a great machine, the first spring of which is Deity. He says nothing of the Supreme Being; he speaks of him merely as a first cause of movements, itself unmoved (τὸ πρῶτον κινοῦν ἀκίνητον).—Aristotle has been accused of being an atheist and a necessitarian. The Christian fathers rejected his philosophy on the ground of atheism, because he taught that the world was eternal. His doctrine, however, would not seem to be in reality an atheistic one. He taught that Creation was not within the limits of time: that the essential nature of Deity was cause. Now if the",
+   "c2s5": "cause be eternal, the effect must be eternal, and there never would be a time when Creation did not exist. It is evident that in this he did not mean to teach atheism. He is more justly chargeable with being a necessitarian, since all his reasonings on the Deity make him the first spring of the great machine of nature.—With regard to man, he likewise taught a less lofty doctrine than Plato. He makes the soul distinct from the body, but considered as its form (εἶδος or ἐντελεχεία), it is inseparable therefrom. He says little with regard to the immortality of the soul, and a future state of rewards and punishments; and has even by some been charged with materialism. A perfect unity of plan prevails through his Ethics, Politics, and Economics. Both the latter have for their end to show"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15864,
+    "output_tokens": 3209,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARISTOTELES.||ARISTOTELES.}}</noinclude>position of the principal part of his written works. To this period also must be assigned his important labours in experimental knowledge, especially in the history of animals, wherein he was assisted, as we have already said, by the munificent liberality of Alexander. Subsequently, however, the philosopher appears to have fallen under the displeasure of his royal pupil and patron, in consequence of having expressed, in rather free terms, his disapprobation of the changed habits of the king. (''Diog. Laert.'', 5, 10.—''Plut.'', ''Vit. Alex.'', 55.) The charge has even been brought against him, that he furnished Antipater with the poison by which Alexander was believed to have been taken off. (''Plut.'', ''Vit. Alex.'', 77.)—At the close of this period, Aristotle retired to Chalcis with a few of his disciples, in order, it is said, to escape a fate similar to that of Socrates, a charge of impiety having been, in like manner, brought against him. (''Ritter'', p. 10, ''note''.) He died at Chalcis not long after this, at the age of 63. It is pretended by some that he took poison, from the fear of being pursued by the Athenians; while others relate a still more idle tale, of his having thrown himself into the waters of the Euripus (''vid.'' Euripus); it is most probable, however, that his death was the effect of premature decay, in consequence of excessive watchfulness and application. His body was interred at Stagira, where his memory was honoured with an altar and a tomb. Aristotle was twice married. By his second wife he had a son named Nicomachus, to whom he addressed his “Greater Morals.” His person was slender; he had small eyes, and a shrill voice; and when he was young, hesitated in his speech. He endeavoured to supply the defects of his natural form by an attention to dress, and commonly appeared in a costly habit, with his beard shaven, his hair cut, and rings on his fingers. (''Diog. Laert.'', 5, 1.—''Vit. Aristot.'', ''ap. Menag.'', ''fin.'') Concerning his character, nothing can be more contradictory than the accounts of different writers; some making him a model of every virtue, others the most infamous of human beings. (''Athen.'', 13, p. 566, ''e.''—''Ritter'', p. 8, ''note.'') The truth appears to be, that his virtues were neither of that exalted kind which command admiration, nor his faults so highly criminal as not to admit of some apology.—Aristotle possessed in a high degree the talents of discrimination and analysis, added to the most astonishing knowledge of books and the works of nature. To the latter, more especially, he devoted himself. He rejected the doctrine of ideas, maintaining that all our impressions and thoughts, and even the highest efforts of the understanding, are the fruit of experience. The Peripatetic is the great intellectual school of antiquity. In Aristotle we see the calm and sober inquirer, who does not, like Plato, pursue a lofty ideal, but keeps carefully in view the proximately practicable, and is not easily misled into any extravagance either of language or thought. In Aristotle we have the cold inquirer, and little more. Rarely, if ever, does he step aside to consider the bond which connects the science of the universal and of nature with the human intellect and will. Consequently, his works have none of that impressiveness which constitutes the principal charm of Plato’s writings. It is true, we only possess a portion of his writings, and the very portion which is designedly free from all accessory matter and embellishment. Nevertheless, the very manner in which this portion is treated, sufficiently proves that Aristotle, even if his mind were not wholly alien from every poetical element, was unable to combine the sober results of science with a lively imagination.—The school of Aristotle has been termed the ''intellectual'' school, with reference to his doctrines; the school of ''experience'', as looking without; and, in a moral point of view, the school of ''expediency'' or ''prudence'', as finding the rule of moral conduct in the result of actions.—Philosophy, according to Aristotle, is science arising out of the love of knowledge, or knowledge according to certain principles. These principles cannot, of themselves, be regarded as objects of science, in so far as they are known previously to science (''Anal. Post.'', 1, 1.—''Eth. Nic.'', 5, 3); but they must be viewed as certain and fixed, and unable to be subjected to any scientific procedure. Accordingly, he assumes an immediate cognition, which he distinguishes from science in the strict sense, though he calls it certainty, and assigns it to science in a wider sense, or, rather, to wisdom and to reason. Aristotle’s mode of deriving knowledge is from externals, Plato’s from internals. According to the former, we obtain the knowledge of ''particulars'' immediately through the senses, while we acquire the ''universal'' (τὰ καθ' ὅλου) mediately through experience and logic. Plato, on the contrary, began with universals, and reasoned downward. In this we have the leading difference between the two schools. In the system of Aristotle, logic is the ὄργανον, the instrument by which all general knowledge is obtained. Hence the importance of logic in the peripatetic school. Logic, however, is only the instrument of science or philosophy, ''quoad formam'', for it is experience that must supply the matter to be worked upon, and wrought into general principles. By his works comprehended under the title of ''Organum'', Aristotle has rendered the greatest service to logic, as the science which would establish the ''formal'' part of reasoning, and elucidate its theory; and he ought not to be made responsible for the abuse, which afterward prevailed, of this same art among his later followers, the schoolmen. The error into which they fell was to make logic capable of supplying not only the ''form'', but even the ''matter'', of argumentation; in other words, to consider it an instrument that could of itself discover the truth.— Aristotle, more than any other philosopher, enlarged the limits of philosophy. He comprised therein all the sciences (rational, empirical, or mixed), with the single exception of history; and he appears to have divided it, as a whole, into Logic, Physics, and Ethics, or speculative and practical. Aristotle’s τὰ Φυσικά is not equivalent to ''Physics'' in the modern acceptation of the term, but has a much wider range, comprehending the nature of all beings, and not confined to mere material ones. Under this head, therefore, the nature of Deity comes in for consideration. But, in treating this topic, Aristotle fell from the high and lofty teaching of his master Plato, and taught the existence of deity in a lower sense, without any of those attributes which may be said to constitute his very nature. With him, Nature is a great machine, the first spring of which is Deity. He says nothing of the Supreme Being; he speaks of him merely as a first cause of movements, itself unmoved (τὸ πρῶτον κινοῦν ἀκίνητον).—Aristotle has been accused of being an atheist and a necessitarian. The Christian fathers rejected his philosophy on the ground of atheism, because he taught that the world was eternal. His doctrine, however, would not seem to be in reality an atheistic one. He taught that Creation was not within the limits of time: that the essential nature of Deity was cause. Now if the cause be eternal, the effect must be eternal, and there never would be a time when Creation did not exist. It is evident that in this he did not mean to teach atheism. He is more justly chargeable with being a necessitarian, since all his reasonings on the Deity make him the first spring of the great machine of nature.—With regard to man, he likewise taught a less lofty doctrine than Plato. He makes the soul distinct from the body, but considered as its form (εἶδος or ἐντελεχεία), it is inseparable therefrom. He says little with regard to the immortality of the soul, and a future state of rewards and punishments; and has even by some been charged with materialism. A perfect unity of plan prevails through his Ethics, Politics, and Economics. Both the latter have for their end to show<noinclude><references/></noinclude>"
+}

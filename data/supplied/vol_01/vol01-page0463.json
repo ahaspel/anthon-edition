@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 463,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n462",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n462",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2595,
+     218
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     218,
+     1384,
+     1268
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1268,
+     1384,
+     2348
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2348,
+     1384,
+     3156
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3156,
+     1384,
+     4228
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4228,
+     1384,
+     4379
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     217,
+     2595,
+     837
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     837,
+     2595,
+     1865
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     1865,
+     2595,
+     2889
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     2889,
+     2595,
+     3955
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     3955,
+     2595,
+     4379
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DIO||DIONYSIUS.}}",
+   "c1s1": "dramatic exhibitions of the Athenians took place. An account of these festivals, which were four in number, will be found under the article Theatrum, § 2.\n\n{{sc|Dionysĭas}}, a town of Egypt, situate at the south-western extremity of the Lake Mœris. It is now called ''Beled-Kerun'', or, according to some, ''Scobha''. (''Ptol.'')\n\n{{sc|Dionysopŏlis}}, I. a town of Lower Mœsia, in the vicinity of the Euxine Sea. Pliny says that it was also called Crunos, but Pomponius Mela (2, 2) makes Crunos the port of Dionysopolis. The modern name is ''Dinysipoli.''—II. A city of India, supposed by Mannert to be the same with the modern ''Nagar'', or ''Nughr'', on the western bank of the river ''Cow''. Mannert does not consider it to have been the same with the ancient city of Nyssa, but makes the position of the latter more to the north. (''Geogr.'', vol. 5, p. 142.)\n\n{{sc|Dionysĭus}} I., or the Elder, a celebrated tyrant of Syracuse, raised to that high rank from the station of a simple citizen, was born in this same city 430 B.C.",
+   "c1s2": "He was son-in-law to Hermocrates, who, having been banished by an adverse party, attempted to return by force of arms, and was killed in the action. Dionysius was dangerously wounded, but he recovered, and was afterward recalled. In time he procured himself to be nominated one of the generals, and, under pretence of raising a force sufficient to resist the Carthaginians, he obtained a decree for recalling all the exiles, to whom he gave arms. Being sent to the relief of Gela, then besieged by the Carthaginians, he effected nothing against the enemy, pretending that he was not seconded by the other commanders; and his friends suggested, that, in order to save the state, the supreme power ought to be confided to one man, reminding the people of the times of Gelon, who had defeated the Carthaginian host, and given peace to Sicily. The general assembly therefore proclaimed Dionysius supreme chief of the republic about 405 B.C., when he was twenty-five years of age. He increased the pay of the soldiers, enlisted new ones, and, under pretence",
+   "c1s3": "of a conspiracy against his person, formed a guard of mercenaries. He then proceeded to the relief of Gela, but failed in the attack on the Carthaginian camp: he however penetrated into the town, the inhabitants of which he advised to leave it quietly in the night under the escort of his troops. On his retreat he persuaded those of Camarina to do the same. This raised suspicions among his troops, and a party of horsemen, riding on before the rest, raised, on their arrival at Syracuse, an insurrection against Dionysius, plundered his house, and treated his wife so cruelly that she died in consequence. Dionysius, with a chosen body, followed close after, set fire to the gate of Acradina, forced his way into the city, put to death the leaders of the revolt, and remained undisputed possessor of the su-",
+   "c1s4": "preme power. The Carthaginians, being afflicted by a pestilence, made proposals of peace, which were accepted by Dionysius, and he then applied himself to fortifying Syracuse, and especially the island of Ortygia, which he made his stronghold, and which he peopled entirely with his trusty partisans and mercenaries, by the aid of whom he put down several revolts. After reducing beneath his sway the towns of Leontini, Catana, and Naxus, he engaged in a new war with Carthage, in which he met with the most brilliant success, making himself master of numerous towns in Sicily, and becoming eventually feared both in Italy and Sicily, to the dominion of both of which countries he seems at one time to have aspired. In order to raise money, he allied himself with the Illyrians, and proposed to them the joint plunder of the temple of Delphi: the enterprise, however, failed. He then plundered several temples, such as that of Proserpina at Locri; and as he sailed back with the plunder, with a fair wind, he, who was a humourist in his way, ob-",
+   "c1s5": "served to his friends, “You see how the immortal gods favour sacrilege.” Having carried off a golden mantle",
+   "c2s1": "from a statue of Jupiter, consecrated by Gelon out of the spoils of the Carthaginians, he replaced it by a woollen garment, saying that this was more suited to the vicissitudes of the seasons. He also took away a golden beard from Æsculapius, observing that it was not becoming for the son of a beardless father (Apollo) to make a display of his own beard. He likewise appropriated to himself the silver tables and golden vases and crowns in the temples, saying he would make use of the bounty of the gods. (''Cic.'', ''N. D.'', 3, 34.—''Ælian'', ''V. H.'', 1, 20.) He also made a descent with a fleet",
+   "c2s2": "on the coast of Etruria, and plundered the temple at Cære or Agylla of 1000 talents. With these resources he was preparing himself for a new expedition to Italy, when a fresh Carthaginian armament landed in Sicily, 383 B.C., and defeated Dionysius, whose brother Leptines fell in the battle. A peace followed, of which Carthage dictated the conditions. The boundary of the two states was fixed at the river Halycus, and Dionysius had to pay 1000 talents for the expenses of the war. This peace lasted fourteen years, during which Dionysius remained the undisturbed ruler of Syracuse, and one half of Sicily, with part of southern Italy. He sent colonies to the coasts of the Adriatic, and his fleets navigated both seas. Twice he sent assistance to his old ally, Sparta; once against the Athenians, 374 B.C., and again in 369, after the battle of Leuctra, when the Spartans were hard pressed by Epaminondas. Meantime the court of Dionysius was frequented by many distinguished men, philosophers, and",
+   "c2s3": "poets. Plato is said to have been among the former, being invited by Dion, the brother-in-law of Dionysius; but the philosopher’s declamations against tyranny led to his being sent away from Syracuse. The poets fared little better, as Dionysius himself aspired to poetical fame, for which, however, he was not so well qualified as for political success. Those who did not praise his verses were in danger of being led to prison. Dionysius twice sent some of his poems to be recited at the Olympic games, but they were hissed by the assembly. He was more successful at Athens. A tragedy of his obtained the prize, and the news of his success almost turned his brain. He had just concluded a fresh truce with the Carthaginians, after having made an unsuccessful attack on Lilybæum, at the expiration of the fourteen years' peace; and he now gave himself up to rejoicings and feastings for his poetical triumph. In a debauch with his friends, he ate and drank so intemperately that he fell senseless, and",
+   "c2s4": "soon after died (some say he was poisoned by his physicians, at the instigation of his son), B.C. 367, in the 63d year of his age, having been tyrant of Syracuse thirty-eight years. After the death of his first wife, he married two wives at once, namely, Doris of Locri, and Aristæneta, daughter of Hipparinus, of Syracuse: by these women he had seven children, of whom Dionysius, his elder son by Doris, succeeded him in the sovereignty.—Dionysius was a clever statesman, and generally successful in his undertakings. He did much to strengthen and extend the power of Syracuse, and it was probably owing to him that all Sicily did not fall into the hands of the Carthaginians. He was unscrupulous, rapacious, and vindictive, but several of the stories stated of his cruelty and suspicious temper appear improbable, or at least exaggerated. The works of Philistus, who had written his life, and who is praised by Cicero, are lost. Diodorus, who is our principal remaining authority concerning Dionysius, lived nearly three centuries after, and was not a criti-",
+   "c2s5": "cal writer. The government of Dionysius, like that of many others who are styled tyrants in ancient history, was not a despotism; it resembled rather that of the first Medici, and other leaders of the Italian republics in the middle ages, or that of the stadtholders in Holland. The popular forms still remained, and we find Dionysius repeatedly convoking the assembly of the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15254,
+    "output_tokens": 3167,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DIO||DIONYSIUS.}}</noinclude>dramatic exhibitions of the Athenians took place. An account of these festivals, which were four in number, will be found under the article Theatrum, § 2.\n\n{{sc|Dionysĭas}}, a town of Egypt, situate at the south-western extremity of the Lake Mœris. It is now called ''Beled-Kerun'', or, according to some, ''Scobha''. (''Ptol.'')\n\n{{sc|Dionysopŏlis}}, I. a town of Lower Mœsia, in the vicinity of the Euxine Sea. Pliny says that it was also called Crunos, but Pomponius Mela (2, 2) makes Crunos the port of Dionysopolis. The modern name is ''Dinysipoli.''—II. A city of India, supposed by Mannert to be the same with the modern ''Nagar'', or ''Nughr'', on the western bank of the river ''Cow''. Mannert does not consider it to have been the same with the ancient city of Nyssa, but makes the position of the latter more to the north. (''Geogr.'', vol. 5, p. 142.)\n\n{{sc|Dionysĭus}} I., or the Elder, a celebrated tyrant of Syracuse, raised to that high rank from the station of a simple citizen, was born in this same city 430 B.C. He was son-in-law to Hermocrates, who, having been banished by an adverse party, attempted to return by force of arms, and was killed in the action. Dionysius was dangerously wounded, but he recovered, and was afterward recalled. In time he procured himself to be nominated one of the generals, and, under pretence of raising a force sufficient to resist the Carthaginians, he obtained a decree for recalling all the exiles, to whom he gave arms. Being sent to the relief of Gela, then besieged by the Carthaginians, he effected nothing against the enemy, pretending that he was not seconded by the other commanders; and his friends suggested, that, in order to save the state, the supreme power ought to be confided to one man, reminding the people of the times of Gelon, who had defeated the Carthaginian host, and given peace to Sicily. The general assembly therefore proclaimed Dionysius supreme chief of the republic about 405 B.C., when he was twenty-five years of age. He increased the pay of the soldiers, enlisted new ones, and, under pretence of a conspiracy against his person, formed a guard of mercenaries. He then proceeded to the relief of Gela, but failed in the attack on the Carthaginian camp: he however penetrated into the town, the inhabitants of which he advised to leave it quietly in the night under the escort of his troops. On his retreat he persuaded those of Camarina to do the same. This raised suspicions among his troops, and a party of horsemen, riding on before the rest, raised, on their arrival at Syracuse, an insurrection against Dionysius, plundered his house, and treated his wife so cruelly that she died in consequence. Dionysius, with a chosen body, followed close after, set fire to the gate of Acradina, forced his way into the city, put to death the leaders of the revolt, and remained undisputed possessor of the supreme power. The Carthaginians, being afflicted by a pestilence, made proposals of peace, which were accepted by Dionysius, and he then applied himself to fortifying Syracuse, and especially the island of Ortygia, which he made his stronghold, and which he peopled entirely with his trusty partisans and mercenaries, by the aid of whom he put down several revolts. After reducing beneath his sway the towns of Leontini, Catana, and Naxus, he engaged in a new war with Carthage, in which he met with the most brilliant success, making himself master of numerous towns in Sicily, and becoming eventually feared both in Italy and Sicily, to the dominion of both of which countries he seems at one time to have aspired. In order to raise money, he allied himself with the Illyrians, and proposed to them the joint plunder of the temple of Delphi: the enterprise, however, failed. He then plundered several temples, such as that of Proserpina at Locri; and as he sailed back with the plunder, with a fair wind, he, who was a humourist in his way, observed to his friends, “You see how the immortal gods favour sacrilege.” Having carried off a golden mantle from a statue of Jupiter, consecrated by Gelon out of the spoils of the Carthaginians, he replaced it by a woollen garment, saying that this was more suited to the vicissitudes of the seasons. He also took away a golden beard from Æsculapius, observing that it was not becoming for the son of a beardless father (Apollo) to make a display of his own beard. He likewise appropriated to himself the silver tables and golden vases and crowns in the temples, saying he would make use of the bounty of the gods. (''Cic.'', ''N. D.'', 3, 34.—''Ælian'', ''V. H.'', 1, 20.) He also made a descent with a fleet on the coast of Etruria, and plundered the temple at Cære or Agylla of 1000 talents. With these resources he was preparing himself for a new expedition to Italy, when a fresh Carthaginian armament landed in Sicily, 383 B.C., and defeated Dionysius, whose brother Leptines fell in the battle. A peace followed, of which Carthage dictated the conditions. The boundary of the two states was fixed at the river Halycus, and Dionysius had to pay 1000 talents for the expenses of the war. This peace lasted fourteen years, during which Dionysius remained the undisturbed ruler of Syracuse, and one half of Sicily, with part of southern Italy. He sent colonies to the coasts of the Adriatic, and his fleets navigated both seas. Twice he sent assistance to his old ally, Sparta; once against the Athenians, 374 B.C., and again in 369, after the battle of Leuctra, when the Spartans were hard pressed by Epaminondas. Meantime the court of Dionysius was frequented by many distinguished men, philosophers, and poets. Plato is said to have been among the former, being invited by Dion, the brother-in-law of Dionysius; but the philosopher’s declamations against tyranny led to his being sent away from Syracuse. The poets fared little better, as Dionysius himself aspired to poetical fame, for which, however, he was not so well qualified as for political success. Those who did not praise his verses were in danger of being led to prison. Dionysius twice sent some of his poems to be recited at the Olympic games, but they were hissed by the assembly. He was more successful at Athens. A tragedy of his obtained the prize, and the news of his success almost turned his brain. He had just concluded a fresh truce with the Carthaginians, after having made an unsuccessful attack on Lilybæum, at the expiration of the fourteen years' peace; and he now gave himself up to rejoicings and feastings for his poetical triumph. In a debauch with his friends, he ate and drank so intemperately that he fell senseless, and soon after died (some say he was poisoned by his physicians, at the instigation of his son), B.C. 367, in the 63d year of his age, having been tyrant of Syracuse thirty-eight years. After the death of his first wife, he married two wives at once, namely, Doris of Locri, and Aristæneta, daughter of Hipparinus, of Syracuse: by these women he had seven children, of whom Dionysius, his elder son by Doris, succeeded him in the sovereignty.—Dionysius was a clever statesman, and generally successful in his undertakings. He did much to strengthen and extend the power of Syracuse, and it was probably owing to him that all Sicily did not fall into the hands of the Carthaginians. He was unscrupulous, rapacious, and vindictive, but several of the stories stated of his cruelty and suspicious temper appear improbable, or at least exaggerated. The works of Philistus, who had written his life, and who is praised by Cicero, are lost. Diodorus, who is our principal remaining authority concerning Dionysius, lived nearly three centuries after, and was not a critical writer. The government of Dionysius, like that of many others who are styled tyrants in ancient history, was not a despotism; it resembled rather that of the first Medici, and other leaders of the Italian republics in the middle ages, or that of the stadtholders in Holland. The popular forms still remained, and we find Dionysius repeatedly convoking the assembly of the<noinclude><references/></noinclude>"
+}

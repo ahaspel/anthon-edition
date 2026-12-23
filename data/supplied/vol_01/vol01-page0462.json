@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 462,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n461",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n461",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1400,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     19,
+     0,
+     2716,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     195,
+     1329,
+     1094
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     1094,
+     1329,
+     1686
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     1686,
+     1329,
+     2763
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     2763,
+     1329,
+     3619
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     3619,
+     1329,
+     4366
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     194,
+     2716,
+     1255
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     1255,
+     2716,
+     2333
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     2333,
+     2716,
+     2922
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     2922,
+     2716,
+     3833
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     3833,
+     2716,
+     4366
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DION.||DIO}}",
+   "c1s1": "a Roman senator, was born A.D. 155, in Bithynia. His true name was Cassius, but he assumed the other two names, as being descended on the mother’s side from Dion Chrysostom. Thus, though he was on his mother’s side of Greek descent, and though, in his writings, he adopted the then prevailing language of his native province, namely, the Greek, he must nevertheless be considered as a Roman. Dio Cassius passed the greater part of his life in public employments. He was a senator under Commodus; governor of Smyrna after the death of Septimius Severus; for he had displeased this monarch, and held no office, consequently, during the life of the latter; and afterward consul, as also proconsul in Africa and Pannonia. Alexander Severus entertained the highest esteem for him, and made him consul for the second time, with",
+   "c1s2": "himself, though the prætorian guards, irritated against him on account of his severity, had demanded his life. When advanced in years, he returned to his native country. Dion published a Roman history, in eighty books, the fruit of his researches and labours for the space of twenty-two years. It embraced a period of 983 years, extending from the arrival of Æneas in Italy, and the subsequent founding of Rome, to A.D. 229. Down to the time of Julius Cæsar, he only gives a summary of events; after this, he enters somewhat more into details; and from the time of Com-",
+   "c1s3": "modus he is very circumstantial in relating what passed under his own eyes. We have fragments remaining of the first 36 books: but there is a considerable portion of the 35th book, on the war of Lucullus against Mithradates, and of the 36th, on the war with the pirates, and the expedition of Pompey against the King of Pontus. The books that follow, to the 54th inclusive, are nearly all entire: they comprehend a period from B.C. 65 to B.C. 10, or from the eastern campaign of Pompey, and the death of Mithradates, to the death of Agrippa. The 55th book has a considerable gap in it. The 56th to the 60th, both included, which comprehend the period from A.D. 9 to A.D. 54, are complete, and contain the events from the defeat of Varus in Germany to the reign of Claudius. Of the following 20 books we have only fragments, and the meager abridgment of Xiphilinus. The 80th or last book comprehends the period from A.D. 222 to A.D. 229, in the reign of Alexander Severus. The abridgment of Xiphilinus, as now extant, commences with the 35th, and continues to the",
+   "c1s4": "end of the 80th book. It is a very indifferent performance, and was made by order of the Emperor Michael Ducas: the abbreviator, Xiphilinus, was a monk of the eleventh century.—The fragments of the first 36 books, as now collected, are of three kinds. 1. ''Fragmenta Valesiana:'' such as were dispersed throughout various writers, scholiasts, grammarians, lexicographers, &c., and were collected by Henri de Valois. 2. ''Fragmenta Peiresciana:'' comprising large extracts, found in the section entitled “Of Virtues and Vices,” in the great collection or portative library compiled by order of Constantine VI., Porphyrogenitus. The manuscript of this belonged to Peiresc. 3. The fragments of the first 34 books, preserved in the second section of the same work of Constantine’s, entitled “Of Embassies.” T’ese are known under",
+   "c1s5": "the name of ''Fragmenta Ursiniana'', because the manuscript containing them was found in Sicily by Fulvio Orsini. 4. ''Excerpta Vaticana'', by Mai, which contain fragments of books 1–35, and 61–80, and which have been published in the second volume of the ''Scriptorum Nova Collectio'', p. 135, ''seqq''. To these are added the fragments of an unknown continuator of Dion (p. 234–246), which go down to the time of Constantine. Other fragments from Dion belong chiefly to the first 35 books, also published in the same collection (p. 527, ''seqq''.), were found by Mai in two Vatican MSS., which contain a sylloge or collection made by Maximus Planudes. The annals of Zonaras also contain",
+   "c2s1": "numerous extracts from Dion. Dion has taken Polybius for his model; but the imitator is comparable with his original neither as respects arrangement and the distribution of materials, nor in soundness of views, and just and accurate reasoning. His style is generally clear, though there are occasionally obscure passages, where there appears to be no corruption of the text. His diligence is unquestionable, and, from his opportunities, he was well acquainted with the circumstances of the empire during the period for which he is a contemporary authority; and, indeed, we may assign a high value to his history of the whole period from the time of Augustus to his own age. Nor is his work without value for the earlier periods of Roman history, in which, though he has fallen into errors, like all the Greek and Roman writers who have handled the same obscure subject, he still enables us to correct some erroneous statements of Livy and Dionysius.—The best edition is that of Fabricius, com-",
+   "c2s2": "pleted by Reimar, ''Hamb.'', 2 vols. folio, 1751. Notwithstanding, however, the labours of these editors, a new critical edition is much wanted, both from the scarcity of the edition just mentioned, and the fact that the manuscripts have not been collated with sufficient care. The small Tauchnitz edition, 4 vols. 16mo, contains all the fragments. A very useful edition appeared in 1824–1825, by Sturz, from the Leipsic press, 8 vols. 8vo, which some even prefer to the edition of Fabricius and Reimar. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 180, ''seqq.''—''Hoffmann'', ''Lex. Bibliograph.'', vol. 1. p. 250.)—III. Surnamed Chrysostomus, or the Golden-mouthed, on account of the beauty of his style, was a native of Prusa, in Bithynia, and a sophist and stoic. He was in Egypt when Vespasian, who had been proclaimed emperor by his own army, came there, and he was consulted by that prince on the proper course to be adopted under the circumstances. Dion had the candour, or, as some may think, the want of judgment, to advise him to restore the re-",
+   "c2s3": "public. Afterward he resided for years at Rome, till one of his friends having engaged in a conspiracy against Domitian, Dion, fearing for himself, fled to the modern Moldavia, where he remained till the tyrant’s death, labouring for his subsistence with his own hands, and possessing no books but the Phædon of Plato, and Demosthenes' περὶ Παραπρεσβείας. Domitian having been assassinated, the legions quartered on the Danube were about to revolt, when Dion got upon an altar, and harangued them so effectually that they submitted to the decision of the senate. Dion was in",
+   "c2s4": "high favour with Nerva and Trajan, and, when the latter triumphed after his Dacian victories, the orator sat in the emperor’s car in the procession. He returned to Bithynia, where he spent the remainder of his life. Accusations of peculation and treason were brought against him, but rejected as frivolous. He died at an advanced age, but it is not known in what year. We have eighty orations attributed to him, which are very prettily written, but not of much intrinsic value. The best edition is that of Reiske, 2 vols. 8vo, ''Lips.'', 1784 (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 210, ''seqq.'')\n\n{{sc|Dionæa}}, a surname of Venus, as the daughter of Dione.\n\n{{sc|Diōne}}, a nymph, daughter of Nereus and Doris. She was mother of Venus by Jupiter, according to Homer (''Il.'', 5, 370). Dione, according to Knight, is the female ΔΙΣ, or ΖΕΥΣ, and therefore associated",
+   "c2s5": "with him in the most ancient temple of Greece at Dodona. (''Inquiry into the Symb. Lang.'', &c., § 43.—''Class. Journ.'', vol. 23, p. 234.—Compare ''Buttmann'', ''Mythologus'', vol. 1, p. 7, and ''Constant'', ''de la Religeon'', vol. 2, p. 335, ''in notis''.)\n\n{{sc|Dionysĭa}}, festivals held in honour of the god Dionysus or Bacchus. The most important of these were held at Athens and in Attica; and these derive their importance from their being the occasion on which the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15668,
+    "output_tokens": 3811,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DION.||DIO}}</noinclude>a Roman senator, was born A.D. 155, in Bithynia. His true name was Cassius, but he assumed the other two names, as being descended on the mother’s side from Dion Chrysostom. Thus, though he was on his mother’s side of Greek descent, and though, in his writings, he adopted the then prevailing language of his native province, namely, the Greek, he must nevertheless be considered as a Roman. Dio Cassius passed the greater part of his life in public employments. He was a senator under Commodus; governor of Smyrna after the death of Septimius Severus; for he had displeased this monarch, and held no office, consequently, during the life of the latter; and afterward consul, as also proconsul in Africa and Pannonia. Alexander Severus entertained the highest esteem for him, and made him consul for the second time, with himself, though the prætorian guards, irritated against him on account of his severity, had demanded his life. When advanced in years, he returned to his native country. Dion published a Roman history, in eighty books, the fruit of his researches and labours for the space of twenty-two years. It embraced a period of 983 years, extending from the arrival of Æneas in Italy, and the subsequent founding of Rome, to A.D. 229. Down to the time of Julius Cæsar, he only gives a summary of events; after this, he enters somewhat more into details; and from the time of Commodus he is very circumstantial in relating what passed under his own eyes. We have fragments remaining of the first 36 books: but there is a considerable portion of the 35th book, on the war of Lucullus against Mithradates, and of the 36th, on the war with the pirates, and the expedition of Pompey against the King of Pontus. The books that follow, to the 54th inclusive, are nearly all entire: they comprehend a period from B.C. 65 to B.C. 10, or from the eastern campaign of Pompey, and the death of Mithradates, to the death of Agrippa. The 55th book has a considerable gap in it. The 56th to the 60th, both included, which comprehend the period from A.D. 9 to A.D. 54, are complete, and contain the events from the defeat of Varus in Germany to the reign of Claudius. Of the following 20 books we have only fragments, and the meager abridgment of Xiphilinus. The 80th or last book comprehends the period from A.D. 222 to A.D. 229, in the reign of Alexander Severus. The abridgment of Xiphilinus, as now extant, commences with the 35th, and continues to the end of the 80th book. It is a very indifferent performance, and was made by order of the Emperor Michael Ducas: the abbreviator, Xiphilinus, was a monk of the eleventh century.—The fragments of the first 36 books, as now collected, are of three kinds. 1. ''Fragmenta Valesiana:'' such as were dispersed throughout various writers, scholiasts, grammarians, lexicographers, &c., and were collected by Henri de Valois. 2. ''Fragmenta Peiresciana:'' comprising large extracts, found in the section entitled “Of Virtues and Vices,” in the great collection or portative library compiled by order of Constantine VI., Porphyrogenitus. The manuscript of this belonged to Peiresc. 3. The fragments of the first 34 books, preserved in the second section of the same work of Constantine’s, entitled “Of Embassies.” T’ese are known under the name of ''Fragmenta Ursiniana'', because the manuscript containing them was found in Sicily by Fulvio Orsini. 4. ''Excerpta Vaticana'', by Mai, which contain fragments of books 1–35, and 61–80, and which have been published in the second volume of the ''Scriptorum Nova Collectio'', p. 135, ''seqq''. To these are added the fragments of an unknown continuator of Dion (p. 234–246), which go down to the time of Constantine. Other fragments from Dion belong chiefly to the first 35 books, also published in the same collection (p. 527, ''seqq''.), were found by Mai in two Vatican MSS., which contain a sylloge or collection made by Maximus Planudes. The annals of Zonaras also contain numerous extracts from Dion. Dion has taken Polybius for his model; but the imitator is comparable with his original neither as respects arrangement and the distribution of materials, nor in soundness of views, and just and accurate reasoning. His style is generally clear, though there are occasionally obscure passages, where there appears to be no corruption of the text. His diligence is unquestionable, and, from his opportunities, he was well acquainted with the circumstances of the empire during the period for which he is a contemporary authority; and, indeed, we may assign a high value to his history of the whole period from the time of Augustus to his own age. Nor is his work without value for the earlier periods of Roman history, in which, though he has fallen into errors, like all the Greek and Roman writers who have handled the same obscure subject, he still enables us to correct some erroneous statements of Livy and Dionysius.—The best edition is that of Fabricius, completed by Reimar, ''Hamb.'', 2 vols. folio, 1751. Notwithstanding, however, the labours of these editors, a new critical edition is much wanted, both from the scarcity of the edition just mentioned, and the fact that the manuscripts have not been collated with sufficient care. The small Tauchnitz edition, 4 vols. 16mo, contains all the fragments. A very useful edition appeared in 1824–1825, by Sturz, from the Leipsic press, 8 vols. 8vo, which some even prefer to the edition of Fabricius and Reimar. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 180, ''seqq.''—''Hoffmann'', ''Lex. Bibliograph.'', vol. 1. p. 250.)—III. Surnamed Chrysostomus, or the Golden-mouthed, on account of the beauty of his style, was a native of Prusa, in Bithynia, and a sophist and stoic. He was in Egypt when Vespasian, who had been proclaimed emperor by his own army, came there, and he was consulted by that prince on the proper course to be adopted under the circumstances. Dion had the candour, or, as some may think, the want of judgment, to advise him to restore the republic. Afterward he resided for years at Rome, till one of his friends having engaged in a conspiracy against Domitian, Dion, fearing for himself, fled to the modern Moldavia, where he remained till the tyrant’s death, labouring for his subsistence with his own hands, and possessing no books but the Phædon of Plato, and Demosthenes' περὶ Παραπρεσβείας. Domitian having been assassinated, the legions quartered on the Danube were about to revolt, when Dion got upon an altar, and harangued them so effectually that they submitted to the decision of the senate. Dion was in high favour with Nerva and Trajan, and, when the latter triumphed after his Dacian victories, the orator sat in the emperor’s car in the procession. He returned to Bithynia, where he spent the remainder of his life. Accusations of peculation and treason were brought against him, but rejected as frivolous. He died at an advanced age, but it is not known in what year. We have eighty orations attributed to him, which are very prettily written, but not of much intrinsic value. The best edition is that of Reiske, 2 vols. 8vo, ''Lips.'', 1784 (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 210, ''seqq.'')\n\n{{sc|Dionæa}}, a surname of Venus, as the daughter of Dione.\n\n{{sc|Diōne}}, a nymph, daughter of Nereus and Doris. She was mother of Venus by Jupiter, according to Homer (''Il.'', 5, 370). Dione, according to Knight, is the female ΔΙΣ, or ΖΕΥΣ, and therefore associated with him in the most ancient temple of Greece at Dodona. (''Inquiry into the Symb. Lang.'', &c., § 43.—''Class. Journ.'', vol. 23, p. 234.—Compare ''Buttmann'', ''Mythologus'', vol. 1, p. 7, and ''Constant'', ''de la Religeon'', vol. 2, p. 335, ''in notis''.)\n\n{{sc|Dionysĭa}}, festivals held in honour of the god Dionysus or Bacchus. The most important of these were held at Athens and in Attica; and these derive their importance from their being the occasion on which the<noinclude><references/></noinclude>"
+}

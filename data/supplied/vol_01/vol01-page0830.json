@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 830,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n829",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n829",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1326,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     185,
+     0,
+     2714,
+     225
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     225,
+     1402,
+     1280
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1280,
+     1402,
+     1930
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1930,
+     1402,
+     3009
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     3009,
+     1402,
+     4081
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     4081,
+     1402,
+     4395
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     216,
+     2714,
+     1277
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     1277,
+     2714,
+     2361
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     2361,
+     2714,
+     3382
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     3382,
+     2714,
+     4395
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MEGARA.||MEG}}",
+   "c1s1": "27.) The walls of Megara, which had been destroyed by Minos, were rebuilt by Alcathoüs, the son of Pelops, who came from Elis. (''Pausan.'', 1, 41.) In this undertaking, Apollo was said to have assisted him. (''Theogn.'', 771.—''Ovid'', ''Met.'', 8, 14.) Hyperion, the son of Agamemnon, according to Pausanias, was the last sovereign of Megara; after his death, the government, by the advice of an oracle, became democratical. (''Pausan.'', 1, 43.) As a republic, however, it remained still subject to Athens. Strabo indeed affirms, that, till the reign of Codrus, Megaris had always been included within the limits of Attica; and he thus accounts for Homer’s making no special mention of its inhabitants, from his comprehending them with the Athenians under the general denomination of Ionians. (''Strab.'', 392.) In the reign of Codrus, Megara was wrested from the Athenians by a Peloponnesian force; and a colony having been established there by the Corinthians and Messenians, it ceased to",
+   "c1s2": "be considered as of Ionian origin, but thenceforth became a Dorian city, both in its language and political institutions. The pillar, also, which marked the boundaries of Ionia and the Peloponnesus, was on that occasion destroyed. (''Strab.'', 393.—''Pausan.'', 1, 39.—The scholiast on Pindar (''Nem.'' 7) informs us, that the Corinthians, at this early period, considering Megara as their colony, exercised a sort of jurisdiction over the city. Not long after, however, Theagenes, one of its citizens, usurped the sovereign power, by the same method, apparently, which was afterward adopted by Pisistratus at Athens. (''Aristot.'', ''Rhet.'', 1, 2.—''Id.'',",
+   "c1s3": "''Polit.'', 5, 5.—''Thucyd.'', 1, 126.) He was finally expelled by his countrymen; after which event a moderate republican form of government was established, though afterward it degenerated into a violent democracy. (''Plut.'', ''Quæst. Gr.'', 18.) This should probably be considered as the period of Megara’s greatest prosperity, since it then founded the cities of Selymbria, Mesembria, and Byzantium, on the shores of the Euxine, and Megara Hyblæa in Sicily. (''Strabo'', 319.) It was at this time also that its inhabitants were engaged in war with the Athenians for the possession of Salamis, which, after an obstinate contest, finally remained in the hands of the latter. (''Pausan.'', 1, 40.—''Strabo'', 394.) The Megareans fought at Artemisium with twenty ships, and at Salamis with the same number. (''Herod.'', 8, 1, 45.) They also gained some advantage over the Persians under Mardonius, in an inroad which he made into their territory (''Pausan.'', 1, 40); and, lastly, they sent 3000 soldiers to Platæa, who deserved well of their country in the memorable battle fought",
+   "c1s4": "in its plains. (''Herod.'', 9, 21.—''Plut.'', ''de defect. Orac.'', p. 186.) After the Persian war, we find Megara engaged in hostilities with Corinth, and renouncing the Peloponnesian confederacy to ally itself with Athens. (''Thucyd.'', 1, 103.—''Diod. Sic.'', 2, 60.) This state of things was not, however, of long duration; for the Corinthians, after effecting a reconciliation with the oligarchical party in Megara, persuaded the inhabitants to declare against the Athenians who garrisoned their city. These were presently attacked and put to the sword, with the exception of a small number who escaped to Nisæa. (''Thucyd.'', 1, 114.) The Athenians, justly incensed at this treacherous conduct, renounced all intercourse with the Megareans, and issued a decree excluding them from their ports and markets; a measure which appears to have been severely felt by the latter, and was made a pretence for war on the part of their Peloponnesian allies. (''Thucyd.'', 1, 67, 139.) Megara was, during the Peloponnesian war, exposed, with the other cities of Greece, to the tumults and",
+   "c1s5": "factions engendered by violent party spirit. The partisans of the democracy favoured, it is true, the Peloponnesian cause; but, dreading the efforts of the adverse faction, which might naturally look for support from the Lacedæmonians in restoring the government",
+   "c2s1": "to the form of an oligarchy, they formed a plan of giving up the city to the Athenians in the seventh year of the war. An Athenian force was accordingly despatched, which appeared suddenly before Nisæa, the port of Megara, and, having cut off the Peloponnesian troops which garrisoned the place, compelled them to surrender. Megara itself would also have fallen into their hands, if Brasidas had not at this juncture arrived with a Spartan army before the walls of that city, where he was presently joined by the Bœotians and other allies. On his arrival, the Athenians, not feeling sufficiently strong to hazard an action, withdrew to Nisæa, and, after leaving a garrison in that port, returned to Athens. The leaders of the democratical party in Megara, now fearing that a reaction would ensue, voluntarily quitted the city, which then returned to an oligarchical form of government. (''Thucyd.'', 4, 66, ''seqq.'') From this period we hear but little of Megara in Grecian history; but we are told that its citizens remain-",
+   "c2s2": "ed undisturbed by the contest in which their more powerful neighbours were engaged, and in the tranquil enjoyment of their independence. “The Megareans,” says Isocrates, “from a small and scanty commencement, having neither harbours nor mines, but cultivating rocks, nevertheless possess the largest houses of any people in Greece; and though they have but a small force, and are placed between the Peloponnesians, the Thebans, and our own city, yet they retain their independence and live in peace” (''de Pace'', p. 183).—Philosophy also flourished in this city, Euclid, a disciple of Socrates, having founded there a school of some celebrity, known by the name of the Megaric sect. (''Strab.'', 393.—''Cic.'', ''Orat.'', 3, 17.—''Id.'', ''Acad.'', 2, 42.)—Plutarch reports, that the Megarcans offered to make Alexander the Great a citizen of their town, an honour which that prince was inclined to ridicule, though they asserted it had never been granted to any foreigner except Hercules. (''Plut.'', ''de Monarch.'', p. 238.) After the death of that monarch, Megara fell successive-",
+   "c2s3": "ly into the hands of Demetrius Poliorcetes, Ptolemy Soter, and Demetrius, son of Antigonus Gonatas, by whom, according to Plutarch, the city was destroyed (''de Instit. Puer.'', p. 3); but, as Pausanias mentions a war waged by the Megareans against Thebes, in which they were assisted by the Achæans, we may infer that it was subsequently restored (8, 50), and we know that it was taken by the Romans under Metellus (''Pausan.'', 7, 15) and Calenus. (''Plut.'', ''Vit. Brut.'') Strabo also affirms (393), that Megara still existed in his time, though much reduced, as we are assured by Sulpicius, in the well-known passage of his letter to Cicero (''ad Fam.'', 4. 5). “''Post me erat Ægina, ante Megara, dextra Piræus, sinistra Corinthus; quæ oppida quodam tempore florentissima fuerunt, nunc prostrata et diruta ante occulos jacent.''” Pausanias affirms, that Megara was the only city of Greece which was not restored by Hadrian, in consequence of its inhabitants having murdered Anthemocritus, the Athenian herald",
+   "c2s4": "(1, 36). Alaric completed the destruction of this once flourishing city. (''Procop.'', ''Bell. Vand.'', 1, 1.—''Cramer’s Anc. Greece'', vol. 2, p. 424, ''seqq.'')—II. A city of Sicily, founded by a colony from Megara in Greece. (''Vid.'' Hybla, III.)\n\n{{sc|Megăris}}, a small territory of Greece, lying to the west and northwest of Attica. Its capital was Megara. (''Vid.'' Megara; under which head an historical sketch is given.) It was separated from Bœotia, on the north, by the range of Mount Cithæron; and from Attica by the high land which descends from the northwest boundary of the latter country, and terminates, on the west side of the bay of Eleusis, in two summits, formerly called Kerata, or the Horns, and now ''Kandili.'' Megaris was divided from the Corinthian territory on the west by the Onean range of mountains, through which there were only two roads from Corinth into Megaris: one of these, called"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14859,
+    "output_tokens": 3701,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MEGARA.||MEG}}</noinclude>27.) The walls of Megara, which had been destroyed by Minos, were rebuilt by Alcathoüs, the son of Pelops, who came from Elis. (''Pausan.'', 1, 41.) In this undertaking, Apollo was said to have assisted him. (''Theogn.'', 771.—''Ovid'', ''Met.'', 8, 14.) Hyperion, the son of Agamemnon, according to Pausanias, was the last sovereign of Megara; after his death, the government, by the advice of an oracle, became democratical. (''Pausan.'', 1, 43.) As a republic, however, it remained still subject to Athens. Strabo indeed affirms, that, till the reign of Codrus, Megaris had always been included within the limits of Attica; and he thus accounts for Homer’s making no special mention of its inhabitants, from his comprehending them with the Athenians under the general denomination of Ionians. (''Strab.'', 392.) In the reign of Codrus, Megara was wrested from the Athenians by a Peloponnesian force; and a colony having been established there by the Corinthians and Messenians, it ceased to be considered as of Ionian origin, but thenceforth became a Dorian city, both in its language and political institutions. The pillar, also, which marked the boundaries of Ionia and the Peloponnesus, was on that occasion destroyed. (''Strab.'', 393.—''Pausan.'', 1, 39.—The scholiast on Pindar (''Nem.'' 7) informs us, that the Corinthians, at this early period, considering Megara as their colony, exercised a sort of jurisdiction over the city. Not long after, however, Theagenes, one of its citizens, usurped the sovereign power, by the same method, apparently, which was afterward adopted by Pisistratus at Athens. (''Aristot.'', ''Rhet.'', 1, 2.—''Id.'', ''Polit.'', 5, 5.—''Thucyd.'', 1, 126.) He was finally expelled by his countrymen; after which event a moderate republican form of government was established, though afterward it degenerated into a violent democracy. (''Plut.'', ''Quæst. Gr.'', 18.) This should probably be considered as the period of Megara’s greatest prosperity, since it then founded the cities of Selymbria, Mesembria, and Byzantium, on the shores of the Euxine, and Megara Hyblæa in Sicily. (''Strabo'', 319.) It was at this time also that its inhabitants were engaged in war with the Athenians for the possession of Salamis, which, after an obstinate contest, finally remained in the hands of the latter. (''Pausan.'', 1, 40.—''Strabo'', 394.) The Megareans fought at Artemisium with twenty ships, and at Salamis with the same number. (''Herod.'', 8, 1, 45.) They also gained some advantage over the Persians under Mardonius, in an inroad which he made into their territory (''Pausan.'', 1, 40); and, lastly, they sent 3000 soldiers to Platæa, who deserved well of their country in the memorable battle fought in its plains. (''Herod.'', 9, 21.—''Plut.'', ''de defect. Orac.'', p. 186.) After the Persian war, we find Megara engaged in hostilities with Corinth, and renouncing the Peloponnesian confederacy to ally itself with Athens. (''Thucyd.'', 1, 103.—''Diod. Sic.'', 2, 60.) This state of things was not, however, of long duration; for the Corinthians, after effecting a reconciliation with the oligarchical party in Megara, persuaded the inhabitants to declare against the Athenians who garrisoned their city. These were presently attacked and put to the sword, with the exception of a small number who escaped to Nisæa. (''Thucyd.'', 1, 114.) The Athenians, justly incensed at this treacherous conduct, renounced all intercourse with the Megareans, and issued a decree excluding them from their ports and markets; a measure which appears to have been severely felt by the latter, and was made a pretence for war on the part of their Peloponnesian allies. (''Thucyd.'', 1, 67, 139.) Megara was, during the Peloponnesian war, exposed, with the other cities of Greece, to the tumults and factions engendered by violent party spirit. The partisans of the democracy favoured, it is true, the Peloponnesian cause; but, dreading the efforts of the adverse faction, which might naturally look for support from the Lacedæmonians in restoring the government to the form of an oligarchy, they formed a plan of giving up the city to the Athenians in the seventh year of the war. An Athenian force was accordingly despatched, which appeared suddenly before Nisæa, the port of Megara, and, having cut off the Peloponnesian troops which garrisoned the place, compelled them to surrender. Megara itself would also have fallen into their hands, if Brasidas had not at this juncture arrived with a Spartan army before the walls of that city, where he was presently joined by the Bœotians and other allies. On his arrival, the Athenians, not feeling sufficiently strong to hazard an action, withdrew to Nisæa, and, after leaving a garrison in that port, returned to Athens. The leaders of the democratical party in Megara, now fearing that a reaction would ensue, voluntarily quitted the city, which then returned to an oligarchical form of government. (''Thucyd.'', 4, 66, ''seqq.'') From this period we hear but little of Megara in Grecian history; but we are told that its citizens remained undisturbed by the contest in which their more powerful neighbours were engaged, and in the tranquil enjoyment of their independence. “The Megareans,” says Isocrates, “from a small and scanty commencement, having neither harbours nor mines, but cultivating rocks, nevertheless possess the largest houses of any people in Greece; and though they have but a small force, and are placed between the Peloponnesians, the Thebans, and our own city, yet they retain their independence and live in peace” (''de Pace'', p. 183).—Philosophy also flourished in this city, Euclid, a disciple of Socrates, having founded there a school of some celebrity, known by the name of the Megaric sect. (''Strab.'', 393.—''Cic.'', ''Orat.'', 3, 17.—''Id.'', ''Acad.'', 2, 42.)—Plutarch reports, that the Megarcans offered to make Alexander the Great a citizen of their town, an honour which that prince was inclined to ridicule, though they asserted it had never been granted to any foreigner except Hercules. (''Plut.'', ''de Monarch.'', p. 238.) After the death of that monarch, Megara fell successively into the hands of Demetrius Poliorcetes, Ptolemy Soter, and Demetrius, son of Antigonus Gonatas, by whom, according to Plutarch, the city was destroyed (''de Instit. Puer.'', p. 3); but, as Pausanias mentions a war waged by the Megareans against Thebes, in which they were assisted by the Achæans, we may infer that it was subsequently restored (8, 50), and we know that it was taken by the Romans under Metellus (''Pausan.'', 7, 15) and Calenus. (''Plut.'', ''Vit. Brut.'') Strabo also affirms (393), that Megara still existed in his time, though much reduced, as we are assured by Sulpicius, in the well-known passage of his letter to Cicero (''ad Fam.'', 4. 5). “''Post me erat Ægina, ante Megara, dextra Piræus, sinistra Corinthus; quæ oppida quodam tempore florentissima fuerunt, nunc prostrata et diruta ante occulos jacent.''” Pausanias affirms, that Megara was the only city of Greece which was not restored by Hadrian, in consequence of its inhabitants having murdered Anthemocritus, the Athenian herald (1, 36). Alaric completed the destruction of this once flourishing city. (''Procop.'', ''Bell. Vand.'', 1, 1.—''Cramer’s Anc. Greece'', vol. 2, p. 424, ''seqq.'')—II. A city of Sicily, founded by a colony from Megara in Greece. (''Vid.'' Hybla, III.)\n\n{{sc|Megăris}}, a small territory of Greece, lying to the west and northwest of Attica. Its capital was Megara. (''Vid.'' Megara; under which head an historical sketch is given.) It was separated from Bœotia, on the north, by the range of Mount Cithæron; and from Attica by the high land which descends from the northwest boundary of the latter country, and terminates, on the west side of the bay of Eleusis, in two summits, formerly called Kerata, or the Horns, and now ''Kandili.'' Megaris was divided from the Corinthian territory on the west by the Onean range of mountains, through which there were only two roads from Corinth into Megaris: one of these, called<noinclude><references/></noinclude>"
+}

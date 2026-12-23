@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 304,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n303",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n303",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1386,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     1,
+     2716,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     165,
+     1344,
+     1134
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1134,
+     1344,
+     1662
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1662,
+     1344,
+     2257
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2257,
+     1344,
+     3284
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3284,
+     1344,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     189,
+     2716,
+     1282
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     1282,
+     2716,
+     2371
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     2371,
+     2716,
+     3445
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     3445,
+     2716,
+     4359
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CAI||CAL}}",
+   "c1s1": "¶\n{{sc|Cæsāris Aræ}}, placed by Ptolemy near the Tanaïs, in what is now called the country of the ''Don Cossacks''. They are supposed to have been erected in honour of some one of the Roman emperors by some neighbouring prince; perhaps by Polemo, in the reign of Tiberius. Near the source of the Tanaïs Ptolemy places the ''Alexandri Aræ'', which see. (''Strab.'', 493.—''Tacit.'', ''Ann.'', 12, 15.—''Dio Cass.'', 9, 8.—''Mannert'', ''Geogr.'', vol. 4, p. 159).\n\n{{sc|Cæsarodūnum}}, now ''Tours'', the capital of the Turones. (''Amm. Marcell.'', 15, 28.—''Greg. Turon.'', 10, 19.—''Sulp. Sever.'', ''Dial.'' 3, 8.)\n\n{{sc|Cæsaromăgus}}, I. now ''Beauvais'', the capital of the Bellovaci. (''Anton.'', ''Itin.'')—II. A city of the Trinobantes in Britain, answering, as is thought, to what is now ''Chelmsford''. It lay 28 miles north of Londinum. (''Anton.'', ''Itin.'') The Peutinger Table calls it Baro-",
+   "c1s2": "macus.\n\n{{sc|Cæsia sylva}}, a forest in Germany, in the territory of the Istævones and Sicambri. It is supposed to correspond to the present forest of ''Heserwald''. (''Tacit.'', ''Ann.'', 1, 50.—''Brotier'', ''ad Tacit.'', ''l. c.'')\n\n{{sc|Cæso}} or {{sc|Kæso}}, a Roman prænomen, peculiar to the Fabian family. Thus we have {{sc|Cæso Fabius}} in Livy (2, 43), and {{sc|Cæso Quintius}} in the same writer (3, 11). In ancient inscriptions it is more commonly written with an initial K.—The latter of the two indi-",
+   "c1s3": "viduals just mentioned was the son of L. Quintius Cincinnatus, and opposed the tribunes in their passage of the Lex Terentilla. He was brought to trial for this, and also for the crime of homicide that was alleged against him, but escaped death by going into voluntary exile. (''Livy'', 3, 11, ''seqq.'')\n\n{{sc|Caïcīnus}}, a river of Italy in Brutium, near the Epizephyrian Locri, and at one time separating the territories of Locri and Rhegium. It is noticed by ancient writers for a natural phænomenon which was observed to occur on its banks. It was said that the",
+   "c1s4": "cicadæ on the Locrian side were always chirping and musical, while those on the opposite side were as constantly silent. The Caïcinus is supposed by Romanelli to correspond to the ''Amendolea'', which falls into the sea about ten miles to the west of Cape ''Spartivento.'' (''Cramer’s Anc. Italy'', vol. 2, p. 412.)\n\n{{sc|Caīcus}}, I. a companion of Æneas. (''Virg.'', ''Æn.'', 1, 187.)—II. A river of Mysia, falling into the Ægean Sea, opposite Lesbos. On its banks stood the city of Pergamus, and at its mouth the port of Elæa. It is supposed by some to be the present ''Girmasti.'' According to Mannert, however, its modern name is the ''Mandragorai.'' (''Pliny'', 5, 30.—''Mela'', 1, 18.—''Virg.'', ''Georg.'', 4, 370.—''Ovid'', ''Met.'', 15, 277.)\n\n{{sc|Caiēta}}, a town and harbour of Latium, southeast of the promontory of Circeii, which was said to have received its name from Caieta, the nurse of Æneas, who was buried there. (''Virg.'', ''Æn.'', 7, 1.) This, however, is a mere fable, since Æneas never was in",
+   "c1s5": "Italy. Equally objectionable is the etymology of Aurelius Victor, who derives the name from ''καίειν'', ''to burn'', because the fleet of Æneas was burned here: as if the Trojans spoke Greek! Strabo (233) furnishes the best explanation. It comes, according to him, from a Laconian term (''καϊάττα''), denoting a hollow or cavity; in allusion, perhaps, to a receding of the shore. It is now ''Gaeta.'' The harbour of Caieta was considered one of the finest and most commodious in Italy. Cicero laments on one occasion that so noble a port should be subject to the depredations of pirates even in the open day. (''Proleg. Man.''—Compare ''Florus'', 1, 16 )\n\n{{sc|Caius}} and {{sc|Caia}}, a prænomen very common at Rome to both sexes. In this word, and also in ''Cneius'', the C must be pronounced like G. (''Quintil.'', 1, 7.) C, in its natural position, denoted the name of the male, and when reversed that of the female: thus, C was equivalent to CAIUS; but Ↄ to CAIA. Female",
+   "c2s1": "praenomina... first line continues, no ¶.\n\npraenomina printed “prænomina”. “capi-tal” joined: “capital”.\n\nEntries: CALĂBER, CALABRĬA.\n\nQuote: “''Kalab''” — printed “Kalab” with italic; the closing mark is after the word.\n\nLast line ends “The country was” — no hyphen.\n\nprænomina, which were marked with an inverted capital, were, however, early disused among the Romans. The custom after this was, in case there was only one daughter, to name her after the ''gens''. If there were two, to distinguish them by ''major'' and ''minor'' added to their names; if there were more than two, they were distinguished by their number, ''Prima'', ''Secunda'', &c. Thus we have, in the first case, ''Tullia'', the daughter of Cicero, ''Julia'', the daughter of Cæsar; and in the second, ''Cornelia Major'', ''Cornelia Minor'', &c.\n\n{{sc|Calăber}}. ''Vid.'' Quintus, II.\n\n{{sc|Calabrĭa}}, the part of Italy occupied by the ancient Calabri. It seems to have been that portion of the Iapygian peninsula extending from Brundisium to the city of Hydruntum, answering nearly to what is now called ''Terra di Lecce''. Its name is supposed to have been derived from the Oriental “''Kalab''” or pitch, on account of the resin obtained from the pines of this country. It was also called Messapia and Iapygia. The poet Ennius was born here. The country was",
+   "c2s2": "fertile, and produced a variety of fruits, much cattle, and excellent honey. (''Virg.'', ''G.'', 3, 425.—''Horat.'', ''Od.'', 1, 31; ''Epod.'', 1, 27, 1.—''Plin.'', 8, 48.)\n\n{{sc|Calagurris}}. There were two cities of this name in ancient Spain, both of them in the territory of the Vascones. One was called ''Calagurris Fibularensis'', the other ''Calagurris Nascica.'' The moderns are not yet decided which of these two cities answers to the present ''Calahorra'' and which to ''Loharre.'' It is generally thought that Calagurris Fibularensis is the modern ''Calahorra'', but Marca is in favour of ''Loharre'', and his opinion appears confirmed by Livy. (''Petr. de Marca'', 2, 28.—''Liv.'', ''fragm.'', lib. 91, ''ed. Bruns.'', p 27.)\n\n{{sc|Calaïs}} and {{sc|Zetes}}. ''Vid.'' Zetes.\n\n{{sc|Calămis}}, a very celebrated statuary, and engraver on silver, respecting whose birthplace, and the city in which he exercised his profession, ancient writers have given no information. The period when he flourished appears to have been very near that of Phidias. From",
+   "c2s3": "the account given of his works by the ancient writers, he would seem to have been one of the most industrious artists of antiquity, for he executed statues of every description, in bronze, marble, and in gold blended with ivory. Cicero and Quintilian refer to his productions as not sufficiently refined, though superior in this respect to those of his predecessors. (''Cic.'', ''Brut.'', 18, 70.—''Quintil.'', 12, 10.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Calanus}}, a celebrated Indian philosopher, one of the gymnosophists. He followed Alexander from India, and, becoming unwell when they had reached Persia, he desired to have his funeral pile erected. Having offered up his prayers, poured libations upon himself, and cut off part of his hair and thrown it into the fire, he ascended the pile, and moved not at the approach of the flames. Plutarch says, that, in taking leave of the Macedonians, he desired them to spend the day in merriment and drinking with their king, “For I shall see him,” said he, “in a little while at",
+   "c2s4": "Babylon.” Alexander died in Babylon three months after this. Calanus was in his eighty-third year when he burned himself on the funeral pile. (''Cic.'', ''de Div.'', 1, 23.—''Arrian, et Plut. in Alex.''—''Ælian'', ''V. H.'', 2, 41, 5, 6.—''Val. Max.'', 1, 8.)\n\n{{sc|Calaurēa}}, an island in the Sinus Saronicus, opposite the harbour of Trœzene in Argolis. It obtained its greatest celebrity from the death of Demosthenes. Before that event, however, it was a place of great note and sanctity. Neptune was said to have received it from Apollo in exchange for Delos, agreeably to the advice of an oracle. (''Ephor. ap Strab.'', 374.) His temple was held in great veneration, and the sanctuary accounted an inviolable asylum. Seven confederate cities here held an assembly somewhat similar to the Amphictyonic council, and joined in"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    350,
+    4246,
+    443,
+    4300
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15594,
+    "output_tokens": 4856,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CAI||CAL}}</noinclude>{{nop}}{{sc|Cæsāris Aræ}}, placed by Ptolemy near the Tanaïs, in what is now called the country of the ''Don Cossacks''. They are supposed to have been erected in honour of some one of the Roman emperors by some neighbouring prince; perhaps by Polemo, in the reign of Tiberius. Near the source of the Tanaïs Ptolemy places the ''Alexandri Aræ'', which see. (''Strab.'', 493.—''Tacit.'', ''Ann.'', 12, 15.—''Dio Cass.'', 9, 8.—''Mannert'', ''Geogr.'', vol. 4, p. 159).\n\n{{sc|Cæsarodūnum}}, now ''Tours'', the capital of the Turones. (''Amm. Marcell.'', 15, 28.—''Greg. Turon.'', 10, 19.—''Sulp. Sever.'', ''Dial.'' 3, 8.)\n\n{{sc|Cæsaromăgus}}, I. now ''Beauvais'', the capital of the Bellovaci. (''Anton.'', ''Itin.'')—II. A city of the Trinobantes in Britain, answering, as is thought, to what is now ''Chelmsford''. It lay 28 miles north of Londinum. (''Anton.'', ''Itin.'') The Peutinger Table calls it Baromacus.\n\n{{sc|Cæsia sylva}}, a forest in Germany, in the territory of the Istævones and Sicambri. It is supposed to correspond to the present forest of ''Heserwald''. (''Tacit.'', ''Ann.'', 1, 50.—''Brotier'', ''ad Tacit.'', ''l. c.'')\n\n{{sc|Cæso}} or {{sc|Kæso}}, a Roman prænomen, peculiar to the Fabian family. Thus we have {{sc|Cæso Fabius}} in Livy (2, 43), and {{sc|Cæso Quintius}} in the same writer (3, 11). In ancient inscriptions it is more commonly written with an initial K.—The latter of the two individuals just mentioned was the son of L. Quintius Cincinnatus, and opposed the tribunes in their passage of the Lex Terentilla. He was brought to trial for this, and also for the crime of homicide that was alleged against him, but escaped death by going into voluntary exile. (''Livy'', 3, 11, ''seqq.'')\n\n{{sc|Caïcīnus}}, a river of Italy in Brutium, near the Epizephyrian Locri, and at one time separating the territories of Locri and Rhegium. It is noticed by ancient writers for a natural phænomenon which was observed to occur on its banks. It was said that the cicadæ on the Locrian side were always chirping and musical, while those on the opposite side were as constantly silent. The Caïcinus is supposed by Romanelli to correspond to the ''Amendolea'', which falls into the sea about ten miles to the west of Cape ''Spartivento.'' (''Cramer’s Anc. Italy'', vol. 2, p. 412.)\n\n{{sc|Caīcus}}, I. a companion of Æneas. (''Virg.'', ''Æn.'', 1, 187.)—II. A river of Mysia, falling into the Ægean Sea, opposite Lesbos. On its banks stood the city of Pergamus, and at its mouth the port of Elæa. It is supposed by some to be the present ''Girmasti.'' According to Mannert, however, its modern name is the ''Mandragorai.'' (''Pliny'', 5, 30.—''Mela'', 1, 18.—''Virg.'', ''Georg.'', 4, 370.—''Ovid'', ''Met.'', 15, 277.)\n\n{{sc|Caiēta}}, a town and harbour of Latium, southeast of the promontory of Circeii, which was said to have received its name from Caieta, the nurse of Æneas, who was buried there. (''Virg.'', ''Æn.'', 7, 1.) This, however, is a mere fable, since Æneas never was in Italy. Equally objectionable is the etymology of Aurelius Victor, who derives the name from ''καίειν'', ''to burn'', because the fleet of Æneas was burned here: as if the Trojans spoke Greek! Strabo (233) furnishes the best explanation. It comes, according to him, from a Laconian term (''καϊάττα''), denoting a hollow or cavity; in allusion, perhaps, to a receding of the shore. It is now ''Gaeta.'' The harbour of Caieta was considered one of the finest and most commodious in Italy. Cicero laments on one occasion that so noble a port should be subject to the depredations of pirates even in the open day. (''Proleg. Man.''—Compare ''Florus'', 1, 16 )\n\n{{sc|Caius}} and {{sc|Caia}}, a prænomen very common at Rome to both sexes. In this word, and also in ''Cneius'', the C must be pronounced like G. (''Quintil.'', 1, 7.) C, in its natural position, denoted the name of the male, and when reversed that of the female: thus, C was equivalent to CAIUS; but Ↄ to CAIA. Female praenomina... first line continues, no ¶.\n\npraenomina printed “prænomina”. “capi-tal” joined: “capital”.\n\nEntries: CALĂBER, CALABRĬA.\n\nQuote: “''Kalab''” — printed “Kalab” with italic; the closing mark is after the word.\n\nLast line ends “The country was” — no hyphen.\n\nprænomina, which were marked with an inverted capital, were, however, early disused among the Romans. The custom after this was, in case there was only one daughter, to name her after the ''gens''. If there were two, to distinguish them by ''major'' and ''minor'' added to their names; if there were more than two, they were distinguished by their number, ''Prima'', ''Secunda'', &c. Thus we have, in the first case, ''Tullia'', the daughter of Cicero, ''Julia'', the daughter of Cæsar; and in the second, ''Cornelia Major'', ''Cornelia Minor'', &c.\n\n{{sc|Calăber}}. ''Vid.'' Quintus, II.\n\n{{sc|Calabrĭa}}, the part of Italy occupied by the ancient Calabri. It seems to have been that portion of the Iapygian peninsula extending from Brundisium to the city of Hydruntum, answering nearly to what is now called ''Terra di Lecce''. Its name is supposed to have been derived from the Oriental “''Kalab''” or pitch, on account of the resin obtained from the pines of this country. It was also called Messapia and Iapygia. The poet Ennius was born here. The country was fertile, and produced a variety of fruits, much cattle, and excellent honey. (''Virg.'', ''G.'', 3, 425.—''Horat.'', ''Od.'', 1, 31; ''Epod.'', 1, 27, 1.—''Plin.'', 8, 48.)\n\n{{sc|Calagurris}}. There were two cities of this name in ancient Spain, both of them in the territory of the Vascones. One was called ''Calagurris Fibularensis'', the other ''Calagurris Nascica.'' The moderns are not yet decided which of these two cities answers to the present ''Calahorra'' and which to ''Loharre.'' It is generally thought that Calagurris Fibularensis is the modern ''Calahorra'', but Marca is in favour of ''Loharre'', and his opinion appears confirmed by Livy. (''Petr. de Marca'', 2, 28.—''Liv.'', ''fragm.'', lib. 91, ''ed. Bruns.'', p 27.)\n\n{{sc|Calaïs}} and {{sc|Zetes}}. ''Vid.'' Zetes.\n\n{{sc|Calămis}}, a very celebrated statuary, and engraver on silver, respecting whose birthplace, and the city in which he exercised his profession, ancient writers have given no information. The period when he flourished appears to have been very near that of Phidias. From the account given of his works by the ancient writers, he would seem to have been one of the most industrious artists of antiquity, for he executed statues of every description, in bronze, marble, and in gold blended with ivory. Cicero and Quintilian refer to his productions as not sufficiently refined, though superior in this respect to those of his predecessors. (''Cic.'', ''Brut.'', 18, 70.—''Quintil.'', 12, 10.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Calanus}}, a celebrated Indian philosopher, one of the gymnosophists. He followed Alexander from India, and, becoming unwell when they had reached Persia, he desired to have his funeral pile erected. Having offered up his prayers, poured libations upon himself, and cut off part of his hair and thrown it into the fire, he ascended the pile, and moved not at the approach of the flames. Plutarch says, that, in taking leave of the Macedonians, he desired them to spend the day in merriment and drinking with their king, “For I shall see him,” said he, “in a little while at Babylon.” Alexander died in Babylon three months after this. Calanus was in his eighty-third year when he burned himself on the funeral pile. (''Cic.'', ''de Div.'', 1, 23.—''Arrian, et Plut. in Alex.''—''Ælian'', ''V. H.'', 2, 41, 5, 6.—''Val. Max.'', 1, 8.)\n\n{{sc|Calaurēa}}, an island in the Sinus Saronicus, opposite the harbour of Trœzene in Argolis. It obtained its greatest celebrity from the death of Demosthenes. Before that event, however, it was a place of great note and sanctity. Neptune was said to have received it from Apollo in exchange for Delos, agreeably to the advice of an oracle. (''Ephor. ap Strab.'', 374.) His temple was held in great veneration, and the sanctuary accounted an inviolable asylum. Seven confederate cities here held an assembly somewhat similar to the Amphictyonic council, and joined in<noinclude><references/></noinclude>"
+}

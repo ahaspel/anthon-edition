@@ -1,0 +1,211 @@
+{
+ "volume": 1,
+ "page_number": 250,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n249",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n249",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1406,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     0,
+     2716,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     200,
+     1324,
+     345
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     345,
+     1324,
+     1425
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1425,
+     1324,
+     2504
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2504,
+     1324,
+     3149
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3149,
+     1324,
+     3957
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3957,
+     1324,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     199,
+     2716,
+     1207
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     1207,
+     2716,
+     2072
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     2072,
+     2716,
+     2610
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     2610,
+     2716,
+     3362
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     3362,
+     2716,
+     4423
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     4423,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ATTICA.||ATT}}",
+   "c1s1": "the centre of the civilized world of antiquity, so was Attica the centre of Greece; and as the climate and",
+   "c1s2": "temperature of Hellas was considered to be more favourable than that of any other country of Europe or Asia, for the healthy and vigorous development of the physical and intellectual faculties of man, so did every Hellenic province yield in these respects to the superior claims of the Athenian territory. Again: it was not merely aided by these natural advantages, which arose from its form, its position, and its climate; the very defects also under which this country laboured, the very difficulties with which it was compelled to struggle, supplied to Attica the inducements, and afforded it the means, for availing itself in the most effectual manner of those benefits and privileges with which nature had so liberally endowed it. One of these apparent deficiencies was the barrenness of its soil. The geological formation of Attica is primitive limestone: on its northern frontier a long ridge of mountains, consisting of such a stratification, stretches from east to west: a range of similar character bounds it on the west, and in the interior of the",
+   "c1s3": "country it is intersected with hills from north to south, which belong to the same class. Thus it will appear that the geographical dimensions of Attica, limited as they are, must be reduced by us within a still narrower range, when we consider it as far as it is available for the purposes of cultivation. In this respect, its superficial extent cannot be rated at more than one half the value which has been assigned to the whole country. The mountains of which we have spoken are either bare or rugged, or thinly clad with scanty vegetation and low shrubs. The mountain pine is found on the slopes of Laurium; the steeps of Parnes and Pentelicus are sprinkled over with the dwarf oak, the lentisk, the arbutus, and the bay. But the hills of this country can boast few timber trees; they serve to afford pasture to numerous flocks of sheep and goats, which browse upon their meager herbage and climb among their steep rocks, and to furnish fuel to the inhabitants of the plain. While such is the character of the mountainous districts of the province, its",
+   "c1s4": "plains and lowlands cannot lay a much better claim to the merit of fertility. In many parts of them, as in the city of Athens itself, the calcareous rock projects above the surface, or is scarcely concealed beneath a light covering of soil: in no instance do they possess any considerable deposite of alluvial earth. The plains of this country are irrigated by few streams, which are rather to be called torrents than rivers, and on none of them can it depend for a perennial supply of water. There is no lake within its limits. It is unnecessary to suggest the reason, where such was the nature of the soil, that the olive was the most",
+   "c1s5": "common, and also the most valuable, production of Attica. Such then were some of the physical defects of the land. But these disadvantages were abundantly compensated by the beneficial effects which they produced. The sterility of Attica drove its inhabitants from their own country. It carried them abroad. It filled them with a spirit of activity, which loved to grapple with danger and difficulty; it told them, that, if they would maintain themselves in the dignity which became them, they must regard the resources of their own land as nothing, and those of other countries as their own. It arose also from the barrenness of her soil, that Attica had always been exempt from the revolutions which in early times agitated the other countries of Greece; and hence Attica, secure in",
+   "c1s6": "her sterility, boasted that ''her'' land had never been inundated by tides of immigration. The race of her inhabitants had been always the same; nor could she tell whence they had sprung; no foreign land had sent them; they had not forced their way within her confines by a violent irruption. She traced the stream of her population in a backward course, through many",
+   "c2s1": "generations, till at last it hid itself, like one of her own brooks, in the recesses of her own soil. This belief that her people was indigenous, she expressed in different ways. She intimated it in the figure which she assigned to Cecrops, the heroic prince and progenitor of her primeval inhabitants. She represented him as combining in his person a double character; while the higher parts of his body were those of a man and a king, the serpentine folds in which it was terminated declared his extraction from the earth. The cicadæ of gold, which she braided in the twinings of her hair, were intended to denote the same thing; they signified that the natives of Attica sprang from the soil upon which these cicadæ sang, and which was believed to feed them with its dew. (''Wordsworth’s Greece'', p. 69, ''seqq.'')—The total population of Attica, in B.C. 317, may be taken at 527,660. Of these the free inhabitants amounted to 90,000; the resident",
+   "c2s2": "aliens to 45,000; while the slaves made up the residue. Of the free inhabitants of Attica, the ''citizens'', or those who had votes in the public assembly, amounted to 21,000. About 127 years before they had been 19,000, until Pericles reduced their number. Twenty thousand were computed as the number in the earliest times, under Cecrops. (''Schol. ad Pind.'', ''Ol.'', 9, 68.) The slaves of Attica, at the census made B.C. 309, when Demetrius was archon ''eponymus'', were 400,000. Hume, in his Essay on the Populousness of Ancient Nations (''Essays'', vol. 1, p. 443), thinks, that there is error or corruption in this high number, and that for 400,000 we ought to read 40,000 (namely, τετρακισμυρίους instead of τεσσαοάκοντα μυριάδας). But he forgets, that in this enumeration of 400,000 we are not to take the slaves as all",
+   "c2s3": "males of full age. Slaves were property, and therefore, in enumerating them, it would be necessary to compute all the individuals who composed that property. The 400,000 therefore express all the slaves, of either sex and of every age, and in this number the men of full age would be less than 100,000. (''Clinton'', ''Fast. Hell.'', vol. 1, p. 387, ''seqq.'')—Some remarks on the ancient kings of Attica will be found under the article Cecrops, and on the coinage and commerce of the Athenians, under Mina and Piræus.",
+   "c2s4": "¶\n{{sc|Attĭcus}}, I. Titus Pomponius, a Roman knight, who, in the most agitated times, preserved the esteem of all parties. The Pomponian family, from which he originated, was one of the most distinguished of those of equestrian rank, and pretended to derive its origin from Numa Pompilius. Atticus lived in the latter period of the republic, and acquired great celebrity from the splendour of his private character. He inherited from his father, and from his uncle Q. Cæcilius, great wealth. When he attained maturity, the republic was disturbed by the factions of Cinna and Sylla. His brother Sulpicius, the tribune of the commons, being killed, he thought himself not safe in Rome; for which reason he removed with his fortune to Ath-",
+   "c2s5": "ens, where he devoted himself to science. His benefits to the city were so great, that he gained the affections of the people in the highest degree. He acquired so thorough a knowledge of Greek, that he could not be distinguished from a native Athenian, and hence the surname of ''Atticus'' bestowed upon him. When Rome had acquired some degree of quiet, he returned, and inherited from his uncle ten millions of sesterces. His sister married the brother of Cicero. With this orator, as well as with Hortensius, he lived on terms of intimate friendship. It was his principle never to mix in politics, and he lived undisturbed amid all the successive factions which reigned in Rome. Cæsar treated him with the greatest regard, though he was known as a friend of Pompey’s. After the death of Cæsar he lived in friendship with Brutus, without, however, offending Antony. When Brutus was obliged to flee from Italy, he sent him a million",
+   "c2s6": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 13,
+    "input_tokens": 16212,
+    "output_tokens": 3079,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 41171
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|ATTICA.||ATT}}</noinclude>the centre of the civilized world of antiquity, so was Attica the centre of Greece; and as the climate and temperature of Hellas was considered to be more favourable than that of any other country of Europe or Asia, for the healthy and vigorous development of the physical and intellectual faculties of man, so did every Hellenic province yield in these respects to the superior claims of the Athenian territory. Again: it was not merely aided by these natural advantages, which arose from its form, its position, and its climate; the very defects also under which this country laboured, the very difficulties with which it was compelled to struggle, supplied to Attica the inducements, and afforded it the means, for availing itself in the most effectual manner of those benefits and privileges with which nature had so liberally endowed it. One of these apparent deficiencies was the barrenness of its soil. The geological formation of Attica is primitive limestone: on its northern frontier a long ridge of mountains, consisting of such a stratification, stretches from east to west: a range of similar character bounds it on the west, and in the interior of the country it is intersected with hills from north to south, which belong to the same class. Thus it will appear that the geographical dimensions of Attica, limited as they are, must be reduced by us within a still narrower range, when we consider it as far as it is available for the purposes of cultivation. In this respect, its superficial extent cannot be rated at more than one half the value which has been assigned to the whole country. The mountains of which we have spoken are either bare or rugged, or thinly clad with scanty vegetation and low shrubs. The mountain pine is found on the slopes of Laurium; the steeps of Parnes and Pentelicus are sprinkled over with the dwarf oak, the lentisk, the arbutus, and the bay. But the hills of this country can boast few timber trees; they serve to afford pasture to numerous flocks of sheep and goats, which browse upon their meager herbage and climb among their steep rocks, and to furnish fuel to the inhabitants of the plain. While such is the character of the mountainous districts of the province, its plains and lowlands cannot lay a much better claim to the merit of fertility. In many parts of them, as in the city of Athens itself, the calcareous rock projects above the surface, or is scarcely concealed beneath a light covering of soil: in no instance do they possess any considerable deposite of alluvial earth. The plains of this country are irrigated by few streams, which are rather to be called torrents than rivers, and on none of them can it depend for a perennial supply of water. There is no lake within its limits. It is unnecessary to suggest the reason, where such was the nature of the soil, that the olive was the most common, and also the most valuable, production of Attica. Such then were some of the physical defects of the land. But these disadvantages were abundantly compensated by the beneficial effects which they produced. The sterility of Attica drove its inhabitants from their own country. It carried them abroad. It filled them with a spirit of activity, which loved to grapple with danger and difficulty; it told them, that, if they would maintain themselves in the dignity which became them, they must regard the resources of their own land as nothing, and those of other countries as their own. It arose also from the barrenness of her soil, that Attica had always been exempt from the revolutions which in early times agitated the other countries of Greece; and hence Attica, secure in her sterility, boasted that ''her'' land had never been inundated by tides of immigration. The race of her inhabitants had been always the same; nor could she tell whence they had sprung; no foreign land had sent them; they had not forced their way within her confines by a violent irruption. She traced the stream of her population in a backward course, through many generations, till at last it hid itself, like one of her own brooks, in the recesses of her own soil. This belief that her people was indigenous, she expressed in different ways. She intimated it in the figure which she assigned to Cecrops, the heroic prince and progenitor of her primeval inhabitants. She represented him as combining in his person a double character; while the higher parts of his body were those of a man and a king, the serpentine folds in which it was terminated declared his extraction from the earth. The cicadæ of gold, which she braided in the twinings of her hair, were intended to denote the same thing; they signified that the natives of Attica sprang from the soil upon which these cicadæ sang, and which was believed to feed them with its dew. (''Wordsworth’s Greece'', p. 69, ''seqq.'')—The total population of Attica, in B.C. 317, may be taken at 527,660. Of these the free inhabitants amounted to 90,000; the resident aliens to 45,000; while the slaves made up the residue. Of the free inhabitants of Attica, the ''citizens'', or those who had votes in the public assembly, amounted to 21,000. About 127 years before they had been 19,000, until Pericles reduced their number. Twenty thousand were computed as the number in the earliest times, under Cecrops. (''Schol. ad Pind.'', ''Ol.'', 9, 68.) The slaves of Attica, at the census made B.C. 309, when Demetrius was archon ''eponymus'', were 400,000. Hume, in his Essay on the Populousness of Ancient Nations (''Essays'', vol. 1, p. 443), thinks, that there is error or corruption in this high number, and that for 400,000 we ought to read 40,000 (namely, τετρακισμυρίους instead of τεσσαοάκοντα μυριάδας). But he forgets, that in this enumeration of 400,000 we are not to take the slaves as all males of full age. Slaves were property, and therefore, in enumerating them, it would be necessary to compute all the individuals who composed that property. The 400,000 therefore express all the slaves, of either sex and of every age, and in this number the men of full age would be less than 100,000. (''Clinton'', ''Fast. Hell.'', vol. 1, p. 387, ''seqq.'')—Some remarks on the ancient kings of Attica will be found under the article Cecrops, and on the coinage and commerce of the Athenians, under Mina and Piræus.\n\n{{sc|Attĭcus}}, I. Titus Pomponius, a Roman knight, who, in the most agitated times, preserved the esteem of all parties. The Pomponian family, from which he originated, was one of the most distinguished of those of equestrian rank, and pretended to derive its origin from Numa Pompilius. Atticus lived in the latter period of the republic, and acquired great celebrity from the splendour of his private character. He inherited from his father, and from his uncle Q. Cæcilius, great wealth. When he attained maturity, the republic was disturbed by the factions of Cinna and Sylla. His brother Sulpicius, the tribune of the commons, being killed, he thought himself not safe in Rome; for which reason he removed with his fortune to Athens, where he devoted himself to science. His benefits to the city were so great, that he gained the affections of the people in the highest degree. He acquired so thorough a knowledge of Greek, that he could not be distinguished from a native Athenian, and hence the surname of ''Atticus'' bestowed upon him. When Rome had acquired some degree of quiet, he returned, and inherited from his uncle ten millions of sesterces. His sister married the brother of Cicero. With this orator, as well as with Hortensius, he lived on terms of intimate friendship. It was his principle never to mix in politics, and he lived undisturbed amid all the successive factions which reigned in Rome. Cæsar treated him with the greatest regard, though he was known as a friend of Pompey’s. After the death of Cæsar he lived in friendship with Brutus, without, however, offending Antony. When Brutus was obliged to flee from Italy, he sent him a million<noinclude><references/></noinclude>"
+}

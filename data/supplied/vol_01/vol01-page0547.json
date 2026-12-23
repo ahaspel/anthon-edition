@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 547,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n546",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n546",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1350,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2693,
+     224
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     224,
+     1359,
+     248
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     248,
+     1359,
+     1814
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1814,
+     1359,
+     2718
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2718,
+     1359,
+     3588
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3588,
+     1359,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     218,
+     2693,
+     1111
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     1111,
+     2693,
+     2137
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     2137,
+     2693,
+     2728
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     2728,
+     2693,
+     3430
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     3430,
+     2693,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|GALENUS.||GALENUS.}}",
+   "c1s1": "",
+   "c1s2": "which is now well established. 2. Eighteen of rather doubtful origin. 3. Nineteen fragments, more or less extensive in size. 4. Eighteen commentaries on the works of Hippocrates.—To these published works must be added thirty or forty treatises or parts of treatises, which still exist in manuscript in the public libraries of Europe. The number of works that are lost, among which were fifty that treated on medical subjects, is supposed to have been one hundred and sixty-eight.—The instruction which Galen had received in the principles of the different sects of medical philosophy, had given him an acquaintance with the various errors of each, and he speaks of them at all times in the language of no measured contempt. The school which was founded by himself may justly merit the title of Eclectic, for its doctrines were a mixture of the philosophy of Plato, of the physics and logic of Aristotle, and of the practical knowledge of Hippocrates. On many occasions he expresses himself strongly on the superiority of theory to mere empiricism; but upon those matters which do not admit of being objects of experience, such as the nature of the soul, he confesses his ignorance, and his inability to give any plausible explanation.—Among the productions of Galen that are of a philosophical character, may be enumerated the following: A treatise “On the best Doctrine” against Phavorinus; a dissertation “On the opinions of Hippocrates and Plato;” “a commentary on the Timæus of Plato,” and several pieces “On Dialectics.” Galen has been",
+   "c1s3": "frequently censured for impiety; but his Demonstration of Divine Wisdom from the structure of the human body, in his treatise “On the uses of the parts of the human body,” is a sufficient refutation of this calumny.—The following sketch of the professional character of this celebrated physician is given by Dr. Adams. “Galen, to whom medicine, and every science allied to it, are under so great obligations, was a man skilled in all philosophy, a profound reasoner, an ardent admirer of truth, a worthy member of society, and a distinguished ornament of his profession. Though, according to his own account, unambitious of fame, he acquired a name which for fourteen centuries was above every other name in his profession, and even now stands pre-eminently illustrious. We shall give a hasty sketch of his merits in the different branches of medical science to which he directed his attention.",
+   "c1s4": "Wisely judging that an acquaintance with the minute structure of the human body was an indispensable preparation to a knowledge of its derangements, he devoted himself ardently to the study of anatomy, in which his works evince that he was eminently skilled. In his ''Administrationes Anatomicæ'' particularly, almost every bone and process of bone, every twig of nerve, every ramification of bloodvessel, every viscus, muscle, and gland, with which modern anatomists are acquainted, are described by him with a degree of minuteness which will surprise those who entertain a mean opinion of the Galenical anatomy. Vesalius, indeed, a zealot for human dissection in the days of the Emperor Charles the Fifth, strenuously attacks the accuracy of his anatomical descriptions; and as he was constantly on the lookout for mistakes, he is no doubt sometimes",
+   "c1s5": "successful in attaining the object of his search; but, in other instances, while endeavouring to set Galen right, he only goes wrong himself. For example, he finds fault with Galen for saying that the fourth ventricle of the brain is lined by a membrane; but it is now well ascertained that here Galen was right, while his censurer was wrong. In fact, the justness of Vesalius’ strictures has been too easily acquiesced in, although most of them had been previously rebutted by the learned Eustachius.—Galen’s treatise ‘''De usu Partium''’ is replete with accurate anatomical descriptions, ingenious physiological theory, and sound theology, and in all these respects need not fear a comparison with our Paley’s work on natural theology.",
+   "c2s1": "Throughout, as the learned Mr. Harris has well remarked, he, in imitation of Aristotle, inculcates, with irresistible strength of argument, the great doctrine of ''Final Causes'', maintaining, in opposition to the Epicureans, that Means do not lead to Ends, but Ends to Means. As to his Physiology, it is in general founded upon careful dissection, accurate experiment, and philosophical induction; so that, in most instances where it has been departed from, subsequent experience has shown the correctness of its doctrines. Thus the distribution of the nerves into nerves of sensation and nerves of muscular motion, and the distinction between the characters of the cerebral and spinal nerves, although clearly pointed out by him, and acquiesced in by Oribasius, Theophilus, and Nemesius among his countrymen, and by Rhazes, Serapion, Avicenna,",
+   "c2s2": "Avenzoar, and Averrhoes among the Arabians; nay, though admitted by his modern rival Vesalius, were overlooked or denied by subsequent physiologists, until the doctrine was lately revived by an intelligent lecturer on anatomy in London. In the hands of several English and French experimentalists, this theory has undergone different modifications; but I will venture to predict, that, when time has deprived it of the charm of novelty, the additions and alterations which have been made by modern hands upon the ancient doctrine, will be found to be rather blemishes than improvements. With regard to the functions of the arteries and veins, Galen’s views must be admitted to be not very distinctly defined; but has the celebrated theory of Harvey removed all the difficulties, and cleared away all the obscurity, which hung over this important department of physiology? Let the following declaration, by one of the most distinguished among the present physiologists of France, be taken as a test",
+   "c2s3": "of the degree of precision which now prevails upon this subject: ‘Il n’existe pas deux ouvrages de Physiologie, deux traités de Medicine, où la circulation soit decrite et considerée dans le même manière.’ (''Magendre'', ''Jour. de Phys.'') At all events, it is clear that Galen had the merit of establishing two important facts regarding the function of the arteries; first, that they contain blood, and not vapour or gas, as mentioned by Erasistratus; and, secondly, that it is the expansion or diastole of the artery which is the cause of the influx of the blood, and not the influx of the blood which is the",
+   "c2s4": "cause of the expansion of the artery. The former of these facts Harvey himself does him the justice of allowing that he maintained; and a late French physiologist, Dumas, compliments him for having held the latter opinion, although it is at variance with Harvey’s views respecting the circulation. In his work on the ''Natural Faculties'' he has expressed fully his sentiments upon a subject which is still far from being cleared up; but it is remarkable, that very lately a theory has been advanced, which corresponds, in a great degree, with the doctrine advocated by Galen. I allude to Dutrochet’s famous theory of the Endosmose and Exosmose, which powers, if I mistake not, are but different names for the Attract-",
+   "c2s5": "ive and Expulsive Faculties of Galen.—Operative Surgery is the department of his profession which is least indebted to him; and yet even here he has left some monuments of his boldness and ingenuity. He has described minutely an operation performed by him upon the chest of a young man, by which he perforated the breast-bone, and laid bare the heart, in order to give vent to a collection of matter seated in the thorax. The subject of Ulcers is handled by him very scientifically in his book ''De Methodo Medendi.'' It is to be remarked, that his definitions and divisions of ulcers are the same as those adopted by one of our best English writers on this subject, Mr. Benjamin Bell. His ''Commentaries on Hippocrates'' show his acquaintance with Fractures and Dislocations.—''Of Hygiene'', or ''the Art of Preserving Health'', he treated at great length in a work consisting of six books.—His treatise ''De Fac-''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15711,
+    "output_tokens": 3192,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|GALENUS.||GALENUS.}}</noinclude>which is now well established. 2. Eighteen of rather doubtful origin. 3. Nineteen fragments, more or less extensive in size. 4. Eighteen commentaries on the works of Hippocrates.—To these published works must be added thirty or forty treatises or parts of treatises, which still exist in manuscript in the public libraries of Europe. The number of works that are lost, among which were fifty that treated on medical subjects, is supposed to have been one hundred and sixty-eight.—The instruction which Galen had received in the principles of the different sects of medical philosophy, had given him an acquaintance with the various errors of each, and he speaks of them at all times in the language of no measured contempt. The school which was founded by himself may justly merit the title of Eclectic, for its doctrines were a mixture of the philosophy of Plato, of the physics and logic of Aristotle, and of the practical knowledge of Hippocrates. On many occasions he expresses himself strongly on the superiority of theory to mere empiricism; but upon those matters which do not admit of being objects of experience, such as the nature of the soul, he confesses his ignorance, and his inability to give any plausible explanation.—Among the productions of Galen that are of a philosophical character, may be enumerated the following: A treatise “On the best Doctrine” against Phavorinus; a dissertation “On the opinions of Hippocrates and Plato;” “a commentary on the Timæus of Plato,” and several pieces “On Dialectics.” Galen has been frequently censured for impiety; but his Demonstration of Divine Wisdom from the structure of the human body, in his treatise “On the uses of the parts of the human body,” is a sufficient refutation of this calumny.—The following sketch of the professional character of this celebrated physician is given by Dr. Adams. “Galen, to whom medicine, and every science allied to it, are under so great obligations, was a man skilled in all philosophy, a profound reasoner, an ardent admirer of truth, a worthy member of society, and a distinguished ornament of his profession. Though, according to his own account, unambitious of fame, he acquired a name which for fourteen centuries was above every other name in his profession, and even now stands pre-eminently illustrious. We shall give a hasty sketch of his merits in the different branches of medical science to which he directed his attention. Wisely judging that an acquaintance with the minute structure of the human body was an indispensable preparation to a knowledge of its derangements, he devoted himself ardently to the study of anatomy, in which his works evince that he was eminently skilled. In his ''Administrationes Anatomicæ'' particularly, almost every bone and process of bone, every twig of nerve, every ramification of bloodvessel, every viscus, muscle, and gland, with which modern anatomists are acquainted, are described by him with a degree of minuteness which will surprise those who entertain a mean opinion of the Galenical anatomy. Vesalius, indeed, a zealot for human dissection in the days of the Emperor Charles the Fifth, strenuously attacks the accuracy of his anatomical descriptions; and as he was constantly on the lookout for mistakes, he is no doubt sometimes successful in attaining the object of his search; but, in other instances, while endeavouring to set Galen right, he only goes wrong himself. For example, he finds fault with Galen for saying that the fourth ventricle of the brain is lined by a membrane; but it is now well ascertained that here Galen was right, while his censurer was wrong. In fact, the justness of Vesalius’ strictures has been too easily acquiesced in, although most of them had been previously rebutted by the learned Eustachius.—Galen’s treatise ‘''De usu Partium''’ is replete with accurate anatomical descriptions, ingenious physiological theory, and sound theology, and in all these respects need not fear a comparison with our Paley’s work on natural theology. Throughout, as the learned Mr. Harris has well remarked, he, in imitation of Aristotle, inculcates, with irresistible strength of argument, the great doctrine of ''Final Causes'', maintaining, in opposition to the Epicureans, that Means do not lead to Ends, but Ends to Means. As to his Physiology, it is in general founded upon careful dissection, accurate experiment, and philosophical induction; so that, in most instances where it has been departed from, subsequent experience has shown the correctness of its doctrines. Thus the distribution of the nerves into nerves of sensation and nerves of muscular motion, and the distinction between the characters of the cerebral and spinal nerves, although clearly pointed out by him, and acquiesced in by Oribasius, Theophilus, and Nemesius among his countrymen, and by Rhazes, Serapion, Avicenna, Avenzoar, and Averrhoes among the Arabians; nay, though admitted by his modern rival Vesalius, were overlooked or denied by subsequent physiologists, until the doctrine was lately revived by an intelligent lecturer on anatomy in London. In the hands of several English and French experimentalists, this theory has undergone different modifications; but I will venture to predict, that, when time has deprived it of the charm of novelty, the additions and alterations which have been made by modern hands upon the ancient doctrine, will be found to be rather blemishes than improvements. With regard to the functions of the arteries and veins, Galen’s views must be admitted to be not very distinctly defined; but has the celebrated theory of Harvey removed all the difficulties, and cleared away all the obscurity, which hung over this important department of physiology? Let the following declaration, by one of the most distinguished among the present physiologists of France, be taken as a test of the degree of precision which now prevails upon this subject: ‘Il n’existe pas deux ouvrages de Physiologie, deux traités de Medicine, où la circulation soit decrite et considerée dans le même manière.’ (''Magendre'', ''Jour. de Phys.'') At all events, it is clear that Galen had the merit of establishing two important facts regarding the function of the arteries; first, that they contain blood, and not vapour or gas, as mentioned by Erasistratus; and, secondly, that it is the expansion or diastole of the artery which is the cause of the influx of the blood, and not the influx of the blood which is the cause of the expansion of the artery. The former of these facts Harvey himself does him the justice of allowing that he maintained; and a late French physiologist, Dumas, compliments him for having held the latter opinion, although it is at variance with Harvey’s views respecting the circulation. In his work on the ''Natural Faculties'' he has expressed fully his sentiments upon a subject which is still far from being cleared up; but it is remarkable, that very lately a theory has been advanced, which corresponds, in a great degree, with the doctrine advocated by Galen. I allude to Dutrochet’s famous theory of the Endosmose and Exosmose, which powers, if I mistake not, are but different names for the Attractive and Expulsive Faculties of Galen.—Operative Surgery is the department of his profession which is least indebted to him; and yet even here he has left some monuments of his boldness and ingenuity. He has described minutely an operation performed by him upon the chest of a young man, by which he perforated the breast-bone, and laid bare the heart, in order to give vent to a collection of matter seated in the thorax. The subject of Ulcers is handled by him very scientifically in his book ''De Methodo Medendi.'' It is to be remarked, that his definitions and divisions of ulcers are the same as those adopted by one of our best English writers on this subject, Mr. Benjamin Bell. His ''Commentaries on Hippocrates'' show his acquaintance with Fractures and Dislocations.—''Of Hygiene'', or ''the Art of Preserving Health'', he treated at great length in a work consisting of six books.—His treatise ''De Fac-''<noinclude><references/></noinclude>"
+}

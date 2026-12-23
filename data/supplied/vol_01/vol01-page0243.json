@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 243,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n242",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n242",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1337,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2567,
+     246
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     242,
+     1352,
+     1297
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1297,
+     1352,
+     1776
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1776,
+     1352,
+     2743
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2743,
+     1352,
+     3652
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3652,
+     1352,
+     4448
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     246,
+     2567,
+     1288
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     1288,
+     2567,
+     2370
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     2370,
+     2567,
+     3442
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     3442,
+     2567,
+     4448
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ATHENÆUS.||ATHENÆUS.}}",
+   "c1s1": "amphitheatres. (''Lamprid.'', ''in Alex. Sev.'', c. 35.—''Aurel. Vict.'', ''de Cæs.'', c. 14.—''Forcellini'', ''Lex. Tot. Lat.'', ''s. v.'')\n\n{{sc|Athenæus}}, I. a native of Naucratis in Egypt, and the author of a very interesting compilation, entitled ''Deipnosophistæ'' (Δειπνοσοφισταί, “the learned men at supper”), from which the moderns have derived a large portion of their knowledge respecting the private life of the ancient Greeks. He declares himself to have been a little later than the poet Oppian; and, as that writer dedicates his Halieutics to the Emperor Caracalla, the age of Athenæus may be fixed at the beginning of the third century of the Christian era. The professed object of Athenæus was to detail to his contemporaries the convivial antiquities of their ancestors, and he has chosen to convey his information in the form of a dialogue as the most convenient and amusing. The plan of the work is as follows: A considerable number of learned men, among whom we find",
+   "c1s2": "the celebrated Galen, assemble at the table of Larensius, a liberal and wealthy Roman, where they bestow as large a portion of erudition on every part of their entertainment as the memory or commonplace-book of the author could supply. So much of the business of human life is connected, mediately or immediately, with eating and drinking, that it does not require any great share of ingenuity to introduce into a work of so miscellaneous a nature much useful and",
+   "c1s3": "curious information, which, at first sight, does not appear to be very closely connected with the science of cookery. “Accordingly,” says the author of the Epitome, “we find disquisitions on fish of every sort, together with potherbs and poultry; not to mention historians, poets, and philosophers; likewise a great variety of musical instruments, witty sayings, and drinking vessels; royal magnificence, ships of prodigious magnitude, and many other articles too tedious to mention.” Although this kind of conversation bears no very strong resemblance to the dying speculations of Socrates on the immortality of the soul, our author has selected the Phædo of Plato for his prototype, and has borrowed the beginning of that dialogue, with no alteration, except the substitution of the names of Timocrates and Athenæus for those of Echecrates and Phædo. A strong objection to the dramatic form which the work assumes, arises from the",
+   "c1s4": "impossibility of collecting the productions of all the different seasons at one banquet. The author seems to suppose, that an astonished fishmonger might exclaim, in the words of Theocritus, Ἀλλὰ τὰ μὲν θέρεος, τὰ δὲ γίγνεται ἐν χειμῶνι. The loss of the two first books renders us unable to judge how far he was able to palliate this palpable absurdity. The most valuable part of the work is the large quantity of quotations which it presents from authors whose writings no longer exist. The Athenian comic poets afforded an ample store of materials, and Athenæus seems to have been by no means sparing in the use of them. Many of the extracts from their works, which he has inserted in his own, are highly interesting; and the mass is so considerable, as far to exceed in bulk all that can be collected from every other Greek or Latin writer. The number of theatri-",
+   "c1s5": "cal pieces which he appears to have consulted, was probably not less than two thousand. The middle comedy furnished him with eight hundred.—The compilation of Athenæus immediately became the prey of other compilers less diligent than himself. Ælian, who was nearly his contemporary, has made use very liberally of the Deipnosophists in his Various History. In a later age we find our author again pillaged by Macrobius, who seems to have taken from him not only many of the materials, but even the form and idea, of his ''Saturnalia.'' But of all writers, ancient or modern, there is none who is so highly indebted to Athenæus as the industrious Eustathius. Although",
+   "c2s1": "the Archbishop of Thessalonica appears never to have seen the entire work, but to have made use of the Epitome, the stores of his erudition would be miserably reduced if he were compelled to make restitution of the property of our author which he has converted to his own benefit.—By the same fortunate accident which has preserved a few of the writings of the ancients, a single copy of Athenæus appears to have escaped from the ravages of time, ignorance, and fanaticism. That MS. still exists. After the death of Cardinal Bessarion, who probably brought it from Greece, it passed into the library of St. Mark at Venice. In this sepulchre of books it would certainly have continued for many ages, unknown to the learned, if the French successes had not caused it to be included in the valuable spoils of Italy, which, until lately, enriched the national collection of Paris. Many transcripts of this manuscript exist in different parts of Europe, which were probably made while it was in the posses-",
+   "c2s2": "sion of Cardinal Bessarion. All of them betray their origin, as, besides their coincidence in orthographical errors, the same parts are wanting in all of them. The two first books, the beginning of the third, a few leaves in the eleventh, and part of two leaves in the fifteenth, are wanting in the Venetian manuscript, and the deficiency appears evidently to have proceeded from accident. The same ''lacunæ'' occur in every other manuscript, but are exhibited in a manner which shows the cause to have existed in the copy from which they were transcribed. Fortunately for Athenæus, the integrity of his work is in some measure preserved by an epitome of the whole, which has been transmitted to us without defalcation. This abridgment, if it may be called so, is nearly as bulky as the original work. The age of it is uncertain. It is executed in a careless manner; and the copy which the writer had before his eyes appears to have suffered so much from time or accident, that he frequently breaks off in the middle of an extract, and declares his inability to decipher the",
+   "c2s3": "remainder. From these sources our editions are derived; and it will easily be seen that, where the original copies are so few and so faulty, conjectural emendation will find ample scope to display its powers.—The best editions of Athenæus are those of Casaubon, Schweighaeuser, and Dindorff. Of the edition of Casaubon there are three different impressions, in the years 1597, 1612, and 1664, which do not differ considerably from each other. To these editions is annexed the Latin translation of James Dalechamp of Caen, which was first printed by itself in 1583. The Greek text is much more perfect and accurate than in the preceding editions; as in the long interval which had elapsed between the edition published at Basle and the first of Casaubon’s, many new transcripts had been discovered, and much labour had been bestowed on Athenæus by some of the most celebrated scholars of that age. The most valuable part of the edition of Casaubon is his celebrated commentary which constitutes a folio of no inconsiderable magni-",
+   "c2s4": "tude. The edition of Athenæus by Schweighaeuser was published at Strasburg (''Argentorati'') in 1801-1807, and consists of 14 vols. 8vo. The text occupies 5 vols., and the remaining nine contain the commentaries and indexes. This commentary is made up of a large portion of the notes of Casaubon, together with others by Schweighaeuser himself. The greatest advantage which this editor enjoyed was the collation of the Venetian manuscript. This was performed by his son. The least commendable part of the work is the critical observations, in which Schweighaeuser’s little acquaintance with Greek metre exposes him to many mistakes. The edition, however, is extremely valuable. Dindorff’s edition is in 5 vols. 8vo, ''Lips.'', 1827. (''Elmsley, in Edinburgh Review'', vol. 3, p 181, ''seqq.'')—II. A contemporary of Archimedes His native country is not known. He has left a trea"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15268,
+    "output_tokens": 3450,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ATHENÆUS.||ATHENÆUS.}}</noinclude>amphitheatres. (''Lamprid.'', ''in Alex. Sev.'', c. 35.—''Aurel. Vict.'', ''de Cæs.'', c. 14.—''Forcellini'', ''Lex. Tot. Lat.'', ''s. v.'')\n\n{{sc|Athenæus}}, I. a native of Naucratis in Egypt, and the author of a very interesting compilation, entitled ''Deipnosophistæ'' (Δειπνοσοφισταί, “the learned men at supper”), from which the moderns have derived a large portion of their knowledge respecting the private life of the ancient Greeks. He declares himself to have been a little later than the poet Oppian; and, as that writer dedicates his Halieutics to the Emperor Caracalla, the age of Athenæus may be fixed at the beginning of the third century of the Christian era. The professed object of Athenæus was to detail to his contemporaries the convivial antiquities of their ancestors, and he has chosen to convey his information in the form of a dialogue as the most convenient and amusing. The plan of the work is as follows: A considerable number of learned men, among whom we find the celebrated Galen, assemble at the table of Larensius, a liberal and wealthy Roman, where they bestow as large a portion of erudition on every part of their entertainment as the memory or commonplace-book of the author could supply. So much of the business of human life is connected, mediately or immediately, with eating and drinking, that it does not require any great share of ingenuity to introduce into a work of so miscellaneous a nature much useful and curious information, which, at first sight, does not appear to be very closely connected with the science of cookery. “Accordingly,” says the author of the Epitome, “we find disquisitions on fish of every sort, together with potherbs and poultry; not to mention historians, poets, and philosophers; likewise a great variety of musical instruments, witty sayings, and drinking vessels; royal magnificence, ships of prodigious magnitude, and many other articles too tedious to mention.” Although this kind of conversation bears no very strong resemblance to the dying speculations of Socrates on the immortality of the soul, our author has selected the Phædo of Plato for his prototype, and has borrowed the beginning of that dialogue, with no alteration, except the substitution of the names of Timocrates and Athenæus for those of Echecrates and Phædo. A strong objection to the dramatic form which the work assumes, arises from the impossibility of collecting the productions of all the different seasons at one banquet. The author seems to suppose, that an astonished fishmonger might exclaim, in the words of Theocritus, Ἀλλὰ τὰ μὲν θέρεος, τὰ δὲ γίγνεται ἐν χειμῶνι. The loss of the two first books renders us unable to judge how far he was able to palliate this palpable absurdity. The most valuable part of the work is the large quantity of quotations which it presents from authors whose writings no longer exist. The Athenian comic poets afforded an ample store of materials, and Athenæus seems to have been by no means sparing in the use of them. Many of the extracts from their works, which he has inserted in his own, are highly interesting; and the mass is so considerable, as far to exceed in bulk all that can be collected from every other Greek or Latin writer. The number of theatrical pieces which he appears to have consulted, was probably not less than two thousand. The middle comedy furnished him with eight hundred.—The compilation of Athenæus immediately became the prey of other compilers less diligent than himself. Ælian, who was nearly his contemporary, has made use very liberally of the Deipnosophists in his Various History. In a later age we find our author again pillaged by Macrobius, who seems to have taken from him not only many of the materials, but even the form and idea, of his ''Saturnalia.'' But of all writers, ancient or modern, there is none who is so highly indebted to Athenæus as the industrious Eustathius. Although the Archbishop of Thessalonica appears never to have seen the entire work, but to have made use of the Epitome, the stores of his erudition would be miserably reduced if he were compelled to make restitution of the property of our author which he has converted to his own benefit.—By the same fortunate accident which has preserved a few of the writings of the ancients, a single copy of Athenæus appears to have escaped from the ravages of time, ignorance, and fanaticism. That MS. still exists. After the death of Cardinal Bessarion, who probably brought it from Greece, it passed into the library of St. Mark at Venice. In this sepulchre of books it would certainly have continued for many ages, unknown to the learned, if the French successes had not caused it to be included in the valuable spoils of Italy, which, until lately, enriched the national collection of Paris. Many transcripts of this manuscript exist in different parts of Europe, which were probably made while it was in the possession of Cardinal Bessarion. All of them betray their origin, as, besides their coincidence in orthographical errors, the same parts are wanting in all of them. The two first books, the beginning of the third, a few leaves in the eleventh, and part of two leaves in the fifteenth, are wanting in the Venetian manuscript, and the deficiency appears evidently to have proceeded from accident. The same ''lacunæ'' occur in every other manuscript, but are exhibited in a manner which shows the cause to have existed in the copy from which they were transcribed. Fortunately for Athenæus, the integrity of his work is in some measure preserved by an epitome of the whole, which has been transmitted to us without defalcation. This abridgment, if it may be called so, is nearly as bulky as the original work. The age of it is uncertain. It is executed in a careless manner; and the copy which the writer had before his eyes appears to have suffered so much from time or accident, that he frequently breaks off in the middle of an extract, and declares his inability to decipher the remainder. From these sources our editions are derived; and it will easily be seen that, where the original copies are so few and so faulty, conjectural emendation will find ample scope to display its powers.—The best editions of Athenæus are those of Casaubon, Schweighaeuser, and Dindorff. Of the edition of Casaubon there are three different impressions, in the years 1597, 1612, and 1664, which do not differ considerably from each other. To these editions is annexed the Latin translation of James Dalechamp of Caen, which was first printed by itself in 1583. The Greek text is much more perfect and accurate than in the preceding editions; as in the long interval which had elapsed between the edition published at Basle and the first of Casaubon’s, many new transcripts had been discovered, and much labour had been bestowed on Athenæus by some of the most celebrated scholars of that age. The most valuable part of the edition of Casaubon is his celebrated commentary which constitutes a folio of no inconsiderable magnitude. The edition of Athenæus by Schweighaeuser was published at Strasburg (''Argentorati'') in 1801-1807, and consists of 14 vols. 8vo. The text occupies 5 vols., and the remaining nine contain the commentaries and indexes. This commentary is made up of a large portion of the notes of Casaubon, together with others by Schweighaeuser himself. The greatest advantage which this editor enjoyed was the collation of the Venetian manuscript. This was performed by his son. The least commendable part of the work is the critical observations, in which Schweighaeuser’s little acquaintance with Greek metre exposes him to many mistakes. The edition, however, is extremely valuable. Dindorff’s edition is in 5 vols. 8vo, ''Lips.'', 1827. (''Elmsley, in Edinburgh Review'', vol. 3, p 181, ''seqq.'')—II. A contemporary of Archimedes His native country is not known. He has left a trea<noinclude><references/></noinclude>"
+}

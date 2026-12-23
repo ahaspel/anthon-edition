@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 813,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n812",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n812",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1404,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2623,
+     166
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     166,
+     1418,
+     1162
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1162,
+     1418,
+     2183
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2183,
+     1418,
+     3147
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3147,
+     1418,
+     4156
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4156,
+     1418,
+     4309
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     163,
+     2623,
+     834
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     834,
+     2623,
+     1911
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     1911,
+     2623,
+     2987
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     2987,
+     2623,
+     4001
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     4001,
+     2623,
+     4309
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MARE MORTUUM.||MARE MORTUUM.}}",
+   "c1s1": "equally to be inferred from the want of space over which the water could expand itself to be exhausted by evaporation. But the discovery of the opening on the southern border of the lake, and the inclined valley leading thence to the sea, have rendered these inferences almost conclusive. We may then, and must in fact, refer the origin of the lake to the epoch in question, when the combustion of the soil, or of its substrata, occasioned a subsidence of the level of the valley, by which the river was arrested in its course, and a basin formed to receive its waters. These gradually spread themselves over its surface, and would no doubt soon have filled it, and resumed the ancient channel to the southward, had not their increase been retarded by the process of evaporation, which advanced in an increasing ratio as the expanse of water grew wider and wider. The newly-formed lake would thus continue to extend itself, until the supply of water from the",
+   "c1s2": "streams, and the consumption by evaporation, arrived at a balance. When this took place, or whether it has even yet taken place, cannot be known; at least without such observations as have not yet been made. That it has not long been the case may be inferred from the disappearance of the ruins which were visible two centuries ago.—The water of this sea is far more salt than that of the ocean; containing one fourth part of its weight of saline contents in a state of perfect desiccation, and forty-one parts in a hundred in a state of simple crystallization: that is to say, a hundred pounds by weight of water will yield forty-one pounds of salts; while the proportion of saline contents in the water of the Atlantic is not more than 1-27th part in a state of dryness, and about six pounds of salts in a hundred of the water. The specific gravity of the water is 1.211; that of common water being 1000. A vial of it having been brought to England by Mr. Gordon of Clunie, at the request of Sir Joseph Banks,",
+   "c1s3": "was analyzed by Dr. Marcet, who gives the following results: “This water is perfectly transparent, and does not deposite any crystals on standing in close vessels. Its taste is peculiarly bitter, saline, and pungent. Solutions of silver produce from it a very copious precipitate, showing the presence of marine acid. Oxalic acid instantly discovers lime in the water. The lime being separated, both caustic and carbonated alkalies readily throw down a magnesian precipitate. Solutions of barytes produce a cloud, showing the existence of sulphuric acid. No alumine can be discovered in the water by the delicate test of succinic acid combined with ammonia. A small quantity of pulverized sea salt being added to a few drops of the water, cold and undiluted, the salt was readily dissolved with the assistance of a gentle trituration, showing that the Dead Sea is not saturated with common salt. None of the coloured infusions common-",
+   "c1s4": "ly used to ascertain the prevalence of an acid or an alkali, such as litmus, violet, and turmeric, were in the least altered by the water.” The result of Dr. Marcet’s analysis gives the following contents in 100 grains of the water:\n{|\n|Muriate of Lime||{{Ts|ar}}|3.920||grains.\n|-\n|Muriate of Magnesia||{{Ts|ar}}|10.246||{{Ts|ac}}|“\n|-\n|Muriate of Soda||{{Ts|ar}}|10.360||{{Ts|ac}}|“\n|-\n|Sulphate of Lime||{{Ts|ar}}|0.054||{{Ts|ac}}|“\n|-\n|||{{Ts|ar|bt}}|24.580||\n|}\nDr. Madden, a recent traveller, brought home with him a bottle of the same water, which, on being analyzed, was found to contain the following substances:\n{|\n|Chloride of Soda, with a trace of Bromine||{{Ts|ar}}|9.55\n|-\n|Chloride of Magnesium||{{Ts|ar}}|5.28\n|-\n|Chloride of Calcium||{{Ts|ar}}|3.05\n|-\n|Sulphate of Lime||{{Ts|ar}}|1.34\n|-\n|||{{Ts|ar|bt}}|19.22\n|}",
+   "c1s5": "The traveller last mentioned gives us the following account of a visit which he paid to the Dead Sea.",
+   "c2s1": "“About six in the morning I reached the shore, and, much against the advice of my excellent guides, I resolved on having a bathe. I was desirous of ascertaining the truth of the assertion, that ‘nothing sinks in the Dead Sea.’ I swam a considerable distance from the shore, and about four yards from the beach I was beyond my depth. The water was the coldest I ever felt, and the taste of it the most detestable; it was that of a solution of nitre, mixed with an infusion of quassia. Its buoyancy I found to be far greater than that of any sea I ever swam in, not excepting the Euxine, which is extremely salt. I could lie like a",
+   "c2s2": "log of wood on the surface, without stirring hand or foot, as long as I chose; but, with a good deal of exertion, I could just dive sufficiently deep to cover all my body, when I was again thrown on the surface, in spite of my endeavours to descend lower. On coming out, the wounds on my feet, which had been previously made, pained me excessively; the poisonous quality of the waters irritated the abraded skin, and ultimately made an ulcer of every wound, which confined me fifteen days in Jerusalem, and became so troublesome in Alexandrea, that my medical attendant was apprehensive of gangrene.” Dr. Madden is convinced that no living creature can be found in the Dead Sea; and, to try whether there were any fish in it, he spent two hours in fishing. The surface of the sea, according to him, is covered with a thin pellicle of asphaltum, which issues from the fissure of the rock adjoining it. On coming out of the water he found his body covered with it, and likewise with an incrustation of salt, almost the thick-",
+   "c2s3": "ness of a sixpence. The rugged aspect of the mountains, the deep ravines, and the jagged rocks, all prove that the surrounding country has once been the scene of some terrible convulsion of nature. “I have no hesitation,” says Dr. Madden, “in stating my belief, that the sea which occupies the site of Sodom and Gomorrah, Admah, Zeboim, and Segor, covers the crater of a volcano.” We have said that this traveller was convinced that no living creature could be found in the Dead Sea: Chateaubriand, however, states that, hearing a noise on the lake at midnight, he was told by the Bethlemists that it proceeded from legions of small fish, which come and leap about near the shore. Maundrell also observed, among the pebbles on the bank, shells which had once contained fish. The traveller last mentioned also saw birds flying about and over the sea with impunity, which contradicts the common belief that birds fell dead in flying over it. The Dead Sea is situate between two ridges of mountains; of which those on the eastern or Ara-",
+   "c2s4": "bian side are the highest and most rocky, and have much the appearance of a black perpendicular wall, throwing a dark and lengthened shadow over the water of the sea. (''Mansford’s Scripture Gazetteer'', p. 123, ''seqq.'') We shall close the present article with the following remarks of Dr. Clarke, which have been already in some degree anticipated. “The atmosphere was remarkably clear and serene; but we saw none of those clouds of smoke which, by some writers, are said to exhale from the surface of the lake. Everything about it was in the highest degree grand and awful. Its desolate, although majestic features, are well suited to the tales related concerning it by the inhabitants of the country, who all speak of it with terror, seeming to shrink from the narrative of its deceitful allurements and deadly influence. ‘Beautiful fruit,’ say they, ‘grows upon its shores, which is no sooner touched than it becomes dust and ashes.’ In addition to its physical horrors, the region around is",
+   "c2s5": "said to be more perilous, owing to the ferocious tribes wandering upon the shores of the lake, than any other part of the Holy Land. A passion for the marvellous has thus affixed, for ages, false characteristics to the sublimest associations of natural scenery in the whole"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15133,
+    "output_tokens": 3344,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MARE MORTUUM.||MARE MORTUUM.}}</noinclude>equally to be inferred from the want of space over which the water could expand itself to be exhausted by evaporation. But the discovery of the opening on the southern border of the lake, and the inclined valley leading thence to the sea, have rendered these inferences almost conclusive. We may then, and must in fact, refer the origin of the lake to the epoch in question, when the combustion of the soil, or of its substrata, occasioned a subsidence of the level of the valley, by which the river was arrested in its course, and a basin formed to receive its waters. These gradually spread themselves over its surface, and would no doubt soon have filled it, and resumed the ancient channel to the southward, had not their increase been retarded by the process of evaporation, which advanced in an increasing ratio as the expanse of water grew wider and wider. The newly-formed lake would thus continue to extend itself, until the supply of water from the streams, and the consumption by evaporation, arrived at a balance. When this took place, or whether it has even yet taken place, cannot be known; at least without such observations as have not yet been made. That it has not long been the case may be inferred from the disappearance of the ruins which were visible two centuries ago.—The water of this sea is far more salt than that of the ocean; containing one fourth part of its weight of saline contents in a state of perfect desiccation, and forty-one parts in a hundred in a state of simple crystallization: that is to say, a hundred pounds by weight of water will yield forty-one pounds of salts; while the proportion of saline contents in the water of the Atlantic is not more than 1-27th part in a state of dryness, and about six pounds of salts in a hundred of the water. The specific gravity of the water is 1.211; that of common water being 1000. A vial of it having been brought to England by Mr. Gordon of Clunie, at the request of Sir Joseph Banks, was analyzed by Dr. Marcet, who gives the following results: “This water is perfectly transparent, and does not deposite any crystals on standing in close vessels. Its taste is peculiarly bitter, saline, and pungent. Solutions of silver produce from it a very copious precipitate, showing the presence of marine acid. Oxalic acid instantly discovers lime in the water. The lime being separated, both caustic and carbonated alkalies readily throw down a magnesian precipitate. Solutions of barytes produce a cloud, showing the existence of sulphuric acid. No alumine can be discovered in the water by the delicate test of succinic acid combined with ammonia. A small quantity of pulverized sea salt being added to a few drops of the water, cold and undiluted, the salt was readily dissolved with the assistance of a gentle trituration, showing that the Dead Sea is not saturated with common salt. None of the coloured infusions commonly used to ascertain the prevalence of an acid or an alkali, such as litmus, violet, and turmeric, were in the least altered by the water.” The result of Dr. Marcet’s analysis gives the following contents in 100 grains of the water:\n{| style=\"margin:auto\"\n|Muriate of Lime||{{Ts|ar}}|3.920||grains.\n|-\n|Muriate of Magnesia||{{Ts|ar}}|10.246||{{Ts|ac}}|“\n|-\n|Muriate of Soda||{{Ts|ar}}|10.360||{{Ts|ac}}|“\n|-\n|Sulphate of Lime||{{Ts|ar}}|0.054||{{Ts|ac}}|“\n|-\n|||{{Ts|ar|bt}}|24.580||\n|}\nDr. Madden, a recent traveller, brought home with him a bottle of the same water, which, on being analyzed, was found to contain the following substances:\n{| style=\"margin:auto\"\n|Chloride of Soda, with a trace of Bromine||{{Ts|ar}}|9.55\n|-\n|Chloride of Magnesium||{{Ts|ar}}|5.28\n|-\n|Chloride of Calcium||{{Ts|ar}}|3.05\n|-\n|Sulphate of Lime||{{Ts|ar}}|1.34\n|-\n|||{{Ts|ar|bt}}|19.22\n|}\nThe traveller last mentioned gives us the following account of a visit which he paid to the Dead Sea. “About six in the morning I reached the shore, and, much against the advice of my excellent guides, I resolved on having a bathe. I was desirous of ascertaining the truth of the assertion, that ‘nothing sinks in the Dead Sea.’ I swam a considerable distance from the shore, and about four yards from the beach I was beyond my depth. The water was the coldest I ever felt, and the taste of it the most detestable; it was that of a solution of nitre, mixed with an infusion of quassia. Its buoyancy I found to be far greater than that of any sea I ever swam in, not excepting the Euxine, which is extremely salt. I could lie like a log of wood on the surface, without stirring hand or foot, as long as I chose; but, with a good deal of exertion, I could just dive sufficiently deep to cover all my body, when I was again thrown on the surface, in spite of my endeavours to descend lower. On coming out, the wounds on my feet, which had been previously made, pained me excessively; the poisonous quality of the waters irritated the abraded skin, and ultimately made an ulcer of every wound, which confined me fifteen days in Jerusalem, and became so troublesome in Alexandrea, that my medical attendant was apprehensive of gangrene.” Dr. Madden is convinced that no living creature can be found in the Dead Sea; and, to try whether there were any fish in it, he spent two hours in fishing. The surface of the sea, according to him, is covered with a thin pellicle of asphaltum, which issues from the fissure of the rock adjoining it. On coming out of the water he found his body covered with it, and likewise with an incrustation of salt, almost the thickness of a sixpence. The rugged aspect of the mountains, the deep ravines, and the jagged rocks, all prove that the surrounding country has once been the scene of some terrible convulsion of nature. “I have no hesitation,” says Dr. Madden, “in stating my belief, that the sea which occupies the site of Sodom and Gomorrah, Admah, Zeboim, and Segor, covers the crater of a volcano.” We have said that this traveller was convinced that no living creature could be found in the Dead Sea: Chateaubriand, however, states that, hearing a noise on the lake at midnight, he was told by the Bethlemists that it proceeded from legions of small fish, which come and leap about near the shore. Maundrell also observed, among the pebbles on the bank, shells which had once contained fish. The traveller last mentioned also saw birds flying about and over the sea with impunity, which contradicts the common belief that birds fell dead in flying over it. The Dead Sea is situate between two ridges of mountains; of which those on the eastern or Arabian side are the highest and most rocky, and have much the appearance of a black perpendicular wall, throwing a dark and lengthened shadow over the water of the sea. (''Mansford’s Scripture Gazetteer'', p. 123, ''seqq.'') We shall close the present article with the following remarks of Dr. Clarke, which have been already in some degree anticipated. “The atmosphere was remarkably clear and serene; but we saw none of those clouds of smoke which, by some writers, are said to exhale from the surface of the lake. Everything about it was in the highest degree grand and awful. Its desolate, although majestic features, are well suited to the tales related concerning it by the inhabitants of the country, who all speak of it with terror, seeming to shrink from the narrative of its deceitful allurements and deadly influence. ‘Beautiful fruit,’ say they, ‘grows upon its shores, which is no sooner touched than it becomes dust and ashes.’ In addition to its physical horrors, the region around is said to be more perilous, owing to the ferocious tribes wandering upon the shores of the lake, than any other part of the Holy Land. A passion for the marvellous has thus affixed, for ages, false characteristics to the sublimest associations of natural scenery in the whole<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 938,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n937",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n937",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1332,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     32,
+     10,
+     2645,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     213,
+     1378,
+     1111
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     1111,
+     1378,
+     2032
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     2032,
+     1378,
+     3114
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     3114,
+     1378,
+     4190
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     4190,
+     1378,
+     4393
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     213,
+     2645,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     1279,
+     2645,
+     2298
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     2298,
+     2645,
+     3383
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     3383,
+     2645,
+     4393
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OLYMPIA.||OLYMPIA.}}",
+   "c1s1": "¶\n{{sc|Olympĭa}} (''orum''), I. the chief of the four great national games or festivals of the Greeks. They were celebrated at Olympia, a sacred spot on the banks of the Alpheus, near Elis, every fifth year. The exact interval at which they recurred was one of forty-nine and fifty lunar months alternately; so that the celebration sometimes fell in the month Apollonius (July), sometimes in the month Parthenius (August). (''Böckh'', ''ad Pind.'', ''Olymp.'', 3, 18.—''Müller’s Dorians'', vol. 1, p. 281, ''Eng. transl.'') The period between two celebrations was called an Olympiad.—The Olympic festival lasted five days. Its origin is concealed amid the obscurity of the mythic period of Grecian history. Olympia was a sacred spot, and had an oracle of Jupiter long before the institution of the games. The Eleans had various traditions, which attributed the",
+   "c1s2": "original foundation of the festival to gods and heroes at a long period prior to the Trojan war, and among these to the Idæan Hercules, to Pelops, and to Hercules the son of Alcmena. The Eleans farther stated, that, after the Ætolians had possessed themselves of Elis, their whole territory was consecrated to Jupiter; that the games were revived by their king Iphitus, in conjunction with Lycurgus, as a remedy for the disorders of Greece; and that Iphitus obtained the sanction of the Delphic oracle to the institution, and appointed a periodical sacred truce, to enable persons to attend the games from every part of Greece, and to return to their homes in safety. This event was recorded on a disc, which was preserved by the Eleans, and on which the names Iphitus and Lycurgus were inscribed. (''Plut.'', ''Vit. Lycurg.'', 1.—''Pausan.'', 5, 20, 21.) Other accounts mention Cleosthenes of Pisa as",
+   "c1s3": "an associate of Iphitus and Lycurgus in the revival of the festival. All that can safely be inferred from this tradition, which has been embellished with a variety of legends, seems to be, that Sparta concurred with the two states most interested in the plan, and mainly contributed to procure the consent of the other Peloponnesians. (''Thirlwall’s Greece'', vol. 1, p. 386.) The date of the revival by Iphitus is, according to Eratosthenes, 884 B.C.; according to Callimachus, 828 B.C. Mr. Clinton prefers the latter date. (''Fast. Hell.'', vol. 2, p. 408, note ''h.'') The Olympiads began to be reckoned from the year 776 B.C., in which year Corœbus was victor in the foot-race. We have lists of the victors from that year, which always include the victors in the foot-race, and in later times those in the other games. (''Pausan.'', 5, 8, 3.)—The Olympic, like all the other public festivals, might be attended by all who were of the Hellenic race; though at first probably the northern Greeks, and perhaps the Achæans of Peloponnesus, were not admitted. Spectators came",
+   "c1s4": "to Olympia, not only from Greece itself, but also from the Grecian colonies in Europe, Asia, and Africa. Among them were solemn deputations sent to represent their respective states. Women, however, were forbidden to appear at Olympia, or even to cross the Alpheus, during the festival, under pain of death. But at a later period we find women taking part in the chariot-race, though it is doubtful whether they ever drove their own chariots. An exception was made to this law of exclusion in favour of the priestess of Ceres and certain virgins, who were permitted to be present at the games, and had a place assigned to them opposite the judges. The management of the festival was in the hands of the Eleans. Originally, indeed, Pisa, in whose territory Olympia lay, seems to have had an equal share in the administration; but in the fiftieth Olympiad the Eleans destroyed Pisa, and from that time they had the entire management of the games. They proclaimed the sacred truce, first in their own territories, and then throughout the whole of",
+   "c1s5": "Greece. This truce took effect from the time of its proclamation in Elis, and while it lasted the Elean territory was inviolable, any armed invasion of it being",
+   "c2s1": "esteemed an act of sacrilege. On this privilege the Eleans founded a claim to have their territory always considered sacred, though in fact they themselves did not abstain from war. As the presiding nation, they gave laws for the regulation of the festival, imposed penalties on individuals and states, and had the power of excluding from the games those who resisted their decrees. They actually thus excluded the Lacedæmonians on one occasion, and the Athenians on another. The Eleans appointed the judges of the contest, who were called ''Hellanodicæ'' (Ἑλλανοδίκαι) These were instructed in the duties of their office, for a period of ten months before the festival, by Elean officers called Nomophylaces (Νομοφύλακες): they were sworn to act impartially, and an appeal might be made from their decision to the Elean senate. Their number varied at different periods: in the 106th Olympiad it was fixed at ten, which was the number ever afterward. The judges had under them different",
+   "c2s2": "officers, called ἀλύται, whose business it was to keep order. These officers were called μαστιγοφόροι in the other Grecian games. (Consult, in relation to these details, ''Pausanias'', 5, 9, 4, ''seq.''—6, 24, 3.)—The Olympic festival consisted of religious ceremonies, athletic contests, and races. The chief deity who presided over it was Jupiter Olympius, whose temple at Olympia, containing the ivory and gold statue of the god, was one of the most magnificent works of art in Greece. The worship of Apollo was associated with that of Jupiter (''Müller’s Dorians'', vol. 1, p. 279, ''seqq.'', ''Eng. transl.''); and the early traditions connect Hercules with the festival. (''Id. ib.'', p. 453.) This is another proof of the Dorian origin of the games, for Apollo and Hercules were two of the principal deities of the Doric race. There were altars at Olympia to other gods, which were said to have been erected by Hercules, and at which the victors sacrificed. The most magnificent sacrifices and",
+   "c2s3": "presents were also offered to Jupiter Olympius by the competitors, and by the different states of Greece.—The games consisted of horse and foot races, leaping, throwing, wrestling and boxing, and combinations of these exercises. 1. The earliest of these games was the ''foot-race'' (δρόμος), which was the only one revived by Iphitus. The space run was the length of the stadium, in which the games were held, namely, about 600 English feet. In the 14th Olympiad (724 B.C.), the δίαυλος was added, in which the stadium was traversed twice. The δόλιχος, which consisted of several lengths of the stadium (seven, twelve, or twenty-four, according to different authorities), was added in the 15th Olympiad (B.C. 720). A race in which the runners wore armour (ὁπλιτῶν δρόμος) was established in the 65th Olympiad, but soon after abolished. 2. ''Wrestling'' (πάλη) was introduced in the 18th Olympiad (B.C. 708). The wrestlers were matched in pairs by lot. When there was an odd number, the person who was left by the lot without an antagonist",
+   "c2s4": "wrestled last of all with him who had conquered the others. He was called ἔφεδρος. The athlete who gave his antagonist three throws gained the victory. There was another kind of wrestling (ἀνακλινοπάλη), in which, if the combatant who fell could drag down his antagonist with him, the struggle was continued on the ground, and the one who succeeded in getting uppermost and holding the other down gained the victory.—3. In the same year was introduced the ''pentathlon'' (πένταθλον), or, as the Romans called it, ''quinquertium'', which consisted of the five exercises enumerated in the following verse, ascribed to Simonides·\n<poem>Ἅλμα, ποδωκείην, δίσκον, ἄκοντα, πάλην,</poem>\nthat is, “''leaping'', ''running'', ''throwing the quoit'', ''throwing the javelin'', ''wrestling''.” Others, however, give a different enumeration of the exercises of the pentathlon. In leaping, they carry weights in their hands or on"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 87,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15431,
+    "output_tokens": 3521,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OLYMPIA.||OLYMPIA.}}</noinclude>{{nop}}{{sc|Olympĭa}} (''orum''), I. the chief of the four great national games or festivals of the Greeks. They were celebrated at Olympia, a sacred spot on the banks of the Alpheus, near Elis, every fifth year. The exact interval at which they recurred was one of forty-nine and fifty lunar months alternately; so that the celebration sometimes fell in the month Apollonius (July), sometimes in the month Parthenius (August). (''Böckh'', ''ad Pind.'', ''Olymp.'', 3, 18.—''Müller’s Dorians'', vol. 1, p. 281, ''Eng. transl.'') The period between two celebrations was called an Olympiad.—The Olympic festival lasted five days. Its origin is concealed amid the obscurity of the mythic period of Grecian history. Olympia was a sacred spot, and had an oracle of Jupiter long before the institution of the games. The Eleans had various traditions, which attributed the original foundation of the festival to gods and heroes at a long period prior to the Trojan war, and among these to the Idæan Hercules, to Pelops, and to Hercules the son of Alcmena. The Eleans farther stated, that, after the Ætolians had possessed themselves of Elis, their whole territory was consecrated to Jupiter; that the games were revived by their king Iphitus, in conjunction with Lycurgus, as a remedy for the disorders of Greece; and that Iphitus obtained the sanction of the Delphic oracle to the institution, and appointed a periodical sacred truce, to enable persons to attend the games from every part of Greece, and to return to their homes in safety. This event was recorded on a disc, which was preserved by the Eleans, and on which the names Iphitus and Lycurgus were inscribed. (''Plut.'', ''Vit. Lycurg.'', 1.—''Pausan.'', 5, 20, 21.) Other accounts mention Cleosthenes of Pisa as an associate of Iphitus and Lycurgus in the revival of the festival. All that can safely be inferred from this tradition, which has been embellished with a variety of legends, seems to be, that Sparta concurred with the two states most interested in the plan, and mainly contributed to procure the consent of the other Peloponnesians. (''Thirlwall’s Greece'', vol. 1, p. 386.) The date of the revival by Iphitus is, according to Eratosthenes, 884 B.C.; according to Callimachus, 828 B.C. Mr. Clinton prefers the latter date. (''Fast. Hell.'', vol. 2, p. 408, note ''h.'') The Olympiads began to be reckoned from the year 776 B.C., in which year Corœbus was victor in the foot-race. We have lists of the victors from that year, which always include the victors in the foot-race, and in later times those in the other games. (''Pausan.'', 5, 8, 3.)—The Olympic, like all the other public festivals, might be attended by all who were of the Hellenic race; though at first probably the northern Greeks, and perhaps the Achæans of Peloponnesus, were not admitted. Spectators came to Olympia, not only from Greece itself, but also from the Grecian colonies in Europe, Asia, and Africa. Among them were solemn deputations sent to represent their respective states. Women, however, were forbidden to appear at Olympia, or even to cross the Alpheus, during the festival, under pain of death. But at a later period we find women taking part in the chariot-race, though it is doubtful whether they ever drove their own chariots. An exception was made to this law of exclusion in favour of the priestess of Ceres and certain virgins, who were permitted to be present at the games, and had a place assigned to them opposite the judges. The management of the festival was in the hands of the Eleans. Originally, indeed, Pisa, in whose territory Olympia lay, seems to have had an equal share in the administration; but in the fiftieth Olympiad the Eleans destroyed Pisa, and from that time they had the entire management of the games. They proclaimed the sacred truce, first in their own territories, and then throughout the whole of Greece. This truce took effect from the time of its proclamation in Elis, and while it lasted the Elean territory was inviolable, any armed invasion of it being esteemed an act of sacrilege. On this privilege the Eleans founded a claim to have their territory always considered sacred, though in fact they themselves did not abstain from war. As the presiding nation, they gave laws for the regulation of the festival, imposed penalties on individuals and states, and had the power of excluding from the games those who resisted their decrees. They actually thus excluded the Lacedæmonians on one occasion, and the Athenians on another. The Eleans appointed the judges of the contest, who were called ''Hellanodicæ'' (Ἑλλανοδίκαι) These were instructed in the duties of their office, for a period of ten months before the festival, by Elean officers called Nomophylaces (Νομοφύλακες): they were sworn to act impartially, and an appeal might be made from their decision to the Elean senate. Their number varied at different periods: in the 106th Olympiad it was fixed at ten, which was the number ever afterward. The judges had under them different officers, called ἀλύται, whose business it was to keep order. These officers were called μαστιγοφόροι in the other Grecian games. (Consult, in relation to these details, ''Pausanias'', 5, 9, 4, ''seq.''—6, 24, 3.)—The Olympic festival consisted of religious ceremonies, athletic contests, and races. The chief deity who presided over it was Jupiter Olympius, whose temple at Olympia, containing the ivory and gold statue of the god, was one of the most magnificent works of art in Greece. The worship of Apollo was associated with that of Jupiter (''Müller’s Dorians'', vol. 1, p. 279, ''seqq.'', ''Eng. transl.''); and the early traditions connect Hercules with the festival. (''Id. ib.'', p. 453.) This is another proof of the Dorian origin of the games, for Apollo and Hercules were two of the principal deities of the Doric race. There were altars at Olympia to other gods, which were said to have been erected by Hercules, and at which the victors sacrificed. The most magnificent sacrifices and presents were also offered to Jupiter Olympius by the competitors, and by the different states of Greece.—The games consisted of horse and foot races, leaping, throwing, wrestling and boxing, and combinations of these exercises. 1. The earliest of these games was the ''foot-race'' (δρόμος), which was the only one revived by Iphitus. The space run was the length of the stadium, in which the games were held, namely, about 600 English feet. In the 14th Olympiad (724 B.C.), the δίαυλος was added, in which the stadium was traversed twice. The δόλιχος, which consisted of several lengths of the stadium (seven, twelve, or twenty-four, according to different authorities), was added in the 15th Olympiad (B.C. 720). A race in which the runners wore armour (ὁπλιτῶν δρόμος) was established in the 65th Olympiad, but soon after abolished. 2. ''Wrestling'' (πάλη) was introduced in the 18th Olympiad (B.C. 708). The wrestlers were matched in pairs by lot. When there was an odd number, the person who was left by the lot without an antagonist wrestled last of all with him who had conquered the others. He was called ἔφεδρος. The athlete who gave his antagonist three throws gained the victory. There was another kind of wrestling (ἀνακλινοπάλη), in which, if the combatant who fell could drag down his antagonist with him, the struggle was continued on the ground, and the one who succeeded in getting uppermost and holding the other down gained the victory.—3. In the same year was introduced the ''pentathlon'' (πένταθλον), or, as the Romans called it, ''quinquertium'', which consisted of the five exercises enumerated in the following verse, ascribed to Simonides·\n<poem>Ἅλμα, ποδωκείην, δίσκον, ἄκοντα, πάλην,</poem>\nthat is, “''leaping'', ''running'', ''throwing the quoit'', ''throwing the javelin'', ''wrestling''.” Others, however, give a different enumeration of the exercises of the pentathlon. In leaping, they carry weights in their hands or on<noinclude><references/></noinclude>"
+}

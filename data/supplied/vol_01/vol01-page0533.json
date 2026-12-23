@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 533,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n532",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n532",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1366,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2591,
+     214
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     207,
+     1379,
+     1099
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1099,
+     1379,
+     1958
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1958,
+     1379,
+     3030
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3030,
+     1379,
+     4110
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4110,
+     1379,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     214,
+     2591,
+     828
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     828,
+     2591,
+     1794
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     1794,
+     2591,
+     2817
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     2817,
+     2591,
+     3786
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     3786,
+     2591,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|FAL||FALERNUS AGER.}}",
+   "c1s1": "¶\n{{sc|Fæsŭlæ}}, now ''Fiesoli'', a town of Italy, in Etruria, southeast of Pistoria, whence it is said the augurs passed to Rome. Catiline made it a place of arms. The Goths, when they entered Italy under the consulate of Stilicho and Aurelian, A.D. 400, were defeated in its vicinity. (''Cic. pro Mur.'', 24.—''Sil. Ital.'', 8, 478. ''Sallust'', ''Cat.'', 27.)\n\n{{sc|Falcidĭa Lex}}, proposed by the tribune Falcidius, A.U.C. 713, enacted that the testator should leave at least the fourth part of his fortune to the person whom he named his heir. (''Dio Cass.'', 48, 33.)\n\n{{sc|Falerĭa}}, a town of Picenum, southwest of Firmum, now ''Falleroni''. (''Plin.'', 3, 13.)\n\n{{sc|Falerĭi}} (or ''ium''), a city of Etruria, southwest of Fescennium, and the capital of the ancient Falisci, so well known from their connexion with the early his-",
+   "c1s2": "tory of Rome. Much uncertainty seems to have existed respecting the ancient site of this place; but it is now well ascertained that it occupied the position of the present ''Civita Castellana.'' Cluver, and after him Holstenius (''ad Steph. Byz.'', p. 67), have satisfactorily established this point. The doubt seems to have originated in the notion that there was a city named Faliscum, as well as Falerii. (''Strabo'', 226.) The situation of the ancient Falerii is made to agree with that of ''Civita Castellana'', from the language of Plutarch (''Vit. Camill.'') and Zonaras (''Ann.'', 2), who both describe it as placed on a lofty summit; and the latter states that the old town was destroyed, and a new one built at the foot of the hill. This fact is confirmed by the identity of the new Falerii with the church of ''St. Maria Falari'', on the track of the Fla-",
+   "c1s3": "minian way, where the Itineraries place that city. We learn, too, from Pliny (3, 5), that Falerii became a colony under the name of Falisca, a circumstance which sufficiently reconciles the apparent contradiction in the accounts of this city. (''Front.'', ''de Col.'', p. 130.) Falerii, according to Dionysius of Halicarnassus (1, 21), belonged at first to the Siculi; but these were succeeded by the Pelasgi, to whom the Greek form of its name is doubtless to be ascribed, as well as the temple and rites of the Argive Juno, and other indications of a Grecian origin which were observed by that historian, and with which Ovid, who had married a lady of this city, seems also to have been struck, though he has followed the less authentic tradition, which ascribed the foundation of Falerii to Halesus, son of Agamemnon. (''Am.'', 3, 13.—''Fast.'', 4, 73.) The early wars of the Falisci with Rome are chiefly detailed in the fifth book of Livy, where the celebrated story of Camillus and the schoolmaster of Falerii occurs. When the Roman commander was besie-",
+   "c1s4": "ging this place, the schoolmaster of the city (since the higher classes of Falerii had a public one for the common education of their children) committed a most disgraceful and treacherous act. Having led his scholars forth, day after day, under pretence of taking exercise, and each time farther from the city walls, he at last suddenly brought them within reach of the Roman outposts, and surrendered them all to Camillus. Indignant at the baseness of the deed, the Roman general ordered his lictors to strip the delinquent, tie his hands behind him, and supply the boys with rods and scourges to punish the traitor, and whip him into the city. This generous act on the part of Camillus produced so strong an impression on the minds of the inhabitants, that they immediately sent ambassadors to treat of a surrender (''Liv.'' 5, 27.—Compare ''Val. Max.'', 6, 5.—''Front.'', ''Strat.'', 5, 4). It was not, however, till the third year after the first Punic war that this people was finally reduced. (''Polybius'', 1, 65.—''Livy'', ''Epit.'', 19.—''Oros.'', 4, 11.) The waters of the Faliscan ter-",
+   "c1s5": "ritory were supposed, like those of the Clitumnus, to have the peculiar property of communicating a white colour to cattle. (''Plin.'', 2, 103.—''Cramer’s Anc. Italy'', vol. 1, p. 226.)",
+   "c2s1": "¶\n{{sc|Falernus Ager}}, a part of Italy famed for its wine. Few portions of the Italian peninsula were unfriendly to the vine, but it flourished most in that tract of the southwestern coast to which, from its extraordinary fertility and delightful climate, the name of Campania Felix was given. Some doubt concerning the extent of the appellation seems to exist; but Pliny and Strabo confine it to the level country reaching from Sinuessa to the promontory of ''Sorrento'', and including the Campi Laborini, from whence the present name of ''Terra di Lavoro'' has arisen. In ancient times, in-",
+   "c2s2": "deed, the hills by which the surface is diversified seem to have been one continued vineyard. Falernus is spoken of by Florus as a mountain, and Martial describes it under the same title; but Pliny, Polybius, and others, denominate it a field or territory (''ager''); and, as the best growths were styled indiscriminately ''Massicum'' and ''Falernum'' (''vinum''), it is thought that Massicus was the proper appellation of the hills which arose from the Falernian plain. The truth seems to be, that the choicest wines were produced on the southern declivities of the range of hills which commence in the neighbourhood of ancient Sinuessa, and extend to a considerable distance inland, and which may have taken their general name from the town or district of Falernus; but the most conspicuous or the best exposed among them may have been the Massic; and as, in process of time, several inferior growths were confounded under the common denomination of",
+   "c2s3": "Falernian, correct writers would choose that epithet which most accurately denoted the finest vintage. If we are to judge, however, by the analogy of modern names, the question of locality will be quickly decided, as the mountain which is generally allowed to point to the site of ancient Sinuessa is still known by the name of ''Monte Massico.'' Pliny’s account of the wines of Campania is the most circumstantial. (''Plin.'', 14, 6.) “Augustus, and most of the leading men of his time,” observes this writer, “gave the preference to the Setine wine that was grown in the vineyards above Forum Appii, as being of all kinds the least calculated to injure the stomach. Formerly the Cæcuban wine, which came from the poplar marshes of Amyclæ, was most esteemed, but it has lost its repute through the negligence of the growers, and partly from the limited extent of the vineyards, which have been nearly destroyed by the navigable canal begun by Nero from Avernus to Ostia. The second rank used to be as-",
+   "c2s4": "signed to the growths of the Falernian territory, and among them chiefly to the Faustianum. The territory of Falernus begins from the Campanian bridge, on the left hand, as you go to Urbana. The Faustian vineyards are situate about 4 miles from the village, in the vicinity of Cediæ, which village is six miles from Sinuessa. The wines produced on this soil owe their celebrity to the great care and attention bestowed on their manufacture; but latterly they have somewhat degenerated, owing to the rapacity of the farmers, who are usually more intent upon the quantity than the quality of their vintage. They continue, however, in the greatest esteem, and are, perhaps, the strongest of all wines, as they burn when approached by a flame. There are three kinds, the dry, the light, and the sweet Falernian. The grapes of which the wine is made are unpleasant to the taste.” From this and other accounts, it appears that the Falernian wine was",
+   "c2s5": "strong and durable; so rough in its recent state as not to be drunk with pleasure, and requiring to be kept many years before it grew mellow. Horace calls it a fiery wine; Persius, ''indomitum'', i. e., possessing very heady qualities. According to Galen, the best was that from 10 to 20 years; after this period it became bitter. Among the wines of the present day, ''Xeres'' and ''Madeira'' most closely approximate to the Falernian of old, though the difference is still very considerable, since the ancient wines of Italy and Greece"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15116,
+    "output_tokens": 3542,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|FAL||FALERNUS AGER.}}</noinclude>{{nop}}{{sc|Fæsŭlæ}}, now ''Fiesoli'', a town of Italy, in Etruria, southeast of Pistoria, whence it is said the augurs passed to Rome. Catiline made it a place of arms. The Goths, when they entered Italy under the consulate of Stilicho and Aurelian, A.D. 400, were defeated in its vicinity. (''Cic. pro Mur.'', 24.—''Sil. Ital.'', 8, 478. ''Sallust'', ''Cat.'', 27.)\n\n{{sc|Falcidĭa Lex}}, proposed by the tribune Falcidius, A.U.C. 713, enacted that the testator should leave at least the fourth part of his fortune to the person whom he named his heir. (''Dio Cass.'', 48, 33.)\n\n{{sc|Falerĭa}}, a town of Picenum, southwest of Firmum, now ''Falleroni''. (''Plin.'', 3, 13.)\n\n{{sc|Falerĭi}} (or ''ium''), a city of Etruria, southwest of Fescennium, and the capital of the ancient Falisci, so well known from their connexion with the early history of Rome. Much uncertainty seems to have existed respecting the ancient site of this place; but it is now well ascertained that it occupied the position of the present ''Civita Castellana.'' Cluver, and after him Holstenius (''ad Steph. Byz.'', p. 67), have satisfactorily established this point. The doubt seems to have originated in the notion that there was a city named Faliscum, as well as Falerii. (''Strabo'', 226.) The situation of the ancient Falerii is made to agree with that of ''Civita Castellana'', from the language of Plutarch (''Vit. Camill.'') and Zonaras (''Ann.'', 2), who both describe it as placed on a lofty summit; and the latter states that the old town was destroyed, and a new one built at the foot of the hill. This fact is confirmed by the identity of the new Falerii with the church of ''St. Maria Falari'', on the track of the Flaminian way, where the Itineraries place that city. We learn, too, from Pliny (3, 5), that Falerii became a colony under the name of Falisca, a circumstance which sufficiently reconciles the apparent contradiction in the accounts of this city. (''Front.'', ''de Col.'', p. 130.) Falerii, according to Dionysius of Halicarnassus (1, 21), belonged at first to the Siculi; but these were succeeded by the Pelasgi, to whom the Greek form of its name is doubtless to be ascribed, as well as the temple and rites of the Argive Juno, and other indications of a Grecian origin which were observed by that historian, and with which Ovid, who had married a lady of this city, seems also to have been struck, though he has followed the less authentic tradition, which ascribed the foundation of Falerii to Halesus, son of Agamemnon. (''Am.'', 3, 13.—''Fast.'', 4, 73.) The early wars of the Falisci with Rome are chiefly detailed in the fifth book of Livy, where the celebrated story of Camillus and the schoolmaster of Falerii occurs. When the Roman commander was besieging this place, the schoolmaster of the city (since the higher classes of Falerii had a public one for the common education of their children) committed a most disgraceful and treacherous act. Having led his scholars forth, day after day, under pretence of taking exercise, and each time farther from the city walls, he at last suddenly brought them within reach of the Roman outposts, and surrendered them all to Camillus. Indignant at the baseness of the deed, the Roman general ordered his lictors to strip the delinquent, tie his hands behind him, and supply the boys with rods and scourges to punish the traitor, and whip him into the city. This generous act on the part of Camillus produced so strong an impression on the minds of the inhabitants, that they immediately sent ambassadors to treat of a surrender (''Liv.'' 5, 27.—Compare ''Val. Max.'', 6, 5.—''Front.'', ''Strat.'', 5, 4). It was not, however, till the third year after the first Punic war that this people was finally reduced. (''Polybius'', 1, 65.—''Livy'', ''Epit.'', 19.—''Oros.'', 4, 11.) The waters of the Faliscan territory were supposed, like those of the Clitumnus, to have the peculiar property of communicating a white colour to cattle. (''Plin.'', 2, 103.—''Cramer’s Anc. Italy'', vol. 1, p. 226.)\n\n{{sc|Falernus Ager}}, a part of Italy famed for its wine. Few portions of the Italian peninsula were unfriendly to the vine, but it flourished most in that tract of the southwestern coast to which, from its extraordinary fertility and delightful climate, the name of Campania Felix was given. Some doubt concerning the extent of the appellation seems to exist; but Pliny and Strabo confine it to the level country reaching from Sinuessa to the promontory of ''Sorrento'', and including the Campi Laborini, from whence the present name of ''Terra di Lavoro'' has arisen. In ancient times, indeed, the hills by which the surface is diversified seem to have been one continued vineyard. Falernus is spoken of by Florus as a mountain, and Martial describes it under the same title; but Pliny, Polybius, and others, denominate it a field or territory (''ager''); and, as the best growths were styled indiscriminately ''Massicum'' and ''Falernum'' (''vinum''), it is thought that Massicus was the proper appellation of the hills which arose from the Falernian plain. The truth seems to be, that the choicest wines were produced on the southern declivities of the range of hills which commence in the neighbourhood of ancient Sinuessa, and extend to a considerable distance inland, and which may have taken their general name from the town or district of Falernus; but the most conspicuous or the best exposed among them may have been the Massic; and as, in process of time, several inferior growths were confounded under the common denomination of Falernian, correct writers would choose that epithet which most accurately denoted the finest vintage. If we are to judge, however, by the analogy of modern names, the question of locality will be quickly decided, as the mountain which is generally allowed to point to the site of ancient Sinuessa is still known by the name of ''Monte Massico.'' Pliny’s account of the wines of Campania is the most circumstantial. (''Plin.'', 14, 6.) “Augustus, and most of the leading men of his time,” observes this writer, “gave the preference to the Setine wine that was grown in the vineyards above Forum Appii, as being of all kinds the least calculated to injure the stomach. Formerly the Cæcuban wine, which came from the poplar marshes of Amyclæ, was most esteemed, but it has lost its repute through the negligence of the growers, and partly from the limited extent of the vineyards, which have been nearly destroyed by the navigable canal begun by Nero from Avernus to Ostia. The second rank used to be assigned to the growths of the Falernian territory, and among them chiefly to the Faustianum. The territory of Falernus begins from the Campanian bridge, on the left hand, as you go to Urbana. The Faustian vineyards are situate about 4 miles from the village, in the vicinity of Cediæ, which village is six miles from Sinuessa. The wines produced on this soil owe their celebrity to the great care and attention bestowed on their manufacture; but latterly they have somewhat degenerated, owing to the rapacity of the farmers, who are usually more intent upon the quantity than the quality of their vintage. They continue, however, in the greatest esteem, and are, perhaps, the strongest of all wines, as they burn when approached by a flame. There are three kinds, the dry, the light, and the sweet Falernian. The grapes of which the wine is made are unpleasant to the taste.” From this and other accounts, it appears that the Falernian wine was strong and durable; so rough in its recent state as not to be drunk with pleasure, and requiring to be kept many years before it grew mellow. Horace calls it a fiery wine; Persius, ''indomitum'', i. e., possessing very heady qualities. According to Galen, the best was that from 10 to 20 years; after this period it became bitter. Among the wines of the present day, ''Xeres'' and ''Madeira'' most closely approximate to the Falernian of old, though the difference is still very considerable, since the ancient wines of Italy and Greece<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 244,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n243",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n243",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     160,
+     0,
+     2716,
+     228
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     160,
+     220,
+     1370,
+     1265
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     160,
+     1265,
+     1370,
+     2197
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     160,
+     2197,
+     1370,
+     3279
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     160,
+     3279,
+     1370,
+     3386
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     160,
+     3386,
+     1370,
+     4481
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     228,
+     2716,
+     1058
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1058,
+     2716,
+     1756
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1756,
+     2716,
+     2679
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     2679,
+     2716,
+     3441
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     3441,
+     2716,
+     4481
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ATH||ATI}}",
+   "c1s1": "tise on Machines of War (περὶ Μηχανημάτων), addressed to Marcellus. This Marcellus is generally supposed to be the same with the conqueror of Syracuse. Schweighaeuser, however, is of a different opinion (''ad Athen.'', vol. 1, p. 637). His work is contained in the collection of Thevenot. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 367.)—III. A celebrated physician, born at Attalia in Pamphylia, and who flourished at Rome 50 A.D. He separated the Materia Medica from Therapeutics. He treated also, with great care, of Dietetics. Of his numerous writings only a few chapters remain in the collection of Oribasus. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 343.)\n\n{{sc|Athenagŏras}}, a Platonising father of the church, the author of an “Apology for Christians,” and of a treatise “On the Resurrection of the Body.” It appears from his writings that he was a native of Athens, and that he passed his youth among the philosophers of his time. He flourished towards the close of the second",
+   "c1s2": "century. After he became a convert to Christianity, he still retained the name and habit of a philosopher, probably in expectation of gaining greater credit to the Christian doctrine among the unconverted heathen. In his Apology he judiciously explains the notions of the Stoics and Peripatetics concerning God and divine things, and exposes with great accuracy and strength of reasoning their respective errors. He frequently supports his arguments by the authority of Plato, and discovers much partiality for his system. In what he advances concerning God, and the Logos or Divine Reason, he evidently mixes the dogmas of paganism with the doctrines of Christianity. His two works are contained in the editions of the Greek fathers by Oberthür (''Würceb.'', 1777, vol. 3) and Gallaud (vol. 2, p. 3). There are also separate editions of each, and Latin, French, Italian, and English translations,",
+   "c1s3": "to say nothing of numerous works illustrating his writings. (Consult ''Hoffmann'', ''Lex. Bibl.'', vol. 1, p. 427, ''seqq.'')—The romance of Theagenes and Charis is erroneously ascribed to him. This romance was the production of a Frenchman named ''Martin Fumée''. It was published in 1599 and 1612, in French, and purported to be a translation from a Greek manuscript brought from the East. No such manuscript ever existed. (''Fabric.'', ''Bibl. Gr.'', vol. 6, p. 800, ''seqq.'')\n\n{{sc|Athenĭon}}, I. a peripatetic philosopher, 108 B.C.—II. A painter, born at Maronea, and who flourished about 300 B.C. Pliny enumerates several of his productions, and adds, that, had he not died young, he would have stood at the head of his profession (35, 11).\n\n{{sc|Athenodōrus}}, I. a philosopher, born at Cana, near Tarsus in Cilicia. He lived at Rome, in the reign of Augustus, and, on account of his learning, wisdom, and moderation, was highly esteemed by that emperor. His opinion and advice had great weight with the monarch, and are said to have led him into a milder plan",
+   "c1s4": "of government than he had at first adopted. Athenodorus obtained, for the inhabitants of Tarsus, relief from",
+   "c1s5": "a part of the burden of taxes which had been imposed upon them, and was on this account honoured with an annual festival. He was intrusted by Augustus with the education of the young prince Claudius; and, that he might the more successfully execute his charge, his illustrious pupil became for a while a resident at his house. This philosopher retired in his old age to Tarsus, where he died in his 82d year. (''Fabric.'', ''Bibl. Gr.'', vol. 7, p. 391.—''Zosim.'', 1, 6.—''Suet.'', ''Vit. Claud.'', c. 4.—''Enfield’s Hist. Philos.'', vol. 2, p. 109.)—II. A stoic philosopher, a native of Pergamus according to some, but, more correctly, of Tarsus. He was surnamed ''Cordylion'' (Κορδυλίων), and was intimate with Cato the younger (Uticensis). Cato made a voyage to Pergamus expressly to see him, and brought him back with him to Rome. He died at Cato’s house. (''Strabo'', 673.)—III. An Arcadian statuary, mentioned by Pliny (34, 8) as one of the",
+   "c2s1": "pupils of Polycletus, and as having made, with grea success, the statues of some distinguished females. (''Sillig'', ''Dict. Art.'', ''s. v.'')—IV. A sculptor, who, in connexion with Agesander and Polydorus, made the celebrated Laocoon group. (''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Atherbal}}. ''Vid.'' Adherbal.\n\n{{sc|Athĕsis}}, a river of Venetia, in Gallia Cisalpina, rising in the mountains of the ''Tyrol'' (Rhætian Alps), and, after a course of nearly two hundred miles, discharging its waters into the Adriatic. It is now the ''Adige'', and, next to the ''Po'', must be looked upon as the most considerable stream of Italy. (''Virg.'', ''Æn.'', 9, 679, ''seqq.'')\n\n{{sc|Athos}}, a mountain in the district Chalcidice of",
+   "c2s2": "Macedonia. It is situate on a peninsula between the Sinus Strymonicus, or ''Gulf of Contessa'', and the Sinus Singiticus, or ''Gulf of Monte Santo.'' It is so high that, according to Plutarch and Pliny, it projected its shadow at the summer solstice on the market-place of Myrina, the capital city of the island of Lemnos, though at the distance of 87 miles. On this account a brazen cow was erected at the termination of the shadow, with this inscription,\n<poem>Ἀθως καλύπτει πλευρὰ Λημνίας βοός.</poem>\nStrabo reports that the inhabitants of the mountain saw the sun rise three hours before those who lived on",
+   "c2s3": "the shore at its base. (''Epit.'', 7, p. 331.) Pliny, however, greatly exaggerates, when he affirms that Athos extends into the sea for seventy-five miles, and that its base occupies a circumference of one hundred and fifty miles (4, 10). Strabo says the circumnavigation of the whole peninsula was four hundred stadia, or fifty miles. (''Epit.'', 7, p. 331.) When Xerxes invaded Greece, he cut a canal through the peninsula of Athos, in order to avoid the danger of doubling the promontory, the fleet of Mardonius having previously sustained a severe loss in passing around it. This canal was made in the vicinity of the cities Acanthus and Sana. (''Vid.'' Acanthus.)—The architect Dinocrates offered unto Alexander the Great to cut Mount Athos into a statue of the king, holding in its left hand a city, and in its right a basin to receive all the waters that flowed from the mountain. The monarch, however, declined",
+   "c2s4": "the offer, on the ground of their being no fields around to furnish supplies, which would have to come entirely by sea. (''Vitruv.'', ''Præf.'', lib. 2.)\n\n{{sc|Atia lex}}, a law enacted A.U.C. 690, by T. Atius Labienus, a tribune of the commons. It repealed the Cornelian law, and restored the Domitian, which gave the election of priests to the people, not to the colleges. (''Dio Cass.'', 37, 37.)\n\n{{sc|Atilia lex}}, I. gave the prætor and a majority of the tribunes power of appointing guardians to orphans and women. It was enacted A.U.C. 443.—II. Another, which ordained that sixteen military tribunes should be created by the people for four legions; that is, two thirds of the whole number. (''Adams'', ''Rom.''",
+   "c2s5": "''Ant.'', ''s. v.'')\n\n{{sc|Atīna}}, I. one of the most ancient cities of the Volsci. It was situate to the southeast of Arpinum, and near the source of the river ''Melfa''. If we are to credit Virgil (''Æn.'', 7, 629), it was a considerable town as early as the Trojan war. We learn from Cicero (''pro Planc.''), that Atina was in his time a præfectura, and one of the most populous and distinguished in Italy. Frontinus says it was colonized during the reign of Nero. The modern name is ''Atino''.—II. A town of Lucania, not far from the Tanager. Several inscriptions and many remains of walls and buildings, prove that it was no inconsiderable place. (''Romanelli'', vol. 1, p. 438.) The modern name is ''Atena''. (''Cramer’s Ancient Italy'', vol. 2, p. 378.)\n\n{{sc|Atinia lex}}, was enacted by the tribune Atinius, A.U.C. 623. It gave a tribune of the people the priv-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15474,
+    "output_tokens": 4058,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ATH||ATI}}</noinclude>tise on Machines of War (περὶ Μηχανημάτων), addressed to Marcellus. This Marcellus is generally supposed to be the same with the conqueror of Syracuse. Schweighaeuser, however, is of a different opinion (''ad Athen.'', vol. 1, p. 637). His work is contained in the collection of Thevenot. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 367.)—III. A celebrated physician, born at Attalia in Pamphylia, and who flourished at Rome 50 A.D. He separated the Materia Medica from Therapeutics. He treated also, with great care, of Dietetics. Of his numerous writings only a few chapters remain in the collection of Oribasus. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 343.)\n\n{{sc|Athenagŏras}}, a Platonising father of the church, the author of an “Apology for Christians,” and of a treatise “On the Resurrection of the Body.” It appears from his writings that he was a native of Athens, and that he passed his youth among the philosophers of his time. He flourished towards the close of the second century. After he became a convert to Christianity, he still retained the name and habit of a philosopher, probably in expectation of gaining greater credit to the Christian doctrine among the unconverted heathen. In his Apology he judiciously explains the notions of the Stoics and Peripatetics concerning God and divine things, and exposes with great accuracy and strength of reasoning their respective errors. He frequently supports his arguments by the authority of Plato, and discovers much partiality for his system. In what he advances concerning God, and the Logos or Divine Reason, he evidently mixes the dogmas of paganism with the doctrines of Christianity. His two works are contained in the editions of the Greek fathers by Oberthür (''Würceb.'', 1777, vol. 3) and Gallaud (vol. 2, p. 3). There are also separate editions of each, and Latin, French, Italian, and English translations, to say nothing of numerous works illustrating his writings. (Consult ''Hoffmann'', ''Lex. Bibl.'', vol. 1, p. 427, ''seqq.'')—The romance of Theagenes and Charis is erroneously ascribed to him. This romance was the production of a Frenchman named ''Martin Fumée''. It was published in 1599 and 1612, in French, and purported to be a translation from a Greek manuscript brought from the East. No such manuscript ever existed. (''Fabric.'', ''Bibl. Gr.'', vol. 6, p. 800, ''seqq.'')\n\n{{sc|Athenĭon}}, I. a peripatetic philosopher, 108 B.C.—II. A painter, born at Maronea, and who flourished about 300 B.C. Pliny enumerates several of his productions, and adds, that, had he not died young, he would have stood at the head of his profession (35, 11).\n\n{{sc|Athenodōrus}}, I. a philosopher, born at Cana, near Tarsus in Cilicia. He lived at Rome, in the reign of Augustus, and, on account of his learning, wisdom, and moderation, was highly esteemed by that emperor. His opinion and advice had great weight with the monarch, and are said to have led him into a milder plan of government than he had at first adopted. Athenodorus obtained, for the inhabitants of Tarsus, relief from a part of the burden of taxes which had been imposed upon them, and was on this account honoured with an annual festival. He was intrusted by Augustus with the education of the young prince Claudius; and, that he might the more successfully execute his charge, his illustrious pupil became for a while a resident at his house. This philosopher retired in his old age to Tarsus, where he died in his 82d year. (''Fabric.'', ''Bibl. Gr.'', vol. 7, p. 391.—''Zosim.'', 1, 6.—''Suet.'', ''Vit. Claud.'', c. 4.—''Enfield’s Hist. Philos.'', vol. 2, p. 109.)—II. A stoic philosopher, a native of Pergamus according to some, but, more correctly, of Tarsus. He was surnamed ''Cordylion'' (Κορδυλίων), and was intimate with Cato the younger (Uticensis). Cato made a voyage to Pergamus expressly to see him, and brought him back with him to Rome. He died at Cato’s house. (''Strabo'', 673.)—III. An Arcadian statuary, mentioned by Pliny (34, 8) as one of the pupils of Polycletus, and as having made, with grea success, the statues of some distinguished females. (''Sillig'', ''Dict. Art.'', ''s. v.'')—IV. A sculptor, who, in connexion with Agesander and Polydorus, made the celebrated Laocoon group. (''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Atherbal}}. ''Vid.'' Adherbal.\n\n{{sc|Athĕsis}}, a river of Venetia, in Gallia Cisalpina, rising in the mountains of the ''Tyrol'' (Rhætian Alps), and, after a course of nearly two hundred miles, discharging its waters into the Adriatic. It is now the ''Adige'', and, next to the ''Po'', must be looked upon as the most considerable stream of Italy. (''Virg.'', ''Æn.'', 9, 679, ''seqq.'')\n\n{{sc|Athos}}, a mountain in the district Chalcidice of Macedonia. It is situate on a peninsula between the Sinus Strymonicus, or ''Gulf of Contessa'', and the Sinus Singiticus, or ''Gulf of Monte Santo.'' It is so high that, according to Plutarch and Pliny, it projected its shadow at the summer solstice on the market-place of Myrina, the capital city of the island of Lemnos, though at the distance of 87 miles. On this account a brazen cow was erected at the termination of the shadow, with this inscription,\n<poem>Ἀθως καλύπτει πλευρὰ Λημνίας βοός.</poem>\nStrabo reports that the inhabitants of the mountain saw the sun rise three hours before those who lived on the shore at its base. (''Epit.'', 7, p. 331.) Pliny, however, greatly exaggerates, when he affirms that Athos extends into the sea for seventy-five miles, and that its base occupies a circumference of one hundred and fifty miles (4, 10). Strabo says the circumnavigation of the whole peninsula was four hundred stadia, or fifty miles. (''Epit.'', 7, p. 331.) When Xerxes invaded Greece, he cut a canal through the peninsula of Athos, in order to avoid the danger of doubling the promontory, the fleet of Mardonius having previously sustained a severe loss in passing around it. This canal was made in the vicinity of the cities Acanthus and Sana. (''Vid.'' Acanthus.)—The architect Dinocrates offered unto Alexander the Great to cut Mount Athos into a statue of the king, holding in its left hand a city, and in its right a basin to receive all the waters that flowed from the mountain. The monarch, however, declined the offer, on the ground of their being no fields around to furnish supplies, which would have to come entirely by sea. (''Vitruv.'', ''Præf.'', lib. 2.)\n\n{{sc|Atia lex}}, a law enacted A.U.C. 690, by T. Atius Labienus, a tribune of the commons. It repealed the Cornelian law, and restored the Domitian, which gave the election of priests to the people, not to the colleges. (''Dio Cass.'', 37, 37.)\n\n{{sc|Atilia lex}}, I. gave the prætor and a majority of the tribunes power of appointing guardians to orphans and women. It was enacted A.U.C. 443.—II. Another, which ordained that sixteen military tribunes should be created by the people for four legions; that is, two thirds of the whole number. (''Adams'', ''Rom. Ant.'', ''s. v.'')\n\n{{sc|Atīna}}, I. one of the most ancient cities of the Volsci. It was situate to the southeast of Arpinum, and near the source of the river ''Melfa''. If we are to credit Virgil (''Æn.'', 7, 629), it was a considerable town as early as the Trojan war. We learn from Cicero (''pro Planc.''), that Atina was in his time a præfectura, and one of the most populous and distinguished in Italy. Frontinus says it was colonized during the reign of Nero. The modern name is ''Atino''.—II. A town of Lucania, not far from the Tanager. Several inscriptions and many remains of walls and buildings, prove that it was no inconsiderable place. (''Romanelli'', vol. 1, p. 438.) The modern name is ''Atena''. (''Cramer’s Ancient Italy'', vol. 2, p. 378.)\n\n{{sc|Atinia lex}}, was enacted by the tribune Atinius, A.U.C. 623. It gave a tribune of the people the priv-<noinclude><references/></noinclude>"
+}

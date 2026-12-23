@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 959,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n958",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n958",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1346,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2577,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     200,
+     1358,
+     1246
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1246,
+     1358,
+     2325
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2325,
+     1358,
+     3399
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3399,
+     1358,
+     4484
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     200,
+     2577,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     1249,
+     2577,
+     2317
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     2317,
+     2577,
+     3398
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     3398,
+     2577,
+     4484
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ORP||ORPHICA.}}",
+   "c1s1": "name of Aristæus connected, in a greater or less degree, with the rites and mysteries of Bacchus. Thus, Diodorus Siculus (3, 39) cites a legend, in which Aristæus is mentioned as the instructer or governor of the young Bacchus. From the same source (3, 71) we are informed, that Aristæus was the first who sacrificed to Bacchus as to a god. Nonnus represents him as one of the principal leaders in the expedition of Bacchus against India; and in Greece his history is connected with that of the time of Cadmus, the founder of Thebes, the birthplace of Bacchus in Grecian mythology. (''Nonni Dionys.'', 5, p. 153, ed. 1605, 8vo.) From a view of these and other authorities, it would seem that there had been some union effected between the religious worship of Aristæus and Bacchus. Regarding this latter deity as emblematic of the great productive principle, which imparts its animating and fertilizing influence to everything around, it is not difficult to conceive how a union should",
+   "c1s2": "have taken place between this system and that of Aristæus, the god of agriculture and of the flocks. Now the religious system introduced by Orpheus, though itself connected with the worship of Bacchus, was very different from the popular rites of this same deity. The Orphic worshippers of Bacchus did not indulge in unrestrained pleasure and frantic enthusiasm, but rather aimed at an ascetic purity of life and manners. The consequence, therefore, would seem to have been, that these two systems, the Orphic and the popular one, came at last into direct collision, and the former was made to succumb. In the figurative language of poetry, Aristæus (the type of the popular system) pursues Eurydice (Εὐρυ-δίκη, the darling institutions of Orpheus), and the venom of the serpent (the gross license connected with the popular orgies) occasions her death. Orpheus, say the poets, lamenting the loss of his beloved Eurydice, descended in quest of her to the shades. The meaning of the legend evidently is, that, afflicted at the overthrow of the fa-",
+   "c1s3": "vourite system which he had so ardently promulgated, and the corruption which had succeeded to his purer precepts of moral duty, he endeavoured to reclaim men from the sensual indulgences to which they had become attached, by holding up to their view the terrors of future punishment in another world. Indeed, that he was the first who introduced among the Greeks the idea of a future state of rewards and punishments, is expressly asserted by ancient authorities. (''Diod. Sic.'', 1, 96.—''Wesseling'', ''ad Diod.'', ''l. c.''—''Banier’s Mythology'', vol. 4, p. 159.) The awful threatenings that were thus unfolded to their view, and the blissful enjoyments of an Elysium which were at the same time promised to the faithful, succeeded for a time in bringing back men to the purer path of moral rectitude, and to a fairer and brighter state of things; but either the impatience of their instructer to see his efforts realized, or some act of heedlessness and inattention on his part, frustrated all his hopes, and mankind relapsed once more into moral darkness. In the fanciful phra-",
+   "c1s4": "seology of the poet, the doctrine of a future state of punishment, as taught by Orpheus, was converted into his descent to the shades. His endeavour to re-establish by these means the moral system which he had originally promulgated, became, to the eye of the earlier bard, an impassioned search, even amid the darkness of the lower world, for the lost object of conjugal affection; and by the tones of the lyre, which bent even Pluto and Proserpina to his will, appear to be indicated those sweet and moving accents of moral harmony, in which were described the joys of Elysium, and whose power would be acknowledged even by those whom the terrors of punishment could not intimidate.\n\n{{sc|Orphĭca}}, certain works falsely ascribed to Orpheus, which imbodied the opinions of a class of persons termed Ὀρφικοί. These were the followers of Orpheus, that is to say, associations of persons who, under",
+   "c2s1": "the guidance of the ancient mystical poet Orpheus, dedicated themselves to the worship of Bacchus, in which they hoped to find the gratification of an ardent longing after the soothing and elevating influences of religion. The Bacchus, to whose worship these Orphic rites (τὰ Ὀρφικὰ καλεόμενα καὶ Βακχικά, ''Herod.'', 2, 81) were annexed, was the Chthonian deity, Bacchus or Dionysus Zagreus, closely connected with Ceres and Proserpina, and who was the personified expression, not only of the most rapturous pleasure, but also of a deep sorrow for the miseries of human life. The Orphic legends and poems related in great part to this same Bacchus, who was combined, as an infernal deity, with Pluto or Hades (a doctrine given by the philosopher Heraclitus as the opinion of a particular sect), and upon whom the Orphic theologers founded their hopes of the purification and ultimate immortality of the soul. But their mode of celebrating this worship was very different from the popular rites of Bacchus.",
+   "c2s2": "The Orphic worshippers of Bacchus did not indulge in unrestrained pleasure and frantic enthusiasm, but rather aimed at an ascetic purity of life and manners. The followers of Orpheus, when they had tasted the mystic sacrificial feast of raw flesh torn from the ox of Bacchus (ὠμοφαγία), partook of no other animal food. They wore also white linen garments, like Oriental and Egyptian priests. (''Müller'', ''Hist. Lit. Gr.'', p. 231, ''seqq.'')—Of the Orphic writers, the most celebrated are, Onomacritus, who lived under Pisistratus and his sons, and Cercops, a Pythagorean, who lived about B.C. 504. Works ascribed to Orpheus were extant at a very early period. Plato mentions several kinds of Orphic poems; but he intimates that they are not genuine. Aristotle speaks of them as the ''so-called'' (τὰ καλούμενα) Orphic poems. In later times, all manner of works on mysteries and religion were ascribed to him. There are also Orphic poems later than the Christian era, which are difficult to be distinguished from those of earlier times.—The wri-",
+   "c2s3": "tings ascribed to Orpheus, and which have reached our times, are as follows: 1. ''Hymns'' (Ὕμνοι), eighty-eight in number. They are in hexameter verse, and were most of them, as is thought, composed by Onomacritus.—2. An historical or epic poem on the ''Expedition of the Argonauts'' (Ἀργοναυτικά), in 1384 verses, probably by Onomacritus; at least, by some one not earlier than Homer.—3. A work on the ''Magical Virtues of Stones'' (περὶ Λίθων, or Λιθικά), in 768 hexameters, showing how they may be used as preservatives against poisons, and as a means of conciliating the favour of the gods.—4. Fragments of various other works; among which is placed a poem of 66 verses, entitled περὶ Σεισμῶν, ''concerning Earthquakes'', that is, of the prognostics to be derived from this species of phenomena; a production sometimes ascribed to the fabulous Hermes Trismegistus. Many other fragments of the Orphic poems, some in a metrical form, others converted into prose, and scattered throughout the commentary of Proclus on the Cratylus of Plato, were col-",
+   "c2s4": "lected from the Munich MSS. by Werfer, and inserted in the Philological Transactions of Munich. (''Acta Philologorum Monacensium'', vol. 2, p. 113, ''seqq.'')—Other writings, also ascribed to Orpheus, but which have not come down to us, except it be a few scattered fragments of some of them, are the following: 1. ''Sacred Legends'' (Ἱεροὶ λόγοι), a complete system of Orphic theology, in twenty-four books. It was ascribed by some to Cercops and Diognetus, but was probably the production of several authors.—2. ''Prophecies'' (Χρησμοί).—3. Βακχικά, probably stories relative to Bacchus and his mysteries. They were attributed by some to Arignotes, a pupil or daughter of Pythagoras.—4. ''The descent to Hades'' (Ἡ ἐς Ἅιδου Κατάβασις), a poem of great antiquity, ascribed, among others, to Cercops.—5. ''Religious Rites'' or ''Mysteries'' (Τελεταί), directions for worshipping and appeasing"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15381,
+    "output_tokens": 4327,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ORP||ORPHICA.}}</noinclude>name of Aristæus connected, in a greater or less degree, with the rites and mysteries of Bacchus. Thus, Diodorus Siculus (3, 39) cites a legend, in which Aristæus is mentioned as the instructer or governor of the young Bacchus. From the same source (3, 71) we are informed, that Aristæus was the first who sacrificed to Bacchus as to a god. Nonnus represents him as one of the principal leaders in the expedition of Bacchus against India; and in Greece his history is connected with that of the time of Cadmus, the founder of Thebes, the birthplace of Bacchus in Grecian mythology. (''Nonni Dionys.'', 5, p. 153, ed. 1605, 8vo.) From a view of these and other authorities, it would seem that there had been some union effected between the religious worship of Aristæus and Bacchus. Regarding this latter deity as emblematic of the great productive principle, which imparts its animating and fertilizing influence to everything around, it is not difficult to conceive how a union should have taken place between this system and that of Aristæus, the god of agriculture and of the flocks. Now the religious system introduced by Orpheus, though itself connected with the worship of Bacchus, was very different from the popular rites of this same deity. The Orphic worshippers of Bacchus did not indulge in unrestrained pleasure and frantic enthusiasm, but rather aimed at an ascetic purity of life and manners. The consequence, therefore, would seem to have been, that these two systems, the Orphic and the popular one, came at last into direct collision, and the former was made to succumb. In the figurative language of poetry, Aristæus (the type of the popular system) pursues Eurydice (Εὐρυ-δίκη, the darling institutions of Orpheus), and the venom of the serpent (the gross license connected with the popular orgies) occasions her death. Orpheus, say the poets, lamenting the loss of his beloved Eurydice, descended in quest of her to the shades. The meaning of the legend evidently is, that, afflicted at the overthrow of the favourite system which he had so ardently promulgated, and the corruption which had succeeded to his purer precepts of moral duty, he endeavoured to reclaim men from the sensual indulgences to which they had become attached, by holding up to their view the terrors of future punishment in another world. Indeed, that he was the first who introduced among the Greeks the idea of a future state of rewards and punishments, is expressly asserted by ancient authorities. (''Diod. Sic.'', 1, 96.—''Wesseling'', ''ad Diod.'', ''l. c.''—''Banier’s Mythology'', vol. 4, p. 159.) The awful threatenings that were thus unfolded to their view, and the blissful enjoyments of an Elysium which were at the same time promised to the faithful, succeeded for a time in bringing back men to the purer path of moral rectitude, and to a fairer and brighter state of things; but either the impatience of their instructer to see his efforts realized, or some act of heedlessness and inattention on his part, frustrated all his hopes, and mankind relapsed once more into moral darkness. In the fanciful phraseology of the poet, the doctrine of a future state of punishment, as taught by Orpheus, was converted into his descent to the shades. His endeavour to re-establish by these means the moral system which he had originally promulgated, became, to the eye of the earlier bard, an impassioned search, even amid the darkness of the lower world, for the lost object of conjugal affection; and by the tones of the lyre, which bent even Pluto and Proserpina to his will, appear to be indicated those sweet and moving accents of moral harmony, in which were described the joys of Elysium, and whose power would be acknowledged even by those whom the terrors of punishment could not intimidate.\n\n{{sc|Orphĭca}}, certain works falsely ascribed to Orpheus, which imbodied the opinions of a class of persons termed Ὀρφικοί. These were the followers of Orpheus, that is to say, associations of persons who, under the guidance of the ancient mystical poet Orpheus, dedicated themselves to the worship of Bacchus, in which they hoped to find the gratification of an ardent longing after the soothing and elevating influences of religion. The Bacchus, to whose worship these Orphic rites (τὰ Ὀρφικὰ καλεόμενα καὶ Βακχικά, ''Herod.'', 2, 81) were annexed, was the Chthonian deity, Bacchus or Dionysus Zagreus, closely connected with Ceres and Proserpina, and who was the personified expression, not only of the most rapturous pleasure, but also of a deep sorrow for the miseries of human life. The Orphic legends and poems related in great part to this same Bacchus, who was combined, as an infernal deity, with Pluto or Hades (a doctrine given by the philosopher Heraclitus as the opinion of a particular sect), and upon whom the Orphic theologers founded their hopes of the purification and ultimate immortality of the soul. But their mode of celebrating this worship was very different from the popular rites of Bacchus. The Orphic worshippers of Bacchus did not indulge in unrestrained pleasure and frantic enthusiasm, but rather aimed at an ascetic purity of life and manners. The followers of Orpheus, when they had tasted the mystic sacrificial feast of raw flesh torn from the ox of Bacchus (ὠμοφαγία), partook of no other animal food. They wore also white linen garments, like Oriental and Egyptian priests. (''Müller'', ''Hist. Lit. Gr.'', p. 231, ''seqq.'')—Of the Orphic writers, the most celebrated are, Onomacritus, who lived under Pisistratus and his sons, and Cercops, a Pythagorean, who lived about B.C. 504. Works ascribed to Orpheus were extant at a very early period. Plato mentions several kinds of Orphic poems; but he intimates that they are not genuine. Aristotle speaks of them as the ''so-called'' (τὰ καλούμενα) Orphic poems. In later times, all manner of works on mysteries and religion were ascribed to him. There are also Orphic poems later than the Christian era, which are difficult to be distinguished from those of earlier times.—The writings ascribed to Orpheus, and which have reached our times, are as follows: 1. ''Hymns'' (Ὕμνοι), eighty-eight in number. They are in hexameter verse, and were most of them, as is thought, composed by Onomacritus.—2. An historical or epic poem on the ''Expedition of the Argonauts'' (Ἀργοναυτικά), in 1384 verses, probably by Onomacritus; at least, by some one not earlier than Homer.—3. A work on the ''Magical Virtues of Stones'' (περὶ Λίθων, or Λιθικά), in 768 hexameters, showing how they may be used as preservatives against poisons, and as a means of conciliating the favour of the gods.—4. Fragments of various other works; among which is placed a poem of 66 verses, entitled περὶ Σεισμῶν, ''concerning Earthquakes'', that is, of the prognostics to be derived from this species of phenomena; a production sometimes ascribed to the fabulous Hermes Trismegistus. Many other fragments of the Orphic poems, some in a metrical form, others converted into prose, and scattered throughout the commentary of Proclus on the Cratylus of Plato, were collected from the Munich MSS. by Werfer, and inserted in the Philological Transactions of Munich. (''Acta Philologorum Monacensium'', vol. 2, p. 113, ''seqq.'')—Other writings, also ascribed to Orpheus, but which have not come down to us, except it be a few scattered fragments of some of them, are the following: 1. ''Sacred Legends'' (Ἱεροὶ λόγοι), a complete system of Orphic theology, in twenty-four books. It was ascribed by some to Cercops and Diognetus, but was probably the production of several authors.—2. ''Prophecies'' (Χρησμοί).—3. Βακχικά, probably stories relative to Bacchus and his mysteries. They were attributed by some to Arignotes, a pupil or daughter of Pythagoras.—4. ''The descent to Hades'' (Ἡ ἐς Ἅιδου Κατάβασις), a poem of great antiquity, ascribed, among others, to Cercops.—5. ''Religious Rites'' or ''Mysteries'' (Τελεταί), directions for worshipping and appeasing<noinclude><references/></noinclude>"
+}

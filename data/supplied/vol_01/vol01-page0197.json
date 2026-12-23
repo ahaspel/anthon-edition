@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 197,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n196",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n196",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1377,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2618,
+     247
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     245,
+     1391,
+     1300
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1300,
+     1391,
+     2373
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2373,
+     1391,
+     3343
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3343,
+     1391,
+     4150
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4150,
+     1391,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     247,
+     2618,
+     1302
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     1302,
+     2618,
+     2378
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     2378,
+     2618,
+     3447
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     3447,
+     2618,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARC||ARCHIMEDES.}}",
+   "c1s1": "ed by the ancients as one of the greatest poets that Greece had produced. Cicero classes him with Homer, Sophocles, and Pindar (''Orat.'' 1); and in an epigram in the Anthology (vol. 2, p. 286), the Emperor Hadrian remarks, that the Muses, fearing for the glory of Homer, inspired Archilochus with the idea of composing in iambics. One production of this poet’s, in particular, his Hymn in honour of Hercules, was the subject of high eulogium; this piece he himself sung at the Olympic games. The anniversary of his birth was celebrated, as in the case of Homer; and the rhapsodists recited his verses as they did those of the Iliad. Blame, however, attaches itself to the bitter and vindictive spirit that characterized his verses, as well to the indecency which pervaded them; and it is probably to this latter cause that we must ascribe the loss of his poems, of which we possess only a few fragments, preserved as citations in the writings of Athenæus, St. Clement of Alexandrea, Stobæus, the",
+   "c1s2": "scholiasts, &c. If the ancients speak of the ''Fables'' of Archilochus, it is not because he ever published any collections of apologues, but because he was accustomed to give life and movement to his iambics by introducing into them occasionally this species of composition. The fragments of Archilochus were published by H. Stephens and Froben in their respective collections, and by Brunck in his ''Analecta.'' An edition of them by Liebel, with a critical commentary, appeared from the Leipsic press in 1812, and also in an enlarged form, in 1819, 8vo.\n\n{{sc|Archimēdes}}, the most celebrated mathematician among the ancients, a native of Syracuse in Sicily, and related to King Hiero. He flourished about 250 B.C. Under what masters he studied, or how much of his extraordinary knowledge he acquired from his predecessors, is not known. That he travelled into Egypt appears certain; but it is probable that, in his scientific acquaintance with that country, he communicated more than he received, and that he owes the",
+   "c1s3": "great name which he has transmitted to posterity to his own vigorous and inventive intellect. He was equally skilled in the science of astronomy, geometry, mechanics, hydrostatics, and optics, in all of which he excelled, and produced many extraordinary inventions. His ingenuity in solving problems had in Cicero’s days become proverbial; and his singular ingenuity in the invention and construction of warlike engines is much dwelt upon by Livy. His knowledge of the doctrine of specific gravities is proved by the well-known story of his discovery of the mixture of silver with gold in King Hiero’s crown, which fraud he detected by comparing the quantity of water displaced by equal weights of gold and silver. The thought occurred to him while in the bath, on observing that he displaced a bulk of water equal to his own body; when, at once, perceiving a train of consequences, he ran naked out of the bath into the street, exclaiming,",
+   "c1s4": "Εὕρηκα, “I have found it!” This part of the story, however, is regarded by some as a mere exaggeration. (''Biogr. Univ.'', vol. 2, p. 379.) To show Hiero the wonderful effects of mechanic power, he is said, by the help of ropes and pulleys, to have drawn towards him, with perfect ease, a galley which lay on the shore manned and loaded. His intimate acquaintance with the powers of the lever is evinced by his famous declaration to the same monarch: Δὸς ποῦ στῶ, καὶ τὸν κόσμον κινήσω, “Give me where I may stand, and I will move the world.” But his greatest efforts of mechanic skill were displayed during the siege of Syracuse, when he contrived engines of annoyance of the most stupendous nature. Among other applications of science, he is said to have fired the Roman fleet",
+   "c1s5": "by means of reflecting mirrors, of which story, long treated as a fable, Buffon has proved the credibility. (''Mem. de l’Acad. des Sciences'', 1747.) There are not wanting persons, however, even at the present day,",
+   "c2s1": "who, from the silence of Polybius, Livy, and Plutarch on this subject, still view the tale with an eye of unbelief. (Compare ''Biogr. Univ.'', vol. 2, p. 381.—''Foreign Review'', No. 1, p. 305.) Eminent as this great mathematician was for his knowledge of mechanics, he was still more so for the rare talent which he possessed of investigating abstract truths, and inventing conclusive demonstrations in the higher branches of geometry. According to Plutarch (''Vit. Marcell.''), intellectual speculations of this nature most delighted him; and he did not deem it worth his while to leave any account in writing of his mechanical inventions. We have, indeed, no precise indication of any works in which they are described, except it be with regard to a sphere representing the movements of the stars, of which Cicero and Claudian make mention. Archimedes prided himself on the discovery of the ratio between the cylinder and the inscribed sphere, and requested his friends to place the figures of a",
+   "c2s2": "sphere and cylinder on his tomb, with an inscription expressing the proportion between them; a desire that afterward led to its discovery by Cicero. The Roman orator, when he was quæstor in Sicily, discovered this monument in the shape of a small pillar, and showed it to the Syracusans, who did not know that it was in being. He says there were some iambic verses inscribed upon it, the latter halves of which were almost eaten out by time; and that there were likewise to be seen (as those verses asserted) the figures of a cylinder and a sphere. From the death of this great mathematician, which happened A.U.C. 542, to the quæstorship of Cicero, A.U.C. 678, a hundred and thirty-six years had elapsed. This period, though it had not effaced the cylinder and the sphere, had put an end to the learning of Syracuse, once so respectable in the republic of letters. (''Cic.'', ''Tusc. Quæst.'', 5, 23.) Archimedes’s sepulchre, which stood near one of the city gates, was almost overgrown with thorns and briers, and, but for the exertions of Cicero, would most prob-",
+   "c2s3": "ably have never been discovered. Various accounts are given by Plutarch of the manner of Archimedes’ death. The period when it occurred was during the capture and storming of Syracuse. According to the narrative most commonly received, Archimedes was engaged in study when the city fell; and so intent was he upon a geometrical figure which he was tracing in the sand, as to be altogether unconscious of the confusion around him. A soldier suddenly entered his room, and ordered him to follow him to Marcellus, the Roman general having given particular orders to spare him. Archimedes refused to go until he had finished his demonstration, whereupon the soldier, in a passion, drew his sword and killed him. The Roman commander took upon himself the charge of his funeral, and protected and honoured his relations.—Several valuable remains of this celebrated mathematician are preserved. In abstract geometry there are two books “On the Sphere and Cylinder;” a treatise “On the Dimensions of the Circle;” two books “On obtuse",
+   "c2s4": "Conoids and Spheroids;” a book “On Spiral Lines;” and another “On the Quadrature of the Parabola.” Besides these geometrical works, he wrote a treatise, entitled Ψαμμίτης (''Arenarius''), in which he demonstrates that the sands of the earth might be numbered by a method somewhat similar to that of logarithms. In mechanics he has left a treatise “On Equiponderants, or Centres of Gravity;” and in hydrostatics, a treatise “On bodies floating in fluids.” Other works of Archimedes are mentioned by ancient writers, which are now lost. Of those that remain various editions have appeared, the latest of which was issued in 1792 from the Clarendon press in Oxford, with a new Latin translation, a preface, notes by Torrelli of Verona, purchased of his executor Albertini, and with various readings. The edition was published under the care of the Rev. A. Robertson, of Christ Church, Oxford, and may be"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15559,
+    "output_tokens": 3248,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARC||ARCHIMEDES.}}</noinclude>ed by the ancients as one of the greatest poets that Greece had produced. Cicero classes him with Homer, Sophocles, and Pindar (''Orat.'' 1); and in an epigram in the Anthology (vol. 2, p. 286), the Emperor Hadrian remarks, that the Muses, fearing for the glory of Homer, inspired Archilochus with the idea of composing in iambics. One production of this poet’s, in particular, his Hymn in honour of Hercules, was the subject of high eulogium; this piece he himself sung at the Olympic games. The anniversary of his birth was celebrated, as in the case of Homer; and the rhapsodists recited his verses as they did those of the Iliad. Blame, however, attaches itself to the bitter and vindictive spirit that characterized his verses, as well to the indecency which pervaded them; and it is probably to this latter cause that we must ascribe the loss of his poems, of which we possess only a few fragments, preserved as citations in the writings of Athenæus, St. Clement of Alexandrea, Stobæus, the scholiasts, &c. If the ancients speak of the ''Fables'' of Archilochus, it is not because he ever published any collections of apologues, but because he was accustomed to give life and movement to his iambics by introducing into them occasionally this species of composition. The fragments of Archilochus were published by H. Stephens and Froben in their respective collections, and by Brunck in his ''Analecta.'' An edition of them by Liebel, with a critical commentary, appeared from the Leipsic press in 1812, and also in an enlarged form, in 1819, 8vo.\n\n{{sc|Archimēdes}}, the most celebrated mathematician among the ancients, a native of Syracuse in Sicily, and related to King Hiero. He flourished about 250 B.C. Under what masters he studied, or how much of his extraordinary knowledge he acquired from his predecessors, is not known. That he travelled into Egypt appears certain; but it is probable that, in his scientific acquaintance with that country, he communicated more than he received, and that he owes the great name which he has transmitted to posterity to his own vigorous and inventive intellect. He was equally skilled in the science of astronomy, geometry, mechanics, hydrostatics, and optics, in all of which he excelled, and produced many extraordinary inventions. His ingenuity in solving problems had in Cicero’s days become proverbial; and his singular ingenuity in the invention and construction of warlike engines is much dwelt upon by Livy. His knowledge of the doctrine of specific gravities is proved by the well-known story of his discovery of the mixture of silver with gold in King Hiero’s crown, which fraud he detected by comparing the quantity of water displaced by equal weights of gold and silver. The thought occurred to him while in the bath, on observing that he displaced a bulk of water equal to his own body; when, at once, perceiving a train of consequences, he ran naked out of the bath into the street, exclaiming, Εὕρηκα, “I have found it!” This part of the story, however, is regarded by some as a mere exaggeration. (''Biogr. Univ.'', vol. 2, p. 379.) To show Hiero the wonderful effects of mechanic power, he is said, by the help of ropes and pulleys, to have drawn towards him, with perfect ease, a galley which lay on the shore manned and loaded. His intimate acquaintance with the powers of the lever is evinced by his famous declaration to the same monarch: Δὸς ποῦ στῶ, καὶ τὸν κόσμον κινήσω, “Give me where I may stand, and I will move the world.” But his greatest efforts of mechanic skill were displayed during the siege of Syracuse, when he contrived engines of annoyance of the most stupendous nature. Among other applications of science, he is said to have fired the Roman fleet by means of reflecting mirrors, of which story, long treated as a fable, Buffon has proved the credibility. (''Mem. de l’Acad. des Sciences'', 1747.) There are not wanting persons, however, even at the present day, who, from the silence of Polybius, Livy, and Plutarch on this subject, still view the tale with an eye of unbelief. (Compare ''Biogr. Univ.'', vol. 2, p. 381.—''Foreign Review'', No. 1, p. 305.) Eminent as this great mathematician was for his knowledge of mechanics, he was still more so for the rare talent which he possessed of investigating abstract truths, and inventing conclusive demonstrations in the higher branches of geometry. According to Plutarch (''Vit. Marcell.''), intellectual speculations of this nature most delighted him; and he did not deem it worth his while to leave any account in writing of his mechanical inventions. We have, indeed, no precise indication of any works in which they are described, except it be with regard to a sphere representing the movements of the stars, of which Cicero and Claudian make mention. Archimedes prided himself on the discovery of the ratio between the cylinder and the inscribed sphere, and requested his friends to place the figures of a sphere and cylinder on his tomb, with an inscription expressing the proportion between them; a desire that afterward led to its discovery by Cicero. The Roman orator, when he was quæstor in Sicily, discovered this monument in the shape of a small pillar, and showed it to the Syracusans, who did not know that it was in being. He says there were some iambic verses inscribed upon it, the latter halves of which were almost eaten out by time; and that there were likewise to be seen (as those verses asserted) the figures of a cylinder and a sphere. From the death of this great mathematician, which happened A.U.C. 542, to the quæstorship of Cicero, A.U.C. 678, a hundred and thirty-six years had elapsed. This period, though it had not effaced the cylinder and the sphere, had put an end to the learning of Syracuse, once so respectable in the republic of letters. (''Cic.'', ''Tusc. Quæst.'', 5, 23.) Archimedes’s sepulchre, which stood near one of the city gates, was almost overgrown with thorns and briers, and, but for the exertions of Cicero, would most probably have never been discovered. Various accounts are given by Plutarch of the manner of Archimedes’ death. The period when it occurred was during the capture and storming of Syracuse. According to the narrative most commonly received, Archimedes was engaged in study when the city fell; and so intent was he upon a geometrical figure which he was tracing in the sand, as to be altogether unconscious of the confusion around him. A soldier suddenly entered his room, and ordered him to follow him to Marcellus, the Roman general having given particular orders to spare him. Archimedes refused to go until he had finished his demonstration, whereupon the soldier, in a passion, drew his sword and killed him. The Roman commander took upon himself the charge of his funeral, and protected and honoured his relations.—Several valuable remains of this celebrated mathematician are preserved. In abstract geometry there are two books “On the Sphere and Cylinder;” a treatise “On the Dimensions of the Circle;” two books “On obtuse Conoids and Spheroids;” a book “On Spiral Lines;” and another “On the Quadrature of the Parabola.” Besides these geometrical works, he wrote a treatise, entitled Ψαμμίτης (''Arenarius''), in which he demonstrates that the sands of the earth might be numbered by a method somewhat similar to that of logarithms. In mechanics he has left a treatise “On Equiponderants, or Centres of Gravity;” and in hydrostatics, a treatise “On bodies floating in fluids.” Other works of Archimedes are mentioned by ancient writers, which are now lost. Of those that remain various editions have appeared, the latest of which was issued in 1792 from the Clarendon press in Oxford, with a new Latin translation, a preface, notes by Torrelli of Verona, purchased of his executor Albertini, and with various readings. The edition was published under the care of the Rev. A. Robertson, of Christ Church, Oxford, and may be<noinclude><references/></noinclude>"
+}

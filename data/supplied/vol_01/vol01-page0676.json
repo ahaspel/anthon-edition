@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 676,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n675",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n675",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1369,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     6,
+     41,
+     2631,
+     190
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     190,
+     1390,
+     1188
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     1188,
+     1390,
+     2269
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     2269,
+     1390,
+     3344
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     3344,
+     1390,
+     4355
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     190,
+     2631,
+     1245
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     1245,
+     2631,
+     2317
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     2317,
+     2631,
+     3396
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     3396,
+     2631,
+     4355
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|IAP||JAS}}",
+   "c1s1": "par of the present ''Morlachia.'' In the interior, their territory was spread along Mount Albius, which forms the extremity of the great Alpine chain, and rises to a considerable elevation. On the other side of this mountain it stretched towards the Danube, on the confines of Pannonia. The Iapydes were a people of warlike spirit, and were not reduced until the time of Augustus. (''Strab.'', 315.—''App.'', ''Illyr.'', 18.) Their principal town was Metulum, which was taken by that emperor after an obstinate defence. (''App.'', ''Illyr.'', 19.) Its site remains at present unknown. (''Cramer’s Anc. Greece'', vol. 1, p. 33.)\n\n{{sc|Iapygĭa}}, a division of Italy, forming what is called the heel. It was called also Messapia, and contained two nations, the Calabri on the northeast, and the Salentini on the southwest side. The name of Iapygia was not known to the Romans, except as an appellation borrowed from the Greeks, to whom it was famil-",
+   "c1s2": "iar. Among the many traditions current with the latter people may be reckoned their derivation of this name from Iapyx, the son of Dædalus. (''Strab.'', 279.—''Plin.'', 3, 11.) This story, however, belongs rather to fable than to history. We have no positive evidence regarding the origin of the Iapyges, but their existence on these shores prior to the arrival of any Grecian colony is recognised by the earliest writers of that nation, such as Herodotus (7, 170) and Hellanicus of Lesbos (''ap. Dion. Hal.'', 1, 22). Thucydides evidently considered them as barbarians (7, 33), as well as Scylax, in his Periplus (p. 5), and Pausanias (10, 1); and this, in fact, is the idea which we must form of this people, whether we look upon them as descended from an Umbrian, Oscan, or Illyrian race, or from an intermixture of these earliest Italian tribes.—Very little is known of the language of this people; but, from a curious old inscription found near Otranto, and first published by Galateo, in his history of Iapygia, it appears to have been a mixture of Greek and Oscan. (''Lanzi'',",
+   "c1s3": "vol. 3, p. 620.—''Romanelli'', vol. 2, p. 51.) It may also be noticed, that the name of the Iapyges appears in one of the Eugubian tables under the form ''Iapuscom'';'' which might lead us to suppose that some connexion once existed between this people and the Umbri. (''Lanzi'', vol. 3, p. 663.—''Cramer’s Anc. Italy'', vol. 2, p. 302.)\n\n{{sc|Iapygĭum, or Sallentinum, Promontorium}} (''Sallust, ap. Serv. ad Æn.'', 3, 400), a famous promontory of Italy, at the southern extremity of Iapygia, now ''Capo di Leuca''. When the art of navigation was yet in its infancy, this great headland presented a conspicuous landmark to mariners bound from the ports of Greece to Sicily, of which they always availed themselves. The fleets of Athens, after having circumnavigated the Peloponnesus, are represented on this passage as usually making for Corcyra, whence they steered straight across to the promontory, and then coasted along the south of Italy for the remainder of their voyage. (''Thucyd.'', 6, 30.) There seems, indeed, to have been",
+   "c1s4": "a sort of haven here, capable of affording shelter to vessels in tempestuous weather. (''Thucyd.'', 6, 44.) Strabo describes this promontory as defining, together with the Ceraunian Mountains, the line of separation between the Adriatic and Ionian Seas, while it formed, with the opposite Cape of Lacinium, the entrance to the Tarentine Gulf; the distance in both cases being 700 stadia. (''Strab.'', 281.—''Cramer’s Anc. Italy'', vol. 2, p. 315.)\n\n{{sc|Iapy̆gum Tria Promontoria}}, three capes on the coast of Magna Græcia, to the south of the Lacinian promontory. They are now called ''Capo delle Castello'', ''Capo Rizzuto'', and ''Capo della Nave''. (''Cramer’s Anc. Italy'', vol. 2, p. 397.)\n\n{{sc|Iapyx}}, I. a son of Dædalus, who was fabled to have given name to Iapygia in Lower Italy. (Consult remarks under the article Iapygia.)—II. A name given to the west-northwest wind. It was so called from",
+   "c2s1": "Iapygia, in Lower Italy, which country lay partly in the line of its direction. It is the same with the Ἀργέστης of the Greeks, and was the most favourable wind for sailing from Brundisium towards the southern parts of Greece. (''Hor.'', ''Od.'', 1, 3, 4.)\n\n{{sc|Iarbas}}, a son of Jupiter and Garamantis, king of Gætulia. (''Vid.'' Dido.)\n\n{{sc|Iasĭdes}}, a patronymic given to Palinurus, as descended from a person of the name of Iasius. (''Virg.'', ''Æn.'', 5, 843.)\n\n{{sc|Iasĭon}} or {{sc|Iăsus}}, a son of Jupiter and Electra, one of the Atlantides (''Hellanicus'', ''ap. Schol. ad Od.'', 5, 125), while others made him a son of Minos or Kratos and the nymph Phronia. (''Schol. ad Od.'', ''l. c.''—''Schol. ad Theocrit.'', ''Id.'', 3, 50.) He is said to have had by Ceres a son named Plutus (''Wealth''), whereupon Jupiter, offended at the connexion, struck the mortal lover with his thunder. (''Hom.'', ''Od.'', 5, 125.) Hesiod makes Crete the scene of this event. (''Theog.'',",
+   "c2s2": "969.) Iasion is also named as the father of the swift-footed Atalanta (''Vid.'' Atalanta.)—We have here an agricultural legend. Iasion is made the offspring of Force and Prudence. (Κράτος and ''Φρονία.''—''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 3, p. 325.) In other words, strength, or courage in enduring labour, and prudence, or skill in the application of that strength, excite the instinctive powers of the earth, causing famine to disappear, nourishing the human race, and rendering them healthy and vigorous. Hence the name of Iasion, “''he that saves''” (ἰάομαι) from evil. (Compare remarks under the article Trophonius.)\n\n{{sc|Iăsis}}, a name given to Atalanta, daughter of Iasus.\n\n{{sc|Jāson}}, I. a celebrated hero, son of Alcimede, daughter of Phylacus, by Æson, the son of Cretheus, and Tyro, the daughter of Salmoneus. Tyro, before her union with Cretheus, the son of Æolus, had two sons, Pelias and Neleus, by Neptune. Æson was king of Iolcos, but was dethroned by Pelias. The latter also",
+   "c2s3": "sought the life of Jason; and, to save him, his parents gave out that he was dead, and, meantime, conveyed him by night to the cave of the centaur Chiron, to whose care they committed him. (''Apollod.'', 1, 9, 16.—''Apoll. Rh.'', 1, 10.—''Hygin.'', ''fab.'', 12, 13.) An oracle had told Pelias to beware of the “''one-sandaled man'',” but during many years none such appeared to disturb his repose. At length, when Jason had attained the age of twenty, he proceeded, unknown to Chiron, to Iolcos, in order to claim the rights of his family. He bore, says the Theban poet, two spears; he wore the close-fitting Magnesian dress, and a pard skin to throw off the rain, and his long unshorn locks waved on his back. In his journey he was stopped by the inundation of the river Evenus or Enipeus, over which he was carried by Juno, who had changed herself into an old woman. In crossing the stream he lost one of his sandals, and on his arrival at Iolcos, the singularity of his dress and the fairness of his complexion attracted the notice of",
+   "c2s4": "the people, and drew a crowd around him in the market-place. Pelias came to see him with the rest, and as he had been warned by the oracle to beware of a man who should appear at Iolcos with one foot bare and the other shod, the appearance of Jason, who had lost one of his sandals, alarmed him. He asked him who he was, and Jason mildly answered his question, telling him he was come to demand the kingdom of his fathers. He then went into the house of his parent Æson, by whom he was joyfully recognised. On the intelligence of the arrival of Jason, his uncles Pheres and Amythaon, with their sons Admetus and Melampus, hastened to Iolcos. Five days they feasted and enjoyed themselves; on the sixth Jason disclosed to them his wishes, and went, accompanied by them, to the dwelling of Pelias, who at once proposed to resign the kingdom, retaining the herds and pastures, at the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15127,
+    "output_tokens": 4433,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|IAP||JAS}}</noinclude>par of the present ''Morlachia.'' In the interior, their territory was spread along Mount Albius, which forms the extremity of the great Alpine chain, and rises to a considerable elevation. On the other side of this mountain it stretched towards the Danube, on the confines of Pannonia. The Iapydes were a people of warlike spirit, and were not reduced until the time of Augustus. (''Strab.'', 315.—''App.'', ''Illyr.'', 18.) Their principal town was Metulum, which was taken by that emperor after an obstinate defence. (''App.'', ''Illyr.'', 19.) Its site remains at present unknown. (''Cramer’s Anc. Greece'', vol. 1, p. 33.)\n\n{{sc|Iapygĭa}}, a division of Italy, forming what is called the heel. It was called also Messapia, and contained two nations, the Calabri on the northeast, and the Salentini on the southwest side. The name of Iapygia was not known to the Romans, except as an appellation borrowed from the Greeks, to whom it was familiar. Among the many traditions current with the latter people may be reckoned their derivation of this name from Iapyx, the son of Dædalus. (''Strab.'', 279.—''Plin.'', 3, 11.) This story, however, belongs rather to fable than to history. We have no positive evidence regarding the origin of the Iapyges, but their existence on these shores prior to the arrival of any Grecian colony is recognised by the earliest writers of that nation, such as Herodotus (7, 170) and Hellanicus of Lesbos (''ap. Dion. Hal.'', 1, 22). Thucydides evidently considered them as barbarians (7, 33), as well as Scylax, in his Periplus (p. 5), and Pausanias (10, 1); and this, in fact, is the idea which we must form of this people, whether we look upon them as descended from an Umbrian, Oscan, or Illyrian race, or from an intermixture of these earliest Italian tribes.—Very little is known of the language of this people; but, from a curious old inscription found near Otranto, and first published by Galateo, in his history of Iapygia, it appears to have been a mixture of Greek and Oscan. (''Lanzi'', vol. 3, p. 620.—''Romanelli'', vol. 2, p. 51.) It may also be noticed, that the name of the Iapyges appears in one of the Eugubian tables under the form ''Iapuscom'';'' which might lead us to suppose that some connexion once existed between this people and the Umbri. (''Lanzi'', vol. 3, p. 663.—''Cramer’s Anc. Italy'', vol. 2, p. 302.)\n\n{{sc|Iapygĭum, or Sallentinum, Promontorium}} (''Sallust, ap. Serv. ad Æn.'', 3, 400), a famous promontory of Italy, at the southern extremity of Iapygia, now ''Capo di Leuca''. When the art of navigation was yet in its infancy, this great headland presented a conspicuous landmark to mariners bound from the ports of Greece to Sicily, of which they always availed themselves. The fleets of Athens, after having circumnavigated the Peloponnesus, are represented on this passage as usually making for Corcyra, whence they steered straight across to the promontory, and then coasted along the south of Italy for the remainder of their voyage. (''Thucyd.'', 6, 30.) There seems, indeed, to have been a sort of haven here, capable of affording shelter to vessels in tempestuous weather. (''Thucyd.'', 6, 44.) Strabo describes this promontory as defining, together with the Ceraunian Mountains, the line of separation between the Adriatic and Ionian Seas, while it formed, with the opposite Cape of Lacinium, the entrance to the Tarentine Gulf; the distance in both cases being 700 stadia. (''Strab.'', 281.—''Cramer’s Anc. Italy'', vol. 2, p. 315.)\n\n{{sc|Iapy̆gum Tria Promontoria}}, three capes on the coast of Magna Græcia, to the south of the Lacinian promontory. They are now called ''Capo delle Castello'', ''Capo Rizzuto'', and ''Capo della Nave''. (''Cramer’s Anc. Italy'', vol. 2, p. 397.)\n\n{{sc|Iapyx}}, I. a son of Dædalus, who was fabled to have given name to Iapygia in Lower Italy. (Consult remarks under the article Iapygia.)—II. A name given to the west-northwest wind. It was so called from Iapygia, in Lower Italy, which country lay partly in the line of its direction. It is the same with the Ἀργέστης of the Greeks, and was the most favourable wind for sailing from Brundisium towards the southern parts of Greece. (''Hor.'', ''Od.'', 1, 3, 4.)\n\n{{sc|Iarbas}}, a son of Jupiter and Garamantis, king of Gætulia. (''Vid.'' Dido.)\n\n{{sc|Iasĭdes}}, a patronymic given to Palinurus, as descended from a person of the name of Iasius. (''Virg.'', ''Æn.'', 5, 843.)\n\n{{sc|Iasĭon}} or {{sc|Iăsus}}, a son of Jupiter and Electra, one of the Atlantides (''Hellanicus'', ''ap. Schol. ad Od.'', 5, 125), while others made him a son of Minos or Kratos and the nymph Phronia. (''Schol. ad Od.'', ''l. c.''—''Schol. ad Theocrit.'', ''Id.'', 3, 50.) He is said to have had by Ceres a son named Plutus (''Wealth''), whereupon Jupiter, offended at the connexion, struck the mortal lover with his thunder. (''Hom.'', ''Od.'', 5, 125.) Hesiod makes Crete the scene of this event. (''Theog.'', 969.) Iasion is also named as the father of the swift-footed Atalanta (''Vid.'' Atalanta.)—We have here an agricultural legend. Iasion is made the offspring of Force and Prudence. (Κράτος and ''Φρονία.''—''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 3, p. 325.) In other words, strength, or courage in enduring labour, and prudence, or skill in the application of that strength, excite the instinctive powers of the earth, causing famine to disappear, nourishing the human race, and rendering them healthy and vigorous. Hence the name of Iasion, “''he that saves''” (ἰάομαι) from evil. (Compare remarks under the article Trophonius.)\n\n{{sc|Iăsis}}, a name given to Atalanta, daughter of Iasus.\n\n{{sc|Jāson}}, I. a celebrated hero, son of Alcimede, daughter of Phylacus, by Æson, the son of Cretheus, and Tyro, the daughter of Salmoneus. Tyro, before her union with Cretheus, the son of Æolus, had two sons, Pelias and Neleus, by Neptune. Æson was king of Iolcos, but was dethroned by Pelias. The latter also sought the life of Jason; and, to save him, his parents gave out that he was dead, and, meantime, conveyed him by night to the cave of the centaur Chiron, to whose care they committed him. (''Apollod.'', 1, 9, 16.—''Apoll. Rh.'', 1, 10.—''Hygin.'', ''fab.'', 12, 13.) An oracle had told Pelias to beware of the “''one-sandaled man'',” but during many years none such appeared to disturb his repose. At length, when Jason had attained the age of twenty, he proceeded, unknown to Chiron, to Iolcos, in order to claim the rights of his family. He bore, says the Theban poet, two spears; he wore the close-fitting Magnesian dress, and a pard skin to throw off the rain, and his long unshorn locks waved on his back. In his journey he was stopped by the inundation of the river Evenus or Enipeus, over which he was carried by Juno, who had changed herself into an old woman. In crossing the stream he lost one of his sandals, and on his arrival at Iolcos, the singularity of his dress and the fairness of his complexion attracted the notice of the people, and drew a crowd around him in the market-place. Pelias came to see him with the rest, and as he had been warned by the oracle to beware of a man who should appear at Iolcos with one foot bare and the other shod, the appearance of Jason, who had lost one of his sandals, alarmed him. He asked him who he was, and Jason mildly answered his question, telling him he was come to demand the kingdom of his fathers. He then went into the house of his parent Æson, by whom he was joyfully recognised. On the intelligence of the arrival of Jason, his uncles Pheres and Amythaon, with their sons Admetus and Melampus, hastened to Iolcos. Five days they feasted and enjoyed themselves; on the sixth Jason disclosed to them his wishes, and went, accompanied by them, to the dwelling of Pelias, who at once proposed to resign the kingdom, retaining the herds and pastures, at the<noinclude><references/></noinclude>"
+}

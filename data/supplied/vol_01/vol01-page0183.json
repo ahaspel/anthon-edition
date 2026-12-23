@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 183,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n182",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n182",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1432,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2647,
+     255
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     248,
+     1444,
+     1305
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1305,
+     1444,
+     2329
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2329,
+     1444,
+     3293
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3293,
+     1444,
+     3884
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3884,
+     1444,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     255,
+     2647,
+     1307
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     1307,
+     2647,
+     2372
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     2372,
+     2647,
+     3403
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     3403,
+     2647,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|APOLLONIUS.||APO}}",
+   "c1s1": "memoir by Maxentius of Ægæ, now lost. All sorts of fables and traditionary tales are mixed up with the account of Philostratus, who only merits attention for a mere outline of the facts upon which he must necessarily have formed his marvellous superstructure. The claim of the whole to notice rests chiefly on the disposition of the pagans, when Christianity began to gain ground, to assimilate the character and merits of Apollonius with those of the Divine Founder of the rising religion. Something is also due to a life so singular as that of Apollonius, who certainly contrived to pass for a divinely-favoured person, not only in his own days, but as long as paganism prevailed. The inhabitants of Tyana dedicated a temple to his name; the Ephesians erected a statue to him under the name of Hercules Alexicacus, for delivering them from the plague; Hadrian collected his letters; the Emperor Severus honoured him as already described; Caracalla erected a temple to him; Aurelian,",
+   "c1s2": "out of regard to his memory, refrained from sacking Tyana; lastly, Ammianus Marcellinus ranks him among the eminent men, who, like Socrates and Numa, were visited by a demon. All these prove nothing of the supernatural attributes of Apollonius, but they are decisive of the opinion entertained of him. At the same time, Dr. Lardner clearly shows that the life of Philostratus was composed with a reference to the history of Pythagoras rather than to that of our Saviour. (Compare the remarks of Mitchell, in the Introduction to his edition of the ''Clouds of Aristophanes'', p. viii., ''seqq.'', ''Lond.'', 1838.) On the whole, as his correct doctrines appear to have been extremely moral and pure, it may be the fairest way to rank him among that less obnoxious class of impostors, who pretend to be divinely gifted, with a view to secure attention and obedience to precepts, which, delivered in the usual way, would be generally neglected. Of the writings of Apollonius, there remain only his Apology to Domitian,",
+   "c1s3": "and eighty-four epistles, the brevity of which is in favour of their authenticity. They were edited by Comelin in 1601, 8vo, and by Stephens, in his Epistolæ, 1577. His life by Philostratus is found in the writings of that sophist, the best edition of which is that of Olearius, ''Lips.'', 1709, fol. (''Enfield’s History of Philosophy'', vol. 2, p. 39, ''seqq.''—''Michaud'', ''Biogr. Univ.'', vol. 2, p. 320, ''seqq.'')—VII. A stoic philosopher, born at Chalcis in Eubœa, or, according to some, at Chalcedon in Bithynia. His high reputation induced the Emperor Antoninus Pius to send for him to come to Rome in order to take charge of the education of Marcus Aurelius. On his arrival at the capital, the emperor sent him an eager invitation to repair to the palace; but the philosopher declined to come, observing that the pupil ought to come to the master, not the master to the pupil. The emperor, on receiving this answer, observed, with a smile, “It was then easier,",
+   "c1s4": "it seems, for Apollonius to come from Chalcis to Rome, than from his residence in Rome to the palace in the same city!” Antoninus, however, hastened to send his royal pupil to him, and Aurelius profited in no small degree by the lessons of his instructer. The Meditations of Aurelius contain a eulogium on his stoic preceptor. (''Biogr. Univ.'', vol. 2, p. 323.)—VIII. A sculptor, distinguished by a statue of Hercules, the extant part of which is preserved in the Vatican Museum at Rome, and is known by the name of the Belvidere ''torso''. He was a native of Athens, and,",
+   "c1s5": "according to Winckelmann, flourished a short time subsequent to Alexander the Great. This opinion is founded principally upon the form of the letters composing the Greek inscription sculptured on the marble. A conjecture of this kind, however, can at best be only approximative. The famous torso of the Belvidere Hercules has been the admiration of all artists. Michael Angelo sketched it from every possible point of view; and when, in his old age, he was deprived of sight,",
+   "c2s1": "the enthusiastic painter caused himself to be conducted to this chef-d’œuvre of art, and, by passing his hands over it, sought in this way to enjoy those feelings of delight which his loss of vision seemed to deny him. (''La Salle, in Biogr. Univ.'', vol. 2, p. 325.)—IX. A sculptor, who made the head of a young satyr, now preserved at Egremont House, Petworth. (Consult ''O. Müller'', ''Amalth.'', 3, 252.)—X. A sculptor, who, in connexion with his brother Tauriscus, constructed a celebrated image of a bull, formerly the property of Asinius Pollio. This image is generally supposed to be that now known as the ''Farnese Bull'', though artists have observed several things in the latter performance which argue it to be of a later date. (''Plin.'', 36, 5.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Aponiāna}}, an island near Lilybæum. (''Hirt.'', ''B. Afric.'', 2.) Cluverius thinks that one of the Ægusæ or Ægades is here meant. Others suppose it to be the same with Paconia of Ptolemy. In one MS. the",
+   "c2s2": "name is given as Apononia. (''Cluv.'', ''Sicil.'', 2, 15.)\n\n{{sc|Apŏnus Fons}}, a fountain, or, more correctly, warm mineral springs about six miles to the south of Patavium. They were celebrated for their healing properties, and hence their name, from ''a'', ''not'', and πόνος, ''the anguish'' or ''pain of a malady'', as indicating their property of lulling or removing the pains of sickness. There was also a species of divination connected with them, by throwing articles into the fountain. (''Lucan'', ''Phars.'', 7, 193.—''Suet.'', ''Vit. Tib.'', c. 14, and ''Crus.'', ''ad loc.'') The Aponus Fons was the principal source of what were denominated the ''Aquæ Patavinæ''. The name of ''Bagni d’Abano'', by which these waters are at present known, has evidently been formed by corruption from ''Aponus''. (''Plin.'', 2, 103.—''Id.'', 31, 6.)\n\n{{sc|Apotheōsis}}, a ceremony observed by some ancient nations, by which they raised their kings, heroes, and great men to the rank of deities. Neither the Egyptians nor Persians seem to have adopted this custom. The Greeks were the first who admitted it. The",
+   "c2s3": "Romans borrowed it from them. Herodian (4, 2) has left us an account of the apotheosis of a Roman emperor. After the body of the deceased was burned, a waxen image of it was placed upon a tall ivory couch in the vestibule of the palace, the couch being decked with the most sumptuous coverings. The image represented the emperor as pale and suffering under sickness. This continued for seven days. The city meanwhile was in sorrow. For the greater part of each day the senate sat ranged on the left side of the bed, dressed in robes of mourning, the ladies of the first rank sitting on the right side in white robes, without any ornaments. During the seven days the physicians paid regular visits to the sick person, and always reported that he grew worse, until at length they gave out that he was dead. When the death was announced, a band consisting of the noblest members of the equestrian order, and the most distinguished youths of senatorian rank, carried the couch and image, first to the Forum, where hymns",
+   "c2s4": "and dirges were sung, and then to the Campus Martius. In this latter place a large pyramidal edifice of wood had been previously constructed, the interior being filled with combustibles of all kinds. The couch was placed on this, with abundance of aromatics and spices The equestrian order then moved in solemn array around the pile, imitating by their evolutions the pyrrhic dance; and chariots were also driven around, having the persons standing in them arrayed in their prætextas, and wearing masks which recalled the features of the most celebrated Romans of former days. The new emperor then applied a torch to the pile, and fire was also communicated to it by the rest. Meanwhile, an eagle was let fly from the summit of the structure, which was to ascend with the flames to the heavens, and was supposed to bear with it from earth the soul of the deceased emperor. If the deified person was a female, a peacock, not an eagle, was"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15670,
+    "output_tokens": 3434,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|APOLLONIUS.||APO}}</noinclude>memoir by Maxentius of Ægæ, now lost. All sorts of fables and traditionary tales are mixed up with the account of Philostratus, who only merits attention for a mere outline of the facts upon which he must necessarily have formed his marvellous superstructure. The claim of the whole to notice rests chiefly on the disposition of the pagans, when Christianity began to gain ground, to assimilate the character and merits of Apollonius with those of the Divine Founder of the rising religion. Something is also due to a life so singular as that of Apollonius, who certainly contrived to pass for a divinely-favoured person, not only in his own days, but as long as paganism prevailed. The inhabitants of Tyana dedicated a temple to his name; the Ephesians erected a statue to him under the name of Hercules Alexicacus, for delivering them from the plague; Hadrian collected his letters; the Emperor Severus honoured him as already described; Caracalla erected a temple to him; Aurelian, out of regard to his memory, refrained from sacking Tyana; lastly, Ammianus Marcellinus ranks him among the eminent men, who, like Socrates and Numa, were visited by a demon. All these prove nothing of the supernatural attributes of Apollonius, but they are decisive of the opinion entertained of him. At the same time, Dr. Lardner clearly shows that the life of Philostratus was composed with a reference to the history of Pythagoras rather than to that of our Saviour. (Compare the remarks of Mitchell, in the Introduction to his edition of the ''Clouds of Aristophanes'', p. viii., ''seqq.'', ''Lond.'', 1838.) On the whole, as his correct doctrines appear to have been extremely moral and pure, it may be the fairest way to rank him among that less obnoxious class of impostors, who pretend to be divinely gifted, with a view to secure attention and obedience to precepts, which, delivered in the usual way, would be generally neglected. Of the writings of Apollonius, there remain only his Apology to Domitian, and eighty-four epistles, the brevity of which is in favour of their authenticity. They were edited by Comelin in 1601, 8vo, and by Stephens, in his Epistolæ, 1577. His life by Philostratus is found in the writings of that sophist, the best edition of which is that of Olearius, ''Lips.'', 1709, fol. (''Enfield’s History of Philosophy'', vol. 2, p. 39, ''seqq.''—''Michaud'', ''Biogr. Univ.'', vol. 2, p. 320, ''seqq.'')—VII. A stoic philosopher, born at Chalcis in Eubœa, or, according to some, at Chalcedon in Bithynia. His high reputation induced the Emperor Antoninus Pius to send for him to come to Rome in order to take charge of the education of Marcus Aurelius. On his arrival at the capital, the emperor sent him an eager invitation to repair to the palace; but the philosopher declined to come, observing that the pupil ought to come to the master, not the master to the pupil. The emperor, on receiving this answer, observed, with a smile, “It was then easier, it seems, for Apollonius to come from Chalcis to Rome, than from his residence in Rome to the palace in the same city!” Antoninus, however, hastened to send his royal pupil to him, and Aurelius profited in no small degree by the lessons of his instructer. The Meditations of Aurelius contain a eulogium on his stoic preceptor. (''Biogr. Univ.'', vol. 2, p. 323.)—VIII. A sculptor, distinguished by a statue of Hercules, the extant part of which is preserved in the Vatican Museum at Rome, and is known by the name of the Belvidere ''torso''. He was a native of Athens, and, according to Winckelmann, flourished a short time subsequent to Alexander the Great. This opinion is founded principally upon the form of the letters composing the Greek inscription sculptured on the marble. A conjecture of this kind, however, can at best be only approximative. The famous torso of the Belvidere Hercules has been the admiration of all artists. Michael Angelo sketched it from every possible point of view; and when, in his old age, he was deprived of sight, the enthusiastic painter caused himself to be conducted to this chef-d’œuvre of art, and, by passing his hands over it, sought in this way to enjoy those feelings of delight which his loss of vision seemed to deny him. (''La Salle, in Biogr. Univ.'', vol. 2, p. 325.)—IX. A sculptor, who made the head of a young satyr, now preserved at Egremont House, Petworth. (Consult ''O. Müller'', ''Amalth.'', 3, 252.)—X. A sculptor, who, in connexion with his brother Tauriscus, constructed a celebrated image of a bull, formerly the property of Asinius Pollio. This image is generally supposed to be that now known as the ''Farnese Bull'', though artists have observed several things in the latter performance which argue it to be of a later date. (''Plin.'', 36, 5.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Aponiāna}}, an island near Lilybæum. (''Hirt.'', ''B. Afric.'', 2.) Cluverius thinks that one of the Ægusæ or Ægades is here meant. Others suppose it to be the same with Paconia of Ptolemy. In one MS. the name is given as Apononia. (''Cluv.'', ''Sicil.'', 2, 15.)\n\n{{sc|Apŏnus Fons}}, a fountain, or, more correctly, warm mineral springs about six miles to the south of Patavium. They were celebrated for their healing properties, and hence their name, from ''a'', ''not'', and πόνος, ''the anguish'' or ''pain of a malady'', as indicating their property of lulling or removing the pains of sickness. There was also a species of divination connected with them, by throwing articles into the fountain. (''Lucan'', ''Phars.'', 7, 193.—''Suet.'', ''Vit. Tib.'', c. 14, and ''Crus.'', ''ad loc.'') The Aponus Fons was the principal source of what were denominated the ''Aquæ Patavinæ''. The name of ''Bagni d’Abano'', by which these waters are at present known, has evidently been formed by corruption from ''Aponus''. (''Plin.'', 2, 103.—''Id.'', 31, 6.)\n\n{{sc|Apotheōsis}}, a ceremony observed by some ancient nations, by which they raised their kings, heroes, and great men to the rank of deities. Neither the Egyptians nor Persians seem to have adopted this custom. The Greeks were the first who admitted it. The Romans borrowed it from them. Herodian (4, 2) has left us an account of the apotheosis of a Roman emperor. After the body of the deceased was burned, a waxen image of it was placed upon a tall ivory couch in the vestibule of the palace, the couch being decked with the most sumptuous coverings. The image represented the emperor as pale and suffering under sickness. This continued for seven days. The city meanwhile was in sorrow. For the greater part of each day the senate sat ranged on the left side of the bed, dressed in robes of mourning, the ladies of the first rank sitting on the right side in white robes, without any ornaments. During the seven days the physicians paid regular visits to the sick person, and always reported that he grew worse, until at length they gave out that he was dead. When the death was announced, a band consisting of the noblest members of the equestrian order, and the most distinguished youths of senatorian rank, carried the couch and image, first to the Forum, where hymns and dirges were sung, and then to the Campus Martius. In this latter place a large pyramidal edifice of wood had been previously constructed, the interior being filled with combustibles of all kinds. The couch was placed on this, with abundance of aromatics and spices The equestrian order then moved in solemn array around the pile, imitating by their evolutions the pyrrhic dance; and chariots were also driven around, having the persons standing in them arrayed in their prætextas, and wearing masks which recalled the features of the most celebrated Romans of former days. The new emperor then applied a torch to the pile, and fire was also communicated to it by the rest. Meanwhile, an eagle was let fly from the summit of the structure, which was to ascend with the flames to the heavens, and was supposed to bear with it from earth the soul of the deceased emperor. If the deified person was a female, a peacock, not an eagle, was<noinclude><references/></noinclude>"
+}

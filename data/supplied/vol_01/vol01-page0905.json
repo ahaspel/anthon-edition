@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 905,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n904",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n904",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1441,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2671,
+     159
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     153,
+     1456,
+     1212
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1212,
+     1456,
+     2282
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2282,
+     1456,
+     3364
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3364,
+     1456,
+     4312
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1456,
+     159,
+     2671,
+     1211
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1456,
+     1211,
+     2671,
+     1910
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1456,
+     1910,
+     2671,
+     2719
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1456,
+     2719,
+     2671,
+     3788
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1456,
+     3788,
+     2671,
+     4312
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NIC||NICEPHORUS.}}",
+   "c1s1": "''Museum Criticum'', with Bentley’s emendations (vol. 1, p. 370, ''seqq.''). There is extant a Greek paraphrase, in prose, of both poems (printed in Schneider’s editions), by Eutecnius the sophist, of whom nothing is known except that he has done the same to Oppian’s ''Cynegetica'' and ''Halieutica''. (''Encyclop. Us. Knowl.'', vol. 16, p. 203, ''seq.'')\n\n{{sc|Nicātor}} (Νικάτωρ, i. e., “''Victor''”) a surname assumed by Seleucus I. (''Vid.'' Seleucus.)\n\n{{sc|Nicephorĭum}} (Νικηφόριον), a strongly-fortified city of Mesopotamia, south of Charræ, and at the confluence of the Billichia and Euphrates. Alexander is said to have selected the site, which was an extremely advantageous one. (''Plin.'', 6, 26.—''Isidor.'', ''Charac.'', p. 3.) The name remained until the fourth century, when it disappeared from history, and, in the account of Julian’s expedition, a city named Callinicum (Καλλινίκον) is mentioned, which occupies the same place where Nicephorium had previously stood. This con-",
+   "c1s2": "formity of position, and sudden change of name, lead directly to the supposition that Nicephorium and Callinicum were one and the same place, and that the earlier appellation (“''Victory-bringing'',” νίκη and φέρω) had merely been exchanged for one of the same general import (“''Fair-conquering'',” καλός and νίκη). Hence we may reject the statement sometimes made, that the city received its later name from Seleucus Callinicus as its founder (''Chron. Alexandr.'', Olymp. 134, 1), as well as what Valesius (''ad Amm. Marcell.'', 23, 6) cites from Libanius (''Ep. ad Aristænet.''), that Nicephorium changed its name in honour of the sophist Callinicus, who died there.—Marcellinus describes Callinicum as a strong place, and carrying on a great trade (“''munimentum robustum, et commercandi opimitate gratissimum''”). Justinian repaired and strengthened the fortifications. (Compare ''Theodoret'', ''Hist. Relig.'', c. 26.) At a subsequent period, the name of the city again underwent a change. The Emperor Leo, who about 466 A.D. had contributed to adorn",
+   "c1s3": "the place, ordered it to be called ''Leontopolis'', and under this title Hierocles enumerates it among the cities of Osroëne. (''Synecdem.'', ''ed. Wesseling'', p. 715.) Stephanus of Byzantium asserts that Nicephorium, at a later period, changed its name to Constantina; but this is impossible, as the city of Constantina belongs to quite a different part of the country. D’Anville fixes the site of Nicephorium near the modern ''Racca'', in which he is followed by subsequent writers. (''Mannert'', vol. 5, pt. 2, p. 286, ''seqq''.)\n\n{{sc|Nicephorĭus}}, a river of Armenia Major, the same with the Centritis. (''Vid.'' Centritis.)\n\n{{sc|Nicephŏrus}}, I. an emperor of the East, was originally ''Logotheta'', or intendant of the finances, during the reign of the Empress Irene and her son Constantine VI., in the latter part of the eighth century. Irene, having deprived her son of sight, usurped the throne, and reigned alone for six years, when a conspiracy broke out against her, headed by Nicephorus, who was proclaimed emperor, and crowned in the church of St.",
+   "c1s4": "Sophia, A.D. 802. He banished Irene to the island of Lesbos, where she lived and died in a state of great destitution. The troops in Asia revolted against Nicephorus, who showed himself avaricious and cruel, and they proclaimed the patrician Bardanes emperor; but Nicephorus defeated and seized Bardanes, confined him in a monastery, and deprived him of sight. The Empress Irene had consented to pay an annual tribute to the Saracens, in order to stop their incursions into the territories of the empire. Nicephorus refused to continue this payment, and wrote a message of defiance to the Caliph Haroun al Raschid. The caliph collected a vast army, which devastated Asia Minor, and destroyed the city of Heraclea on the coast of the Euxine, and Nicephorus was obliged to sue for peace, and pay tribute as Irene had done. In an attack which he subsequently made on the Bulgarians, he was utterly",
+   "c2s1": "defeated by them, and lost his life A.D. 811. His son Stauracius succeeded him, but reigned only six months, and was succeeded by Michael Rhangabe, master of the palace.—II. The second emperor of the name, surnamed Phocas (but who must not be confounded with the usurper Phocas, who reigned in the beginning of the seventh century), was descended of a noble Byzantine family, and distinguished himself as a commander in the field. After the death of Romanus II., A.D. 950, his widow Theophano, who was accused of having poisoned him, reigned as guardian to her infant son; but, finding herself insecure on the throne, she invited Nicephorus to come to Constantinople, and promised him her hand. Nicephorus came, married Theophano, and assumed the title of Augustus, A.D. 963. He repeatedly attacked the Saracens, and drove them out of Cilicia and part of Syria. In 968, Otho I., emperor of Germany, sent an embassy to Nicephorus, who received it in an uncivil",
+   "c2s2": "manner. His avarice made him unpopular, and his wife, the unprincipled Theophano, having formed an intrigue with John Zimisces, an Armenian officer, conspired with him against her husband. Zimisces, with his confederates, was introduced at night into the bedchamber of the emperor, and murdered him, A.D. 969 —We have remaining, at the present day, a portion of a military work under the name of this emperor. It is entitled Περὶ παραδρομῆς πολέμου, “''Of war with light troops'',” making known the mode of carrying on war in mountainous countries, as practised in the tenth century. Hase has given the first 25 chapters of this work, at the end of his edition of Leo Dia-",
+   "c2s3": "conus, these being the only ones contained in three MSS. of the Royal Library at Paris. A MS. at Heidelberg has 30 chapters more; but Hase believes that they do not belong to this work, or, rather, that they form part of a second work on the same subject. It is thought, however, that the production first mentioned appeared after the death of Phocas, and that the compiler, or perhaps author of it, lived in the time of Basilius II. and Constantine VIII. (''Schöll'', ''Gesch. Gr. Lit.'', vol. 3, p. 350.)—III. The third emperor of the name, surnamed Botoniates, was an old officer of some military reputation in the Byzantine army in Asia, and revolted against the Emperor Michael Ducas, A.D. 1078. With a body of troops, chiefly composed of Turkish mercenaries, he marched to Chalcedon;",
+   "c2s4": "upon which Michael resigned the purple, and Nicephorus was proclaimed emperor at Constantinople. Michael was sent to a monastery with the title of Archbishop of Ephesus. Another aspirant to the throne, Nicephorus Bryennius, was defeated, taken prisoner, and deprived of sight. A fresh insurrection, led by Basilacius, was likewise put down by the troops of Nicephorus, under the command of Alexius Comnenus. Alexius himself, who had an hereditary claim to the throne, was soon after proclaimed emperor by the soldiers. Having entered Constantinople by surprise, he seized Nicephorus, and banished him to a monastery, where he died a short time after, A.D. 1081. (''Encyclop. Us. Knowl.'', vol. 16, p. 207.)—IV. Basilaces, a teacher of rhetoric at Constantinople during the latter half of the eleventh century. He has left some fables, tales, and epopees; for example, Joseph accused by Potiphar’s wife; David in the cave with Saul; David pursued by Absalom, &c. These productions are contained in the collection of Leo Allatius.—V. Bryennius, a na-",
+   "c2s5": "tive of Orestias, in Macedonia, and son-in-law to the Emperor Alexius I. (Comnenus), who conferred upon him the title of Πανυπερσέβαστος, equivalent to that of ''Cæsar.'' In 1096 A.D., his father-in-law intrusted to him the defence of Constantinople against Godfrey of Bouillon. In 1108 he negotiated the peace with Boemond, prince of Antioch. At the death of Alexius in 1118, Irene, widow of the deceased, and Anna Comnena, wife of Bryennius, wished him to ascend"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15207,
+    "output_tokens": 3530,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|NIC||NICEPHORUS.}}</noinclude>''Museum Criticum'', with Bentley’s emendations (vol. 1, p. 370, ''seqq.''). There is extant a Greek paraphrase, in prose, of both poems (printed in Schneider’s editions), by Eutecnius the sophist, of whom nothing is known except that he has done the same to Oppian’s ''Cynegetica'' and ''Halieutica''. (''Encyclop. Us. Knowl.'', vol. 16, p. 203, ''seq.'')\n\n{{sc|Nicātor}} (Νικάτωρ, i. e., “''Victor''”) a surname assumed by Seleucus I. (''Vid.'' Seleucus.)\n\n{{sc|Nicephorĭum}} (Νικηφόριον), a strongly-fortified city of Mesopotamia, south of Charræ, and at the confluence of the Billichia and Euphrates. Alexander is said to have selected the site, which was an extremely advantageous one. (''Plin.'', 6, 26.—''Isidor.'', ''Charac.'', p. 3.) The name remained until the fourth century, when it disappeared from history, and, in the account of Julian’s expedition, a city named Callinicum (Καλλινίκον) is mentioned, which occupies the same place where Nicephorium had previously stood. This conformity of position, and sudden change of name, lead directly to the supposition that Nicephorium and Callinicum were one and the same place, and that the earlier appellation (“''Victory-bringing'',” νίκη and φέρω) had merely been exchanged for one of the same general import (“''Fair-conquering'',” καλός and νίκη). Hence we may reject the statement sometimes made, that the city received its later name from Seleucus Callinicus as its founder (''Chron. Alexandr.'', Olymp. 134, 1), as well as what Valesius (''ad Amm. Marcell.'', 23, 6) cites from Libanius (''Ep. ad Aristænet.''), that Nicephorium changed its name in honour of the sophist Callinicus, who died there.—Marcellinus describes Callinicum as a strong place, and carrying on a great trade (“''munimentum robustum, et commercandi opimitate gratissimum''”). Justinian repaired and strengthened the fortifications. (Compare ''Theodoret'', ''Hist. Relig.'', c. 26.) At a subsequent period, the name of the city again underwent a change. The Emperor Leo, who about 466 A.D. had contributed to adorn the place, ordered it to be called ''Leontopolis'', and under this title Hierocles enumerates it among the cities of Osroëne. (''Synecdem.'', ''ed. Wesseling'', p. 715.) Stephanus of Byzantium asserts that Nicephorium, at a later period, changed its name to Constantina; but this is impossible, as the city of Constantina belongs to quite a different part of the country. D’Anville fixes the site of Nicephorium near the modern ''Racca'', in which he is followed by subsequent writers. (''Mannert'', vol. 5, pt. 2, p. 286, ''seqq''.)\n\n{{sc|Nicephorĭus}}, a river of Armenia Major, the same with the Centritis. (''Vid.'' Centritis.)\n\n{{sc|Nicephŏrus}}, I. an emperor of the East, was originally ''Logotheta'', or intendant of the finances, during the reign of the Empress Irene and her son Constantine VI., in the latter part of the eighth century. Irene, having deprived her son of sight, usurped the throne, and reigned alone for six years, when a conspiracy broke out against her, headed by Nicephorus, who was proclaimed emperor, and crowned in the church of St. Sophia, A.D. 802. He banished Irene to the island of Lesbos, where she lived and died in a state of great destitution. The troops in Asia revolted against Nicephorus, who showed himself avaricious and cruel, and they proclaimed the patrician Bardanes emperor; but Nicephorus defeated and seized Bardanes, confined him in a monastery, and deprived him of sight. The Empress Irene had consented to pay an annual tribute to the Saracens, in order to stop their incursions into the territories of the empire. Nicephorus refused to continue this payment, and wrote a message of defiance to the Caliph Haroun al Raschid. The caliph collected a vast army, which devastated Asia Minor, and destroyed the city of Heraclea on the coast of the Euxine, and Nicephorus was obliged to sue for peace, and pay tribute as Irene had done. In an attack which he subsequently made on the Bulgarians, he was utterly defeated by them, and lost his life A.D. 811. His son Stauracius succeeded him, but reigned only six months, and was succeeded by Michael Rhangabe, master of the palace.—II. The second emperor of the name, surnamed Phocas (but who must not be confounded with the usurper Phocas, who reigned in the beginning of the seventh century), was descended of a noble Byzantine family, and distinguished himself as a commander in the field. After the death of Romanus II., A.D. 950, his widow Theophano, who was accused of having poisoned him, reigned as guardian to her infant son; but, finding herself insecure on the throne, she invited Nicephorus to come to Constantinople, and promised him her hand. Nicephorus came, married Theophano, and assumed the title of Augustus, A.D. 963. He repeatedly attacked the Saracens, and drove them out of Cilicia and part of Syria. In 968, Otho I., emperor of Germany, sent an embassy to Nicephorus, who received it in an uncivil manner. His avarice made him unpopular, and his wife, the unprincipled Theophano, having formed an intrigue with John Zimisces, an Armenian officer, conspired with him against her husband. Zimisces, with his confederates, was introduced at night into the bedchamber of the emperor, and murdered him, A.D. 969 —We have remaining, at the present day, a portion of a military work under the name of this emperor. It is entitled Περὶ παραδρομῆς πολέμου, “''Of war with light troops'',” making known the mode of carrying on war in mountainous countries, as practised in the tenth century. Hase has given the first 25 chapters of this work, at the end of his edition of Leo Diaconus, these being the only ones contained in three MSS. of the Royal Library at Paris. A MS. at Heidelberg has 30 chapters more; but Hase believes that they do not belong to this work, or, rather, that they form part of a second work on the same subject. It is thought, however, that the production first mentioned appeared after the death of Phocas, and that the compiler, or perhaps author of it, lived in the time of Basilius II. and Constantine VIII. (''Schöll'', ''Gesch. Gr. Lit.'', vol. 3, p. 350.)—III. The third emperor of the name, surnamed Botoniates, was an old officer of some military reputation in the Byzantine army in Asia, and revolted against the Emperor Michael Ducas, A.D. 1078. With a body of troops, chiefly composed of Turkish mercenaries, he marched to Chalcedon; upon which Michael resigned the purple, and Nicephorus was proclaimed emperor at Constantinople. Michael was sent to a monastery with the title of Archbishop of Ephesus. Another aspirant to the throne, Nicephorus Bryennius, was defeated, taken prisoner, and deprived of sight. A fresh insurrection, led by Basilacius, was likewise put down by the troops of Nicephorus, under the command of Alexius Comnenus. Alexius himself, who had an hereditary claim to the throne, was soon after proclaimed emperor by the soldiers. Having entered Constantinople by surprise, he seized Nicephorus, and banished him to a monastery, where he died a short time after, A.D. 1081. (''Encyclop. Us. Knowl.'', vol. 16, p. 207.)—IV. Basilaces, a teacher of rhetoric at Constantinople during the latter half of the eleventh century. He has left some fables, tales, and epopees; for example, Joseph accused by Potiphar’s wife; David in the cave with Saul; David pursued by Absalom, &c. These productions are contained in the collection of Leo Allatius.—V. Bryennius, a native of Orestias, in Macedonia, and son-in-law to the Emperor Alexius I. (Comnenus), who conferred upon him the title of Πανυπερσέβαστος, equivalent to that of ''Cæsar.'' In 1096 A.D., his father-in-law intrusted to him the defence of Constantinople against Godfrey of Bouillon. In 1108 he negotiated the peace with Boemond, prince of Antioch. At the death of Alexius in 1118, Irene, widow of the deceased, and Anna Comnena, wife of Bryennius, wished him to ascend<noinclude><references/></noinclude>"
+}

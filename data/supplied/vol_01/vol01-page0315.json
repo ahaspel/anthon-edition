@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 315,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n314",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n314",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1356,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2690,
+     227
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     227,
+     1378,
+     1287
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1287,
+     1378,
+     2306
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2306,
+     1378,
+     3221
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3221,
+     1378,
+     4241
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4241,
+     1378,
+     4390
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     225,
+     2690,
+     1124
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     1124,
+     2690,
+     2204
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     2204,
+     2690,
+     3284
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     3284,
+     2690,
+     4082
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     4082,
+     2690,
+     4390
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CAP||CAP}}",
+   "c1s1": "years. (Consult, however, the remarks under the article {{sc|Alba}}.)\n\n{{sc|Caphāreus}}, a lofty mountain and promontory at the southeastern extremity of Eubœa, where Nauplius, king of the country, to avenge his son Palamedes, put to death through the false accusation brought against him by Ulysses, set a burning torch in the darkness of night, which caused the Greeks to be shipwrecked on the coast. It is now called ''Capo d’Oro'', and, in the infancy of navigation, was reckoned very dangerous on account of the rocks and whirlpools on the coast. (''Eurip.'', ''Troad.'', 88.—''Id.'', ''Hel.'', 1136.—''Virg.'', ''Æn.'', 11, 260.—''Ovid'', ''Met.'', 14, 481.—''Propert.'', 4, 1, 115.)\n\n{{sc|Capĭto}}, I. the uncle of Paterculus, who joined Agrippa against Cassius. (''Vell. Paterc.'', 2, 69.)—II. Fonteius, a Roman nobleman sent by Antony to settle his disputes with Augustus. (''Horat.'', ''Serm.'', 1, 5, 32.)",
+   "c1s2": "¶\n{{sc|Capĭtolīnus}}, I. a surname of Jupiter, from his temple on Mount Capitolinus.—II. A surname of M. Manlius, who, for his ambition in aspiring to sovereign power, was thrown down from the Tarpeian Rock, which he had so nobly defended.—III. Mons, one of the seven hills on which Rome was built, containing the citadel and fortress of the Capitol. Three ascents led to its summit from below. 1st. By the 100 steps of the Tarpeian Rock, which was probably on the steepest side, where it overhangs the Tiber. (Compare ''Tacitus'', ''Hist.'', 3, 71.—''Liv.'', 5, 46.—''Plut.'', ''Vit. Camill.'') 2d. The Clivus Capitolinus, which began from the arch of Tiberius and the temple of Saturn, near the present hospital of the ''Consolazione'', and led to the citadel by a winding path. (''Ovid'', ''Fast.'', 1, 261.) 3d. The Clivus Asyli, which, being less steep than the other two, was on that account the road by which the triumphant generals were borne in their cars to the Capitol. This ascent began at the arch of",
+   "c1s3": "Septimius Severus, and from thence, winding to the left, passed near the ruined pillars of the temple of Concord, as it is commonly but improperly called, and from thence led to the Intermontium. The Capitoline Hill is said to have been previously called Saturnius, from the ancient city of Saturnia, of which it was the citadel. Afterward it was known by the name of Mons Tarpeius, and finally it obtained the appellation first mentioned, from the circumstance of a human head being discovered on its summit, in making the foundations of the temple of Jupiter. (''Varro'', ''L. L.'', 4, 8.) It was considered as forming two summits, which, though considerably depressed, are yet sufficiently apparent. That which looked to the south and the Tiber was the Tarpeian Rock or citadel; the other, which was properly the Capitol, faced the north and the Quirinal. The space which was left between",
+   "c1s4": "these two elevations was known by the name of Intermontium.—IV. An appellation said to have been given to an individual named Petilius, who had been governor of the Capitol. (Compare the scholiast on Horace, ''Sat.'', 1, 4, 94.) It is also related, that he was accused of having stolen, during his office, a golden crown, consecrated to Jupiter, and that, having pleaded his cause in person, he was acquitted by the judges, in order to gratify Augustus, with whom he was on friendly terms. One part, at least, of the story is incorrect, since the ''Capitolini'' were a branch of the Petilian family long before this time. (Compare ''Vaillant'', ''Num. fam. Rom.'', vol. 2, p. 222.) What degree of credit is to be attached to the rest of the narrative is uncertain. (Consult ''Wieland'', ''ad Horat.'', ''l. c.'')—V. Julius, one of those later Roman historians, whose works form what has been termed “the Augustan History.” He lived during the reign of Dioclesian and Constantine the Great, and we have from him the lives of An-",
+   "c1s5": "toninus Pius, Marcus Aurelius, Verus, Pertinax, Albinus, Macrinus, the two Maximins, the three Gordians,",
+   "c2s1": "Maximus, and Balbinus. He wrote other lives also which have not reached us. The greater part of his biographies are dedicated to Dioclesian and Constantine. His works show carelessness and want of proper arrangement. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 464.—''Moller'', ''Dissert. de Julio Capitol.'', ''Altdorf'', 1689, 4to.)\n\n{{sc|Capitolĭum}}, a celebrated temple and citadel at Rome, on the Tarpeian Rock. The foundations were laid by Tarquinius Priscus, A.U.C. 139, B.C. 615. The walls were raised by his successor Servius Tullius, and Tarquinius Superbus finished it, A.U.C. 231, B.C. 533. It was not, however, consecrated until the third year after the expulsion of the kings. This ceremony was performed by the consul Horatius. It covered 8 acres, was 200 feet broad, and about 215",
+   "c2s2": "long. It consisted of three parts, a nave sacred to Jupiter, and two wings or aisles, the right sacred to Minerva, and the left to Juno. The ascent to it from the forum was by a hundred steps. The magnificence and richness of this temple are almost incredible. All the consuls successively made donations to the Capitol, and Augustus bestowed upon it at one time 2000 pounds weight of gold. The gilding of the whole arch of the temple of Jupiter, which was undertaken after the destruction of Carthage, cost, according to Plutarch, 21,000 talents. The gates of the temple were of brass, covered with large plates of gold. The inside of the temple was all of marble, and was adorned with vessels and shields of solid silver, with gilded chariots, &c. The Capitol was burned in the time of Sylla, A.U C. 670, B.C. 84, through the negligence of those who kept it, and Sylla rebuilt it, but died before the dedication, which was performed by Q. Catulus, A.U.C. 675. It was again destroyed in the troubles under Vitellius, 19th December, A.D. 69;",
+   "c2s3": "and Vespasian, who endeavoured to repair it, saw it again in ruins at his death. Domitian raised it again for the last time, and made it more grand and magnificent than any of his predecessors had, and spent 12,000 talents in gilding it.—The ordinary derivation of the term Capitolium is deservedly ridiculed by a modern tourist: “It was in digging the foundation of the temple of Jupiter Capitolinus that a human head was found, according to Roman legends; and the augurs declared this to be emblematical of future empire. The hill, in consequence, which had been originally called ''Saturnius'', and then Tarpeius, was now denominated ''Capitolius'' (''Caput Olii''), because this head, it seems, belonged to somebody called Tolius or Olius, though how they knew the man’s name from his scull I never could discover.” (''Rome in the Nineteenth Century'', vol. 1, p. 179.) Equally unfortunate is the etymology assigned by Nork, who deduces Capitolium from ''caput'' (τοῦ) πτόλεως, where πτόλεως is the old form for πόλεως, and which old form, in the process",
+   "c2s4": "of time, dropped the π instead of the τ! (''Etymol. Handwört.'', vol. 1, p. 128.)\n\n{{sc|Cappadocĭa}}, a country of Asia Minor, bounded on the north by Galatia and Pontus, west by Phrygia east by the Euphrates, and south by Cilicia. Its eastern part was called Armenia Minor. The term Cappadocia, under the Persians, had a more extended meaning than in later geography: it comprised two satrapies, Cappadocia the greater and Cappadocia on the Pontus Euxinus. The first satrap of the greater Cappadocia was a member of the royal family of Persia, and a kind of hereditary succession seems to have prevailed, which the great king probably allowed, because he could not prevent it. The founder of this dynasty was named Anaphus, and, according to Dio-",
+   "c2s5": "dorus Siculus (''ap. Phot.'', ''Cod.'', 244, p. 1157), was one of the seven conspirators who slew the false Smerdis. Datames, the grandson of Anaphus, was the first regular sovereign of this Cappadocian dynasty ; and after him and his son Ariamnes, we have a long list of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15663,
+    "output_tokens": 4373,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CAP||CAP}}</noinclude>years. (Consult, however, the remarks under the article {{sc|Alba}}.)\n\n{{sc|Caphāreus}}, a lofty mountain and promontory at the southeastern extremity of Eubœa, where Nauplius, king of the country, to avenge his son Palamedes, put to death through the false accusation brought against him by Ulysses, set a burning torch in the darkness of night, which caused the Greeks to be shipwrecked on the coast. It is now called ''Capo d’Oro'', and, in the infancy of navigation, was reckoned very dangerous on account of the rocks and whirlpools on the coast. (''Eurip.'', ''Troad.'', 88.—''Id.'', ''Hel.'', 1136.—''Virg.'', ''Æn.'', 11, 260.—''Ovid'', ''Met.'', 14, 481.—''Propert.'', 4, 1, 115.)\n\n{{sc|Capĭto}}, I. the uncle of Paterculus, who joined Agrippa against Cassius. (''Vell. Paterc.'', 2, 69.)—II. Fonteius, a Roman nobleman sent by Antony to settle his disputes with Augustus. (''Horat.'', ''Serm.'', 1, 5, 32.)\n\n{{sc|Capĭtolīnus}}, I. a surname of Jupiter, from his temple on Mount Capitolinus.—II. A surname of M. Manlius, who, for his ambition in aspiring to sovereign power, was thrown down from the Tarpeian Rock, which he had so nobly defended.—III. Mons, one of the seven hills on which Rome was built, containing the citadel and fortress of the Capitol. Three ascents led to its summit from below. 1st. By the 100 steps of the Tarpeian Rock, which was probably on the steepest side, where it overhangs the Tiber. (Compare ''Tacitus'', ''Hist.'', 3, 71.—''Liv.'', 5, 46.—''Plut.'', ''Vit. Camill.'') 2d. The Clivus Capitolinus, which began from the arch of Tiberius and the temple of Saturn, near the present hospital of the ''Consolazione'', and led to the citadel by a winding path. (''Ovid'', ''Fast.'', 1, 261.) 3d. The Clivus Asyli, which, being less steep than the other two, was on that account the road by which the triumphant generals were borne in their cars to the Capitol. This ascent began at the arch of Septimius Severus, and from thence, winding to the left, passed near the ruined pillars of the temple of Concord, as it is commonly but improperly called, and from thence led to the Intermontium. The Capitoline Hill is said to have been previously called Saturnius, from the ancient city of Saturnia, of which it was the citadel. Afterward it was known by the name of Mons Tarpeius, and finally it obtained the appellation first mentioned, from the circumstance of a human head being discovered on its summit, in making the foundations of the temple of Jupiter. (''Varro'', ''L. L.'', 4, 8.) It was considered as forming two summits, which, though considerably depressed, are yet sufficiently apparent. That which looked to the south and the Tiber was the Tarpeian Rock or citadel; the other, which was properly the Capitol, faced the north and the Quirinal. The space which was left between these two elevations was known by the name of Intermontium.—IV. An appellation said to have been given to an individual named Petilius, who had been governor of the Capitol. (Compare the scholiast on Horace, ''Sat.'', 1, 4, 94.) It is also related, that he was accused of having stolen, during his office, a golden crown, consecrated to Jupiter, and that, having pleaded his cause in person, he was acquitted by the judges, in order to gratify Augustus, with whom he was on friendly terms. One part, at least, of the story is incorrect, since the ''Capitolini'' were a branch of the Petilian family long before this time. (Compare ''Vaillant'', ''Num. fam. Rom.'', vol. 2, p. 222.) What degree of credit is to be attached to the rest of the narrative is uncertain. (Consult ''Wieland'', ''ad Horat.'', ''l. c.'')—V. Julius, one of those later Roman historians, whose works form what has been termed “the Augustan History.” He lived during the reign of Dioclesian and Constantine the Great, and we have from him the lives of Antoninus Pius, Marcus Aurelius, Verus, Pertinax, Albinus, Macrinus, the two Maximins, the three Gordians, Maximus, and Balbinus. He wrote other lives also which have not reached us. The greater part of his biographies are dedicated to Dioclesian and Constantine. His works show carelessness and want of proper arrangement. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 464.—''Moller'', ''Dissert. de Julio Capitol.'', ''Altdorf'', 1689, 4to.)\n\n{{sc|Capitolĭum}}, a celebrated temple and citadel at Rome, on the Tarpeian Rock. The foundations were laid by Tarquinius Priscus, A.U.C. 139, B.C. 615. The walls were raised by his successor Servius Tullius, and Tarquinius Superbus finished it, A.U.C. 231, B.C. 533. It was not, however, consecrated until the third year after the expulsion of the kings. This ceremony was performed by the consul Horatius. It covered 8 acres, was 200 feet broad, and about 215 long. It consisted of three parts, a nave sacred to Jupiter, and two wings or aisles, the right sacred to Minerva, and the left to Juno. The ascent to it from the forum was by a hundred steps. The magnificence and richness of this temple are almost incredible. All the consuls successively made donations to the Capitol, and Augustus bestowed upon it at one time 2000 pounds weight of gold. The gilding of the whole arch of the temple of Jupiter, which was undertaken after the destruction of Carthage, cost, according to Plutarch, 21,000 talents. The gates of the temple were of brass, covered with large plates of gold. The inside of the temple was all of marble, and was adorned with vessels and shields of solid silver, with gilded chariots, &c. The Capitol was burned in the time of Sylla, A.U C. 670, B.C. 84, through the negligence of those who kept it, and Sylla rebuilt it, but died before the dedication, which was performed by Q. Catulus, A.U.C. 675. It was again destroyed in the troubles under Vitellius, 19th December, A.D. 69; and Vespasian, who endeavoured to repair it, saw it again in ruins at his death. Domitian raised it again for the last time, and made it more grand and magnificent than any of his predecessors had, and spent 12,000 talents in gilding it.—The ordinary derivation of the term Capitolium is deservedly ridiculed by a modern tourist: “It was in digging the foundation of the temple of Jupiter Capitolinus that a human head was found, according to Roman legends; and the augurs declared this to be emblematical of future empire. The hill, in consequence, which had been originally called ''Saturnius'', and then Tarpeius, was now denominated ''Capitolius'' (''Caput Olii''), because this head, it seems, belonged to somebody called Tolius or Olius, though how they knew the man’s name from his scull I never could discover.” (''Rome in the Nineteenth Century'', vol. 1, p. 179.) Equally unfortunate is the etymology assigned by Nork, who deduces Capitolium from ''caput'' (τοῦ) πτόλεως, where πτόλεως is the old form for πόλεως, and which old form, in the process of time, dropped the π instead of the τ! (''Etymol. Handwört.'', vol. 1, p. 128.)\n\n{{sc|Cappadocĭa}}, a country of Asia Minor, bounded on the north by Galatia and Pontus, west by Phrygia east by the Euphrates, and south by Cilicia. Its eastern part was called Armenia Minor. The term Cappadocia, under the Persians, had a more extended meaning than in later geography: it comprised two satrapies, Cappadocia the greater and Cappadocia on the Pontus Euxinus. The first satrap of the greater Cappadocia was a member of the royal family of Persia, and a kind of hereditary succession seems to have prevailed, which the great king probably allowed, because he could not prevent it. The founder of this dynasty was named Anaphus, and, according to Diodorus Siculus (''ap. Phot.'', ''Cod.'', 244, p. 1157), was one of the seven conspirators who slew the false Smerdis. Datames, the grandson of Anaphus, was the first regular sovereign of this Cappadocian dynasty ; and after him and his son Ariamnes, we have a long list of<noinclude><references/></noinclude>"
+}

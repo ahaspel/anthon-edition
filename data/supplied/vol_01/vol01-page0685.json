@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 685,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n684",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n684",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1387,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2596,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     186,
+     1374,
+     1228
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1228,
+     1374,
+     2195
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2195,
+     1374,
+     2927
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2927,
+     1374,
+     3321
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3321,
+     1374,
+     4323
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     185,
+     2596,
+     1280
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     1280,
+     2596,
+     2253
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     2253,
+     2596,
+     2626
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     2626,
+     2596,
+     3533
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3533,
+     2596,
+     4323
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ILIAS.||ILIAS.}}",
+   "c1s1": "not till the age of the grammarians that its primitive integrity was called in question; nor is it injustice to assert, that the minute and analytical spirit of a grammarian is not the best qualification, for the profound feeling, the comprehensive conception of an harmonious whole. The most exquisite anatomist may be no judge of the symmetry of the human frame, and we would take the opinion of Chantrey or Westmacott on the proportions and general beauty of a form rather than that of Mr. Brodie or Sir Astley Cooper.—There is some truth, though some malicious exaggeration, in the lines of Pope:\n<poem>\n‘''The critic eye, that microscope of wit,''\n''Sees hairs and pores, examines bit by bit:''\n''How parts relate to parts, or they to whole;''\n''The body’s harmony, the beaming soul;''\n''Are things which Kuster, Burman, Wasse, shall see,''\n''When man’s whole frame is obvious to a flea.''’\n</poem>",
+   "c1s2": "—We would not comprehend, under this sweeping denunciation, men of genius as well as critical sagacity, such as Heyne and Wolf, still less those of the highest poetic feeling, who, both in this and other countries, are converts to their system. Yet there is a sort of contagion in literary as well as religious scepticism; we like, in scholarship, to be on the stronger side, and the very names of Bentley, Wolf, and Heyne would sweep a host of followers into their train. In the authors of a paradox, criticism, like jealousy, furnishes the food which it grows on; and it is astonishing, when once possessed with a favourite opinion, how it draws ‘from trifles confirmation strong,’ and overlooks the most glaring objections; while, if the new doctrine once forces its way into general notice, ardent proselytes crowd in from all quarters, until that which was at first a timid and doubtful heresy, becomes a standard article of the scholar’s creed, from",
+   "c1s3": "which it requires courage to dissent. Such to us appears to have been the fate of the hypotheses before us.—For, in the first place, it seems that many of the objections to the original unity of the poem apply with equal force to the Pisistratid compilation. It is, for instance, quite as likely, that in the heat of composition the bard should have forgotten something; that, for example, owing to ''his'' obliviousness, the Pylæmenes, whom he had slain outright in the fifth book, should revive, gallantly fighting, in the thirteenth; and thus, in a different way from the warrior of the Italian poet:\n<poem>‘''Andare combattendo, ed esser morto.''’</poem>",
+   "c1s4": "The slow and cautious compiler is even less likely to have made such an oversight than the rapid and inventive poet; and, by-the-way, Sancho Panza’s wife’s name ''is'' changed, through Cervantes’ forgetfulness of such trifles, in the second part of Don Quixote; but no such ''lapsus'' can be alleged against the spurious continuator of the romance, Avellenada. Nor, sec-",
+   "c1s5": "ondly, will any critical reader of Homer pretend that we possess the Homeric poems entire and uninterpolated. That they were, at one period of their history, recited in broken fragments; that the wandering rhapsodists would not scruple to insert occasionally verses of their own; that certain long and irrelevant passages of coarser texture may have thus been interwoven into the rich tissue of the work—all these points will readily be conceded: but while these admissions explain almost every discrepance of composition and anomaly of language and versification, they leave the main question, the unity of the original design, entirely untouched.—We will hazard one more observation before we venture to throw down our glove in defence of the suspected unity of the Iliad. If, on Heyne’s supposition (for the objection does not strictly apply to that of Wolf), the Iliad was compiled from scattered fragments of ancient poetry in the age of the",
+   "c2s1": "Pisistratidæ, it is surely unaccountable that, considering the whole of the Trojan war must have been a favourite subject with these wandering bards, all the more valuable part of this poetry should easily combine into a plan, embracing only so short a period of these ten years of splendid Grecian enterprise. Had not one of these numerous Homers touched with Homeric life and truth any of the other great poetical events which preceded, or the still more striking incidents which followed the wrath of Achilles and the death of Hector—the destruction of the city, for instance—the midnight devastation of ancient Ilium? We are far from asserting that many passages of the Iliad—as the adventures of Diomed, the night enterprise of Diomed and Ulysses, with the death of Rhesus—necessarily belong to that period of the war; it is ''possible'' that ''they'' may have been inlaid into the work by a later and a foreign hand; but it is somewhat incredible that the compilers should have been able to condense the whole of the nobler Homeric",
+   "c2s2": "poetry into the plan of the Iliad and Odyssey; and if they rejected any passages of equal merit, what became of them? Did they form the poems of Arctinus, Stasinus, and Lesches? were they left to be moulded up in the Cyclic poems? But how immeasurably inferior, by the general consent of Greece, was all the rest of their epic poetry to the Iliad and Odyssey! It is probable that the better passages in the poem of Quintus Calaber are borrowed, or but slightly modified, from the Cyclic poets; but how rarely do we recognise the clear, the free, the Homeric life and energy of the two great poems! But we must go farther. To us, we boldly confess, the fable of the Iliad is, if not its greatest, among its greatest perfections; the more we study it, like a vast and various yet still uniform building, the more it assumes a distinct relation of parts, a more admirable consonance in its general effect: it is not the simple unity of the single",
+   "c2s3": "figure, as in the Odyssey, but it is the more daring complexity of the historical design, the grouping of a multitude of figures, subordinate to the principal, which appears the more lofty from the comparative height of those around him. The greatness of Achilles in the Iliad is not that of Teneriffe, rising alone from the level surface of the ocean, but rather that of Atlas, the",
+   "c2s4": "loftiest peak of a gradually ascending chain; he is surrounded by giants, yet still ''collo supereminet omnes.'' Much of the difficulty has arisen from seeking in the Iliad a kind of technical unity, foreign to the character and at variance with the object of the primitive epopee: it is a unity, as a French critic, La Motte, long ago remarked, of interest. Mr. Coleridge has sensibly observed, ‘it may well, indeed, be doubted whether the alleged difficulty is not entirely the critic’s own creation; whether the presumption of the necessity for a pre-arranged plan, exactly commensurate with the extent of the poem, is not founded on a misconception of the history and character of early heroic poetry.’ The question is not, whether the whole fable is strictly comprised within the brief proposition of the subject, in the simple exordium, but whether the hearer’s mind is carried on with constant",
+   "c2s5": "and unfailing excitement; whether, if the bard had stopped short of the termination of his poem, he would not have left a feeling of dissatisfaction on the mind; at least, whether every event, even to the lamentations over the body of Hector, does not flow so naturally from the main design, and seem so completely to carry us on in an unbroken state of suspense and intense curiosity, that even to the last verse we are almost inclined to regret that the strain breaks off too soon:\n<poem>“''The angel ended, and in Adam’s ear''\n''So charming left his voice, that he a while''\n''Thought him still speaking.''”</poem>\nIt is much to be desired, that, as the χωρίζοντες, the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15118,
+    "output_tokens": 3451,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ILIAS.||ILIAS.}}</noinclude>not till the age of the grammarians that its primitive integrity was called in question; nor is it injustice to assert, that the minute and analytical spirit of a grammarian is not the best qualification, for the profound feeling, the comprehensive conception of an harmonious whole. The most exquisite anatomist may be no judge of the symmetry of the human frame, and we would take the opinion of Chantrey or Westmacott on the proportions and general beauty of a form rather than that of Mr. Brodie or Sir Astley Cooper.—There is some truth, though some malicious exaggeration, in the lines of Pope:\n<poem>\n‘''The critic eye, that microscope of wit,''\n''Sees hairs and pores, examines bit by bit:''\n''How parts relate to parts, or they to whole;''\n''The body’s harmony, the beaming soul;''\n''Are things which Kuster, Burman, Wasse, shall see,''\n''When man’s whole frame is obvious to a flea.''’\n</poem>\n—We would not comprehend, under this sweeping denunciation, men of genius as well as critical sagacity, such as Heyne and Wolf, still less those of the highest poetic feeling, who, both in this and other countries, are converts to their system. Yet there is a sort of contagion in literary as well as religious scepticism; we like, in scholarship, to be on the stronger side, and the very names of Bentley, Wolf, and Heyne would sweep a host of followers into their train. In the authors of a paradox, criticism, like jealousy, furnishes the food which it grows on; and it is astonishing, when once possessed with a favourite opinion, how it draws ‘from trifles confirmation strong,’ and overlooks the most glaring objections; while, if the new doctrine once forces its way into general notice, ardent proselytes crowd in from all quarters, until that which was at first a timid and doubtful heresy, becomes a standard article of the scholar’s creed, from which it requires courage to dissent. Such to us appears to have been the fate of the hypotheses before us.—For, in the first place, it seems that many of the objections to the original unity of the poem apply with equal force to the Pisistratid compilation. It is, for instance, quite as likely, that in the heat of composition the bard should have forgotten something; that, for example, owing to ''his'' obliviousness, the Pylæmenes, whom he had slain outright in the fifth book, should revive, gallantly fighting, in the thirteenth; and thus, in a different way from the warrior of the Italian poet:\n<poem>‘''Andare combattendo, ed esser morto.''’</poem>\nThe slow and cautious compiler is even less likely to have made such an oversight than the rapid and inventive poet; and, by-the-way, Sancho Panza’s wife’s name ''is'' changed, through Cervantes’ forgetfulness of such trifles, in the second part of Don Quixote; but no such ''lapsus'' can be alleged against the spurious continuator of the romance, Avellenada. Nor, secondly, will any critical reader of Homer pretend that we possess the Homeric poems entire and uninterpolated. That they were, at one period of their history, recited in broken fragments; that the wandering rhapsodists would not scruple to insert occasionally verses of their own; that certain long and irrelevant passages of coarser texture may have thus been interwoven into the rich tissue of the work—all these points will readily be conceded: but while these admissions explain almost every discrepance of composition and anomaly of language and versification, they leave the main question, the unity of the original design, entirely untouched.—We will hazard one more observation before we venture to throw down our glove in defence of the suspected unity of the Iliad. If, on Heyne’s supposition (for the objection does not strictly apply to that of Wolf), the Iliad was compiled from scattered fragments of ancient poetry in the age of the Pisistratidæ, it is surely unaccountable that, considering the whole of the Trojan war must have been a favourite subject with these wandering bards, all the more valuable part of this poetry should easily combine into a plan, embracing only so short a period of these ten years of splendid Grecian enterprise. Had not one of these numerous Homers touched with Homeric life and truth any of the other great poetical events which preceded, or the still more striking incidents which followed the wrath of Achilles and the death of Hector—the destruction of the city, for instance—the midnight devastation of ancient Ilium? We are far from asserting that many passages of the Iliad—as the adventures of Diomed, the night enterprise of Diomed and Ulysses, with the death of Rhesus—necessarily belong to that period of the war; it is ''possible'' that ''they'' may have been inlaid into the work by a later and a foreign hand; but it is somewhat incredible that the compilers should have been able to condense the whole of the nobler Homeric poetry into the plan of the Iliad and Odyssey; and if they rejected any passages of equal merit, what became of them? Did they form the poems of Arctinus, Stasinus, and Lesches? were they left to be moulded up in the Cyclic poems? But how immeasurably inferior, by the general consent of Greece, was all the rest of their epic poetry to the Iliad and Odyssey! It is probable that the better passages in the poem of Quintus Calaber are borrowed, or but slightly modified, from the Cyclic poets; but how rarely do we recognise the clear, the free, the Homeric life and energy of the two great poems! But we must go farther. To us, we boldly confess, the fable of the Iliad is, if not its greatest, among its greatest perfections; the more we study it, like a vast and various yet still uniform building, the more it assumes a distinct relation of parts, a more admirable consonance in its general effect: it is not the simple unity of the single figure, as in the Odyssey, but it is the more daring complexity of the historical design, the grouping of a multitude of figures, subordinate to the principal, which appears the more lofty from the comparative height of those around him. The greatness of Achilles in the Iliad is not that of Teneriffe, rising alone from the level surface of the ocean, but rather that of Atlas, the loftiest peak of a gradually ascending chain; he is surrounded by giants, yet still ''collo supereminet omnes.'' Much of the difficulty has arisen from seeking in the Iliad a kind of technical unity, foreign to the character and at variance with the object of the primitive epopee: it is a unity, as a French critic, La Motte, long ago remarked, of interest. Mr. Coleridge has sensibly observed, ‘it may well, indeed, be doubted whether the alleged difficulty is not entirely the critic’s own creation; whether the presumption of the necessity for a pre-arranged plan, exactly commensurate with the extent of the poem, is not founded on a misconception of the history and character of early heroic poetry.’ The question is not, whether the whole fable is strictly comprised within the brief proposition of the subject, in the simple exordium, but whether the hearer’s mind is carried on with constant and unfailing excitement; whether, if the bard had stopped short of the termination of his poem, he would not have left a feeling of dissatisfaction on the mind; at least, whether every event, even to the lamentations over the body of Hector, does not flow so naturally from the main design, and seem so completely to carry us on in an unbroken state of suspense and intense curiosity, that even to the last verse we are almost inclined to regret that the strain breaks off too soon:\n<poem>“''The angel ended, and in Adam’s ear''\n''So charming left his voice, that he a while''\n''Thought him still speaking.''”</poem>\nIt is much to be desired, that, as the χωρίζοντες, the<noinclude><references/></noinclude>"
+}

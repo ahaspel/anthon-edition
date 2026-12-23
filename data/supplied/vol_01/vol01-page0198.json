@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 198,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n197",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n197",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1392,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     130,
+     0,
+     2714,
+     234
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     234,
+     1336,
+     863
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     863,
+     1336,
+     1835
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     1835,
+     1336,
+     2592
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     2592,
+     1336,
+     3408
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     3408,
+     1336,
+     4425
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     227,
+     2714,
+     1294
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     1294,
+     2714,
+     2374
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     2374,
+     2714,
+     3459
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     3459,
+     2714,
+     4425
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARC||ARC}}",
+   "c1s1": "regarded as the first truly complete one of the works of Archimedes. Translations have also appeared in some of the modern languages. That of Peyrard, in French (1807, 4to, and 1808, 2 vols. 8vo) is most deserving of mention. Delambre has appended to this version a memoir on the Arithmetic of the Greeks; a subject of great interest, as we have very scanty data left us on this point. A review of this translation is given in the London Quarterly, vol. 3, p. 89, ''seqq.'' (Compare ''Hutton’s Math. Dict.''—''Aikin’s G. Dict.''—''Saxii Onomast.''—''Biogr. Univ.'', vol. 2, p. 378,",
+   "c1s2": "''seqq.'')\n\n{{sc|Archippe}}, a city of the Marsi, destroyed by an earthquake, and lost in Lake Fucinus. It is thought by Holstenius, on the authority of some people of the country who had seen vestiges of it, to have stood between the villages of ''Transaqua'' and ''Ortuccia'', on the spot which retains the name of ''Arciprete''. (''Holst.'', ''Adnot.'', p. 154.)\n\n{{sc|Archippus}}, I. a king of Italy, from whom perhaps the town of Archippe received its name. He was one of the allies of Turnus. (''Virg.'', ''Æn.'', 7, 752.)—II. An Athenian comic poet, who gained the prize but once (Olymp. 91), according to Suidas. For some of the titles of his pieces consult Fabricius, ''Bibl. Gr.'', vol. 1, p. 747, and Schweighaeuser’s ''Index Auctorum'' to Athenæus (''Animadv.'', vol. 9, p. 47).\n\n{{sc|Archontes}}, the name of the chief magistrates of Athens. At first the archons were for life, and on",
+   "c1s3": "their death the office descended to their children. This arrangement took place after the death of Codrus, the Athenian state having been previously governed by kings. The first of these perpetual archons was Medon, son of Codrus, from whom the thirteen following and hereditary archons were named Medontidæ, as being descended from him. In the first year of the seventh Olympiad, the power of the archons was curbed by their being allowed to hold the office only for ten years. These are what are termed decennial archons. Seventy years after this the office was made annual, and continued so ever after.—These annual archons were nine in number, and none were chosen but such as were descended from ancestors who had been free",
+   "c1s4": "citizens of the republic for three generations. They were also to be without any personal defect, and must show that they had been dutiful towards their parents, had borne arms in the service of their country, and were possessed of a competent estate to support the office with dignity. They took a solemn oath that they would observe the laws, administer justice with impartiality, and never suffer themselves to be corrupted. If they ever received bribes they were compelled by the laws to dedicate to the god of Delphi a statue of gold, of equal weight with their body. (''Plut.'', ''Vit. Solon'', ''c.'' 19.—''Pollux'', 8, 9, 85.) They possessed the entire power of punishing malefactors with death. The chief among them was called ''Archon'' ; the year took its denomination from him, and hence he was",
+   "c1s5": "also called ἐπώνυμος. He determined all causes between man and wife, and took care of legacies and wills; he provided for orphans, protected the injured, and punished drunkenness with uncommon severity. If he suffered himself to be intoxicated during the time of his office, the misdemeanor was punished with death. The second of the archons was called ''Basileus:'' it was his office to keep good order, and to remove all causes of quarrel in the families of those who were dedicated to the service of the gods. The profane and the impious were brought before his tribunal; and he offered public sacrifices for the good of the state. He assisted at the celebration of the Eleusinian festivals and other religious ceremonies. His wife was to be a citizen of the whole blood of Athens, and of a pure and unsullied life. He had a vote among the Areopagites, but was obliged to sit among them with-",
+   "c2s1": "out his crown. The ''Polemarch'' was another archon of inferior dignity. He had the care of all foreigners, and provided a sufficient maintenance, from the public treasury, for the families of those who had lost their lives in the defence of their country. But because these three magistrates were often, by reason of their youth, not so well skilled in the laws and customs of their country as might have been wished, that they might not be left wholly to themselves, they were each accustomed to make choice of two persons of age, gravity, and reputation, to sit with them on the bench, and assist them with their advice. These they called Πάρεδροι, or ''assessors'', and obliged them to undergo the same probation as the other magistrates. The six other archons were indifferently called ''Thesmothetæ'', and received complaints against persons accused of impiety, bribery, and ill behaviour. Indictments before the Thesmothetæ were in writing; at the tribunal of the ''Basileus'', they were by word of mouth. They",
+   "c2s2": "settled all disputes between the citizens, redressed the wrongs of strangers, and forbade any laws to be enforced but such as were conducive to the safety of the state. After some time, the qualifications which were required to be an archon were not strictly observed, and, when the glory of Athens was on the decline, even foreigners, who had been admitted to the rights of citizenship, were created archons. Thus Hadrian, before he was elected emperor of Rome, was made archon at Athens, though a foreigner; and the same honours were conferred upon Plutarch.—Many lists of the Athenian archons have been published in various works, but all of these were more or less inaccurate till the time of Corsini, and on that account of little use in illustrating ancient history. A catalogue of the archons is given in Stanley’s “''Lives of the Philosophers'',” p. 938, ''seqq.''; another by Du Fresnoy (''Tablettes'', vol. 1, p. 66, ''seqq.''), and a third by Dr. Hales (''Analysis of Chronology'', vol. 1, p. 230, ''seqq.''). One cause of the incorrectness of these lists has been,",
+   "c2s3": "the not adverting to a peculiarity of the Parian marble; that the compiler places the annual archons, who preceded the Peloponnesian war, one year higher respectively than the Julian year, with which they were in reality connumerary. Hence two archons have been often made out of one. Again, those who have used this document did not always distinguish between what was attested by the marble, and what was supplied by conjecture where the marble was defaced. Hence the marble is often quoted for that which was only inserted by its editors. Various forms or corruptions of the name of an archon have been sometimes admitted as the names of different archons. From these causes, the catalogues of archons are not as correct and accurate as they might have been rendered. (''Clinton’s Fasti Hellenici'', vol. 1, p. x., ''Introduction.'') The most accurate tables, as far as they extend, are those given by Clinton, in the work which has just been quoted.\n\n{{sc|Archȳtas}}, a native of Tarentum, and one of the",
+   "c2s4": "Pythagoric preceptors of Plato. He is said to have been the eighth in succession from Pythagoras; and this account deserves more credit than the assertion of Iamblichus, that he heard Pythagoras in person; for the father of this sect flourished, as we shall see, about the 60th Olympiad, B.C. 540; but Archytas conversed with Plato upon his first visit to Sicily, which was in the 96th Olympiad, B.C. 396; whence it appears, that there was an interval of above a century between the time of Pythagoras and that of Archytas. Such was the celebrity of this philosopher, that many illustrious names appear in the train of his disciples, particularly Philolaus, Eudoxus, and Plato. To these Suidas, and, after him, Erasmus (''Chil.'', p. 550), add Empedocles; but Empedocles certainly flourished about the 84th Olympiad, near fifty years before Ar-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15415,
+    "output_tokens": 2897,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARC||ARC}}</noinclude>regarded as the first truly complete one of the works of Archimedes. Translations have also appeared in some of the modern languages. That of Peyrard, in French (1807, 4to, and 1808, 2 vols. 8vo) is most deserving of mention. Delambre has appended to this version a memoir on the Arithmetic of the Greeks; a subject of great interest, as we have very scanty data left us on this point. A review of this translation is given in the London Quarterly, vol. 3, p. 89, ''seqq.'' (Compare ''Hutton’s Math. Dict.''—''Aikin’s G. Dict.''—''Saxii Onomast.''—''Biogr. Univ.'', vol. 2, p. 378, ''seqq.'')\n\n{{sc|Archippe}}, a city of the Marsi, destroyed by an earthquake, and lost in Lake Fucinus. It is thought by Holstenius, on the authority of some people of the country who had seen vestiges of it, to have stood between the villages of ''Transaqua'' and ''Ortuccia'', on the spot which retains the name of ''Arciprete''. (''Holst.'', ''Adnot.'', p. 154.)\n\n{{sc|Archippus}}, I. a king of Italy, from whom perhaps the town of Archippe received its name. He was one of the allies of Turnus. (''Virg.'', ''Æn.'', 7, 752.)—II. An Athenian comic poet, who gained the prize but once (Olymp. 91), according to Suidas. For some of the titles of his pieces consult Fabricius, ''Bibl. Gr.'', vol. 1, p. 747, and Schweighaeuser’s ''Index Auctorum'' to Athenæus (''Animadv.'', vol. 9, p. 47).\n\n{{sc|Archontes}}, the name of the chief magistrates of Athens. At first the archons were for life, and on their death the office descended to their children. This arrangement took place after the death of Codrus, the Athenian state having been previously governed by kings. The first of these perpetual archons was Medon, son of Codrus, from whom the thirteen following and hereditary archons were named Medontidæ, as being descended from him. In the first year of the seventh Olympiad, the power of the archons was curbed by their being allowed to hold the office only for ten years. These are what are termed decennial archons. Seventy years after this the office was made annual, and continued so ever after.—These annual archons were nine in number, and none were chosen but such as were descended from ancestors who had been free citizens of the republic for three generations. They were also to be without any personal defect, and must show that they had been dutiful towards their parents, had borne arms in the service of their country, and were possessed of a competent estate to support the office with dignity. They took a solemn oath that they would observe the laws, administer justice with impartiality, and never suffer themselves to be corrupted. If they ever received bribes they were compelled by the laws to dedicate to the god of Delphi a statue of gold, of equal weight with their body. (''Plut.'', ''Vit. Solon'', ''c.'' 19.—''Pollux'', 8, 9, 85.) They possessed the entire power of punishing malefactors with death. The chief among them was called ''Archon'' ; the year took its denomination from him, and hence he was also called ἐπώνυμος. He determined all causes between man and wife, and took care of legacies and wills; he provided for orphans, protected the injured, and punished drunkenness with uncommon severity. If he suffered himself to be intoxicated during the time of his office, the misdemeanor was punished with death. The second of the archons was called ''Basileus:'' it was his office to keep good order, and to remove all causes of quarrel in the families of those who were dedicated to the service of the gods. The profane and the impious were brought before his tribunal; and he offered public sacrifices for the good of the state. He assisted at the celebration of the Eleusinian festivals and other religious ceremonies. His wife was to be a citizen of the whole blood of Athens, and of a pure and unsullied life. He had a vote among the Areopagites, but was obliged to sit among them without his crown. The ''Polemarch'' was another archon of inferior dignity. He had the care of all foreigners, and provided a sufficient maintenance, from the public treasury, for the families of those who had lost their lives in the defence of their country. But because these three magistrates were often, by reason of their youth, not so well skilled in the laws and customs of their country as might have been wished, that they might not be left wholly to themselves, they were each accustomed to make choice of two persons of age, gravity, and reputation, to sit with them on the bench, and assist them with their advice. These they called Πάρεδροι, or ''assessors'', and obliged them to undergo the same probation as the other magistrates. The six other archons were indifferently called ''Thesmothetæ'', and received complaints against persons accused of impiety, bribery, and ill behaviour. Indictments before the Thesmothetæ were in writing; at the tribunal of the ''Basileus'', they were by word of mouth. They settled all disputes between the citizens, redressed the wrongs of strangers, and forbade any laws to be enforced but such as were conducive to the safety of the state. After some time, the qualifications which were required to be an archon were not strictly observed, and, when the glory of Athens was on the decline, even foreigners, who had been admitted to the rights of citizenship, were created archons. Thus Hadrian, before he was elected emperor of Rome, was made archon at Athens, though a foreigner; and the same honours were conferred upon Plutarch.—Many lists of the Athenian archons have been published in various works, but all of these were more or less inaccurate till the time of Corsini, and on that account of little use in illustrating ancient history. A catalogue of the archons is given in Stanley’s “''Lives of the Philosophers'',” p. 938, ''seqq.''; another by Du Fresnoy (''Tablettes'', vol. 1, p. 66, ''seqq.''), and a third by Dr. Hales (''Analysis of Chronology'', vol. 1, p. 230, ''seqq.''). One cause of the incorrectness of these lists has been, the not adverting to a peculiarity of the Parian marble; that the compiler places the annual archons, who preceded the Peloponnesian war, one year higher respectively than the Julian year, with which they were in reality connumerary. Hence two archons have been often made out of one. Again, those who have used this document did not always distinguish between what was attested by the marble, and what was supplied by conjecture where the marble was defaced. Hence the marble is often quoted for that which was only inserted by its editors. Various forms or corruptions of the name of an archon have been sometimes admitted as the names of different archons. From these causes, the catalogues of archons are not as correct and accurate as they might have been rendered. (''Clinton’s Fasti Hellenici'', vol. 1, p. x., ''Introduction.'') The most accurate tables, as far as they extend, are those given by Clinton, in the work which has just been quoted.\n\n{{sc|Archȳtas}}, a native of Tarentum, and one of the Pythagoric preceptors of Plato. He is said to have been the eighth in succession from Pythagoras; and this account deserves more credit than the assertion of Iamblichus, that he heard Pythagoras in person; for the father of this sect flourished, as we shall see, about the 60th Olympiad, B.C. 540; but Archytas conversed with Plato upon his first visit to Sicily, which was in the 96th Olympiad, B.C. 396; whence it appears, that there was an interval of above a century between the time of Pythagoras and that of Archytas. Such was the celebrity of this philosopher, that many illustrious names appear in the train of his disciples, particularly Philolaus, Eudoxus, and Plato. To these Suidas, and, after him, Erasmus (''Chil.'', p. 550), add Empedocles; but Empedocles certainly flourished about the 84th Olympiad, near fifty years before Ar-<noinclude><references/></noinclude>"
+}

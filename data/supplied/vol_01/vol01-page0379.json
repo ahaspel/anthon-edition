@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 379,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n378",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n378",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1342,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     0,
+     2642,
+     243
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     241,
+     1361,
+     1294
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1294,
+     1361,
+     2262
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2262,
+     1361,
+     3017
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3017,
+     1361,
+     4038
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     4038,
+     1361,
+     4462
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     243,
+     2642,
+     1297
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     1297,
+     2642,
+     2320
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     2320,
+     2642,
+     3017
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3017,
+     2642,
+     3666
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3666,
+     2642,
+     4462
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CLI||CLO}}",
+   "c1s1": "¶\n{{sc|Climax}}, a narrow passage on the coast of Lycia, near Phaselis. (''Vid.'' Phaselis.)\n\n{{sc|Clinĭas}}, I. a Pythagorean philosopher and musician, 520 years before the Christian era. (''Ælian'', ''V. H.'', 14, 23.)—II. An Athenian, said by Herodotus (8, 17) to have been the bravest of his countrymen in the battle fought against the Persian fleet at Artemisium: and the Athenians are said by the same writer to have conducted themselves on that occasion with the greatest valour of any of the Greeks.—This Clinias was the father of the celebrated Alcibiades. He married Dinomache, the daughter of Megacles, grandson to Agariste, the daughter of Clisthenes, tyrant of Sicyon. He fell at the battle of Coronea. Consult the learned note of Valckenaer (''ad Herodot.'', ''l. c.'') for other particulars respecting this Clinias.—III. The father of Aratus, killed by Abantidas, B.C. 263. (''Vid.'' Aratus II.)\n\n{{sc|Clīo}}, one of the Muses. She presided over histo-",
+   "c1s2": "ry, and was generally represented as holding a half-opened roll. The invention of the cithara was ascribed to her. Having drawn on herself the anger of Venus, by taunting her with her passion for Adonis, Clio was inspired by the goddess with love for Pierus, the son of Magnes, and bore him a son named Hyacinthus. (''Apollod.'', 1, 3, 2, ''seqq.'') Her name (Κλειώ) is derived from κλεῖος (Ionic for κλέος), ''glory'', ''renown'', &c., because she celebrates the glorious actions of the good and brave.\n\n{{sc|Clitomăchus}}, a native of Carthage. (''Diog. Laert.'', 4, 67, ''seqq.'') In his early years he acquired a fondness for learning, which induced him to visit Greece for the purpose of attending the schools of the philosophers. From the time of his first arrival in Athens he attached himself to Carneades, and continued his disciple until his death, when he became his successor in the academic chair. He studied with",
+   "c1s3": "great industry, and made himself master of the systems of the other schools; but professed the doctrine of suspension of assent, as it had been taught by his master. Cicero relates, that he wrote four hundred books upon philosophical subjects. At an advanced age he was seized with a lethargy. Recovering in some measure the use of his faculties, he said, “The love of life shall deceive me no longer,” and laid violent hands upon himself. He entered, as we have said, upon the office of preceptor in the academy immediately after the death of Carneades, and held it thirty years. According to Cicero, he taught that there is no certain criterion by which to judge of the truth of those reports which we receive from the senses, and that, therefore, a wise",
+   "c1s4": "man will either wholly suspend his assent, or decline giving a peremptory opinion; but that, nevertheless, men are strongly impelled by nature to follow probability. His moral doctrine established a natural alliance between pleasure and virtue. He was a professed enemy to rhetoric, and thought that no place should be allowed in society to so dangerous an art. (''Sext. Emp. adv. Rhet.'', § 20.—''Enfield’s History of Philosophy'', vol. 1, p. 258.)\n\n{{sc|Clitumnus}}, a river of Umbria, rising in the vicinity of Spoletum, and falling into the Tinia, and both together into the Tiber. The modern name of the Clitumnus is ''Clitunno.'' It was famous, according to Virgil, for its milk-white herds, selected as victims in the celebration of the triumph. (''Virg.'', ''Georg.'', 2, 146.—''Propert.'', 2, el. 19, 25.—''Sil. Ital.'', 8, 452.—''Juv.'', 12, 13.—''Claud.'', 6, ''Cons. Hon.'', 506.) The beautiful description which the younger Pliny (''Ep.'', 8, 8) has left us of this sacred river and its little tem-",
+   "c1s5": "ple, the ruins of which are still to be seen near the posthouse of ''Le Verre'', between ''Foligno'' and ''Spoleto'', will be read with most pleasure in the original. (Compare ''Venuti'', ''Osservazioni sopra il fiume Clitunno, del suo Culto e Tempio'', ''Rom.'', 1773, 4to.—''Cramer’s Ancient Italy'', vol. 1, p. 270.) According",
+   "c2s1": "to Eustace, white herds are still seen wandering over the rich plain watered by this river. (''Classical Tour'', vol. 1, p. 322.)\n\n{{sc|Clitus}}, a familiar friend and foster-brother of Alexander, who had saved the king’s life in battle. Alexander killed him with a javelin in a fit of inebriety, because, at a feast, he preferred the actions of Philip to those of his son. (''Vid.'' Alexander.)\n\n{{sc|Cloacīna}}, a goddess at Rome, who presided over the cloacæ. These cloacæ were sewers for carrying off the filth of the city. The main one was called Cloaca Maxima. From what remains of the Cloaca Maxima at the present day, we may infer that the praise which the ancients bestowed on the Roman cloacæ generally was not unmerited. The first cloacæ were constructed by the two Tarquins. Tarquinius Priscus drained the low grounds of the city about the Forum, and the valleys lying between the hills (the Palatine and Capitoline), by cloacæ, which were carried",
+   "c2s2": "into the Tiber. (''Liv.'', 1, 38.) But the draining was imperfect, and the ''Cloaca Maxima'' was in consequence built by Tarquinius Superbus. (''Liv.'', 1, 56.) It crossed the Roman Forum beneath the level of the pavement, and in ancient times it is said that the tunnel was so large that a wagon loaded with hay could easily pass under it. (''Strabo'', 235.) Pliny expresses his wonder at the solidity and durability of this great undertaking, which, after a lapse of 800 years, still remained uninjured and entire (36, 15). At the present day, however, all that we see of it is the upper part of a gray massy arch of peperin stone, as solid as the day it was built, through which the water almost imperceptibly flows. Though choked up nearly to its top by the artificial elevation of the surface of modern Rome, it is curious to see it still serving as the common sewer of the city, after the lapse of nearly three thousand years. When the Tiber, into which it flows, is flooded, the water in the cloaca is driven back",
+   "c2s3": "so as to rise above the keystone of the arch, and hide it from view. When the Tiber is low, not only this arch, but also the arch through which it discharges its sordid flood into the river, may be seen from the Ponte Rotto, or still more distinctly from the river itself. Dionysius informs us (3, 67), that it cost the state the enormous sum of 1000 talents to have the cloacæ cleaned and repaired. We hear also of other sewers being made from time to time on Mount Aventine and other places, by the censors M. Cato and Valerius Flaccus (''Liv.'', 39, 44), but more especially, by Agrippa, who, according to Pliny (''l. c.''), is said to have introduced whole rivers into these hollow chan-",
+   "c2s4": "nels, on which the city was, as it were, suspended, and thus was rendered subterraneously navigable. (Compare ''Strabo'', ''l. c.''—''Cassiod.'', ''Var. Ep.'', 3, 30.) It would seem, according to the common account, that the early cloacæ were at first carried through the streets; but that, through want of regularity in rebuilding the city after it was burned by the Gauls, they in many places passed under private houses.—Some architects, in order to support their improbable theory that the construction of the arch was not known even in Greece (where the art had reached a perfection it will never more attain) till about a hundred years be-",
+   "c2s5": "fore the Christian era, have attempted to controvert the antiquity of the Cloaca Maxima, and attribute it to a much later period. (Compare ''Hirt'', ''Gesch. der Baukunst'', vol. 2, p. 123, and ''Müller'', ''Etrusker'', vol. 1, p. 259.) But if it had really been rebuilt, as a late learned antiquary chose to imagine, by Augustus, would it have escaped the notice of Suetonius? or would Livy, that minute and accurate historian, who extols its grandeur and antiquity, and carefully chronicles the erection of every temple and basilica, have failed to record such a work as this, which must have been executed before his own eyes, and by the very prince in whose court he was living? On the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15643,
+    "output_tokens": 3668,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CLI||CLO}}</noinclude>{{nop}}{{sc|Climax}}, a narrow passage on the coast of Lycia, near Phaselis. (''Vid.'' Phaselis.)\n\n{{sc|Clinĭas}}, I. a Pythagorean philosopher and musician, 520 years before the Christian era. (''Ælian'', ''V. H.'', 14, 23.)—II. An Athenian, said by Herodotus (8, 17) to have been the bravest of his countrymen in the battle fought against the Persian fleet at Artemisium: and the Athenians are said by the same writer to have conducted themselves on that occasion with the greatest valour of any of the Greeks.—This Clinias was the father of the celebrated Alcibiades. He married Dinomache, the daughter of Megacles, grandson to Agariste, the daughter of Clisthenes, tyrant of Sicyon. He fell at the battle of Coronea. Consult the learned note of Valckenaer (''ad Herodot.'', ''l. c.'') for other particulars respecting this Clinias.—III. The father of Aratus, killed by Abantidas, B.C. 263. (''Vid.'' Aratus II.)\n\n{{sc|Clīo}}, one of the Muses. She presided over history, and was generally represented as holding a half-opened roll. The invention of the cithara was ascribed to her. Having drawn on herself the anger of Venus, by taunting her with her passion for Adonis, Clio was inspired by the goddess with love for Pierus, the son of Magnes, and bore him a son named Hyacinthus. (''Apollod.'', 1, 3, 2, ''seqq.'') Her name (Κλειώ) is derived from κλεῖος (Ionic for κλέος), ''glory'', ''renown'', &c., because she celebrates the glorious actions of the good and brave.\n\n{{sc|Clitomăchus}}, a native of Carthage. (''Diog. Laert.'', 4, 67, ''seqq.'') In his early years he acquired a fondness for learning, which induced him to visit Greece for the purpose of attending the schools of the philosophers. From the time of his first arrival in Athens he attached himself to Carneades, and continued his disciple until his death, when he became his successor in the academic chair. He studied with great industry, and made himself master of the systems of the other schools; but professed the doctrine of suspension of assent, as it had been taught by his master. Cicero relates, that he wrote four hundred books upon philosophical subjects. At an advanced age he was seized with a lethargy. Recovering in some measure the use of his faculties, he said, “The love of life shall deceive me no longer,” and laid violent hands upon himself. He entered, as we have said, upon the office of preceptor in the academy immediately after the death of Carneades, and held it thirty years. According to Cicero, he taught that there is no certain criterion by which to judge of the truth of those reports which we receive from the senses, and that, therefore, a wise man will either wholly suspend his assent, or decline giving a peremptory opinion; but that, nevertheless, men are strongly impelled by nature to follow probability. His moral doctrine established a natural alliance between pleasure and virtue. He was a professed enemy to rhetoric, and thought that no place should be allowed in society to so dangerous an art. (''Sext. Emp. adv. Rhet.'', § 20.—''Enfield’s History of Philosophy'', vol. 1, p. 258.)\n\n{{sc|Clitumnus}}, a river of Umbria, rising in the vicinity of Spoletum, and falling into the Tinia, and both together into the Tiber. The modern name of the Clitumnus is ''Clitunno.'' It was famous, according to Virgil, for its milk-white herds, selected as victims in the celebration of the triumph. (''Virg.'', ''Georg.'', 2, 146.—''Propert.'', 2, el. 19, 25.—''Sil. Ital.'', 8, 452.—''Juv.'', 12, 13.—''Claud.'', 6, ''Cons. Hon.'', 506.) The beautiful description which the younger Pliny (''Ep.'', 8, 8) has left us of this sacred river and its little temple, the ruins of which are still to be seen near the posthouse of ''Le Verre'', between ''Foligno'' and ''Spoleto'', will be read with most pleasure in the original. (Compare ''Venuti'', ''Osservazioni sopra il fiume Clitunno, del suo Culto e Tempio'', ''Rom.'', 1773, 4to.—''Cramer’s Ancient Italy'', vol. 1, p. 270.) According to Eustace, white herds are still seen wandering over the rich plain watered by this river. (''Classical Tour'', vol. 1, p. 322.)\n\n{{sc|Clitus}}, a familiar friend and foster-brother of Alexander, who had saved the king’s life in battle. Alexander killed him with a javelin in a fit of inebriety, because, at a feast, he preferred the actions of Philip to those of his son. (''Vid.'' Alexander.)\n\n{{sc|Cloacīna}}, a goddess at Rome, who presided over the cloacæ. These cloacæ were sewers for carrying off the filth of the city. The main one was called Cloaca Maxima. From what remains of the Cloaca Maxima at the present day, we may infer that the praise which the ancients bestowed on the Roman cloacæ generally was not unmerited. The first cloacæ were constructed by the two Tarquins. Tarquinius Priscus drained the low grounds of the city about the Forum, and the valleys lying between the hills (the Palatine and Capitoline), by cloacæ, which were carried into the Tiber. (''Liv.'', 1, 38.) But the draining was imperfect, and the ''Cloaca Maxima'' was in consequence built by Tarquinius Superbus. (''Liv.'', 1, 56.) It crossed the Roman Forum beneath the level of the pavement, and in ancient times it is said that the tunnel was so large that a wagon loaded with hay could easily pass under it. (''Strabo'', 235.) Pliny expresses his wonder at the solidity and durability of this great undertaking, which, after a lapse of 800 years, still remained uninjured and entire (36, 15). At the present day, however, all that we see of it is the upper part of a gray massy arch of peperin stone, as solid as the day it was built, through which the water almost imperceptibly flows. Though choked up nearly to its top by the artificial elevation of the surface of modern Rome, it is curious to see it still serving as the common sewer of the city, after the lapse of nearly three thousand years. When the Tiber, into which it flows, is flooded, the water in the cloaca is driven back so as to rise above the keystone of the arch, and hide it from view. When the Tiber is low, not only this arch, but also the arch through which it discharges its sordid flood into the river, may be seen from the Ponte Rotto, or still more distinctly from the river itself. Dionysius informs us (3, 67), that it cost the state the enormous sum of 1000 talents to have the cloacæ cleaned and repaired. We hear also of other sewers being made from time to time on Mount Aventine and other places, by the censors M. Cato and Valerius Flaccus (''Liv.'', 39, 44), but more especially, by Agrippa, who, according to Pliny (''l. c.''), is said to have introduced whole rivers into these hollow channels, on which the city was, as it were, suspended, and thus was rendered subterraneously navigable. (Compare ''Strabo'', ''l. c.''—''Cassiod.'', ''Var. Ep.'', 3, 30.) It would seem, according to the common account, that the early cloacæ were at first carried through the streets; but that, through want of regularity in rebuilding the city after it was burned by the Gauls, they in many places passed under private houses.—Some architects, in order to support their improbable theory that the construction of the arch was not known even in Greece (where the art had reached a perfection it will never more attain) till about a hundred years before the Christian era, have attempted to controvert the antiquity of the Cloaca Maxima, and attribute it to a much later period. (Compare ''Hirt'', ''Gesch. der Baukunst'', vol. 2, p. 123, and ''Müller'', ''Etrusker'', vol. 1, p. 259.) But if it had really been rebuilt, as a late learned antiquary chose to imagine, by Augustus, would it have escaped the notice of Suetonius? or would Livy, that minute and accurate historian, who extols its grandeur and antiquity, and carefully chronicles the erection of every temple and basilica, have failed to record such a work as this, which must have been executed before his own eyes, and by the very prince in whose court he was living? On the<noinclude><references/></noinclude>"
+}

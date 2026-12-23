@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 621,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n620",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n620",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1386,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2611,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     186,
+     1401,
+     1283
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1283,
+     1401,
+     2200
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2200,
+     1401,
+     3225
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3225,
+     1401,
+     3333
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3333,
+     1401,
+     4427
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     184,
+     2611,
+     1131
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     1131,
+     2611,
+     1987
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     1987,
+     2611,
+     2849
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     2849,
+     2611,
+     3872
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     3872,
+     2611,
+     4427
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HERCULES.||HER}}",
+   "c1s1": "given by Megasthenes (''ap. Arrian'', ''Ind.'', c. 8, ''seqq.''), is in many respects so very similar to that which has already been stated with regard to the Lydian Hercules, as to lead to the belief that the legends of Lower Asia had emanated in some degree from the plains of the Indian peninsula. The Rama of Hindustan, with his warlike apes, reminds us, under various striking aspects, of Hercules and the Cercopes.—The religion of Hercules, passing from the East like the god whom it was intended to commemorate, made its way to the farthest limits of the then known West. The Phœnicians, and after them the Carthaginians, extended on every side the worship of Melkarth, the divine protector of their colonies. It was from them that the nations of Spain, after those of Africa, learned to revere his name; and, not content with placing his columns at the entrance of the Atlantic, the Phœnician Hercules undertook, on this vast extent of ocean, long and perilous expeditions. Pursuing also another direction, he crossed the barriers of the Pyrenees and",
+   "c1s2": "the Alps: he and his descendants founded numerous cities, both in Gaul and in the countries adjacent to it. He was here styled ''Deusoniensis'', an appellation which again recalls that of ''Desanaüs''. Indeed, the occidental mythology seems here to correspond in every particular with that of the East. The cup of the sun, in which Hercules traverses the ocean for the purpose of reaching the isle of Erythea, represents the marvellous cup of the Persian Dschemschid. Under the empire of the latter, no corruption or decay of any kind prevailed; and the columns of wood in the temple of Hercules at Gades were never carious. The Dschemschid of Persia and the Sem of Egypt gave health to their votaries; the Romans recognised the same power in their victorious Hercules. (''I. Lyd. de Mens.'', p. 92.) Rome herself counted among her citizens certain individuals who claimed to be his descendants.",
+   "c1s3": "The heroic family of the Fabii, for example, traced their origin to the son of Alcmena. (''Plut.'', ''Vit. Fab. Max.'', c. 1.) The Latins, as well as the Lydians, assigned various concubines to this powerful deity, among whom are mentioned Fauna, and Acca Larentia, the nurse of Romulus. (''Macer'', ''ap. Macrob.'', ''Sat.'', 1, 10.—''August.'', ''de Civ. Dei'', 6, 7.) Thus, then, at the same time that we find even in the West the traces of a sensual worship rendered to Hercules, we see reproduced that peculiar tendency, so prevalent in the East, of making heroes and kings the descendants of the divine sun; the children of that victorious and beneficent star, which continually brings us both the day and the year as the prizes of his glorious combats. And, indeed, what idea can be more natural than this? Is not the sun himself a powerful king, a hero, placed in a situation of continual combat with the shades of darkness and with the evil spirits to which they give birth? His numerous adversaries, in the career of the",
+   "c1s4": "zodiac which he traverses, are principally the signs of winter. The solemn rites offered to him, such as the",
+   "c1s5": "games celebrated at Chemmis and Olympia; the chains with which the statue of the Tyrian Hercules was loaded; the circle of female figures surrounding his statue at Sardis, were intended to represent the alternations of strength and weakness, of victory and defeat, which mark the course of this courageous wrestler of the year, whose very death is a triumph. Hence, among the numerous incarnations of the star of day, the warlike spirit of the earlier nations of antiquity would, in order to propose it as an example to chiefs and monarchs, give a preference to that one which represented the sun under the character that we have just been considering. Nor could the heads of communities have a nobler model. If their origin was regarded as divine, it imposed upon them the obligation of a continual struggle, in order to render manifest to all eyes the principle of light, of strength, and of goodness, which they were supposed to have within",
+   "c2s1": "them. Besides, it was on the solar year, and its several subdivisions and periods, that the ordinances of the earliest social state were based. In maintaining this sacred order, they only imitated the god of the year, at once the author of it and of their race. It is for these reasons that we find, throughout all antiquity, a solar hero at the head of royal dynasties. This solar hero is Hercules, who is everywhere found to be the same personage, though under different appellations.—In ''Greece'', the painful and protracted delivery of Alcmena, the mother of Hercules, already announces the god of light, destined to struggle painfully against the powers of darkness. Ilithyia herself, the light coming forth from the bosom of night, sits with folded arms before the door of Amphitryon, and the courageous mother is a prey to cruel pangs until the cause of her anguish is removed by the artifice of Galan-",
+   "c2s2": "this. (''Vid.'' Alcmena.) Long did Juno, according to the early traditions, put every obstacle in the way of the birth of the hero. (''Il.'', 19, 119.) This hostile power persecutes the son after the mother, and her obstinate hatred becomes the means that enable him to develop in all its splendour the divine power with which he is endowed. Thus the oracle gave him the name of ''Herakles'' (Ἡρακλῆς), because by means of ''Juno'' (Ἥρα) he was destined to gain immortal ''glory'' (κλέος), and live in the praises of posterity. (''Diod. Sic.'', 4, 10.—''Schol. ad Pind.'', ''Ol.'', 6, 115.—Compare ''Macrobius'', ''Sat.'', 1, 20, who makes Hercules ''the glory of Hera'', or the lower air, the native darkness of which is illumined by the sun.) False as this etymology undoubtedly is, it still proves that the Greeks themselves attached to their Hercules the fundamental",
+   "c2s3": "idea of a hero constantly at variance with a contrary power. As regards the name itself, it may be remarked, that it is most probably of Oriental origin, though various attempts have been made by different scholars to trace it to a Grecian source. The Latin ''Hercules'', (''Hercole'', ''Ercle'') is, to all appearance, a more ancient form than the Greek Ἡρακλῆς. (''Lennep'', ''Etymol. L. G.'', p. 245.—''Lanzi'', ''Saggio di Ling. Etrusca'', vol. 2, p. 206, ''seqq.'') Hermann considers Hercules as virtue personified, and carrying off glory and praise (Ἡρακλῆς, ὃς ἤρατο κλέος. ''Briefe über Homer und Hesiod'', p. 20), while Knight gives to the fable of the hero a physical basis, borrowed from the worship of the sun (“''the glorifier of the earth'',” from ἔρα and κλέος.—''Enquiry into Symb. Lang.'', § 130). For other theories relative to Hercules, consult ''Mül-''",
+   "c2s4": "''ler'', ''Dorians'', b. 2, c. 11, ''seq.'', and ''Buttmann'', ''Mythologus'', vol. 1, p. 246, ''seqq.''\n\n{{sc|Herculĕum}}, I. Promontorium, a promontory in the Bruttiorum Ager, forming the most southern angle of Italy to the east, now ''Capo Spartivento.'' (''Strabo'', 259.—''Cluver.'', ''Ital. Antiq.'', 2, p. 1300.—''Romanelli'', vol. 1, p. 140 )—II. Fretum, the strait which forms the communication between the Atlantic and Mediterranean. (''Vid.'' Abila, Calpe, and Herculis Columnæ.)\n\n{{sc|Hercŭlis}}, I. Columnæ, or Columns of Hercules, a name given to Calpe and Abila, or ''Gibralta''r on the Spanish, and Cape ''Serra'' on the African, shore of the straits. Hercules was fabled to have placed them there as monuments of his progress westward, and beyond which no mortal could pass. (''Vid.'' Calpe, Abila, and Mediterraneum Mare.)—II. Monæci Portus, or Arx Herculis Monæci, a town and harbour of Liguria, near Nicæa. The surname of Monæcus, given to Hercules, who was worshipped here, shows, as Strabo observes,",
+   "c2s5": "the Greek origin of this place. Fabulous accounts attributed its foundation to Hercules himself. (''Am. Marcell.'', 15.) The harbour is well described by Lucan (1, 405). It is now ''Monaco.''—III. Liburni Portus, now ''Livorno'' or ''Leghorn'', a part of Etruria, below the mouth of the Arnus. Cicero calls it Portus Herculis Labronis (''ad Quint. Fratr.'', 2, 6).—IV. Portus, a harbour of Etruria, now ''Porto d’Ercole.'' It was situate"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15510,
+    "output_tokens": 4147,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HERCULES.||HER}}</noinclude>given by Megasthenes (''ap. Arrian'', ''Ind.'', c. 8, ''seqq.''), is in many respects so very similar to that which has already been stated with regard to the Lydian Hercules, as to lead to the belief that the legends of Lower Asia had emanated in some degree from the plains of the Indian peninsula. The Rama of Hindustan, with his warlike apes, reminds us, under various striking aspects, of Hercules and the Cercopes.—The religion of Hercules, passing from the East like the god whom it was intended to commemorate, made its way to the farthest limits of the then known West. The Phœnicians, and after them the Carthaginians, extended on every side the worship of Melkarth, the divine protector of their colonies. It was from them that the nations of Spain, after those of Africa, learned to revere his name; and, not content with placing his columns at the entrance of the Atlantic, the Phœnician Hercules undertook, on this vast extent of ocean, long and perilous expeditions. Pursuing also another direction, he crossed the barriers of the Pyrenees and the Alps: he and his descendants founded numerous cities, both in Gaul and in the countries adjacent to it. He was here styled ''Deusoniensis'', an appellation which again recalls that of ''Desanaüs''. Indeed, the occidental mythology seems here to correspond in every particular with that of the East. The cup of the sun, in which Hercules traverses the ocean for the purpose of reaching the isle of Erythea, represents the marvellous cup of the Persian Dschemschid. Under the empire of the latter, no corruption or decay of any kind prevailed; and the columns of wood in the temple of Hercules at Gades were never carious. The Dschemschid of Persia and the Sem of Egypt gave health to their votaries; the Romans recognised the same power in their victorious Hercules. (''I. Lyd. de Mens.'', p. 92.) Rome herself counted among her citizens certain individuals who claimed to be his descendants. The heroic family of the Fabii, for example, traced their origin to the son of Alcmena. (''Plut.'', ''Vit. Fab. Max.'', c. 1.) The Latins, as well as the Lydians, assigned various concubines to this powerful deity, among whom are mentioned Fauna, and Acca Larentia, the nurse of Romulus. (''Macer'', ''ap. Macrob.'', ''Sat.'', 1, 10.—''August.'', ''de Civ. Dei'', 6, 7.) Thus, then, at the same time that we find even in the West the traces of a sensual worship rendered to Hercules, we see reproduced that peculiar tendency, so prevalent in the East, of making heroes and kings the descendants of the divine sun; the children of that victorious and beneficent star, which continually brings us both the day and the year as the prizes of his glorious combats. And, indeed, what idea can be more natural than this? Is not the sun himself a powerful king, a hero, placed in a situation of continual combat with the shades of darkness and with the evil spirits to which they give birth? His numerous adversaries, in the career of the zodiac which he traverses, are principally the signs of winter. The solemn rites offered to him, such as the games celebrated at Chemmis and Olympia; the chains with which the statue of the Tyrian Hercules was loaded; the circle of female figures surrounding his statue at Sardis, were intended to represent the alternations of strength and weakness, of victory and defeat, which mark the course of this courageous wrestler of the year, whose very death is a triumph. Hence, among the numerous incarnations of the star of day, the warlike spirit of the earlier nations of antiquity would, in order to propose it as an example to chiefs and monarchs, give a preference to that one which represented the sun under the character that we have just been considering. Nor could the heads of communities have a nobler model. If their origin was regarded as divine, it imposed upon them the obligation of a continual struggle, in order to render manifest to all eyes the principle of light, of strength, and of goodness, which they were supposed to have within them. Besides, it was on the solar year, and its several subdivisions and periods, that the ordinances of the earliest social state were based. In maintaining this sacred order, they only imitated the god of the year, at once the author of it and of their race. It is for these reasons that we find, throughout all antiquity, a solar hero at the head of royal dynasties. This solar hero is Hercules, who is everywhere found to be the same personage, though under different appellations.—In ''Greece'', the painful and protracted delivery of Alcmena, the mother of Hercules, already announces the god of light, destined to struggle painfully against the powers of darkness. Ilithyia herself, the light coming forth from the bosom of night, sits with folded arms before the door of Amphitryon, and the courageous mother is a prey to cruel pangs until the cause of her anguish is removed by the artifice of Galanthis. (''Vid.'' Alcmena.) Long did Juno, according to the early traditions, put every obstacle in the way of the birth of the hero. (''Il.'', 19, 119.) This hostile power persecutes the son after the mother, and her obstinate hatred becomes the means that enable him to develop in all its splendour the divine power with which he is endowed. Thus the oracle gave him the name of ''Herakles'' (Ἡρακλῆς), because by means of ''Juno'' (Ἥρα) he was destined to gain immortal ''glory'' (κλέος), and live in the praises of posterity. (''Diod. Sic.'', 4, 10.—''Schol. ad Pind.'', ''Ol.'', 6, 115.—Compare ''Macrobius'', ''Sat.'', 1, 20, who makes Hercules ''the glory of Hera'', or the lower air, the native darkness of which is illumined by the sun.) False as this etymology undoubtedly is, it still proves that the Greeks themselves attached to their Hercules the fundamental idea of a hero constantly at variance with a contrary power. As regards the name itself, it may be remarked, that it is most probably of Oriental origin, though various attempts have been made by different scholars to trace it to a Grecian source. The Latin ''Hercules'', (''Hercole'', ''Ercle'') is, to all appearance, a more ancient form than the Greek Ἡρακλῆς. (''Lennep'', ''Etymol. L. G.'', p. 245.—''Lanzi'', ''Saggio di Ling. Etrusca'', vol. 2, p. 206, ''seqq.'') Hermann considers Hercules as virtue personified, and carrying off glory and praise (Ἡρακλῆς, ὃς ἤρατο κλέος. ''Briefe über Homer und Hesiod'', p. 20), while Knight gives to the fable of the hero a physical basis, borrowed from the worship of the sun (“''the glorifier of the earth'',” from ἔρα and κλέος.—''Enquiry into Symb. Lang.'', § 130). For other theories relative to Hercules, consult ''Müller'', ''Dorians'', b. 2, c. 11, ''seq.'', and ''Buttmann'', ''Mythologus'', vol. 1, p. 246, ''seqq.''\n\n{{sc|Herculĕum}}, I. Promontorium, a promontory in the Bruttiorum Ager, forming the most southern angle of Italy to the east, now ''Capo Spartivento.'' (''Strabo'', 259.—''Cluver.'', ''Ital. Antiq.'', 2, p. 1300.—''Romanelli'', vol. 1, p. 140 )—II. Fretum, the strait which forms the communication between the Atlantic and Mediterranean. (''Vid.'' Abila, Calpe, and Herculis Columnæ.)\n\n{{sc|Hercŭlis}}, I. Columnæ, or Columns of Hercules, a name given to Calpe and Abila, or ''Gibralta''r on the Spanish, and Cape ''Serra'' on the African, shore of the straits. Hercules was fabled to have placed them there as monuments of his progress westward, and beyond which no mortal could pass. (''Vid.'' Calpe, Abila, and Mediterraneum Mare.)—II. Monæci Portus, or Arx Herculis Monæci, a town and harbour of Liguria, near Nicæa. The surname of Monæcus, given to Hercules, who was worshipped here, shows, as Strabo observes, the Greek origin of this place. Fabulous accounts attributed its foundation to Hercules himself. (''Am. Marcell.'', 15.) The harbour is well described by Lucan (1, 405). It is now ''Monaco.''—III. Liburni Portus, now ''Livorno'' or ''Leghorn'', a part of Etruria, below the mouth of the Arnus. Cicero calls it Portus Herculis Labronis (''ad Quint. Fratr.'', 2, 6).—IV. Portus, a harbour of Etruria, now ''Porto d’Ercole.'' It was situate<noinclude><references/></noinclude>"
+}

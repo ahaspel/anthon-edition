@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 968,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n967",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n967",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1333,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     57,
+     0,
+     2701,
+     215
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     57,
+     214,
+     1402,
+     1058
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     57,
+     1058,
+     1402,
+     2031
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     57,
+     2031,
+     1402,
+     2624
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     57,
+     2624,
+     1402,
+     3699
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     57,
+     3699,
+     1402,
+     4387
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     215,
+     2701,
+     954
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     954,
+     2701,
+     1816
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     1816,
+     2701,
+     2832
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     2832,
+     2701,
+     3450
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     3450,
+     2701,
+     4387
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OVIDIUS.||OVIDIUS.}}",
+   "c1s1": "books have been suppressed. These elegies, with a very few exceptions, are of an amatory description.—As an elegiac writer, Ovid has more resemblance to Propertius than to Tibullus. His images and ideas are for the most part drawn from the real world. He dwells not amid the visionary scenes of Tibullus, he indulges not in his melancholy dreams, nor pours forth such tenderness of feeling as the lover of Delia. The ''Amores'' of Ovid have all the brilliancy and freshness of the period of life in which they were written. They are full of ingenious conceptions, graceful images, and agreeable details. These are the chief excellences of the elegies of Ovid. Their faults consist in an abuse of the facility of invention, a repetition of the same ideas, an occasional affectation and antithesis in the",
+   "c1s2": "language of love, and (as in the elegies of Propertius) the too frequent, and sometimes not very happy or appropriate, allusion to mythological fables.—Before finishing the elegies styled ''Amores'', Ovid had already commenced the composition of the ''Heroïdes'' (''Am.'', 2, 18), which are likewise written in the elegiac measure. They are epistles supposed to be addressed chiefly from queens and princesses who figured in the heroic ages, to the objects of their vehement affections, and are in number not fewer than twenty-one; but there is some doubt with regard to the authenticity of six of them, namely, Paris to Helen, Helen to Paris; Leander to Hero, Hero to Leander; Acontius to Cydippe, Cydippe to Acontius. These six, though they appear in the most ancient MSS. under the name of Ovid, along with the others, are of doubtful authenticity, and have been generally ascribed by commentators to Aulus Sabinus, a friend of Ovid’s, who was also the",
+   "c1s3": "author of several answers to the epistles of our poet, as Ulysses to Penelope, and Æneas to Dido.—The ''Heroïdes'' present us with some of the finest and most popular fictions of an amorous antiquity, resounding with the names of Helen, Ariadne, and Phædra. Julius Scaliger pronounces them to be the most polished of all the productions of Ovid. (''Poet.'', 6, 7.) But there is a tiresome uniformity in the situations and characters of the heroines. The injudicious length to which each epistle is extended has occasioned a repetition in it of the same ideas ; while the ceaseless tone",
+   "c1s4": "of complaints uttered by these forsaken damsels has produced a monotony, which renders a perusal, at least of the whole series of epistles, insupportably fatiguing. There is also a neglect of a due observance of the manners and customs of the heroic ages: and in none of the works of Ovid is his indulgence in exuberance of fancy so remarkable to the reader, because many of the epistles, as those of Penelope, Briseïs, Medea, Ariadne, and Dido, lead us to a comparison of the Latin author with Homer, the Greek tragedians, Catullus, and Virgil, those poets of true simplicity and unaffected tenderness. The work of Ovid entitled ''De Arte Amandi'', or, more properly, ''Artis Amatoriæ Liber'', is written, like the ''Amores'' and ''Heroïdes'', in the elegiac measure. There is nothing, however, elegiac in its subject, as it merely communicates, in a light and often sportive manner, those lessons in the Art of Love which were the fruits of the author’s experience, and had been acquired in the course of the multifarious intrigues recorded in",
+   "c1s5": "the ''Amores''. This poem was not written earlier than the year 752; for the author mentions in the first book the representation of a sea-fight between the Greek and Persian fleets, which was exhibited at that period in the ''Naumachia'', under the direction of Augustus. The whole work is divided into three books.—This work is curious and useful, from the information it affords concerning Roman manners and antiquities in their lighter departments; and, though not written in the tone or form of satire, it gives us nearly the same insight as professed satirical productions into the minor follies of the Augustan age. Whatever",
+   "c2s1": "object the poet may have had in view when composing this work, it may be safely concluded that the poem itself did not in any degree tend to the corruption of the morals of his fellow-citizens, since the indulgence of every vice was then so licensed at Rome that they could hardly receive any additional stain; on the contrary, this very depravation of manners gave birth to the work of Ovid, suggested its pernicious counsels, and obtained for it the popularity with which it was crowned.—The book ''De Remedio Amoris'' is connected with that ''De Arte Amandi'', and was written a short while after it. This poem discloses the means by which those who have been unsuccessful in love, or",
+   "c2s2": "are enslaved by it to the prejudice of their health and fortune, may be cured of their passion. Occupation, travelling, society, and a change of the affections, if possible, to some other object, are the remedies on which the author chiefly relies. This work, on the whole, is not so pleasant and entertaining as the ''De Arte Amandi.'' It is almost entirely destitute of those agreeable episodes by which the latter poem is so much beautified and enlivened. It has fewer sportive touches and fewer fascinating descriptions.—The ''Metamorphoses'' of Ovid had been composed by him previous to his exile. But he received the mandate for his relegation while yet employed in the task of correction, and when he had completed this labour only on the first three books. Finding himself thus condemned to banishment from Rome, he threw the",
+   "c2s3": "work into the flames, partly from vexation and disgust at his verses in general, which had been made the pretext for his punishment, and partly because he considered it an unfinished poem, which he could no longer have any opportunity or motive for perfecting. (''Tristia'', 1, 6.) Fortunately, however, some transcripts had been previously made by his friends of this beautiful production, which was thus preserved to the world. After Ovid’s departure from Rome, these quickly passed into extensive circulation; they were generally read and admired, and a copy was placed in his library, which was still preserved and kept up by his family. (''Tristia'', 1, 1, 118.) In the depths of his dreary exile, Ovid learned, perhaps not without satisfaction, that his work had been saved; and he even expressed a wish that some of his favourite passages might meet the eye of Augustus. (''Tristia'', 2, 557.) But he was annoyed by the recollection that the poem would be read in the defective state in which he had",
+   "c2s4": "left it. (''Tristia'', 3, 14, 23.) He had no copy with him at Tomi, on which he could complete the corrections which he had commenced at Rome. He therefore thought it necessary to apprize his friends in Italy, that the work had not received his last emendations; and, as an apology for its imperfections, he proposes that the six following lines should be prefixed as a motto to the copies of his ''Metamorphoses'' which were then circulating in the capital. (''Tristia'', 1, 6.)\n<poem>“''Orba parente suo quicumque volumina tangis;''\n''His saltem vestra detur in urbe locus.''</poem>",
+   "c2s5": "<poem>''Quoque magis faveas, non hæc sunt edita ab ipso,''\n''Sed quasi de domini funere rapta sui.''\n''Quicquid in his igitur vitii rude carmen habebit,''\n''Emendaturus, si licuisset, erat.''”</poem>\nThe ''Metamorphoses'', therefore—at least the twelve concluding books—should be read with some degree of that indulgence which is given to the last six books of the Æneid; though, from what we see in the perfected works of Ovid, it can hardly be supposed that, even if he had been permitted, he would have expunged conceits and retrenched redundancies with the pure taste and scrupulous judgment of the Mantuan bard.—In the composition of his ''Metamorphoses'', Ovid can lay no claim to originality of invention. Not one of the immense number of transmutations which he has recorded, from the first separation of Chaos till the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15608,
+    "output_tokens": 3293,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OVIDIUS.||OVIDIUS.}}</noinclude>books have been suppressed. These elegies, with a very few exceptions, are of an amatory description.—As an elegiac writer, Ovid has more resemblance to Propertius than to Tibullus. His images and ideas are for the most part drawn from the real world. He dwells not amid the visionary scenes of Tibullus, he indulges not in his melancholy dreams, nor pours forth such tenderness of feeling as the lover of Delia. The ''Amores'' of Ovid have all the brilliancy and freshness of the period of life in which they were written. They are full of ingenious conceptions, graceful images, and agreeable details. These are the chief excellences of the elegies of Ovid. Their faults consist in an abuse of the facility of invention, a repetition of the same ideas, an occasional affectation and antithesis in the language of love, and (as in the elegies of Propertius) the too frequent, and sometimes not very happy or appropriate, allusion to mythological fables.—Before finishing the elegies styled ''Amores'', Ovid had already commenced the composition of the ''Heroïdes'' (''Am.'', 2, 18), which are likewise written in the elegiac measure. They are epistles supposed to be addressed chiefly from queens and princesses who figured in the heroic ages, to the objects of their vehement affections, and are in number not fewer than twenty-one; but there is some doubt with regard to the authenticity of six of them, namely, Paris to Helen, Helen to Paris; Leander to Hero, Hero to Leander; Acontius to Cydippe, Cydippe to Acontius. These six, though they appear in the most ancient MSS. under the name of Ovid, along with the others, are of doubtful authenticity, and have been generally ascribed by commentators to Aulus Sabinus, a friend of Ovid’s, who was also the author of several answers to the epistles of our poet, as Ulysses to Penelope, and Æneas to Dido.—The ''Heroïdes'' present us with some of the finest and most popular fictions of an amorous antiquity, resounding with the names of Helen, Ariadne, and Phædra. Julius Scaliger pronounces them to be the most polished of all the productions of Ovid. (''Poet.'', 6, 7.) But there is a tiresome uniformity in the situations and characters of the heroines. The injudicious length to which each epistle is extended has occasioned a repetition in it of the same ideas ; while the ceaseless tone of complaints uttered by these forsaken damsels has produced a monotony, which renders a perusal, at least of the whole series of epistles, insupportably fatiguing. There is also a neglect of a due observance of the manners and customs of the heroic ages: and in none of the works of Ovid is his indulgence in exuberance of fancy so remarkable to the reader, because many of the epistles, as those of Penelope, Briseïs, Medea, Ariadne, and Dido, lead us to a comparison of the Latin author with Homer, the Greek tragedians, Catullus, and Virgil, those poets of true simplicity and unaffected tenderness. The work of Ovid entitled ''De Arte Amandi'', or, more properly, ''Artis Amatoriæ Liber'', is written, like the ''Amores'' and ''Heroïdes'', in the elegiac measure. There is nothing, however, elegiac in its subject, as it merely communicates, in a light and often sportive manner, those lessons in the Art of Love which were the fruits of the author’s experience, and had been acquired in the course of the multifarious intrigues recorded in the ''Amores''. This poem was not written earlier than the year 752; for the author mentions in the first book the representation of a sea-fight between the Greek and Persian fleets, which was exhibited at that period in the ''Naumachia'', under the direction of Augustus. The whole work is divided into three books.—This work is curious and useful, from the information it affords concerning Roman manners and antiquities in their lighter departments; and, though not written in the tone or form of satire, it gives us nearly the same insight as professed satirical productions into the minor follies of the Augustan age. Whatever object the poet may have had in view when composing this work, it may be safely concluded that the poem itself did not in any degree tend to the corruption of the morals of his fellow-citizens, since the indulgence of every vice was then so licensed at Rome that they could hardly receive any additional stain; on the contrary, this very depravation of manners gave birth to the work of Ovid, suggested its pernicious counsels, and obtained for it the popularity with which it was crowned.—The book ''De Remedio Amoris'' is connected with that ''De Arte Amandi'', and was written a short while after it. This poem discloses the means by which those who have been unsuccessful in love, or are enslaved by it to the prejudice of their health and fortune, may be cured of their passion. Occupation, travelling, society, and a change of the affections, if possible, to some other object, are the remedies on which the author chiefly relies. This work, on the whole, is not so pleasant and entertaining as the ''De Arte Amandi.'' It is almost entirely destitute of those agreeable episodes by which the latter poem is so much beautified and enlivened. It has fewer sportive touches and fewer fascinating descriptions.—The ''Metamorphoses'' of Ovid had been composed by him previous to his exile. But he received the mandate for his relegation while yet employed in the task of correction, and when he had completed this labour only on the first three books. Finding himself thus condemned to banishment from Rome, he threw the work into the flames, partly from vexation and disgust at his verses in general, which had been made the pretext for his punishment, and partly because he considered it an unfinished poem, which he could no longer have any opportunity or motive for perfecting. (''Tristia'', 1, 6.) Fortunately, however, some transcripts had been previously made by his friends of this beautiful production, which was thus preserved to the world. After Ovid’s departure from Rome, these quickly passed into extensive circulation; they were generally read and admired, and a copy was placed in his library, which was still preserved and kept up by his family. (''Tristia'', 1, 1, 118.) In the depths of his dreary exile, Ovid learned, perhaps not without satisfaction, that his work had been saved; and he even expressed a wish that some of his favourite passages might meet the eye of Augustus. (''Tristia'', 2, 557.) But he was annoyed by the recollection that the poem would be read in the defective state in which he had left it. (''Tristia'', 3, 14, 23.) He had no copy with him at Tomi, on which he could complete the corrections which he had commenced at Rome. He therefore thought it necessary to apprize his friends in Italy, that the work had not received his last emendations; and, as an apology for its imperfections, he proposes that the six following lines should be prefixed as a motto to the copies of his ''Metamorphoses'' which were then circulating in the capital. (''Tristia'', 1, 6.)\n<poem>“''Orba parente suo quicumque volumina tangis;''\n''His saltem vestra detur in urbe locus.''</poem>\n<poem>''Quoque magis faveas, non hæc sunt edita ab ipso,''\n''Sed quasi de domini funere rapta sui.''\n''Quicquid in his igitur vitii rude carmen habebit,''\n''Emendaturus, si licuisset, erat.''”</poem>\nThe ''Metamorphoses'', therefore—at least the twelve concluding books—should be read with some degree of that indulgence which is given to the last six books of the Æneid; though, from what we see in the perfected works of Ovid, it can hardly be supposed that, even if he had been permitted, he would have expunged conceits and retrenched redundancies with the pure taste and scrupulous judgment of the Mantuan bard.—In the composition of his ''Metamorphoses'', Ovid can lay no claim to originality of invention. Not one of the immense number of transmutations which he has recorded, from the first separation of Chaos till the<noinclude><references/></noinclude>"
+}

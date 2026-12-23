@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 194,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n193",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n193",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1360,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     23,
+     0,
+     2716,
+     208
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     204,
+     1400,
+     1255
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     1255,
+     1400,
+     2173
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     2173,
+     1400,
+     3256
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     3256,
+     1400,
+     3844
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     23,
+     3844,
+     1400,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     208,
+     2716,
+     1256
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     1256,
+     2716,
+     2339
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     2339,
+     2716,
+     3409
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     3409,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARC||ARCESILAUS.}}",
+   "c1s1": "cuted the virtuous Chrysostom, patriarch of Constantinople. Arcadius was in succession the tool of all these designing individuals. He saw, with equal indifference, Alaric ravaging his territories, his subjects groaning under oppression, the succours brought him by Stilicho, general of Honorius, rendered of no avail by the perfidy of his own ministers, the best citizens falling by his proscriptions, and, finally, Arianism desolating the religion which Chrysostom in vain attempted to defend. Such was the reign of this prince, which lasted for fourteen years. He died A.D. 408, at the age of thirty-one. Nature had given him an exterior corresponding to his character; a small, ill-made, disagreeable person, an air of imbecility, a lazy enunciation, everything, in fact, announcing the weakest and most cowardly of emperors. He had by his wife Eudoxia a son named Theodosius, who succeeded him as the second of that name. (''Socrat.'', ''Hist. Eccles.'', 5.—''Cassiod.'', ''Chron.'', &c.)",
+   "c1s2": "¶\n{{sc|Arcas}}, a son of Jupiter and Callisto. (''Vid.'' Callisto.) The fabulous legend relative to him and his mother is given by the ancient writers with great difference in the circumstances. According to the most common account, Jupiter changed Callisto into a bear, to screen her from the jealousy of Juno, and Arcas her son was separated from her and reared among men. When grown up, he chanced to meet his mother in the woods, in her transformed state, and was on the point of slaughtering her, but Jupiter interfered, and translated both the parent and son to the skies. Arcas, previously to this, had succeeded Nyctimus in the government of Arcadia, the land receiving this name first from him. He was the friend of Triptolemus, who taught him agriculture, which he introduced among his subjects. He also showed them how to manufacture wool, an art which he had learned from",
+   "c1s3": "Aristæus. (''Apollod.'', 3, 8.—''Ov.'', ''Met.'', 2, 401, ''seqq.'')\n\n{{sc|Arce}}, a city of Phœnicia, north of Tripolis, and south of Antaradus. It was the birthplace of Alexander Severus, the Roman emperor. (''Lamprid.'', ''Vit. Alex.'', c. 5.—''Plin.'', 5, 18.) The name is sometimes given as Arcæ. (''Socrat.'', ''Hist. Eccles.'', 7, 36.)\n\n{{sc|Arcesilāus}}, I. son of Battus, king of Cyrene, was driven from his kingdom in a sedition, and died B.C. 575. The second of that name died B.C. 550. (''Polyæn.'', 8, 41.—''Herodot.'', 4, 159.)—II. A philosopher, born at Pitane, in Æolis, and the founder of what was termed the Middle Academy. The period of his birth is usually given as 316 B.C., while according to Apollodorus, as cited by Diogenes Laertius (4, 45), he flourished about B.C. 299. If these numbers are accurate, he must have had an early reputation, as he would at the latter date have been only seventeen years of age. There is therefore some error here in the remark of Apollodorus. (''Clinton’s Fasti Hellenici'', vol. 1, p. 179, and 367, ''not.'') Arces-",
+   "c1s4": "ilaus at first applied himself to rhetoric, but subsequently passed to the study of philosophy, in which he had for teachers, first Theophrastus, then Crantor the Academician, and probably also Polemo. (''Diog. Laert.'', 4, 24, 29.—''Cic.'', ''Acad.'', 1, 9.) The statement of Numenius (''ap. Eus.'', ''Pr. Ev.'', 14, 5), that Arcesilaus was the disciple of Polemo at the same time with Zeno, appears to be ill-grounded, and to involve great chronological difficulties. It is very probably a mere fiction, designed to suggest some outward motive for the controversial relation of the Porch and",
+   "c1s5": "the Academy.—Besides the instructers above named, Arcesilaus is also said to have diligently attended the lectures of the Eretrian Menedamus, the Megarian Diodorus, and the sceptic Pyrrho. His love for the philosophemes of these individuals has been referred to as the source of his scepticism, and his skill in refuting philosophical principles. At the same time, it is on all hands admitted that, of philosophers, Plato was his favourite. He seems to have been sincerely",
+   "c2s1": "of opinion, that his view of things did not differ from the true spirit of the Platonic doctrine; nay, more, that it was perfectly in agreement with those older philosophemes, from which, according to the opinion of many, Plato had drawn his own doctrines, namely, those of Socrates, Parmenides, and Heraclitus.—Upon the death of Crantor, the school in the Academy was tarnsferred by a certain Socratides to Arcesilaus, who here introduced the old Socratic method of teaching in dialogues, although it was rather a corruption than an imitation of the genuine Socratic mode. Arcesilaus does not appear to have committed his opinions to writing, at least the ancients were not acquainted with any work which could confidently be ascribed to him. Now, as his disciple Lacydes also abstained from writing, the ancients themselves appear to have derived their knowledge of his opinions only from the works of his opponents, of whom Chrysippus was the most eminent. Such a source must naturally be both",
+   "c2s2": "defective and uncertain, and accordingly we have little that we can confidently advance with respect to his doctrine. According to these statements, the results of his opinions would be a perfect scepticism, expressed in the formula that he knew nothing, not even that which Socrates had ever maintained that he knew, namely, his own ignorance. (''Cic.'', ''Acad.'', 1, 12.) This expression of his opinion implicitly ascribes to Arcesilaus a full consciousness that he differed in a most important point from the doctrine of Socrates and Plato. But, as the ancients do not appear to have ascribed any such conviction to Arcesilaus, it seems to be a more probable opinion, which imputes to him a desire to restore the genuine Platonic dogma, and to purify it from all those precise and positive determinations which his successors had appended to it. Indeed, one statement expressly declares, that the subject of his lecture to his most accomplished scholars was the doctrine of Plato (''Cic.'', ''l. c.''); and he would therefore appear to have adopted this formula with a",
+   "c2s3": "view to meet more easily the objections of the dogmatists. Now if we thus attach Arcesilaus to Plato, we must suppose him to have been in the same case with many others, and unable to discover in the writings of Plato any fixed and determinate principles of science. The ambiguous manner in which almost every view is therein advanced, and the results of one investigation admitted only conditionally to other inquiries, may perhaps have led him to regard the speculations of Plato in the light of mere shrewd and intelligent conjectures. Accordingly, we are told, that Arcesilaus denied the certainty, not only of intellectual, but also of sensuous knowledge. (''Cic.'', ''de Orat.'', 3, 18.) For his attack upon the former, Plato would furnish him with weapons enough; and it is against it principally that his attacks were directed, for the Stoics were his chief opponents.—The true distinction between the Sceptics and the members of the Middle Academy, at its first formation by Arcesilaus, appears to have been this. The former made the end of life to",
+   "c2s4": "be the attainment of a perfect equanimity, and derived the difference between good and bad, as presented by the phænomena of life, from conversion, and not from nature. The Academicians, on the other hand, taught, as a general rule, that, in the pursuit of good and the avoidance of evil, men must be guided by probabilities. They admitted that the sage, without absolutely mortifying his sensual desires, will live like any other in obedience to the general estimate of good and evil, but with this simple difference, that he does not believe that he is regulating his life by any certain and stable principles of science. It is on this account that we do not meet with any statements concerning the strangeness of their habits of life, like to those about Pyrrho; on the contrary, Arcesilaus is usually depicted as a man who, in the intercourse of life, observed all its decencies and proprieties, and was somewhat disposed"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 16026,
+    "output_tokens": 3559,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARC||ARCESILAUS.}}</noinclude>cuted the virtuous Chrysostom, patriarch of Constantinople. Arcadius was in succession the tool of all these designing individuals. He saw, with equal indifference, Alaric ravaging his territories, his subjects groaning under oppression, the succours brought him by Stilicho, general of Honorius, rendered of no avail by the perfidy of his own ministers, the best citizens falling by his proscriptions, and, finally, Arianism desolating the religion which Chrysostom in vain attempted to defend. Such was the reign of this prince, which lasted for fourteen years. He died A.D. 408, at the age of thirty-one. Nature had given him an exterior corresponding to his character; a small, ill-made, disagreeable person, an air of imbecility, a lazy enunciation, everything, in fact, announcing the weakest and most cowardly of emperors. He had by his wife Eudoxia a son named Theodosius, who succeeded him as the second of that name. (''Socrat.'', ''Hist. Eccles.'', 5.—''Cassiod.'', ''Chron.'', &c.)\n\n{{sc|Arcas}}, a son of Jupiter and Callisto. (''Vid.'' Callisto.) The fabulous legend relative to him and his mother is given by the ancient writers with great difference in the circumstances. According to the most common account, Jupiter changed Callisto into a bear, to screen her from the jealousy of Juno, and Arcas her son was separated from her and reared among men. When grown up, he chanced to meet his mother in the woods, in her transformed state, and was on the point of slaughtering her, but Jupiter interfered, and translated both the parent and son to the skies. Arcas, previously to this, had succeeded Nyctimus in the government of Arcadia, the land receiving this name first from him. He was the friend of Triptolemus, who taught him agriculture, which he introduced among his subjects. He also showed them how to manufacture wool, an art which he had learned from Aristæus. (''Apollod.'', 3, 8.—''Ov.'', ''Met.'', 2, 401, ''seqq.'')\n\n{{sc|Arce}}, a city of Phœnicia, north of Tripolis, and south of Antaradus. It was the birthplace of Alexander Severus, the Roman emperor. (''Lamprid.'', ''Vit. Alex.'', c. 5.—''Plin.'', 5, 18.) The name is sometimes given as Arcæ. (''Socrat.'', ''Hist. Eccles.'', 7, 36.)\n\n{{sc|Arcesilāus}}, I. son of Battus, king of Cyrene, was driven from his kingdom in a sedition, and died B.C. 575. The second of that name died B.C. 550. (''Polyæn.'', 8, 41.—''Herodot.'', 4, 159.)—II. A philosopher, born at Pitane, in Æolis, and the founder of what was termed the Middle Academy. The period of his birth is usually given as 316 B.C., while according to Apollodorus, as cited by Diogenes Laertius (4, 45), he flourished about B.C. 299. If these numbers are accurate, he must have had an early reputation, as he would at the latter date have been only seventeen years of age. There is therefore some error here in the remark of Apollodorus. (''Clinton’s Fasti Hellenici'', vol. 1, p. 179, and 367, ''not.'') Arcesilaus at first applied himself to rhetoric, but subsequently passed to the study of philosophy, in which he had for teachers, first Theophrastus, then Crantor the Academician, and probably also Polemo. (''Diog. Laert.'', 4, 24, 29.—''Cic.'', ''Acad.'', 1, 9.) The statement of Numenius (''ap. Eus.'', ''Pr. Ev.'', 14, 5), that Arcesilaus was the disciple of Polemo at the same time with Zeno, appears to be ill-grounded, and to involve great chronological difficulties. It is very probably a mere fiction, designed to suggest some outward motive for the controversial relation of the Porch and the Academy.—Besides the instructers above named, Arcesilaus is also said to have diligently attended the lectures of the Eretrian Menedamus, the Megarian Diodorus, and the sceptic Pyrrho. His love for the philosophemes of these individuals has been referred to as the source of his scepticism, and his skill in refuting philosophical principles. At the same time, it is on all hands admitted that, of philosophers, Plato was his favourite. He seems to have been sincerely of opinion, that his view of things did not differ from the true spirit of the Platonic doctrine; nay, more, that it was perfectly in agreement with those older philosophemes, from which, according to the opinion of many, Plato had drawn his own doctrines, namely, those of Socrates, Parmenides, and Heraclitus.—Upon the death of Crantor, the school in the Academy was tarnsferred by a certain Socratides to Arcesilaus, who here introduced the old Socratic method of teaching in dialogues, although it was rather a corruption than an imitation of the genuine Socratic mode. Arcesilaus does not appear to have committed his opinions to writing, at least the ancients were not acquainted with any work which could confidently be ascribed to him. Now, as his disciple Lacydes also abstained from writing, the ancients themselves appear to have derived their knowledge of his opinions only from the works of his opponents, of whom Chrysippus was the most eminent. Such a source must naturally be both defective and uncertain, and accordingly we have little that we can confidently advance with respect to his doctrine. According to these statements, the results of his opinions would be a perfect scepticism, expressed in the formula that he knew nothing, not even that which Socrates had ever maintained that he knew, namely, his own ignorance. (''Cic.'', ''Acad.'', 1, 12.) This expression of his opinion implicitly ascribes to Arcesilaus a full consciousness that he differed in a most important point from the doctrine of Socrates and Plato. But, as the ancients do not appear to have ascribed any such conviction to Arcesilaus, it seems to be a more probable opinion, which imputes to him a desire to restore the genuine Platonic dogma, and to purify it from all those precise and positive determinations which his successors had appended to it. Indeed, one statement expressly declares, that the subject of his lecture to his most accomplished scholars was the doctrine of Plato (''Cic.'', ''l. c.''); and he would therefore appear to have adopted this formula with a view to meet more easily the objections of the dogmatists. Now if we thus attach Arcesilaus to Plato, we must suppose him to have been in the same case with many others, and unable to discover in the writings of Plato any fixed and determinate principles of science. The ambiguous manner in which almost every view is therein advanced, and the results of one investigation admitted only conditionally to other inquiries, may perhaps have led him to regard the speculations of Plato in the light of mere shrewd and intelligent conjectures. Accordingly, we are told, that Arcesilaus denied the certainty, not only of intellectual, but also of sensuous knowledge. (''Cic.'', ''de Orat.'', 3, 18.) For his attack upon the former, Plato would furnish him with weapons enough; and it is against it principally that his attacks were directed, for the Stoics were his chief opponents.—The true distinction between the Sceptics and the members of the Middle Academy, at its first formation by Arcesilaus, appears to have been this. The former made the end of life to be the attainment of a perfect equanimity, and derived the difference between good and bad, as presented by the phænomena of life, from conversion, and not from nature. The Academicians, on the other hand, taught, as a general rule, that, in the pursuit of good and the avoidance of evil, men must be guided by probabilities. They admitted that the sage, without absolutely mortifying his sensual desires, will live like any other in obedience to the general estimate of good and evil, but with this simple difference, that he does not believe that he is regulating his life by any certain and stable principles of science. It is on this account that we do not meet with any statements concerning the strangeness of their habits of life, like to those about Pyrrho; on the contrary, Arcesilaus is usually depicted as a man who, in the intercourse of life, observed all its decencies and proprieties, and was somewhat disposed<noinclude><references/></noinclude>"
+}

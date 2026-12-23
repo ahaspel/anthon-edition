@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 293,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n292",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n292",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1401,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2659,
+     231
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     221,
+     1416,
+     1273
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1273,
+     1416,
+     2187
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2187,
+     1416,
+     3268
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3268,
+     1416,
+     3755
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3755,
+     1416,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     231,
+     2659,
+     1328
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     1328,
+     2659,
+     2405
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     2405,
+     2659,
+     3433
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     3433,
+     2659,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|BYZANTINUM||IMPERIUM.}}",
+   "c1s1": "Bulgarians, against whom he had been long unsuccessful. He died (A.D. 775), and was succeeded by his son Leo III., who fought successfully against the Arabians; and this latter, by his son Constantine VI., whose imperious mother Irene, his guardian and associate in the government, raised a powerful party by the restoration of the worship of images. He endeavoured in vain to free himself from dependance on her and her favourite Stauratius, and died in 796, after having had his eyes put out. The war against the Arabians and Bulgarians was long continued; against the former it was unsuccessful. The design of the empress to marry Charlemagne excited the discontent of the patricians, who placed one of their own order, Nicephorus, upon the throne (A.D. 802). Irene died in a monastery. Nicephorus became tributary to the Arabians, and fell in the war against the Bulgarians (A.D. 811). Stauratius, his son, was deprived of the crown by Michael I., and he in turn by Leo IV. (A.D.",
+   "c1s2": "813). Leo was dethroned and put to death by Michael II. (A.D. 826). During the reign of the latter, the Arabians conquered Sicily, Lower Italy, Crete, and other countries. Michael prohibited the worship of images; as did also his son Theophilus. Theodora, guardian of his son Michael III., put a stop to the dispute about images (A.D. 841). During a cruel persecution of the Manichæans, the Arabians devastated the Asiatic provinces. The dissolute and extravagant Michael confined his mother in a monastery. The government was administered in his name by Bardas, his uncle, and after the death of Bardas by Basil, who was put to death by Michael (A.D. 867). Basil I., who came to the throne in 867, was not altogether a contemptible monarch. He died A.D. 886. The reign of his learned son, Leo V., was not very happy. He died A.D. 911. His son, Constantine VIII., Por-",
+   "c1s3": "phyrogenitus, a minor when he succeeded his father, was placed under the guardianship of his colleague Alexander, and after Alexander’s death in 912, under that of his mother Zoe. Romanus Lakopenus, his general, obliged him, in 919, to share the throne with him and his children. Constantine subsequently took sole possession of it again, and reigned mildly but weakly. His son Romanus II. succeeded him in 959, and fought successfully against the Arabians. To him succeeded, in 963, his general Nicephorus, who was put to death by his own general, John Zimisces (A.D. 970), who carried on a successful war against the Russians. Basil II., son of Romanus, succeeded this good prince. He vanquished the Bulgarians and the Arabians. His brother, Constantine IX. (A.D. 1025), was not equal to him. Romanus III. became emperor (A.D. 1028) by a marriage with Zoe, daughter of Constantine. This dissolute but able princess caused her husband to be executed, and successively raised to the throne Michael IV. (A.D. 1034), Mi-",
+   "c1s4": "chael V. (A.D. 1041), and Constantine X. (A.D. 1042). Russians and Arabians meanwhile devastated the empire. Her sister Theodora succeeded her on the throne (A.D. 1053). Her successor, Michael VI. (A.D. 1056), was dethroned by Isaac Comnenus in 1057, who became a monk (A.D. 1059). His successor, Constantine XI., Ducas, fought successfully against the Uzes. Eudocia, his wife, guardian of his sons Michael, Andronicus, and Constantine, was in-",
+   "c1s5": "trusted with the administration (A.D. 1067), married Romanus IV., and brought him the crown. He carried on an unsuccessful war against the Turks, who kept him for some time prisoner. Michael VII., son of Constantine, deprived him of the throne (A.D 1071). Michael was dethroned by Nicephorus III. (A.D. 1078), and the latter by Alexius I., Comnenus (A.D. 1081). Under his reign the crusades commenced. His son, John II., came to the throne in 1118, and fought with great success against the Turks and other barbarians. The reign of his son Manuel I., who succeeded him in",
+   "c2s1": "1143, was also not unfortunate. His son, Alexius II., succeeded (A.D. 1180), and was dethroned by his guardian Andronicus, as was the latter by Isaac (A.D. 1185). After a reign disturbed from without and within, Isaac was dethroned by his brother, Alexius III. (A.D. 1195). The crusaders restored him and his son Alexius IV.; but the seditious Constantinopolitans proclaimed Alexius V., Ducas Murzuphlus, emperor, who put Alexius IV. to death. At the same time Isaac II. died. During the last reigns, the kings of Sicily had made many conquests on the coasts of the Adriatic. The Latins now forced their way to Constantinople (A.D. 1204), conquered the city, and retained it, together with most of the European territories of the empire. Baldwin, count of Flanders, was made emperor; Boniface, marquis of Montferrat, obtained Thessalonica as a kingdom, and the Venetians acquired a large extent of territory. In Rhodes, Philadelphia, Corinth, and Epirus, independent sovereigns arose. Theodore Lascaris seized on the Asiatic",
+   "c2s2": "provinces, bore the title of ''emperor'' at Nice, and was, at first, more powerful than Baldwin. A descendant of the Comneni, named Alexius, established a principality at Trebisond, in which his great-grandson John took the title of ''emperor''. Neither Baldwin nor his successors were able to secure the tottering throne. He himself died in captivity among the Bulgarians (1206). To him succeeded Henry, his brother, with Peter, brother-in-law of Henry, and his son Robert (A.D. 1221). With the exception of Constantinople, all the remaining Byzantine territory, including Thessalonica, was conquered by John, emperor of Nice. Baldwin II., brother of Robert, under the guardianship of his colleague, John Brienne, king of Jerusalem, died in 1237. Michael Palæologus, king of Nice, conquered Constantinople in 1261, and Baldwin died in the West a private person. The sovereigns of Nice, up to this period, were Theodore Lascaris (A.D. 1204); John Ducas Patatzes, a good monarch and successful warrior (A.D. 1222); Theodore II., his",
+   "c2s3": "son (A.D. 1259), who was deprived of the crown by Michael Palæologus (A.D. 1260). In 1261 Michael took Constantinople from the Latins. He laboured to unite himself with the Latin church, but his son Andronicus renounced the connexion. Internal disturbances and foreign wars, particularly with the Turks, threw the exhausted empire into confusion. Andronicus III., his grandson, obliged him to divide the throne (A.D. 1322), and, at length, wrested it entirely from him. Andronicus died a monk (A.D. 1328). Andronicus IV., who ascended the throne in the same year, waged war unsuccessfully against the Turks, and died A.D. 1341. His son John was obliged to share the throne with his guardian, John Cantacuzenus, during ten years. The son of the latter, Matthew, was also made emperor, but John Cantacuzenus resigned the crown, and Matthew was compelled to abdicate (A.D. 1355.) Under the reign of John, the Turks first obtained a firm footing in Europe, and conquered",
+   "c2s4": "Gallipolis (A.D. 1357). The family of Palæologus, from this time, were gradually deprived of their European territories, partly by revolt, and partly by the Turks. The sultan Amurath took Adrianople A.D. 1361. Bajazet conquered almost all the European provinces except Constantinople, and obliged John to pay him tribute. The latter was, some time after, driven out by his own son Manuel (A.D. 1391). Bajazet besieged Constantinople, defeated an army of western warriors under Sigismund, near Nicopolis, and Manuel was obliged to place John, son of Andronicus, on his throne. Timour’s invasion of the Turkish provinces saved Constantinople for this time (A.D. 1402). Manuel then recovered his throne, and regained some of the lost provinces from the contending sons of Bajazet. To him succeeded his son John (A.D. 1425), whom Amurath II. stripped of all his"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15826,
+    "output_tokens": 3198,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|BYZANTINUM||IMPERIUM.}}</noinclude>Bulgarians, against whom he had been long unsuccessful. He died (A.D. 775), and was succeeded by his son Leo III., who fought successfully against the Arabians; and this latter, by his son Constantine VI., whose imperious mother Irene, his guardian and associate in the government, raised a powerful party by the restoration of the worship of images. He endeavoured in vain to free himself from dependance on her and her favourite Stauratius, and died in 796, after having had his eyes put out. The war against the Arabians and Bulgarians was long continued; against the former it was unsuccessful. The design of the empress to marry Charlemagne excited the discontent of the patricians, who placed one of their own order, Nicephorus, upon the throne (A.D. 802). Irene died in a monastery. Nicephorus became tributary to the Arabians, and fell in the war against the Bulgarians (A.D. 811). Stauratius, his son, was deprived of the crown by Michael I., and he in turn by Leo IV. (A.D. 813). Leo was dethroned and put to death by Michael II. (A.D. 826). During the reign of the latter, the Arabians conquered Sicily, Lower Italy, Crete, and other countries. Michael prohibited the worship of images; as did also his son Theophilus. Theodora, guardian of his son Michael III., put a stop to the dispute about images (A.D. 841). During a cruel persecution of the Manichæans, the Arabians devastated the Asiatic provinces. The dissolute and extravagant Michael confined his mother in a monastery. The government was administered in his name by Bardas, his uncle, and after the death of Bardas by Basil, who was put to death by Michael (A.D. 867). Basil I., who came to the throne in 867, was not altogether a contemptible monarch. He died A.D. 886. The reign of his learned son, Leo V., was not very happy. He died A.D. 911. His son, Constantine VIII., Porphyrogenitus, a minor when he succeeded his father, was placed under the guardianship of his colleague Alexander, and after Alexander’s death in 912, under that of his mother Zoe. Romanus Lakopenus, his general, obliged him, in 919, to share the throne with him and his children. Constantine subsequently took sole possession of it again, and reigned mildly but weakly. His son Romanus II. succeeded him in 959, and fought successfully against the Arabians. To him succeeded, in 963, his general Nicephorus, who was put to death by his own general, John Zimisces (A.D. 970), who carried on a successful war against the Russians. Basil II., son of Romanus, succeeded this good prince. He vanquished the Bulgarians and the Arabians. His brother, Constantine IX. (A.D. 1025), was not equal to him. Romanus III. became emperor (A.D. 1028) by a marriage with Zoe, daughter of Constantine. This dissolute but able princess caused her husband to be executed, and successively raised to the throne Michael IV. (A.D. 1034), Michael V. (A.D. 1041), and Constantine X. (A.D. 1042). Russians and Arabians meanwhile devastated the empire. Her sister Theodora succeeded her on the throne (A.D. 1053). Her successor, Michael VI. (A.D. 1056), was dethroned by Isaac Comnenus in 1057, who became a monk (A.D. 1059). His successor, Constantine XI., Ducas, fought successfully against the Uzes. Eudocia, his wife, guardian of his sons Michael, Andronicus, and Constantine, was intrusted with the administration (A.D. 1067), married Romanus IV., and brought him the crown. He carried on an unsuccessful war against the Turks, who kept him for some time prisoner. Michael VII., son of Constantine, deprived him of the throne (A.D 1071). Michael was dethroned by Nicephorus III. (A.D. 1078), and the latter by Alexius I., Comnenus (A.D. 1081). Under his reign the crusades commenced. His son, John II., came to the throne in 1118, and fought with great success against the Turks and other barbarians. The reign of his son Manuel I., who succeeded him in 1143, was also not unfortunate. His son, Alexius II., succeeded (A.D. 1180), and was dethroned by his guardian Andronicus, as was the latter by Isaac (A.D. 1185). After a reign disturbed from without and within, Isaac was dethroned by his brother, Alexius III. (A.D. 1195). The crusaders restored him and his son Alexius IV.; but the seditious Constantinopolitans proclaimed Alexius V., Ducas Murzuphlus, emperor, who put Alexius IV. to death. At the same time Isaac II. died. During the last reigns, the kings of Sicily had made many conquests on the coasts of the Adriatic. The Latins now forced their way to Constantinople (A.D. 1204), conquered the city, and retained it, together with most of the European territories of the empire. Baldwin, count of Flanders, was made emperor; Boniface, marquis of Montferrat, obtained Thessalonica as a kingdom, and the Venetians acquired a large extent of territory. In Rhodes, Philadelphia, Corinth, and Epirus, independent sovereigns arose. Theodore Lascaris seized on the Asiatic provinces, bore the title of ''emperor'' at Nice, and was, at first, more powerful than Baldwin. A descendant of the Comneni, named Alexius, established a principality at Trebisond, in which his great-grandson John took the title of ''emperor''. Neither Baldwin nor his successors were able to secure the tottering throne. He himself died in captivity among the Bulgarians (1206). To him succeeded Henry, his brother, with Peter, brother-in-law of Henry, and his son Robert (A.D. 1221). With the exception of Constantinople, all the remaining Byzantine territory, including Thessalonica, was conquered by John, emperor of Nice. Baldwin II., brother of Robert, under the guardianship of his colleague, John Brienne, king of Jerusalem, died in 1237. Michael Palæologus, king of Nice, conquered Constantinople in 1261, and Baldwin died in the West a private person. The sovereigns of Nice, up to this period, were Theodore Lascaris (A.D. 1204); John Ducas Patatzes, a good monarch and successful warrior (A.D. 1222); Theodore II., his son (A.D. 1259), who was deprived of the crown by Michael Palæologus (A.D. 1260). In 1261 Michael took Constantinople from the Latins. He laboured to unite himself with the Latin church, but his son Andronicus renounced the connexion. Internal disturbances and foreign wars, particularly with the Turks, threw the exhausted empire into confusion. Andronicus III., his grandson, obliged him to divide the throne (A.D. 1322), and, at length, wrested it entirely from him. Andronicus died a monk (A.D. 1328). Andronicus IV., who ascended the throne in the same year, waged war unsuccessfully against the Turks, and died A.D. 1341. His son John was obliged to share the throne with his guardian, John Cantacuzenus, during ten years. The son of the latter, Matthew, was also made emperor, but John Cantacuzenus resigned the crown, and Matthew was compelled to abdicate (A.D. 1355.) Under the reign of John, the Turks first obtained a firm footing in Europe, and conquered Gallipolis (A.D. 1357). The family of Palæologus, from this time, were gradually deprived of their European territories, partly by revolt, and partly by the Turks. The sultan Amurath took Adrianople A.D. 1361. Bajazet conquered almost all the European provinces except Constantinople, and obliged John to pay him tribute. The latter was, some time after, driven out by his own son Manuel (A.D. 1391). Bajazet besieged Constantinople, defeated an army of western warriors under Sigismund, near Nicopolis, and Manuel was obliged to place John, son of Andronicus, on his throne. Timour’s invasion of the Turkish provinces saved Constantinople for this time (A.D. 1402). Manuel then recovered his throne, and regained some of the lost provinces from the contending sons of Bajazet. To him succeeded his son John (A.D. 1425), whom Amurath II. stripped of all his<noinclude><references/></noinclude>"
+}

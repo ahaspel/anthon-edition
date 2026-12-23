@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 560,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n559",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n559",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1338,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     58,
+     1,
+     2716,
+     232
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     229,
+     1394,
+     374
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     374,
+     1394,
+     1450
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     1450,
+     1394,
+     2529
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     2529,
+     1394,
+     3603
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     3603,
+     1394,
+     4399
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     232,
+     2716,
+     1287
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1287,
+     2716,
+     2315
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     2315,
+     2716,
+     3337
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3337,
+     2716,
+     4399
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|GAL||GAL}}",
+   "c1s1": "a century of partial conflicts and nine years of general war under Cæsar. In fine, the names of Caractacus",
+   "c1s2": "and Galgacus shed a splendour on the last and ineffectual efforts of British freedom. It is everywhere an unequal conflict between ardent and undisciplined valour on the one hand, and cool and steady perseverance on the other.—The fourth period comprehends the organization of Gaul into a Roman province, and the gradual assimilation of transalpine manners to the customs and institutions of Italy; a work commenced by Augustus and completed by Claudius. (''Thierry'', ''Histoire des Gaulois'', vol. 1, ''Introd.'', p. vi., ''seqq.'')\n\n{{sc|Gallia Cisalpīna}}, Gaul this side of the Alps, with reference to Rome, a name given to the northern part of Italy, as occupied by the Gallic tribes which had poured over the Alps into this extensive tract of country. Livy assigns to these migrations of the Gauls as early a date as the reign of Tarquinius Priscus, that is, about 600 B.C. Having securely established themselves in their new possessions, they proceeded to make farther inroads into various parts of Italy, and thus came into contact with the forces of Rome.",
+   "c1s3": "More than two hundred years had elapsed from the time of their first invasion, when they totally defeated the Roman army on the banks of the Allia, and became masters of Rome itself. The defence of the Capitol and the exploits of Camillus (''Liv.'', 5, 47, ''seqq.''), or, raher, if Polybius be correct (2, 18), the gold of the vanquished, and the dangers which threatened the Gauls at home, preserved the state. From that time, the Gauls, though they continued, by frequent incursions, to threaten, and even ravage, the territory of Rome, could make no impression on that power. Though leagued with the Samnites and Etruscans, they were almost always unsuccessful. Defeated at Sentium in Umbria, near the Lake Vadimonis in Etruria, and in a still more decisive action near the port of Telamo in the same province (''Polyb.'', 2, 19, ''seqq.''), they soon found themselves forced to contend, not for conquest, but for existence. The same ill success, however, attended their efforts in their own territory. The progress of the Roman arms was irresistible; the Gauls were beaten",
+   "c1s4": "back from the Adriatic to the Po, from the Po to the Alps, and soon beheld Roman colonies established and flourishing in many of the towns which had so lately been theirs. Notwithstanding these successive disasters, their spirit, though curbed, was still unsubdued; and when the enterprise of Hannibal afforded them an opportunity of retrieving their losses and wreaking their vengeance on the foe, they eagerly embraced it. It is to their zealous co-operation that Polybius ascribes in a great degree the primary success of that expedition. By the efficient aid which they afforded Hannibal, he was enabled to commence operations immediately after he had set foot in Italy, and to follow up his early success with promptitude and vigour. (''Polybius'', 3, 66.) As long as that great commander maintained his ground and gave employment to all the forces of the enemy, the Gauls remained unmolested, and enjoyed their former freedom, without being much burdened by a war which was waged at a considerable distance from their borders. But when the tide of",
+   "c1s5": "success had again changed in favour of Rome, and the defeat of Hasdrubal, together with other disasters, had paralyzed the efforts of Carthage, they once more saw their frontiers menaced; Gaul still offered some resistance, even after that humbled power had been obliged to sue for peace; but it was weak and unavailing; and about twelve years after the termination of the second Punic war, it was brought under entire subjection, and became a Roman province. (''Carli'', ''Antichita Italiche'', vol. 2, p. 5.) Under this denomination it continued to receive various accessions of territory, as the Romans extended their dominions towards the Alps, till it comprised the whole of that portion of Italy which lies between those mountains",
+   "c2s1": "and the rivers Magra and Rubicon. It was sometimes known by the name of Gallia Togata (''Mela'', 2, 4.—''Plin.'', 3, 14), to distinguish it from Transalpine Gaul, to which the name of Gallia Comata was applied. (''Cic.'', ''Phil.'', 8, 9.) This latter name refers to the Gallic custom of wearing the ''hair'' long. The epithet Togata alludes to the circumstance of the rights of citizenship having been conferred on the natives of the country. The towns of Cisalpine Gaul obtained the privileges of Latin cities, and, consequently, the right of wearing the Roman ''toga'', by a law of Pompeius Strabo (''Ascon. com. in Or. in Pison.'', p. 490), about 665 A.U.C.—According to Polybius, Cisalpine Gaul was included in the figure of a triangle, which had the Alps and Apennines for two of its sides, and the Adriatic, as far as the city of Sena Gallica, for the base. This is, however, but a rough sketch, which requires a more accurate delineation. The following limits will be found sufficiently correct to answer ev-",
+   "c2s2": "ery purpose. The river Orgus, ''Orca'', will define the frontier of Cisalpine Gaul to the northwest, as far as its junction with the ''Po'', which river will then serve as a boundary on the side of Liguria, till it receives the ''Tidone'' on its right bank. Along this small stream we may trace the western limit, up to its source in the Apennines, and the southern along that chain to the river Rubicon. To the north, a line drawn nearly parallel with the Alps across the great Italian lakes will serve to separate Gaul from Rhætia and other Alpine districts. The Athesis, ''Adige'', from the point where it meets that line, and subsequently the ''Po'', will distinguish it on the east and south from Venetia, and the Adriatic will close the last side of this irregular figure. The character which is given us of this portion of Italy by the writers of antiquity is that of the most fertile and productive country imaginable. Polybius describes it as abounding in wine, corn, and every kind of grain. Innumerable herds of swine,",
+   "c2s3": "both for public and private supply, were bred in its forests; and such was the abundance of provisions of every kind, that travellers when at an inn did not find it necessary to agree on the price of any article which they required, but paid so much for the whole amount of what was furnished them; and this charge, at the highest, did not exceed half a Roman ''as''. (''Polyb.'', 2, 15.) As a proof of the richness of this country, Strabo remarks, that it surpassed all the rest of Italy in the number of large and opulent towns which it contained. The wool grown here was of the finest and softest quality; and so abundant was the supply of wine, that the wooden vessels in which it was commonly stowed were of the size of houses. (''Strabo'', 218.) Lastly, Cicero styles it the flower of Italy, the support of the empire of the Roman people, the ornament of its dignity. (''Phil.'', 3, 5.—''Cramer’s Ancient Italy'', vol. 1, p. 40, ''seqq''.)\n\n{{sc|Galliēnus, Publius Licinius}}, son of the Emperor",
+   "c2s4": "Valerian, was made Cæsar, and colleague to his father, A.D. 253. He defeated, in a great battle near Mediolanum (''Milan''), the Alemanni and other northern tribes, which had made an irruption into Upper Italy, and gave evidence on that occasion of his personal bravery and abilities. He was also well-informed in literature, and was both an orator and a poet. When Valerian was taken prisoner by the Persians, A.D. 260, Gallienus took the reins of government, and was acknowledged as Augustus. He appears to have given himself up to debauchery and the company of profligate persons, neglecting the interests of the empire, and taking no pains to effect the release of his father from his hard captivity, in which he died. The barbarians attacked the empire on every side, revolts broke out in various provinces, where several commanders assumed the title of emperor, while Gallienus was loitering at Rome with his favourites. Yet now and then he seemed to awaken from his torpor, at the news of the advance of the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15487,
+    "output_tokens": 3224,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|GAL||GAL}}</noinclude>a century of partial conflicts and nine years of general war under Cæsar. In fine, the names of Caractacus and Galgacus shed a splendour on the last and ineffectual efforts of British freedom. It is everywhere an unequal conflict between ardent and undisciplined valour on the one hand, and cool and steady perseverance on the other.—The fourth period comprehends the organization of Gaul into a Roman province, and the gradual assimilation of transalpine manners to the customs and institutions of Italy; a work commenced by Augustus and completed by Claudius. (''Thierry'', ''Histoire des Gaulois'', vol. 1, ''Introd.'', p. vi., ''seqq.'')\n\n{{sc|Gallia Cisalpīna}}, Gaul this side of the Alps, with reference to Rome, a name given to the northern part of Italy, as occupied by the Gallic tribes which had poured over the Alps into this extensive tract of country. Livy assigns to these migrations of the Gauls as early a date as the reign of Tarquinius Priscus, that is, about 600 B.C. Having securely established themselves in their new possessions, they proceeded to make farther inroads into various parts of Italy, and thus came into contact with the forces of Rome. More than two hundred years had elapsed from the time of their first invasion, when they totally defeated the Roman army on the banks of the Allia, and became masters of Rome itself. The defence of the Capitol and the exploits of Camillus (''Liv.'', 5, 47, ''seqq.''), or, raher, if Polybius be correct (2, 18), the gold of the vanquished, and the dangers which threatened the Gauls at home, preserved the state. From that time, the Gauls, though they continued, by frequent incursions, to threaten, and even ravage, the territory of Rome, could make no impression on that power. Though leagued with the Samnites and Etruscans, they were almost always unsuccessful. Defeated at Sentium in Umbria, near the Lake Vadimonis in Etruria, and in a still more decisive action near the port of Telamo in the same province (''Polyb.'', 2, 19, ''seqq.''), they soon found themselves forced to contend, not for conquest, but for existence. The same ill success, however, attended their efforts in their own territory. The progress of the Roman arms was irresistible; the Gauls were beaten back from the Adriatic to the Po, from the Po to the Alps, and soon beheld Roman colonies established and flourishing in many of the towns which had so lately been theirs. Notwithstanding these successive disasters, their spirit, though curbed, was still unsubdued; and when the enterprise of Hannibal afforded them an opportunity of retrieving their losses and wreaking their vengeance on the foe, they eagerly embraced it. It is to their zealous co-operation that Polybius ascribes in a great degree the primary success of that expedition. By the efficient aid which they afforded Hannibal, he was enabled to commence operations immediately after he had set foot in Italy, and to follow up his early success with promptitude and vigour. (''Polybius'', 3, 66.) As long as that great commander maintained his ground and gave employment to all the forces of the enemy, the Gauls remained unmolested, and enjoyed their former freedom, without being much burdened by a war which was waged at a considerable distance from their borders. But when the tide of success had again changed in favour of Rome, and the defeat of Hasdrubal, together with other disasters, had paralyzed the efforts of Carthage, they once more saw their frontiers menaced; Gaul still offered some resistance, even after that humbled power had been obliged to sue for peace; but it was weak and unavailing; and about twelve years after the termination of the second Punic war, it was brought under entire subjection, and became a Roman province. (''Carli'', ''Antichita Italiche'', vol. 2, p. 5.) Under this denomination it continued to receive various accessions of territory, as the Romans extended their dominions towards the Alps, till it comprised the whole of that portion of Italy which lies between those mountains and the rivers Magra and Rubicon. It was sometimes known by the name of Gallia Togata (''Mela'', 2, 4.—''Plin.'', 3, 14), to distinguish it from Transalpine Gaul, to which the name of Gallia Comata was applied. (''Cic.'', ''Phil.'', 8, 9.) This latter name refers to the Gallic custom of wearing the ''hair'' long. The epithet Togata alludes to the circumstance of the rights of citizenship having been conferred on the natives of the country. The towns of Cisalpine Gaul obtained the privileges of Latin cities, and, consequently, the right of wearing the Roman ''toga'', by a law of Pompeius Strabo (''Ascon. com. in Or. in Pison.'', p. 490), about 665 A.U.C.—According to Polybius, Cisalpine Gaul was included in the figure of a triangle, which had the Alps and Apennines for two of its sides, and the Adriatic, as far as the city of Sena Gallica, for the base. This is, however, but a rough sketch, which requires a more accurate delineation. The following limits will be found sufficiently correct to answer every purpose. The river Orgus, ''Orca'', will define the frontier of Cisalpine Gaul to the northwest, as far as its junction with the ''Po'', which river will then serve as a boundary on the side of Liguria, till it receives the ''Tidone'' on its right bank. Along this small stream we may trace the western limit, up to its source in the Apennines, and the southern along that chain to the river Rubicon. To the north, a line drawn nearly parallel with the Alps across the great Italian lakes will serve to separate Gaul from Rhætia and other Alpine districts. The Athesis, ''Adige'', from the point where it meets that line, and subsequently the ''Po'', will distinguish it on the east and south from Venetia, and the Adriatic will close the last side of this irregular figure. The character which is given us of this portion of Italy by the writers of antiquity is that of the most fertile and productive country imaginable. Polybius describes it as abounding in wine, corn, and every kind of grain. Innumerable herds of swine, both for public and private supply, were bred in its forests; and such was the abundance of provisions of every kind, that travellers when at an inn did not find it necessary to agree on the price of any article which they required, but paid so much for the whole amount of what was furnished them; and this charge, at the highest, did not exceed half a Roman ''as''. (''Polyb.'', 2, 15.) As a proof of the richness of this country, Strabo remarks, that it surpassed all the rest of Italy in the number of large and opulent towns which it contained. The wool grown here was of the finest and softest quality; and so abundant was the supply of wine, that the wooden vessels in which it was commonly stowed were of the size of houses. (''Strabo'', 218.) Lastly, Cicero styles it the flower of Italy, the support of the empire of the Roman people, the ornament of its dignity. (''Phil.'', 3, 5.—''Cramer’s Ancient Italy'', vol. 1, p. 40, ''seqq''.)\n\n{{sc|Galliēnus, Publius Licinius}}, son of the Emperor Valerian, was made Cæsar, and colleague to his father, A.D. 253. He defeated, in a great battle near Mediolanum (''Milan''), the Alemanni and other northern tribes, which had made an irruption into Upper Italy, and gave evidence on that occasion of his personal bravery and abilities. He was also well-informed in literature, and was both an orator and a poet. When Valerian was taken prisoner by the Persians, A.D. 260, Gallienus took the reins of government, and was acknowledged as Augustus. He appears to have given himself up to debauchery and the company of profligate persons, neglecting the interests of the empire, and taking no pains to effect the release of his father from his hard captivity, in which he died. The barbarians attacked the empire on every side, revolts broke out in various provinces, where several commanders assumed the title of emperor, while Gallienus was loitering at Rome with his favourites. Yet now and then he seemed to awaken from his torpor, at the news of the advance of the<noinclude><references/></noinclude>"
+}

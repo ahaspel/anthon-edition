@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 692,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n691",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n691",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1361,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     151,
+     0,
+     2716,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     188,
+     1368,
+     974
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     974,
+     1368,
+     2000
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     2000,
+     1368,
+     2754
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     2754,
+     1368,
+     3720
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     3720,
+     1368,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     188,
+     2716,
+     1244
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     1244,
+     2716,
+     2324
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     2324,
+     2716,
+     2807
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     2807,
+     2716,
+     3559
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     3559,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|INDIA.||INDIA.}}",
+   "c1s1": "rus relates respecting the invasion of India by Sesostris and Semiramis, cannot be estimated as historical facts. The same remark may perhaps apply to the alliance which, according to Xenophon, in his Cyropædia (6, 2, 1), Cyrus made with a king of India. But, in the reign of Darius Hystaspis, Herodotus informs us (4, 44), that Scylax of Caryanda was sent by the Persians to explore the course of the Indus; that he set out for the city Caspatyrus, and the Pactyican country (''Pakali?'') in the northern part of India; that he sailed down the Indus until he arrived at its mouth, and thence across the Indian Sea to the Arabian Gulf, and that this voyage occupied 30 months. Darius also, it is said, subdued the Indians and formed them into a",
+   "c1s2": "satrapy, the tribute of which amounted to 360 talents of gold. (''Herod.'', 3, 94.) The extent of the Persian empire in India cannot be ascertained with any degree of certainty. The Persians appear to have included under the name of Indians many tribes dwelling to the west of the Indus; it seems doubtful whether they ever had any dominion east of the Indus; and it is nearly certain that their authority did not extend beyond the ''Penjab.''—The knowledge which the Greeks possessed respecting India, previous to the time of Alexander, was derived from the Persians. We do not find the name of Indian or Hindu in ancient Sanscrit works; but the country east of the Indus has been known under this name by the western nations of Asia from the earliest times. In the Zend and Pehlvi languages it is called ''Heando'', and in the Hebrew ''Hoddu'' (''Esther'', 1, 1), which is evidently the same as the Hend of the Persian and Arabic geographers. The first mention of the Indians in a Greek author is",
+   "c1s3": "in the “Supplices” of Æschylus (v. 287); but no Greek writer gives us any information concerning them till the time of Herodotus. We may collect from the account of this historian a description of three distinct tribes of Indians: one dwelling in the north, near the city Caspatyrus, and the Pactyican country, resembling the Bactrians in their customs and mode of life. The second tribe or tribes evidently did not live under Brahminical laws; some of them dwelt in the marshes formed by the Indus, and subsisted by fishing; others, called Padæi, with whom we may probably class the Calantiæ or Calatiæ, were wild and barbarous tribes, such as exist at present in the mountains of the ''Deccan''. The third class, who are described as",
+   "c1s4": "subsisting on the spontaneous produce of the earth, and never killing any living thing, are more likely to have been genuine Hindus. (''Herod.'', 3, 98, ''seqq.'') Herodotus had heard of some of the natural productions of Hindustan, such as the cotton-plant and the bamboo; but his knowledge was very limited.—Ctesias, who lived at the court of Artaxerxes Mnemon for many years, has given us a fuller account than Herodotus of the manners and customs of the Indians, and of the natural productions of the country. He had heard of the war-elephants, and describes the parrot, the monkey, cochineal, &c.—The expedition of Alexander into India, B.C. 326, first gave the Greeks a correct idea of the western parts of this country. Alexander did not advance farther east than the Hyphasis; but he followed the course of the Indus to the ocean, and afterward sent Nearchus to explore the coast of the Indian Ocean as far as the Persian Gulf.",
+   "c1s5": "The Penjab was inhabited, at the time of Alexander’s invasion, by many independent nations, who were as distinguished for their courage as their descendants the Rajpoots. Though the Macedonians did not penetrate farther east than the Hyphasis, report reached them of the Prasii, a powerful people on the banks of the Ganges, whose king was prepared to resist Alexander with an immense army. After the death of Alexander, Seleucus made war against Sandrocottus, king of the Prasii, and was the first Greek who advanced as far as the Ganges. This Sandrocottus,",
+   "c2s1": "called Sandracoptus by Athenæus (''Epit.'', 1, 32), is probably the same as the Chandragupta of the Hindus. (Consult ''Sir W. Jones, in Asiatic Researches'', vol. 4, p. 11.—''Wilson’s Theatre of the Hindus'', vol. 2, p. 127, ''seqq.'', ''2d ed.''—''Schlegel, Indische Bibliothek'', vol. 1, p. 246.) Sandrocottus is represented as king of the Gangaridæ and Prasii, who are probably one and the same people, Gangaridæ being the name given to them by the Greeks, and signifying merely the people in the neighbourhood of the Ganges, and Prasii being the Hindu name, the same as the Prachi (i. e., “eastern country”) of the Sanscrit writers. Seleucus remained only a short time in the country of the Prasii, but his expedition was the means of giving the Greeks a more correct knowledge of the eastern part of India than they had hitherto possessed; since Megasthenes, and afterward Daimachus, resided for many years as ambassadors of the Syrian monarchs at Palibothra (in Sanscrit, Pataliputra), the capital of the Prasii.",
+   "c2s2": "From the work which Megasthenes wrote on India, later writers, even in the time of the Roman emperors, such as Strabo and Arrian, appear to have derived their principal knowledge of the country. The Seleucidæ probably lost all influence at Palibothra after the death of Seleucus Nicator, B.C. 281; though we have a brief notice in Polybius (11, 34) of an expedition which Antiochus the Great made into India, and of a treaty which he concluded with a king Sophagasenus (in Sanscrit, probably, Subhagasêna, i. e., “the leader of a fortunate army”), whereby the Indian king was bound to supply him with a certain number of war elephants. The Greek kingdom of Bactria, which was founded by Theodotus or Diodotus, a lieutenant of the Syrian monarchs, and which lasted about 120 years, appears to have comprised a considerable portion of northern India.—After the foundation of Alexandrea, the Indian trade was almost entirely carried on by the merchants of that city; few ships, however, appear to have sailed from Alexandrea till the discovery of the",
+   "c2s3": "monsoons by Hippalus; and the Arabians supplied Alexandrea, as they had previously done the Phœnicians, with the produce of India. The monsoons must have become known to European navigators about the middle of the first century of our era, since they are not mentioned by Strabo, but were well known in the time of Pliny. Pliny has given us (6, 23) an interesting account of the trade between India and Alexandrea, as it existed in his own time.",
+   "c2s4": "We learn from him that the ships of the Alexandrean merchants set sail from Berenice, a port of the Red Sea, and arrived, in about 30 days, at Ocelis or Carre, in Arabia. Thence they sailed by the wind Hippalus (the southwest monsoon), in 40 days, to Muziris (Mangalore), the first emporium in India, which was not much frequented, on account of the pirates in the neighbourhood. The port at which the ships usually stayed was that of Barace (at the mouth, probably, of the Nelisuram river). After remaining in India till the beginning of December or January, they sailed back to the Red Sea, met with the wind Africus or Auster (south or southwest wind), and thus arrived at Berenice in less than a twelvemonth from the time",
+   "c2s5": "they set out. The same author informs us, that the Indian articles were carried from Berenice to Coptos, a distance of 258 Roman miles, on camels; and that the different halting-places were determined by the wells. From Coptos, which was united to the Nile by a canal, the goods were conveyed down the river to Alexandrea.—We have another account of the Indian trade, written by Arrian, who lived, in all probability, in the first century of the Christian era, and certainly not later than the second. Arrian had been in India himself, and describes in a small Greek treatise, entitled “the Periplus of the Erythrean Sea,” the coast from the Red Sea to the western parts of India; and also gives a list of the most important exports and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15432,
+    "output_tokens": 3084,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|INDIA.||INDIA.}}</noinclude>rus relates respecting the invasion of India by Sesostris and Semiramis, cannot be estimated as historical facts. The same remark may perhaps apply to the alliance which, according to Xenophon, in his Cyropædia (6, 2, 1), Cyrus made with a king of India. But, in the reign of Darius Hystaspis, Herodotus informs us (4, 44), that Scylax of Caryanda was sent by the Persians to explore the course of the Indus; that he set out for the city Caspatyrus, and the Pactyican country (''Pakali?'') in the northern part of India; that he sailed down the Indus until he arrived at its mouth, and thence across the Indian Sea to the Arabian Gulf, and that this voyage occupied 30 months. Darius also, it is said, subdued the Indians and formed them into a satrapy, the tribute of which amounted to 360 talents of gold. (''Herod.'', 3, 94.) The extent of the Persian empire in India cannot be ascertained with any degree of certainty. The Persians appear to have included under the name of Indians many tribes dwelling to the west of the Indus; it seems doubtful whether they ever had any dominion east of the Indus; and it is nearly certain that their authority did not extend beyond the ''Penjab.''—The knowledge which the Greeks possessed respecting India, previous to the time of Alexander, was derived from the Persians. We do not find the name of Indian or Hindu in ancient Sanscrit works; but the country east of the Indus has been known under this name by the western nations of Asia from the earliest times. In the Zend and Pehlvi languages it is called ''Heando'', and in the Hebrew ''Hoddu'' (''Esther'', 1, 1), which is evidently the same as the Hend of the Persian and Arabic geographers. The first mention of the Indians in a Greek author is in the “Supplices” of Æschylus (v. 287); but no Greek writer gives us any information concerning them till the time of Herodotus. We may collect from the account of this historian a description of three distinct tribes of Indians: one dwelling in the north, near the city Caspatyrus, and the Pactyican country, resembling the Bactrians in their customs and mode of life. The second tribe or tribes evidently did not live under Brahminical laws; some of them dwelt in the marshes formed by the Indus, and subsisted by fishing; others, called Padæi, with whom we may probably class the Calantiæ or Calatiæ, were wild and barbarous tribes, such as exist at present in the mountains of the ''Deccan''. The third class, who are described as subsisting on the spontaneous produce of the earth, and never killing any living thing, are more likely to have been genuine Hindus. (''Herod.'', 3, 98, ''seqq.'') Herodotus had heard of some of the natural productions of Hindustan, such as the cotton-plant and the bamboo; but his knowledge was very limited.—Ctesias, who lived at the court of Artaxerxes Mnemon for many years, has given us a fuller account than Herodotus of the manners and customs of the Indians, and of the natural productions of the country. He had heard of the war-elephants, and describes the parrot, the monkey, cochineal, &c.—The expedition of Alexander into India, B.C. 326, first gave the Greeks a correct idea of the western parts of this country. Alexander did not advance farther east than the Hyphasis; but he followed the course of the Indus to the ocean, and afterward sent Nearchus to explore the coast of the Indian Ocean as far as the Persian Gulf. The Penjab was inhabited, at the time of Alexander’s invasion, by many independent nations, who were as distinguished for their courage as their descendants the Rajpoots. Though the Macedonians did not penetrate farther east than the Hyphasis, report reached them of the Prasii, a powerful people on the banks of the Ganges, whose king was prepared to resist Alexander with an immense army. After the death of Alexander, Seleucus made war against Sandrocottus, king of the Prasii, and was the first Greek who advanced as far as the Ganges. This Sandrocottus, called Sandracoptus by Athenæus (''Epit.'', 1, 32), is probably the same as the Chandragupta of the Hindus. (Consult ''Sir W. Jones, in Asiatic Researches'', vol. 4, p. 11.—''Wilson’s Theatre of the Hindus'', vol. 2, p. 127, ''seqq.'', ''2d ed.''—''Schlegel, Indische Bibliothek'', vol. 1, p. 246.) Sandrocottus is represented as king of the Gangaridæ and Prasii, who are probably one and the same people, Gangaridæ being the name given to them by the Greeks, and signifying merely the people in the neighbourhood of the Ganges, and Prasii being the Hindu name, the same as the Prachi (i. e., “eastern country”) of the Sanscrit writers. Seleucus remained only a short time in the country of the Prasii, but his expedition was the means of giving the Greeks a more correct knowledge of the eastern part of India than they had hitherto possessed; since Megasthenes, and afterward Daimachus, resided for many years as ambassadors of the Syrian monarchs at Palibothra (in Sanscrit, Pataliputra), the capital of the Prasii. From the work which Megasthenes wrote on India, later writers, even in the time of the Roman emperors, such as Strabo and Arrian, appear to have derived their principal knowledge of the country. The Seleucidæ probably lost all influence at Palibothra after the death of Seleucus Nicator, B.C. 281; though we have a brief notice in Polybius (11, 34) of an expedition which Antiochus the Great made into India, and of a treaty which he concluded with a king Sophagasenus (in Sanscrit, probably, Subhagasêna, i. e., “the leader of a fortunate army”), whereby the Indian king was bound to supply him with a certain number of war elephants. The Greek kingdom of Bactria, which was founded by Theodotus or Diodotus, a lieutenant of the Syrian monarchs, and which lasted about 120 years, appears to have comprised a considerable portion of northern India.—After the foundation of Alexandrea, the Indian trade was almost entirely carried on by the merchants of that city; few ships, however, appear to have sailed from Alexandrea till the discovery of the monsoons by Hippalus; and the Arabians supplied Alexandrea, as they had previously done the Phœnicians, with the produce of India. The monsoons must have become known to European navigators about the middle of the first century of our era, since they are not mentioned by Strabo, but were well known in the time of Pliny. Pliny has given us (6, 23) an interesting account of the trade between India and Alexandrea, as it existed in his own time. We learn from him that the ships of the Alexandrean merchants set sail from Berenice, a port of the Red Sea, and arrived, in about 30 days, at Ocelis or Carre, in Arabia. Thence they sailed by the wind Hippalus (the southwest monsoon), in 40 days, to Muziris (Mangalore), the first emporium in India, which was not much frequented, on account of the pirates in the neighbourhood. The port at which the ships usually stayed was that of Barace (at the mouth, probably, of the Nelisuram river). After remaining in India till the beginning of December or January, they sailed back to the Red Sea, met with the wind Africus or Auster (south or southwest wind), and thus arrived at Berenice in less than a twelvemonth from the time they set out. The same author informs us, that the Indian articles were carried from Berenice to Coptos, a distance of 258 Roman miles, on camels; and that the different halting-places were determined by the wells. From Coptos, which was united to the Nile by a canal, the goods were conveyed down the river to Alexandrea.—We have another account of the Indian trade, written by Arrian, who lived, in all probability, in the first century of the Christian era, and certainly not later than the second. Arrian had been in India himself, and describes in a small Greek treatise, entitled “the Periplus of the Erythrean Sea,” the coast from the Red Sea to the western parts of India; and also gives a list of the most important exports and<noinclude><references/></noinclude>"
+}

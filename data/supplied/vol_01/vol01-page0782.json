@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 782,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n781",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n781",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1340,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     54,
+     0,
+     2716,
+     161
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     159,
+     1390,
+     1108
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     1108,
+     1390,
+     1968
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     1968,
+     1390,
+     3053
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     3053,
+     1390,
+     4016
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     54,
+     4016,
+     1390,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     161,
+     2716,
+     1218
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     1218,
+     2716,
+     2297
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     2297,
+     2716,
+     2780
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     2780,
+     2716,
+     3797
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     3797,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUCRETIUS.||LUC}}",
+   "c1s1": "virtue, extols her because her charms are real.—One thing very remarkable in this great poet is the admirable clearness and closeness of his reasoning. He repeatedly values himself not a little on the circumstance that, with an intractable subject, and a language not yet accommodated to philosophical subjects, and scanty in terms of physical as well as metaphysical science, he was able to give so much clearness to his arguments; and this object it is generally admitted that he has accomplished, with little or no sacrifice of pure Latinity.—The two leading tenets of Epicurus, concerning the formation of the world and the mortality of the soul, are established by Lucretius in the first three books. A great portion of the fourth book may be considered as episodical. Having explained the nature of primordial atoms, and of the soul, which is formed from the finest of them, he an-",
+   "c1s2": "nounces that there are certain images (''rerum simulacra'') or effluvia which are constantly thrown off from the surface of whatever exists. On this hypothesis he accounts for all our external senses; and he applies it also to the theory of dreams, in which whatever images have occupied the senses during day most readily recur. The principal subject of the fifth book, a composition unrivalled in energy and richness of language, in full and genuine sublimity, is the origin and laws of the visible world, with those of its inhabitants. The poet presents us with a grand representation of Chaos, and the most magnificent account of the creation that ever flowed from mortal pen. In consequence of their ignorance and superstitions, the Roman people were rendered perpetual slaves of the most idle and unfounded terrors. In order to coun-",
+   "c1s3": "teract these popular prejudices, and to heal the constant disquietudes that accompanied them, Lucretius proceeds, in the sixth book, to account for a variety of extraordinary phenomena, both in the heavens and on the earth, which at first view seemed to deviate from the usual laws of nature. Having discussed the various theories formed to account for electricity, water-spouts, hurricanes, the rainbow, and volcanoes, he lastly considers the origin of pestilential and endemic disorders. This introduces the celebrated account of the plague, which ravaged Athens during the Peloponnesian war, with which Lucretius concludes this book and his magnificent poem. “In this narrative,” says a late translator of Lucretius, “the true genius of poetry is perhaps more powerfully and triumphantly exhibited than in any other poem that was ever written. Lucretius has ventured on one of the most uncouth and repressing subjects to the muses that can possibly be brought forward, the history and symptoms of a disease, and this disease accompanied",
+   "c1s4": "with circumstances naturally the most nauseous and indelicate. It was a subject altogether new to numerical composition; and he had to strive with all the pedantry of technical terms, and all the abstruseness of a science in which he does not appear to have been professionally initiated. He strove, however, and he conquered. In language the most captivating and nervous, and with ideas the most precise and appropriate, he has given us the entire history of this tremendous pestilence. The description of the symptoms, and also the various circumstances of horror and distress attending this dreadful scourge, have been derived from Thucydides, who furnished the facts with great accuracy, having been himself a spectator and a sufferer under this calamity. His narrative is esteemed an elaborate and complete performance; and to the faithful yet elegant detail of the Greek historian, the Roman bard has added all that",
+   "c1s5": "was necessary to convert the description into poetry.”—In the whole history of Roman taste and criticism, nothing appears so extraordinary as the slight mention that is made of Lucretius by succeeding Latin authors; and, when mentioned, the coldness with which",
+   "c2s1": "he is spoken of by all Roman critics and poets, with the exception of Ovid. Perhaps the spirit of free thinking which pervaded his writings rendered it un safe to extol even his poetical talents; or perhaps, and this is the more probable supposition, the nature of his subject, and the little taste which the Romans in general manifested for speculations like those of Lucretius, may account for his poetry being estimated below its real merits.—The doctrines of Lucretius, particularly that which impugns the superintending care of Providence, were first formally opposed by the Stoic Manilius, in his Astronomic poem. In modern times, his whole philosophical system has been refuted in the long and elaborate poem of the Cardinal Polignac, entitled “''Anti-Lucretius, sive de Deo et Natura.''” This enormous work, though incomplete, consists of nine books, of about 1300 lines each, and the whole is addressed to Quintius, an atheist, who corresponds to the Lorenzo of the ''Night''",
+   "c2s2": "''Thoughts''. Descartes is the Epicurus of the poem, and the subject of many heavy panegyrics. In the philosophical part of his subject, the cardinal has sometimes refuted at too great length propositions which were manifestly absurd; at others, he has impugned demonstrated truths, and the moral system of Lucretius he throughout has grossly misunderstood. But he has rendered ample justice to his poetical merit; and, in giving a compendium of the subject of his great antagonist’s poem, he has caught some share of the poetical spirit with which his predecessor was inspired. (''Dunlop’s Roman Literature'', vol. 1, p. 416, ''seqq.'')—The work of Lucretius, like that of Virgil, had not received the finishing hand of its author at the period of his death. The tradition that Cicero revised it and gave it to the public, does not rest on any authority more ancient than that of Eusebius; and, had the story been true, it would probably have been mentioned in some part of Cicero’s voluminous writings, or those of the early critics. Eichstädt,",
+   "c2s3": "while he denies the revisal by Cicero, is of opinion that it had been corrected by some critic or grammarian; and that thus two manuscripts, differing in many respects from each other, had descended to posterity, the one as it came from the hand of the poet, and the other as amended by the reviser. The opinion, however, though advocated with much learning and ingenuity, is an untenable one.—The best editions of Lucretius are, that of Lambinus, ''Paris'', 1564, 1570,",
+   "c2s4": "4to, with a very useful commentary; Creech, ''Oxon.'', 1695, 8vo, often reprinted; Havercamp, ''Lugd. Bat.'', 1725, 2 vols. 4to; Wakefield, ''Lond.'', 1796, 4to, 3 vols., and ''Glasg.'', 1813, 8vo, 4 vols.; and that of Forbiger ''Lips.'', 1828 12mo. A good edition, however, is still much wanted, as Wakefield’s is at best an unsatisfactory performance, and Eichstädt’s has never been completed.—II. Spurius Lucretius Tricipitinus, the father of Lucretia, was chosen as colleague in the consulship to Poplicola, to supply the place of Brutus, who had fallen in battle. He died, however, soon after his election, and M. Horatius was appointed to finish the year. (''Liv.'', 1, 58.—''Id.'', 2, 8.)\n\n{{sc|Lucrīnus}}, a lake in Italy, near Cumæ, on the coast of Campania. According to Dio Cassius (48, 50), there were three lakes in this quarter lying one behind the other. The outermost was called Tyrrhenus, the middle one Lucrinus, and the innermost Avernus. The Lucrine was shut in from the outermost lake or",
+   "c2s5": "bay by a dike raised across the narrow inlet. This work, according to Strabo, was eight stadia in length, and of a chariot’s breadth: tradition ascribed it to Hercules. (''Strab.'', 245.) Agrippa cut a communication between these lakes and the sea, and built at the opening, but between and uniting the Lucrine and Avernian lakes, the famous Julian Harbour. The object in doing this chiefly was to procure a place along the coast fit for exercising and training a body"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15856,
+    "output_tokens": 3178,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUCRETIUS.||LUC}}</noinclude>virtue, extols her because her charms are real.—One thing very remarkable in this great poet is the admirable clearness and closeness of his reasoning. He repeatedly values himself not a little on the circumstance that, with an intractable subject, and a language not yet accommodated to philosophical subjects, and scanty in terms of physical as well as metaphysical science, he was able to give so much clearness to his arguments; and this object it is generally admitted that he has accomplished, with little or no sacrifice of pure Latinity.—The two leading tenets of Epicurus, concerning the formation of the world and the mortality of the soul, are established by Lucretius in the first three books. A great portion of the fourth book may be considered as episodical. Having explained the nature of primordial atoms, and of the soul, which is formed from the finest of them, he announces that there are certain images (''rerum simulacra'') or effluvia which are constantly thrown off from the surface of whatever exists. On this hypothesis he accounts for all our external senses; and he applies it also to the theory of dreams, in which whatever images have occupied the senses during day most readily recur. The principal subject of the fifth book, a composition unrivalled in energy and richness of language, in full and genuine sublimity, is the origin and laws of the visible world, with those of its inhabitants. The poet presents us with a grand representation of Chaos, and the most magnificent account of the creation that ever flowed from mortal pen. In consequence of their ignorance and superstitions, the Roman people were rendered perpetual slaves of the most idle and unfounded terrors. In order to counteract these popular prejudices, and to heal the constant disquietudes that accompanied them, Lucretius proceeds, in the sixth book, to account for a variety of extraordinary phenomena, both in the heavens and on the earth, which at first view seemed to deviate from the usual laws of nature. Having discussed the various theories formed to account for electricity, water-spouts, hurricanes, the rainbow, and volcanoes, he lastly considers the origin of pestilential and endemic disorders. This introduces the celebrated account of the plague, which ravaged Athens during the Peloponnesian war, with which Lucretius concludes this book and his magnificent poem. “In this narrative,” says a late translator of Lucretius, “the true genius of poetry is perhaps more powerfully and triumphantly exhibited than in any other poem that was ever written. Lucretius has ventured on one of the most uncouth and repressing subjects to the muses that can possibly be brought forward, the history and symptoms of a disease, and this disease accompanied with circumstances naturally the most nauseous and indelicate. It was a subject altogether new to numerical composition; and he had to strive with all the pedantry of technical terms, and all the abstruseness of a science in which he does not appear to have been professionally initiated. He strove, however, and he conquered. In language the most captivating and nervous, and with ideas the most precise and appropriate, he has given us the entire history of this tremendous pestilence. The description of the symptoms, and also the various circumstances of horror and distress attending this dreadful scourge, have been derived from Thucydides, who furnished the facts with great accuracy, having been himself a spectator and a sufferer under this calamity. His narrative is esteemed an elaborate and complete performance; and to the faithful yet elegant detail of the Greek historian, the Roman bard has added all that was necessary to convert the description into poetry.”—In the whole history of Roman taste and criticism, nothing appears so extraordinary as the slight mention that is made of Lucretius by succeeding Latin authors; and, when mentioned, the coldness with which he is spoken of by all Roman critics and poets, with the exception of Ovid. Perhaps the spirit of free thinking which pervaded his writings rendered it un safe to extol even his poetical talents; or perhaps, and this is the more probable supposition, the nature of his subject, and the little taste which the Romans in general manifested for speculations like those of Lucretius, may account for his poetry being estimated below its real merits.—The doctrines of Lucretius, particularly that which impugns the superintending care of Providence, were first formally opposed by the Stoic Manilius, in his Astronomic poem. In modern times, his whole philosophical system has been refuted in the long and elaborate poem of the Cardinal Polignac, entitled “''Anti-Lucretius, sive de Deo et Natura.''” This enormous work, though incomplete, consists of nine books, of about 1300 lines each, and the whole is addressed to Quintius, an atheist, who corresponds to the Lorenzo of the ''Night Thoughts''. Descartes is the Epicurus of the poem, and the subject of many heavy panegyrics. In the philosophical part of his subject, the cardinal has sometimes refuted at too great length propositions which were manifestly absurd; at others, he has impugned demonstrated truths, and the moral system of Lucretius he throughout has grossly misunderstood. But he has rendered ample justice to his poetical merit; and, in giving a compendium of the subject of his great antagonist’s poem, he has caught some share of the poetical spirit with which his predecessor was inspired. (''Dunlop’s Roman Literature'', vol. 1, p. 416, ''seqq.'')—The work of Lucretius, like that of Virgil, had not received the finishing hand of its author at the period of his death. The tradition that Cicero revised it and gave it to the public, does not rest on any authority more ancient than that of Eusebius; and, had the story been true, it would probably have been mentioned in some part of Cicero’s voluminous writings, or those of the early critics. Eichstädt, while he denies the revisal by Cicero, is of opinion that it had been corrected by some critic or grammarian; and that thus two manuscripts, differing in many respects from each other, had descended to posterity, the one as it came from the hand of the poet, and the other as amended by the reviser. The opinion, however, though advocated with much learning and ingenuity, is an untenable one.—The best editions of Lucretius are, that of Lambinus, ''Paris'', 1564, 1570, 4to, with a very useful commentary; Creech, ''Oxon.'', 1695, 8vo, often reprinted; Havercamp, ''Lugd. Bat.'', 1725, 2 vols. 4to; Wakefield, ''Lond.'', 1796, 4to, 3 vols., and ''Glasg.'', 1813, 8vo, 4 vols.; and that of Forbiger ''Lips.'', 1828 12mo. A good edition, however, is still much wanted, as Wakefield’s is at best an unsatisfactory performance, and Eichstädt’s has never been completed.—II. Spurius Lucretius Tricipitinus, the father of Lucretia, was chosen as colleague in the consulship to Poplicola, to supply the place of Brutus, who had fallen in battle. He died, however, soon after his election, and M. Horatius was appointed to finish the year. (''Liv.'', 1, 58.—''Id.'', 2, 8.)\n\n{{sc|Lucrīnus}}, a lake in Italy, near Cumæ, on the coast of Campania. According to Dio Cassius (48, 50), there were three lakes in this quarter lying one behind the other. The outermost was called Tyrrhenus, the middle one Lucrinus, and the innermost Avernus. The Lucrine was shut in from the outermost lake or bay by a dike raised across the narrow inlet. This work, according to Strabo, was eight stadia in length, and of a chariot’s breadth: tradition ascribed it to Hercules. (''Strab.'', 245.) Agrippa cut a communication between these lakes and the sea, and built at the opening, but between and uniting the Lucrine and Avernian lakes, the famous Julian Harbour. The object in doing this chiefly was to procure a place along the coast fit for exercising and training a body<noinclude><references/></noinclude>"
+}

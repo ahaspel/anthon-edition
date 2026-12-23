@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 482,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n481",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n481",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1410,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     65,
+     0,
+     2716,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     65,
+     190,
+     1322,
+     1082
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     65,
+     1082,
+     1322,
+     1728
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     65,
+     1728,
+     1322,
+     2758
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     65,
+     2758,
+     1322,
+     3793
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     65,
+     3793,
+     1322,
+     4400
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     191,
+     2716,
+     1246
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     1246,
+     2716,
+     2273
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     2273,
+     2716,
+     3357
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     3357,
+     2716,
+     4400
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ELEUSINIA.||ELEUSINIA.}}",
+   "c1s1": "''Myst. d’Eleusis'', p. 26, ''seqq.''—''Schelling'', ''über die Gottheit. von Samothrak'', p. 91.) The speculations of all these writers, as well as the opinion of Von Hammer, who derives the word Ὀμπαξ from the Persian ''Cambaksch'', which denotes, according to him, “''voti sui compos'',” have been very unceremoniously put to flight by Lobeck. This able and judicious critic has emended the text of Hesychius so as to read as follows: Κόγξ, ὁμοίως πάξ, ἐπιφώνημα τετελεσμένοις, and thus both κόγξ and πάξ are nothing more than mere terms of dismission. The former of these is borrowed from the language of the Athenian assemblies for voting. The pebble or ballot was dropped into the urn through a long conical tube; and as this tube was probably of some length, and the urn itself of considerable size, in order to enable several hundred",
+   "c1s2": "persons to vote, the stone striking against the metal bottom made a sharp, loud noise. This sound the Athenians imitated by the monosyllable κόγξ. Hence the term κόγξ came to denote that all was ended, that the termination of an affair was reached; and hence Hesychius assimilates it to the form πάξ, which appears to have had the same force as the Latin interjection ''pax.'' (''Lobeck'', ''Aglaophamus'', p. 776, ''seqq.''—''Philol. Museum'', No. 2, p. 425, ''not.'')—But to return to the mysteries: the garments in which the new-comers were initiated were held sacred, and of no less efficacy to avert evils than charms and incantations. From",
+   "c1s3": "this circumstance, therefore, they were never left off before they were totally unfit for wear, after which they were appropriated for children, or dedicated to the goddess. The chief person that attended at the initiation was called ἱεροφάντης, ''the revealer of sacred things.'' He was a citizen of Athens, and held his office during life, though, among the Celeans and Phliasians, it was limited to the period of four years. He was obliged to devote himself totally to the service of the deities; and his life was to be chaste and single. The Hierophant had three attendants; the first was called δᾳδοῦχος, ''torch-bearer'', and was permitted to marry; the second was called κῆρυξ, ''a crier;'' the third administered at the altar, and was called ὁ ἐπὶ βωμῷ. There were, besides these, other inferior officers, who took particular care that everything was performed according to custom. The first of these, called βασιλεύς, was one of the archons; he offered prayers and sacrifices, and took care that there was no indecency or",
+   "c1s4": "irregularity during the celebration. Besides him there were four others, called ἐπιμελῆται, ''curators'', elected by the people. One of them was chosen from the sacred family of the Eumolpidæ, the other was one of the Ceryces, and the rest were from among the citizens. There were also ten persons who assisted at this and every other festival, called ἱεροποιοί, because they ''offered sacrifices''.—This festival was observed in the month Boedromion or September, and continued nine days, from the 15th till the 23d. During that time it was unlawful to arrest any man, or present any petition, on pain of forfeiting a thousand drachmas, or, according to others, on pain of death. It was also unlawful for those who were initiated to sit upon the cover of a well, to eat beans, mullets, or weazels. If any woman rode to Eleusis in a chariot, she was obliged, by an edict of Lycurgus, to pay 6000 drachmas. The design of this law was to destroy all distinction between the richer and poorer sort of citizens.—The",
+   "c1s5": "first day of the celebration was called ἀγυρμός, ''assembly'', as it might be said that the worshippers first met together. The second day was called ἅλαδε μῦσται, ''to the sea'', ''you that are initiated'', because they were commanded to purify themselves by bathing in the sea. On the third day sacrifices, and chiefly a mullet, were offered; as also barley from a field of Eleusis. These oblations were called Θύα, and held so sacred that the priests themselves were not, as in other sacrifices, permitted to partake of them. On the fourth day they",
+   "c2s1": "made a solemn procession, in which the καλάθιον, ''holy basket of Ceres'', was carried about in a consecrated cart, while on every side the people shouted, χαῖρε, Δημῆτερ, ''hail, Ceres!'' After these followed women, called κιστοφόροι, who ''carried baskets'', in which were sesamum, carded wool, grains of salt, a serpent, pomegranates, reeds, ivy-boughs, certain cakes, &c. The fifth was called ἡ τῶν λαμπάδων ἡμέρα, ''the torch-day'', because on the following night the people ran about with torches in their hands. It was usual to dedicate torches to Ceres, and contend which should offer the largest in commemoration of the travels of the goddess, and of her lighting a torch at the flames of Mount Ætna. The sixth day was called Ἴακχος, from Iacchus, the son of Jupiter and Ceres, who accompanied his mother in her search after Proserpina, with a torch in his hand. From that circumstance his statue had a torch in its hand, and was carried in solemn procession from the Ceramicus to Eleusis. The statue, with",
+   "c2s2": "those that accompanied it, called Ἰακχαγωγοί, was crowned with myrtle. In the way nothing was heard but singing and the noise of brazen kettles, as the votaries danced along. The way through which they issued from the city was called ἱερὰ ὁδός, ''the sacred way''; the resting-place, ἱερὰ συκῆ, from a ''fig-tree'' which grew in the neighbourhood. They also stopped on a bridge over the Cephissus, where they derided those that passed by. After they had passed this bridge, they entered Eleusis by a place called μυστικὴ εἴσοδος, ''the mystical entrance.'' On the seventh day were sports, in which the victors were rewarded with a measure of barley, as that grain had been first sown in Eleusis. The eighth day was called Ἐπιδαυρίων ἡμέρα, because once Æsculapius, at his return from Epidaurus to Athens, was initiated by the repetition of the less mysteries. It became customary, therefore, to celebrate them a second time upon this, that such as had not hitherto been initia-",
+   "c2s3": "ted might be lawfully admitted. The ninth and last day of the festival was called πλημοχόαι, ''earthen vessels'', because it was usual to fill two such vessels with wine, one of which being placed towards the east, and the other towards the west, which, after the repetition of some mystical words, were both thrown down, and the wine being spilled on the ground, was offered as a libation. The Eleusinian mysteries lasted about eighteen hundred years, and were finally abolished by Theodosius the Great.—Various opinions, as may well be supposed, have been entertained by modern scholars respecting the nature and end of the Eleusinian mysteries. The following are some of the results of the inquiries of the learned and judicious Lobeck. (''Aglaophamus'', p. 3, ''seqq.'')—In the very early ages of Greece and Italy, and probably of most countries, the inhabitants of the various independent districts into which they were divided had very little communication with each other, and a stranger was regarded as little better than an enemy. Each state had its favour-",
+   "c2s4": "ite deities, under whose especial protection it was held to be, and these deities were propitiated by sacrifices and ceremonies, which were different in different places. It is farther to be recollected, that the Greeks believed their gods to be very little superior in moral qualities to themselves, and they feared that if promises of more splendid and abundant sacrifices and offerings were made to them, they might not be able to resist the temptation. As the best mode of escaping the calamity of being deserted by their patrons, they adopted the expedient of concealing their names, and of excluding strangers from their worship. Private families, in like manner, excluded their fellow-citizens from their family-sacrifices; and in those states where ancient aerolites and such like were preserved as national palladia, the sight of them was restricted to the magistrates and principal persons in the state. (''Aglaoph.'', p. 65, 273, 274.) We are to recollect, that"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15339,
+    "output_tokens": 4229,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ELEUSINIA.||ELEUSINIA.}}</noinclude>''Myst. d’Eleusis'', p. 26, ''seqq.''—''Schelling'', ''über die Gottheit. von Samothrak'', p. 91.) The speculations of all these writers, as well as the opinion of Von Hammer, who derives the word Ὀμπαξ from the Persian ''Cambaksch'', which denotes, according to him, “''voti sui compos'',” have been very unceremoniously put to flight by Lobeck. This able and judicious critic has emended the text of Hesychius so as to read as follows: Κόγξ, ὁμοίως πάξ, ἐπιφώνημα τετελεσμένοις, and thus both κόγξ and πάξ are nothing more than mere terms of dismission. The former of these is borrowed from the language of the Athenian assemblies for voting. The pebble or ballot was dropped into the urn through a long conical tube; and as this tube was probably of some length, and the urn itself of considerable size, in order to enable several hundred persons to vote, the stone striking against the metal bottom made a sharp, loud noise. This sound the Athenians imitated by the monosyllable κόγξ. Hence the term κόγξ came to denote that all was ended, that the termination of an affair was reached; and hence Hesychius assimilates it to the form πάξ, which appears to have had the same force as the Latin interjection ''pax.'' (''Lobeck'', ''Aglaophamus'', p. 776, ''seqq.''—''Philol. Museum'', No. 2, p. 425, ''not.'')—But to return to the mysteries: the garments in which the new-comers were initiated were held sacred, and of no less efficacy to avert evils than charms and incantations. From this circumstance, therefore, they were never left off before they were totally unfit for wear, after which they were appropriated for children, or dedicated to the goddess. The chief person that attended at the initiation was called ἱεροφάντης, ''the revealer of sacred things.'' He was a citizen of Athens, and held his office during life, though, among the Celeans and Phliasians, it was limited to the period of four years. He was obliged to devote himself totally to the service of the deities; and his life was to be chaste and single. The Hierophant had three attendants; the first was called δᾳδοῦχος, ''torch-bearer'', and was permitted to marry; the second was called κῆρυξ, ''a crier;'' the third administered at the altar, and was called ὁ ἐπὶ βωμῷ. There were, besides these, other inferior officers, who took particular care that everything was performed according to custom. The first of these, called βασιλεύς, was one of the archons; he offered prayers and sacrifices, and took care that there was no indecency or irregularity during the celebration. Besides him there were four others, called ἐπιμελῆται, ''curators'', elected by the people. One of them was chosen from the sacred family of the Eumolpidæ, the other was one of the Ceryces, and the rest were from among the citizens. There were also ten persons who assisted at this and every other festival, called ἱεροποιοί, because they ''offered sacrifices''.—This festival was observed in the month Boedromion or September, and continued nine days, from the 15th till the 23d. During that time it was unlawful to arrest any man, or present any petition, on pain of forfeiting a thousand drachmas, or, according to others, on pain of death. It was also unlawful for those who were initiated to sit upon the cover of a well, to eat beans, mullets, or weazels. If any woman rode to Eleusis in a chariot, she was obliged, by an edict of Lycurgus, to pay 6000 drachmas. The design of this law was to destroy all distinction between the richer and poorer sort of citizens.—The first day of the celebration was called ἀγυρμός, ''assembly'', as it might be said that the worshippers first met together. The second day was called ἅλαδε μῦσται, ''to the sea'', ''you that are initiated'', because they were commanded to purify themselves by bathing in the sea. On the third day sacrifices, and chiefly a mullet, were offered; as also barley from a field of Eleusis. These oblations were called Θύα, and held so sacred that the priests themselves were not, as in other sacrifices, permitted to partake of them. On the fourth day they made a solemn procession, in which the καλάθιον, ''holy basket of Ceres'', was carried about in a consecrated cart, while on every side the people shouted, χαῖρε, Δημῆτερ, ''hail, Ceres!'' After these followed women, called κιστοφόροι, who ''carried baskets'', in which were sesamum, carded wool, grains of salt, a serpent, pomegranates, reeds, ivy-boughs, certain cakes, &c. The fifth was called ἡ τῶν λαμπάδων ἡμέρα, ''the torch-day'', because on the following night the people ran about with torches in their hands. It was usual to dedicate torches to Ceres, and contend which should offer the largest in commemoration of the travels of the goddess, and of her lighting a torch at the flames of Mount Ætna. The sixth day was called Ἴακχος, from Iacchus, the son of Jupiter and Ceres, who accompanied his mother in her search after Proserpina, with a torch in his hand. From that circumstance his statue had a torch in its hand, and was carried in solemn procession from the Ceramicus to Eleusis. The statue, with those that accompanied it, called Ἰακχαγωγοί, was crowned with myrtle. In the way nothing was heard but singing and the noise of brazen kettles, as the votaries danced along. The way through which they issued from the city was called ἱερὰ ὁδός, ''the sacred way''; the resting-place, ἱερὰ συκῆ, from a ''fig-tree'' which grew in the neighbourhood. They also stopped on a bridge over the Cephissus, where they derided those that passed by. After they had passed this bridge, they entered Eleusis by a place called μυστικὴ εἴσοδος, ''the mystical entrance.'' On the seventh day were sports, in which the victors were rewarded with a measure of barley, as that grain had been first sown in Eleusis. The eighth day was called Ἐπιδαυρίων ἡμέρα, because once Æsculapius, at his return from Epidaurus to Athens, was initiated by the repetition of the less mysteries. It became customary, therefore, to celebrate them a second time upon this, that such as had not hitherto been initiated might be lawfully admitted. The ninth and last day of the festival was called πλημοχόαι, ''earthen vessels'', because it was usual to fill two such vessels with wine, one of which being placed towards the east, and the other towards the west, which, after the repetition of some mystical words, were both thrown down, and the wine being spilled on the ground, was offered as a libation. The Eleusinian mysteries lasted about eighteen hundred years, and were finally abolished by Theodosius the Great.—Various opinions, as may well be supposed, have been entertained by modern scholars respecting the nature and end of the Eleusinian mysteries. The following are some of the results of the inquiries of the learned and judicious Lobeck. (''Aglaophamus'', p. 3, ''seqq.'')—In the very early ages of Greece and Italy, and probably of most countries, the inhabitants of the various independent districts into which they were divided had very little communication with each other, and a stranger was regarded as little better than an enemy. Each state had its favourite deities, under whose especial protection it was held to be, and these deities were propitiated by sacrifices and ceremonies, which were different in different places. It is farther to be recollected, that the Greeks believed their gods to be very little superior in moral qualities to themselves, and they feared that if promises of more splendid and abundant sacrifices and offerings were made to them, they might not be able to resist the temptation. As the best mode of escaping the calamity of being deserted by their patrons, they adopted the expedient of concealing their names, and of excluding strangers from their worship. Private families, in like manner, excluded their fellow-citizens from their family-sacrifices; and in those states where ancient aerolites and such like were preserved as national palladia, the sight of them was restricted to the magistrates and principal persons in the state. (''Aglaoph.'', p. 65, 273, 274.) We are to recollect, that<noinclude><references/></noinclude>"
+}

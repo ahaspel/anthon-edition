@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 470,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n469",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n469",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1400,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     117,
+     0,
+     2716,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     189,
+     1331,
+     1195
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     1195,
+     1331,
+     2276
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     2276,
+     1331,
+     3351
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     3351,
+     1331,
+     4379
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     195,
+     2716,
+     1247
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     1247,
+     2716,
+     2330
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     2330,
+     2716,
+     2812
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     2812,
+     2716,
+     3887
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     3887,
+     2716,
+     4379
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DOM||DOM}}",
+   "c1s1": "omede and Ulysses, who, on the part of the Greeks, had been despatched on a similar expedition. Dolon, having betrayed to them the situation and plans of the Trojans, was put to death by Diomede for his treachery. (''Hom.'', ''Il.'', 10, 314.—''Virg.'', ''Æn.'', 12, 349.)\n\n{{sc|Dolonci}}, a people of Thrace. (''Herodot.'', 6, 34.—''Vid.'' Miltiades.)\n\n{{sc|Dolŏpes}}, a people of Thessaly, who appear to have been early established in that southeastern angle of Thessaly formed by the chain of Pindus, or rather Tymphrestus, on one side, and Mount Othrys, branching out of it, on the other. By the latter mountain they were separated from the Ænianes, who were in possession of the upper valley of the Sperchius; while to the west they bordered upon Phthiotis, with the inhabitants of which country they were connected as early as the siege of Troy. This we learn from Homer, who represents Phœnix, the Dolopian leader, as",
+   "c1s2": "accompanying Achilles thither in the double capacity of preceptor and ally. (''Il.'', 9, 480.—''Pind.'', ''ap. Strab.'', 431.) The Dolopians, according to Pausanias and Harpocration, sent deputies to the Amphictyonic council. From Herodotus we learn, that they presented earth and water to Xerxes, and furnished some troops for the expedition undertaken by that monarch into Greece (7, 132 and 185). Xenophon, at a later period, enumerates them as subjects of Jason, tyrant of Pheræ. (''Hist. Gr.'', 6, 1.) Diodorus Siculus informs us that they took part in the Lamiac war (18, 11). We afterward find Dolopia a frequent subject of contention between the Ætolians, who had extended their dominion to the borders of this district, and the kings of Macedonia. Hence the frequent incursions made by the former people into this part of Thessaly when at war with the latter power. (''Liv.'', 31, 12.—''Id.'', 33, 34.—''Id.'', 36, 38.) Dolopia was finally conquered by Perseus, the last Macedonian monarch. The cantons of ''Thaumako'', ''Grituiano'', and part of ''Agrapha'', may",
+   "c1s3": "be supposed to occupy the situation ascribed by ancient writers to the country of the Dolopians. (''Cramer’s Anc. Greece'', vol. 1, p. 416.)\n\n{{sc|Domitia Lex}}, ''de Sacerdotiis'', brought forward by Cn. Domitius Ahenobarbus, tribune of the commons, A.U.C. 650. It enacted that the ''pontifices'', ''augures'', and ''decemviri sacris faciendis'' should not be chosen by the sacerdotal colleges, but by the people. The ''pontifex maximus'' and ''curio maximus'' were always, in the first ages of the republic, chosen by the people. (''Cic.'', ''Rull.'', 2, 7.—''Liv.'', 25, 5.—''Id.'', 27, 8.)\n\n{{sc|Domitĭa Gens}}, a celebrated plebeian family, divided into two branches, that of the Calvini and that of the Ahenobarbi. The Calvini attained to the consular office A.U.C. 422, the Ahenobarbi in 562. The latter, at length, in the person of Nero, became invested with imperial power; but with this emperor perished the male line of the Domitii. Domitian only belonged to this family through his mother Domitia.\n\n{{sc|Domitia}}, I. Lepida, aunt of Nero, was accused of ma-",
+   "c1s4": "gic and put to death (A.D. 54) through the intrigues of Agrippina, who was jealous of her influence over Nero. (''Tacit.'', ''Ann.'', 12, 64, ''seq.'')—II., or Domitilla, wife of Vespasian, by whom he had Titus and Domitian, and a daughter named Domitilla. She had been the mistress of a Roman knight, and passed for a freed woman; but she was declared of free birth on having been acknowledged by her father Flavius Liberalis, who held the situation of scribe to one of the quæstors. She died before Vespasian came to the throne. (''Sueton.'', ''Vit. Vespas.'', 3.)—III. Longina, daughter of the famous Corbulo, the general of Nero. She married Ælius Lamia, but was seduced by Domitian, and, after the birth of a daughter, publicly raised to the throne. Hardly, however, had the emperor elevated her to the station of Augusta, when his jealousy was alarmed by certain familiarities to which she admitted the pantomime Paris, and he drove her from his bed and palace.",
+   "c2s1": "The ascendency which she had acquired, however, over the vicious emperor, was too strong to be thus suddenly dissolved, and she was recalled to her former station. Domitia was concerned, it is thought, in the conspiracy by which the emperor lost his life. She died during the reign of Trajan. (''Sueton.'', ''Vit. Domit.'', 3.)\n\n{{sc|Domĭtiānus, Titus Flavius}}, the second son of Vespasian, born at Rome A.D. 51. Vespasian, well aware of his natural disposition, reposed no confidence in him during his whole reign. Domitian, however, accompanied his father and brother Titus in their triumph at the close of the Jewish war. Upon the death of Vespasian, he endeavoured to foment troubles in the empire, and share the succession with Titus. The latter, however, generously forgave him, treated him with great kindness, and made him his colleague in the consulship, always declaring to him that he intended him for his successor. Domitian is accused of hastening",
+   "c2s2": "the death of Titus by poison; a charge, however, not warranted by the circumstances of Titus’s death. The beginning of his reign was marked by moderation and a display of justice bordering upon severity. He affected great zeal for the reformation of public morals, and punished with death several persons guilty of adultery, as well as some vestals who had broken their vows. He completed several splendid buildings begun by Titus; among others, an odeum, or theatre for musical performances. The most important event of his reign was the conquest of Britain by Agricola; but Domitian grew jealous of that great commander’s reputation, and recalled him to Rome. His suspicious temper and his pusillanimity made him afraid of every man who was distinguished either by birth and connexions, or by merit and popularity, and he mercilessly sacrificed many to his fears, while his avarice led him to put to death a number of wealthy persons for the sake of their property. The usual pretext for these murders was the charge of conspiracy or treason; and thus",
+   "c2s3": "a numerous race of informers was created and maintained by this system of spoliation. His cruelty was united to a deep dissimulation, and in this particular he resembled Tiberius rather than Caligula or Nero. He either put to death or drove away from Rome the philosophers and men of letters; Epictetus was one of the exiled. He found, however, some flatterers among the poets, such as Martial, Silius Italicus, and Statius. The latter dedicated to him his ''Thebāis'' and",
+   "c2s4": "''Achillēis'', and commemorated the events of his reign in his ''Sylvæ''. But, in reality, the reign of Domitian was any other than favourable to the Roman arms, except in Britain. In Mœsia and Dacia, in Germany and Pannonia, the armies were defeated, and whole provinces lost. (''Tacitus'', ''Vit. Agric.'', 41.) Domitian himself went twice into Mœsia to oppose the Dacians, but, after several defeats, he concluded a disgraceful peace with their king Decebalus, whom he acknowledged as sovereign, and to whom he agreed to pay tribute, which was afterward discontinued by Trajan. And yet Domitian made a pompous report of his victories to the senate, and assumed the honours of a triumph. In the same manner he triumphed over the Cotti and Sarmatians, which made Pliny the younger say, that the triumphs of Domitian were always evidence of some advantages gained by the enemies of Rome. In A.D. 95, Domitian assumed the consulship for the seventeenth time, together with Flavius Clemens, who had married Domitilla, a relative of the",
+   "c2s5": "emperor. In that year a persecution of the Christians is recorded in the history of the Church; but it seems that it was not directed particularly against them, but against the Jews, with whom the Christians were then confounded by the Romans. Suetonius ascribes the proscriptions of the Jews, or those who lived after the manner of the Jews, and whom he styles “''improfessi'',” to the rapacity of Domitian. Flavius Clemens and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15143,
+    "output_tokens": 3171,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DOM||DOM}}</noinclude>omede and Ulysses, who, on the part of the Greeks, had been despatched on a similar expedition. Dolon, having betrayed to them the situation and plans of the Trojans, was put to death by Diomede for his treachery. (''Hom.'', ''Il.'', 10, 314.—''Virg.'', ''Æn.'', 12, 349.)\n\n{{sc|Dolonci}}, a people of Thrace. (''Herodot.'', 6, 34.—''Vid.'' Miltiades.)\n\n{{sc|Dolŏpes}}, a people of Thessaly, who appear to have been early established in that southeastern angle of Thessaly formed by the chain of Pindus, or rather Tymphrestus, on one side, and Mount Othrys, branching out of it, on the other. By the latter mountain they were separated from the Ænianes, who were in possession of the upper valley of the Sperchius; while to the west they bordered upon Phthiotis, with the inhabitants of which country they were connected as early as the siege of Troy. This we learn from Homer, who represents Phœnix, the Dolopian leader, as accompanying Achilles thither in the double capacity of preceptor and ally. (''Il.'', 9, 480.—''Pind.'', ''ap. Strab.'', 431.) The Dolopians, according to Pausanias and Harpocration, sent deputies to the Amphictyonic council. From Herodotus we learn, that they presented earth and water to Xerxes, and furnished some troops for the expedition undertaken by that monarch into Greece (7, 132 and 185). Xenophon, at a later period, enumerates them as subjects of Jason, tyrant of Pheræ. (''Hist. Gr.'', 6, 1.) Diodorus Siculus informs us that they took part in the Lamiac war (18, 11). We afterward find Dolopia a frequent subject of contention between the Ætolians, who had extended their dominion to the borders of this district, and the kings of Macedonia. Hence the frequent incursions made by the former people into this part of Thessaly when at war with the latter power. (''Liv.'', 31, 12.—''Id.'', 33, 34.—''Id.'', 36, 38.) Dolopia was finally conquered by Perseus, the last Macedonian monarch. The cantons of ''Thaumako'', ''Grituiano'', and part of ''Agrapha'', may be supposed to occupy the situation ascribed by ancient writers to the country of the Dolopians. (''Cramer’s Anc. Greece'', vol. 1, p. 416.)\n\n{{sc|Domitia Lex}}, ''de Sacerdotiis'', brought forward by Cn. Domitius Ahenobarbus, tribune of the commons, A.U.C. 650. It enacted that the ''pontifices'', ''augures'', and ''decemviri sacris faciendis'' should not be chosen by the sacerdotal colleges, but by the people. The ''pontifex maximus'' and ''curio maximus'' were always, in the first ages of the republic, chosen by the people. (''Cic.'', ''Rull.'', 2, 7.—''Liv.'', 25, 5.—''Id.'', 27, 8.)\n\n{{sc|Domitĭa Gens}}, a celebrated plebeian family, divided into two branches, that of the Calvini and that of the Ahenobarbi. The Calvini attained to the consular office A.U.C. 422, the Ahenobarbi in 562. The latter, at length, in the person of Nero, became invested with imperial power; but with this emperor perished the male line of the Domitii. Domitian only belonged to this family through his mother Domitia.\n\n{{sc|Domitia}}, I. Lepida, aunt of Nero, was accused of magic and put to death (A.D. 54) through the intrigues of Agrippina, who was jealous of her influence over Nero. (''Tacit.'', ''Ann.'', 12, 64, ''seq.'')—II., or Domitilla, wife of Vespasian, by whom he had Titus and Domitian, and a daughter named Domitilla. She had been the mistress of a Roman knight, and passed for a freed woman; but she was declared of free birth on having been acknowledged by her father Flavius Liberalis, who held the situation of scribe to one of the quæstors. She died before Vespasian came to the throne. (''Sueton.'', ''Vit. Vespas.'', 3.)—III. Longina, daughter of the famous Corbulo, the general of Nero. She married Ælius Lamia, but was seduced by Domitian, and, after the birth of a daughter, publicly raised to the throne. Hardly, however, had the emperor elevated her to the station of Augusta, when his jealousy was alarmed by certain familiarities to which she admitted the pantomime Paris, and he drove her from his bed and palace. The ascendency which she had acquired, however, over the vicious emperor, was too strong to be thus suddenly dissolved, and she was recalled to her former station. Domitia was concerned, it is thought, in the conspiracy by which the emperor lost his life. She died during the reign of Trajan. (''Sueton.'', ''Vit. Domit.'', 3.)\n\n{{sc|Domĭtiānus, Titus Flavius}}, the second son of Vespasian, born at Rome A.D. 51. Vespasian, well aware of his natural disposition, reposed no confidence in him during his whole reign. Domitian, however, accompanied his father and brother Titus in their triumph at the close of the Jewish war. Upon the death of Vespasian, he endeavoured to foment troubles in the empire, and share the succession with Titus. The latter, however, generously forgave him, treated him with great kindness, and made him his colleague in the consulship, always declaring to him that he intended him for his successor. Domitian is accused of hastening the death of Titus by poison; a charge, however, not warranted by the circumstances of Titus’s death. The beginning of his reign was marked by moderation and a display of justice bordering upon severity. He affected great zeal for the reformation of public morals, and punished with death several persons guilty of adultery, as well as some vestals who had broken their vows. He completed several splendid buildings begun by Titus; among others, an odeum, or theatre for musical performances. The most important event of his reign was the conquest of Britain by Agricola; but Domitian grew jealous of that great commander’s reputation, and recalled him to Rome. His suspicious temper and his pusillanimity made him afraid of every man who was distinguished either by birth and connexions, or by merit and popularity, and he mercilessly sacrificed many to his fears, while his avarice led him to put to death a number of wealthy persons for the sake of their property. The usual pretext for these murders was the charge of conspiracy or treason; and thus a numerous race of informers was created and maintained by this system of spoliation. His cruelty was united to a deep dissimulation, and in this particular he resembled Tiberius rather than Caligula or Nero. He either put to death or drove away from Rome the philosophers and men of letters; Epictetus was one of the exiled. He found, however, some flatterers among the poets, such as Martial, Silius Italicus, and Statius. The latter dedicated to him his ''Thebāis'' and ''Achillēis'', and commemorated the events of his reign in his ''Sylvæ''. But, in reality, the reign of Domitian was any other than favourable to the Roman arms, except in Britain. In Mœsia and Dacia, in Germany and Pannonia, the armies were defeated, and whole provinces lost. (''Tacitus'', ''Vit. Agric.'', 41.) Domitian himself went twice into Mœsia to oppose the Dacians, but, after several defeats, he concluded a disgraceful peace with their king Decebalus, whom he acknowledged as sovereign, and to whom he agreed to pay tribute, which was afterward discontinued by Trajan. And yet Domitian made a pompous report of his victories to the senate, and assumed the honours of a triumph. In the same manner he triumphed over the Cotti and Sarmatians, which made Pliny the younger say, that the triumphs of Domitian were always evidence of some advantages gained by the enemies of Rome. In A.D. 95, Domitian assumed the consulship for the seventeenth time, together with Flavius Clemens, who had married Domitilla, a relative of the emperor. In that year a persecution of the Christians is recorded in the history of the Church; but it seems that it was not directed particularly against them, but against the Jews, with whom the Christians were then confounded by the Romans. Suetonius ascribes the proscriptions of the Jews, or those who lived after the manner of the Jews, and whom he styles “''improfessi'',” to the rapacity of Domitian. Flavius Clemens and<noinclude><references/></noinclude>"
+}

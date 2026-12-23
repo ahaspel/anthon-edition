@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 790,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n789",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n789",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1359,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     37,
+     1,
+     2716,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     37,
+     191,
+     1373,
+     1131
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     37,
+     1131,
+     1373,
+     2159
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     37,
+     2159,
+     1373,
+     3228
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     37,
+     3228,
+     1373,
+     4309
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     186,
+     2716,
+     759
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     759,
+     2716,
+     1834
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     1834,
+     2716,
+     2808
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2808,
+     2716,
+     3823
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     3823,
+     2716,
+     4309
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     37,
+     4309,
+     2716,
+     4354
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LYCURGUS.||LYD}}",
+   "c1s1": "till the maturity of his ward and the birth of an heir should have removed every pretext for such imputations. Thus the prime of his life, notwithstanding the regret, and the repeated invitations of his countrymen, was spent in voluntary exile, which, however, he employed in maturing a plan, already conceived, for remedying the evils under which Sparta had long laboured, by a great change in its constitution and laws. With this view he visited many foreign lands, observed their institutions and manners, and conversed with their sages. Crete and the laws of Minos are said to have been the main object of his study, and a Cretan poet one of his instructers in the art of legislation. But the Egyptian priests likewise claimed him as their disciple; and reports were not wanting among the later Spartans, that he had penetrated as far as India, and had sat at the feet of the Bramins. On his return he found the",
+   "c1s2": "disorders of the state aggravated, and the need of a reform more generally felt. Having strengthened his authority with the sanction of the Delphic oracle, which declared his wisdom to transcend the common level of humanity, and having secured the aid of a numerous party among the leading men, who took up arms to support him, he successively procured the enactment of a series of solemn ordinances or compacts (''Rhetras''), by which the civil and military constitution of the commonwealth, the distribution of property, the education of the citizens, the rules of their daily intercourse and of their domestic life, were to be fixed on a hallowed and immutable basis. Many of these regulations roused a violent opposition, which even threatened the life of Lycurgus; but his fortitude and patience finally triumphed over all obstacles, and he lived to see his great idea, unfolded in all its beauty, begin its steady course, bearing on its front the marks of immortal vigour. His last action was to sacrifice himself to the",
+   "c1s3": "perpetuity of his work. He set out on a journey to Delphi, after having bound his countrymen by an oath to make no change in the laws before his return. When the last seal had been set to his institutions by the oracle, which foretold that Sparta should flourish as long as she adhered to them, having transmitted this prediction to his fellow-citizens, he resolved, in order that they might never be discharged from their oath, to die in a foreign land. The place and manner of his death are veiled in an obscurity befitting the character of the hero: the sacred soils of Delphi, of Crete, and of Elis, all claimed his tomb: the Spartans honoured him, to the latest times, with a temple and yearly sacrifices, as a god.—Such are the outlines of a story, which is too familiar to be cast away as an empty fiction, even if it should be admitted that no part of it can bear the scrutiny of a rigorous criticism. But the main question is, whether the view which it presents of the character of Lycurgus as a statesman is substantially correct: and in this respect",
+   "c1s4": "we should certainly be led to regard him in a very different light, if it should appear that the institutions which he is supposed to have collected with so much labour, and to have founded with so much difficulty, were in existence long before his birth; and not only in Crete, but in Sparta; nor in Sparta only, but in other Grecian states. And this we believe to have been the case with every important part of these institutions. As to most of those, indeed, which were common to Crete and Sparta, it seems scarcely to admit a doubt, and is equally evident, whether we acknowledge or deny that some settlements of the Dorians in Crete preceded the conquest of Peloponnesus. It was at Lyctus, a Laconian colony, as Aristotle informs us, that the institutions which Lycurgus was supposed to have taken for his model flourished longest in their original purity: and hence some of the ancients contended that they were transferred from Laconia to Crete; an argument which Ephorus thought to confute, by remarking, that Lycurgus lived five gen-",
+   "c2s1": "erations later than Athæmenes, who founded one of the Dorian colonies in the island. But, unless we imagine that each of these colonies produced its Minos or its Lycurgus, we must conclude that they merely retained what they brought with them from the mother country. Whether they found the same system established already in Crete, depends on the question whether a part of its population was already Dorian. On any other view, the general adoption of the laws of Minos in the Dorian cities of Crete, and",
+   "c2s2": "the tenacity with which Lyctus adhered to them, are facts unexplained and difficult to understand. The contemplation of the Spartan institutions themselves seems to justify the conclusion, that they were not so much a work of human art and forethought as a form of society, originally congenial to the character of the Dorian people, and to the situation in which they were placed by their new conquests; and in its leading features not even peculiar to this, or to any single branch of the Hellenic nation. This view of the subject may seem scarcely to leave room for the intervention of Lycurgus, and to throw some doubt on his individual existence: so that Hellanicus, who made no mention of him, and referred his institutions to Eurysthenes and Procles, would appear to have been much more correctly informed, or to have had a much clearer insight into the truth than the later historians, who ascribed everything Spartan to the more celebrated lawgiver. But, remarkable as this variation is, it cannot be allowed to outweigh the concurrent testi-",
+   "c2s3": "mony of the other ancient writers; from which we at least conclude, that Lycurgus was not an imaginary or symbolical person, but one whose name marks an important epoch in the history of his country. Through all the conflicting accounts of his life, we may distinguish one fact, which is unanimously attested, and seems independent of all minuter discrepances—that by him Sparta was delivered from the evils of anarchy or misrule, and that from this date she began a long period of tranquillity and order. (''Thirlwall’s History of Greece'', vol. 1, p. 293, ''seqq.'')—For an account of the legislation of Lycurgus, consult the article Sparta.\n\n{{sc|Lycus}}, a king of Bœotia, successor to his brother Nycteus, who left no male issue. He was intrusted with the government during the minority of Labdacus, the son of the daughter of Nycteus. (''Vid.'' Antiope.)\n\n{{sc|Lydĭa}}, a country of Asia Minor, situate between the waters of the Hermus and Mæander, to the north",
+   "c2s4": "and south, while to the east it was conterminous with the greater Phrygia. Within these limits was included the kingdom of the Lydian monarchs, before the conquests of Crœsus and of his ancestors had spread that name and dominion from the coast of Caria to the Euxine, and from the Mæander to the Halys. The celebrity of Crœsus, and his wealth and power, have certainly conferred on this part of Asia Minor a greater interest than any other portion of that extensive country possesses, Troas perhaps excepted; and we become naturally anxious to ascend from this state of opulence and dominion to the primitive and ruder period from which it drew its existence. In this inquiry, however, we are unfortunately little likely to succeed; the clew which real history affords us for tracing the fortunes of Lydia through the several dynasties soon fails, and we are left to the false and perplexing directions which fable and legendary stories supply. The sum of what we have is this: that Lydia, or that",
+   "c2s5": "portion of Asia Minor already specified, appears to have been governed, for a much greater space of time than any other part of that country, by a line of sovereigns, broken, it is true, into several dynasties, but continuing without interruption, it seems, for several centuries, and thus affording evidence of the higher civilization and prosperity of their empire.—Our sources of information respecting the history of Lydia are almost entirely derived from Herodotus, and the high",
+   "c0s1": "{{RunningHeader||772|}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    1243,
+    4306,
+    1377,
+    4360
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    1,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15460,
+    "output_tokens": 2712,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LYCURGUS.||LYD}}</noinclude>till the maturity of his ward and the birth of an heir should have removed every pretext for such imputations. Thus the prime of his life, notwithstanding the regret, and the repeated invitations of his countrymen, was spent in voluntary exile, which, however, he employed in maturing a plan, already conceived, for remedying the evils under which Sparta had long laboured, by a great change in its constitution and laws. With this view he visited many foreign lands, observed their institutions and manners, and conversed with their sages. Crete and the laws of Minos are said to have been the main object of his study, and a Cretan poet one of his instructers in the art of legislation. But the Egyptian priests likewise claimed him as their disciple; and reports were not wanting among the later Spartans, that he had penetrated as far as India, and had sat at the feet of the Bramins. On his return he found the disorders of the state aggravated, and the need of a reform more generally felt. Having strengthened his authority with the sanction of the Delphic oracle, which declared his wisdom to transcend the common level of humanity, and having secured the aid of a numerous party among the leading men, who took up arms to support him, he successively procured the enactment of a series of solemn ordinances or compacts (''Rhetras''), by which the civil and military constitution of the commonwealth, the distribution of property, the education of the citizens, the rules of their daily intercourse and of their domestic life, were to be fixed on a hallowed and immutable basis. Many of these regulations roused a violent opposition, which even threatened the life of Lycurgus; but his fortitude and patience finally triumphed over all obstacles, and he lived to see his great idea, unfolded in all its beauty, begin its steady course, bearing on its front the marks of immortal vigour. His last action was to sacrifice himself to the perpetuity of his work. He set out on a journey to Delphi, after having bound his countrymen by an oath to make no change in the laws before his return. When the last seal had been set to his institutions by the oracle, which foretold that Sparta should flourish as long as she adhered to them, having transmitted this prediction to his fellow-citizens, he resolved, in order that they might never be discharged from their oath, to die in a foreign land. The place and manner of his death are veiled in an obscurity befitting the character of the hero: the sacred soils of Delphi, of Crete, and of Elis, all claimed his tomb: the Spartans honoured him, to the latest times, with a temple and yearly sacrifices, as a god.—Such are the outlines of a story, which is too familiar to be cast away as an empty fiction, even if it should be admitted that no part of it can bear the scrutiny of a rigorous criticism. But the main question is, whether the view which it presents of the character of Lycurgus as a statesman is substantially correct: and in this respect we should certainly be led to regard him in a very different light, if it should appear that the institutions which he is supposed to have collected with so much labour, and to have founded with so much difficulty, were in existence long before his birth; and not only in Crete, but in Sparta; nor in Sparta only, but in other Grecian states. And this we believe to have been the case with every important part of these institutions. As to most of those, indeed, which were common to Crete and Sparta, it seems scarcely to admit a doubt, and is equally evident, whether we acknowledge or deny that some settlements of the Dorians in Crete preceded the conquest of Peloponnesus. It was at Lyctus, a Laconian colony, as Aristotle informs us, that the institutions which Lycurgus was supposed to have taken for his model flourished longest in their original purity: and hence some of the ancients contended that they were transferred from Laconia to Crete; an argument which Ephorus thought to confute, by remarking, that Lycurgus lived five generations later than Athæmenes, who founded one of the Dorian colonies in the island. But, unless we imagine that each of these colonies produced its Minos or its Lycurgus, we must conclude that they merely retained what they brought with them from the mother country. Whether they found the same system established already in Crete, depends on the question whether a part of its population was already Dorian. On any other view, the general adoption of the laws of Minos in the Dorian cities of Crete, and the tenacity with which Lyctus adhered to them, are facts unexplained and difficult to understand. The contemplation of the Spartan institutions themselves seems to justify the conclusion, that they were not so much a work of human art and forethought as a form of society, originally congenial to the character of the Dorian people, and to the situation in which they were placed by their new conquests; and in its leading features not even peculiar to this, or to any single branch of the Hellenic nation. This view of the subject may seem scarcely to leave room for the intervention of Lycurgus, and to throw some doubt on his individual existence: so that Hellanicus, who made no mention of him, and referred his institutions to Eurysthenes and Procles, would appear to have been much more correctly informed, or to have had a much clearer insight into the truth than the later historians, who ascribed everything Spartan to the more celebrated lawgiver. But, remarkable as this variation is, it cannot be allowed to outweigh the concurrent testimony of the other ancient writers; from which we at least conclude, that Lycurgus was not an imaginary or symbolical person, but one whose name marks an important epoch in the history of his country. Through all the conflicting accounts of his life, we may distinguish one fact, which is unanimously attested, and seems independent of all minuter discrepances—that by him Sparta was delivered from the evils of anarchy or misrule, and that from this date she began a long period of tranquillity and order. (''Thirlwall’s History of Greece'', vol. 1, p. 293, ''seqq.'')—For an account of the legislation of Lycurgus, consult the article Sparta.\n\n{{sc|Lycus}}, a king of Bœotia, successor to his brother Nycteus, who left no male issue. He was intrusted with the government during the minority of Labdacus, the son of the daughter of Nycteus. (''Vid.'' Antiope.)\n\n{{sc|Lydĭa}}, a country of Asia Minor, situate between the waters of the Hermus and Mæander, to the north and south, while to the east it was conterminous with the greater Phrygia. Within these limits was included the kingdom of the Lydian monarchs, before the conquests of Crœsus and of his ancestors had spread that name and dominion from the coast of Caria to the Euxine, and from the Mæander to the Halys. The celebrity of Crœsus, and his wealth and power, have certainly conferred on this part of Asia Minor a greater interest than any other portion of that extensive country possesses, Troas perhaps excepted; and we become naturally anxious to ascend from this state of opulence and dominion to the primitive and ruder period from which it drew its existence. In this inquiry, however, we are unfortunately little likely to succeed; the clew which real history affords us for tracing the fortunes of Lydia through the several dynasties soon fails, and we are left to the false and perplexing directions which fable and legendary stories supply. The sum of what we have is this: that Lydia, or that portion of Asia Minor already specified, appears to have been governed, for a much greater space of time than any other part of that country, by a line of sovereigns, broken, it is true, into several dynasties, but continuing without interruption, it seems, for several centuries, and thus affording evidence of the higher civilization and prosperity of their empire.—Our sources of information respecting the history of Lydia are almost entirely derived from Herodotus, and the high\n\n{{RunningHeader||772|}}<noinclude><references/></noinclude>"
+}

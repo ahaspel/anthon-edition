@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 660,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n659",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n659",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1315,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     200,
+     2,
+     2716,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     185,
+     1415,
+     1133
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     1133,
+     1415,
+     2162
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     2162,
+     1415,
+     3182
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     3182,
+     1415,
+     4136
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     200,
+     4136,
+     1415,
+     4482
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     186,
+     2716,
+     1243
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1243,
+     2716,
+     1996
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1996,
+     2716,
+     2964
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2964,
+     2716,
+     4039
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     4039,
+     2716,
+     4482
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HOMERUS.||HOMERUS.}}",
+   "c1s1": "a poet of Colophon; and of another very celebrated one by Aristotle, which edition Alexander is said to have himself corrected and kept in a very precious casket, taken among the spoils of the camp of Darius. This edition was called ἡ ἐκ τοῦ νάρθηκος. The editions by any known individual were called αἱ κατ’ ἄνδρα, to distinguish them from several editions existing in different cities, but not attributed to any particular editors. These latter were called αἱ κατὰ πόλεις, or αἱ ἐκ πόλεων. The Massiliotic, Chian, Argive, Sinopic, Cyprian, and Cretan are mentioned. There are three other names very conspicuous among the multitude of critics, and commentators, and editors of the Iliad in subsequent times; these are Zenodotus, Aristophanes, the inventor of accents, and Aristarchus. This last celebrated man lived in the reign of Ptolemy Philometor, B.C. 150, and, after a collation of all the",
+   "c1s2": "copies then existing, he published a new edition, or Διόρθωσις, of the Iliad, divided into books, the text of which, according to the general opinion of critics, has finally prevailed as the genuine diction of Homer. (''Coleridge'', ''Introduction'', &c., p. 37–55.) In the preface to Gronovius' Thesaurus (vol. 5), there is a particular and curious account of the manner in which Pisistratus put together the poems of Homer. It is taken from the Commentary of Diomedes Scholasticus on the grammar of Dionysius the Thracian, and was first published in the original Greek by Bekker, in the second vol. of his ''Anecdota Græca'' (p. 767, ''seqq.''). It is in substance as follows: The poems of Homer were in a fragmentary state, in different hands. One man had a hundred verses; another two hundred; a third a thousand, &c. Thereupon Pisistratus, not being able to find the poems entire, proclaimed all over Greece, that whoever brought to him verses of Homer, should receive so much for each line. All",
+   "c1s3": "who brought any received the promised reward, even those who brought lines which he had already obtained from others. Sometimes people brought him verses of their own for those of Homer, now marked with an obelus (τοὺς νῦν ὀβελιζομένους). After having thus made a collection, he employed 72 grammarians to put together the verses of Homer in the manner they thought best. After each had separately arranged the verses, he brought them all together, and made each show to the whole his own particular work. Having all in a body examined carefully and impartially, they with one accord gave the preference to the compositions of Aristarchus and Zenodotus, and determined still farther, that the former had made the better one of the two. (''Bekker'', ''Anec. Græc.'', ''l. c.'')\n\n{{c|''Iliad and Odyssey.''}}\n\nFor an account of these two poems, and the discussions connected with them, consult the articles ''Ilias''",
+   "c1s4": "and ''Odyssea.'' The remainder of our remarks on the present occasion will be confined to a brief consideration of a few minor productions that are commonly attributed to Homer.\n\n{{c|1. ''Margites.''}}\n\nThis poem, which was a satire upon some strenuous blockhead, as the name implies, does not now exist; but it was so famous in former times that it seems proper to select it for a slight notice from among the score of lost works attributed to the hand of Homer. It is said by Harpocration that Callimachus admired the Margites, and Dio Chrysostom says (''Diss.'' 53) that Zeno the philosopher wrote a commentary on it. A genuine verse, taken from this poem, is well known:\n<poem>\nΠόλλ’ ἠπίστατο ἔργα, κακῶς δ’ἠπίστατο πάντα.\n“''For much he knew, but everything knew ill.''”\n</poem>",
+   "c1s5": "Two other lines in the same strain are preserved by Aristotle, and one less peculiar is found in the scholiast to the Birds of Aristophanes (v. 914). By",
+   "c2s1": "others, however, the Margites was attributed to Pigres; and Knight is of opinion, from the use of the augment in the few lines still preserved, that it was the work of an Athenian earlier than the time of Xerxes, but long after the lowest time of the composition of the Iliad. (''Coleridge'', ''Introduction'', &c., p. 180.)\n\n2. ''Batrachomyomachia.''\n\n“The Battle of the Frogs and Mice” is a short mock-heroic poem of ancient date. The text varies in different editions, and is obviously disturbed and corrupt to a great degree. It is commonly said to have been a juvenile essay of Homer’s genius; but others have attributed it to the same Pigres mentioned above, whose reputation for humour seems to have invited the appropriation of any piece of ancient wit, the author of which was uncertain. So little did the Greeks, before the era of the Ptolemies, know or",
+   "c2s2": "care about that department of criticism which is employed in determining the genuineness of ancient writings. As to this little poem being a youthful prolusion of Homer’s, it seems sufficient to say, that from the beginning to the end it is a plain and palpable parody, not only of the general spirit, but of numerous passages of the Iliad itself; and, even if no such intention to parody were discoverable in it, the objection would still remain, that, to suppose a work of mere burlesque to be the primary effort of poetry in a simple age, seems to reverse that order in the development of national taste, which the history of every other people in Europe and of many in Asia has almost ascertained to be a law of the human mind. It is in a state",
+   "c2s3": "of society much more refined and permanent than that described in the Iliad, that any popularity would attend such a ridicule of war and the gods as is contained in this poem; and the fact of there having existed three other poems of the same kind, attributed, for aught we can see, with as much reason to Homer, is a strong inducement to believe that none of them were in reality of the Homeric age. Knight infers, from the usage of the word δέλτος, as a writing tablet, instead of διφθέρα or a skin, which, according to Herodotus (5, 58), was the material employed by the Asiatic Greeks for that purpose, that this poem was another offspring of Attic ingenuity; and, generally, that the familiar mention of the cock (v. 191) is a strong argument against so ancient a date for its composition.\n\n{{c|3. ''Hymns.''}}",
+   "c2s4": "¶\nThe Homeric Hymns, including the hymn to Ceres and the fragment to Bacchus, which were discovered in the last century at Moscow, and edited by Ruhnken, amount to thirty-three; but with the exception of those to Apollo, Mercury, Venus, and Ceres, they are so short as not to consist of more than about three hundred and fifty lines in all. Almost all modern critics, with the eminent exception of Hermann, deny that any of these hymns belong to Homer. Nevertheless, it is certain that they are of high antiquity, and were commonly attributed by the ancients to Homer with almost as much confidence as the Iliad and Odyssey. Thucydides (3, 104) quotes a passage from the Hymn to Apollo, and alleges the authority of Homer, whom he expressly takes to be the writer, to prove an historical remark; and Diodorus Siculus (3, 66; 4, 2), Pausanias (2, 4), and many other ancient authors, cite different verses from these hymns, and always treat them as genuine Homeric remains. On the other hand, in the Life under the name of Plutarch, nothing",
+   "c2s5": "is allowed to be genuine but the Iliad and Odyssey; Athenæus (1, 19) suspects one of the Homeridæ or Homeric rhapsodists to be the author of the Hymn to Apollo; and the scholiast to Pindar (''Nem.'' 2) testifies, that one Cynæthus, a Chian rhapsodist, who flourished"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15059,
+    "output_tokens": 3461,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HOMERUS.||HOMERUS.}}</noinclude>a poet of Colophon; and of another very celebrated one by Aristotle, which edition Alexander is said to have himself corrected and kept in a very precious casket, taken among the spoils of the camp of Darius. This edition was called ἡ ἐκ τοῦ νάρθηκος. The editions by any known individual were called αἱ κατ’ ἄνδρα, to distinguish them from several editions existing in different cities, but not attributed to any particular editors. These latter were called αἱ κατὰ πόλεις, or αἱ ἐκ πόλεων. The Massiliotic, Chian, Argive, Sinopic, Cyprian, and Cretan are mentioned. There are three other names very conspicuous among the multitude of critics, and commentators, and editors of the Iliad in subsequent times; these are Zenodotus, Aristophanes, the inventor of accents, and Aristarchus. This last celebrated man lived in the reign of Ptolemy Philometor, B.C. 150, and, after a collation of all the copies then existing, he published a new edition, or Διόρθωσις, of the Iliad, divided into books, the text of which, according to the general opinion of critics, has finally prevailed as the genuine diction of Homer. (''Coleridge'', ''Introduction'', &c., p. 37–55.) In the preface to Gronovius' Thesaurus (vol. 5), there is a particular and curious account of the manner in which Pisistratus put together the poems of Homer. It is taken from the Commentary of Diomedes Scholasticus on the grammar of Dionysius the Thracian, and was first published in the original Greek by Bekker, in the second vol. of his ''Anecdota Græca'' (p. 767, ''seqq.''). It is in substance as follows: The poems of Homer were in a fragmentary state, in different hands. One man had a hundred verses; another two hundred; a third a thousand, &c. Thereupon Pisistratus, not being able to find the poems entire, proclaimed all over Greece, that whoever brought to him verses of Homer, should receive so much for each line. All who brought any received the promised reward, even those who brought lines which he had already obtained from others. Sometimes people brought him verses of their own for those of Homer, now marked with an obelus (τοὺς νῦν ὀβελιζομένους). After having thus made a collection, he employed 72 grammarians to put together the verses of Homer in the manner they thought best. After each had separately arranged the verses, he brought them all together, and made each show to the whole his own particular work. Having all in a body examined carefully and impartially, they with one accord gave the preference to the compositions of Aristarchus and Zenodotus, and determined still farther, that the former had made the better one of the two. (''Bekker'', ''Anec. Græc.'', ''l. c.'')\n\n{{c|''Iliad and Odyssey.''}}\n\nFor an account of these two poems, and the discussions connected with them, consult the articles ''Ilias'' and ''Odyssea.'' The remainder of our remarks on the present occasion will be confined to a brief consideration of a few minor productions that are commonly attributed to Homer.\n\n{{c|1. ''Margites.''}}\n\nThis poem, which was a satire upon some strenuous blockhead, as the name implies, does not now exist; but it was so famous in former times that it seems proper to select it for a slight notice from among the score of lost works attributed to the hand of Homer. It is said by Harpocration that Callimachus admired the Margites, and Dio Chrysostom says (''Diss.'' 53) that Zeno the philosopher wrote a commentary on it. A genuine verse, taken from this poem, is well known:\n<poem>\nΠόλλ’ ἠπίστατο ἔργα, κακῶς δ’ἠπίστατο πάντα.\n“''For much he knew, but everything knew ill.''”\n</poem>\nTwo other lines in the same strain are preserved by Aristotle, and one less peculiar is found in the scholiast to the Birds of Aristophanes (v. 914). By others, however, the Margites was attributed to Pigres; and Knight is of opinion, from the use of the augment in the few lines still preserved, that it was the work of an Athenian earlier than the time of Xerxes, but long after the lowest time of the composition of the Iliad. (''Coleridge'', ''Introduction'', &c., p. 180.)\n\n2. ''Batrachomyomachia.''\n\n“The Battle of the Frogs and Mice” is a short mock-heroic poem of ancient date. The text varies in different editions, and is obviously disturbed and corrupt to a great degree. It is commonly said to have been a juvenile essay of Homer’s genius; but others have attributed it to the same Pigres mentioned above, whose reputation for humour seems to have invited the appropriation of any piece of ancient wit, the author of which was uncertain. So little did the Greeks, before the era of the Ptolemies, know or care about that department of criticism which is employed in determining the genuineness of ancient writings. As to this little poem being a youthful prolusion of Homer’s, it seems sufficient to say, that from the beginning to the end it is a plain and palpable parody, not only of the general spirit, but of numerous passages of the Iliad itself; and, even if no such intention to parody were discoverable in it, the objection would still remain, that, to suppose a work of mere burlesque to be the primary effort of poetry in a simple age, seems to reverse that order in the development of national taste, which the history of every other people in Europe and of many in Asia has almost ascertained to be a law of the human mind. It is in a state of society much more refined and permanent than that described in the Iliad, that any popularity would attend such a ridicule of war and the gods as is contained in this poem; and the fact of there having existed three other poems of the same kind, attributed, for aught we can see, with as much reason to Homer, is a strong inducement to believe that none of them were in reality of the Homeric age. Knight infers, from the usage of the word δέλτος, as a writing tablet, instead of διφθέρα or a skin, which, according to Herodotus (5, 58), was the material employed by the Asiatic Greeks for that purpose, that this poem was another offspring of Attic ingenuity; and, generally, that the familiar mention of the cock (v. 191) is a strong argument against so ancient a date for its composition.\n\n{{c|3. ''Hymns.''}}\n\nThe Homeric Hymns, including the hymn to Ceres and the fragment to Bacchus, which were discovered in the last century at Moscow, and edited by Ruhnken, amount to thirty-three; but with the exception of those to Apollo, Mercury, Venus, and Ceres, they are so short as not to consist of more than about three hundred and fifty lines in all. Almost all modern critics, with the eminent exception of Hermann, deny that any of these hymns belong to Homer. Nevertheless, it is certain that they are of high antiquity, and were commonly attributed by the ancients to Homer with almost as much confidence as the Iliad and Odyssey. Thucydides (3, 104) quotes a passage from the Hymn to Apollo, and alleges the authority of Homer, whom he expressly takes to be the writer, to prove an historical remark; and Diodorus Siculus (3, 66; 4, 2), Pausanias (2, 4), and many other ancient authors, cite different verses from these hymns, and always treat them as genuine Homeric remains. On the other hand, in the Life under the name of Plutarch, nothing is allowed to be genuine but the Iliad and Odyssey; Athenæus (1, 19) suspects one of the Homeridæ or Homeric rhapsodists to be the author of the Hymn to Apollo; and the scholiast to Pindar (''Nem.'' 2) testifies, that one Cynæthus, a Chian rhapsodist, who flourished<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,141 @@
+{
+ "volume": 1,
+ "page_number": 1024,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1023",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1023",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1296,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     208,
+     0,
+     2716,
+     227
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     227,
+     1435,
+     1237
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     1237,
+     1435,
+     2213
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     2213,
+     1435,
+     3294
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     3294,
+     1435,
+     3997
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     208,
+     3997,
+     1435,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     223,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PER||PER}}",
+   "c1s1": "part, and envious of the fame and successes of his leader, he conspired against him, along with others of his officers. Sertorius was assassinated by the conspirators at a banquet, and Perpenna took the command of the forces; but he soon showed his utter incapacity, and was defeated by Pompey and put to death. (''Plut.'', ''Vit. Sertor.'')\n\n{{sc|Perrhæbĭa}}, a district of Thessaly. Strabo, in his critical examination of the Homeric geography of Thessaly, affirms, that the lower valley of the Peneus, as far as the sea, had been first occupied by the Perrhæbi, an ancient tribe, apparently of Pelasgic origin. (''Simonid. ap. Strab.'', 441.) On the northern bank of the great Thessalian river, they had peopled also the mountainous tract bordering on the Macedonian districts of Elimiotis and Pieria, while to the south they stretched along the base of Mount Ossa, as far as the shores of Lake Bœbeïs. These possessions were,",
+   "c1s2": "however, in course of time, wrested from them by the Lapithæ, another Pelasgic nation, whose original abode seems to have been in the vales of Ossa and the Magnesian district. Yielding to these more powerful invaders, the greater part of the Perrhæbi retired, as Strabo informs us, towards Dolopia and the ridge of Pindus; but some still occupied the valleys of Olympus, while those who remained in the plains became incorporated with the Lapithæ, under the common name of Pelasgiotæ. (''Strab.'', 439.) The Perrhæbi are noticed in the catalogue of Homer among the Thessalian clans who fought at the siege of Troy. (''Il.'', 2, 794.) Their antiquity is also attested by the fact of their being enrolled among the Amphictyonic states. As their territory lay on the borders of Macedonia, and comprised all the defiles by which it was possible for an army to enter Thessaly from that province, or return from thence into Macedonia, it became a frequent",
+   "c1s3": "thoroughfare for the troops of different nations. The country occupied by them seems to have been situated chiefly in the valley of the river Titaresius, now ''Saranta Poros.'' (''Cramer’s Anc. Greece'', vol. 1, p. 363, ''seqq''.)\n\n{{sc|Persæ}}, the inhabitants of Persia. (''Vid.'' Persia.)\n\n{{sc|Persephōne}}, the Greek name of Proserpina. (''Vid.'' Proserpina.)\n\n{{sc|Persepŏlis}}, a celebrated city, situate in the royal province of Persis, about twenty stadia from the river Araxes. It is mentioned by Greek writers after the time of Alexander as the capital of Persia. The name, however, does not occur in Herodotus, Ctesias, Xenophon, or Nehemiah, who were well acquainted with the other principal cities of the Persian empire, and make frequent mention of Susa, Babylon, and Ecbatana. Their silence may be accounted for by the fact that Persepolis never appears to have been a place of residence for the Persian kings, though we must conclude, from the account of Arrian and other writers, that it was",
+   "c1s4": "from the most ancient times regarded as the capital of the empire. The kings of Persia appear to have been buried here or at Pasargadæ. There was at Persepolis a magnificent palace, which, at the time of Alexander’s conquest, was full of immense treasures, that had accumulated there since the time of Cyrus. (''Diod. Sic.'', 17, 71.—''Strab.'', 729.) We know scarcely anything of the history of Persepolis. The palace of the Persian kings was burned by Alexander (''Arrian'', 3, 18.—''Curt.'', 5, 7.—''Strab.'', 729.—''Diod. Sic.'', 17, 70), and Persepolis was plundered by the Macedonian soldiers in retaliation, according to Diodorus Siculus (17, 69), for the cruelties inflicted by the Persians upon the",
+   "c1s5": "Greek prisoners that had fallen into their hands; for Alexander had met, in his approach to the city, with a body of about 800 Greek captives shamefully mutilated. Curtius, after speaking of the plundering of Persepolis, states that Alexander, while under the influence of wine, was instigated by Thaïs, the courtesan, to set fire to the royal palace, an account in which Diodorus",
+   "c2s1": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {
+   "c2s1": "errored: ErrorResponse(error=InvalidRequestError(message='messages.0.content.0.image.source.base64: image exceeds 10 MB maximum: 10609512 bytes > 10485760 bytes', type='invalid_request_error', details=None), request_id=None, type='error')"
+  },
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 78,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 7785,
+    "output_tokens": 1525,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 19002
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PER||PER}}</noinclude>part, and envious of the fame and successes of his leader, he conspired against him, along with others of his officers. Sertorius was assassinated by the conspirators at a banquet, and Perpenna took the command of the forces; but he soon showed his utter incapacity, and was defeated by Pompey and put to death. (''Plut.'', ''Vit. Sertor.'')\n\n{{sc|Perrhæbĭa}}, a district of Thessaly. Strabo, in his critical examination of the Homeric geography of Thessaly, affirms, that the lower valley of the Peneus, as far as the sea, had been first occupied by the Perrhæbi, an ancient tribe, apparently of Pelasgic origin. (''Simonid. ap. Strab.'', 441.) On the northern bank of the great Thessalian river, they had peopled also the mountainous tract bordering on the Macedonian districts of Elimiotis and Pieria, while to the south they stretched along the base of Mount Ossa, as far as the shores of Lake Bœbeïs. These possessions were, however, in course of time, wrested from them by the Lapithæ, another Pelasgic nation, whose original abode seems to have been in the vales of Ossa and the Magnesian district. Yielding to these more powerful invaders, the greater part of the Perrhæbi retired, as Strabo informs us, towards Dolopia and the ridge of Pindus; but some still occupied the valleys of Olympus, while those who remained in the plains became incorporated with the Lapithæ, under the common name of Pelasgiotæ. (''Strab.'', 439.) The Perrhæbi are noticed in the catalogue of Homer among the Thessalian clans who fought at the siege of Troy. (''Il.'', 2, 794.) Their antiquity is also attested by the fact of their being enrolled among the Amphictyonic states. As their territory lay on the borders of Macedonia, and comprised all the defiles by which it was possible for an army to enter Thessaly from that province, or return from thence into Macedonia, it became a frequent thoroughfare for the troops of different nations. The country occupied by them seems to have been situated chiefly in the valley of the river Titaresius, now ''Saranta Poros.'' (''Cramer’s Anc. Greece'', vol. 1, p. 363, ''seqq''.)\n\n{{sc|Persæ}}, the inhabitants of Persia. (''Vid.'' Persia.)\n\n{{sc|Persephōne}}, the Greek name of Proserpina. (''Vid.'' Proserpina.)\n\n{{sc|Persepŏlis}}, a celebrated city, situate in the royal province of Persis, about twenty stadia from the river Araxes. It is mentioned by Greek writers after the time of Alexander as the capital of Persia. The name, however, does not occur in Herodotus, Ctesias, Xenophon, or Nehemiah, who were well acquainted with the other principal cities of the Persian empire, and make frequent mention of Susa, Babylon, and Ecbatana. Their silence may be accounted for by the fact that Persepolis never appears to have been a place of residence for the Persian kings, though we must conclude, from the account of Arrian and other writers, that it was from the most ancient times regarded as the capital of the empire. The kings of Persia appear to have been buried here or at Pasargadæ. There was at Persepolis a magnificent palace, which, at the time of Alexander’s conquest, was full of immense treasures, that had accumulated there since the time of Cyrus. (''Diod. Sic.'', 17, 71.—''Strab.'', 729.) We know scarcely anything of the history of Persepolis. The palace of the Persian kings was burned by Alexander (''Arrian'', 3, 18.—''Curt.'', 5, 7.—''Strab.'', 729.—''Diod. Sic.'', 17, 70), and Persepolis was plundered by the Macedonian soldiers in retaliation, according to Diodorus Siculus (17, 69), for the cruelties inflicted by the Persians upon the Greek prisoners that had fallen into their hands; for Alexander had met, in his approach to the city, with a body of about 800 Greek captives shamefully mutilated. Curtius, after speaking of the plundering of Persepolis, states that Alexander, while under the influence of wine, was instigated by Thaïs, the courtesan, to set fire to the royal palace, an account in which Diodorus<noinclude><references/></noinclude>"
+}

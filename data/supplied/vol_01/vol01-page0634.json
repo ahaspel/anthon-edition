@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 634,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n633",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n633",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1397,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     11,
+     2716,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     182,
+     1382,
+     1248
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1248,
+     1382,
+     2329
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2329,
+     1382,
+     3028
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3028,
+     1382,
+     3511
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3511,
+     1382,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     186,
+     2716,
+     1250
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     1250,
+     2716,
+     2320
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     2320,
+     2716,
+     3079
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3079,
+     2716,
+     3826
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3826,
+     2716,
+     4359
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HESYCHIUS.||HET}}",
+   "c1s1": "whether the glossary which has reached us under the name of this writer be really his, or whether it be not merely an abridgment of his work. What has inclined some to favour the latter opinion is the circumstance of the citations being omitted. Others think, and with some appearance of reason, that this lexicon was originally a small volume, and that the numerous biblical glosses which are at present found in it have been intercalated by the copyists, who have taken the remarks made in the margin by the possessors of manuscripts for portions of the text itself. However this may be, the work of Hesychius is very important towards acquiring a full knowledge of the Greek language. It has preserved for us a large number of passages from poets, orators, historians, and physicians, whose works are lost. Hesychius explains, moreover, various words that depart from the ordinary usage of the Greek tongue, as well as terms used in sacrifices, gymnastic encounters, &c. And yet it must be acknowledged",
+   "c1s2": "that his text is in a most corrupt state, and that when he is a solitary witness his testimony ought to be received with caution. (''Mus. Crit.'', vol. 1, p. 503.) The work, in fact, has all the appearance of rough notes, put down in the course of reading, rather than of a finished production. It was not known until the sixteenth century. Only one MS., in the library of St. Mark, at Venice, is said to be preserved, and that is full of abbreviations, and has many erasures; which accounts for the great corruption of the text, in spite of the labours of many able editors. It appears, however, that in the seventeenth century there existed a second manuscript in the Florence library. (''Ebert’s Bibliogr. Lexicon'', vol. 1, p. 772.)—The best edition of Hesychius is that of Alberti, completed by Ruhnken, ''Lugd. Bat.'', 1746–1776, 2 vols. fol. It is to be regretted, however, that Alberti could not avail himself of the valuable MS. notes of Bentley on this lexicographer.—The ''editio princeps'' of Hesychius was published by the elder Aldus, ''Venice'', 1514, fol., under the",
+   "c1s3": "care of Marcus Musurus. The manuscript followed was the Venice one. This, however, being, as we have already remarked, very difficult to decipher, and in other respects extremely inaccurate, Musurus took great pains to correct and restore it. This is often done with intelligence and success; but often also he deceives himself in his corrections, and in general treats his original in too arbitrary a manner. Schow, of Copenhagen, being at Venice, collated the manuscript with the edition of Alberti, and took note of all the variations. He published this collation at Leipsic, 1792, 8vo, under the title, “''Hesychii Lexicon ex cod. Ms. bibliothecæ S. Marci restitutum, et ab omnibus''",
+   "c1s4": "''Musuri correctionibus repurgatum.''” By the help of this volume, the possessor of any edition of Hesychius, for they are all based upon this manuscript, can make the necessary corrections. The glosses, taken from the Scriptures, that are found in Hesychius, were collected and published by J. C. G. Ernesti, ''Lips.'', 1785, 8vo. We may regard as the second volume of this production the work published by Ernesti in 1786, 8vo, under the title, “''Suidæ et Phavorini Glossæ sa-''",
+   "c1s5": "''cræ'',” in which are found two hundred and twenty-nine glosses of Hesychius, forgotten in the first volume. To this may be joined the work of Schleusner, ''Observat. in Suid. et Hesych.'', ''Wittemb.'', 1810, 4to. Among the subsidiary works that illustrate Hesychius, may be mentioned Toup’s Emendations (''Toupii Emendationes in Suidam et Hesychium'', ''Oxon.'', 1790, 4 vols. 8vo), and the Dissertation of Ranke (''De Lexici Hesychiani vera origine et genuina forma commentatio'', ''Lips.'', 1831, 8vo).—III. A native of Miletus, surnamed, by reason of the office with which he was invested, ''Illustris'' (“Illustrious”). He is supposed to have lived under the emperors Justin and Justinian, and was the author of a chronicle (Ἱστορικὸν ὡς ἐν συνόψει κοσμικῆς ἱστορίας), from Belus king of Assyria to the",
+   "c2s1": "end of the reign of Anastasius I. This work, embracing the history of 1190 years, was divided into six sections or epochs (τμήματα), viz., 1. Events anterior to the Trojan war. 2. From this latter period to the building of Rome. 3. From the building of Rome to the abolition of royalty in that city. 4. From the latter period to the death of Julius Cæsar. 5. From the death of Cæsar to the reign of Constantine the Great. 6. From the latter period to the death of Anastasius I. The last section, of which we have a valuable fragment remaining, entitled Πάτρια Κωνσταντινουπόλεως (“Of the origin of Constantinople”), served as an aid to George Codinus in his description of this city. Hesychius also composed Memoirs on the reign of Justinian the elder (Ἑτέρα βίβλος, ἐν ᾗ περιέχεται τὰ Ἰουστίνου πραχθέντα). This work has entirely perished. The fragment of Hesychius, mentioned above, has been published under the name of Codinus by Douza, ''Heidelb.'', 1596, 8vo. Hesychius also wrote",
+   "c2s2": "an Onomasticon, or Table of Men distinguished in the various branches of knowledge (Πίναξ τῶν ἐν παιδείᾳ ὀνομαστῶν), of which Suidas professes to have availed himself. We have likewise, under the name of Hesychius, a small work entitled Περὶ τῶν παιδείᾳ διαλαμψάντων σοφῶν, “Of Philosophers celebrated for their learning.” It is nothing more than a very careless compilation either from Diogenes Laertius, or from the lost Onomasticon of the writer whom we are at present considering. It contains, however, some things which are not found elsewhere, and this serves to stamp a certain value on the work. The latest and best edition of these two works is that of Orellius, ''Lips.'', 1820, 8vo.—IV. A native of Jerusalem, who died about 428 A.D. He was a priest, and wrote an ecclesiastical nistory, which is lost.—V. This name was also borne by many other ecclesiastics, among whom are reckoned several martyrs. (Consult ''Fabricius'', ''Bibl. Græc.'', lib. 5, c. 5, and the ''Prolegomena'' to Alberti’s edition of the Lexicon of Hesychius.)",
+   "c2s3": "¶\n{{sc|Hetrurĭa}} (more commonly {{sc|Etrurĭa}}), a celebrated country of Italy, lying to the west and north of the Tiber. Of all the nations of Italy, none appear to have such claims on our notice as that of the Etrurians. The origin of this nation, however, was involved in a degree of uncertainty at the time when the earliest of our ancient historians wrote, which was hardly to have been expected, considering their extended dominion, their immemorial possession of an alphabet, the existence among them of a sacerdotal caste, and their acknowledged superiority in civilization to all their European contemporaries except the Greeks. Their subsequent history is chiefly known from their connexion with other nations; for,",
+   "c2s4": "never having cultivated their language so as to attain to the possession of a literature, their writings have long since perished; and what they recorded on brass or marble is far less intelligible than the hieroglyphics of Egypt. Even in ancient times it was a disputed question whether the Etrurians were Pelasgi from Greece, or Lydians from Asia, or indigenous in Italy. According to Herodotus (1, 94), the Lydians ought to be considered as the parent stock of the Etrurian nation. The former had a tradition among them, that a great famine arose in Lydia during the reign of Atys, one of their earliest kings. When it had lasted for several years, it was at length determined that the nation should divide itself into two parts, under the",
+   "c2s5": "respective command of Lydus and Tyrrhenus, the two sons of Atys, one of which was to migrate, and the other to remain in Lydia. It fell to the lot of Tyrrhenus to abandon Lydia with the people under his charge. He accordingly equipped a fleet at Smyrna, and set sail in quest of a country to settle in; when, after passing by various countries and nations, he finally arrived among the Umbri, in Italy, where he founded several cities, which the people, who, from"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15728,
+    "output_tokens": 4468,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HESYCHIUS.||HET}}</noinclude>whether the glossary which has reached us under the name of this writer be really his, or whether it be not merely an abridgment of his work. What has inclined some to favour the latter opinion is the circumstance of the citations being omitted. Others think, and with some appearance of reason, that this lexicon was originally a small volume, and that the numerous biblical glosses which are at present found in it have been intercalated by the copyists, who have taken the remarks made in the margin by the possessors of manuscripts for portions of the text itself. However this may be, the work of Hesychius is very important towards acquiring a full knowledge of the Greek language. It has preserved for us a large number of passages from poets, orators, historians, and physicians, whose works are lost. Hesychius explains, moreover, various words that depart from the ordinary usage of the Greek tongue, as well as terms used in sacrifices, gymnastic encounters, &c. And yet it must be acknowledged that his text is in a most corrupt state, and that when he is a solitary witness his testimony ought to be received with caution. (''Mus. Crit.'', vol. 1, p. 503.) The work, in fact, has all the appearance of rough notes, put down in the course of reading, rather than of a finished production. It was not known until the sixteenth century. Only one MS., in the library of St. Mark, at Venice, is said to be preserved, and that is full of abbreviations, and has many erasures; which accounts for the great corruption of the text, in spite of the labours of many able editors. It appears, however, that in the seventeenth century there existed a second manuscript in the Florence library. (''Ebert’s Bibliogr. Lexicon'', vol. 1, p. 772.)—The best edition of Hesychius is that of Alberti, completed by Ruhnken, ''Lugd. Bat.'', 1746–1776, 2 vols. fol. It is to be regretted, however, that Alberti could not avail himself of the valuable MS. notes of Bentley on this lexicographer.—The ''editio princeps'' of Hesychius was published by the elder Aldus, ''Venice'', 1514, fol., under the care of Marcus Musurus. The manuscript followed was the Venice one. This, however, being, as we have already remarked, very difficult to decipher, and in other respects extremely inaccurate, Musurus took great pains to correct and restore it. This is often done with intelligence and success; but often also he deceives himself in his corrections, and in general treats his original in too arbitrary a manner. Schow, of Copenhagen, being at Venice, collated the manuscript with the edition of Alberti, and took note of all the variations. He published this collation at Leipsic, 1792, 8vo, under the title, “''Hesychii Lexicon ex cod. Ms. bibliothecæ S. Marci restitutum, et ab omnibus Musuri correctionibus repurgatum.''” By the help of this volume, the possessor of any edition of Hesychius, for they are all based upon this manuscript, can make the necessary corrections. The glosses, taken from the Scriptures, that are found in Hesychius, were collected and published by J. C. G. Ernesti, ''Lips.'', 1785, 8vo. We may regard as the second volume of this production the work published by Ernesti in 1786, 8vo, under the title, “''Suidæ et Phavorini Glossæ sacræ'',” in which are found two hundred and twenty-nine glosses of Hesychius, forgotten in the first volume. To this may be joined the work of Schleusner, ''Observat. in Suid. et Hesych.'', ''Wittemb.'', 1810, 4to. Among the subsidiary works that illustrate Hesychius, may be mentioned Toup’s Emendations (''Toupii Emendationes in Suidam et Hesychium'', ''Oxon.'', 1790, 4 vols. 8vo), and the Dissertation of Ranke (''De Lexici Hesychiani vera origine et genuina forma commentatio'', ''Lips.'', 1831, 8vo).—III. A native of Miletus, surnamed, by reason of the office with which he was invested, ''Illustris'' (“Illustrious”). He is supposed to have lived under the emperors Justin and Justinian, and was the author of a chronicle (Ἱστορικὸν ὡς ἐν συνόψει κοσμικῆς ἱστορίας), from Belus king of Assyria to the end of the reign of Anastasius I. This work, embracing the history of 1190 years, was divided into six sections or epochs (τμήματα), viz., 1. Events anterior to the Trojan war. 2. From this latter period to the building of Rome. 3. From the building of Rome to the abolition of royalty in that city. 4. From the latter period to the death of Julius Cæsar. 5. From the death of Cæsar to the reign of Constantine the Great. 6. From the latter period to the death of Anastasius I. The last section, of which we have a valuable fragment remaining, entitled Πάτρια Κωνσταντινουπόλεως (“Of the origin of Constantinople”), served as an aid to George Codinus in his description of this city. Hesychius also composed Memoirs on the reign of Justinian the elder (Ἑτέρα βίβλος, ἐν ᾗ περιέχεται τὰ Ἰουστίνου πραχθέντα). This work has entirely perished. The fragment of Hesychius, mentioned above, has been published under the name of Codinus by Douza, ''Heidelb.'', 1596, 8vo. Hesychius also wrote an Onomasticon, or Table of Men distinguished in the various branches of knowledge (Πίναξ τῶν ἐν παιδείᾳ ὀνομαστῶν), of which Suidas professes to have availed himself. We have likewise, under the name of Hesychius, a small work entitled Περὶ τῶν παιδείᾳ διαλαμψάντων σοφῶν, “Of Philosophers celebrated for their learning.” It is nothing more than a very careless compilation either from Diogenes Laertius, or from the lost Onomasticon of the writer whom we are at present considering. It contains, however, some things which are not found elsewhere, and this serves to stamp a certain value on the work. The latest and best edition of these two works is that of Orellius, ''Lips.'', 1820, 8vo.—IV. A native of Jerusalem, who died about 428 A.D. He was a priest, and wrote an ecclesiastical nistory, which is lost.—V. This name was also borne by many other ecclesiastics, among whom are reckoned several martyrs. (Consult ''Fabricius'', ''Bibl. Græc.'', lib. 5, c. 5, and the ''Prolegomena'' to Alberti’s edition of the Lexicon of Hesychius.)\n\n{{sc|Hetrurĭa}} (more commonly {{sc|Etrurĭa}}), a celebrated country of Italy, lying to the west and north of the Tiber. Of all the nations of Italy, none appear to have such claims on our notice as that of the Etrurians. The origin of this nation, however, was involved in a degree of uncertainty at the time when the earliest of our ancient historians wrote, which was hardly to have been expected, considering their extended dominion, their immemorial possession of an alphabet, the existence among them of a sacerdotal caste, and their acknowledged superiority in civilization to all their European contemporaries except the Greeks. Their subsequent history is chiefly known from their connexion with other nations; for, never having cultivated their language so as to attain to the possession of a literature, their writings have long since perished; and what they recorded on brass or marble is far less intelligible than the hieroglyphics of Egypt. Even in ancient times it was a disputed question whether the Etrurians were Pelasgi from Greece, or Lydians from Asia, or indigenous in Italy. According to Herodotus (1, 94), the Lydians ought to be considered as the parent stock of the Etrurian nation. The former had a tradition among them, that a great famine arose in Lydia during the reign of Atys, one of their earliest kings. When it had lasted for several years, it was at length determined that the nation should divide itself into two parts, under the respective command of Lydus and Tyrrhenus, the two sons of Atys, one of which was to migrate, and the other to remain in Lydia. It fell to the lot of Tyrrhenus to abandon Lydia with the people under his charge. He accordingly equipped a fleet at Smyrna, and set sail in quest of a country to settle in; when, after passing by various countries and nations, he finally arrived among the Umbri, in Italy, where he founded several cities, which the people, who, from<noinclude><references/></noinclude>"
+}

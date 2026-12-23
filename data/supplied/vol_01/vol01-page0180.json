@@ -1,0 +1,199 @@
+{
+ "volume": 1,
+ "page_number": 180,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n179",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n179",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1400,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     58,
+     1,
+     2716,
+     218
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     215,
+     1330,
+     1218
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     1218,
+     1330,
+     2193
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     2193,
+     1330,
+     3109
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     3109,
+     1330,
+     3379
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     3379,
+     1330,
+     4447
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     4447,
+     1330,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     218,
+     2716,
+     1220
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     1220,
+     2716,
+     2303
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     2303,
+     2716,
+     3058
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     3058,
+     2716,
+     3495
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     3495,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|APO||APO}}",
+   "c1s1": "vol. 4, p. 57, ''seqq.''—''Id.'', 5, 36.—''Clavier, in Biogr. Univ.'', vol. 2, p. 313.)—VIII. An Epicurean philosopher, supposed to have been contemporary with Cicero. He governed, as chief, the school of Epicurus, and the severity of his administration caused him to receive the appellation of Κηποτύραννος (''tyrant of the garden''). According to Diogenes Laertius, he wrote more than 400 works, and among them a life of Epicurus. (''Diog. Laert.'', 10, 2, et 25.—Consult ''Menage'', ''ad loc.'', where Gassendi’s explanation of the term Κηποτύραννος is given.)—IX. A native of Damascus, and an architect of great ability in the reigns of Trajan and Hadrian, by the former of whom he was employed in constructing the famous stone bridge over the Ister or Danube, A.D. 104. Various other bold and magnificent works, both at Rome and in the provinces, contributed to his high reputation. The principal of these were the Forum of Trajan, in the middle of which arose",
+   "c1s2": "the Trajan Column, an immense library, an odeum, the Ulpian basilica, thermæ, aqueducts, &c. Falling into disgrace with Hadrian, he lost his life through that emperor’s caprice. The occasion is variously related; by some it has been ascribed to an old grudge, which originated in the time of Trajan, when Hadrian, giving an ignorant opinion, in presence of the then emperor, respecting some architectural designs, was so seriously mortified by a sarcastic rebuke from Apollodorus, that he never forgave him. This old offence was heightened by another on the part of Apollodorus, when Hadrian had ascended the imperial throne. The emperor pretended to submit to him, for his opinion, the design of a recently-built temple of Venus. The plainness of speaking, for which the architect was famed, got the better of his policy, and drew from him an observation, in allusion to the want of proportion between the edifice and the statue it contained, that",
+   "c1s3": "if “the goddess wished to rise and go out” of her temple, it would be impossible for her to accomplish her intention. The anger of the monarch knew no bounds. Apollodorus was banished; and finally, after having been accused of various crimes, was put to death. (''Xiph.'', ''Vit. Hadr.'')—X. A name common to several medical writers. The most distinguished of these was a physician and naturalist, born at Lemnos, about a century before the Christian era. He lived under Ptolemy Soter and Lagus, to one of whom, according to Strabo, he dedicated his works. The scholiast to Nicander states that he wrote also on plants. He is mentioned by Pliny, who says that he boasted of the juice of cabbage and of horseradish as a remedy against poisonous mushrooms. Athenæus often cites him. He wrote also on venomous animals, and there is reason to believe that it was from this work that Ga-",
+   "c1s4": "len derived his antidote against the bite of vipers. (''Plin.'', 14, 9.—''Athen.'', 15, p. 675, ''e.'')\n\n{{sc|Apollonia}}, I. a festival at Sicyon, in honour of Apollo and Diana. It arose from the following circumstance. These two deities came to the river",
+   "c1s5": "Sythas, in the vicinity of Sicyon, which city was then called Ægialea, intending to purify themselves from the slaughter of the serpent Python. They were frightened away, however, and fled to Crete. Ægialea being visited by a pestilence soon after this, the inhabitants, by the advice of soothsayers, sent seven boys and the same number of girls to the Sythas, to entreat the offspring of Latona to return. Their prayer was granted, and the two deities came to the citadel. In commemoration of this event, a temple was erected on the banks of the river to the goddess of Persuasion, Πειθώ, and every year, on the festival of Apollo, a band of boys conveyed the statues of Apollo and Diana to the temple of Persuasion, and afterward brought them back again to the temple of Apollo. (''Pausan.'', 2, 7.)—II. A celebrated city of Illyricum, near the mouth of the river Aous, or Aeas, and the ruins of which still retain the name of ''Pollina.'' It was found-",
+   "c1s6": "",
+   "c2s1": "ed by a colony from Corinth and Corcyra, and, according to Strabo, was renowned for the wisdom of its laws, which appear to have been framed, however, rather on the Spartan than the Corinthian model. Ælian states, that decrees to the exclusion of foreigners were enforced here as at Lacedæmon; and Aristotle affirms, that none could aspire to the offices of the republic but the principal families, and those descended from the first colonists. (''Æl.'', ''V. H.'', 13, 6.—''Arist.'', ''Polit.'', 4, 4.) Apollonia was exposed to frequent attacks from the Illyrians, and it was probably the dread of these neighbours, and also of the Macedonians, that induced the city to place itself under the protection of the Romans on the first appearance of that people on their coast. (''Polyb.'', 2, 11.) Throughout the war with Macedon they remained faithful to the interest of their new allies. From its proximity to Brundisium and Hydruntum in Italy, Apollonia was",
+   "c2s2": "always deemed an important station by the Romans; and among the extravagant projects of Pyrrhus, it is said he had contemplated the idea of throwing over a bridge to connect it with the last-mentioned place; a distance not less than fifty miles! (''Plin.'', 3, 11.) Augustus spent many years of his early life in Apollonia, which were devoted to the study of literature and philosophy. (''Suet.'', ''Aug.'', 10.—''Cramer’s Anc. Gr.'', vol. 1, p. 56, ''seqq.'')—III. A town in the interior of Chalcidice, on the Egnatian way. (''Scylax'', p. 27.—''Xen.'', ''Hist. Gr.'', 5, 2.) Mention is made of it in the Acts of the Apostles (17, 1), St. Paul having passed through it on his way from Philippi to Thessalonica. The ruins are called ''Pollina.'' (''Cramer’s Anc. Gr.'', vol. 1, p. 264.)—IV. A city of Thrace, at the mouth of the river Nestus. (''Mela'', 3, 2.—''Liv.'', 38, 41.) It was called, in a later age, Sozopolis, and is now ''Sizeboli.''—V. A city of Assyria, to the northwest of Ctesiphon. (''Amm. Marcell.'', 23, 20.) Hardouin and others make it the same with Antiochia Assyria, men-",
+   "c2s3": "tioned by Pliny (6, 27).—VI. A city of Palestine, in Samaria, on the Mediterranean coast. It lay northwest of Sichem. (''Plin.'', 5, 13.—''Joseph.'', ''Antiq. Jud.'', 13, 23.—''Id.'', ''Bell.'', 1, 6.)—VII. A city of Phrygia, to the southeast of Apamea, on the road to Antioch in Pisidia. Its earlier name was Margium. (''Strab.'', 576.—''Steph. Byz.'') Colonel Leake is inclined to place it at ''Ketsi Bourlou'', not far from the Lake ''Boudour''.—VIII. A city of Lydia, called also Apollonis, about 300 stadia from Pergamus, and the same distance from Sardis. It was named after the wife of Attalus. Cicero often alludes to it. (''Cic.'', ''Orat. pro Flacc'', c. 21 ''et'' 32.—''Ep. ad Quint.'', 1, 2, &c.) Some ruins are visible near a small hamlet called ''Bullene''.—IX.",
+   "c2s4": "A city of Mysia, at the northern extremity of the Lake Apolloniatis, and near the point where the Rhyndacus issues from it. Its site is now occupied by the Turkish town of ''Abulliona.'' (''Strab.'', 575.)—X. A city of Cyrenaïca, regarded as the harbour of Cyrene. It was the birthplace of the geographer Eratosthenes. Under the lower empire this place took the name of ''Sozusa'', and it is now called ''Marza Susa'', or ''Sosush.''",
+   "c2s5": "(''Mela'', 1, 8.—''Ptol.'')\n\n{{sc|Apollōnis}}, wife of Attalus of Pergamus. She was a native of Cyzicus, and of obscure family. Apollonis became the mother of Eumenes, Attalus, Philetærus, and Athenæus, who were remarkable for fraternal attachment as well as for filial piety. After the death of their mother they erected a temple to her at Cyzicus, on the columns of which were placed nineteen tablets, sculptured in relief, and displaying the most touching incidents in history and mythology relative to filial attachment. At the bottom of these tablets were inscriptions in verse, which have been preserved for us in the Vatican manuscript of the Greek Anthology. These are given by Jacobs, at the end of his edition of the Anthology (''Paralipomena ex codice Vaticano''), and were previously published by"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15871,
+    "output_tokens": 3388,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|APO||APO}}</noinclude>vol. 4, p. 57, ''seqq.''—''Id.'', 5, 36.—''Clavier, in Biogr. Univ.'', vol. 2, p. 313.)—VIII. An Epicurean philosopher, supposed to have been contemporary with Cicero. He governed, as chief, the school of Epicurus, and the severity of his administration caused him to receive the appellation of Κηποτύραννος (''tyrant of the garden''). According to Diogenes Laertius, he wrote more than 400 works, and among them a life of Epicurus. (''Diog. Laert.'', 10, 2, et 25.—Consult ''Menage'', ''ad loc.'', where Gassendi’s explanation of the term Κηποτύραννος is given.)—IX. A native of Damascus, and an architect of great ability in the reigns of Trajan and Hadrian, by the former of whom he was employed in constructing the famous stone bridge over the Ister or Danube, A.D. 104. Various other bold and magnificent works, both at Rome and in the provinces, contributed to his high reputation. The principal of these were the Forum of Trajan, in the middle of which arose the Trajan Column, an immense library, an odeum, the Ulpian basilica, thermæ, aqueducts, &c. Falling into disgrace with Hadrian, he lost his life through that emperor’s caprice. The occasion is variously related; by some it has been ascribed to an old grudge, which originated in the time of Trajan, when Hadrian, giving an ignorant opinion, in presence of the then emperor, respecting some architectural designs, was so seriously mortified by a sarcastic rebuke from Apollodorus, that he never forgave him. This old offence was heightened by another on the part of Apollodorus, when Hadrian had ascended the imperial throne. The emperor pretended to submit to him, for his opinion, the design of a recently-built temple of Venus. The plainness of speaking, for which the architect was famed, got the better of his policy, and drew from him an observation, in allusion to the want of proportion between the edifice and the statue it contained, that if “the goddess wished to rise and go out” of her temple, it would be impossible for her to accomplish her intention. The anger of the monarch knew no bounds. Apollodorus was banished; and finally, after having been accused of various crimes, was put to death. (''Xiph.'', ''Vit. Hadr.'')—X. A name common to several medical writers. The most distinguished of these was a physician and naturalist, born at Lemnos, about a century before the Christian era. He lived under Ptolemy Soter and Lagus, to one of whom, according to Strabo, he dedicated his works. The scholiast to Nicander states that he wrote also on plants. He is mentioned by Pliny, who says that he boasted of the juice of cabbage and of horseradish as a remedy against poisonous mushrooms. Athenæus often cites him. He wrote also on venomous animals, and there is reason to believe that it was from this work that Galen derived his antidote against the bite of vipers. (''Plin.'', 14, 9.—''Athen.'', 15, p. 675, ''e.'')\n\n{{sc|Apollonia}}, I. a festival at Sicyon, in honour of Apollo and Diana. It arose from the following circumstance. These two deities came to the river Sythas, in the vicinity of Sicyon, which city was then called Ægialea, intending to purify themselves from the slaughter of the serpent Python. They were frightened away, however, and fled to Crete. Ægialea being visited by a pestilence soon after this, the inhabitants, by the advice of soothsayers, sent seven boys and the same number of girls to the Sythas, to entreat the offspring of Latona to return. Their prayer was granted, and the two deities came to the citadel. In commemoration of this event, a temple was erected on the banks of the river to the goddess of Persuasion, Πειθώ, and every year, on the festival of Apollo, a band of boys conveyed the statues of Apollo and Diana to the temple of Persuasion, and afterward brought them back again to the temple of Apollo. (''Pausan.'', 2, 7.)—II. A celebrated city of Illyricum, near the mouth of the river Aous, or Aeas, and the ruins of which still retain the name of ''Pollina.'' It was founded by a colony from Corinth and Corcyra, and, according to Strabo, was renowned for the wisdom of its laws, which appear to have been framed, however, rather on the Spartan than the Corinthian model. Ælian states, that decrees to the exclusion of foreigners were enforced here as at Lacedæmon; and Aristotle affirms, that none could aspire to the offices of the republic but the principal families, and those descended from the first colonists. (''Æl.'', ''V. H.'', 13, 6.—''Arist.'', ''Polit.'', 4, 4.) Apollonia was exposed to frequent attacks from the Illyrians, and it was probably the dread of these neighbours, and also of the Macedonians, that induced the city to place itself under the protection of the Romans on the first appearance of that people on their coast. (''Polyb.'', 2, 11.) Throughout the war with Macedon they remained faithful to the interest of their new allies. From its proximity to Brundisium and Hydruntum in Italy, Apollonia was always deemed an important station by the Romans; and among the extravagant projects of Pyrrhus, it is said he had contemplated the idea of throwing over a bridge to connect it with the last-mentioned place; a distance not less than fifty miles! (''Plin.'', 3, 11.) Augustus spent many years of his early life in Apollonia, which were devoted to the study of literature and philosophy. (''Suet.'', ''Aug.'', 10.—''Cramer’s Anc. Gr.'', vol. 1, p. 56, ''seqq.'')—III. A town in the interior of Chalcidice, on the Egnatian way. (''Scylax'', p. 27.—''Xen.'', ''Hist. Gr.'', 5, 2.) Mention is made of it in the Acts of the Apostles (17, 1), St. Paul having passed through it on his way from Philippi to Thessalonica. The ruins are called ''Pollina.'' (''Cramer’s Anc. Gr.'', vol. 1, p. 264.)—IV. A city of Thrace, at the mouth of the river Nestus. (''Mela'', 3, 2.—''Liv.'', 38, 41.) It was called, in a later age, Sozopolis, and is now ''Sizeboli.''—V. A city of Assyria, to the northwest of Ctesiphon. (''Amm. Marcell.'', 23, 20.) Hardouin and others make it the same with Antiochia Assyria, mentioned by Pliny (6, 27).—VI. A city of Palestine, in Samaria, on the Mediterranean coast. It lay northwest of Sichem. (''Plin.'', 5, 13.—''Joseph.'', ''Antiq. Jud.'', 13, 23.—''Id.'', ''Bell.'', 1, 6.)—VII. A city of Phrygia, to the southeast of Apamea, on the road to Antioch in Pisidia. Its earlier name was Margium. (''Strab.'', 576.—''Steph. Byz.'') Colonel Leake is inclined to place it at ''Ketsi Bourlou'', not far from the Lake ''Boudour''.—VIII. A city of Lydia, called also Apollonis, about 300 stadia from Pergamus, and the same distance from Sardis. It was named after the wife of Attalus. Cicero often alludes to it. (''Cic.'', ''Orat. pro Flacc'', c. 21 ''et'' 32.—''Ep. ad Quint.'', 1, 2, &c.) Some ruins are visible near a small hamlet called ''Bullene''.—IX. A city of Mysia, at the northern extremity of the Lake Apolloniatis, and near the point where the Rhyndacus issues from it. Its site is now occupied by the Turkish town of ''Abulliona.'' (''Strab.'', 575.)—X. A city of Cyrenaïca, regarded as the harbour of Cyrene. It was the birthplace of the geographer Eratosthenes. Under the lower empire this place took the name of ''Sozusa'', and it is now called ''Marza Susa'', or ''Sosush.'' (''Mela'', 1, 8.—''Ptol.'')\n\n{{sc|Apollōnis}}, wife of Attalus of Pergamus. She was a native of Cyzicus, and of obscure family. Apollonis became the mother of Eumenes, Attalus, Philetærus, and Athenæus, who were remarkable for fraternal attachment as well as for filial piety. After the death of their mother they erected a temple to her at Cyzicus, on the columns of which were placed nineteen tablets, sculptured in relief, and displaying the most touching incidents in history and mythology relative to filial attachment. At the bottom of these tablets were inscriptions in verse, which have been preserved for us in the Vatican manuscript of the Greek Anthology. These are given by Jacobs, at the end of his edition of the Anthology (''Paralipomena ex codice Vaticano''), and were previously published by<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 775,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n774",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n774",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1459,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2710,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     188,
+     1436,
+     1191
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1191,
+     1436,
+     2261
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2261,
+     1436,
+     3342
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3342,
+     1436,
+     4422
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     188,
+     2710,
+     325
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     325,
+     2710,
+     1345
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     1345,
+     2710,
+     2261
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     2261,
+     2710,
+     2480
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     2480,
+     2710,
+     3395
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     3395,
+     2710,
+     4422
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUCANUS.||LUC}}",
+   "c1s1": "he conceived against Nero, the part that he subsequently took in the conspiracy of Piso: but it were to be wished that he could in any way be defended from a reproach which Tacitus makes against him, and which has affixed an indelible stigma to his name. It is said that, deceived by a promise of pardon in case he should discover his accomplices, and wishing to propitiate the favour of Nero, who had destroyed his own mother, by incurring in like manner, in his turn, the guilt of parricide, he declared that his mother Anicia was a party in the conspiracy. The admirers of Lucan have suggested, that this tale was invented by Nero or his flatterers, to heap odium on the character of a poet from a contest with whom he had brought away nothing but disgrace. Unfortunately, however, for the correctness of this assertion, it may be alleged in reply, that Tacitus, a close scrutinizer into the artifices of tyranny, relates the charge with-",
+   "c1s2": "out expressing the least doubt as to its truth. (''Ann.'', 15, 56.) But, however this may be, the cowardly complaisance of the poet, if he were really guilty of the conduct ascribed to him, could not prove of any avail; he was merely permitted to choose the manner of his death. He caused his veins to be opened, and died with a degree of courage that formed a strange contrast to the pusillanimity in which, but a moment before, he had indulged. It is even said, that, feeling himself enfeebled by the loss of blood, he recited four verses which, in his Pharsalia (3, 639–42), he had put into the mouth of a dying soldier. He perished A.D. 65, at the age of 27 years. Although accused of being an accomplice, his mother was not involved in his disgrace. Lucan left a young widow, whose character and merits are praised by both Martial and Statius. She was named Polla Argentaria, and is reckoned by Sidonius Apollinaris (2, 10) among the number of those celebrated females whose counsels and taste have been of great use to their hus-",
+   "c1s3": "bands in the composition of their works. The various poems of Lucan, his “Combat of Hector and Achilles,” which he composed at the age of twelve years; his “Description of the burning of Rome;” his “Saturnalia;” his tragedy of “Medea,” left unfinished by him, have all perished. We have remaining only one poem, the “''Pharsalia'',” or the war between Cæsar and Pompey. It is comprised in ten books; but, since the tenth breaks off abruptly in the middle of a narrative, it is probable that some part has been lost, or that the poet had not finished the work at the time of his death. The first book opens with the most extravagant adulation of Nero, in which the poet even exceeds the base subserviency of the poets of the age of Augustus. The Pharsalia contains many vigorous and animated descriptions, and the speeches are characterized by considerable rhetorical merit, but the language is often inflated, and the expressions are extremely laboured and artificial. The poem is also deficient in that truth to nature, and in those appeals to",
+   "c1s4": "the feelings and the imagination, which excite the sympathy of every class of readers. Still, great allowance must be made for the youth of the author, who, if he had lived longer, would probably have cured himself of those faults and defects which are now so conspicuous in his poem.—The Pharsalia cannot be regarded as an epic poem, since both poetic invention and machinery, which form the very soul of the epopée, are altogether wanting in it. The event on which the action is based was not sufficiently far removed from Lucan’s own times to permit him to indulge his imagination in adorning it with fictions. The poem should rather be called an historical one.—The principal defect in the Pharsalia, admitting that it is nothing more than an historic poem, is the want of unity of action. One cannot perceive, on reading the work, what is the object which the poet had in view, what is the point to which everything",
+   "c2s1": "ought to tend. Is it the momentary triumph of freedom, in the fall of Cæsar, which Lucan has wished to",
+   "c2s2": "celebrate? Or was it his intention to paint in vivid colours the disastrous consequences of civil discord? Or did he wish to dilate on some moral or political virtue? Great uncertainty accompanies all these questions. It is true, the poem being probably left unfinished, it becomes proportionably more difficult to pronounce upon its object; but, at the same time, this object ought to be so clearly indicated in every part of the poem, as to form, as it were, its very soul, and to be the pivot around which everything should turn. Faithful to the laws of history, far different in their character from those of the epopée, Lucan does not, in the commencement of his poem, transport us at once into the midst of affairs; he goes back to the origin of the civil war between Cæsar and Pompey, and follows events in chronological order. His principal heroes are Pompey, Cæsar, Cato, and Brutus. But we may charge the poet with not having fully succeeded in the delineation of their characters, and",
+   "c2s3": "with producing sometimes a different impression upon his readers from that which he intended to effect. The character of Pompey is exalted, even at the expense of historical truth; that of Cæsar is treated with injustice; and yet, notwithstanding all this, Lucan has failed in making the former interesting, and Cæsar, in spite of the poet, is the true hero of the Pharsalia; he is the centre of action, the soul of events: we have him constantly before our eyes, while we only see and hear of Pompey in the exaggerated eulogiums lavished upon him by the poet. But it is principally in his digressions, in the numerous descriptions with which he adorns his narrative, some of which, at the same time, afford proofs of distinguished talent, that Lucan betrays a want of judgment and of good taste, the immediate results of his youth, and of his imitation of models selected from the school of",
+   "c2s4": "Alexandrea. Erudition often supplies the place of variety; and the brilliant conceits brought into vogue by his uncle Seneca, together with the maxims of the Porch, to which he was attached, are made to stand",
+   "c2s5": "in lieu of that enthusiasm and dignity which form two of the principal features of epic composition. His versification, too, wants the elegance and the melody of Virgil’s.—Besides the Pharsalia, several critics, among whom are Joseph Scaliger and Vossius, have ascribed to Lucan a poem in 261 verses, which has come down to us, and which contains a eulogium on Calpurnius Piso, the same who conspired against Nero. Barthius thinks that this production formed one of a collection of fugitive pieces published by Lucan under the title of ''Silvæ;'' but other critics, among whom may be cited Fabricius and Wernsdorff, have clearly shown that Lucan cannot be regarded as the author of the poem. The expressions employed by its author to indicate the lowness of his origin and the scantiness of his fortune, do not apply with any correctness to Lucan, descended as he was from a",
+   "c2s6": "good family, and rich as well in his own as in the property brought him by his wife. It is assigned with more propriety to Saleius Bassus, a friend of Lucan’s.—The best editions of Lucan are, that of Cortius, ''Lips.'', 1726, 8vo, re-edited and completed by Weber, ''Lips.'', 1828, 2 vols. 8vo; Oudendorp, ''Lugd. Bat.'', 1728, 2 vols; Burmann, ''Lugd. Bat.'', 1740, 4to; Lemaire, ''Paris'', 1830–1832, 3 vols. 8vo, and that of Weise, ''Quedlinb.'', 1835, 8vo. The edition published at Glasgow (1816, 8vo), with the notes of Bentley and Grotius, is also a good one. (''Schöll'', ''Hist. Lit Rom.'', vol. 2, p. 286, ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', p. 94, ''seqq.'')—II. Ocellus, a Lucanian philosopher. (''Vid.'' Ocellus.)\n\n{{sc|Lucerĭa}}, a city of Apulia, about twelve miles to the west of Arpi. It was a place of great antiquity, and was said to have been founded by Diomede"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15918,
+    "output_tokens": 3329,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUCANUS.||LUC}}</noinclude>he conceived against Nero, the part that he subsequently took in the conspiracy of Piso: but it were to be wished that he could in any way be defended from a reproach which Tacitus makes against him, and which has affixed an indelible stigma to his name. It is said that, deceived by a promise of pardon in case he should discover his accomplices, and wishing to propitiate the favour of Nero, who had destroyed his own mother, by incurring in like manner, in his turn, the guilt of parricide, he declared that his mother Anicia was a party in the conspiracy. The admirers of Lucan have suggested, that this tale was invented by Nero or his flatterers, to heap odium on the character of a poet from a contest with whom he had brought away nothing but disgrace. Unfortunately, however, for the correctness of this assertion, it may be alleged in reply, that Tacitus, a close scrutinizer into the artifices of tyranny, relates the charge without expressing the least doubt as to its truth. (''Ann.'', 15, 56.) But, however this may be, the cowardly complaisance of the poet, if he were really guilty of the conduct ascribed to him, could not prove of any avail; he was merely permitted to choose the manner of his death. He caused his veins to be opened, and died with a degree of courage that formed a strange contrast to the pusillanimity in which, but a moment before, he had indulged. It is even said, that, feeling himself enfeebled by the loss of blood, he recited four verses which, in his Pharsalia (3, 639–42), he had put into the mouth of a dying soldier. He perished A.D. 65, at the age of 27 years. Although accused of being an accomplice, his mother was not involved in his disgrace. Lucan left a young widow, whose character and merits are praised by both Martial and Statius. She was named Polla Argentaria, and is reckoned by Sidonius Apollinaris (2, 10) among the number of those celebrated females whose counsels and taste have been of great use to their husbands in the composition of their works. The various poems of Lucan, his “Combat of Hector and Achilles,” which he composed at the age of twelve years; his “Description of the burning of Rome;” his “Saturnalia;” his tragedy of “Medea,” left unfinished by him, have all perished. We have remaining only one poem, the “''Pharsalia'',” or the war between Cæsar and Pompey. It is comprised in ten books; but, since the tenth breaks off abruptly in the middle of a narrative, it is probable that some part has been lost, or that the poet had not finished the work at the time of his death. The first book opens with the most extravagant adulation of Nero, in which the poet even exceeds the base subserviency of the poets of the age of Augustus. The Pharsalia contains many vigorous and animated descriptions, and the speeches are characterized by considerable rhetorical merit, but the language is often inflated, and the expressions are extremely laboured and artificial. The poem is also deficient in that truth to nature, and in those appeals to the feelings and the imagination, which excite the sympathy of every class of readers. Still, great allowance must be made for the youth of the author, who, if he had lived longer, would probably have cured himself of those faults and defects which are now so conspicuous in his poem.—The Pharsalia cannot be regarded as an epic poem, since both poetic invention and machinery, which form the very soul of the epopée, are altogether wanting in it. The event on which the action is based was not sufficiently far removed from Lucan’s own times to permit him to indulge his imagination in adorning it with fictions. The poem should rather be called an historical one.—The principal defect in the Pharsalia, admitting that it is nothing more than an historic poem, is the want of unity of action. One cannot perceive, on reading the work, what is the object which the poet had in view, what is the point to which everything ought to tend. Is it the momentary triumph of freedom, in the fall of Cæsar, which Lucan has wished to celebrate? Or was it his intention to paint in vivid colours the disastrous consequences of civil discord? Or did he wish to dilate on some moral or political virtue? Great uncertainty accompanies all these questions. It is true, the poem being probably left unfinished, it becomes proportionably more difficult to pronounce upon its object; but, at the same time, this object ought to be so clearly indicated in every part of the poem, as to form, as it were, its very soul, and to be the pivot around which everything should turn. Faithful to the laws of history, far different in their character from those of the epopée, Lucan does not, in the commencement of his poem, transport us at once into the midst of affairs; he goes back to the origin of the civil war between Cæsar and Pompey, and follows events in chronological order. His principal heroes are Pompey, Cæsar, Cato, and Brutus. But we may charge the poet with not having fully succeeded in the delineation of their characters, and with producing sometimes a different impression upon his readers from that which he intended to effect. The character of Pompey is exalted, even at the expense of historical truth; that of Cæsar is treated with injustice; and yet, notwithstanding all this, Lucan has failed in making the former interesting, and Cæsar, in spite of the poet, is the true hero of the Pharsalia; he is the centre of action, the soul of events: we have him constantly before our eyes, while we only see and hear of Pompey in the exaggerated eulogiums lavished upon him by the poet. But it is principally in his digressions, in the numerous descriptions with which he adorns his narrative, some of which, at the same time, afford proofs of distinguished talent, that Lucan betrays a want of judgment and of good taste, the immediate results of his youth, and of his imitation of models selected from the school of Alexandrea. Erudition often supplies the place of variety; and the brilliant conceits brought into vogue by his uncle Seneca, together with the maxims of the Porch, to which he was attached, are made to stand in lieu of that enthusiasm and dignity which form two of the principal features of epic composition. His versification, too, wants the elegance and the melody of Virgil’s.—Besides the Pharsalia, several critics, among whom are Joseph Scaliger and Vossius, have ascribed to Lucan a poem in 261 verses, which has come down to us, and which contains a eulogium on Calpurnius Piso, the same who conspired against Nero. Barthius thinks that this production formed one of a collection of fugitive pieces published by Lucan under the title of ''Silvæ;'' but other critics, among whom may be cited Fabricius and Wernsdorff, have clearly shown that Lucan cannot be regarded as the author of the poem. The expressions employed by its author to indicate the lowness of his origin and the scantiness of his fortune, do not apply with any correctness to Lucan, descended as he was from a good family, and rich as well in his own as in the property brought him by his wife. It is assigned with more propriety to Saleius Bassus, a friend of Lucan’s.—The best editions of Lucan are, that of Cortius, ''Lips.'', 1726, 8vo, re-edited and completed by Weber, ''Lips.'', 1828, 2 vols. 8vo; Oudendorp, ''Lugd. Bat.'', 1728, 2 vols; Burmann, ''Lugd. Bat.'', 1740, 4to; Lemaire, ''Paris'', 1830–1832, 3 vols. 8vo, and that of Weise, ''Quedlinb.'', 1835, 8vo. The edition published at Glasgow (1816, 8vo), with the notes of Bentley and Grotius, is also a good one. (''Schöll'', ''Hist. Lit Rom.'', vol. 2, p. 286, ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', p. 94, ''seqq.'')—II. Ocellus, a Lucanian philosopher. (''Vid.'' Ocellus.)\n\n{{sc|Lucerĭa}}, a city of Apulia, about twelve miles to the west of Arpi. It was a place of great antiquity, and was said to have been founded by Diomede<noinclude><references/></noinclude>"
+}

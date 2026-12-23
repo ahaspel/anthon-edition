@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 797,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n796",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n796",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1429,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2713,
+     170
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     170,
+     1444,
+     1047
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1047,
+     1444,
+     2129
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2129,
+     1444,
+     3146
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3146,
+     1444,
+     3951
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3951,
+     1444,
+     4307
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     168,
+     2713,
+     945
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     945,
+     2713,
+     2015
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     2015,
+     2713,
+     2982
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     2982,
+     2713,
+     3467
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1444,
+     3467,
+     2713,
+     4307
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MAC||MAC}}",
+   "c1s1": "—''Herodian'', 4, 12, 2, ''seqq.'')—II. A friend of the poet Persius, to whom his second satire is inscribed. They had been fellow-students under Servilius Numanus. (''Lemaire'', ''ad Pers.'', ''Sat.'', 2, 1.)\n\n{{sc|Macrobĭi}}, a people of Æthiopia, highly celebrated in antiquity, and whom Herodotus has copiously described. An expedition was undertaken against them by Cambyses, and in this way they have obtained a name in history. A rumour of the vast quantity of gold which they possessed determined Cambyses to march against them. He sent, however, beforehand some spies into their country, from the nation of the Ichthyophagi, as they understood their language. The accounts, which the neighbouring people gave, represented the Macrobii as a tall and beautiful race, who had their own laws and institutions, and elected the",
+   "c1s2": "tallest among them to the dignity of king. The Ichthyophagi, on asking the monarch of the Macrobians, to whom they brought presents as if ambassadors from Cambyses, for what length of time his subjects lived, were told for the space of 120 years, and sometimes longer. Hence the name given them by the Greek writers of Macrobii (Μακρόβιοι, “''long-lived''”). Gold was the metal in commonest use among them, even for the fetters of their prisoners. Herodotus adds, that Cambyses, on the return of his spies, immediately marched against the Macrobii, but was compelled to return, from want of provisions, before he had proceeded a fifth part of the way. (''Herod.'', 3, 17, ''seqq.'')—Bruce takes the Macrobii for a tribe of the ''Shangallas'', dwelling in the lower part of the gold countries, ''Cuba'' and ''Nuba'', on both sides of the Nile, to the north of ''Fazukla''. (''Travels'', vol. 2, p. 554, ''seqq.'') Heeren, however, more correctly thinks, that the people in question are to be sought for farther south, in another region. None of the Shangallas, that we know of, live in cit-",
+   "c1s3": "ies, or have reached that degree of civilization imputed to the Macrobii. He thinks it probable, therefore, that the Macrobii of Herodotus should be sought for on the coast, or in one of the ports of ''Adel'', and in the vicinity of Cape ''Guardefui''. This would place them in the country of the ''Somaulies'', who are, perhaps, their descendants. (''Heeren'', ''Ideen'', vol. 2, pt. 1, p. 333, ''seqq.'')\n\n{{sc|Macrobĭus}}, I. a Latin writer, who flourished in the first half of the fifth century, under Theodosius the Younger. His full name is Aurelius Macrobius Ambrosius Theodosius. (''Funcc.'', ''de veget. L. L. senect.'', 4, 27.—''Fabric.'', ''Bib. Lat.'', vol. 3, p. 180.) As he was not a Roman by birth, and seeks in this an excuse for his Latin style (''Sat.'', 1, 1), he has been regarded by some critics as a native of Greece. (''Fabric.'', ''l. c.'', ''in notis.'') In the manuscripts he bears the title of ''Vir Consularis et illustris''; and from this some have concluded, that he is the same with the Macrobius mentioned in a law of the Theodosian code",
+   "c1s4": "(lib. 6, tit. 8) as ''Præfectus sacri cubiculi'', or chamberlain of the royal bedchamber. Other critics have remarked, however, that this office was commonly given to eunuchs, and that Macrobius the writer had a son. It is also uncertain whether Macrobius was a Christian or not. The supposition that he held the office of chamberlain under a Christian emperor has been the chief, or, perhaps, the only ground for imagining him to have been a Christian, since the language of his writings and the interlocutors in the dialogues are entirely heathen. (Consult ''Mahul'', ''Dissertation sur la Vie'', &c., ''de Macrobe.''—''Class. Journ.'', vol. 20, p. 110.)—The works of Macrobius are three in number: 1. ''Commentariorum in Somnium Scipionis libri duo.'' This work is addressed to his son Eustathius. Be-",
+   "c1s5": "sides an explanatory view of the ''Somnium Scipionis'' of Cicero, it contains much information respecting the opinions of the later Platonists on the laws which govern the earth and the other parts of the universe. There is a Greek version by Maxumus Planudes, which was first published, from the MS. in the King’s",
+   "c2s1": "Library at Paris, by Hess, ''Hal.'', 1833, 8vo. Some critics have thought that the commentary we have just been considering ought to be regarded as a part of the second work of this writer, of which we are going to speak, and from which it has been detached through the carelessness of the early editors. There seems no good reason for this opinion.—2. ''Saturnalium conviviorum libri septem.'' Likewise addressed to his son. This is a compilation after the manner of the Attic Nights of Aulus Gellius: it has, however, the dialogue form, and is supposed to be the transcript of a conversation which took place at table during the celebration of the Saturnalia. The principal interlocutors are a certain Vectius Prætextatus, Q. Aurelius",
+   "c2s2": "Symmachus and his brother Flavianus, Cæcinna Decius Albinus, Avienus, a physician, a grammarian, &c. It contains discussions of a great variety of historical and mythological topics, explanations of many passages of ancient authors, remarks on the manners and customs of the Romans, &c. An idea of the general nature of the work may be formed from the titles of some of the chapters: ''Of the origin of some Roman words.—Of the origin of the Saturnalia.—Of the Roman year and its divisions.—Proof that all the gods of fable were originally symbols of the sun.—Of Cicero’s bons mots.—Of Augustus.—Of Julia.—Details on the luxury of the Romans.—Observations on the Æneid, and a comparison between Virgil and Homer.—Why those who turn round are attacked with vertigoes.—Why women have softer voices than men.—Why shame makes one blush.—Why bodies plunged in water appear larger than they really are'', &c. Many things in Macrobius are drawn from Aulus Gellius, and some from Plutarch.—3. The third work of Ma-",
+   "c2s3": "crobius treated of the difference between the Greek and Latin languages, and also of their analogy: ''De differentiis et societatibus Græci Latinique Verbi.'' We have only an extract from this, made by one Joannes, supposed to be the same with the celebrated Joannes Scotus, who lived in the time of Charles the Bald. (''Schöll, Hist. Lit. Rom.'', vol. 3, p. 322, ''seqq.''—''Bähr, Gesch. Röm. Lit.'', p. 724, ''seqq.'') The best edition of Macrobius is that of Gronovius, ''Lugd. Bat.'', 1670, 8vo. The edition of Zeune, ''Lips.'', 1774, 8vo, has a very faulty text, but very useful and extensive notes. The text is a careless reprint of that of Gronovius. The Bipont edition, 1788, 2 vols. 8vo, has no notes, but a very correct text. The Notitia Literaria prefixed is also very useful.—II. An ecclesiastical writer, who lived in the sixth century. He was at first a priest of the Catholic church in Africa, but afterward made common cause with the Donatists. We have a",
+   "c2s4": "fragment remaining of a letter of his to the people of Carthage, but nothing exists of a treatise which he wrote while yet belonging to the orthodox persuasion, entitled “''Ad confessores et virgines.''”\n\n{{sc|Macrōnes}}, a nation of Asia, occupying the northern parts of Armenia, probably between the town of Arze and the coast of the Euxine. They are mentioned in the Anabasis as one of the nations through whose territories the Greeks marched. The Macrones are",
+   "c2s5": "called Macrocephali by Scylax (p. 33), but Pliny seems to distinguish them as two different people (6, 4). Herodotus informs us that the Macrones used circumcision, having, as they themselves reported, derived the practice from the Colchians. (''Herod.'', 2, 104.) The natural inference to be drawn from this passage is, that the Macrones were of Colchian origin. Strabo affirms, that this people were in his time no longer called by their ancient appellation, but were named Sanni (''Strab.'', 548); and Eustathius, who confirms this statement, writes the word Tzani, according to the more modern Greek orthography (''ad Dionys. Perieg.'', 766). Cramer thinks, that the modern name of ''Djanik'' is a corruption of Sannice. (''Asia Minor'', vol. 1, p. 286.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15532,
+    "output_tokens": 3473,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MAC||MAC}}</noinclude>—''Herodian'', 4, 12, 2, ''seqq.'')—II. A friend of the poet Persius, to whom his second satire is inscribed. They had been fellow-students under Servilius Numanus. (''Lemaire'', ''ad Pers.'', ''Sat.'', 2, 1.)\n\n{{sc|Macrobĭi}}, a people of Æthiopia, highly celebrated in antiquity, and whom Herodotus has copiously described. An expedition was undertaken against them by Cambyses, and in this way they have obtained a name in history. A rumour of the vast quantity of gold which they possessed determined Cambyses to march against them. He sent, however, beforehand some spies into their country, from the nation of the Ichthyophagi, as they understood their language. The accounts, which the neighbouring people gave, represented the Macrobii as a tall and beautiful race, who had their own laws and institutions, and elected the tallest among them to the dignity of king. The Ichthyophagi, on asking the monarch of the Macrobians, to whom they brought presents as if ambassadors from Cambyses, for what length of time his subjects lived, were told for the space of 120 years, and sometimes longer. Hence the name given them by the Greek writers of Macrobii (Μακρόβιοι, “''long-lived''”). Gold was the metal in commonest use among them, even for the fetters of their prisoners. Herodotus adds, that Cambyses, on the return of his spies, immediately marched against the Macrobii, but was compelled to return, from want of provisions, before he had proceeded a fifth part of the way. (''Herod.'', 3, 17, ''seqq.'')—Bruce takes the Macrobii for a tribe of the ''Shangallas'', dwelling in the lower part of the gold countries, ''Cuba'' and ''Nuba'', on both sides of the Nile, to the north of ''Fazukla''. (''Travels'', vol. 2, p. 554, ''seqq.'') Heeren, however, more correctly thinks, that the people in question are to be sought for farther south, in another region. None of the Shangallas, that we know of, live in cities, or have reached that degree of civilization imputed to the Macrobii. He thinks it probable, therefore, that the Macrobii of Herodotus should be sought for on the coast, or in one of the ports of ''Adel'', and in the vicinity of Cape ''Guardefui''. This would place them in the country of the ''Somaulies'', who are, perhaps, their descendants. (''Heeren'', ''Ideen'', vol. 2, pt. 1, p. 333, ''seqq.'')\n\n{{sc|Macrobĭus}}, I. a Latin writer, who flourished in the first half of the fifth century, under Theodosius the Younger. His full name is Aurelius Macrobius Ambrosius Theodosius. (''Funcc.'', ''de veget. L. L. senect.'', 4, 27.—''Fabric.'', ''Bib. Lat.'', vol. 3, p. 180.) As he was not a Roman by birth, and seeks in this an excuse for his Latin style (''Sat.'', 1, 1), he has been regarded by some critics as a native of Greece. (''Fabric.'', ''l. c.'', ''in notis.'') In the manuscripts he bears the title of ''Vir Consularis et illustris''; and from this some have concluded, that he is the same with the Macrobius mentioned in a law of the Theodosian code (lib. 6, tit. 8) as ''Præfectus sacri cubiculi'', or chamberlain of the royal bedchamber. Other critics have remarked, however, that this office was commonly given to eunuchs, and that Macrobius the writer had a son. It is also uncertain whether Macrobius was a Christian or not. The supposition that he held the office of chamberlain under a Christian emperor has been the chief, or, perhaps, the only ground for imagining him to have been a Christian, since the language of his writings and the interlocutors in the dialogues are entirely heathen. (Consult ''Mahul'', ''Dissertation sur la Vie'', &c., ''de Macrobe.''—''Class. Journ.'', vol. 20, p. 110.)—The works of Macrobius are three in number: 1. ''Commentariorum in Somnium Scipionis libri duo.'' This work is addressed to his son Eustathius. Besides an explanatory view of the ''Somnium Scipionis'' of Cicero, it contains much information respecting the opinions of the later Platonists on the laws which govern the earth and the other parts of the universe. There is a Greek version by Maxumus Planudes, which was first published, from the MS. in the King’s Library at Paris, by Hess, ''Hal.'', 1833, 8vo. Some critics have thought that the commentary we have just been considering ought to be regarded as a part of the second work of this writer, of which we are going to speak, and from which it has been detached through the carelessness of the early editors. There seems no good reason for this opinion.—2. ''Saturnalium conviviorum libri septem.'' Likewise addressed to his son. This is a compilation after the manner of the Attic Nights of Aulus Gellius: it has, however, the dialogue form, and is supposed to be the transcript of a conversation which took place at table during the celebration of the Saturnalia. The principal interlocutors are a certain Vectius Prætextatus, Q. Aurelius Symmachus and his brother Flavianus, Cæcinna Decius Albinus, Avienus, a physician, a grammarian, &c. It contains discussions of a great variety of historical and mythological topics, explanations of many passages of ancient authors, remarks on the manners and customs of the Romans, &c. An idea of the general nature of the work may be formed from the titles of some of the chapters: ''Of the origin of some Roman words.—Of the origin of the Saturnalia.—Of the Roman year and its divisions.—Proof that all the gods of fable were originally symbols of the sun.—Of Cicero’s bons mots.—Of Augustus.—Of Julia.—Details on the luxury of the Romans.—Observations on the Æneid, and a comparison between Virgil and Homer.—Why those who turn round are attacked with vertigoes.—Why women have softer voices than men.—Why shame makes one blush.—Why bodies plunged in water appear larger than they really are'', &c. Many things in Macrobius are drawn from Aulus Gellius, and some from Plutarch.—3. The third work of Macrobius treated of the difference between the Greek and Latin languages, and also of their analogy: ''De differentiis et societatibus Græci Latinique Verbi.'' We have only an extract from this, made by one Joannes, supposed to be the same with the celebrated Joannes Scotus, who lived in the time of Charles the Bald. (''Schöll, Hist. Lit. Rom.'', vol. 3, p. 322, ''seqq.''—''Bähr, Gesch. Röm. Lit.'', p. 724, ''seqq.'') The best edition of Macrobius is that of Gronovius, ''Lugd. Bat.'', 1670, 8vo. The edition of Zeune, ''Lips.'', 1774, 8vo, has a very faulty text, but very useful and extensive notes. The text is a careless reprint of that of Gronovius. The Bipont edition, 1788, 2 vols. 8vo, has no notes, but a very correct text. The Notitia Literaria prefixed is also very useful.—II. An ecclesiastical writer, who lived in the sixth century. He was at first a priest of the Catholic church in Africa, but afterward made common cause with the Donatists. We have a fragment remaining of a letter of his to the people of Carthage, but nothing exists of a treatise which he wrote while yet belonging to the orthodox persuasion, entitled “''Ad confessores et virgines.''”\n\n{{sc|Macrōnes}}, a nation of Asia, occupying the northern parts of Armenia, probably between the town of Arze and the coast of the Euxine. They are mentioned in the Anabasis as one of the nations through whose territories the Greeks marched. The Macrones are called Macrocephali by Scylax (p. 33), but Pliny seems to distinguish them as two different people (6, 4). Herodotus informs us that the Macrones used circumcision, having, as they themselves reported, derived the practice from the Colchians. (''Herod.'', 2, 104.) The natural inference to be drawn from this passage is, that the Macrones were of Colchian origin. Strabo affirms, that this people were in his time no longer called by their ancient appellation, but were named Sanni (''Strab.'', 548); and Eustathius, who confirms this statement, writes the word Tzani, according to the more modern Greek orthography (''ad Dionys. Perieg.'', 766). Cramer thinks, that the modern name of ''Djanik'' is a corruption of Sannice. (''Asia Minor'', vol. 1, p. 286.)<noinclude><references/></noinclude>"
+}

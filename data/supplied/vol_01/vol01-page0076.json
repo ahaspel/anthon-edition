@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 76,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n75",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n75",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1354,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     41,
+     1,
+     2716,
+     251
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     248,
+     1377,
+     1091
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     1091,
+     1377,
+     2114
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     2114,
+     1377,
+     2923
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     2923,
+     1377,
+     3950
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     3950,
+     1377,
+     4425
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     251,
+     2716,
+     1307
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     1307,
+     2716,
+     2228
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     2228,
+     2716,
+     3251
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     3251,
+     2716,
+     4160
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     4160,
+     2716,
+     4425
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆSCHYLUS.||ÆSCULAPIUS.}}",
+   "c1s1": "on the events which preceded it, viz., the “Laius,” the “Œdipus,” and the “Sphinx.” Some critics, however, make the last to have been a satyric drama.——3. Πέρσαι (“The Persians”). This piece is so called because the chorus is composed of aged Persians. The subject is purely an historical one: it is the defeat of the naval armament of Xerxes. This play was performed eight years after the battle of Salamis, and it has been considered by some a defect that so recent an event should have been represented on the stage. But, as Racine has remarked in the preface to Bajazet, distance of place supplies the want of distance of time. The scene is laid at Susa, before the ancient structure appropriated to the great council of state, and near the tomb of Darius. The",
+   "c1s2": "shade of this monarch comes forth from the sepulchre, for the purpose of counselling Xerxes to cease from the war against a people whom the gods protect. The piece contains great beauties; every instant the trouble of the Persians increases, and the interest augments. By some it has been supposed to have been written with a political intent, the poet endeavouring, by an animated description of the pernicious effects of an obstinate pride, and by filling the spectators with a malignant compassion for the vanquished Xerxes, indirectly disposing them to break off the war which Themistocles wished to prolong.—4. Ἀγαμέμνων (“Agamemnon”). This prince, returning from the siege of Troy with his female captive Cassandra, is assassinated by Clytemnestra and Ægisthus. The part of Cassandra, who predicts the woes that are about to fall upon the house of Agamemnon, forms the chief interest of the piece, and is one of the finest that has ever been conceived. The commencement of this",
+   "c1s3": "tragedy is somewhat languid, but as the play proceeds all is movement and feeling.—5. Χοηφόροι (“The Choëphoræ”). This drama is so entitled, because the chorus, composed of female Trojan captives, slaves of Clytemnestra, are charged with the office of bringing the liquor for making libations at the tomb of Agamemnon (χοή, ''a libation'', and φέρω, ''to bring''). The subject of the piece is Orestes avenging the death of Agamemnon on Clytemnestra and her paramour. When this horrible deed has been accomplished, the parricide is delivered over to the Furies, who disturb his reason. “The spirit of Æschylus,” observes Potter, “shines through this tragedy; but a certain softening of grief hangs over it, and gives it an air of solemn magnificence.” The characters of Orestes and Electra are",
+   "c1s4": "finely supported.—6. Εὐμενίδες (“The Eumenides,” or “Furies”). This play derives its name from the circumstance of the chorus being composed of Furies who pursue Orestes. The latter pleads his cause before the Areopagus, and is acquitted by the vote of Minerva. This drama is remarkable for its violation of the unity of place, the scene being first laid at Delphi and afterward at Athens. Müller has written a very able work on the scope and character of this production, in which he discusses incidentally some of the most important points connected with the Greek drama. As regards the object which the poet had in view when composing the piece, he considers it to be a political one. Æschylus was a zealous partisan of Aristides, and opponent of Themistocles, and evident symptoms of this partiality are to be found in some of his plays. As an Athenian citizen and patriot, the poet on every occasion recommends to his countrymen temperance and moderation in their enjoyment of dem-",
+   "c1s5": "ocratic liberty, and in their ambitious schemes against the rest of Greece. The party of Themistocles had made themselves obnoxious, in these respects, to the patriotic feelings of Æschylus; and a demagogue named Ephialtes, having attacked the authority of the venerable court of the Areopagus, the poet in this play of the Eumenides appeared in its defence, and strove to save this excellent institution, though ineffectually,",
+   "c2s1": "from the levelling doctrines of the day. Pollux informs us, that the tragic chorus, up to the time when this play was first represented, consisted of fifty persons, but that the terror occasioned by a chorus of fifty furies caused a law to be passed, fixing the tragic chorus, for the time to come, at fifteen, and the comic chorus at twenty-four. (''Iul. Pol.'', 4, 110.) Pollux evidently is in error here. The number of choreutæ for the whole tetralogy consisted of fifty (originally, as Müller thinks, of forty-eight), and these choreutæ it was the poet’s business to distribute into choruses for the individual tragedies and satyric drama composing the tetralogy. Pollux, therefore, in all probability, misconceived something which he had learned relative to the number of choreutæ for the whole tetralogy, of which number at least three fourths were on the stage at the end of the Eumenides But this was done in order to afford the people a splendid and expressive spectacle; neither were the choreutæ thus combined all habited as furies.",
+   "c2s2": "(''Müller'', ''Eumenides'', p. 52, ''seqq.'')—With regard to the number of the tragic chorus in each particular play, it may be remarked, that Sophocles first brought in fifteen, the previous number having been twelve, and that Æschylus employed only twelve in more than one of his dramas, although in others very possibly he adopted the number so extended by Sophocles. (Consult the remarks of ''Müller'', ''Eumen.'', p. 58.)—This play did not prove, at first, very successful. It was altered by the poet, and reproduced some years after, during his residence in Sicily, when it carried off the prize. —7. Ἱκέτιδες (“The Female Suppliants”). Danaüs and his daughters solicit and obtain the protection of the Argives against Ægyptus and his sons. This play forms one of the feeblest productions of Æschylus. It possesses one remarkable feature, that the chorus acts the principal part. The scene is near the shore,",
+   "c2s3": "in an open grove, close to the altar and the images of the gods presiding over the sacred games, with a view of the sea and the ships of Ægyptus on one side, and of the towers of Argos on the other; with hills, and woods, and vales, a river flowing between them.—We have no good edition, as yet, of all the plays of Æschylus. That of Schütz, ''Halæ'', 1808–21, 5 vols. 8vo, although useful in some respects, is not held in very high estimation; neither is that of Butler, ''Cantab.'', 1809, 8 vols. 8vo, regarded with a very favourable eye by European scholars. Wellauer’s edition, also, ''Lips.'', 1823–1831, 3 vols. 8vo, though highly lauded by some, is far from being satisfactory to all. The edition by Scholefield, ''Cantab.'', 1828, 8vo, is a useful one. The best text is that given by W. Dindorf, Lips., 1827. The best editions of the separate plays are those of Blomfield, as far as they extend, comprising, namely, the ''Prometheus'', ''Septem contra Thebas'', ''Agamemnon'', ''Persæ'', and ''Choëphoræ''. His edition of the ''Persæ'',",
+   "c2s4": "however, was very severely handled by Seidler, in one of the German reviews, though the edge of the critique was in a great measure blunted by the personal feeling visible throughout. The editions of Dr. Blomfield appeared originally from the Cambridge press. There are good editions of the Agamemnon and Choëphoræ by Klausen and Peile. Müller’s edition of the ''Eumenides'', appended to the dissertations above alluded to, is an excellent and scholar-like performance, though it provoked the ire of Hermann and his school, having been severely criticised by him and one of his disciples. A translation of it appeared from the Cambridge press in 1835.—II., III. (''Vid.'' Supplement.)\n\n{{sc|Æsculapĭus}}, son of Apollo and the nymph Coronis, and god of the healing art. Pausanias (2, 26) gives three different accounts of his origin, on which our limits forbid us to dwell. The one of these that has been",
+   "c2s5": "followed by Ovid, makes Coronis to have been unfaithful to Apollo, and to have been, in consequence, put to death by him, the offspring of her womb having been first taken from her and spared. Apollo received the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15604,
+    "output_tokens": 3273,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆSCHYLUS.||ÆSCULAPIUS.}}</noinclude>on the events which preceded it, viz., the “Laius,” the “Œdipus,” and the “Sphinx.” Some critics, however, make the last to have been a satyric drama.——3. Πέρσαι (“The Persians”). This piece is so called because the chorus is composed of aged Persians. The subject is purely an historical one: it is the defeat of the naval armament of Xerxes. This play was performed eight years after the battle of Salamis, and it has been considered by some a defect that so recent an event should have been represented on the stage. But, as Racine has remarked in the preface to Bajazet, distance of place supplies the want of distance of time. The scene is laid at Susa, before the ancient structure appropriated to the great council of state, and near the tomb of Darius. The shade of this monarch comes forth from the sepulchre, for the purpose of counselling Xerxes to cease from the war against a people whom the gods protect. The piece contains great beauties; every instant the trouble of the Persians increases, and the interest augments. By some it has been supposed to have been written with a political intent, the poet endeavouring, by an animated description of the pernicious effects of an obstinate pride, and by filling the spectators with a malignant compassion for the vanquished Xerxes, indirectly disposing them to break off the war which Themistocles wished to prolong.—4. Ἀγαμέμνων (“Agamemnon”). This prince, returning from the siege of Troy with his female captive Cassandra, is assassinated by Clytemnestra and Ægisthus. The part of Cassandra, who predicts the woes that are about to fall upon the house of Agamemnon, forms the chief interest of the piece, and is one of the finest that has ever been conceived. The commencement of this tragedy is somewhat languid, but as the play proceeds all is movement and feeling.—5. Χοηφόροι (“The Choëphoræ”). This drama is so entitled, because the chorus, composed of female Trojan captives, slaves of Clytemnestra, are charged with the office of bringing the liquor for making libations at the tomb of Agamemnon (χοή, ''a libation'', and φέρω, ''to bring''). The subject of the piece is Orestes avenging the death of Agamemnon on Clytemnestra and her paramour. When this horrible deed has been accomplished, the parricide is delivered over to the Furies, who disturb his reason. “The spirit of Æschylus,” observes Potter, “shines through this tragedy; but a certain softening of grief hangs over it, and gives it an air of solemn magnificence.” The characters of Orestes and Electra are finely supported.—6. Εὐμενίδες (“The Eumenides,” or “Furies”). This play derives its name from the circumstance of the chorus being composed of Furies who pursue Orestes. The latter pleads his cause before the Areopagus, and is acquitted by the vote of Minerva. This drama is remarkable for its violation of the unity of place, the scene being first laid at Delphi and afterward at Athens. Müller has written a very able work on the scope and character of this production, in which he discusses incidentally some of the most important points connected with the Greek drama. As regards the object which the poet had in view when composing the piece, he considers it to be a political one. Æschylus was a zealous partisan of Aristides, and opponent of Themistocles, and evident symptoms of this partiality are to be found in some of his plays. As an Athenian citizen and patriot, the poet on every occasion recommends to his countrymen temperance and moderation in their enjoyment of democratic liberty, and in their ambitious schemes against the rest of Greece. The party of Themistocles had made themselves obnoxious, in these respects, to the patriotic feelings of Æschylus; and a demagogue named Ephialtes, having attacked the authority of the venerable court of the Areopagus, the poet in this play of the Eumenides appeared in its defence, and strove to save this excellent institution, though ineffectually, from the levelling doctrines of the day. Pollux informs us, that the tragic chorus, up to the time when this play was first represented, consisted of fifty persons, but that the terror occasioned by a chorus of fifty furies caused a law to be passed, fixing the tragic chorus, for the time to come, at fifteen, and the comic chorus at twenty-four. (''Iul. Pol.'', 4, 110.) Pollux evidently is in error here. The number of choreutæ for the whole tetralogy consisted of fifty (originally, as Müller thinks, of forty-eight), and these choreutæ it was the poet’s business to distribute into choruses for the individual tragedies and satyric drama composing the tetralogy. Pollux, therefore, in all probability, misconceived something which he had learned relative to the number of choreutæ for the whole tetralogy, of which number at least three fourths were on the stage at the end of the Eumenides But this was done in order to afford the people a splendid and expressive spectacle; neither were the choreutæ thus combined all habited as furies. (''Müller'', ''Eumenides'', p. 52, ''seqq.'')—With regard to the number of the tragic chorus in each particular play, it may be remarked, that Sophocles first brought in fifteen, the previous number having been twelve, and that Æschylus employed only twelve in more than one of his dramas, although in others very possibly he adopted the number so extended by Sophocles. (Consult the remarks of ''Müller'', ''Eumen.'', p. 58.)—This play did not prove, at first, very successful. It was altered by the poet, and reproduced some years after, during his residence in Sicily, when it carried off the prize. —7. Ἱκέτιδες (“The Female Suppliants”). Danaüs and his daughters solicit and obtain the protection of the Argives against Ægyptus and his sons. This play forms one of the feeblest productions of Æschylus. It possesses one remarkable feature, that the chorus acts the principal part. The scene is near the shore, in an open grove, close to the altar and the images of the gods presiding over the sacred games, with a view of the sea and the ships of Ægyptus on one side, and of the towers of Argos on the other; with hills, and woods, and vales, a river flowing between them.—We have no good edition, as yet, of all the plays of Æschylus. That of Schütz, ''Halæ'', 1808–21, 5 vols. 8vo, although useful in some respects, is not held in very high estimation; neither is that of Butler, ''Cantab.'', 1809, 8 vols. 8vo, regarded with a very favourable eye by European scholars. Wellauer’s edition, also, ''Lips.'', 1823–1831, 3 vols. 8vo, though highly lauded by some, is far from being satisfactory to all. The edition by Scholefield, ''Cantab.'', 1828, 8vo, is a useful one. The best text is that given by W. Dindorf, Lips., 1827. The best editions of the separate plays are those of Blomfield, as far as they extend, comprising, namely, the ''Prometheus'', ''Septem contra Thebas'', ''Agamemnon'', ''Persæ'', and ''Choëphoræ''. His edition of the ''Persæ'', however, was very severely handled by Seidler, in one of the German reviews, though the edge of the critique was in a great measure blunted by the personal feeling visible throughout. The editions of Dr. Blomfield appeared originally from the Cambridge press. There are good editions of the Agamemnon and Choëphoræ by Klausen and Peile. Müller’s edition of the ''Eumenides'', appended to the dissertations above alluded to, is an excellent and scholar-like performance, though it provoked the ire of Hermann and his school, having been severely criticised by him and one of his disciples. A translation of it appeared from the Cambridge press in 1835.—II., III. (''Vid.'' Supplement.)\n\n{{sc|Æsculapĭus}}, son of Apollo and the nymph Coronis, and god of the healing art. Pausanias (2, 26) gives three different accounts of his origin, on which our limits forbid us to dwell. The one of these that has been followed by Ovid, makes Coronis to have been unfaithful to Apollo, and to have been, in consequence, put to death by him, the offspring of her womb having been first taken from her and spared. Apollo received the<noinclude><references/></noinclude>"
+}

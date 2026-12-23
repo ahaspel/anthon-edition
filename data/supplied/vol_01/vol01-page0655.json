@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 655,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n654",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n654",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2599,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     181,
+     1385,
+     1128
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1128,
+     1385,
+     2153
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2153,
+     1385,
+     3177
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3177,
+     1385,
+     3823
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3823,
+     1385,
+     4340
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     180,
+     2599,
+     586
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     586,
+     2599,
+     1661
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     1661,
+     2599,
+     2634
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     2634,
+     2599,
+     3710
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     3710,
+     2599,
+     4340
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HOMERUS.||HOMERUS.}}",
+   "c1s1": "that, by assuming Smyrna as the central point of Homer’s life and celebrity, the claims of all the other cities which rest on good authority, may be explained and reconciled in a simple and natural manner.—If one may venture to follow the faint light afforded by the dawnings of tradition, and by the memorials that have come down to us relative to the origin of the bard, the following may be considered as the sum of our inquiries. Homer was an Ionian, belonging to one of the families which went from Ephesus to Smyrna, at a time when Æolians and Achæans composed the chief part of the population of the city, and when, moreover, their hereditary traditions respecting the expedition of the Greeks against Troy excited the greatest interest; whence he reconciles, in his poetical capacity, the conflict of the contending races, inasmuch as he treats an Achæan subject with the elegance and",
+   "c1s2": "geniality of an Ionian. But when Smyrna drove out the Ionians, it deprived itself of this poetical renown; and the settlement of the Homeridæ in Chios was, in all probability, a consequence of the expulsion of the Ionians from Smyrna. It may, moreover, be observed, that, according to this account, founded on the history of the colonies of Asia Minor, the time of Homer would fall a few generations after the Ionic migration to Asia; and with this determination the best testimonies of antiquity agree. Such are the computations of Herodotus, who places Homer, with Hesiod, 400 years before his time (''Herod.'', 2, 53), and that of the Alexandrean chronologists, who place him 100 years after the Ionic migration, 60 years before the legislation of Lycurgus (''Apollod.'', ''Fragm.'', 1, p. 410, ''ed. Heyne''); although the variety of opinions on this subject, which prevailed among the learned writers of antiquity, cannot be reduced within these limits.—It is said by Tatian (''Fabr.'', ''Bibl. Gr.'', 2, 1, 3), that",
+   "c1s3": "Theagenes of Rhegium, in the time of Cambyses, Stesimbrotus the Thasian, Antimachus the Colophonian, Herodotus of Halicarnassus, Dionysius the Olynthian, Ephorus of Cumæ, Philochorus the Athenian, Metaclides and Chamæleon the Peripatetics, and Zenodotus, Aristophanes, Callimachus, Crates, Eratosthenes, Aristarchus, and Apollodorus, the grammarians, all wrote concerning the poetry, the birth, and the age of Homer. Of the works of all these authors nothing now remains, with the nominal exception of a life of Homer attributed to Herodotus, but which, as well on account of its minute and fabulous details, as of the inconsistency of a statement in it with the undoubted language of Herodotus, is now almost universally considered as spurious. Such as it is, however, the life of Homer is a very ancient compilation, and the text from which all subsequent stories have been taken or altered. There is a short life of Homer, also, bearing the name of Plutarch, but which is, like the former,",
+   "c1s4": "generally condemned as a forgery; a forgery, however, of this unusual nature, that there is reason to believe it more ancient than its supposed author. Thus Quintilian (10, 1) and Seneca (''Ep.'', 88), both more ancient than Plutarch, seem clearly aware of this life of Homer. Some account of the common traditions about Homer will probably be looked for here, and the story will explain the origin of several epithets which are frequently applied to him, and the meaning of many allusions to be met with in the Greek and Latin writers.—There is, then, a general agreement that the name of Homer’s mother was Critheïs; but the",
+   "c1s5": "accounts differ a good deal as to his father. Ephorus says (''pseud-Plutarch'', ''Vit. Hom.'') that there were three brothers, natives of Cumæ, Atelles, Mæon, and Dius; that Dius, being in debt, migrated to Ascra in Bœotia, and there became the father of Hesiod by his wife Pycimede; that Atelles died in Cumæ, having appointed his brother Mæon guardian of his daughter Critheïs; that Critheïs, becoming with child by her uncle, was given in marriage to Phemius, a native of Smyrna,",
+   "c2s1": "and a schoolmaster in that city, and that, in due time aferward, while she was in or near the baths on the river Meles, she gave birth to a child who was called Melesigenes from this circumstance. Aristotle relates (''pseud-Plut.'', ''V. H.''), that a young woman of the island of Ios, being with child by a dæmon or genius, a familiar of the Muses, fled to the coast, where she was seized",
+   "c2s2": "by pirates, who presented her as a gift to Mæon, king of the Lydians, at that time resident in, and ruler over, Smyrna. Mæon married her; she, Critheïs, gave birth to Melesigenes, as before mentioned, and upon her death, soon after, Mæon brought up the child as his own. Here we have an origin of the two epithets or appellations Melesigenes and Mæonides. Ephorus says (''pseud-Plut.'', ''V. H.'') he was called Homer (Ὅμηρος) when he became blind, the Ionians so styling blind men, because they were ''followers'' of a guide (ὁμηρεύων). Aristotle’s account is, that the Lydians being pressed by the Æolians, and resolved to abandon Smyrna, made a proclamation, that whoever wished to follow them should go out of the city, and that thereupon Melesigenes said he would ''follow'' or ''accompany'' them (ὁμηρεῖν); upon which he acquired the name of Homer. Another derivation of the name is from ὁ μὴ ὁρῶν, ''one not seeing''; as to which notion of blindness, Paterculus says, that whoever thinks Homer was born blind must needs be blind himself in all his",
+   "c2s3": "senses. It was said also that he was so called from ὁ μῆρος (the thigh), because he had some marks on his thigh to denote his illegitimacy. In the life of Homer by Proclus, the story is, that the poet was delivered up by the people of Smyrna to those of Chios as a ''pledge'' or ''hostage'' (ὅμηρος) on the conclusion of a truce. The derivation that favours the theories both of Wolfe and Heyne is from ὁμοῦ εἴρειν, “''to speak together'',” or from ὁμηρεῖν, “''to assemble together.''” Ilgen derives the name from ὁμοῦ, “''together'',” and ἄρω, “''to fit'',” whence comes ὁμηρεύειν, synonymous with ὑπαείδειν, and hence Ὅμηρος means, according to him, a poet who accompanies the lyre with his voice, “''cantor qui citharam pulsans'' ὑπὸ καλὸν ἀείδει.” The stories proceed in general to state that Homer himself became a schoolmaster and poet of great celebrity at Smyrna, and remained till Mentes, a foreign merchant, induced him to travel. That the author or authors of the Iliad",
+   "c2s4": "and Odyssey must have travelled pretty extensively for those times, is unquestionable; for, besides the accurate knowledge of Greece proper displayed in the Catalogue, it is clear that the poet had a familiar acquaintance with the islands both in the Ægean and Ionian seas, the coast of Asia Minor from the Hellespont indefinitely southward, Crete, Cyprus, and Egypt; and possessed also distinct information with respect to Libya, Caria, and Phrygia. In his travels Homer visited Ithaca, and there became subject to a disease of the eyes, which afterward terminated in total blindness. From this island he is said to have gone to Italy and even to Spain; but there is no sign in either of the two poems of any knowledge westward of the Ionian Sea. Wherever he went, Homer recited his verses, which were universally admired except at Smyrna, where he was a prophet in his own country. At Phocæa, a schoolmaster of the name of Thestorides obtained from Homer a copy of his poetry, and then sailed to Chios and recited the Homeric verses as his own. Homer",
+   "c2s5": "followed, was rescued by Glaucus, a goatherd, from the attack of his dogs, and brought by him to Bolissus, a town in Chios, where he resided a long time in possession of wealth and a splendid reputation. Thestorides left the island upon Homer’s arrival. According to Herodotus, he died at Ios, on his way to Athens, and was buried near the seashore. Proclus says he died in consequence of falling over a stone. Plutarch tells a very different story. He preserves two responses of an oracle to Homer, in both of which he was cautioned to beware of the young men’s riddle, and re"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15118,
+    "output_tokens": 3576,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HOMERUS.||HOMERUS.}}</noinclude>that, by assuming Smyrna as the central point of Homer’s life and celebrity, the claims of all the other cities which rest on good authority, may be explained and reconciled in a simple and natural manner.—If one may venture to follow the faint light afforded by the dawnings of tradition, and by the memorials that have come down to us relative to the origin of the bard, the following may be considered as the sum of our inquiries. Homer was an Ionian, belonging to one of the families which went from Ephesus to Smyrna, at a time when Æolians and Achæans composed the chief part of the population of the city, and when, moreover, their hereditary traditions respecting the expedition of the Greeks against Troy excited the greatest interest; whence he reconciles, in his poetical capacity, the conflict of the contending races, inasmuch as he treats an Achæan subject with the elegance and geniality of an Ionian. But when Smyrna drove out the Ionians, it deprived itself of this poetical renown; and the settlement of the Homeridæ in Chios was, in all probability, a consequence of the expulsion of the Ionians from Smyrna. It may, moreover, be observed, that, according to this account, founded on the history of the colonies of Asia Minor, the time of Homer would fall a few generations after the Ionic migration to Asia; and with this determination the best testimonies of antiquity agree. Such are the computations of Herodotus, who places Homer, with Hesiod, 400 years before his time (''Herod.'', 2, 53), and that of the Alexandrean chronologists, who place him 100 years after the Ionic migration, 60 years before the legislation of Lycurgus (''Apollod.'', ''Fragm.'', 1, p. 410, ''ed. Heyne''); although the variety of opinions on this subject, which prevailed among the learned writers of antiquity, cannot be reduced within these limits.—It is said by Tatian (''Fabr.'', ''Bibl. Gr.'', 2, 1, 3), that Theagenes of Rhegium, in the time of Cambyses, Stesimbrotus the Thasian, Antimachus the Colophonian, Herodotus of Halicarnassus, Dionysius the Olynthian, Ephorus of Cumæ, Philochorus the Athenian, Metaclides and Chamæleon the Peripatetics, and Zenodotus, Aristophanes, Callimachus, Crates, Eratosthenes, Aristarchus, and Apollodorus, the grammarians, all wrote concerning the poetry, the birth, and the age of Homer. Of the works of all these authors nothing now remains, with the nominal exception of a life of Homer attributed to Herodotus, but which, as well on account of its minute and fabulous details, as of the inconsistency of a statement in it with the undoubted language of Herodotus, is now almost universally considered as spurious. Such as it is, however, the life of Homer is a very ancient compilation, and the text from which all subsequent stories have been taken or altered. There is a short life of Homer, also, bearing the name of Plutarch, but which is, like the former, generally condemned as a forgery; a forgery, however, of this unusual nature, that there is reason to believe it more ancient than its supposed author. Thus Quintilian (10, 1) and Seneca (''Ep.'', 88), both more ancient than Plutarch, seem clearly aware of this life of Homer. Some account of the common traditions about Homer will probably be looked for here, and the story will explain the origin of several epithets which are frequently applied to him, and the meaning of many allusions to be met with in the Greek and Latin writers.—There is, then, a general agreement that the name of Homer’s mother was Critheïs; but the accounts differ a good deal as to his father. Ephorus says (''pseud-Plutarch'', ''Vit. Hom.'') that there were three brothers, natives of Cumæ, Atelles, Mæon, and Dius; that Dius, being in debt, migrated to Ascra in Bœotia, and there became the father of Hesiod by his wife Pycimede; that Atelles died in Cumæ, having appointed his brother Mæon guardian of his daughter Critheïs; that Critheïs, becoming with child by her uncle, was given in marriage to Phemius, a native of Smyrna, and a schoolmaster in that city, and that, in due time aferward, while she was in or near the baths on the river Meles, she gave birth to a child who was called Melesigenes from this circumstance. Aristotle relates (''pseud-Plut.'', ''V. H.''), that a young woman of the island of Ios, being with child by a dæmon or genius, a familiar of the Muses, fled to the coast, where she was seized by pirates, who presented her as a gift to Mæon, king of the Lydians, at that time resident in, and ruler over, Smyrna. Mæon married her; she, Critheïs, gave birth to Melesigenes, as before mentioned, and upon her death, soon after, Mæon brought up the child as his own. Here we have an origin of the two epithets or appellations Melesigenes and Mæonides. Ephorus says (''pseud-Plut.'', ''V. H.'') he was called Homer (Ὅμηρος) when he became blind, the Ionians so styling blind men, because they were ''followers'' of a guide (ὁμηρεύων). Aristotle’s account is, that the Lydians being pressed by the Æolians, and resolved to abandon Smyrna, made a proclamation, that whoever wished to follow them should go out of the city, and that thereupon Melesigenes said he would ''follow'' or ''accompany'' them (ὁμηρεῖν); upon which he acquired the name of Homer. Another derivation of the name is from ὁ μὴ ὁρῶν, ''one not seeing''; as to which notion of blindness, Paterculus says, that whoever thinks Homer was born blind must needs be blind himself in all his senses. It was said also that he was so called from ὁ μῆρος (the thigh), because he had some marks on his thigh to denote his illegitimacy. In the life of Homer by Proclus, the story is, that the poet was delivered up by the people of Smyrna to those of Chios as a ''pledge'' or ''hostage'' (ὅμηρος) on the conclusion of a truce. The derivation that favours the theories both of Wolfe and Heyne is from ὁμοῦ εἴρειν, “''to speak together'',” or from ὁμηρεῖν, “''to assemble together.''” Ilgen derives the name from ὁμοῦ, “''together'',” and ἄρω, “''to fit'',” whence comes ὁμηρεύειν, synonymous with ὑπαείδειν, and hence Ὅμηρος means, according to him, a poet who accompanies the lyre with his voice, “''cantor qui citharam pulsans'' ὑπὸ καλὸν ἀείδει.” The stories proceed in general to state that Homer himself became a schoolmaster and poet of great celebrity at Smyrna, and remained till Mentes, a foreign merchant, induced him to travel. That the author or authors of the Iliad and Odyssey must have travelled pretty extensively for those times, is unquestionable; for, besides the accurate knowledge of Greece proper displayed in the Catalogue, it is clear that the poet had a familiar acquaintance with the islands both in the Ægean and Ionian seas, the coast of Asia Minor from the Hellespont indefinitely southward, Crete, Cyprus, and Egypt; and possessed also distinct information with respect to Libya, Caria, and Phrygia. In his travels Homer visited Ithaca, and there became subject to a disease of the eyes, which afterward terminated in total blindness. From this island he is said to have gone to Italy and even to Spain; but there is no sign in either of the two poems of any knowledge westward of the Ionian Sea. Wherever he went, Homer recited his verses, which were universally admired except at Smyrna, where he was a prophet in his own country. At Phocæa, a schoolmaster of the name of Thestorides obtained from Homer a copy of his poetry, and then sailed to Chios and recited the Homeric verses as his own. Homer followed, was rescued by Glaucus, a goatherd, from the attack of his dogs, and brought by him to Bolissus, a town in Chios, where he resided a long time in possession of wealth and a splendid reputation. Thestorides left the island upon Homer’s arrival. According to Herodotus, he died at Ios, on his way to Athens, and was buried near the seashore. Proclus says he died in consequence of falling over a stone. Plutarch tells a very different story. He preserves two responses of an oracle to Homer, in both of which he was cautioned to beware of the young men’s riddle, and re<noinclude><references/></noinclude>"
+}

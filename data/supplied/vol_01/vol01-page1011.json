@@ -1,0 +1,87 @@
+{
+ "volume": 1,
+ "page_number": 1011,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1010",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1010",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.15,
+  "column_width": 2710,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2710,
+     1986
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1986,
+     1323,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     1986,
+     2710,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PEL||PEL}}",
+   "c1s1": "¶\n{{sc|Pelion}}, I. a range of mountains in Thessaly, along a portion of the eastern coast. Its principal summit rises behind Iolcos and Ormenium. The chain extends from the southeastern extremity of the Lake Bœbeïs, where it unites with one of the ramifications of Ossa, to the extreme promontory of Magnesia. (''Strabo'', 443.—''Herod.'', 7, 129.—''Cramer’s Ancient Greece'', vol. 1, p. 429.) In a fragment of Dicæarchus which has been preserved to us, we have a detailed description of Pelion and its botanical productions, which appear to have been very numerous, both as to forest-trees and plants of various kinds. (''Cramer'', ''l. c.'') On the most elevated part of the mountain was a temple dedicated to Jupiter Actæus, to which a troop of the noblest youths of the city of Demetrias ascended every year by appointment of the priest; and such was the cold experienced on the summit, that they wore the thickest woollen fleeces to protect themselves from the inclemency of the weather. (''Dicæarch.'', p. 29.) It is with propriety, therefore, that Pindar applies to Pelion the epithet of stormy. (''Pyth.'', 9, 6.)—Homer alludes to this mountain as the ancient abode of the Centaurs, who were ejected by the Lapithæ. (''Il.'', 2, 743.—Compare ''Pind.'', ''Pyth.'', 2, 83.) It was, however, more especially the haunt of Chiron, whose cave, as Dicæarchus relates, occupied the highest point of the mountain. (''Cramer'', ''l. c.'') In their wars against the gods, the giants, as the poets fable, placed Ossa upon Pelion, and “rolled upon Ossa the leafy Olympus,” in their daring attempt to scale the heavens. (''Virg.'', ''Georg.'', 1, 281, ''seq.'') The famous spear of Peleus, which descended to his son Achilles, and which none but the latter and his parent could wield, was cut from an ash-tree on this mountain, and thence received its name of ''Pelias''. (''Hom.'', ''Il.'', 16, 144.)—II. A city of Illyria, on the Macedonian border, and commanding a pass leading into that country. It was a place of considerable importance from its situation; and Arrian speaks of it at some length in his relation of an attack made upon it by Alexander. (''Exp. Al.'', 1, 5, ''seqq.'') We must look for it, most probably, in the mountains which separate the district of ''Castoria'' (the ancient Orestis) from that of ''Okrida''. It cannot have been far from the modern town of",
+   "c2s1": "assumed the title of ''Col. Jul. Pella''; and it is probable, as Mannert has observed, that in the reign of Dioclesian this name was exchanged for Dioclesianopolis, which we find in the Antonine Itinerary (p. 330.—''Mannert'', ''Geogr.'', vol. 7, p. 479). Its ancient appellation, however, still remained in use, as may be seen from Jornandes (''R. G.'', 56) and Hierocles (''Synecdem.'', p. 638). The ruins of Pella are yet visible on the spot called ''Palatisa'' or ''Alaklisi'' by the Turks. “Il ne reste plus de Pella,” says Beaujour, “que quelques ruines insignificantes; mais on voit encore le pourtour de son magnifique port, et les vestiges du canal qui joignoit ce port à la mer par le niveau le mieux entendu. Les mosquées de ''Jenidjé'' ont été bâties avec les débris des palais des rois Macédoniens.” (''Tableau du Commerce de la Grèce'', vol. 1, p. 87.—''Cramer’s Anc. Greece'', vol. 1, p. 225.)\n\n{{sc|Pellēne}}, a city of Achaia, southwest of Sicyon, situate on a lofty and precipitous hill about sixty stadia from the sea. From the nature of its position, the town was divided into two distinct parts. (''Pausan.'', 7, 26.—''Strabo'', 386.) Its name was derived either from the Titan Pallas, or Pellen, an Argive, who was son of Phorbas. (''Apollon.'', ''Arg.'', 1, 176.—''Hom.'', ''Il.'', 2, 574.) The Pellenians alone among the Achæans first aided the Lacedæmonians in the Peloponnesian war, though afterward all the other states followed their example. (''Thucyd.'', 2, 9.) They were often engaged in hostilities with their neighbours the Phliasians and Sicyonians. (''Xen.'', ''Hist. Gr.'', 7, 2.) Pellene was celebrated for its manufacture of woollen cloaks, which were given as prizes to the riders at the gymnastic games held there in honour of Mercury. (''Pindar'', ''Olymp.'', 9, 146.) The ruins of Pellene are to be seen not far from ''Tricala'', as we are assured by Sir. W. Gell, who obtained his information from Col. Leake. (''Itin. of the Morea'', p. 20.—''Cramer’s Anc. Greece'', vol. 3, p. 55.)\n\n{{sc|Pelopēa}} or {{sc|Pelopīa}}, a daughter of Thyestes, the brother of Atreus. She became, by her own parent, the mother of Ægisthus. (''Vid.'' Atreus.)\n\n{{sc|Pelopĭdas}}, son of Hippoclus, belonged to one of the principal families of Thebes. He distinguished himself at the battle of Mantinea (B.C. 385), in which the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 3,
+    "input_tokens": 13679,
+    "output_tokens": 2555,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 9501
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PEL||PEL}}</noinclude>{{nop}}{{sc|Pelion}}, I. a range of mountains in Thessaly, along a portion of the eastern coast. Its principal summit rises behind Iolcos and Ormenium. The chain extends from the southeastern extremity of the Lake Bœbeïs, where it unites with one of the ramifications of Ossa, to the extreme promontory of Magnesia. (''Strabo'', 443.—''Herod.'', 7, 129.—''Cramer’s Ancient Greece'', vol. 1, p. 429.) In a fragment of Dicæarchus which has been preserved to us, we have a detailed description of Pelion and its botanical productions, which appear to have been very numerous, both as to forest-trees and plants of various kinds. (''Cramer'', ''l. c.'') On the most elevated part of the mountain was a temple dedicated to Jupiter Actæus, to which a troop of the noblest youths of the city of Demetrias ascended every year by appointment of the priest; and such was the cold experienced on the summit, that they wore the thickest woollen fleeces to protect themselves from the inclemency of the weather. (''Dicæarch.'', p. 29.) It is with propriety, therefore, that Pindar applies to Pelion the epithet of stormy. (''Pyth.'', 9, 6.)—Homer alludes to this mountain as the ancient abode of the Centaurs, who were ejected by the Lapithæ. (''Il.'', 2, 743.—Compare ''Pind.'', ''Pyth.'', 2, 83.) It was, however, more especially the haunt of Chiron, whose cave, as Dicæarchus relates, occupied the highest point of the mountain. (''Cramer'', ''l. c.'') In their wars against the gods, the giants, as the poets fable, placed Ossa upon Pelion, and “rolled upon Ossa the leafy Olympus,” in their daring attempt to scale the heavens. (''Virg.'', ''Georg.'', 1, 281, ''seq.'') The famous spear of Peleus, which descended to his son Achilles, and which none but the latter and his parent could wield, was cut from an ash-tree on this mountain, and thence received its name of ''Pelias''. (''Hom.'', ''Il.'', 16, 144.)—II. A city of Illyria, on the Macedonian border, and commanding a pass leading into that country. It was a place of considerable importance from its situation; and Arrian speaks of it at some length in his relation of an attack made upon it by Alexander. (''Exp. Al.'', 1, 5, ''seqq.'') We must look for it, most probably, in the mountains which separate the district of ''Castoria'' (the ancient Orestis) from that of ''Okrida''. It cannot have been far from the modern town of assumed the title of ''Col. Jul. Pella''; and it is probable, as Mannert has observed, that in the reign of Dioclesian this name was exchanged for Dioclesianopolis, which we find in the Antonine Itinerary (p. 330.—''Mannert'', ''Geogr.'', vol. 7, p. 479). Its ancient appellation, however, still remained in use, as may be seen from Jornandes (''R. G.'', 56) and Hierocles (''Synecdem.'', p. 638). The ruins of Pella are yet visible on the spot called ''Palatisa'' or ''Alaklisi'' by the Turks. “Il ne reste plus de Pella,” says Beaujour, “que quelques ruines insignificantes; mais on voit encore le pourtour de son magnifique port, et les vestiges du canal qui joignoit ce port à la mer par le niveau le mieux entendu. Les mosquées de ''Jenidjé'' ont été bâties avec les débris des palais des rois Macédoniens.” (''Tableau du Commerce de la Grèce'', vol. 1, p. 87.—''Cramer’s Anc. Greece'', vol. 1, p. 225.)\n\n{{sc|Pellēne}}, a city of Achaia, southwest of Sicyon, situate on a lofty and precipitous hill about sixty stadia from the sea. From the nature of its position, the town was divided into two distinct parts. (''Pausan.'', 7, 26.—''Strabo'', 386.) Its name was derived either from the Titan Pallas, or Pellen, an Argive, who was son of Phorbas. (''Apollon.'', ''Arg.'', 1, 176.—''Hom.'', ''Il.'', 2, 574.) The Pellenians alone among the Achæans first aided the Lacedæmonians in the Peloponnesian war, though afterward all the other states followed their example. (''Thucyd.'', 2, 9.) They were often engaged in hostilities with their neighbours the Phliasians and Sicyonians. (''Xen.'', ''Hist. Gr.'', 7, 2.) Pellene was celebrated for its manufacture of woollen cloaks, which were given as prizes to the riders at the gymnastic games held there in honour of Mercury. (''Pindar'', ''Olymp.'', 9, 146.) The ruins of Pellene are to be seen not far from ''Tricala'', as we are assured by Sir. W. Gell, who obtained his information from Col. Leake. (''Itin. of the Morea'', p. 20.—''Cramer’s Anc. Greece'', vol. 3, p. 55.)\n\n{{sc|Pelopēa}} or {{sc|Pelopīa}}, a daughter of Thyestes, the brother of Atreus. She became, by her own parent, the mother of Ægisthus. (''Vid.'' Atreus.)\n\n{{sc|Pelopĭdas}}, son of Hippoclus, belonged to one of the principal families of Thebes. He distinguished himself at the battle of Mantinea (B.C. 385), in which the<noinclude><references/></noinclude>"
+}

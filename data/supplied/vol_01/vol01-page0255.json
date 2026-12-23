@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 255,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n254",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n254",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1356,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     0,
+     2712,
+     230
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     230,
+     1372,
+     1287
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1287,
+     1372,
+     2251
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2251,
+     1372,
+     3329
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3329,
+     1372,
+     4080
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     4080,
+     1372,
+     4485
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     229,
+     2712,
+     1120
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     1120,
+     2712,
+     1985
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     1985,
+     2712,
+     3067
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     3067,
+     2712,
+     4082
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     4082,
+     2712,
+     4485
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AUGURES.||AUG}}",
+   "c1s1": "to be done or not, and also in what way the omens themselves were to be taken. (Compare ''Müller'', ''Etrusk.'', vol. 2, p. 117.)—The whole system of augural science was of Etrurian origin. In this latter country it served as a powerful engine of state in the hands of the aristocracy, and the same result was for a considerable time effected at Rome. Meetings of the Comitia Centuriata, for example, could not be held at all, if any augur declared the omens unpropitious; or the Comitia were broken off if a magistrate, virtually invested with augural powers, declared that he had heard thunder or seen lightning. So, again, all the business transacted at any comitia, except the Tributa, went for nothing, if, after the assembly had been held, an augur declared that there had been some informality in taking the auspices before the meeting was convened.—The augurs are supposed to have been first instituted by Romulus, who appointed three, one for each tribe. This, however, was mere popular opinion,",
+   "c1s2": "and had no foundation in reality. A fourth augur was added, it is thought, by Servius Tullius, when he increased the number of tribes, and divided the city into four tribes. The augurs were at first all patricians, until A.U.C. 454, when five plebeians were added. Sylla increased their number to fifteen. The chief of the augurs was called ''Magister Collegii.'' The augurs enjoyed this singular privilege, that of whatever crime they were guilty, they could not be deprived of their office; because, as Plutarch remarks, they were intrusted with the secrets of the empire. The laws of friendship were anciently observed with great care among the augurs, and no one was admitted into their college who was known to be inimical to any of their number.—The augur made his observations on the heavens usually in the dead of night, or about twilight. He took his station on an elevated place, where the view was open on all sides, and, to make it so, build-",
+   "c1s3": "ings were sometimes pulled down. Having first offered up sacrifices, and uttered a solemn prayer, he sat down with his head covered, and with his face turned to the east, so that he had the south on his right and the north on his left. Then he determined with his ''lituus'' the regions of the heavens from east to west, and marked in his mind some object straightforward, at as great a distance as his eyes could reach, within which boundaries he should make his observations. There were generally five things from which the augurs drew omens: the first consisted in observing the phenomena of the heavens, such as thunder, lightning, comets, &c. The second kind of omen was drawn from the chirping or flying of birds. The third was from the sacred chickens, whose eagerness or indifference in eating the food which was thrown to them was looked upon as lucky or unlucky. The fourth was from quadrupeds, from their crossing or appearing in some unaccustomed place. The fifth was from different casualties, which were called ''Diræ'', such as",
+   "c1s4": "spilling salt on the table, or wine upon one’s clothes, hearing ill-omened words or strange noises, stumbling or sneezing, meeting a wolf, hare, fox, or pregnant bitch, &c. These the augur explained, and taught how they ought to be expiated.—In whatever position the augur stood, omens on the left, among the Romans, were reckoned lucky. But sometimes omens on the left are called unlucky, in imitation of the Greeks, among whom augurs stood with their faces to the north, and then the east, which was the lucky quarter, was on the right. Thunder on the left was a good omen for everything else but holding the Comitia. The croaking of a raven on the right, and of a crow on the left, was reckoned fortunate, and ''vice''",
+   "c1s5": "''versa''. In short, the whole art of augury among the Romans was involved in uncertainty, and was, in effect, a mere system of deception for restraining the multitude, and increasing, as has already been remarked, the influence of the leading men over them. (''Cic.'',",
+   "c2s1": "''de Div.'', 1, 7.—''Id.'', 2, 36.—''Aulus Gellius'', 5, 8, &c.)\n\n{{sc|Augusta}}, I. a name given singly, or in conjunction with some epithet, to a large number of cities, either founded, embellished, or protected by Roman emperors. The apellation is derived from the name of the first emperor of Rome, Augustus. The term Augusta sometimes appears under its Greek form, Sebaste (Σεϐάστη).—II. A title of honour, borne by many Roman empresses.\n\n{{sc|Augustalĭa}}, a festival at Rome, in commemoration of the day on which Augustus returned to Rome, after he had established peace in the different parts of the empire. It was celebrated on the 12th of October.\n\n{{sc|Augustīnus}}, one of the most renowned fathers of",
+   "c2s2": "the Christian church, born at Tagaste, a city of Africa, November 13, A.D. 354, during the reign of the Emperor Constantine. He has related his own life in the work to which he gave the title of ''Confessiones'', and it is from this source, together with the ''Retractationes'', some of his letters, and the ''Vita Possidii'' of the semi-Pelagian Gennadius, that we derive our principal information respecting him. His parents sent him to Carthage to complete his education, but he disappointed their expectations by his neglect of serious study and his devotion to pleasure. In his sixteenth year he became very fond of women. For fifteen years he was connected with one, by whom he had a son. He left her only when he changed his whole course of life. A book of Cicero’s, called ''Hortensius'', which has not come down to our times, led him to the",
+   "c2s3": "study of philosophy; and when he found that this did not satisfy his feelings, he went over to the sect of the Manichæans. He was one of their disciples for nine years; but, after having obtained a correct knowledge of their doctrines, he left them, and departed from Africa to Rome, and thence to Milan, where he announced himself as a teacher of rhetoric. Saint Ambrose was bishop of this city, and his discourses converted Augustine to the orthodox faith. The reading of St. Paul’s epistles wrought an entire change in his life and character. The Catholic church has a festival (May 3d) in commemoration of this event. He retired into solitude, wrote there many books, and prepared himself for baptism, which he received in the 33d year of his age, together with his son Adeodatus, from the hands of Ambrose. He returned to Africa, sold his estate, and gave the proceeds to the poor, retaining only enough to support him in a moderate manner. As he was once present in the church at Hippo, the bishop, who was a very old man, signified",
+   "c2s4": "a desire to consecrate a priest to assist and succeed him. At the desire of the people, Augustine entered upon the holy office, preached with extraordinary success, and, in 395, became bishop of Hippo. He entered into a warm controversy with Pelagius concerning the doctrines of free-will, of grace, and of predestination, and wrote a book concerning them. Augustine maintained that men were justified merely through grace, and not through good works. He died August 28, A.D. 403, while Hippo was besieged by the Vandals. There have been fathers of the church more learned, masters of a better language and a purer taste; but none have ever more powerfully touched the human heart and warmed it towards religion. Painters have, therefore, given him for a symbol a flaming heart. Augustine is one of the most voluminous of the Christian writers. His works, in the Benedictine edition of Antwerp, 1700–3, fill 12 folio volumes. The first of these contains the works which",
+   "c2s5": "he wrote before he was a priest, and his retractations and confessions; the former a critical review of his own writings, and the latter a curious and interesting picture of his life. The remainder of these volumes consist of a treatise “On the City of God;” comment"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15954,
+    "output_tokens": 3194,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AUGURES.||AUG}}</noinclude>to be done or not, and also in what way the omens themselves were to be taken. (Compare ''Müller'', ''Etrusk.'', vol. 2, p. 117.)—The whole system of augural science was of Etrurian origin. In this latter country it served as a powerful engine of state in the hands of the aristocracy, and the same result was for a considerable time effected at Rome. Meetings of the Comitia Centuriata, for example, could not be held at all, if any augur declared the omens unpropitious; or the Comitia were broken off if a magistrate, virtually invested with augural powers, declared that he had heard thunder or seen lightning. So, again, all the business transacted at any comitia, except the Tributa, went for nothing, if, after the assembly had been held, an augur declared that there had been some informality in taking the auspices before the meeting was convened.—The augurs are supposed to have been first instituted by Romulus, who appointed three, one for each tribe. This, however, was mere popular opinion, and had no foundation in reality. A fourth augur was added, it is thought, by Servius Tullius, when he increased the number of tribes, and divided the city into four tribes. The augurs were at first all patricians, until A.U.C. 454, when five plebeians were added. Sylla increased their number to fifteen. The chief of the augurs was called ''Magister Collegii.'' The augurs enjoyed this singular privilege, that of whatever crime they were guilty, they could not be deprived of their office; because, as Plutarch remarks, they were intrusted with the secrets of the empire. The laws of friendship were anciently observed with great care among the augurs, and no one was admitted into their college who was known to be inimical to any of their number.—The augur made his observations on the heavens usually in the dead of night, or about twilight. He took his station on an elevated place, where the view was open on all sides, and, to make it so, buildings were sometimes pulled down. Having first offered up sacrifices, and uttered a solemn prayer, he sat down with his head covered, and with his face turned to the east, so that he had the south on his right and the north on his left. Then he determined with his ''lituus'' the regions of the heavens from east to west, and marked in his mind some object straightforward, at as great a distance as his eyes could reach, within which boundaries he should make his observations. There were generally five things from which the augurs drew omens: the first consisted in observing the phenomena of the heavens, such as thunder, lightning, comets, &c. The second kind of omen was drawn from the chirping or flying of birds. The third was from the sacred chickens, whose eagerness or indifference in eating the food which was thrown to them was looked upon as lucky or unlucky. The fourth was from quadrupeds, from their crossing or appearing in some unaccustomed place. The fifth was from different casualties, which were called ''Diræ'', such as spilling salt on the table, or wine upon one’s clothes, hearing ill-omened words or strange noises, stumbling or sneezing, meeting a wolf, hare, fox, or pregnant bitch, &c. These the augur explained, and taught how they ought to be expiated.—In whatever position the augur stood, omens on the left, among the Romans, were reckoned lucky. But sometimes omens on the left are called unlucky, in imitation of the Greeks, among whom augurs stood with their faces to the north, and then the east, which was the lucky quarter, was on the right. Thunder on the left was a good omen for everything else but holding the Comitia. The croaking of a raven on the right, and of a crow on the left, was reckoned fortunate, and ''vice versa''. In short, the whole art of augury among the Romans was involved in uncertainty, and was, in effect, a mere system of deception for restraining the multitude, and increasing, as has already been remarked, the influence of the leading men over them. (''Cic.'', ''de Div.'', 1, 7.—''Id.'', 2, 36.—''Aulus Gellius'', 5, 8, &c.)\n\n{{sc|Augusta}}, I. a name given singly, or in conjunction with some epithet, to a large number of cities, either founded, embellished, or protected by Roman emperors. The apellation is derived from the name of the first emperor of Rome, Augustus. The term Augusta sometimes appears under its Greek form, Sebaste (Σεϐάστη).—II. A title of honour, borne by many Roman empresses.\n\n{{sc|Augustalĭa}}, a festival at Rome, in commemoration of the day on which Augustus returned to Rome, after he had established peace in the different parts of the empire. It was celebrated on the 12th of October.\n\n{{sc|Augustīnus}}, one of the most renowned fathers of the Christian church, born at Tagaste, a city of Africa, November 13, A.D. 354, during the reign of the Emperor Constantine. He has related his own life in the work to which he gave the title of ''Confessiones'', and it is from this source, together with the ''Retractationes'', some of his letters, and the ''Vita Possidii'' of the semi-Pelagian Gennadius, that we derive our principal information respecting him. His parents sent him to Carthage to complete his education, but he disappointed their expectations by his neglect of serious study and his devotion to pleasure. In his sixteenth year he became very fond of women. For fifteen years he was connected with one, by whom he had a son. He left her only when he changed his whole course of life. A book of Cicero’s, called ''Hortensius'', which has not come down to our times, led him to the study of philosophy; and when he found that this did not satisfy his feelings, he went over to the sect of the Manichæans. He was one of their disciples for nine years; but, after having obtained a correct knowledge of their doctrines, he left them, and departed from Africa to Rome, and thence to Milan, where he announced himself as a teacher of rhetoric. Saint Ambrose was bishop of this city, and his discourses converted Augustine to the orthodox faith. The reading of St. Paul’s epistles wrought an entire change in his life and character. The Catholic church has a festival (May 3d) in commemoration of this event. He retired into solitude, wrote there many books, and prepared himself for baptism, which he received in the 33d year of his age, together with his son Adeodatus, from the hands of Ambrose. He returned to Africa, sold his estate, and gave the proceeds to the poor, retaining only enough to support him in a moderate manner. As he was once present in the church at Hippo, the bishop, who was a very old man, signified a desire to consecrate a priest to assist and succeed him. At the desire of the people, Augustine entered upon the holy office, preached with extraordinary success, and, in 395, became bishop of Hippo. He entered into a warm controversy with Pelagius concerning the doctrines of free-will, of grace, and of predestination, and wrote a book concerning them. Augustine maintained that men were justified merely through grace, and not through good works. He died August 28, A.D. 403, while Hippo was besieged by the Vandals. There have been fathers of the church more learned, masters of a better language and a purer taste; but none have ever more powerfully touched the human heart and warmed it towards religion. Painters have, therefore, given him for a symbol a flaming heart. Augustine is one of the most voluminous of the Christian writers. His works, in the Benedictine edition of Antwerp, 1700–3, fill 12 folio volumes. The first of these contains the works which he wrote before he was a priest, and his retractations and confessions; the former a critical review of his own writings, and the latter a curious and interesting picture of his life. The remainder of these volumes consist of a treatise “On the City of God;” comment<noinclude><references/></noinclude>"
+}

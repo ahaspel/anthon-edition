@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 994,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n993",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n993",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1327,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     195,
+     0,
+     2713,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     197,
+     1399,
+     883
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     883,
+     1399,
+     1751
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     1751,
+     1399,
+     2493
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     2493,
+     1399,
+     3204
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     3204,
+     1399,
+     4014
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     195,
+     4014,
+     1399,
+     4381
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     196,
+     2713,
+     1044
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     1044,
+     2713,
+     2129
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     2129,
+     2713,
+     3208
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     3208,
+     2713,
+     4121
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     4121,
+     2713,
+     4381
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAR||PAR}}",
+   "c1s1": "ancient ''Farsang'', which is pronounced in modern Persian ''Ferseng''. It has been changed in Arabic into ''Farsakh''. Various etymologies have been proposed for the term. The latter part of the word is thought to be the Persian ''seng'', “a stone,” and the term might thus be derived from the stones which were placed to mark the distances in the road. Bohlen (quoted by Rödiger) supposes the first part of the word to be the preposition ''fera'', and compares the word with the Latin ''ad lapidem''. (''Encycl. Us. Knowl.'', vol. 17, p. 241.)\n\n{{sc|Parcæ}}, the Fates, called also ''Fata'', and in Greek",
+   "c1s2": "Μοῖραι (''Moiræ''). In the Iliad, with the exception of one passage (20, 49), the ''Moira'' is spoken of in the singular number, and as a person, almost exactly as we use the word ''Fate''. But in the Odyssey this word is employed as a common substantive, followed by a genitive of the person, and signifying ''decree''. The Theogony of Hesiod limits the Fates, like so many other goddesses, to three, and gives them Jupiter and Themis for their parents. (''Theog.'', 904.) In an interpolated passage of the same poem (v. 217) they are classed among the children of Night; and Plato, on his part, makes them the daughters of Necessity. (''Rep.'', 10, 617.) Their names in Hesiod are Clotho (''Spinster''), Lachesis (''Allotter''), and Atropos (''Unchangeable''); but he does not speak of their spinning the destinies of men. This office of theirs is, however,",
+   "c1s3": "noticed in both the Iliad and Odyssey. It is probable that Homer, in accordance with the sublime fiction in the Theogony, regarded the Fates as the offspring of Jupiter and Order, for in him they are but the ministers of Jupiter, in whose hands are the issues of all things. (''Nitzch'', ''ad Od.'', 3, 236.) Æschylus makes even Jupiter himself subject to the Fates. (''Prom. Vinct.'', 515.—''Keightley’s Mythology'', p. 195.)—According to the popular mythology, Clotho held the distaff, Lachesis span each one’s portion of the thread of existence, and Atropos cut it off: hence the well-known line expressing their respective functions:\n<poem>“''Clotho colum retinet, Lachesis net, et Atropos occat.''”</poem>",
+   "c1s4": "The more correct explanation, however, is to make Clotho spin, Lachesis mark out each one’s portion, and Atropos sever it.—The Latin writers indulge in various views of the functions of the Parcæ, as suggested by their own ingenuity of elucidation. Thus Apuleius (''De Mundo'', ''sub fin.'') makes Clotho preside over the present, Atropos the past, and Lachesis the future; an idea probably borrowed from Plato, who introduces the Moiræ singing τὰ γεγονότα, τὰ ὄντα, τὰ μέλλοντα. (''Rep.'', 10, 617.) So in the Scandinavian mythology, the Norns or Destinies, who are also three in number, are called ''Urdur'', ''Verdandi'', and ''Skuld'', or “Past,” “Present,” and “Future.”—Ac-",
+   "c1s5": "cording to Fulgentius (''Mythol.'', 1, 7), Clotho presides over nativity, Atropos over death, and Lachesis over each one’s lot in life.—The term ''Moira'' (Μοῖρα) comes from μείρω, “''to divide''” or “''portion out.''” The ordinary etymology for the word ''Parcæ'' deduces it by antiphrasis from ''parco'', “to spare,” because they never spared. (''Serv. ad Æn.'', 1, 26.—''Martian. Capell.''—''Donat.''—''Diomed.'', ''ap. Voss.'', ''Etymol.'') Varro derives it “''a pariendo'',” because they presided over the birth of men (''Aul. Gell.'', 3, 16); or, to quote his own words, “''Parca, immutata litera una, a'' partu ''nominata.''” Scaliger makes it come from ''parco'', “to spare,” in a different sense from Servius and the other grammarians quoted above; because, according to him, only one of the Fates cuts the thread of existence, whereas of the",
+   "c1s6": "other two, one gives life and the other prolongs it. Perhaps, after all, the best explanation (supposing the word ''Parcæ'' to be of Latin origin) is that which makes it come from ''parco'', “to spare,” not by antiphrasis, nor in accordance with Scaliger’s notion, but because these deities were invoked in prayer to spare the lives",
+   "c2s1": "of mortals. (Consult ''Scheller'', ''Lat. Deutsch. Wör terb.'', ''s. v.'')\n\n{{sc|Paris}}, the son of Priam, king of Troy, by Hecuba, and also called ''Alexander''. He was destined, even before his birth, to become the ruin of his country; and when his mother, being about to lie-in of him, had dreamed that she brought forth a torch which set all Ilium in flames, the soothsayer Æsacus declared that the child would prove the ruin of his country, and recommended to expose it. As soon as born, the babe was given to a servant to be left on Ida to perish. The domestic obeyed, but, on returning at the end of five days, he found that a bear had been nursing the infant. Struck with this strange event, he took home the infant, reared him as his own son, and named him Paris.",
+   "c2s2": "When Paris grew up he distinguished himself by his strength and courage in repelling robbers from the flocks, and the shepherds, in consequence, named him Alexander (''Man-protector''), or, according to the Greek form, Ἀλέξανδρος (ἀπὸ τοῦ ἀλέξειν τοὺς ἄνδρας). In this state of seclusion, too, he united himself to the nymph Œnone, whose tragical fate is elsewhere related. (''Vid.'' Œnone.) Their conjugal happiness was soon disturbed. At the marriage of Peleus and Thetis, the goddess of Discord, who had not been invited to partake of the entertainment, showed her displeasure by throwing into the assembly of the gods who were at the celebration of the nuptials a golden apple, on which were written the words Ἡ καλῇ λαβέτω, “''Let the beauty'' (among you) ''take me.''” Juno, Minerva, and Venus laying claim to it, and Jove being unwilling to decide, the god commanded Mercury to lead the three deities to Mount Ida, and to intrust the decision of the affair to the shepherd Alexander, whose judgment was to be definitive. The goddesses appeared before him, and",
+   "c2s3": "urged their respective claims, and each, to influence his decision, made him an alluring offer of future advantage. Juno endeavoured to secure his preference by the promise of a kingdom, Minerva by the gift of intellectual superiority and martial renown, and Venus by offering him the fairest woman in the world for his wife. To Venus he assigned the prize, and brought upon himself, in consequence, the unrelenting enmity of her two disappointed rivals, which was extended also to his whole family and the entire Trojan race. Soon after this event, Priam proposed a contest among his sons and other princes, and promised to reward the conqueror with one of the finest bulls of Mount Ida. Persons were sent to procure the animal, and it was found in the possession of Paris, who reluctantly yielded it up. The shepherd, desirous of obtaining again this favourite animal, went to Troy, and entered the lists of the combatants. Having proved successful against every competitor, and having gained an advantage over Hector himself, that prince, irritated",
+   "c2s4": "at seeing himself conquered by an unknown stranger, pursued him closely, and Paris must have fallen a victim to his brother’s resentment had he not fled to the altar of Jupiter. This sacred place of refuge preserved his life; and Cassandra, the daughter of Priam, struck with the similarity of the features of Paris to those of her brothers, inquired his birth and his age. From these circumstances she soon discovered that he was her brother, and as such she introduced him to her father and to his children. Priam, thereupon, forgetful of the alarming predictions of Æsacus, acknowledged Paris as his son, and all enmity instantly ceased between the new-comer and Hector. Not long after this, at the instigation of Venus, who had not forgotten her promise to him, Paris proceeded on his memorable voyage to Greece, from which the soothsaying Helenus and Cassandra had in vain endeavoured to deter him.",
+   "c2s5": "The ostensible object of the voyage was to procure information respecting his father’s sister Hesione, who had been given in marriage by Hercules to his follower Telamon, the monarch of Salamis. The real motive,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14705,
+    "output_tokens": 4739,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAR||PAR}}</noinclude>ancient ''Farsang'', which is pronounced in modern Persian ''Ferseng''. It has been changed in Arabic into ''Farsakh''. Various etymologies have been proposed for the term. The latter part of the word is thought to be the Persian ''seng'', “a stone,” and the term might thus be derived from the stones which were placed to mark the distances in the road. Bohlen (quoted by Rödiger) supposes the first part of the word to be the preposition ''fera'', and compares the word with the Latin ''ad lapidem''. (''Encycl. Us. Knowl.'', vol. 17, p. 241.)\n\n{{sc|Parcæ}}, the Fates, called also ''Fata'', and in Greek Μοῖραι (''Moiræ''). In the Iliad, with the exception of one passage (20, 49), the ''Moira'' is spoken of in the singular number, and as a person, almost exactly as we use the word ''Fate''. But in the Odyssey this word is employed as a common substantive, followed by a genitive of the person, and signifying ''decree''. The Theogony of Hesiod limits the Fates, like so many other goddesses, to three, and gives them Jupiter and Themis for their parents. (''Theog.'', 904.) In an interpolated passage of the same poem (v. 217) they are classed among the children of Night; and Plato, on his part, makes them the daughters of Necessity. (''Rep.'', 10, 617.) Their names in Hesiod are Clotho (''Spinster''), Lachesis (''Allotter''), and Atropos (''Unchangeable''); but he does not speak of their spinning the destinies of men. This office of theirs is, however, noticed in both the Iliad and Odyssey. It is probable that Homer, in accordance with the sublime fiction in the Theogony, regarded the Fates as the offspring of Jupiter and Order, for in him they are but the ministers of Jupiter, in whose hands are the issues of all things. (''Nitzch'', ''ad Od.'', 3, 236.) Æschylus makes even Jupiter himself subject to the Fates. (''Prom. Vinct.'', 515.—''Keightley’s Mythology'', p. 195.)—According to the popular mythology, Clotho held the distaff, Lachesis span each one’s portion of the thread of existence, and Atropos cut it off: hence the well-known line expressing their respective functions:\n<poem>“''Clotho colum retinet, Lachesis net, et Atropos occat.''”</poem>\nThe more correct explanation, however, is to make Clotho spin, Lachesis mark out each one’s portion, and Atropos sever it.—The Latin writers indulge in various views of the functions of the Parcæ, as suggested by their own ingenuity of elucidation. Thus Apuleius (''De Mundo'', ''sub fin.'') makes Clotho preside over the present, Atropos the past, and Lachesis the future; an idea probably borrowed from Plato, who introduces the Moiræ singing τὰ γεγονότα, τὰ ὄντα, τὰ μέλλοντα. (''Rep.'', 10, 617.) So in the Scandinavian mythology, the Norns or Destinies, who are also three in number, are called ''Urdur'', ''Verdandi'', and ''Skuld'', or “Past,” “Present,” and “Future.”—According to Fulgentius (''Mythol.'', 1, 7), Clotho presides over nativity, Atropos over death, and Lachesis over each one’s lot in life.—The term ''Moira'' (Μοῖρα) comes from μείρω, “''to divide''” or “''portion out.''” The ordinary etymology for the word ''Parcæ'' deduces it by antiphrasis from ''parco'', “to spare,” because they never spared. (''Serv. ad Æn.'', 1, 26.—''Martian. Capell.''—''Donat.''—''Diomed.'', ''ap. Voss.'', ''Etymol.'') Varro derives it “''a pariendo'',” because they presided over the birth of men (''Aul. Gell.'', 3, 16); or, to quote his own words, “''Parca, immutata litera una, a'' partu ''nominata.''” Scaliger makes it come from ''parco'', “to spare,” in a different sense from Servius and the other grammarians quoted above; because, according to him, only one of the Fates cuts the thread of existence, whereas of the other two, one gives life and the other prolongs it. Perhaps, after all, the best explanation (supposing the word ''Parcæ'' to be of Latin origin) is that which makes it come from ''parco'', “to spare,” not by antiphrasis, nor in accordance with Scaliger’s notion, but because these deities were invoked in prayer to spare the lives of mortals. (Consult ''Scheller'', ''Lat. Deutsch. Wör terb.'', ''s. v.'')\n\n{{sc|Paris}}, the son of Priam, king of Troy, by Hecuba, and also called ''Alexander''. He was destined, even before his birth, to become the ruin of his country; and when his mother, being about to lie-in of him, had dreamed that she brought forth a torch which set all Ilium in flames, the soothsayer Æsacus declared that the child would prove the ruin of his country, and recommended to expose it. As soon as born, the babe was given to a servant to be left on Ida to perish. The domestic obeyed, but, on returning at the end of five days, he found that a bear had been nursing the infant. Struck with this strange event, he took home the infant, reared him as his own son, and named him Paris. When Paris grew up he distinguished himself by his strength and courage in repelling robbers from the flocks, and the shepherds, in consequence, named him Alexander (''Man-protector''), or, according to the Greek form, Ἀλέξανδρος (ἀπὸ τοῦ ἀλέξειν τοὺς ἄνδρας). In this state of seclusion, too, he united himself to the nymph Œnone, whose tragical fate is elsewhere related. (''Vid.'' Œnone.) Their conjugal happiness was soon disturbed. At the marriage of Peleus and Thetis, the goddess of Discord, who had not been invited to partake of the entertainment, showed her displeasure by throwing into the assembly of the gods who were at the celebration of the nuptials a golden apple, on which were written the words Ἡ καλῇ λαβέτω, “''Let the beauty'' (among you) ''take me.''” Juno, Minerva, and Venus laying claim to it, and Jove being unwilling to decide, the god commanded Mercury to lead the three deities to Mount Ida, and to intrust the decision of the affair to the shepherd Alexander, whose judgment was to be definitive. The goddesses appeared before him, and urged their respective claims, and each, to influence his decision, made him an alluring offer of future advantage. Juno endeavoured to secure his preference by the promise of a kingdom, Minerva by the gift of intellectual superiority and martial renown, and Venus by offering him the fairest woman in the world for his wife. To Venus he assigned the prize, and brought upon himself, in consequence, the unrelenting enmity of her two disappointed rivals, which was extended also to his whole family and the entire Trojan race. Soon after this event, Priam proposed a contest among his sons and other princes, and promised to reward the conqueror with one of the finest bulls of Mount Ida. Persons were sent to procure the animal, and it was found in the possession of Paris, who reluctantly yielded it up. The shepherd, desirous of obtaining again this favourite animal, went to Troy, and entered the lists of the combatants. Having proved successful against every competitor, and having gained an advantage over Hector himself, that prince, irritated at seeing himself conquered by an unknown stranger, pursued him closely, and Paris must have fallen a victim to his brother’s resentment had he not fled to the altar of Jupiter. This sacred place of refuge preserved his life; and Cassandra, the daughter of Priam, struck with the similarity of the features of Paris to those of her brothers, inquired his birth and his age. From these circumstances she soon discovered that he was her brother, and as such she introduced him to her father and to his children. Priam, thereupon, forgetful of the alarming predictions of Æsacus, acknowledged Paris as his son, and all enmity instantly ceased between the new-comer and Hector. Not long after this, at the instigation of Venus, who had not forgotten her promise to him, Paris proceeded on his memorable voyage to Greece, from which the soothsaying Helenus and Cassandra had in vain endeavoured to deter him. The ostensible object of the voyage was to procure information respecting his father’s sister Hesione, who had been given in marriage by Hercules to his follower Telamon, the monarch of Salamis. The real motive,<noinclude><references/></noinclude>"
+}

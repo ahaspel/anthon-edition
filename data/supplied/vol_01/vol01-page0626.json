@@ -1,0 +1,194 @@
+{
+ "volume": 1,
+ "page_number": 626,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n625",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n625",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1378,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     63,
+     0,
+     2716,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     63,
+     171,
+     1352,
+     854
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     63,
+     854,
+     1352,
+     1826
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     63,
+     1826,
+     1352,
+     2581
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     63,
+     2581,
+     1352,
+     3546
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     63,
+     3546,
+     1352,
+     4347
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     172,
+     2716,
+     1175
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     1175,
+     2716,
+     2248
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     2248,
+     2716,
+     3229
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     3229,
+     2716,
+     4323
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     4323,
+     2716,
+     4347
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HER|HERODOTUS.|}}",
+   "c1s1": "words, entitled Philetærus. The treatise published by Valckenaer, at the end of his Ammonius, on barbarisms and solecisms, and the name of the author of which that scholar did not know, was discovered by Villoison to have been written by this same Herodian. Other minor productions of his are given by the last-mentioned scholar, in his ''Anecdota'', and by Hermann in his treatise ''De Emendanda ratione G. G.''—Consult the remarks of Hase, as given by Schöll (''Hist. Lit. Gr.'', vol. 5, p. 25).\n\n{{sc|Herodŏtus}}, I. a celebrated Greek historian, born at Halicarnassus, B.C. 484. (''Larcher'', ''Vie d’Herod.'',",
+   "c1s2": "p. 1.—''Clinton’s Fasti Hellenici'', vol. 1, p. 29, 2''d ed.'') He was of Dorian extraction, and of a distinguished family. (''Suidas'', ''s. v.'' Ἡρόδ.) Panyasis, an eminent poet, whom some ranked next to Homer (''Suidas'', ''s. v.'' Πανυάσ.), while others place him after Hesiod and Antimachus, was his uncle either by the mother’s or father’s side. Herodotus is regarded by many as the father of profane history, and Cicero (''Leg.'', 1, 1) calls him “''historiæ patrem:''” by this, however, nothing more must be meant, than that he is the first profane historian whose work is distinguished for its finished form, and has come down to us entire. Thus Cicero himself, on another occasion, speaks of him as the first “''qui princeps genus hoc'' (scribendi) ''ornavit''” (''De Orat.'', 2, 13); while Dionysius of Halicarnassus has given us a list of many historical writers who preceded him. (Consult ''Creuzer'', ''Fragm. Hist. Antiq. Heidelb.'', 1826, 8vo.) The facts of his life are few and",
+   "c1s3": "doubtful, except so far as we can collect them from his own works. Not liking the government of Lygdamis, who was tyrant of Halicarnassus, Herodotus retired for a season to the island of Samos, where he is said to have cultivated the Ionic dialect of the Greek, which was the language there prevalent. Before he was thirty years of age he joined in an attempt, which proved successful, to expel Lygdamis. But the banishment of the tyrant did not give tranquillity to Halicarnassus, and Herodotus, who himself had become an object of dislike, again left his native country, and joined, as it is said, a colony which the Athenians sent to Thurium in Southern Italy, B.C. 443. He is said to have died in Thurium, and to have been buried in",
+   "c1s4": "the Agora.—Herodotus presents himself to our consideration in two points; as a traveller and observer, and as an historian. The extent of his travels may be ascertained pretty clearly from his History; but the order in which he visited each place, and the time of visiting, cannot be determined. The story of his reading his work at the Olympic games, on which occasion he is said to have received universal applause, and to have had the names of the nine Muses given to the nine books of his History, has been well discussed by Dahlmann, and we may perhaps say disproved. (''Herodot.'', ''aus seinem Büche'', ''sein Leben'', Altona, 1823.) The story is founded upon a small piece by Lucian, entitled “Herodotus or Aëtion,” which apparently was not intended by the writer himself as an historical truth; and, in addition to this, Herodotus was only about twenty-eight years old (''Suid.'', ''s. v.'' Θουκυδίδης) when he is said to have read to the assembled Greeks",
+   "c1s5": "at Olympia a work which was the result of most extensive travelling and research, and which bears in every part of it evident marks of the hand of a man of mature age. The Olympic recitation is not even alluded to by Plutarch, in his treatise on the “Malignity of Herodotus.” At a later period Herodotus read his History, as we are informed by Plutarch and Eusebius, at the Panathenæan festival at Athens, and the Athenians are said to have presented him with the sum of ten talents for the manner in which he had spoken of the deeds of their nation. The account of this second recitation may be true.—With a simplicity which characterizes his whole work, Herodotus makes no display of the great extent of his travels. He frequently",
+   "c2s1": "avoids saying in express terms that he was at a place, but he uses words which are as conclusive as any positive statement. He describes a thing as standing behind the door (2, 182), or on the right hand as you enter a temple (1, 51); or he was told something by a person in a particular place (2, 28); or he uses other words equally significant. In Africa he visited Egypt, from the coast of the Mediterranean to Elephantine, the southern extremity of the country (2, 29); and he travelled westward as far as Cyrene (2, 32, 181), and probably farther. In Asia he visited Tyre, Babylon, Ecbatana (1, 98), and probably Susa (5, 52, ''seqq.''; 6, 119). He also travelled to various parts of Asia Minor, and probably went as far as Colchis (2, 104). In Europe he visited a large part of the country along the Black Sea, between the mouths of the Danube and the Crimea, and went some distance into the interior. He seems to have examined the line of the march of Xerxes",
+   "c2s2": "from the Hellespont to Attica, and certainly had seen numerous places on this route. He was well acquainted with Athens (1, 98; 5, 77), and also with Delphi, Dodona, Olympia, Delos, and many other places in Greece. That he had visited some parts of Southern Italy is clear from his work (4, 99; 5, 44). The mention of these places is sufficient to show that he must have seen many more. So wide and varied a field of observation has rarely been presented to a traveller, and still more rarely to any historian, either of ancient or modern times; and, if we cannot affirm that the author undertook his travels with a view to collect materials for his great work, a supposition which is far from improbable, it is certain that, without such advantages, he could never have written it, and that his travels must have suggested much inquiry, and supplied many valuable facts, which afterward found a place in his History. The nine books of Herodotus contain a great variety of matter, the unity of which is not perceived till the whole work has been",
+   "c2s3": "thoroughly examined; and for this reason, on a first perusal, the History is seldom well understood. But the subject of his History was conceived by the author both clearly and comprehensively. His aim was to combine a general history of the Greeks and the barbarians (that is, those not Greeks) with the history of the wars between the Greeks and Persians. Accordingly, in the execution of his main task, he traces the course of events from the time when the Lydian kingdom of Crœsus fell before the arms of Cyrus, the founder of the Persian monarchy (B.C. 546), to the capture of Sestus (B.C. 478), an event which crowned the triumph of the Greeks over the Persians. The great subject of his work, which is comprised within the space of 68 years, not more than the ordinary term of human life, advances, with a regular progress and truly dramatic development, from the first weak and divided efforts of the Greeks to resist Asiatic numbers,",
+   "c2s4": "to their union as a nation, and their final triumph in the memorable battles of Thermopylæ, Salamis, and Platæa. But with this subject, which has a complete unity, well maintained from its commencement to its close, the author has interwoven, conformably to his general purpose, and by way of occasional digression, sketches of the various people and countries which he had visited in his wide-extended travels. The more we contemplate the difficulty of thus combining a kind of universal history with a substantial and distinct narrative, the more we admire, not the art of the historian (for such, in the proper sense of the term, he could not well possess), but that happy power of bringing together and arranging his materials, which was the result of the fulness of his information, the distinctness of his knowledge, and the clear conception of his subject These numerous digressions are among the most valuable parts of his work; and, if they had been omitted or lost, barren indeed would have been our investigation into the field of ancient history, over which the labour",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    350,
+    4294,
+    443,
+    4348
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15377,
+    "output_tokens": 4025,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|HER|HERODOTUS.|}}</noinclude>words, entitled Philetærus. The treatise published by Valckenaer, at the end of his Ammonius, on barbarisms and solecisms, and the name of the author of which that scholar did not know, was discovered by Villoison to have been written by this same Herodian. Other minor productions of his are given by the last-mentioned scholar, in his ''Anecdota'', and by Hermann in his treatise ''De Emendanda ratione G. G.''—Consult the remarks of Hase, as given by Schöll (''Hist. Lit. Gr.'', vol. 5, p. 25).\n\n{{sc|Herodŏtus}}, I. a celebrated Greek historian, born at Halicarnassus, B.C. 484. (''Larcher'', ''Vie d’Herod.'', p. 1.—''Clinton’s Fasti Hellenici'', vol. 1, p. 29, 2''d ed.'') He was of Dorian extraction, and of a distinguished family. (''Suidas'', ''s. v.'' Ἡρόδ.) Panyasis, an eminent poet, whom some ranked next to Homer (''Suidas'', ''s. v.'' Πανυάσ.), while others place him after Hesiod and Antimachus, was his uncle either by the mother’s or father’s side. Herodotus is regarded by many as the father of profane history, and Cicero (''Leg.'', 1, 1) calls him “''historiæ patrem:''” by this, however, nothing more must be meant, than that he is the first profane historian whose work is distinguished for its finished form, and has come down to us entire. Thus Cicero himself, on another occasion, speaks of him as the first “''qui princeps genus hoc'' (scribendi) ''ornavit''” (''De Orat.'', 2, 13); while Dionysius of Halicarnassus has given us a list of many historical writers who preceded him. (Consult ''Creuzer'', ''Fragm. Hist. Antiq. Heidelb.'', 1826, 8vo.) The facts of his life are few and doubtful, except so far as we can collect them from his own works. Not liking the government of Lygdamis, who was tyrant of Halicarnassus, Herodotus retired for a season to the island of Samos, where he is said to have cultivated the Ionic dialect of the Greek, which was the language there prevalent. Before he was thirty years of age he joined in an attempt, which proved successful, to expel Lygdamis. But the banishment of the tyrant did not give tranquillity to Halicarnassus, and Herodotus, who himself had become an object of dislike, again left his native country, and joined, as it is said, a colony which the Athenians sent to Thurium in Southern Italy, B.C. 443. He is said to have died in Thurium, and to have been buried in the Agora.—Herodotus presents himself to our consideration in two points; as a traveller and observer, and as an historian. The extent of his travels may be ascertained pretty clearly from his History; but the order in which he visited each place, and the time of visiting, cannot be determined. The story of his reading his work at the Olympic games, on which occasion he is said to have received universal applause, and to have had the names of the nine Muses given to the nine books of his History, has been well discussed by Dahlmann, and we may perhaps say disproved. (''Herodot.'', ''aus seinem Büche'', ''sein Leben'', Altona, 1823.) The story is founded upon a small piece by Lucian, entitled “Herodotus or Aëtion,” which apparently was not intended by the writer himself as an historical truth; and, in addition to this, Herodotus was only about twenty-eight years old (''Suid.'', ''s. v.'' Θουκυδίδης) when he is said to have read to the assembled Greeks at Olympia a work which was the result of most extensive travelling and research, and which bears in every part of it evident marks of the hand of a man of mature age. The Olympic recitation is not even alluded to by Plutarch, in his treatise on the “Malignity of Herodotus.” At a later period Herodotus read his History, as we are informed by Plutarch and Eusebius, at the Panathenæan festival at Athens, and the Athenians are said to have presented him with the sum of ten talents for the manner in which he had spoken of the deeds of their nation. The account of this second recitation may be true.—With a simplicity which characterizes his whole work, Herodotus makes no display of the great extent of his travels. He frequently avoids saying in express terms that he was at a place, but he uses words which are as conclusive as any positive statement. He describes a thing as standing behind the door (2, 182), or on the right hand as you enter a temple (1, 51); or he was told something by a person in a particular place (2, 28); or he uses other words equally significant. In Africa he visited Egypt, from the coast of the Mediterranean to Elephantine, the southern extremity of the country (2, 29); and he travelled westward as far as Cyrene (2, 32, 181), and probably farther. In Asia he visited Tyre, Babylon, Ecbatana (1, 98), and probably Susa (5, 52, ''seqq.''; 6, 119). He also travelled to various parts of Asia Minor, and probably went as far as Colchis (2, 104). In Europe he visited a large part of the country along the Black Sea, between the mouths of the Danube and the Crimea, and went some distance into the interior. He seems to have examined the line of the march of Xerxes from the Hellespont to Attica, and certainly had seen numerous places on this route. He was well acquainted with Athens (1, 98; 5, 77), and also with Delphi, Dodona, Olympia, Delos, and many other places in Greece. That he had visited some parts of Southern Italy is clear from his work (4, 99; 5, 44). The mention of these places is sufficient to show that he must have seen many more. So wide and varied a field of observation has rarely been presented to a traveller, and still more rarely to any historian, either of ancient or modern times; and, if we cannot affirm that the author undertook his travels with a view to collect materials for his great work, a supposition which is far from improbable, it is certain that, without such advantages, he could never have written it, and that his travels must have suggested much inquiry, and supplied many valuable facts, which afterward found a place in his History. The nine books of Herodotus contain a great variety of matter, the unity of which is not perceived till the whole work has been thoroughly examined; and for this reason, on a first perusal, the History is seldom well understood. But the subject of his History was conceived by the author both clearly and comprehensively. His aim was to combine a general history of the Greeks and the barbarians (that is, those not Greeks) with the history of the wars between the Greeks and Persians. Accordingly, in the execution of his main task, he traces the course of events from the time when the Lydian kingdom of Crœsus fell before the arms of Cyrus, the founder of the Persian monarchy (B.C. 546), to the capture of Sestus (B.C. 478), an event which crowned the triumph of the Greeks over the Persians. The great subject of his work, which is comprised within the space of 68 years, not more than the ordinary term of human life, advances, with a regular progress and truly dramatic development, from the first weak and divided efforts of the Greeks to resist Asiatic numbers, to their union as a nation, and their final triumph in the memorable battles of Thermopylæ, Salamis, and Platæa. But with this subject, which has a complete unity, well maintained from its commencement to its close, the author has interwoven, conformably to his general purpose, and by way of occasional digression, sketches of the various people and countries which he had visited in his wide-extended travels. The more we contemplate the difficulty of thus combining a kind of universal history with a substantial and distinct narrative, the more we admire, not the art of the historian (for such, in the proper sense of the term, he could not well possess), but that happy power of bringing together and arranging his materials, which was the result of the fulness of his information, the distinctness of his knowledge, and the clear conception of his subject These numerous digressions are among the most valuable parts of his work; and, if they had been omitted or lost, barren indeed would have been our investigation into the field of ancient history, over which the labour<noinclude><references/></noinclude>"
+}

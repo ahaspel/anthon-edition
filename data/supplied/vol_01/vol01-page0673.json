@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 673,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n672",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n672",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1395,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2627,
+     175
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     175,
+     1411,
+     1173
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1173,
+     1411,
+     2032
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2032,
+     1411,
+     3114
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3114,
+     1411,
+     4188
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4188,
+     1411,
+     4328
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     159,
+     2627,
+     630
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     630,
+     2627,
+     1436
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     1436,
+     2627,
+     2516
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     2516,
+     2627,
+     3592
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     3592,
+     2627,
+     4328
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|IAMBLICHUS.||JAN}}",
+   "c1s1": "name of a performer of miracles and a divine personage. His merit as a writer is entitled to little if any notice. He compiled, he copied, he mingled the ideas of others with his own conceptions; nor was he always capable of imparting clearness or method to his compositions. But he declared himself the protector of mythology and paganism; he strove to preserve them by working miracles in their behalf; he overthrew the barrier which enlightened philosophy had placed between religion and superstition; he amalgamated into one system all that various nations had imagined, in popular belief, of demons, angels, and spirits; and, in order to give this work of folly a philosophic appearance, he attached it to the doctrine of Plato. The ''intuitive perception'' of the divine nature, by means of ''ecstasy'', had appeared to Plotinus and Porphyry the most sublime point to which the mind of man could elevate itself; this, however, was not suf-",
+   "c1s2": "ficient for Iamblichus; he must have a ''theurgy'', or that species of direct communication with gods and spirits, which takes place, not from man’s raising himself to the level of these supernatural intelligences, but because, yielding to the power of certain formulæ and ceremonies, they are compelled to descend unto mortals and execute their commands.—We have no edition of the entire works of Iamblichus, and must therefore consider his productions separately. 1. ''Life of Pythagoras.'' (Περὶ τοῦ Πυθαγορικοῦ βίον, or, as it is named in some manuscripts, Λόγος πρῶτος, περὶ τῆς Πυθαγορικῆς αἱρέσεως. ''Book First: Of the Pythagorean Sect.'') It was, in fact, the commencement of a work in ten books. Although a most wretched compilation, and most clumsily put together, it is nevertheless instructive, from the information it affords re-",
+   "c1s3": "specting the opinions of Pythagoras, and because the sources whence Iamblichus and Porphyry drew no longer exist for us. The best edition of this work, including the life of Pythagoras by Porphyry, and that preserved by Plotinus, is Kiessling’s, Lips., 1815, 2 vols. 8vo.—2. ''Second Book, Of Pythagorean explanations, including an exhortation to Philosophy.'' (Πυθαγορείων ὑπομνημάτων λόγος δεύτερος, περιέχων τοὺς προτρεπτικοὺς λόγους εἰς φιλοσοφίαν.) This work formed a continuation of the preceding, and is the second book of the great compilation treating of Pythagoras. In it we find many passages from Plato; or, rather, one third of the work is made up of extracts taken from the dialogues of that writer; and Iamblichus has reunited them with so little skill and with so much negligence, that he often forgets to make the necessary changes in the tenses of verbs, in order to adapt one passage to another. Sometimes traces of the Platonic dialogue are even allowed to remain. The most interesting part is the last chapter, which",
+   "c1s4": "gives an explanation of thirty-nine symbols of Pythagoras. This work is also contained in Kiessling’s edition of the life.—3. ''Of common Mathematical Science'' (Περὶ κοινῆς μαθηματικῆς ἐπιστήμης), or, third book of the great work on the philosophy of Pythagoras. It is important, by reason of the fragments from the ancient Pythagoreans, such as Philolaus and Archytas, which it contains. These fragments are written in the Doric dialect, which furnishes an argument in favour of their authenticity. This work, of which fragments were only known at an early period, was published entire for the first time by Villoison, in his ''Anecdota Græca'', vol. 2, p. 188, ''seqq.'', and reprinted by Friis, with a translation, at Copenhagen, 1790, 4to. A future editor will find various readings, from a manuscript of Zeitz, as given by Kiessling in his edition of the life of Pythagoras.—4. ''On the Introduction to the Arithmetic of Nicomachus.'' (Περὶ τῆς Νικομάχου ἀριθμητικῆς εἰσαγωγῆς.) We have only one edition of this work, that of Tennulius, ''Davent.'', 1667–8, 2",
+   "c1s5": "vols. 4to. Kiessling’s life of Pythagoras contains manuscript readings for this work also.—5. ''Theology''",
+   "c2s1": "''of Numbers.'' (Τὰ Θεολογούμενα τῆς ἀριθμητικῆς.) On the different speculations in which the ancient theological and philosophical writers indulged relative to the force of numbers. This work does not bear the name of Iamblichus in the manuscripts, but Gale (''ad Iambl. de Myst. Ægypt.'', p. 201) and Fabricius (''Bibl. Gr.'', vol. 5, p. 639, ''ed. Harles.'') agree in ascribing it to him. It is certain that Iamblichus wrote a work",
+   "c2s2": "under this title, which made the sixth book of his great compilation respecting Pythagoras. This work has only been twice printed, once at Paris, 1543, 4to, and again by Wechel, at Leipzig, 1817, 8vo, with the notes of Ast.—6. Porphyry had addressed a letter to an Egyptian named Anebo, full of questions relative to the nature of gods and demons. We have an answer to this epistle, written by Abammon Magister (Ἀβάμμων Διδάσκαλος); and, according to a scholium found in many manuscripts, Proclus declared that it was Iamblichus who disguised himself under this name. The title of the work is as follows: Ἀβάμμωνος Διδασκάλου πρὸς τήν Πορφυρίου πρὸς Ἀνεβῶ ἐπιστολὴν ἀπόκρισις, καὶ τῶν ἐν αὐτῇ ἀπορημάτων λύσεις, i. e., “Answer of Abammon the Master to the letter of",
+   "c2s3": "Porphyry addressed to Anebo, and the solution of the questions which it contained.” It is often, however, cited under the shorter title of “Mysteries of the Egyptians.” The work is full of theurgic and extravagant ideas, and Egyptian theology. Meiners thinks that this work was not written by Iamblichus; but his reasons for this opinion, drawn from the inequality of the style and the contradictions contained in the work, have been refuted by Tennemann. (''Comment. Soc. Scient. Götting.'', vol. 4, p. 59.—''Tennemann'', ''Gesch. der Phil.'', vol. 6, p. 248.) There is only one complete edition of this work, by Gale, ''Oxon.'', 1678, fol.—Iamblichus wrote also a work on idols or statues (περὶ Ἀγαλμάτων), to prove that idols were filled with the presence of the divinities whom they represented. We only know it through the refutation of John Philoponus, and what we do know of it is very limited. Iamblichus composed also a treatise on the soul (περὶ ψυχῆς), of which Stobæus has preserved very copious extracts. These are the more valuable, as Iambli-",
+   "c2s4": "chus gives in them the opinions of various philosophers, without troubling us with his own. The same compiler has preserved several fragments of the letters of Iamblichus. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 144, ''seqq.'')\n\n{{sc|Iamĭdæ}}, certain prophets among the Greeks, descended from Iamus, a son of Apollo, who received the gift of prophecy from his father, and which remained among his posterity. (''Pausan.'', 6, 2.)\n\n{{sc|Janicŭlum}}, a hill of Rome, across the Tiber, and connected with the city by means of the Sublician bridge. It was the most favourable place for taking a view of the Roman capital; and from its sparkling sands it obtained the name of Mons Aureus, now by corruption ''Montorio.'' There was an ancient tradition, that Janus, king of the Aborigines, contemporary with Saturn, who then inhabited the Capitoline Hill, founded a city opposite to the residence of Saturn, and, dying, left his name to the hill on which he had built. (''Virg.'', ''Æn.'', 8, 355, ''seqq.''—''Serv.'', ''ad loc.'') The Janiculum therefore comprised the site of the church of",
+   "c2s5": "''S. Pietro in Montorio'', and the present ''Corsini gardens.'' As Ancus Marcius joined it to the Aventine by a bridge and a wall, lest an enemy should make it a citadel for attack, it is natural to conclude that the first wall would enclose the bridge, and run up to the summit, which it was desirable to preserve from the possession of an enemy; on the other hand, since nothing more was to be effected than the defence of the city, it is also deducible, that his walls would only enclose a narrow space of territory, extending from near the Pons Sublicius, or ''Ponte Orazio'', to the ''Montorio'', and descending again to the river at the ''Ponte Rotto;'' for the island did not exist in those days. (''Dion. Hal.'',"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15218,
+    "output_tokens": 4337,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|IAMBLICHUS.||JAN}}</noinclude>name of a performer of miracles and a divine personage. His merit as a writer is entitled to little if any notice. He compiled, he copied, he mingled the ideas of others with his own conceptions; nor was he always capable of imparting clearness or method to his compositions. But he declared himself the protector of mythology and paganism; he strove to preserve them by working miracles in their behalf; he overthrew the barrier which enlightened philosophy had placed between religion and superstition; he amalgamated into one system all that various nations had imagined, in popular belief, of demons, angels, and spirits; and, in order to give this work of folly a philosophic appearance, he attached it to the doctrine of Plato. The ''intuitive perception'' of the divine nature, by means of ''ecstasy'', had appeared to Plotinus and Porphyry the most sublime point to which the mind of man could elevate itself; this, however, was not sufficient for Iamblichus; he must have a ''theurgy'', or that species of direct communication with gods and spirits, which takes place, not from man’s raising himself to the level of these supernatural intelligences, but because, yielding to the power of certain formulæ and ceremonies, they are compelled to descend unto mortals and execute their commands.—We have no edition of the entire works of Iamblichus, and must therefore consider his productions separately. 1. ''Life of Pythagoras.'' (Περὶ τοῦ Πυθαγορικοῦ βίον, or, as it is named in some manuscripts, Λόγος πρῶτος, περὶ τῆς Πυθαγορικῆς αἱρέσεως. ''Book First: Of the Pythagorean Sect.'') It was, in fact, the commencement of a work in ten books. Although a most wretched compilation, and most clumsily put together, it is nevertheless instructive, from the information it affords respecting the opinions of Pythagoras, and because the sources whence Iamblichus and Porphyry drew no longer exist for us. The best edition of this work, including the life of Pythagoras by Porphyry, and that preserved by Plotinus, is Kiessling’s, Lips., 1815, 2 vols. 8vo.—2. ''Second Book, Of Pythagorean explanations, including an exhortation to Philosophy.'' (Πυθαγορείων ὑπομνημάτων λόγος δεύτερος, περιέχων τοὺς προτρεπτικοὺς λόγους εἰς φιλοσοφίαν.) This work formed a continuation of the preceding, and is the second book of the great compilation treating of Pythagoras. In it we find many passages from Plato; or, rather, one third of the work is made up of extracts taken from the dialogues of that writer; and Iamblichus has reunited them with so little skill and with so much negligence, that he often forgets to make the necessary changes in the tenses of verbs, in order to adapt one passage to another. Sometimes traces of the Platonic dialogue are even allowed to remain. The most interesting part is the last chapter, which gives an explanation of thirty-nine symbols of Pythagoras. This work is also contained in Kiessling’s edition of the life.—3. ''Of common Mathematical Science'' (Περὶ κοινῆς μαθηματικῆς ἐπιστήμης), or, third book of the great work on the philosophy of Pythagoras. It is important, by reason of the fragments from the ancient Pythagoreans, such as Philolaus and Archytas, which it contains. These fragments are written in the Doric dialect, which furnishes an argument in favour of their authenticity. This work, of which fragments were only known at an early period, was published entire for the first time by Villoison, in his ''Anecdota Græca'', vol. 2, p. 188, ''seqq.'', and reprinted by Friis, with a translation, at Copenhagen, 1790, 4to. A future editor will find various readings, from a manuscript of Zeitz, as given by Kiessling in his edition of the life of Pythagoras.—4. ''On the Introduction to the Arithmetic of Nicomachus.'' (Περὶ τῆς Νικομάχου ἀριθμητικῆς εἰσαγωγῆς.) We have only one edition of this work, that of Tennulius, ''Davent.'', 1667–8, 2 vols. 4to. Kiessling’s life of Pythagoras contains manuscript readings for this work also.—5. ''Theology of Numbers.'' (Τὰ Θεολογούμενα τῆς ἀριθμητικῆς.) On the different speculations in which the ancient theological and philosophical writers indulged relative to the force of numbers. This work does not bear the name of Iamblichus in the manuscripts, but Gale (''ad Iambl. de Myst. Ægypt.'', p. 201) and Fabricius (''Bibl. Gr.'', vol. 5, p. 639, ''ed. Harles.'') agree in ascribing it to him. It is certain that Iamblichus wrote a work under this title, which made the sixth book of his great compilation respecting Pythagoras. This work has only been twice printed, once at Paris, 1543, 4to, and again by Wechel, at Leipzig, 1817, 8vo, with the notes of Ast.—6. Porphyry had addressed a letter to an Egyptian named Anebo, full of questions relative to the nature of gods and demons. We have an answer to this epistle, written by Abammon Magister (Ἀβάμμων Διδάσκαλος); and, according to a scholium found in many manuscripts, Proclus declared that it was Iamblichus who disguised himself under this name. The title of the work is as follows: Ἀβάμμωνος Διδασκάλου πρὸς τήν Πορφυρίου πρὸς Ἀνεβῶ ἐπιστολὴν ἀπόκρισις, καὶ τῶν ἐν αὐτῇ ἀπορημάτων λύσεις, i. e., “Answer of Abammon the Master to the letter of Porphyry addressed to Anebo, and the solution of the questions which it contained.” It is often, however, cited under the shorter title of “Mysteries of the Egyptians.” The work is full of theurgic and extravagant ideas, and Egyptian theology. Meiners thinks that this work was not written by Iamblichus; but his reasons for this opinion, drawn from the inequality of the style and the contradictions contained in the work, have been refuted by Tennemann. (''Comment. Soc. Scient. Götting.'', vol. 4, p. 59.—''Tennemann'', ''Gesch. der Phil.'', vol. 6, p. 248.) There is only one complete edition of this work, by Gale, ''Oxon.'', 1678, fol.—Iamblichus wrote also a work on idols or statues (περὶ Ἀγαλμάτων), to prove that idols were filled with the presence of the divinities whom they represented. We only know it through the refutation of John Philoponus, and what we do know of it is very limited. Iamblichus composed also a treatise on the soul (περὶ ψυχῆς), of which Stobæus has preserved very copious extracts. These are the more valuable, as Iamblichus gives in them the opinions of various philosophers, without troubling us with his own. The same compiler has preserved several fragments of the letters of Iamblichus. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 144, ''seqq.'')\n\n{{sc|Iamĭdæ}}, certain prophets among the Greeks, descended from Iamus, a son of Apollo, who received the gift of prophecy from his father, and which remained among his posterity. (''Pausan.'', 6, 2.)\n\n{{sc|Janicŭlum}}, a hill of Rome, across the Tiber, and connected with the city by means of the Sublician bridge. It was the most favourable place for taking a view of the Roman capital; and from its sparkling sands it obtained the name of Mons Aureus, now by corruption ''Montorio.'' There was an ancient tradition, that Janus, king of the Aborigines, contemporary with Saturn, who then inhabited the Capitoline Hill, founded a city opposite to the residence of Saturn, and, dying, left his name to the hill on which he had built. (''Virg.'', ''Æn.'', 8, 355, ''seqq.''—''Serv.'', ''ad loc.'') The Janiculum therefore comprised the site of the church of ''S. Pietro in Montorio'', and the present ''Corsini gardens.'' As Ancus Marcius joined it to the Aventine by a bridge and a wall, lest an enemy should make it a citadel for attack, it is natural to conclude that the first wall would enclose the bridge, and run up to the summit, which it was desirable to preserve from the possession of an enemy; on the other hand, since nothing more was to be effected than the defence of the city, it is also deducible, that his walls would only enclose a narrow space of territory, extending from near the Pons Sublicius, or ''Ponte Orazio'', to the ''Montorio'', and descending again to the river at the ''Ponte Rotto;'' for the island did not exist in those days. (''Dion. Hal.'',<noinclude><references/></noinclude>"
+}

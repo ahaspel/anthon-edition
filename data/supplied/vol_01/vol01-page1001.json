@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1001,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1000",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1000",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 2571,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2571,
+     212
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     212,
+     1345,
+     1208
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1208,
+     1345,
+     2072
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2072,
+     1345,
+     2820
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2820,
+     1345,
+     3575
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3575,
+     1345,
+     4352
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     212,
+     2571,
+     1312
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     1312,
+     2571,
+     2394
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     2394,
+     2571,
+     3465
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     3465,
+     2571,
+     4352
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAR||PARTHIA.}}",
+   "c1s1": "the treasury of Athens; the eastern is the temple properly so called: it contains the colossal statue of Minerva, the work of Phidias, composed of ivory and gold, and is peculiarly termed, from that circumstance, the ''Parthenon'', or Residence of the Virgin-Goddess, a name by which, however, the whole building is more frequently described.” (''Wordsworth’s Greece'', p. 135, ''seqq.'')—The statue of Minerva, to which allusion has just been made, was 39 feet high. It was ornamented with gold to the amount of 40 talents according to Thucydides, but according to Philochorus 44 talents, or about $465,000. Of this, however, it was stripped by Lachares, somewhat more than a century and a quarter after the death of Pericles.—This magnificent temple had resisted all the outrages of time, had been in turn converted into a Christian church and a Turkish mosque; but still subsisted entire when Spon and Wheeler visited Attica in 1676. It was in the",
+   "c1s2": "year 1687 that the Venetians besieged the citadel of Athens, under the command of General Königsberg. A bomb fell most unluckily on the devoted Parthenon, set fire to the powder which the Turks had made therein, and thus the roof was entirely destroyed, and the whole building almost reduced to ruins. The Venetian general, being afterward desirous of carrying off the statue of Minerva, which had adorned the pediment, had it removed; thereby assisting in the defacement of the place, without any good result to himself, for the group fell to the ground and was shattered to pieces. Since this period, every man of taste must have deplored the demolition of this noble structure, and the enlightened travellers who have visited the spot have successively published engravings of its remains. One of the first of these was Le Roy, in his",
+   "c1s3": "''Ruins of Greece;'' after him came Stuart, who, possessing great pecuniary means, surpassed his predecessor in producing a beautiful and interesting work on the Athenian antiquities. Chandler, and other travellers in Greece, have also described what came under their eye of the remains of the Parthenon, of which many models have likewise been executed. But, not content with these artistical labours and publications, more recent travellers have borne away with them the actual spoils of the Parthenon. The foremost of these was Lord Elgin, who, about the year 1800, removed a variety of the matchless friezes, statues, &c., which were purchased of him by parliament on the part of the nation, and now form the most valuable and inter-",
+   "c1s4": "esting portion of the British Museum. This act of Lord Elgin’s called forth at the time severe animadversion, though it is now well known that there was imminent danger of those relics of art being totally destroyed by the wanton barbarism of the Turks and others. (''Elme’s Dictionary of the Fine Arts, s. v. Parthenon.'')\n\n{{sc|Parthenopæus}}, son of Milanion (according to some, of Mars) and Atalanta. He was one of the seven chieftains who engaged in the Theban war. (''Vid.'' Eteocles and Polynices.) He was slain by Amphidicus, or, as others state, by Periclymenus. (''Apollod.'', 3, 6, 8.—Consult ''Heyne'', ''ad loc.'')\n\n{{sc|Parthenŏpe}}, one of the Sirens. (''Vid.'' Neapolis.)",
+   "c1s5": "¶\n{{sc|Parthia}}, called by Strabo and Arrian Parthyæa (Παρθυαία), was originally a small extent of country to the southeast of the Caspian Sea, of a mountainous and sandy character, with here and there, however, a fruitful plain, and regarded as forming, under the Persian sway, one satrapy with the province of Hyrcania, which lay to the west of it. The inhabitants, a nomadic race, were of Scythian descent. Under the successors of Alexander, the Parthian Arsaces, a man of obscure origin but great military talents, succeeded in founding a separate kingdom, which gradually extended itself, under those who came after him, until it reached the Euphrates, comprehending the fairest provinces of the old Persian monarchy. This new empire",
+   "c2s1": "took the name of Parthian from the country where it first arose, and, in its fullest extent, reached to the Indus on the east, the Tigris on the west, the Mare Erythræum on the south, and the range of Caucasus, together with a portion of Scythia, on the north. The primitive Parthia was now regarded, under the name of Parthyene, as the royal province, and contained Hecatompylos, the capital, until succeeded by Ctesiphon, of the whole empire. The Parthian empire lasted from B.C. 256 to A.D. 226. Its history may be divided into three periods.—''First Period, from B.C.'' 256 ''to B.C.'' 130. During this period the Parthians were engaged in almost continual struggles with the Syrian kings. Under Mithradates I., the fifth or sixth in succession from Arsaces I., the dominions of the Parthian kings were extended as far as the Euphrates and the Indus; and Demetrius II., king of Syria, was defeated and taken prisoner about B.C. 140. Mithradates was succeeded by Phraates II., whose dominions were invaded by Antiochus Si-",
+   "c2s2": "detes, the brother and successor of Demetrius. Antiochus met with considerable success at first, but he was afterward cut off with all his army, about B.C. 130, and Parthia was from this time entirely delivered from the attacks of the Syrian kings. (''Joseph.'', ''Ant. Jud'', 13, 8.—''Appian'', ''Bell. Syr.'', 68.)—''Second Period, from B.C.'' 130 ''to B.C.'' 53. During the early part of this period, the Parthians were constantly engaged in war with the nomadic tribes of Central Asia, who, after the destruction of the Greek kingdom of Bactria, attempted to obtain possession of the western parts of Asia. Phraates II. and his successor Artabanus fell in battle against these invaders; but their farther progress was effectually stopped by Mithradates II., who met, however, with a powerful rival in Tigranes, king of Armenia. Tigranes obtained possession of some of the western provinces of the Parthian empire; but, after his overthrow by the Romans, the Parthians acquired their former power, and were brought into immediate contact with Rome.—''Third Period'',",
+   "c2s3": "''from B.C.'' 53 ''to A.D.'' 226. This period comprises the wars with the Romans. The invasion of Crassus, during the reign of Orodes, terminated in the death of the Roman general and the destruction of his army, B.C. 53. In consequence of this victory, the Parthians obtained a great increase of power. They invaded Syria in the following year, but were driven back by Cassius. In the war between Cæsar and Pompey they took the side of the latter, and after the death of Cæsar they sided with Brutus and Cassius. Orodes, at the instigation of Labienus, sent an army into Syria commanded by Pacorus and Labienus, but they were defeated the following year by Ventidius, B.C. 48, and again in B.C. 38. In B.C. 37, Orodes was murdered by his son Phraates IV., an ambitious and energetic prince, who, as soon as he obtained the throne, made great preparations for renewing the war with the Romans. Antony marched into Media against him, but was obliged to retire with great loss. Phraates, however, was unable to follow up his victory, in con-",
+   "c2s4": "sequence of having to contend with Tiridates, a formidable competitor for the Parthian throne. After an obstinate struggle, Tiridates was defeated (B.C 25), but he contrived to get into his power the youngest son of Phraates, with whom he fled to Rome, and besought the aid of Augustus. Menaced by a Roman invasion, and in danger from a large part of his own subjects, Phraates willingly made great concessions to Augustus. He sent four of his sons to Rome as hostages, and restored to Augustus the Roman standards which had been taken on the defeat of Crassus, an event which is frequently alluded to by the poets of the Augustan age. The history of Parthia after this becomes of less importance, and is little more than a record of civil wars and revolts, which tended greatly to diminish the power of this once formidable empire;"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14892,
+    "output_tokens": 3419,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAR||PARTHIA.}}</noinclude>the treasury of Athens; the eastern is the temple properly so called: it contains the colossal statue of Minerva, the work of Phidias, composed of ivory and gold, and is peculiarly termed, from that circumstance, the ''Parthenon'', or Residence of the Virgin-Goddess, a name by which, however, the whole building is more frequently described.” (''Wordsworth’s Greece'', p. 135, ''seqq.'')—The statue of Minerva, to which allusion has just been made, was 39 feet high. It was ornamented with gold to the amount of 40 talents according to Thucydides, but according to Philochorus 44 talents, or about $465,000. Of this, however, it was stripped by Lachares, somewhat more than a century and a quarter after the death of Pericles.—This magnificent temple had resisted all the outrages of time, had been in turn converted into a Christian church and a Turkish mosque; but still subsisted entire when Spon and Wheeler visited Attica in 1676. It was in the year 1687 that the Venetians besieged the citadel of Athens, under the command of General Königsberg. A bomb fell most unluckily on the devoted Parthenon, set fire to the powder which the Turks had made therein, and thus the roof was entirely destroyed, and the whole building almost reduced to ruins. The Venetian general, being afterward desirous of carrying off the statue of Minerva, which had adorned the pediment, had it removed; thereby assisting in the defacement of the place, without any good result to himself, for the group fell to the ground and was shattered to pieces. Since this period, every man of taste must have deplored the demolition of this noble structure, and the enlightened travellers who have visited the spot have successively published engravings of its remains. One of the first of these was Le Roy, in his ''Ruins of Greece;'' after him came Stuart, who, possessing great pecuniary means, surpassed his predecessor in producing a beautiful and interesting work on the Athenian antiquities. Chandler, and other travellers in Greece, have also described what came under their eye of the remains of the Parthenon, of which many models have likewise been executed. But, not content with these artistical labours and publications, more recent travellers have borne away with them the actual spoils of the Parthenon. The foremost of these was Lord Elgin, who, about the year 1800, removed a variety of the matchless friezes, statues, &c., which were purchased of him by parliament on the part of the nation, and now form the most valuable and interesting portion of the British Museum. This act of Lord Elgin’s called forth at the time severe animadversion, though it is now well known that there was imminent danger of those relics of art being totally destroyed by the wanton barbarism of the Turks and others. (''Elme’s Dictionary of the Fine Arts, s. v. Parthenon.'')\n\n{{sc|Parthenopæus}}, son of Milanion (according to some, of Mars) and Atalanta. He was one of the seven chieftains who engaged in the Theban war. (''Vid.'' Eteocles and Polynices.) He was slain by Amphidicus, or, as others state, by Periclymenus. (''Apollod.'', 3, 6, 8.—Consult ''Heyne'', ''ad loc.'')\n\n{{sc|Parthenŏpe}}, one of the Sirens. (''Vid.'' Neapolis.)\n\n{{sc|Parthia}}, called by Strabo and Arrian Parthyæa (Παρθυαία), was originally a small extent of country to the southeast of the Caspian Sea, of a mountainous and sandy character, with here and there, however, a fruitful plain, and regarded as forming, under the Persian sway, one satrapy with the province of Hyrcania, which lay to the west of it. The inhabitants, a nomadic race, were of Scythian descent. Under the successors of Alexander, the Parthian Arsaces, a man of obscure origin but great military talents, succeeded in founding a separate kingdom, which gradually extended itself, under those who came after him, until it reached the Euphrates, comprehending the fairest provinces of the old Persian monarchy. This new empire took the name of Parthian from the country where it first arose, and, in its fullest extent, reached to the Indus on the east, the Tigris on the west, the Mare Erythræum on the south, and the range of Caucasus, together with a portion of Scythia, on the north. The primitive Parthia was now regarded, under the name of Parthyene, as the royal province, and contained Hecatompylos, the capital, until succeeded by Ctesiphon, of the whole empire. The Parthian empire lasted from B.C. 256 to A.D. 226. Its history may be divided into three periods.—''First Period, from B.C.'' 256 ''to B.C.'' 130. During this period the Parthians were engaged in almost continual struggles with the Syrian kings. Under Mithradates I., the fifth or sixth in succession from Arsaces I., the dominions of the Parthian kings were extended as far as the Euphrates and the Indus; and Demetrius II., king of Syria, was defeated and taken prisoner about B.C. 140. Mithradates was succeeded by Phraates II., whose dominions were invaded by Antiochus Sidetes, the brother and successor of Demetrius. Antiochus met with considerable success at first, but he was afterward cut off with all his army, about B.C. 130, and Parthia was from this time entirely delivered from the attacks of the Syrian kings. (''Joseph.'', ''Ant. Jud'', 13, 8.—''Appian'', ''Bell. Syr.'', 68.)—''Second Period, from B.C.'' 130 ''to B.C.'' 53. During the early part of this period, the Parthians were constantly engaged in war with the nomadic tribes of Central Asia, who, after the destruction of the Greek kingdom of Bactria, attempted to obtain possession of the western parts of Asia. Phraates II. and his successor Artabanus fell in battle against these invaders; but their farther progress was effectually stopped by Mithradates II., who met, however, with a powerful rival in Tigranes, king of Armenia. Tigranes obtained possession of some of the western provinces of the Parthian empire; but, after his overthrow by the Romans, the Parthians acquired their former power, and were brought into immediate contact with Rome.—''Third Period'', ''from B.C.'' 53 ''to A.D.'' 226. This period comprises the wars with the Romans. The invasion of Crassus, during the reign of Orodes, terminated in the death of the Roman general and the destruction of his army, B.C. 53. In consequence of this victory, the Parthians obtained a great increase of power. They invaded Syria in the following year, but were driven back by Cassius. In the war between Cæsar and Pompey they took the side of the latter, and after the death of Cæsar they sided with Brutus and Cassius. Orodes, at the instigation of Labienus, sent an army into Syria commanded by Pacorus and Labienus, but they were defeated the following year by Ventidius, B.C. 48, and again in B.C. 38. In B.C. 37, Orodes was murdered by his son Phraates IV., an ambitious and energetic prince, who, as soon as he obtained the throne, made great preparations for renewing the war with the Romans. Antony marched into Media against him, but was obliged to retire with great loss. Phraates, however, was unable to follow up his victory, in consequence of having to contend with Tiridates, a formidable competitor for the Parthian throne. After an obstinate struggle, Tiridates was defeated (B.C 25), but he contrived to get into his power the youngest son of Phraates, with whom he fled to Rome, and besought the aid of Augustus. Menaced by a Roman invasion, and in danger from a large part of his own subjects, Phraates willingly made great concessions to Augustus. He sent four of his sons to Rome as hostages, and restored to Augustus the Roman standards which had been taken on the defeat of Crassus, an event which is frequently alluded to by the poets of the Augustan age. The history of Parthia after this becomes of less importance, and is little more than a record of civil wars and revolts, which tended greatly to diminish the power of this once formidable empire;<noinclude><references/></noinclude>"
+}

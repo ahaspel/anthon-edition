@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 454,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n453",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n453",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1395,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     98,
+     0,
+     2716,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     98,
+     210,
+     1307,
+     1049
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     98,
+     1049,
+     1307,
+     2129
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     98,
+     2129,
+     1307,
+     3207
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     98,
+     3207,
+     1307,
+     4179
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     98,
+     4179,
+     1307,
+     4388
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     213,
+     2716,
+     1213
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     1213,
+     2716,
+     2075
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     2075,
+     2716,
+     3157
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     3157,
+     2716,
+     4181
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     4181,
+     2716,
+     4388
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DICTATOR.||DIC}}",
+   "c1s1": "views and opinions; a circumstance which necessarily caused jealousy and disunion, particularly in the command of the army when on active service. In extraordinary emergencies, therefore, the republic required a single magistrate, invested with ample authority. Such circumstances led to the establishment of the dictatorship. The first dictator was created about 253 A.U.C., or 501 B.C. (''Liv.'', 2, 18.) The dictator united in himself the power of the two consuls; and the authority of all the other magistrates, except that of the tribunes, ceased as soon as he was appointed. He possessed the whole administrative power of the state, and the command of the army without any restrictions. (''Dio Cass.'', according to ''Zonaras'', 7, 13, where a reference to a lost book of",
+   "c1s2": "Dio is given.—''Dion. Hal.'', 5, 70, ''seqq.'') He had the power of life and death, and there was no appeal from his decision. This power, however, continued only for the space of six months, even although the business for which he had been created was not finished, and was never prolonged beyond that time except in extreme necessity, as in the case of Camillus, for Sylla and Cæsar usurped their perpetual dictatorship in contempt of the laws of their country. But the dictator usually resigned his command whenever he had effected the business for which he had been created: thus, Q. Cincinnatus and Mamercus Æmilius abdicated the dictatorship on the 16th day; Q. Servilius on the 8th day. Another check on the dictator’s power was, that he could lay out none of the public money without the authority of the senate or the order of the people. He could not, moreover, leave Italy; a law which was only once violated, and that on account of the most urgent necessity, as, for example, in the first Punic war, when a dictator commanded in Sicily.",
+   "c1s3": "(''Liv.'', ''Epit.'', 19.) Neither was he allowed to ride on horseback without the permission of the people. The principal check, however, against a dictator’s abuse of power was, that he might be called to an account for his conduct when he resigned his office. The dictator was not created by the suffrages of the people, as the other magistrates, but one of the consuls, by order of the senate, named as dictator whatever person of consular dignity he thought proper; and this he did, after having taken the auspices, usually in the dead of night. Sometimes the senate itself appointed the dictator, and in some instances he was elected by the comitia. The dictator was preceded by twenty-four lictors, with the ''fasces'' and ''securis'', or, in other words, by as many as the two consuls together. The writers on Roman antiquities, and especially Dr. Adam, assert, that the dictator was attended by twenty-four lictors with the ''fasces'' and ''securis'' even in the city. In this they appear to have erred. Plutarch, indeed, tells us, in his life of Fabius, that the dictator was at-",
+   "c1s4": "tended by twenty-four lictors; but, as Justus Lipsius observes, this statement is contradicted by higher authority; for we are told in the epitome of the 89th book of Livy, that Sylla, in assuming to himself twenty-four lictors, had done a thing entirely unprecedented: “''Sylla, dictator factus'', quod nemo quidem unquam fecerat, ''cum fascibus viginti quatuor processit.''”—At first the dictator was taken only from the patrician order, but afterward (B.C. 356) from the plebeians also. After his appointment he nominated the master of the horse (''Magister Equitum''), who commanded under him. Sometimes, however, a master of the horse was pitched upon for the dictator by the senate, or by the order of the people. It was only when the state was menaced by a sudden danger from within or without that a dictator was nominated; but, in the course of time, a dictator was elected to preside at the elections in the comitia, when the consuls were",
+   "c1s5": "abroad; and also on some other public solemnities. (''Liv.'', 7, 3.—''Id.'', 8, 18, ''et'' 23.) For one hundred and twenty years before Sylla, the creation of a dictator was",
+   "c2s1": "disused, but in dangerous emergencies the consuls were armed with dictatorial power. This office, so respectable and illustrious in the first ages of the republic, became odious by the usurpations of Sylla and Cæsar; and, after the death of the latter, the Roman senate, on the motion of the consul Antony, passed a decree, which forbade a dictator’s being ever after appointed at Rome. Augustus declined the office, though offered to him by the people (''Suet.'', ''Aug.'', 52), and the title of dictator was never assumed by the emperors of Rome.—These are the received opinions as to the Roman dictators; but in Niebuhr’s Roman History we find other views of the subject, to which we shall briefly advert. According to him, the dictatorship was of Latin origin, and was introduced from the Latins among the Romans. The object of the Roman dictatorship was to evade the Valerian laws, and to establish the power of the patricians over the plebeians;",
+   "c2s2": "for the appeal granted by those laws was from the sentence of the consuls, not from that of the dictator. The later Romans had but an indistinct knowledge of the dictatorship of the ancient constitution. Dio Cassius is in error when (without excepting the patricians) he asserts, that in no instance was there a right of appeal from the dictator, and that he could condemn knights and senators to death without trial. Dionysius is also in error when he says that the dictator decided on every measure according to his own pleasure. It is incorrect to suppose, that the appointment of the dictator in all cases rested with one of the consuls; for the conferring of kingly power (such as that of the dictator was) could never have been intrusted to a single person. The pontifical books have preserved so much as this, that the dictator was nomi-",
+   "c2s3": "nated by the senate, and that the nomination was approved by the people. As the plebeians increased in power, the dictatorship was seldom required, and then only for matters of less importance, and in such cases the nomination was left to the consuls. For a general sketch of the dictatorial power, consult ''Creuzer'', ''Rom. Antiq.'', p. 231, ''seqq.''—''Niebuhr'', ''Rom. Hist.'', vol. 1, p. 495, ''seqq.'', ''Cambr. transl.''\n\n{{sc|Dicte}}, a mountain of the island of Crete, now called ''Sethia'', and also ''Lasthi'', next in height to Mount Ida, and covered throughout a great part of the year with snow; whence it is denominated by Strabo, Pliny, and Ptolemy, “the White Mountain.” (''Strabo'', 338.—Compare ''Athenæus'', 9, p. 376.) It is commonly supposed to have obtained its name from Dictynna, a nymph of Crete, who is supposed first to have invented hunting-nets (δίκτυα), and to have been called Dictynna on that account, having been before named Britomartis. (''Callim.'', ''Hymn. in Dian.'', v. 197.) Strabo, however, censures Callimachus for his false derivation",
+   "c2s4": "of the name. According to another account, she plunged into the sea in order to avoid Minos, who pursued her, and was caught in a fisherman’s net. This mountain was consecrated to Jupiter, and hence he was called ''Dictæus'', as well as from a cave which was there, in which he had been concealed from Saturn. (''Virgil'', ''Georg.'', 4, 149.) Crete was sometimes also styled by the poets ''Dictæa arva.'' (''Virg.'', ''Æn.'', 3, 171.)\n\n{{sc|Dictynna}}, a nymph of Crete. (''Vid.'' Dicte.)\n\n{{sc|Dictynnæum}}, or {{sc|Dictamnum Promontorium}}, a promontory on the northern coast of the isle of Crete, towards the northwest. This promontory, answering to the Psacum Promontorium of Ptolemy, forms the termination of a chain called Tityrus by Strabo (499). On its summit was placed a celebrated temple of the nymph Britomartis or Dictynna. (''Diod. Sic.'', 5, 76.—''Mela'', 2, 7.) The site of the temple now bears the name of ''Magny''. (''Cramer’s Anc. Greece'', vol. 3, p.",
+   "c2s5": "365.)\n\n{{sc|Dictys}}, I. a Cretan, said to have accompanied Idomeneus to the Trojan war, and to have written a histo-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15361,
+    "output_tokens": 3671,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DICTATOR.||DIC}}</noinclude>views and opinions; a circumstance which necessarily caused jealousy and disunion, particularly in the command of the army when on active service. In extraordinary emergencies, therefore, the republic required a single magistrate, invested with ample authority. Such circumstances led to the establishment of the dictatorship. The first dictator was created about 253 A.U.C., or 501 B.C. (''Liv.'', 2, 18.) The dictator united in himself the power of the two consuls; and the authority of all the other magistrates, except that of the tribunes, ceased as soon as he was appointed. He possessed the whole administrative power of the state, and the command of the army without any restrictions. (''Dio Cass.'', according to ''Zonaras'', 7, 13, where a reference to a lost book of Dio is given.—''Dion. Hal.'', 5, 70, ''seqq.'') He had the power of life and death, and there was no appeal from his decision. This power, however, continued only for the space of six months, even although the business for which he had been created was not finished, and was never prolonged beyond that time except in extreme necessity, as in the case of Camillus, for Sylla and Cæsar usurped their perpetual dictatorship in contempt of the laws of their country. But the dictator usually resigned his command whenever he had effected the business for which he had been created: thus, Q. Cincinnatus and Mamercus Æmilius abdicated the dictatorship on the 16th day; Q. Servilius on the 8th day. Another check on the dictator’s power was, that he could lay out none of the public money without the authority of the senate or the order of the people. He could not, moreover, leave Italy; a law which was only once violated, and that on account of the most urgent necessity, as, for example, in the first Punic war, when a dictator commanded in Sicily. (''Liv.'', ''Epit.'', 19.) Neither was he allowed to ride on horseback without the permission of the people. The principal check, however, against a dictator’s abuse of power was, that he might be called to an account for his conduct when he resigned his office. The dictator was not created by the suffrages of the people, as the other magistrates, but one of the consuls, by order of the senate, named as dictator whatever person of consular dignity he thought proper; and this he did, after having taken the auspices, usually in the dead of night. Sometimes the senate itself appointed the dictator, and in some instances he was elected by the comitia. The dictator was preceded by twenty-four lictors, with the ''fasces'' and ''securis'', or, in other words, by as many as the two consuls together. The writers on Roman antiquities, and especially Dr. Adam, assert, that the dictator was attended by twenty-four lictors with the ''fasces'' and ''securis'' even in the city. In this they appear to have erred. Plutarch, indeed, tells us, in his life of Fabius, that the dictator was attended by twenty-four lictors; but, as Justus Lipsius observes, this statement is contradicted by higher authority; for we are told in the epitome of the 89th book of Livy, that Sylla, in assuming to himself twenty-four lictors, had done a thing entirely unprecedented: “''Sylla, dictator factus'', quod nemo quidem unquam fecerat, ''cum fascibus viginti quatuor processit.''”—At first the dictator was taken only from the patrician order, but afterward (B.C. 356) from the plebeians also. After his appointment he nominated the master of the horse (''Magister Equitum''), who commanded under him. Sometimes, however, a master of the horse was pitched upon for the dictator by the senate, or by the order of the people. It was only when the state was menaced by a sudden danger from within or without that a dictator was nominated; but, in the course of time, a dictator was elected to preside at the elections in the comitia, when the consuls were abroad; and also on some other public solemnities. (''Liv.'', 7, 3.—''Id.'', 8, 18, ''et'' 23.) For one hundred and twenty years before Sylla, the creation of a dictator was disused, but in dangerous emergencies the consuls were armed with dictatorial power. This office, so respectable and illustrious in the first ages of the republic, became odious by the usurpations of Sylla and Cæsar; and, after the death of the latter, the Roman senate, on the motion of the consul Antony, passed a decree, which forbade a dictator’s being ever after appointed at Rome. Augustus declined the office, though offered to him by the people (''Suet.'', ''Aug.'', 52), and the title of dictator was never assumed by the emperors of Rome.—These are the received opinions as to the Roman dictators; but in Niebuhr’s Roman History we find other views of the subject, to which we shall briefly advert. According to him, the dictatorship was of Latin origin, and was introduced from the Latins among the Romans. The object of the Roman dictatorship was to evade the Valerian laws, and to establish the power of the patricians over the plebeians; for the appeal granted by those laws was from the sentence of the consuls, not from that of the dictator. The later Romans had but an indistinct knowledge of the dictatorship of the ancient constitution. Dio Cassius is in error when (without excepting the patricians) he asserts, that in no instance was there a right of appeal from the dictator, and that he could condemn knights and senators to death without trial. Dionysius is also in error when he says that the dictator decided on every measure according to his own pleasure. It is incorrect to suppose, that the appointment of the dictator in all cases rested with one of the consuls; for the conferring of kingly power (such as that of the dictator was) could never have been intrusted to a single person. The pontifical books have preserved so much as this, that the dictator was nominated by the senate, and that the nomination was approved by the people. As the plebeians increased in power, the dictatorship was seldom required, and then only for matters of less importance, and in such cases the nomination was left to the consuls. For a general sketch of the dictatorial power, consult ''Creuzer'', ''Rom. Antiq.'', p. 231, ''seqq.''—''Niebuhr'', ''Rom. Hist.'', vol. 1, p. 495, ''seqq.'', ''Cambr. transl.''\n\n{{sc|Dicte}}, a mountain of the island of Crete, now called ''Sethia'', and also ''Lasthi'', next in height to Mount Ida, and covered throughout a great part of the year with snow; whence it is denominated by Strabo, Pliny, and Ptolemy, “the White Mountain.” (''Strabo'', 338.—Compare ''Athenæus'', 9, p. 376.) It is commonly supposed to have obtained its name from Dictynna, a nymph of Crete, who is supposed first to have invented hunting-nets (δίκτυα), and to have been called Dictynna on that account, having been before named Britomartis. (''Callim.'', ''Hymn. in Dian.'', v. 197.) Strabo, however, censures Callimachus for his false derivation of the name. According to another account, she plunged into the sea in order to avoid Minos, who pursued her, and was caught in a fisherman’s net. This mountain was consecrated to Jupiter, and hence he was called ''Dictæus'', as well as from a cave which was there, in which he had been concealed from Saturn. (''Virgil'', ''Georg.'', 4, 149.) Crete was sometimes also styled by the poets ''Dictæa arva.'' (''Virg.'', ''Æn.'', 3, 171.)\n\n{{sc|Dictynna}}, a nymph of Crete. (''Vid.'' Dicte.)\n\n{{sc|Dictynnæum}}, or {{sc|Dictamnum Promontorium}}, a promontory on the northern coast of the isle of Crete, towards the northwest. This promontory, answering to the Psacum Promontorium of Ptolemy, forms the termination of a chain called Tityrus by Strabo (499). On its summit was placed a celebrated temple of the nymph Britomartis or Dictynna. (''Diod. Sic.'', 5, 76.—''Mela'', 2, 7.) The site of the temple now bears the name of ''Magny''. (''Cramer’s Anc. Greece'', vol. 3, p. 365.)\n\n{{sc|Dictys}}, I. a Cretan, said to have accompanied Idomeneus to the Trojan war, and to have written a histo-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 591,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n590",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n590",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1347,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2565,
+     212
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     207,
+     1362,
+     1209
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1209,
+     1362,
+     2283
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2283,
+     1362,
+     3355
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3355,
+     1362,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     212,
+     2565,
+     1265
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1265,
+     2565,
+     1961
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1961,
+     2565,
+     3041
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3041,
+     2565,
+     4106
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     4106,
+     2565,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HANNIBAL.||HANNIBAL.}}",
+   "c1s1": "scenes of the most celebrated battles and events recorded in Roman history. From his thorough knowledge of Polybius, he was early struck with the great authority that his narrative carried with it, and he determined, if possible, to set at rest the much agitated question of the passage of the Alps by Hannibal. As he perceived that no perusal of the historian, however close and attentive, no critical sagacity and discernment, could alone enable him to arrive at the truth, unless he verified the observations of his author on the same ground, and compared his descriptions with the same scenes as those which that author had himself visited and examined, the general surveyed attentively all the known passages of the Alps, and more particularly those which were best known to the ancients. The result of all these observations was a firm conviction that the passage of the Little St. Bernard was that by which Hannibal had crossed over into Italy,",
+   "c1s2": "both as being most probable in itself, and also as agreeing beyond all comparison more closely than any other with the description given by Polybius. The general must be looked upon as the first who has solved the problem in history. It is not, indeed, meant that he was absolutely the first who made the Carthaginian army penetrate by that pass into Italy, since the oldest authority on this point, that of Cœlius Antipater, represents it as having taken that route; but it is affirmed that he was the first to revive an opinion concerning that passage, which, although existing in full force in the traditions of the country itself, appears to have been long laid aside as forgotten, and to have rested that opinion on arguments the most solid and plausible. General Melville never published any account of his observations, and they would most probably have been lost to the world, had he not found in M. De Luc, of Geneva, nephew of the late distinguished philosopher of that name, a person eminently qualified to undertake the task which he himself declined, and even",
+   "c1s3": "materially to improve upon his labours. The very able and learned work which that gentleman published at Geneva in 1818, entitled ''Histoire du Passage des Alpes par Annibal'', contains a very full and clear report of the observations of General Melville, supported by arguments and by evidence entirely original, and which must be admitted by every candid and judicious inquirer to be clear and conclusive. A second edition of this work was published in 1825, considerably augmented.” (''Dissertation on the Passage of Hannibal over the Alps, by Wickham and Cramer'', ''pref.'', p. xi., ''seqq.'') In the work here quoted, the route which Hannibal is conceived to have taken is stated as follows: after crossing the Pyrenees at Bellegarde, he went to Nismes, through Perpignan, Narbonne, Beziers, and Montpellier, as nearly as possible in the exact track of the great Roman road. From Nismes he marched to the Rhone, which he crossed at Roquemaure, and then went up the river to Vienne, or possibly a little higher. From thence, marching across the flat country of Dau-",
+   "c1s4": "phiny in order to avoid the angle which the river makes at Lyons, he rejoined it at St. Genis d’Aouste. He then crossed the Mont du Chat to Chambery, joined the Isere at Montureillan, ascended it as far as Scez, crossed the Little St. Bernard, and descended upon Aosta and Ivrea by the banks of the Doria Baltea. After halting for some time at Ivrea, he marched upon Turin, which he took, and then prepared himself for ulterior operations against the Romans (''pref.'', p. xxii., ''seq.''). The Alpis Graia, or Little St. Bernard, forms, it should be remembered, the communication between the valley of the Isere and that of Aosta. It is situated a little to the south of Mont Blanc, and is the most northerly of the passages of that division of the Alps which runs from north to south. In corroboration of the theory which assigns the Little St. Bernard as the route of Hannibal, may be cited a very able article on the subject, which appeared in the Edinburgh",
+   "c2s1": "Review for November, 1825. This theory, however, has been attacked in a recent publication (''Hannibal’s Passage of the Alps, by a Member of the University of Cambridge''), the author of which contends for the passage over Monte Viso, where the Maritime Alps terminate. His arguments are far from conclusive. The passage by Mont Cenis has also found many advocates, the most distinguished of whom is Mannert. This learned scholar, in the introductory chapter to his Geography of Ancient Italy, in which he gives an account of the Alps and the various passes by which they were formerly traversed, expresses his belief that Hannibal crossed the great chain by the route of Mont Cenis. In forming his opinion, he appears to have been solely guided, and no doubt most judiciously, by the narrative of Polybius; and he professes to have found the distances, as given in the best modern maps, accurately agreeing with the statement of the Greek historian. This fact is open to dispute; for, although",
+   "c2s2": "the route of the Mont Cenis deviates at first very little from that on which the theory respecting the Little St. Bernard is founded, yet the immediate descent upon Turin shortens the total distance very considerably, and it will be impossible to make up 150 miles from the first ascent of the Alps to the descent at Susa, without very much overrating the actual distances. Moreover, it cannot be conceded to the learned professor, that the plains of Italy can be seen from the summit of Mont Cenis, and from thence only. It is most certain that he has been misinformed on this point, though it has also been maintained by others. Even De Saussure, who ascended the Roche Michel far",
+   "c2s3": "above the Hospice of the Grande Croix, could not perceive the plains from that elevated summit. The Roche Melon is the only point in this vicinity from which it is possible to have a view of Piedmont; but it is not accessible from the Grande Croix, or any point in the road of Mont Cenis. (''Wickham and Cramer'', p. 173, ''seqq.'', 2d ed.)—It remains to say a few words on the opinion of Napoleon on this subject, as stated in his “''Notes sur l’ouvrage intitulé Considerations sur l’Art de la Guerre'',” in the second volume of his ''Melanges Historiques''. In these notes he gives a very concise account of the road which he conceives Hannibal to have taken, and which is as follows: he crossed the Rhone a little below Orange, and in four days reached either the confluence of the Rhone and Isere, or that of the Drac and Isere, settled the affairs of the two brothers, and then, after six days' march, arrived, on the former supposition, at Montureillan, and from thence, in nine days, at Susa, by the passage of Mont Cenis; or, in the latter case,",
+   "c2s4": "if he arrived at Grenoble at the end of the four days, he would reach St. Jean de Maurienne in six days, and Susa in nine days more; from Susa he marched upon Turin, and, after the capture of the city, he advanced to Milan. The reasoning by which Napoleon supports his hypothesis, is principally founded on what the French call “la raison de la guerre,” that is, Hannibal did this because, as a military man, he ought to have done it; and, if we were discussing prospective operations, there is no doubt that the opinion of so great a general as Napoleon would be almost conclusive; but, in reasoning upon the past, the elements of the discussion are as open to civil as to military writers, and the former are quite as capable of conducting an argument logically as the latter. Napoleon has been guilty of several inaccuracies in his statement, and his argument is conducted in that decided manner which bears down all opposition, and which supposes that whatever he says must be right. He asserts that both Polybius and Livy state the army to have",
+   "c2s5": "arrived, in the first instance, at Turin, and he loses sight altogether of the detailed narration of Polybius. The author upon whose work he is commenting adopts the passage of the Little St. Bernard, which Napoleon"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14834,
+    "output_tokens": 2820,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HANNIBAL.||HANNIBAL.}}</noinclude>scenes of the most celebrated battles and events recorded in Roman history. From his thorough knowledge of Polybius, he was early struck with the great authority that his narrative carried with it, and he determined, if possible, to set at rest the much agitated question of the passage of the Alps by Hannibal. As he perceived that no perusal of the historian, however close and attentive, no critical sagacity and discernment, could alone enable him to arrive at the truth, unless he verified the observations of his author on the same ground, and compared his descriptions with the same scenes as those which that author had himself visited and examined, the general surveyed attentively all the known passages of the Alps, and more particularly those which were best known to the ancients. The result of all these observations was a firm conviction that the passage of the Little St. Bernard was that by which Hannibal had crossed over into Italy, both as being most probable in itself, and also as agreeing beyond all comparison more closely than any other with the description given by Polybius. The general must be looked upon as the first who has solved the problem in history. It is not, indeed, meant that he was absolutely the first who made the Carthaginian army penetrate by that pass into Italy, since the oldest authority on this point, that of Cœlius Antipater, represents it as having taken that route; but it is affirmed that he was the first to revive an opinion concerning that passage, which, although existing in full force in the traditions of the country itself, appears to have been long laid aside as forgotten, and to have rested that opinion on arguments the most solid and plausible. General Melville never published any account of his observations, and they would most probably have been lost to the world, had he not found in M. De Luc, of Geneva, nephew of the late distinguished philosopher of that name, a person eminently qualified to undertake the task which he himself declined, and even materially to improve upon his labours. The very able and learned work which that gentleman published at Geneva in 1818, entitled ''Histoire du Passage des Alpes par Annibal'', contains a very full and clear report of the observations of General Melville, supported by arguments and by evidence entirely original, and which must be admitted by every candid and judicious inquirer to be clear and conclusive. A second edition of this work was published in 1825, considerably augmented.” (''Dissertation on the Passage of Hannibal over the Alps, by Wickham and Cramer'', ''pref.'', p. xi., ''seqq.'') In the work here quoted, the route which Hannibal is conceived to have taken is stated as follows: after crossing the Pyrenees at Bellegarde, he went to Nismes, through Perpignan, Narbonne, Beziers, and Montpellier, as nearly as possible in the exact track of the great Roman road. From Nismes he marched to the Rhone, which he crossed at Roquemaure, and then went up the river to Vienne, or possibly a little higher. From thence, marching across the flat country of Dauphiny in order to avoid the angle which the river makes at Lyons, he rejoined it at St. Genis d’Aouste. He then crossed the Mont du Chat to Chambery, joined the Isere at Montureillan, ascended it as far as Scez, crossed the Little St. Bernard, and descended upon Aosta and Ivrea by the banks of the Doria Baltea. After halting for some time at Ivrea, he marched upon Turin, which he took, and then prepared himself for ulterior operations against the Romans (''pref.'', p. xxii., ''seq.''). The Alpis Graia, or Little St. Bernard, forms, it should be remembered, the communication between the valley of the Isere and that of Aosta. It is situated a little to the south of Mont Blanc, and is the most northerly of the passages of that division of the Alps which runs from north to south. In corroboration of the theory which assigns the Little St. Bernard as the route of Hannibal, may be cited a very able article on the subject, which appeared in the Edinburgh Review for November, 1825. This theory, however, has been attacked in a recent publication (''Hannibal’s Passage of the Alps, by a Member of the University of Cambridge''), the author of which contends for the passage over Monte Viso, where the Maritime Alps terminate. His arguments are far from conclusive. The passage by Mont Cenis has also found many advocates, the most distinguished of whom is Mannert. This learned scholar, in the introductory chapter to his Geography of Ancient Italy, in which he gives an account of the Alps and the various passes by which they were formerly traversed, expresses his belief that Hannibal crossed the great chain by the route of Mont Cenis. In forming his opinion, he appears to have been solely guided, and no doubt most judiciously, by the narrative of Polybius; and he professes to have found the distances, as given in the best modern maps, accurately agreeing with the statement of the Greek historian. This fact is open to dispute; for, although the route of the Mont Cenis deviates at first very little from that on which the theory respecting the Little St. Bernard is founded, yet the immediate descent upon Turin shortens the total distance very considerably, and it will be impossible to make up 150 miles from the first ascent of the Alps to the descent at Susa, without very much overrating the actual distances. Moreover, it cannot be conceded to the learned professor, that the plains of Italy can be seen from the summit of Mont Cenis, and from thence only. It is most certain that he has been misinformed on this point, though it has also been maintained by others. Even De Saussure, who ascended the Roche Michel far above the Hospice of the Grande Croix, could not perceive the plains from that elevated summit. The Roche Melon is the only point in this vicinity from which it is possible to have a view of Piedmont; but it is not accessible from the Grande Croix, or any point in the road of Mont Cenis. (''Wickham and Cramer'', p. 173, ''seqq.'', 2d ed.)—It remains to say a few words on the opinion of Napoleon on this subject, as stated in his “''Notes sur l’ouvrage intitulé Considerations sur l’Art de la Guerre'',” in the second volume of his ''Melanges Historiques''. In these notes he gives a very concise account of the road which he conceives Hannibal to have taken, and which is as follows: he crossed the Rhone a little below Orange, and in four days reached either the confluence of the Rhone and Isere, or that of the Drac and Isere, settled the affairs of the two brothers, and then, after six days' march, arrived, on the former supposition, at Montureillan, and from thence, in nine days, at Susa, by the passage of Mont Cenis; or, in the latter case, if he arrived at Grenoble at the end of the four days, he would reach St. Jean de Maurienne in six days, and Susa in nine days more; from Susa he marched upon Turin, and, after the capture of the city, he advanced to Milan. The reasoning by which Napoleon supports his hypothesis, is principally founded on what the French call “la raison de la guerre,” that is, Hannibal did this because, as a military man, he ought to have done it; and, if we were discussing prospective operations, there is no doubt that the opinion of so great a general as Napoleon would be almost conclusive; but, in reasoning upon the past, the elements of the discussion are as open to civil as to military writers, and the former are quite as capable of conducting an argument logically as the latter. Napoleon has been guilty of several inaccuracies in his statement, and his argument is conducted in that decided manner which bears down all opposition, and which supposes that whatever he says must be right. He asserts that both Polybius and Livy state the army to have arrived, in the first instance, at Turin, and he loses sight altogether of the detailed narration of Polybius. The author upon whose work he is commenting adopts the passage of the Little St. Bernard, which Napoleon<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 601,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n600",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n600",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1433,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2626,
+     192
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     192,
+     1419,
+     1135
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1135,
+     1419,
+     2211
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2211,
+     1419,
+     3230
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3230,
+     1419,
+     3929
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3929,
+     1419,
+     4342
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     192,
+     2626,
+     1240
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     1240,
+     2626,
+     2267
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     2267,
+     2626,
+     3344
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     3344,
+     2626,
+     4342
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HEL||HEL}}",
+   "c1s1": "of the same age; for one, if not both, was hatched from the same egg. Yet these children, so little past their infant state, are said to have pursued Theseus, and to have regained their sister. They must have been sturdy urchins, and little short of the sons of Aloeus. (Consult, on this whole subject, ''Bryant'', ''Dissertation on the War of Troy'', p. 9, ''seqq.'')—It is more than probable, indeed, that the whole legend relative to Helen was originally a religious and allegorical myth. The remarkable circumstance of her two brothers living and dying alternately, leads at once to a suspicion of their being personifications of natural powers and objects. This is confirmed by the names in the myth, all of which seem to refer to light or its opposite. Thus Leda differs little from Leto, and may therefore be regarded as ''darkness''. She is married to Tyndarus, a name which seems to belong to a family of words",
+   "c1s2": "relating to ''light'', ''flame'', or ''heat'' (''Vid.'' Tyndarus); her children by him or Jupiter, that is, by Jupiter-Tyndarus, ''the bright god'', are Helena, ''Brightness'' (ἕλα, “''light''”); Castor, ''Adorner'', (κάζω, “''to adorn''”); and Polydeukes, ''Dewful'' (δεύω, δευκῆς). In Helen, therefore, we have only another form of ''Selene''; the ''Adorner'' is a very appropriate term for the day, the light of which adorns all nature; and nothing can be more apparent than the suitableness of ''Dewful'' to the night. (''Keightley’s Mythology'', p. 432.)—II. (commonly known in ecclesiastical history by the name of St. Helena), the first wife of Constantius Chlorus, was born of obscure parents, in a village called Drepanum, in Bithynia, which was afterward raised by her son Constantine to the rank of a city, under the name of Helenopolis. Her husband Constantius, on being made Cæsar by Dioclesian and Maximian (A.D. 292), repudiated Helena, and married Theodora, daughter of Maximian. Helena withdrew into retirement until her son Constantine, having become emperor, called",
+   "c1s3": "his mother to court, and gave her the title of Augusta. He also supplied her with large sums of money, which she employed in building and endowing churches, and in relieving the poor. About A.D. 325 she set out on a pilgrimage to Palestine, and, having explored the site of Jerusalem, she thought that she had discovered the sepulchre of Jesus, and also the cross on which he died. The identity of the cross which she found has been, of course, much doubted: she, however, built a church on the spot, supposed to be that of the Sepulchre, which has continued to be venerated by that name to the present day. She also built a church at Bethlehem, in honour of the nativity of our Saviour. From Palestine she rejoined her son at Nicomedia, in Bithynia, where she expired, in the year 327, at a very advanced age. She is numbered by the Roman church among the saints. (''Euseb.'', ''Vit. Const.''—''Hübner'', ''de Crucis Dominicæ per Helenam inventione'', Helmstädt, 1724.)—III. A deserted and rugged",
+   "c1s4": "island in the Ægean, opposite to Thorikos, and extending from that parallel to Sunium. It received its name from the circumstance of Paris’s having landed on it, as was said, in company with Helena, when they were fleeing from Sparta. (''Plin.'', 4, 12.—''Mela'', 2, 7.) Strabo, who follows Artemidorus, conceived it was the Cranæ of Homer. (''Il.'', 3, 444.) Pliny calls it Macris. The modern name is ''Macronisi.''\n\n{{sc|Helĕnus}}, an eminent soothsayer, son of Priam and Hecuba, and the only one of their sons who survived the siege of Troy. He was so chagrined, according to some, at having failed to obtain Helen in marriage after the death of Paris, that he retired to Mount Ida,",
+   "c1s5": "and was there, by the advice of Calchas, surprised and carried away to the Grecian camp by Ulysses. Among other predictions, Helenus declared that Troy could not be taken unless Philoctetes could be prevailed on to quit his retreat and repair to the siege. After the destruction of Troy, he, together with Andromache, fell to the share of Pyrrhus, whose favour he concili-",
+   "c2s1": "ated by deterring him from sailing with the rest of the Greeks, who (he foretold) would be exposed to a severe tempest on leaving the Trojan shore. Pyrrhus not only manifested his gratitude by giving him Andromache in marriage, but nominated him his successor in the kingdom of Epirus, to the exclusion of his son Molossus, who did not ascend the throne until after the death of Helenus. A son named Cestrinus was the offspring of the union of Helenus with Andromache. (''Virg.'', ''Æn.'', 3, 294, ''seqq.''—Consult the authorities quoted by Heyne, ''Excurs.'' 10, ''ad Æn.'', 3.)\n\n{{sc|Heliădes}}, I. the daughters of the Sun and Clymene. They were three in number, Lampetie, Phaëtusa, and Lampethusa; or seven, according to Hyginus, Merope, Helie, Ægle, Lampetie, Phœbe, Ætheria, and Dioxippe. They were so afflicted at the death of their brother Phaëthon (''Vid.'' Phaëthon), that they were changed by the gods into poplars, and their tears into amber, on the banks of the river Po. (''Ovid'', ''Met.'',",
+   "c2s2": "2, 340.—''Hygin.'', ''fab.'', 154.)—II. Children of the Sun and the nymph Rhodus. They were seven in number, and were fabled to have been the first inhabitants of the island of Rhodes. (''Vid.'' Rhodus.)\n\n{{sc|Heliastæ}}, a name given to the judges of the most numerous tribunal at Athens. (''Harpocr.'', p. 138.—''Bekk.'', ''Anecd. Gr.'', p. 310, 32.) Of all the courts which took cognizance of civil affairs, the Ἡλιαία was the most celebrated and frequented. It derived its name, ἀπὸ τοῦ ἁλίζεσθαι, from the ''thronging'' of the people; or, according to others, ἀπὸ τοῦ ἡλίου, from the ''sun'', because it was in an open place, and exposed to the sun’s rays. (''Dorv.'', ''ad Charit.'', p. 242.) The judges, or, rather, jurymen of the Heliæa, amounted in all to 6000, being citizens of above thirty years of age, selected annually by the nine archons and their secretary; probably 600 from each tribe. The Heliastæ, however, seldom all met, being formed into ten divisions, the complement of each of which was strictly",
+   "c2s3": "500, although it varied according to circumstances; sometimes diminishing to 200 or 400, while on other occasions it appears to have been raised to 1000 or 1500, by the union of two or three divisions. The 1000, therefore, to make up the full 6000, must have acted as supernumeraries. (''Wachsmuth'', ''Hellen. Alterthumsk.'', vol. 2, pt. 1, p. 314.) Every one to whose lot it fell to serve as juryman, received, after taking the oath, a tablet inscribed with his name, and the number of the division to which he was to belong during the year. On the morning of every court day, recourse was again had to lots, to decide in which court the divisions should respectively sit for that day.—For other particulars, consult ''Hermann'', ''Polit. Antiq.'', p. 265.—''Tittmann'', ''Darstell. der Gr. Staatsverf.'', p. 213, ''seqq.''\n\n{{sc|Helĭce}}, I. another name for the ''Ursa Major'', or “Greater Bear.” (''Vid.'' Arctos.)—II. One of the chief cities of Achaia, situate on the shore of the Sinus Corinthiacus, near Bura. (''Herod.'', 1, 46.) It was cele-",
+   "c2s4": "brated for the temple and worship of Neptune, thence called Heliconius. Here also the general meeting of the Ionians was convened, while yet in the possession of Ægialus, and the festival which then took place is supposed to have resembled that of the Panionia, which they instituted afterward in Asia Minor. (''Pausan.'', 7, 24.—''Strab.'', 384.) A prodigious influx of the sea, caused by a violent earthquake, overwhelmed and completely destroyed Helice two years before the battle of Leuctra, B.C. 373. The details of this catastrophe will be found in Pausanias (7, 24) and Ælian (''Hist. Anim.'', 11, 19). It was said, that some vestiges of the submerged city were to be seen long after the terrible event had taken place. (''Ovid'', ''Met.'', 15, 293.) Eratosthenes, as Strabo reports, beheld the site of this ancient city, and he was assured by mariners that the bronze statue of Neptune was still visible beneath the waters, holding an hippocampe, or sea-horse"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15149,
+    "output_tokens": 3707,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HEL||HEL}}</noinclude>of the same age; for one, if not both, was hatched from the same egg. Yet these children, so little past their infant state, are said to have pursued Theseus, and to have regained their sister. They must have been sturdy urchins, and little short of the sons of Aloeus. (Consult, on this whole subject, ''Bryant'', ''Dissertation on the War of Troy'', p. 9, ''seqq.'')—It is more than probable, indeed, that the whole legend relative to Helen was originally a religious and allegorical myth. The remarkable circumstance of her two brothers living and dying alternately, leads at once to a suspicion of their being personifications of natural powers and objects. This is confirmed by the names in the myth, all of which seem to refer to light or its opposite. Thus Leda differs little from Leto, and may therefore be regarded as ''darkness''. She is married to Tyndarus, a name which seems to belong to a family of words relating to ''light'', ''flame'', or ''heat'' (''Vid.'' Tyndarus); her children by him or Jupiter, that is, by Jupiter-Tyndarus, ''the bright god'', are Helena, ''Brightness'' (ἕλα, “''light''”); Castor, ''Adorner'', (κάζω, “''to adorn''”); and Polydeukes, ''Dewful'' (δεύω, δευκῆς). In Helen, therefore, we have only another form of ''Selene''; the ''Adorner'' is a very appropriate term for the day, the light of which adorns all nature; and nothing can be more apparent than the suitableness of ''Dewful'' to the night. (''Keightley’s Mythology'', p. 432.)—II. (commonly known in ecclesiastical history by the name of St. Helena), the first wife of Constantius Chlorus, was born of obscure parents, in a village called Drepanum, in Bithynia, which was afterward raised by her son Constantine to the rank of a city, under the name of Helenopolis. Her husband Constantius, on being made Cæsar by Dioclesian and Maximian (A.D. 292), repudiated Helena, and married Theodora, daughter of Maximian. Helena withdrew into retirement until her son Constantine, having become emperor, called his mother to court, and gave her the title of Augusta. He also supplied her with large sums of money, which she employed in building and endowing churches, and in relieving the poor. About A.D. 325 she set out on a pilgrimage to Palestine, and, having explored the site of Jerusalem, she thought that she had discovered the sepulchre of Jesus, and also the cross on which he died. The identity of the cross which she found has been, of course, much doubted: she, however, built a church on the spot, supposed to be that of the Sepulchre, which has continued to be venerated by that name to the present day. She also built a church at Bethlehem, in honour of the nativity of our Saviour. From Palestine she rejoined her son at Nicomedia, in Bithynia, where she expired, in the year 327, at a very advanced age. She is numbered by the Roman church among the saints. (''Euseb.'', ''Vit. Const.''—''Hübner'', ''de Crucis Dominicæ per Helenam inventione'', Helmstädt, 1724.)—III. A deserted and rugged island in the Ægean, opposite to Thorikos, and extending from that parallel to Sunium. It received its name from the circumstance of Paris’s having landed on it, as was said, in company with Helena, when they were fleeing from Sparta. (''Plin.'', 4, 12.—''Mela'', 2, 7.) Strabo, who follows Artemidorus, conceived it was the Cranæ of Homer. (''Il.'', 3, 444.) Pliny calls it Macris. The modern name is ''Macronisi.''\n\n{{sc|Helĕnus}}, an eminent soothsayer, son of Priam and Hecuba, and the only one of their sons who survived the siege of Troy. He was so chagrined, according to some, at having failed to obtain Helen in marriage after the death of Paris, that he retired to Mount Ida, and was there, by the advice of Calchas, surprised and carried away to the Grecian camp by Ulysses. Among other predictions, Helenus declared that Troy could not be taken unless Philoctetes could be prevailed on to quit his retreat and repair to the siege. After the destruction of Troy, he, together with Andromache, fell to the share of Pyrrhus, whose favour he conciliated by deterring him from sailing with the rest of the Greeks, who (he foretold) would be exposed to a severe tempest on leaving the Trojan shore. Pyrrhus not only manifested his gratitude by giving him Andromache in marriage, but nominated him his successor in the kingdom of Epirus, to the exclusion of his son Molossus, who did not ascend the throne until after the death of Helenus. A son named Cestrinus was the offspring of the union of Helenus with Andromache. (''Virg.'', ''Æn.'', 3, 294, ''seqq.''—Consult the authorities quoted by Heyne, ''Excurs.'' 10, ''ad Æn.'', 3.)\n\n{{sc|Heliădes}}, I. the daughters of the Sun and Clymene. They were three in number, Lampetie, Phaëtusa, and Lampethusa; or seven, according to Hyginus, Merope, Helie, Ægle, Lampetie, Phœbe, Ætheria, and Dioxippe. They were so afflicted at the death of their brother Phaëthon (''Vid.'' Phaëthon), that they were changed by the gods into poplars, and their tears into amber, on the banks of the river Po. (''Ovid'', ''Met.'', 2, 340.—''Hygin.'', ''fab.'', 154.)—II. Children of the Sun and the nymph Rhodus. They were seven in number, and were fabled to have been the first inhabitants of the island of Rhodes. (''Vid.'' Rhodus.)\n\n{{sc|Heliastæ}}, a name given to the judges of the most numerous tribunal at Athens. (''Harpocr.'', p. 138.—''Bekk.'', ''Anecd. Gr.'', p. 310, 32.) Of all the courts which took cognizance of civil affairs, the Ἡλιαία was the most celebrated and frequented. It derived its name, ἀπὸ τοῦ ἁλίζεσθαι, from the ''thronging'' of the people; or, according to others, ἀπὸ τοῦ ἡλίου, from the ''sun'', because it was in an open place, and exposed to the sun’s rays. (''Dorv.'', ''ad Charit.'', p. 242.) The judges, or, rather, jurymen of the Heliæa, amounted in all to 6000, being citizens of above thirty years of age, selected annually by the nine archons and their secretary; probably 600 from each tribe. The Heliastæ, however, seldom all met, being formed into ten divisions, the complement of each of which was strictly 500, although it varied according to circumstances; sometimes diminishing to 200 or 400, while on other occasions it appears to have been raised to 1000 or 1500, by the union of two or three divisions. The 1000, therefore, to make up the full 6000, must have acted as supernumeraries. (''Wachsmuth'', ''Hellen. Alterthumsk.'', vol. 2, pt. 1, p. 314.) Every one to whose lot it fell to serve as juryman, received, after taking the oath, a tablet inscribed with his name, and the number of the division to which he was to belong during the year. On the morning of every court day, recourse was again had to lots, to decide in which court the divisions should respectively sit for that day.—For other particulars, consult ''Hermann'', ''Polit. Antiq.'', p. 265.—''Tittmann'', ''Darstell. der Gr. Staatsverf.'', p. 213, ''seqq.''\n\n{{sc|Helĭce}}, I. another name for the ''Ursa Major'', or “Greater Bear.” (''Vid.'' Arctos.)—II. One of the chief cities of Achaia, situate on the shore of the Sinus Corinthiacus, near Bura. (''Herod.'', 1, 46.) It was celebrated for the temple and worship of Neptune, thence called Heliconius. Here also the general meeting of the Ionians was convened, while yet in the possession of Ægialus, and the festival which then took place is supposed to have resembled that of the Panionia, which they instituted afterward in Asia Minor. (''Pausan.'', 7, 24.—''Strab.'', 384.) A prodigious influx of the sea, caused by a violent earthquake, overwhelmed and completely destroyed Helice two years before the battle of Leuctra, B.C. 373. The details of this catastrophe will be found in Pausanias (7, 24) and Ælian (''Hist. Anim.'', 11, 19). It was said, that some vestiges of the submerged city were to be seen long after the terrible event had taken place. (''Ovid'', ''Met.'', 15, 293.) Eratosthenes, as Strabo reports, beheld the site of this ancient city, and he was assured by mariners that the bronze statue of Neptune was still visible beneath the waters, holding an hippocampe, or sea-horse<noinclude><references/></noinclude>"
+}

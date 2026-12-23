@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 491,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n490",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n490",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1352,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2593,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     216,
+     1376,
+     1219
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1219,
+     1376,
+     2300
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2300,
+     1376,
+     3379
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3379,
+     1376,
+     4386
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     216,
+     2593,
+     1273
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     1273,
+     2593,
+     2079
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2079,
+     2593,
+     3167
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     3167,
+     2593,
+     4184
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     4184,
+     2593,
+     4386
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ENNIUS.||EPA}}",
+   "c1s1": "a passage of Apuleius, that the work of Ennius was a digest of all the previous books on this subject. The eleven lines which remain, and which have been preserved by Apuleius, mention the places where different sorts of fish are found in greatest perfection and abundance. Another poem of Ennius, entitled ''Epicharmus'', was so called because it was translated from the Greek work of Epicharmus, the Pythagorean, on the Nature of Things, in the same manner as Plato gave the name of Timæus to the book which he translated from Timæus the Locrian. The fragments of this work of Ennius are so broken and corrupted, that it is impossible to follow the plan of his poem, or the system of philosophy which it inculcated. It appears, however, to have contained many speculations concerning the elements of which the world was primarily composed, and which, according to him, were water, earth, air, and fire (''Varro'', ''R. R.'', 1, 4); as also with",
+   "c1s2": "regard to the preservative powers of nature. Jupiter seems merely to have been considered by him as the air, the clouds, and the storm—Ennius, however, whose compositions thus appear to have been formed entirely on Greek originals, has not availed himself so successfully of these writings as Virgil has done of the works of Ennius himself. The prince of Latin poets has often condescended to imitate long passages, and sometimes to copy whole lines, from the Father of Roman Song. This has been shown, in a close comparison, by Macrobius, in his ''Saturnalia'' (6, 1, ''seqq.''). Lucretius and Ovid have also frequently availed themselves of the works of Ennius. His description of the cutting of a forest, in order to fit out a fleet against the Carthaginians, in the seventh book, has been imitated by Statius in the tenth book of the Thebaïs. The passage in his sixth Satire, in which he has painted the happy situation of a parasite, compared with that of the master of a feast, is copied in Terence’s Phormio (2, 2).—It appears, then, that Ennius occasionally",
+   "c1s3": "produced verses of considerable harmony and beauty, and that his conceptions were frequently expressed with energy and spirit. It must be recollected, however, that the lines imitated by Virgil, and the other passages which are usually selected with reference to the imitation of the early bard by other poets, are very favourable specimens of his taste and genius. Many of his verses are harsh and defective in their mechanical construction; others are frigidly prosaic; and not a few are deformed with the most absurd conceits, not so much in the idea, as in a jingle of words and extravagant alliteration.—On the whole, the works of Ennius are rather pleasing and interesting, as the early blossoms of that poetry which afterward opened to such perfection, than estimable from their intrinsic beauty. But, whatever may have been the merit of the works of Ennius, of which we are now but incompetent judges, they were at least sufficiently various. Epic, dramatic, satiric, and didactic poetry were all successively attempted by him; and we also learn that",
+   "c1s4": "he exercised himself in the lighter species of verse, as the epigram and acrostic. (''Cic.'', ''de Div.'', 2, 54.) For this novelty and exuberance it is not difficult to account. The fountains of Greek literature, as yet untasted in Latium, were open for his imitation. He stood in very different circumstances from those Greek bards who drew solely from the resources of their own genius; or from his successors in Latin poetry, who wrote after the best productions of Greece had become familiar to the Romans. He was thus placed in a situation in which he could enjoy all the popularity and applause due to originality, without undergoing the labour of invention, and might rapidly run with success through every mode of the lyre, without possessing any incredible diversity of genius.—Thus far we have spoken of the poetical productions of Ennius: but the most curious point connected with his literary history is his prose translation of the celebrated work of",
+   "c2s1": "Euhemerus, entitled Ἱερὰ Ἀναγραφή. The translation, as well as the original work, is lost. Some fragments, however, have been saved by St. Augustine and Lactantius. It is clear, notwithstanding their observance of prodigies and religious ceremonies, that there prevailed a considerable spirit of free thinking among the Romans in the days of Ennius. This is exemplified, not merely by his translation of Euhemerus, and the definition of the nature of Jupiter in his Epicharmus, but by various passages in dramas adapted for public representation, and which deride the superstitions of augurs and soothsayers, as well as the false ideas entertained of the worshipped divinities. Polybius, too, who flourished shortly after Ennius, speaks of the fear of the gods and the inventions of augury merely as an excellent political engine, at the same time that he reprehends the rashness and absurdity of those who were endeavouring to extirpate such useful opinions.—The fragments of Ennius will be found in",
+   "c2s2": "the ''Fragmenta Veterum Poetarum Latinorum'', by Robert and Henry Stephens, ''Paris'', 1564; in the ''Fragmenta Veter. Tragic. Latin.'', by Scriverius, ''L. Bat.'', 1620; in the ''Opera et Fragmenta Veter. Poet. Lat.'', by Maittaire, ''Lond.'', 1713 (vol. 2, p. 1456, ''seqq.''); in the ''Poetæ Scenici Latinorum'' of Bothe, ''Halberst'', 1823 (vol. 5, pt. 1, ''Fragment. Tragic.''; pt. 2, ''Fragm. Com.''); in the ''Fragmenta Ennii'' of Columna, ''Neap.'', 1590, improved by Hesselius, ''Amst.'', 1707, 4to, &c. (''Dunlop'', ''Rom. Lit.'', vol. 1, p. 84, ''seqq.''—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 114.—''Id. ib.'', p. 142.—''Bähr'', ''Gesch. Röm. Lit.'', p. 78, ''seqq.'')\n\n{{sc|Entella}}, a city of Sicily, in the western quarter of the island, near the river Hypsa and northeast of Selinus. It was one of the three cities said to have been",
+   "c2s3": "founded by Ægestes, a fable which clearly indicates the great antiquity at least of the place, and marks it as of Sicanian origin. We find it at one time under the power of Carthage, though with a free constitution. At a subsequent period it received a body of Campanian troops, which had been disbanded by Dionysius the elder, and it met with the same fate that all those cities encountered which had rceeived the Campani within their walls; the male inhabitants were slaughtered, and the city became the property of these mercenaries. This change of masters, however, made no alteration in the affairs of Entella as far as its standing with Carthage was concerned: the Campani sided with the last-mentioned power as the former inhabitants had done, and were, in consequence, besieged by Dionysius, who finally captured the city. (''Diod. Sic.'', 14, 9.—''Id.'', 15, 73.—''Id.'', 16, 67.) We hear little of the place in later times. The ruins of the ancient city are still called ''Entella'', and are situate to the east of ''Poggio Reale'', near the modern river ''Bali-''",
+   "c2s4": "''ci.'' (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 444.)\n\n{{sc|Entellus}}, a Sicilian, who, though advanced in years, entered the lists against the Trojan Dares, and conquered him in a pugilistic encounter. He had been, in earlier years, the friend and companion in arms of Eryx. (''Virg.'', ''Æn.'', 5, 387, ''seqq.'')\n\n{{sc|Enyalĭus}} (Ἐνυάλιος), a surname frequently given to Mars in the Iliad, and corresponding with the name Enyo (Ἐνυώ) given to Bellona. (''Hom.'', ''Il.'', 8, 264.—''Id. ib.'', 13, 519.—''Id. ib.'', 17, 259, &c.)\n\n{{sc|Enȳo}} (Ἐνυώ), the daughter of Phorcys and Ceto, according to Hesiod (''Theog.'', 273). She was a war-goddess, and one of the companions of Mars, and answers to the Bellona of the Romans. Some mythologists make her the sister, others the wife, of Mars. (''Vid.'' Bellona.)\n\n{{sc|Eos}} (Ἠώς), the name of Aurora among the Greeks, whence the epithet ''Eous'' is applied to all the eastern parts of the world. (''Ovid'', ''Fast.'', 3, 406; ''A. A.'', 3,",
+   "c2s5": "537; 6, 478.—''Virg.'', ''G.'', 1, 288; 2, 115.)\n\n{{sc|Epaminondas}}, a Theban statesman and soldier, in whose praise, for both talents and virtue, there is a"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15135,
+    "output_tokens": 3924,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ENNIUS.||EPA}}</noinclude>a passage of Apuleius, that the work of Ennius was a digest of all the previous books on this subject. The eleven lines which remain, and which have been preserved by Apuleius, mention the places where different sorts of fish are found in greatest perfection and abundance. Another poem of Ennius, entitled ''Epicharmus'', was so called because it was translated from the Greek work of Epicharmus, the Pythagorean, on the Nature of Things, in the same manner as Plato gave the name of Timæus to the book which he translated from Timæus the Locrian. The fragments of this work of Ennius are so broken and corrupted, that it is impossible to follow the plan of his poem, or the system of philosophy which it inculcated. It appears, however, to have contained many speculations concerning the elements of which the world was primarily composed, and which, according to him, were water, earth, air, and fire (''Varro'', ''R. R.'', 1, 4); as also with regard to the preservative powers of nature. Jupiter seems merely to have been considered by him as the air, the clouds, and the storm—Ennius, however, whose compositions thus appear to have been formed entirely on Greek originals, has not availed himself so successfully of these writings as Virgil has done of the works of Ennius himself. The prince of Latin poets has often condescended to imitate long passages, and sometimes to copy whole lines, from the Father of Roman Song. This has been shown, in a close comparison, by Macrobius, in his ''Saturnalia'' (6, 1, ''seqq.''). Lucretius and Ovid have also frequently availed themselves of the works of Ennius. His description of the cutting of a forest, in order to fit out a fleet against the Carthaginians, in the seventh book, has been imitated by Statius in the tenth book of the Thebaïs. The passage in his sixth Satire, in which he has painted the happy situation of a parasite, compared with that of the master of a feast, is copied in Terence’s Phormio (2, 2).—It appears, then, that Ennius occasionally produced verses of considerable harmony and beauty, and that his conceptions were frequently expressed with energy and spirit. It must be recollected, however, that the lines imitated by Virgil, and the other passages which are usually selected with reference to the imitation of the early bard by other poets, are very favourable specimens of his taste and genius. Many of his verses are harsh and defective in their mechanical construction; others are frigidly prosaic; and not a few are deformed with the most absurd conceits, not so much in the idea, as in a jingle of words and extravagant alliteration.—On the whole, the works of Ennius are rather pleasing and interesting, as the early blossoms of that poetry which afterward opened to such perfection, than estimable from their intrinsic beauty. But, whatever may have been the merit of the works of Ennius, of which we are now but incompetent judges, they were at least sufficiently various. Epic, dramatic, satiric, and didactic poetry were all successively attempted by him; and we also learn that he exercised himself in the lighter species of verse, as the epigram and acrostic. (''Cic.'', ''de Div.'', 2, 54.) For this novelty and exuberance it is not difficult to account. The fountains of Greek literature, as yet untasted in Latium, were open for his imitation. He stood in very different circumstances from those Greek bards who drew solely from the resources of their own genius; or from his successors in Latin poetry, who wrote after the best productions of Greece had become familiar to the Romans. He was thus placed in a situation in which he could enjoy all the popularity and applause due to originality, without undergoing the labour of invention, and might rapidly run with success through every mode of the lyre, without possessing any incredible diversity of genius.—Thus far we have spoken of the poetical productions of Ennius: but the most curious point connected with his literary history is his prose translation of the celebrated work of Euhemerus, entitled Ἱερὰ Ἀναγραφή. The translation, as well as the original work, is lost. Some fragments, however, have been saved by St. Augustine and Lactantius. It is clear, notwithstanding their observance of prodigies and religious ceremonies, that there prevailed a considerable spirit of free thinking among the Romans in the days of Ennius. This is exemplified, not merely by his translation of Euhemerus, and the definition of the nature of Jupiter in his Epicharmus, but by various passages in dramas adapted for public representation, and which deride the superstitions of augurs and soothsayers, as well as the false ideas entertained of the worshipped divinities. Polybius, too, who flourished shortly after Ennius, speaks of the fear of the gods and the inventions of augury merely as an excellent political engine, at the same time that he reprehends the rashness and absurdity of those who were endeavouring to extirpate such useful opinions.—The fragments of Ennius will be found in the ''Fragmenta Veterum Poetarum Latinorum'', by Robert and Henry Stephens, ''Paris'', 1564; in the ''Fragmenta Veter. Tragic. Latin.'', by Scriverius, ''L. Bat.'', 1620; in the ''Opera et Fragmenta Veter. Poet. Lat.'', by Maittaire, ''Lond.'', 1713 (vol. 2, p. 1456, ''seqq.''); in the ''Poetæ Scenici Latinorum'' of Bothe, ''Halberst'', 1823 (vol. 5, pt. 1, ''Fragment. Tragic.''; pt. 2, ''Fragm. Com.''); in the ''Fragmenta Ennii'' of Columna, ''Neap.'', 1590, improved by Hesselius, ''Amst.'', 1707, 4to, &c. (''Dunlop'', ''Rom. Lit.'', vol. 1, p. 84, ''seqq.''—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 114.—''Id. ib.'', p. 142.—''Bähr'', ''Gesch. Röm. Lit.'', p. 78, ''seqq.'')\n\n{{sc|Entella}}, a city of Sicily, in the western quarter of the island, near the river Hypsa and northeast of Selinus. It was one of the three cities said to have been founded by Ægestes, a fable which clearly indicates the great antiquity at least of the place, and marks it as of Sicanian origin. We find it at one time under the power of Carthage, though with a free constitution. At a subsequent period it received a body of Campanian troops, which had been disbanded by Dionysius the elder, and it met with the same fate that all those cities encountered which had rceeived the Campani within their walls; the male inhabitants were slaughtered, and the city became the property of these mercenaries. This change of masters, however, made no alteration in the affairs of Entella as far as its standing with Carthage was concerned: the Campani sided with the last-mentioned power as the former inhabitants had done, and were, in consequence, besieged by Dionysius, who finally captured the city. (''Diod. Sic.'', 14, 9.—''Id.'', 15, 73.—''Id.'', 16, 67.) We hear little of the place in later times. The ruins of the ancient city are still called ''Entella'', and are situate to the east of ''Poggio Reale'', near the modern river ''Balici.'' (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 444.)\n\n{{sc|Entellus}}, a Sicilian, who, though advanced in years, entered the lists against the Trojan Dares, and conquered him in a pugilistic encounter. He had been, in earlier years, the friend and companion in arms of Eryx. (''Virg.'', ''Æn.'', 5, 387, ''seqq.'')\n\n{{sc|Enyalĭus}} (Ἐνυάλιος), a surname frequently given to Mars in the Iliad, and corresponding with the name Enyo (Ἐνυώ) given to Bellona. (''Hom.'', ''Il.'', 8, 264.—''Id. ib.'', 13, 519.—''Id. ib.'', 17, 259, &c.)\n\n{{sc|Enȳo}} (Ἐνυώ), the daughter of Phorcys and Ceto, according to Hesiod (''Theog.'', 273). She was a war-goddess, and one of the companions of Mars, and answers to the Bellona of the Romans. Some mythologists make her the sister, others the wife, of Mars. (''Vid.'' Bellona.)\n\n{{sc|Eos}} (Ἠώς), the name of Aurora among the Greeks, whence the epithet ''Eous'' is applied to all the eastern parts of the world. (''Ovid'', ''Fast.'', 3, 406; ''A. A.'', 3, 537; 6, 478.—''Virg.'', ''G.'', 1, 288; 2, 115.)\n\n{{sc|Epaminondas}}, a Theban statesman and soldier, in whose praise, for both talents and virtue, there is a<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 833,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n832",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n832",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1368,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2607,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     173,
+     1384,
+     1221
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1221,
+     1384,
+     2190
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2190,
+     1384,
+     3103
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3103,
+     1384,
+     3696
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3696,
+     1384,
+     4321
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     171,
+     2607,
+     1170
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     1170,
+     2607,
+     2247
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     2247,
+     2607,
+     3317
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     3317,
+     2607,
+     4321
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MEL||MELEAGER.}}",
+   "c1s1": "the circumstance that Aratus, no mean judge of works of art, collected from every quarter the productions of Melanthius along with those of Pamphilus, and made a present of them to Ptolemy III., king of Egypt. (''Plut.'', ''Vit. Arat.'', c. 21.) He left a treatise on Painting, a fragment of which has been preserved by Diogenes Laertius (4, 18), and of which Pliny availed himself in writing the 30th book of his Natural History. (''Sillig'', ''Dict Art.'', ''s. v.'')\n\n{{sc|Melanthus}}, a son of Andropompus, whose ancestors were kings of Pylos, in Messenia. Having been driven by the Heraclidæ from his paternal kingdom, he came to Athens, where Thymoetes, monarch of Attica, gave him a friendly reception. Some time after this, the Bœotians, under Xanthus, having invaded Attica, Thymoetes marched forth to meet them. Xanthus thereupon proposed to decide the issue of the war by single combat, but Thymoetes shrank from the risk, whereupon Melanthus came forward and ac-",
+   "c1s2": "cepted the challenge. By a stratagem, famous in after ages, he diverted the attention of his adversary, and slew him as he turned to look at the ally whom Melanthus affected to see behind him. The victor was rewarded with the kingdom, which Thymoetes had forfeited by his pusillanimity, and which now passed for ever from the house of Erechtheus. Melanthus transmitted the crown to his son Codrus. (''Pausan.'', 2, 18.—''Thirlwall’s Greece'', vol. 1, p. 274.)\n\n{{sc|Melas}} (gen. -''æ''), I. a deep gulf formed by the Thracian coast on the northwest, and the shore of the Chersonese on the southeast; its appellation in modern geography is the Gulf of ''Saros''.—II. A river of Thrace, now the ''Cavatcha'', emptying into the Sinus Melas at its northeastern extremity. (''Herod.'', 7, 58.—''Liv.'', 38, 40.—''Plin.'', 4, 11.)—III. A river of Thessaly, in the vicinity of the town of Trachis. (''Herod.'', 7, 199.—''Liv.'', 37, 24.)—IV. A small river of Bœotia,",
+   "c1s3": "near Orchomenus, emptying into the Lake Copaïs. (''Pausan.'', 9, 38.) Plutarch says that it rose close to the city, and very soon became navigable, but that part of it was lost in the marshes, while the remainder joined the Cephissus. (''Vit. Syll.''—''Strab.'', 415.) Pliny remarks of its waters, that they had the property of dying the fleeces of sheep black (2, 103). In the marshes formed near the junction of this river with the Cephissus grew the reeds so much esteemed by the ancient Greeks for making pipes and other wind-instruments. (''Pindar'', ''Pyth.'', 12, 42.—''Cramer’s Anc. Greece'', vol. 2, p. 249.)—V. A river of Cappadocia, rising near Cæsarea ad Argæum, and falling into the Euphrates near the city of Melitene. Schillinger (''Reise.'', p. 68) calls it the ''Gensin''; but on D’Anville’s map it bears in the beginning of its course the name of ''Koremoz'', and near its mouth that of",
+   "c1s4": "''Kirkghedid.'' (''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 296.)—VI. A river of Pamphylia, rising in the range of Mount Taurus, to the west of Homonada, and running into the sea between Side and Coracesium. (''Strabo'', 667.) It formed originally the boundary between Pamphylia and Cilicia. (''Plin.'', 5, 27.) According to Leake, there can be no doubt that the Melas is the river now called ''Menavgát-su'', for Zosimus (5, 16) and Mela (1, 14) agree in showing its proximity to Side. Strabo, Mela, and the Stadiasmus, all place it to the eastward of Side, and the distance of 50 stadia",
+   "c1s5": "in the Stadiasmus between the Melas and Side is precisely that which occurs between the ruins of Side and the mouth of the river of Menavgat. (''Leake’s Tour'', p. 196.)\n\n{{sc|Meldæ or Meldorum urbs}}, a city of Gaul, now ''Meaux''. (''Cæs.'', ''B. G.'', 5, 5.—''Plin.'', 4, 13.)\n\n{{sc|Meleăger}}, I. a celebrated hero of antiquity, son of Œneus, king of Ætolia, by Althæa, daughter of Thestius. When he was seven days old, the Moiræ or Fates came to the dwelling of his parents, and declared that when the billet which was burning on the",
+   "c2s1": "hearth should be consumed, the babe would die. Althæa, on hearing this, snatched the billet from the fire, and laid it carefully away in a coffer. The fame of Meleager increased with his years; he signalized himself in the Argonautic expedition, and subsequently in the Calydonian boar-hunt. Of this latter event there appear to have been two legends, an earlier and a later one. The former appears to have been a tale of great antiquity, and is commemorated in the Iliad (9, 527). According to this version of the story, Œneus, in the celebration of his harvest-home feast (ϑαλύσια), had treated Diana with neglect, and the goddess took vengeance upon him by sending a wild boar of surpassing size and strength to ravage the territory of Calydon. Hunters and dogs were collected from all sides, and the boar was, with the loss of several lives, at length destroyed. A quarrel arose, however, between the Curetes and Ætolians about the head and hide, and a",
+   "c2s2": "war was the consequence. As long as Meleager fought, the Curetes had the worst of it, and could not keep the field; but when, enraged at his mother Althæa, he remained with his wife the fair Cleopatra, and abstained from the war, noise and clamour rose about the gates, and the towers of Calydon were shaken by the victorious Curetes: for Althæa, grieved at the fate of her brother, who had fallen in the fight, had with tears invoked Pluto and Proserpina to send death to her son. The elders of the Ætolians supplicated Meleager: they sent the priests of the gods to entreat him to come forth and defend them; they offered him a piece of land (''τέμενος'') of his own selection. His aged father Œneus ascended to his chamber and implored him, his sisters and his mother supplicated him, but in vain. He remained inexorable, till his very chamber was shaken, when the Curetes had mounted the towers and set fire to the town. Then his wife besought him with tears, picturing to him the evils of a captured town, the slaughter of the men, the",
+   "c2s3": "dragging away into captivity of the women and children. Moved by this last appeal, he arrayed himself in arms, went forth and repelled the enemy; but, not having done it out of regard for them, the Ætolians did not give him the proffered recompense.—Such is the more ancient form of the legend, in which it would appear that the Ætolians of Calydon and the Curetes of Pleuron alone took part in the hunt. In after times, when the vanity of the different states of Greece made them send their national heroes to every war and expedition of the mythic ages, it underwent various modifications. Meleager, it is said (''Nicand.'', ''ap. Anton. Lib.'', 2.—''Apollod.'', 1, 8, 2.—''Ovid'', ''Met.'', 8, 270, ''seqq.''—''Hygin.'', ''fab.'', 181, 5), invited all the heroes of Greece to the hunt of the boar, proposing the hide of the animal as the prize of whoever should slay him. Of the Ætolians there were Meleager, and Dryas son of Mars; of the Curetes, the sons of Thestius; Idas and Lynceus, sons of Aphareus, came from Messene; Castor and Pollux, sons of Jupiter and Le-",
+   "c2s4": "da, from Laconia; Atalanta, daughter of Iasus, and Ancæus and Cepheus, sons of Lycurgus, from Arcadia; Amphiaraus, son of Oïcles, from Argos; Telamon, son of Æacus, from Salamis; Theseus, son of Ægeus, from Athens; Iphicles, son of Amphitryon, from Thebes; Peleus, son of Æacus, and Eurytion, son of Actor, from Phthia; Jason, son of Æson, from Iolcos; Admetus, son of Pheres, from Pheræ; and Pirithoüs, son of Ixion, from Larissa.—These chiefs were entertained during nine days in the house of Œneus. On the tenth, Cepheus and Ancæus, and some others, refused to hunt in company with a maiden; but Meleager, who was in love with Atalanta, obliged them to give over their opposition. The hunt began; Ancæus and Cepheus speedily met their fate from the tusks of the boar: Peleus accidentally killed Eurytion: Atalanta, with an arrow, gave the monster the first wound; Amphiaraus shot him in the eye; and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15049,
+    "output_tokens": 3775,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MEL||MELEAGER.}}</noinclude>the circumstance that Aratus, no mean judge of works of art, collected from every quarter the productions of Melanthius along with those of Pamphilus, and made a present of them to Ptolemy III., king of Egypt. (''Plut.'', ''Vit. Arat.'', c. 21.) He left a treatise on Painting, a fragment of which has been preserved by Diogenes Laertius (4, 18), and of which Pliny availed himself in writing the 30th book of his Natural History. (''Sillig'', ''Dict Art.'', ''s. v.'')\n\n{{sc|Melanthus}}, a son of Andropompus, whose ancestors were kings of Pylos, in Messenia. Having been driven by the Heraclidæ from his paternal kingdom, he came to Athens, where Thymoetes, monarch of Attica, gave him a friendly reception. Some time after this, the Bœotians, under Xanthus, having invaded Attica, Thymoetes marched forth to meet them. Xanthus thereupon proposed to decide the issue of the war by single combat, but Thymoetes shrank from the risk, whereupon Melanthus came forward and accepted the challenge. By a stratagem, famous in after ages, he diverted the attention of his adversary, and slew him as he turned to look at the ally whom Melanthus affected to see behind him. The victor was rewarded with the kingdom, which Thymoetes had forfeited by his pusillanimity, and which now passed for ever from the house of Erechtheus. Melanthus transmitted the crown to his son Codrus. (''Pausan.'', 2, 18.—''Thirlwall’s Greece'', vol. 1, p. 274.)\n\n{{sc|Melas}} (gen. -''æ''), I. a deep gulf formed by the Thracian coast on the northwest, and the shore of the Chersonese on the southeast; its appellation in modern geography is the Gulf of ''Saros''.—II. A river of Thrace, now the ''Cavatcha'', emptying into the Sinus Melas at its northeastern extremity. (''Herod.'', 7, 58.—''Liv.'', 38, 40.—''Plin.'', 4, 11.)—III. A river of Thessaly, in the vicinity of the town of Trachis. (''Herod.'', 7, 199.—''Liv.'', 37, 24.)—IV. A small river of Bœotia, near Orchomenus, emptying into the Lake Copaïs. (''Pausan.'', 9, 38.) Plutarch says that it rose close to the city, and very soon became navigable, but that part of it was lost in the marshes, while the remainder joined the Cephissus. (''Vit. Syll.''—''Strab.'', 415.) Pliny remarks of its waters, that they had the property of dying the fleeces of sheep black (2, 103). In the marshes formed near the junction of this river with the Cephissus grew the reeds so much esteemed by the ancient Greeks for making pipes and other wind-instruments. (''Pindar'', ''Pyth.'', 12, 42.—''Cramer’s Anc. Greece'', vol. 2, p. 249.)—V. A river of Cappadocia, rising near Cæsarea ad Argæum, and falling into the Euphrates near the city of Melitene. Schillinger (''Reise.'', p. 68) calls it the ''Gensin''; but on D’Anville’s map it bears in the beginning of its course the name of ''Koremoz'', and near its mouth that of ''Kirkghedid.'' (''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 296.)—VI. A river of Pamphylia, rising in the range of Mount Taurus, to the west of Homonada, and running into the sea between Side and Coracesium. (''Strabo'', 667.) It formed originally the boundary between Pamphylia and Cilicia. (''Plin.'', 5, 27.) According to Leake, there can be no doubt that the Melas is the river now called ''Menavgát-su'', for Zosimus (5, 16) and Mela (1, 14) agree in showing its proximity to Side. Strabo, Mela, and the Stadiasmus, all place it to the eastward of Side, and the distance of 50 stadia in the Stadiasmus between the Melas and Side is precisely that which occurs between the ruins of Side and the mouth of the river of Menavgat. (''Leake’s Tour'', p. 196.)\n\n{{sc|Meldæ or Meldorum urbs}}, a city of Gaul, now ''Meaux''. (''Cæs.'', ''B. G.'', 5, 5.—''Plin.'', 4, 13.)\n\n{{sc|Meleăger}}, I. a celebrated hero of antiquity, son of Œneus, king of Ætolia, by Althæa, daughter of Thestius. When he was seven days old, the Moiræ or Fates came to the dwelling of his parents, and declared that when the billet which was burning on the hearth should be consumed, the babe would die. Althæa, on hearing this, snatched the billet from the fire, and laid it carefully away in a coffer. The fame of Meleager increased with his years; he signalized himself in the Argonautic expedition, and subsequently in the Calydonian boar-hunt. Of this latter event there appear to have been two legends, an earlier and a later one. The former appears to have been a tale of great antiquity, and is commemorated in the Iliad (9, 527). According to this version of the story, Œneus, in the celebration of his harvest-home feast (ϑαλύσια), had treated Diana with neglect, and the goddess took vengeance upon him by sending a wild boar of surpassing size and strength to ravage the territory of Calydon. Hunters and dogs were collected from all sides, and the boar was, with the loss of several lives, at length destroyed. A quarrel arose, however, between the Curetes and Ætolians about the head and hide, and a war was the consequence. As long as Meleager fought, the Curetes had the worst of it, and could not keep the field; but when, enraged at his mother Althæa, he remained with his wife the fair Cleopatra, and abstained from the war, noise and clamour rose about the gates, and the towers of Calydon were shaken by the victorious Curetes: for Althæa, grieved at the fate of her brother, who had fallen in the fight, had with tears invoked Pluto and Proserpina to send death to her son. The elders of the Ætolians supplicated Meleager: they sent the priests of the gods to entreat him to come forth and defend them; they offered him a piece of land (''τέμενος'') of his own selection. His aged father Œneus ascended to his chamber and implored him, his sisters and his mother supplicated him, but in vain. He remained inexorable, till his very chamber was shaken, when the Curetes had mounted the towers and set fire to the town. Then his wife besought him with tears, picturing to him the evils of a captured town, the slaughter of the men, the dragging away into captivity of the women and children. Moved by this last appeal, he arrayed himself in arms, went forth and repelled the enemy; but, not having done it out of regard for them, the Ætolians did not give him the proffered recompense.—Such is the more ancient form of the legend, in which it would appear that the Ætolians of Calydon and the Curetes of Pleuron alone took part in the hunt. In after times, when the vanity of the different states of Greece made them send their national heroes to every war and expedition of the mythic ages, it underwent various modifications. Meleager, it is said (''Nicand.'', ''ap. Anton. Lib.'', 2.—''Apollod.'', 1, 8, 2.—''Ovid'', ''Met.'', 8, 270, ''seqq.''—''Hygin.'', ''fab.'', 181, 5), invited all the heroes of Greece to the hunt of the boar, proposing the hide of the animal as the prize of whoever should slay him. Of the Ætolians there were Meleager, and Dryas son of Mars; of the Curetes, the sons of Thestius; Idas and Lynceus, sons of Aphareus, came from Messene; Castor and Pollux, sons of Jupiter and Leda, from Laconia; Atalanta, daughter of Iasus, and Ancæus and Cepheus, sons of Lycurgus, from Arcadia; Amphiaraus, son of Oïcles, from Argos; Telamon, son of Æacus, from Salamis; Theseus, son of Ægeus, from Athens; Iphicles, son of Amphitryon, from Thebes; Peleus, son of Æacus, and Eurytion, son of Actor, from Phthia; Jason, son of Æson, from Iolcos; Admetus, son of Pheres, from Pheræ; and Pirithoüs, son of Ixion, from Larissa.—These chiefs were entertained during nine days in the house of Œneus. On the tenth, Cepheus and Ancæus, and some others, refused to hunt in company with a maiden; but Meleager, who was in love with Atalanta, obliged them to give over their opposition. The hunt began; Ancæus and Cepheus speedily met their fate from the tusks of the boar: Peleus accidentally killed Eurytion: Atalanta, with an arrow, gave the monster the first wound; Amphiaraus shot him in the eye; and<noinclude><references/></noinclude>"
+}

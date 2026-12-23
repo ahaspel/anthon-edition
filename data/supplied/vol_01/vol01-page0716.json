@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 716,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n715",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n715",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 2660,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     42,
+     0,
+     2702,
+     152
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     42,
+     152,
+     1335,
+     1096
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     42,
+     1096,
+     1335,
+     2119
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     42,
+     2119,
+     1335,
+     3199
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     42,
+     3199,
+     1335,
+     4221
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     42,
+     4221,
+     1335,
+     4319
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     142,
+     2702,
+     813
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     813,
+     2702,
+     1869
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     1869,
+     2702,
+     2768
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     2768,
+     2702,
+     3786
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     3786,
+     2702,
+     4319
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|JUDÆA.||JUG}}",
+   "c1s1": "by the densest fogs.—The Shechem of the Scriptures, successively known by the names of Neapolis and ''Nablous'', still contains a considerable population, although its dwellings are mean and its inhabitants poor. The ruins of Samaria itself are now covered with orchards; and the people of the district, who have forgotten their native dialect, as well, perhaps, as their angry disputes with the Jews, continue to worship the Deity on the verdant slopes of Gerizim.—Palestine, agreeably to the modern acceptation of the term, embraces the country of the ancient Philistines, the most formidable enemies of the Hebrew tribes prior to the reign of David. Besides Gaza, the chief town, we recognise the celebrated port of Jaffa or Yaffa, corresponding to the Joppa mentioned in the sacred writings. Repeatedly fortified and dismantled, this famous harbour has presented such a variety of appearances, that",
+   "c1s2": "the description given of it in one age has hardly ever been found to apply to its condition in the very next. Bethlehem, where the divine Messias was born, is a large village inhabited promiscuously by Christians and Mussulmans, who agree in nothing but their detestation of the tyranny by which they are both unmercifully oppressed. The locality of the sacred manger is occupied by an elegant church, ornamented by the pious offerings of all the nations of Europe. It is not our intention to enter into a more minute discussion of those old traditions, by which the particular places rendered sacred by the Redeemer’s presence are still marked out for the veneration of the faithful. They present much vagueness, mingled with no small portion of unquestionable truth. At all events, we must not regard them in the same light in which we are compelled to view the story that claims for Hebron the possession of Abraham’s tomb, and attracts on this account the veneration both of Nazarenes and Mos-",
+   "c1s3": "lems.—To the northeast of Jerusalem, in the large and fertile valley called El-Gaur, and watered by the Jordan, we find the village of ''Rieha'', near the ancient Jericho, denominated by Moses the City of Palms. This is a name to which it is still entitled; but the groves of opobalsamum, or balm of Mecca, have long disappeared; nor is the neighbourhood any longer adorned with those singular flowers known among the Crusaders by the familiar appellation of Jericho roses. A little farther south two rough and barren chains of hills encompass with their dark steeps a long basin formed in a clay soil mixed with bitumen and rock-salt. The water contained in this hollow is impregnated with a solution of different saline substances, having lime, magnesia, and soda for their base, partially neutralized with muriatic and sulphuric acid. The salt which it yields by evaporation is about one fourth of its weight. The bituminous matter rises from time to time from the bottom of the lake, floats on the surface, and is thrown out on the shores, where",
+   "c1s4": "it is gathered for various purposes. (''Vid.'' Mare Mortuum.)—This brief outline of the geographical limits and physical character of the Holy Land must suffice here. Details much more ample are to be found in numerous works, whose authors, fascinated by the interesting recollections which almost every object in Palestine is fitted to suggest, have endeavoured to transfer to the minds of their readers the profound impressions which they themselves experienced from a personal review of ancient scenes and monuments. But we purposely refrain from the minute description to which the subject so naturally invites us, because, by pursuing such a course as this, we would be unavoidably led into a train of local particularities, while setting forth the actual condition of the country and of its venerable remains. However, we supply, in the following table, the means of comparing the division or distribution of Canaan among the twelve tribes, with that which was afterward adopt-",
+   "c1s5": "ed by the Romans.",
+   "c2s1": "{|\n!colspan=2|Ancient Canaanitish Division.!!Israelitish Division.!!colspan=2|Roman Division.\n|-\n|Sidonians,||{{brace2|1|l}}||Tribe of Asher (in Libanus)||rowspan=2|{{brace2|2|r}}||rowspan=2|Upper Galilee.\n|-\n|Unknown,||{{brace2|1|l}}||Naphtali (northwest of the Lake of Genesareth)\n|-\n|Perizzites,||{{brace2|1|l}}||Zebulun (west of that lake)||rowspan=2|{{brace2|2|r}}||rowspan=2|Lower Galilee.\n|-\n|The same,||{{brace2|1|l}}||Issachar (Valley of Esdraelon, Mount Tabor)\n|}",
+   "c2s2": "{|\n|Hivites,||{{brace2|1|l}}||Half tribe of Manasseh (Dora and Cesarea)||rowspan=2|{{brace2|2|r}}||rowspan=2|Samaria.\n|-\n|The same,||{{brace2|1|l}}||Ephraim (Shechem, Samaria)\n|-\n|Jebusites,||{{brace2|1|l}}||Benjamin (Jericho, Jerusalem)||rowspan=3|{{brace2|3|r}}||rowspan=3|Judæa.\n|-\n|Amorites, Hittites,||{{brace2|1|l}}||Judah (Hebron, Judæa proper)\n|-\n|Philistines,||{{brace2|1|l}}||Simeon (southwest of Judah) Dan (Joppa)\n|-\n|Moabites,||{{brace2|1|l}}||Reuben (Heshbon, Peræa)||rowspan=3|{{brace2|3|r}}||rowspan=3|Peræa.\n|-\n|Ammonites, Gilead,||{{brace2|1|l}}||Gad (Decapolis, Ammonitis)\n|-\n|Kingdom of Bashan,||{{brace2|1|l}}||Half tribe of Manasseh (Gaulonitis, Batanea)\n|}",
+   "c2s3": "In a pastoral country, such as that beyond the river Jordan especially, where the desert in most parts bordered upon the cultivated soil, the limits of the several possessions could not at all times be distinctly marked. It is well known, besides, that the native inhabitants were never entirely expelled by the victorious Hebrews, but that they retained, in some instances by force, and in others by treaty, a considerable portion of land within the borders of all the tribes: a fact which is connected with many of the defections and troubles into which the Israelites subsequently fell. (''Russell’s Palestine'', p. 26, ''seqq.'')\n\n{{sc|Jugurtha}}, the illegitimate son of Manastabal, by a concubine, and grandson of Masinissa. He was brought up under the care of his uncle Micipsa, king of Numidia, who educated him along with his two sons.",
+   "c2s4": "As, however, Jugurtha was of an ambitious and aspiring disposition, Micipsa sent him, when grown up, with a body of troops, to join Scipio Æmilianus in his war against Numantia in Spain, hoping to lose, by the chances of war, a youth who might otherwise, at some subsequent period, threaten the tranquillity of his children. His hopes, however, were frustrated. Jugurtha so distinguished himself as to become a great favourite with Scipio, who, at the conclusion of the war, sent him back to Africa with strong recommendations to Micipsa. Micipsa then adopted him, and declared him joint heir with his own two sons Adherbal and Hiempsal. After Micipsa’s death (B.C. 118), Jugurtha, aspiring to the undivided possession of the kingdom, effected the murder of Hiempsal, and obliged Adherbal to escape to Rome, where he appealed to the senate. Jugurtha, however, found means to bribe many of the senators, and a commission was sent to Africa, in order to divide Numidia between the two",
+   "c2s5": "princes. The commission gave the best portion to Jugurtha, who, not long after their departure, invaded the territory of his cousin, defeated him, besieged him in Cirta, and, having obliged him to surrender, put him to a cruel death; and this almost under the eyes of Scaurus and others, whom the Roman senate had sent as umpires between the two rivals (B.C. 112). This news caused great irritation at Rome, and war was declared against Jugurtha. After some fighting,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15377,
+    "output_tokens": 5317,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|JUDÆA.||JUG}}</noinclude>by the densest fogs.—The Shechem of the Scriptures, successively known by the names of Neapolis and ''Nablous'', still contains a considerable population, although its dwellings are mean and its inhabitants poor. The ruins of Samaria itself are now covered with orchards; and the people of the district, who have forgotten their native dialect, as well, perhaps, as their angry disputes with the Jews, continue to worship the Deity on the verdant slopes of Gerizim.—Palestine, agreeably to the modern acceptation of the term, embraces the country of the ancient Philistines, the most formidable enemies of the Hebrew tribes prior to the reign of David. Besides Gaza, the chief town, we recognise the celebrated port of Jaffa or Yaffa, corresponding to the Joppa mentioned in the sacred writings. Repeatedly fortified and dismantled, this famous harbour has presented such a variety of appearances, that the description given of it in one age has hardly ever been found to apply to its condition in the very next. Bethlehem, where the divine Messias was born, is a large village inhabited promiscuously by Christians and Mussulmans, who agree in nothing but their detestation of the tyranny by which they are both unmercifully oppressed. The locality of the sacred manger is occupied by an elegant church, ornamented by the pious offerings of all the nations of Europe. It is not our intention to enter into a more minute discussion of those old traditions, by which the particular places rendered sacred by the Redeemer’s presence are still marked out for the veneration of the faithful. They present much vagueness, mingled with no small portion of unquestionable truth. At all events, we must not regard them in the same light in which we are compelled to view the story that claims for Hebron the possession of Abraham’s tomb, and attracts on this account the veneration both of Nazarenes and Moslems.—To the northeast of Jerusalem, in the large and fertile valley called El-Gaur, and watered by the Jordan, we find the village of ''Rieha'', near the ancient Jericho, denominated by Moses the City of Palms. This is a name to which it is still entitled; but the groves of opobalsamum, or balm of Mecca, have long disappeared; nor is the neighbourhood any longer adorned with those singular flowers known among the Crusaders by the familiar appellation of Jericho roses. A little farther south two rough and barren chains of hills encompass with their dark steeps a long basin formed in a clay soil mixed with bitumen and rock-salt. The water contained in this hollow is impregnated with a solution of different saline substances, having lime, magnesia, and soda for their base, partially neutralized with muriatic and sulphuric acid. The salt which it yields by evaporation is about one fourth of its weight. The bituminous matter rises from time to time from the bottom of the lake, floats on the surface, and is thrown out on the shores, where it is gathered for various purposes. (''Vid.'' Mare Mortuum.)—This brief outline of the geographical limits and physical character of the Holy Land must suffice here. Details much more ample are to be found in numerous works, whose authors, fascinated by the interesting recollections which almost every object in Palestine is fitted to suggest, have endeavoured to transfer to the minds of their readers the profound impressions which they themselves experienced from a personal review of ancient scenes and monuments. But we purposely refrain from the minute description to which the subject so naturally invites us, because, by pursuing such a course as this, we would be unavoidably led into a train of local particularities, while setting forth the actual condition of the country and of its venerable remains. However, we supply, in the following table, the means of comparing the division or distribution of Canaan among the twelve tribes, with that which was afterward adopted by the Romans.\n{| style=\"margin:auto\"\n!colspan=2|Ancient Canaanitish Division.!!Israelitish Division.!!colspan=2|Roman Division.\n|-\n|Sidonians,||{{brace2|1|l}}||Tribe of Asher (in Libanus)||rowspan=2|{{brace2|2|r}}||rowspan=2|Upper Galilee.\n|-\n|Unknown,||{{brace2|1|l}}||Naphtali (northwest of the Lake of Genesareth)\n|-\n|Perizzites,||{{brace2|1|l}}||Zebulun (west of that lake)||rowspan=2|{{brace2|2|r}}||rowspan=2|Lower Galilee.\n|-\n|The same,||{{brace2|1|l}}||Issachar (Valley of Esdraelon, Mount Tabor)\n|}\n{| style=\"margin:auto\"\n|Hivites,||{{brace2|1|l}}||Half tribe of Manasseh (Dora and Cesarea)||rowspan=2|{{brace2|2|r}}||rowspan=2|Samaria.\n|-\n|The same,||{{brace2|1|l}}||Ephraim (Shechem, Samaria)\n|-\n|Jebusites,||{{brace2|1|l}}||Benjamin (Jericho, Jerusalem)||rowspan=3|{{brace2|3|r}}||rowspan=3|Judæa.\n|-\n|Amorites, Hittites,||{{brace2|1|l}}||Judah (Hebron, Judæa proper)\n|-\n|Philistines,||{{brace2|1|l}}||Simeon (southwest of Judah) Dan (Joppa)\n|-\n|Moabites,||{{brace2|1|l}}||Reuben (Heshbon, Peræa)||rowspan=3|{{brace2|3|r}}||rowspan=3|Peræa.\n|-\n|Ammonites, Gilead,||{{brace2|1|l}}||Gad (Decapolis, Ammonitis)\n|-\n|Kingdom of Bashan,||{{brace2|1|l}}||Half tribe of Manasseh (Gaulonitis, Batanea)\n|}\nIn a pastoral country, such as that beyond the river Jordan especially, where the desert in most parts bordered upon the cultivated soil, the limits of the several possessions could not at all times be distinctly marked. It is well known, besides, that the native inhabitants were never entirely expelled by the victorious Hebrews, but that they retained, in some instances by force, and in others by treaty, a considerable portion of land within the borders of all the tribes: a fact which is connected with many of the defections and troubles into which the Israelites subsequently fell. (''Russell’s Palestine'', p. 26, ''seqq.'')\n\n{{sc|Jugurtha}}, the illegitimate son of Manastabal, by a concubine, and grandson of Masinissa. He was brought up under the care of his uncle Micipsa, king of Numidia, who educated him along with his two sons. As, however, Jugurtha was of an ambitious and aspiring disposition, Micipsa sent him, when grown up, with a body of troops, to join Scipio Æmilianus in his war against Numantia in Spain, hoping to lose, by the chances of war, a youth who might otherwise, at some subsequent period, threaten the tranquillity of his children. His hopes, however, were frustrated. Jugurtha so distinguished himself as to become a great favourite with Scipio, who, at the conclusion of the war, sent him back to Africa with strong recommendations to Micipsa. Micipsa then adopted him, and declared him joint heir with his own two sons Adherbal and Hiempsal. After Micipsa’s death (B.C. 118), Jugurtha, aspiring to the undivided possession of the kingdom, effected the murder of Hiempsal, and obliged Adherbal to escape to Rome, where he appealed to the senate. Jugurtha, however, found means to bribe many of the senators, and a commission was sent to Africa, in order to divide Numidia between the two princes. The commission gave the best portion to Jugurtha, who, not long after their departure, invaded the territory of his cousin, defeated him, besieged him in Cirta, and, having obliged him to surrender, put him to a cruel death; and this almost under the eyes of Scaurus and others, whom the Roman senate had sent as umpires between the two rivals (B.C. 112). This news caused great irritation at Rome, and war was declared against Jugurtha. After some fighting,<noinclude><references/></noinclude>"
+}

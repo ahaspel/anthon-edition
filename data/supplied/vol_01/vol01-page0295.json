@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 295,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n294",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n294",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1352,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     0,
+     2658,
+     211
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     210,
+     1365,
+     1211
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1211,
+     1365,
+     2292
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2292,
+     1365,
+     3312
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3312,
+     1365,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     211,
+     2658,
+     994
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     994,
+     2658,
+     1589
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     1589,
+     2658,
+     2671
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     2671,
+     2658,
+     3427
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     3427,
+     2658,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CABIRI.||CAC}}",
+   "c1s1": "ans. The same learned writer compares the names Κάβειροι, Κάβαροι, Κόβαλοι (which, according to him, are identical), with the German ''Kobold'', “goblin,” and finds in them all a common idea. His theory respecting the worship of the Cabiri, which he refers exclusively to Phœnician, Hebrew, and Semitic sources, differs in several important points from that of Creuzer, and has excited a great deal of attention on the continent of Europe. It is in following the footsteps of Schelling that Pictet thinks he has found, in the mythology of the ancient Irish, the worship, and even the very names, of the Cabiri of Samothrace. (''Du Culte des Cabires chez les anciens Irlandais'', ''Geneve'', 1824.—Compare ''Bibliotheque Universelle'', vol. 24.) On the other hand, C. O. Müller, in a very remarkable dissertation appended to his work on Orchomenus (''Orchomenos und die Minyer'', ''Beilage'' 2, p. 450, ''seqq.''—''Gesch. der Hellenischer Stämme'', &c., vol. 1), and Welcker (''Tri-''",
+   "c1s2": "''logie der Prometheus'', ''Darmstadt'', 1824, 8vo), reject the Phœnician, or, more properly speaking, Oriental origin of the Cabiri. The first of these writers sees in them a worship purely Pelasgic, and, up to a certain point, the primitive religion of the Greeks entire, with a distant relation, at the same time, to the Theogonies of India; the second discovers a mixture of various elements, successively amalgamated, and the most ancient of which would be the Dardan or Trojan Penates, becoming, in process of time, the Dioscuri, or else confounded with them, and at an early period transported to Rome.—According to Constant (''de la Religion'', vol. 2, p. 430), the Cabiri designated the two grand opposing powers in each department of nature, and represented by turns the earth and the heavens, moisture and dryness, the body and soul, inert matter and vivifying intelligence. Their number was not fixed, but varied according to the necessity under which the priests found themselves of expressing the cosmogonical powers. Their figures were at first excessively",
+   "c1s3": "deformed; they were represented under the guise of distorted dwarfs, and under these forms were brought to Samothrace. Their worship consisted in orgies closely resembling those of the Phrygian Cybele. The Grecian mythology at length received them, and the poets, in examining their attributes, sought to ascertain which of them were susceptible of the necessary transformation. The statues of the Cabiri were placed in the port of Samothrace. They presided over the winds. Hence, with the Greeks, they became gods favourable to navigators and terrible to pirates. (''Nigid.'', ''ap. Schol. Germ. in imag. Gemin.'') They appeared also, according to the Grecian belief, on the tops of masts, under the form of brilliant flames, to announce the end of tempests. (''Diod. Sic.'', 4, 43.) Expressing, as they did, among other things, the opposition between light and darkness, they became with the Greeks two deities, one of whom was hidden beneath the earth, while the other shone in the skies.",
+   "c1s4": "The Cabiri proceeded from the cosmogonical egg: and hence, with the Greeks, the new deities came forth from an egg, the fruit of the amour of Jupiter with Leda. In order, however, to nationalize them still more, they were made the tutelary heroes of Sparta, and to preside over the Olympic games. (''Pind.'', ''Olymp.'', 3, 63, ''seqq.'') They became identified, through Helen, with the family of the Atridæ. Warlike adventures were ascribed to them. (''Pausan.'', 3, 13.) Winged coursers were given them by the gods. (''Stesich. ap. Tertull. in Spectac.'', p. 9, ''seqq.'') They received the names of Castor and Pollux; and thus the hideous Cabiri became the beauteous Tyndaridæ.—The whole fable of the Cabiri is singularly obscure. In Egypt they were at first five in number, in allusion to the five intercalary days necessary for completing the year. Under this astronomical point of view they had three fathers, the Sun, Hermes, and Saturn. (''Plut.'', ''de Is. et Os.'') In the transition from Egypt to Greece",
+   "c2s1": "they lost this triple origin: three of them remained hidden powers, sons of the cosmogonical Jove, and of Proserpina, the passive principle of fecundity as well as of destruction: the two others took the Greek names of Castor and Pollux, and had Leda for a mother, the mistress of Olympian Jove. (''Cic.'', ''N. D.'', 3, 21.) For, in Egypt, their mother was not Leda, but Nemesis, one of the appellations of Athyr, or the primitive night. The amour of Jupiter also has here a fantastic character, which is sensibly weakened in the Grecian fable. Not only does Jupiter change himself into a swan, but he likewise directs Venus to pursue him under the form of an eagle, and he takes refuge in the bosom of Nemesis, whom slumber seizes, and who",
+   "c2s2": "offers an easy conquest to her divine lover. Hermes thereupon conveys the egg to Sparta, and Leda incubates it. The Greeks, rejecting altogether the cosmogonical personage Nemesis, made Leda the real mother, and the ancient Cabiri became thus a component part of the national mythology. The Ionian school, however, faithful to the principles of a sacerdotal philosophy, continued to call them the offspring of the eternal fire, Vulcan, and of the nymph Cabira, one of the Oceanides, which recalls the generation by fire and water. When astronomy was introduced into",
+   "c2s3": "the religion of Greece, they became the star of the morning and the star of evening. It is possible to see an allusion to this idea in Homer. (''Il.'', 3, 243.—''Od.'', 11, 302.) At a later period they became the Twins. (''Constant'', ''de la Relig.'', vol. 2, p. 433, ''seqq.'', ''in notis.'')—As regards the names of the individual Cabiri, it may be remarked, that they all appear decidedly Oriental. The etymologies given to them are as follows: ''Axieros'' is said to have signified, in Egyptian, “the all-powerful one,” and he is supposed by some to be identical with Phtha or Vulcan. ''Axiokersus'' is made to denote “the great fecundator,” and is thought to have been the same with Mars, the planet named in Egyptian Ertosi, a word which presents the same idea. ''Axiokersa'' is consequently “the great fecundatrix,” Aphrodite or Venus, the companion of Mars. (''Zoega'', ''de Obelisc.'', p. 220.—Compare ''Münter'', ''Antiquar. Abhandl.'', p. 190, ''seqq.'') As to the fourth personage, ''Casmillus'', the name is said to import “the all-wise” by those who trace it to the Egyptian. (''Zoega'', ''l. c.'') Bochart,",
+   "c2s4": "however, with more probability, compares it with the Hebrew ''Cosmiel'', which signifies “a servant,” “a minister of the deity.” (''Geogr. Sacr.'', 1, p. 396.) Bochart gives Hebrew derivations also for the other names of the Cabiri. Schelling, more recently, proceeding on the same principle, arrives at a similar result with Bochart, but in a quite different way. (''Samothrac. Gottheiten'', p. 16, 17, 63, 67, ''seqq.'') His new etymologies, however, as those of Zoega, are not regarded very favourably by De Sacy, in the note to Sainte Croix’s work, ''Mystéres du Paganisme'', vol. 1, p. 43. Münter defends the explanations of Zoega, and maintains, in general, with Creuzer, the Egyptian origin of the Cabiri. He inclines, however, to consider the",
+   "c2s5": "last of the four, Casmillus, as of Phœnician origin, and explains it with Schelling, in a more simple manner than Bochart, by the term ''Cadmiel'', “he who stands before the deity,” or “who beholds the face of the deity.” (''Religion der Carthager'', 2d ''ed.'', p. 89, ''seqq.'') Müller, Welcker, Schwenk, and Völcker have explored the Greek language alone for an elucidation of these mysterious names. And yet the first of these learned writers, in spite of his purely Hellenic system, cannot prevent himself from being struck by the remarkable coincidence, as well real as verbal, between ''Cama'', the Hindu god of love, and ''Casmillus'' (''Creuzer’s Symbolik'', ''par Guigniaut'', vol. 2, p. 293, ''seqq.'', ''in notis''.)\n\n{{sc|Cabirĭa}}, I. a surname of Ceres.—II. The festivals of the Cabiri. (''Vid.'' Cabiri.)\n\n{{sc|Caca}}, a goddess among the Romans, sister to Ca-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15487,
+    "output_tokens": 3689,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CABIRI.||CAC}}</noinclude>ans. The same learned writer compares the names Κάβειροι, Κάβαροι, Κόβαλοι (which, according to him, are identical), with the German ''Kobold'', “goblin,” and finds in them all a common idea. His theory respecting the worship of the Cabiri, which he refers exclusively to Phœnician, Hebrew, and Semitic sources, differs in several important points from that of Creuzer, and has excited a great deal of attention on the continent of Europe. It is in following the footsteps of Schelling that Pictet thinks he has found, in the mythology of the ancient Irish, the worship, and even the very names, of the Cabiri of Samothrace. (''Du Culte des Cabires chez les anciens Irlandais'', ''Geneve'', 1824.—Compare ''Bibliotheque Universelle'', vol. 24.) On the other hand, C. O. Müller, in a very remarkable dissertation appended to his work on Orchomenus (''Orchomenos und die Minyer'', ''Beilage'' 2, p. 450, ''seqq.''—''Gesch. der Hellenischer Stämme'', &c., vol. 1), and Welcker (''Trilogie der Prometheus'', ''Darmstadt'', 1824, 8vo), reject the Phœnician, or, more properly speaking, Oriental origin of the Cabiri. The first of these writers sees in them a worship purely Pelasgic, and, up to a certain point, the primitive religion of the Greeks entire, with a distant relation, at the same time, to the Theogonies of India; the second discovers a mixture of various elements, successively amalgamated, and the most ancient of which would be the Dardan or Trojan Penates, becoming, in process of time, the Dioscuri, or else confounded with them, and at an early period transported to Rome.—According to Constant (''de la Religion'', vol. 2, p. 430), the Cabiri designated the two grand opposing powers in each department of nature, and represented by turns the earth and the heavens, moisture and dryness, the body and soul, inert matter and vivifying intelligence. Their number was not fixed, but varied according to the necessity under which the priests found themselves of expressing the cosmogonical powers. Their figures were at first excessively deformed; they were represented under the guise of distorted dwarfs, and under these forms were brought to Samothrace. Their worship consisted in orgies closely resembling those of the Phrygian Cybele. The Grecian mythology at length received them, and the poets, in examining their attributes, sought to ascertain which of them were susceptible of the necessary transformation. The statues of the Cabiri were placed in the port of Samothrace. They presided over the winds. Hence, with the Greeks, they became gods favourable to navigators and terrible to pirates. (''Nigid.'', ''ap. Schol. Germ. in imag. Gemin.'') They appeared also, according to the Grecian belief, on the tops of masts, under the form of brilliant flames, to announce the end of tempests. (''Diod. Sic.'', 4, 43.) Expressing, as they did, among other things, the opposition between light and darkness, they became with the Greeks two deities, one of whom was hidden beneath the earth, while the other shone in the skies. The Cabiri proceeded from the cosmogonical egg: and hence, with the Greeks, the new deities came forth from an egg, the fruit of the amour of Jupiter with Leda. In order, however, to nationalize them still more, they were made the tutelary heroes of Sparta, and to preside over the Olympic games. (''Pind.'', ''Olymp.'', 3, 63, ''seqq.'') They became identified, through Helen, with the family of the Atridæ. Warlike adventures were ascribed to them. (''Pausan.'', 3, 13.) Winged coursers were given them by the gods. (''Stesich. ap. Tertull. in Spectac.'', p. 9, ''seqq.'') They received the names of Castor and Pollux; and thus the hideous Cabiri became the beauteous Tyndaridæ.—The whole fable of the Cabiri is singularly obscure. In Egypt they were at first five in number, in allusion to the five intercalary days necessary for completing the year. Under this astronomical point of view they had three fathers, the Sun, Hermes, and Saturn. (''Plut.'', ''de Is. et Os.'') In the transition from Egypt to Greece they lost this triple origin: three of them remained hidden powers, sons of the cosmogonical Jove, and of Proserpina, the passive principle of fecundity as well as of destruction: the two others took the Greek names of Castor and Pollux, and had Leda for a mother, the mistress of Olympian Jove. (''Cic.'', ''N. D.'', 3, 21.) For, in Egypt, their mother was not Leda, but Nemesis, one of the appellations of Athyr, or the primitive night. The amour of Jupiter also has here a fantastic character, which is sensibly weakened in the Grecian fable. Not only does Jupiter change himself into a swan, but he likewise directs Venus to pursue him under the form of an eagle, and he takes refuge in the bosom of Nemesis, whom slumber seizes, and who offers an easy conquest to her divine lover. Hermes thereupon conveys the egg to Sparta, and Leda incubates it. The Greeks, rejecting altogether the cosmogonical personage Nemesis, made Leda the real mother, and the ancient Cabiri became thus a component part of the national mythology. The Ionian school, however, faithful to the principles of a sacerdotal philosophy, continued to call them the offspring of the eternal fire, Vulcan, and of the nymph Cabira, one of the Oceanides, which recalls the generation by fire and water. When astronomy was introduced into the religion of Greece, they became the star of the morning and the star of evening. It is possible to see an allusion to this idea in Homer. (''Il.'', 3, 243.—''Od.'', 11, 302.) At a later period they became the Twins. (''Constant'', ''de la Relig.'', vol. 2, p. 433, ''seqq.'', ''in notis.'')—As regards the names of the individual Cabiri, it may be remarked, that they all appear decidedly Oriental. The etymologies given to them are as follows: ''Axieros'' is said to have signified, in Egyptian, “the all-powerful one,” and he is supposed by some to be identical with Phtha or Vulcan. ''Axiokersus'' is made to denote “the great fecundator,” and is thought to have been the same with Mars, the planet named in Egyptian Ertosi, a word which presents the same idea. ''Axiokersa'' is consequently “the great fecundatrix,” Aphrodite or Venus, the companion of Mars. (''Zoega'', ''de Obelisc.'', p. 220.—Compare ''Münter'', ''Antiquar. Abhandl.'', p. 190, ''seqq.'') As to the fourth personage, ''Casmillus'', the name is said to import “the all-wise” by those who trace it to the Egyptian. (''Zoega'', ''l. c.'') Bochart, however, with more probability, compares it with the Hebrew ''Cosmiel'', which signifies “a servant,” “a minister of the deity.” (''Geogr. Sacr.'', 1, p. 396.) Bochart gives Hebrew derivations also for the other names of the Cabiri. Schelling, more recently, proceeding on the same principle, arrives at a similar result with Bochart, but in a quite different way. (''Samothrac. Gottheiten'', p. 16, 17, 63, 67, ''seqq.'') His new etymologies, however, as those of Zoega, are not regarded very favourably by De Sacy, in the note to Sainte Croix’s work, ''Mystéres du Paganisme'', vol. 1, p. 43. Münter defends the explanations of Zoega, and maintains, in general, with Creuzer, the Egyptian origin of the Cabiri. He inclines, however, to consider the last of the four, Casmillus, as of Phœnician origin, and explains it with Schelling, in a more simple manner than Bochart, by the term ''Cadmiel'', “he who stands before the deity,” or “who beholds the face of the deity.” (''Religion der Carthager'', 2d ''ed.'', p. 89, ''seqq.'') Müller, Welcker, Schwenk, and Völcker have explored the Greek language alone for an elucidation of these mysterious names. And yet the first of these learned writers, in spite of his purely Hellenic system, cannot prevent himself from being struck by the remarkable coincidence, as well real as verbal, between ''Cama'', the Hindu god of love, and ''Casmillus'' (''Creuzer’s Symbolik'', ''par Guigniaut'', vol. 2, p. 293, ''seqq.'', ''in notis''.)\n\n{{sc|Cabirĭa}}, I. a surname of Ceres.—II. The festivals of the Cabiri. (''Vid.'' Cabiri.)\n\n{{sc|Caca}}, a goddess among the Romans, sister to Ca-<noinclude><references/></noinclude>"
+}

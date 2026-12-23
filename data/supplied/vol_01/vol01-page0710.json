@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 710,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n709",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n709",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1291,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     161,
+     116,
+     2653,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     195,
+     1376,
+     927
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     927,
+     1376,
+     1897
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     1897,
+     1376,
+     2873
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     2873,
+     1376,
+     3732
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     161,
+     3732,
+     1376,
+     4376
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     192,
+     2653,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     1249,
+     2653,
+     2326
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2326,
+     2653,
+     3413
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     3413,
+     2653,
+     4376
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ITA||ITALIA.}}",
+   "c1s1": "''Kara-Kermon'', or “the black fortress.” Istropolis is said to have been founded by a Milesian colony. (''Plin.'', 4, 11.)\n\n{{sc|Itabyrĭus}}, a mountain of Galilæa Inferior, near the southern limits of the tribe of Zebulon, and southeast from Carmel. According to Josephus (''Bell. Jud.'', 4, 6), it was 30 stadia high, and had on its summit a plain of 26 stadia in extent. Its modern name is ''Thabor''. This mountain is supposed by some to have been the scene of our Saviour’s transfiguration. Jerome, Cyrill, and other writers, are in favour of the position, but it is opposed by Reland (''Palæstin.'', p. 247). The name Thabor or Tabor, which was also the ancient",
+   "c1s2": "one among the natives, appears to be derived from the Hebrew ''tabbor'', “a height” or “summit.” (''Reland'', ''l. c.'') The Greek writers call it Θαβῶρ and Ἀταβύριον (or Ἰταβύριον) ὄρος. (Compare the ''Jupiter Atabyrius'' of Rhodes and Agrigentum, and the remarks of ''Ritter'', ''Vorhalle'', p. 339.) On the summit of this mountain was situate a fortified town called Atabyrion. (''Polyb.'', 5, 70.—''Vid.'' Atabyrion.) Mount Thabor is situate two leagues southeast of Nazareth, rising out of the great plain of Esdraelon, at its eastern side. Its figure is that of a truncated cone, and its elevation, according to Buckingham, about 1000 feet; but, from the circumstance mentioned by Burckhardt, of thick clouds resting on it in the morning in summer, and his being an hour in ascending it, it may perhaps be considered as higher than Buckingham supposed, though, from the same time occupied in the ascent, not more than 400 or 500 feet, or from 1400 to 1500 in all. It",
+   "c1s3": "is represented as entirely calcareous. Dr. Richardson describes it as a dark-looking, insulated conical mountain, rising like a tower to a considerable height above those around it. On the summit is a plain about a mile in circumference, which shows the remains of the ancient fortress mentioned above. The view from this spot is said to be one of the finest in the country.\n\n{{sc|Italĭa}}, a celebrated country of Europe, bounded on the north by the Alps, on the south by the Ionian Sea, on the northeast by the Adriatic or Mare Superum, and on the southwest by the Mare Tyrrhenum or Inferum. It was called Hesperia by the Greeks, from its western situation in relation to Greece (''Virg.'', ''Æn.'', 1, 530), and received also from the Latin poets the appellation of Ausonia (''Virg.'', ''Æn.'', 7, 54), Saturnia (''Virg.'', ''Georg.'', 2, 173), and Œnotria. The name Italia some writers deduce from Italus, a chief",
+   "c1s4": "of the Œnotri or Siculi (''Antioch. Syrac.'', ''ap. Dion. Hal.'', 1, 2.—''Thucyd.'', 6, 2). Others sought the origin of the term in the Greek word ἰταλός, or the Latin ''vitulus'', which corresponds to it (''Varro'', ''R. R.'', 2, 5.—''Dion. Hal.'', 1, 35); and others again make the name to have belonged originally to a small canton in Calabria, and to have become gradually common to the whole country. The ancients differed from us in their application of names to countries. They regarded the name as belonging to the people, not to the land itself; and in this they were more correct than we are, who call nations after the countries they inhabit. Asia Minor, for example, was an appellation unknown to the earlier classic writers, and only began to come into use after the country had fallen into the hands of the Romans. Previous to this, the different",
+   "c1s5": "nations which peopled that peninsula had their respective names, and were known by these. In the same way, a general name for what we now term Italy was not originally thought of. When the Greeks became first acquainted with this country, they observed it to be peopled with several distinct nations, as they thought; and hence we find it divided by them about the time of Aristotle into six countries or regions, Ausonia or Opica, Tyrrhenia, Iapygia, Ombria, Liguria, and Henetia. Thucydides, for instance, in speaking of Cumæ, says that it is situate in Opica; and",
+   "c2s1": "Aristotle, cited by Dionysius of Halicarnassus, terms Latium a part of this same Opica. As regards the origin of the name Italia, the truth appears to be this: the appellation was first given by the early Greeks to what is now denominated ''Calabria ulterior'', or to that southern extremity of the boot which is confined between the Sinus Terinæus (Gulf of ''St. Euphemia'') and the Sinus Scyllacius (Gulf of ''Squillace''). Such, at least, is the account of Aristotle (''Polit.'', 7, 10) and Strabo (254). This was not done because the name was in strictness confined to that section of the country, but because the Greeks knew at that early period very little, comparatively speaking, of the interior, and were as yet ignorant of the fact, that most of the numerous nations which peopled the Italian peninsula were the descendants of one common race, the Itali, who originally were spread over the whole land, even to the foot of the Alps. The nations in the south of Italy, with whom the Greeks first became acquainted,",
+   "c2s2": "were found by them to be descended from the Itali, or, rather, they found this name in general use among them: hence they called their section of the country by the name of Italia. As their knowledge of the interior became more enlarged, other branches of the same great race were successively discovered, and the name Italia thus gradually progressed in its application until it reached the southern limits of Cisalpine Gaul. To this latter country the name of Gallia Cisalpina was originally given, because it was peopled principally by Gauls, who had settled in these parts, and dislodged the ancient inhabitants. In confirmation of what has just been advanced, we find that, in the time of Antiochus, a son of Xenophanes, who lived about the 320th year of Rome, and a little anterior to Thucydides, the appellation Italia was given to a part of Italy which lay south of a line drawn from the small river Laus to Metapontum. (''Dion. Hal.'', 1, p. 59.) Towards the end of the fifth century of Rome, it designated all the countries south of the Tiber and Æsis.",
+   "c2s3": "At length, in the pages of Polybius, who wrote about the 600th year of Rome, we find the name in question given to all Italy up to the foot of the Alps. The including of Cisalpine Gaul under this appellation was an act of policy on the part of the second triumvirate, who were afraid lest, if it remained a province, some future proconsul might imitate Cæsar, and overthrow with his legions the authority of the republic. At a still later period, Augustus divided Italy into eleven regions, and extended its limits on the northeast as far as Pola, thus comprehending Istria. It is somewhat remarkable, that the name Italia, after having gradually extended to the Alps, should at a subsequent epoch be limited in its application to the northern parts alone. When the Emperor Maximian, towards the close of the third century of the Christian era, transferred his residence to Milan, the usage prevailed in the West of giving the name of Italy exclusively to the five provinces of Emilia, Liguria, Flaminia, Venetia, and Istria. It was in this sense that the kings of the Lom-",
+   "c2s4": "bards were styled monarchs of Italy.—As regards the other names sometimes applied to Italy, it may be observed, that they are, in strictness, names only of particular parts, extended by poetic usage to the whole country. Thus Œnotria properly applies to a part of the southeastern coast, and was given by the Greeks to this portion of the country, from the numerous vines which grew there, the name importing “wine-land.” Thus, too, Saturnia in fact belongs to one of the hills of Rome, &c.—Italy may be divided into three parts, the northern, or Gallia Cisalpina; the middle, or Italia Propria; and the southern, or Magna Græcia. Its principal states were Gallia Cisalpina, Etruria, Umbria, Picenum, Latium, Campania, Samnium and Hirpini, Apulia, Calabria, Lucania, and Brutiorum Ager. Originally the whole of Italy appears to have been peopled by one common race, the Itali, who were"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14112,
+    "output_tokens": 3426,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ITA||ITALIA.}}</noinclude>''Kara-Kermon'', or “the black fortress.” Istropolis is said to have been founded by a Milesian colony. (''Plin.'', 4, 11.)\n\n{{sc|Itabyrĭus}}, a mountain of Galilæa Inferior, near the southern limits of the tribe of Zebulon, and southeast from Carmel. According to Josephus (''Bell. Jud.'', 4, 6), it was 30 stadia high, and had on its summit a plain of 26 stadia in extent. Its modern name is ''Thabor''. This mountain is supposed by some to have been the scene of our Saviour’s transfiguration. Jerome, Cyrill, and other writers, are in favour of the position, but it is opposed by Reland (''Palæstin.'', p. 247). The name Thabor or Tabor, which was also the ancient one among the natives, appears to be derived from the Hebrew ''tabbor'', “a height” or “summit.” (''Reland'', ''l. c.'') The Greek writers call it Θαβῶρ and Ἀταβύριον (or Ἰταβύριον) ὄρος. (Compare the ''Jupiter Atabyrius'' of Rhodes and Agrigentum, and the remarks of ''Ritter'', ''Vorhalle'', p. 339.) On the summit of this mountain was situate a fortified town called Atabyrion. (''Polyb.'', 5, 70.—''Vid.'' Atabyrion.) Mount Thabor is situate two leagues southeast of Nazareth, rising out of the great plain of Esdraelon, at its eastern side. Its figure is that of a truncated cone, and its elevation, according to Buckingham, about 1000 feet; but, from the circumstance mentioned by Burckhardt, of thick clouds resting on it in the morning in summer, and his being an hour in ascending it, it may perhaps be considered as higher than Buckingham supposed, though, from the same time occupied in the ascent, not more than 400 or 500 feet, or from 1400 to 1500 in all. It is represented as entirely calcareous. Dr. Richardson describes it as a dark-looking, insulated conical mountain, rising like a tower to a considerable height above those around it. On the summit is a plain about a mile in circumference, which shows the remains of the ancient fortress mentioned above. The view from this spot is said to be one of the finest in the country.\n\n{{sc|Italĭa}}, a celebrated country of Europe, bounded on the north by the Alps, on the south by the Ionian Sea, on the northeast by the Adriatic or Mare Superum, and on the southwest by the Mare Tyrrhenum or Inferum. It was called Hesperia by the Greeks, from its western situation in relation to Greece (''Virg.'', ''Æn.'', 1, 530), and received also from the Latin poets the appellation of Ausonia (''Virg.'', ''Æn.'', 7, 54), Saturnia (''Virg.'', ''Georg.'', 2, 173), and Œnotria. The name Italia some writers deduce from Italus, a chief of the Œnotri or Siculi (''Antioch. Syrac.'', ''ap. Dion. Hal.'', 1, 2.—''Thucyd.'', 6, 2). Others sought the origin of the term in the Greek word ἰταλός, or the Latin ''vitulus'', which corresponds to it (''Varro'', ''R. R.'', 2, 5.—''Dion. Hal.'', 1, 35); and others again make the name to have belonged originally to a small canton in Calabria, and to have become gradually common to the whole country. The ancients differed from us in their application of names to countries. They regarded the name as belonging to the people, not to the land itself; and in this they were more correct than we are, who call nations after the countries they inhabit. Asia Minor, for example, was an appellation unknown to the earlier classic writers, and only began to come into use after the country had fallen into the hands of the Romans. Previous to this, the different nations which peopled that peninsula had their respective names, and were known by these. In the same way, a general name for what we now term Italy was not originally thought of. When the Greeks became first acquainted with this country, they observed it to be peopled with several distinct nations, as they thought; and hence we find it divided by them about the time of Aristotle into six countries or regions, Ausonia or Opica, Tyrrhenia, Iapygia, Ombria, Liguria, and Henetia. Thucydides, for instance, in speaking of Cumæ, says that it is situate in Opica; and Aristotle, cited by Dionysius of Halicarnassus, terms Latium a part of this same Opica. As regards the origin of the name Italia, the truth appears to be this: the appellation was first given by the early Greeks to what is now denominated ''Calabria ulterior'', or to that southern extremity of the boot which is confined between the Sinus Terinæus (Gulf of ''St. Euphemia'') and the Sinus Scyllacius (Gulf of ''Squillace''). Such, at least, is the account of Aristotle (''Polit.'', 7, 10) and Strabo (254). This was not done because the name was in strictness confined to that section of the country, but because the Greeks knew at that early period very little, comparatively speaking, of the interior, and were as yet ignorant of the fact, that most of the numerous nations which peopled the Italian peninsula were the descendants of one common race, the Itali, who originally were spread over the whole land, even to the foot of the Alps. The nations in the south of Italy, with whom the Greeks first became acquainted, were found by them to be descended from the Itali, or, rather, they found this name in general use among them: hence they called their section of the country by the name of Italia. As their knowledge of the interior became more enlarged, other branches of the same great race were successively discovered, and the name Italia thus gradually progressed in its application until it reached the southern limits of Cisalpine Gaul. To this latter country the name of Gallia Cisalpina was originally given, because it was peopled principally by Gauls, who had settled in these parts, and dislodged the ancient inhabitants. In confirmation of what has just been advanced, we find that, in the time of Antiochus, a son of Xenophanes, who lived about the 320th year of Rome, and a little anterior to Thucydides, the appellation Italia was given to a part of Italy which lay south of a line drawn from the small river Laus to Metapontum. (''Dion. Hal.'', 1, p. 59.) Towards the end of the fifth century of Rome, it designated all the countries south of the Tiber and Æsis. At length, in the pages of Polybius, who wrote about the 600th year of Rome, we find the name in question given to all Italy up to the foot of the Alps. The including of Cisalpine Gaul under this appellation was an act of policy on the part of the second triumvirate, who were afraid lest, if it remained a province, some future proconsul might imitate Cæsar, and overthrow with his legions the authority of the republic. At a still later period, Augustus divided Italy into eleven regions, and extended its limits on the northeast as far as Pola, thus comprehending Istria. It is somewhat remarkable, that the name Italia, after having gradually extended to the Alps, should at a subsequent epoch be limited in its application to the northern parts alone. When the Emperor Maximian, towards the close of the third century of the Christian era, transferred his residence to Milan, the usage prevailed in the West of giving the name of Italy exclusively to the five provinces of Emilia, Liguria, Flaminia, Venetia, and Istria. It was in this sense that the kings of the Lombards were styled monarchs of Italy.—As regards the other names sometimes applied to Italy, it may be observed, that they are, in strictness, names only of particular parts, extended by poetic usage to the whole country. Thus Œnotria properly applies to a part of the southeastern coast, and was given by the Greeks to this portion of the country, from the numerous vines which grew there, the name importing “wine-land.” Thus, too, Saturnia in fact belongs to one of the hills of Rome, &c.—Italy may be divided into three parts, the northern, or Gallia Cisalpina; the middle, or Italia Propria; and the southern, or Magna Græcia. Its principal states were Gallia Cisalpina, Etruria, Umbria, Picenum, Latium, Campania, Samnium and Hirpini, Apulia, Calabria, Lucania, and Brutiorum Ager. Originally the whole of Italy appears to have been peopled by one common race, the Itali, who were<noinclude><references/></noinclude>"
+}

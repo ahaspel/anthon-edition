@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 961,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n960",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n960",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1375,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2604,
+     208
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     200,
+     1388,
+     1140
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1140,
+     1388,
+     1568
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1568,
+     1388,
+     2485
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2485,
+     1388,
+     3448
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3448,
+     1388,
+     4334
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     208,
+     2604,
+     770
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     770,
+     2604,
+     1845
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1845,
+     2604,
+     2913
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2913,
+     2604,
+     3924
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3924,
+     2604,
+     4334
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OSC||OSI}}",
+   "c1s1": "mainland of Sicily. Ortygia was famed for containing the celebrated fount of Arethusa. The earliest mention of this island is found in Hesiod (''Theog.'', 1013). On it is now situate the greater part of modern Syracuse. (''Göller'', ''de Situ et Orig. Syracus.'', p. 39, ''seq.'')—III. One of the early names of the island of Delos. (''Vid.'' Delos.)\n\n{{sc|Orus}}, an Egyptian deity, son of Osiris and Isis. (''Vid. Horus.'')\n\n{{sc|Osca}}, a town of Hispania Bætica, in the territory of the Turdetani. According to Mannert, it corresponds to the modern ''Huesca'', in Aragon. (''Geogr.'', vol. 1, p. 410.) Ukert, however, places its site to the west of the city. It was in Osca that Sertorius collected together, from the various nations of Spain, the children of the nobility, and placed masters over them to instruct them in Greek and Roman literature. Plu-",
+   "c1s2": "tarch states, that this had the appearance only of an education, to prepare them for being admitted citizens of Rome; but that the children were, in fact, so many hostages. (''Vit. Sertor.'')\n\n{{sc|Osci}} or {{sc|Opĭci}}, a people of ancient Italy, who seem to have been identical with the Ausones or Aurunci, and who inhabited the southern part of the peninsula. Some ancient writers consider the Ausones to be a",
+   "c1s3": "branch of the Osci; others, as Polybius, have spoken of them as distinct tribes, but this appears to be an error. The names ''Opicus'' and ''Oscus'' are undoubtedly the same. Aristotle (''Polit.'', 7, 10) calls the country from the Tiber to the Silarus, Ausonia and Opicia; and other ancient writers extended the name much farther, to the Straits of Sicily; but the southern extremity of the peninsula appears to have been occupied previously by the Œnotrians, a Pelasgic race, who were conquered by the Lucanians and Bruttii. Cumæ, one of the earliest Greek colonies on the coast of Italy, was in the country of the Opici. The early immigrations of the Illyrians or Liburnians along the eastern coast of Italy, drove the aboriginal inhabitants from the lowlands into the fastnesses of the central Apennines, whence they issued under the various names of Sabini, Casci, or Latini veteres. There",
+   "c1s4": "was an ancient tradition in Italy, in the time of the historian Dionysius, of a sudden irruption of strangers from the opposite coast of the Adriatic, which caused a general commotion and dispersion among the aboriginal tribes. Afterward came the Hellenic colonies, which occupied the whole seacoast from Mount Garganus to the extremity of the peninsula, in the first and second centuries of Rome; in consequence of which, the population of the southern part of the Italian peninsula became divided into two races, the tribes of Aboriginal or Oscan descent, such as the Sabini, Samnites, Lucani, and Bruttii, who remained in possession of the highlands, and the Greek colonists and their descendants, who occupied the maritime districts, but never gained possession of the upper or Apennine regions. Such is the view taken by Micali and other Italian writers. But Niebuhr describes the Sabini, and their colonies the Samnites, Lucani, and other",
+   "c1s5": "tribes, which the Roman writers called by the general name of Sabellians, as a people distinct from the Osci or Opici. He says, after Cato and other ancient historians, that the Sabini issued out of the highlands of the central Apennines, near Amiternum, long before the epoch of the Trojan war, and, driving before them the Cascans or Prisci Latini, who were an Oscan tribe, settled themselves in the country which has to this day retained the name of Sabina. Thence they sent out numerous colonies, one of which penetrated into the land of the Opicans, and became the Samnite people; and afterward the Samnites occupied Campania, and, mixing themselves with the earlier Oscan population, settled there and adopted their language. But, farther on, in speaking of the Sabini and Sabellians, Niebuhr admits the probability of their being",
+   "c2s1": "originally a branch of the same stock as the Opici or Osci. Micali considers the Sabini, Apuli, Messapii, Campani, Aurunci, and Volsci, as all branches of the great Oscan family.—The Greeks, being superior to the native tribes in refinement and mental cultivation, affected to despise them, and they applied to the native Italian tribes, including the Romans, the epithet “Opican,” as a word of contempt, to denote barbarism both in language and manners (''Cato'', ''ap. Plin.'', 29, 1); and the later Roman writers themselves",
+   "c2s2": "adopted the expression in the same sense: “''Oscè loqui''” was tantamount to a barbarous way of speaking. Juvenal says (3, 207), “''Et divina Opici rodebant carmina mures'',” where ''Opici'' is equivalent to “''barbari'';” and Ausonius (''Prof.'', 22, 3) uses “''Opicas chartas''” in the sense of rude, unpolished compositions. The Oscan language was the parent of the dialects of the native tribes from the Tiber to the extremity of the peninsula, Sabini, Hernici, Marsi, Samnites, Sidicini, Lucani, and Bruttii, while in the regions north of the Tiber the Etrurian predominated. Livy (10, 20) mentions the Oscan as being the language of the Samnites. The older Latin writers, and especially Ennius, have many Oscan words and Oscan terminations. The Oscan language continued to be understood at Rome down to a later period of the empire, and the ''Fabulæ Atellanæ'', which were in the Oscan tongue, were highly relished by the great body of the people. In the Social war, the Confederates, who were chiefly communities of Oscan descent, stamped Oscan legends",
+   "c2s3": "on their coins. In Campania and Samnium, the Oscan continued to be the vulgar tongue long after the Roman conquest, as appears from several monuments, and especially from the Oscan inscriptions found at Pompeii. (''Micali'', ''Storia degli Antichi Popoli Italiani'', ch. 29.—''Id.'', ''Atlas'', pl. 120.—''De Iorio'', ''Plan of Pompeii'', pl. 4.)—The Oscan race, like the Etruscan, appears to have been, from the remotest times, strongly under the influence of religious rites and laws (''Festus'', ''s. v. Oscum''); and the primitive manners and simple morals of the Oscan and Sabine tribes, as well as their bravery in arms, have been extolled by the Roman writers, among others by Virgil (''Æn.'', 7, 728, ''seqq.'') and Silius Itálicus (8. 526, ''seqq.'').—Concerning the scanty remains of the Oscan language which have come down to us, the following may be consulted: “''Linguæ Oscæ Specimen Singulare, quod superest Nolæ, in marmore Musæi Seminarii'',” which is given by Passeri in his “''Picturæ Etruscorum in Vasculis'',” &c., ''Rome'', 3 vols. fol., 1767–75; and also",
+   "c2s4": "Guarini, in his “''In Osca Epigrammata nonnulla Commentarius'',” ''Naples'', 1830, 8vo, where several Oscan inscriptions are found collected; but particularly the learned work of Grotefend, “''Rudimenta Linguæ Oscæ'',” ''Hannov.'', 1840. Another work of the last-mentioned writer, entitled “''Rudimenta Linguæ Umbricæ'',” ''Hannov.'', 1835, &c., is also worthy of being consulted. Grotefend makes both the Oscan and the Latin come from the Umbrian language. (''Encycl. Us. Knowl.'', vol. 17, p. 47.—''Niebuhr'', ''Rom. Hist.'', vol. 1, p. 55, ''Cambr. transl.'')\n\n{{sc|Osīris}}, one of the principal Egyptian deities, was brother of Isis, and the father of Horus. His history is given in the first book of Diodorus, and in Plutarch’s treatise “''On Isis and Osiris'';” but it is not improbable that the genuine Egyptian traditions respecting the deity had been considerably corrupted at the time of these writers. According to their accounts, however, Osiris was the first who reclaimed the Egyptians",
+   "c2s5": "from a state of barbarism, and taught them agriculture and the various arts and sciences. After he had introduced civilization among his own subjects, he resolved to visit the other nations of the world and confer on them the same blessing. He accordingly committed the administration of his kingdom to Isis, his sister and queen, and gave her Hermes to assist her"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15160,
+    "output_tokens": 3584,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OSC||OSI}}</noinclude>mainland of Sicily. Ortygia was famed for containing the celebrated fount of Arethusa. The earliest mention of this island is found in Hesiod (''Theog.'', 1013). On it is now situate the greater part of modern Syracuse. (''Göller'', ''de Situ et Orig. Syracus.'', p. 39, ''seq.'')—III. One of the early names of the island of Delos. (''Vid.'' Delos.)\n\n{{sc|Orus}}, an Egyptian deity, son of Osiris and Isis. (''Vid. Horus.'')\n\n{{sc|Osca}}, a town of Hispania Bætica, in the territory of the Turdetani. According to Mannert, it corresponds to the modern ''Huesca'', in Aragon. (''Geogr.'', vol. 1, p. 410.) Ukert, however, places its site to the west of the city. It was in Osca that Sertorius collected together, from the various nations of Spain, the children of the nobility, and placed masters over them to instruct them in Greek and Roman literature. Plutarch states, that this had the appearance only of an education, to prepare them for being admitted citizens of Rome; but that the children were, in fact, so many hostages. (''Vit. Sertor.'')\n\n{{sc|Osci}} or {{sc|Opĭci}}, a people of ancient Italy, who seem to have been identical with the Ausones or Aurunci, and who inhabited the southern part of the peninsula. Some ancient writers consider the Ausones to be a branch of the Osci; others, as Polybius, have spoken of them as distinct tribes, but this appears to be an error. The names ''Opicus'' and ''Oscus'' are undoubtedly the same. Aristotle (''Polit.'', 7, 10) calls the country from the Tiber to the Silarus, Ausonia and Opicia; and other ancient writers extended the name much farther, to the Straits of Sicily; but the southern extremity of the peninsula appears to have been occupied previously by the Œnotrians, a Pelasgic race, who were conquered by the Lucanians and Bruttii. Cumæ, one of the earliest Greek colonies on the coast of Italy, was in the country of the Opici. The early immigrations of the Illyrians or Liburnians along the eastern coast of Italy, drove the aboriginal inhabitants from the lowlands into the fastnesses of the central Apennines, whence they issued under the various names of Sabini, Casci, or Latini veteres. There was an ancient tradition in Italy, in the time of the historian Dionysius, of a sudden irruption of strangers from the opposite coast of the Adriatic, which caused a general commotion and dispersion among the aboriginal tribes. Afterward came the Hellenic colonies, which occupied the whole seacoast from Mount Garganus to the extremity of the peninsula, in the first and second centuries of Rome; in consequence of which, the population of the southern part of the Italian peninsula became divided into two races, the tribes of Aboriginal or Oscan descent, such as the Sabini, Samnites, Lucani, and Bruttii, who remained in possession of the highlands, and the Greek colonists and their descendants, who occupied the maritime districts, but never gained possession of the upper or Apennine regions. Such is the view taken by Micali and other Italian writers. But Niebuhr describes the Sabini, and their colonies the Samnites, Lucani, and other tribes, which the Roman writers called by the general name of Sabellians, as a people distinct from the Osci or Opici. He says, after Cato and other ancient historians, that the Sabini issued out of the highlands of the central Apennines, near Amiternum, long before the epoch of the Trojan war, and, driving before them the Cascans or Prisci Latini, who were an Oscan tribe, settled themselves in the country which has to this day retained the name of Sabina. Thence they sent out numerous colonies, one of which penetrated into the land of the Opicans, and became the Samnite people; and afterward the Samnites occupied Campania, and, mixing themselves with the earlier Oscan population, settled there and adopted their language. But, farther on, in speaking of the Sabini and Sabellians, Niebuhr admits the probability of their being originally a branch of the same stock as the Opici or Osci. Micali considers the Sabini, Apuli, Messapii, Campani, Aurunci, and Volsci, as all branches of the great Oscan family.—The Greeks, being superior to the native tribes in refinement and mental cultivation, affected to despise them, and they applied to the native Italian tribes, including the Romans, the epithet “Opican,” as a word of contempt, to denote barbarism both in language and manners (''Cato'', ''ap. Plin.'', 29, 1); and the later Roman writers themselves adopted the expression in the same sense: “''Oscè loqui''” was tantamount to a barbarous way of speaking. Juvenal says (3, 207), “''Et divina Opici rodebant carmina mures'',” where ''Opici'' is equivalent to “''barbari'';” and Ausonius (''Prof.'', 22, 3) uses “''Opicas chartas''” in the sense of rude, unpolished compositions. The Oscan language was the parent of the dialects of the native tribes from the Tiber to the extremity of the peninsula, Sabini, Hernici, Marsi, Samnites, Sidicini, Lucani, and Bruttii, while in the regions north of the Tiber the Etrurian predominated. Livy (10, 20) mentions the Oscan as being the language of the Samnites. The older Latin writers, and especially Ennius, have many Oscan words and Oscan terminations. The Oscan language continued to be understood at Rome down to a later period of the empire, and the ''Fabulæ Atellanæ'', which were in the Oscan tongue, were highly relished by the great body of the people. In the Social war, the Confederates, who were chiefly communities of Oscan descent, stamped Oscan legends on their coins. In Campania and Samnium, the Oscan continued to be the vulgar tongue long after the Roman conquest, as appears from several monuments, and especially from the Oscan inscriptions found at Pompeii. (''Micali'', ''Storia degli Antichi Popoli Italiani'', ch. 29.—''Id.'', ''Atlas'', pl. 120.—''De Iorio'', ''Plan of Pompeii'', pl. 4.)—The Oscan race, like the Etruscan, appears to have been, from the remotest times, strongly under the influence of religious rites and laws (''Festus'', ''s. v. Oscum''); and the primitive manners and simple morals of the Oscan and Sabine tribes, as well as their bravery in arms, have been extolled by the Roman writers, among others by Virgil (''Æn.'', 7, 728, ''seqq.'') and Silius Itálicus (8. 526, ''seqq.'').—Concerning the scanty remains of the Oscan language which have come down to us, the following may be consulted: “''Linguæ Oscæ Specimen Singulare, quod superest Nolæ, in marmore Musæi Seminarii'',” which is given by Passeri in his “''Picturæ Etruscorum in Vasculis'',” &c., ''Rome'', 3 vols. fol., 1767–75; and also Guarini, in his “''In Osca Epigrammata nonnulla Commentarius'',” ''Naples'', 1830, 8vo, where several Oscan inscriptions are found collected; but particularly the learned work of Grotefend, “''Rudimenta Linguæ Oscæ'',” ''Hannov.'', 1840. Another work of the last-mentioned writer, entitled “''Rudimenta Linguæ Umbricæ'',” ''Hannov.'', 1835, &c., is also worthy of being consulted. Grotefend makes both the Oscan and the Latin come from the Umbrian language. (''Encycl. Us. Knowl.'', vol. 17, p. 47.—''Niebuhr'', ''Rom. Hist.'', vol. 1, p. 55, ''Cambr. transl.'')\n\n{{sc|Osīris}}, one of the principal Egyptian deities, was brother of Isis, and the father of Horus. His history is given in the first book of Diodorus, and in Plutarch’s treatise “''On Isis and Osiris'';” but it is not improbable that the genuine Egyptian traditions respecting the deity had been considerably corrupted at the time of these writers. According to their accounts, however, Osiris was the first who reclaimed the Egyptians from a state of barbarism, and taught them agriculture and the various arts and sciences. After he had introduced civilization among his own subjects, he resolved to visit the other nations of the world and confer on them the same blessing. He accordingly committed the administration of his kingdom to Isis, his sister and queen, and gave her Hermes to assist her<noinclude><references/></noinclude>"
+}

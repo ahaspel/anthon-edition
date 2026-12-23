@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 967,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n966",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n966",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1405,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2631,
+     198
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     196,
+     1419,
+     1200
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1200,
+     1419,
+     1797
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1797,
+     1419,
+     2817
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2817,
+     1419,
+     3567
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3567,
+     1419,
+     4350
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     198,
+     2631,
+     878
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     878,
+     2631,
+     1793
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     1793,
+     2631,
+     2860
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     2860,
+     2631,
+     3879
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     3879,
+     2631,
+     4350
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OVIDIUS.||OVIDIUS.}}",
+   "c1s1": "His wife, who had wished to accompany him, but was not permitted, fainted the moment he left the house.—After his departure from Rome, Ovid proceeded to Brundisium, where he had an interview with Fabius Maximus. He recommended his wife to the care of his friend, and received repeated assurances of his support.—The destined spot of his perpetual exile was Tomi, the modern ''Temiswar'', on the shore of the Euxine, a few miles to the south of the spot where the most southern branch of the Danube unites with that sea. (''Vid.'' Tomi.) The place had been originally an Athenian colony, and was still inhabited by a few remains of the Greeks, but it was chiefly filled with rude and savage barbarians, of whose manners and habits the poet draws a most vivid description. The town was defended by but feeble ramparts from the incursions of the neighbouring Getæ, or still more formidable tribes to the north of the Danube. Alarms",
+   "c1s2": "from the foe were constant, and the poet himself had sometimes to grasp a sword and buckler, and place a helmet on his gray head, on a signal given by the sentinel (''Tristia'', 4, 1, 73), when squadrons of barbarians covered the desert which Tomi overlooked, or surrounded the town in order to surprise and pillage it.—Without books or society, Ovid often wished for a field (''Ep. e Ponto'', 1, 8) to remind him of the garden near the Flaminian Way, in which, in his happier days, he had breathed his love-sighs and composed his amorous verses. Some of the barbarian inhabitants",
+   "c1s3": "were along with our poet in the small and inconvenient house which he inhabited (''Tristia'', 2, 200), and kept him in a state of constant alarm by their ferocious appearance. They neither cut their beards nor hair, which, hanging dishevelled over the face, gave a peculiar horror to their aspect. The whole race were clothed in the shaggy skins of various animals (''Tristia'', 3, 10), and each barbarian carried with him constantly a bow, and a quiver containing poisoned arrows. (''Tristia'', 5, 7.) They daily filled the streets with tumult and uproar, and even the litigants sometimes decided their cause before the tribunals by the sword. (''Tristia'', 5, 10.) But if there was danger within the walls of Tomi, destruction lay beyond them. Tribes, who foraged from a distance, carried off the flocks and burned the cottages. From the insecurity of property and severity of climate, the fields were without grain, the hills without vines, the mountains without oaks, and the banks without willows. (''Tristia'', 3, 10, 71.)",
+   "c1s4": "Absinthium, or wormwood, alone grew up and covered the plains. (''Ep. e Ponto'', 4, 8.) Spring brought with it neither birds nor flowers. In summer the sun rarely broke through the cloudy and foggy atmosphere. The autumn shed no fruits; but, through every season of the year, wintry winds blew with prodigious violence (''Tristia'', 3, 10, 17), and lashed the waves of the boisterous Euxine on its desert shore. (''Tristia'', 4, 4, 57.) The only animated object was the wild Sarmatian driving his car, yoked with oxen, across the snows, or the frozen depths of the Euxine (''Tristia'', 3, 10, 32), clad in his fur cloak, his countenance alone uncovered, his beard glistening and sparkling with the hoar-frost and flakes of snow. (''Tristia'', 3, 10, 21.)",
+   "c1s5": "—Such was the spot for which Ovid was compelled to exchange the theatres, the baths, the porticoes, and gardens of Rome, the court of Augustus, the banks of the Tiber, and the sun and soil of Italy.—While thus driving him to the most remote and savage extremity of his empire, Augustus softened the sentence he had pronounced on Ovid with some alleviating qualifications. He did not procure his condemnation by a decree of the senate, but issued his own mandate, in which he employed the word “relegation” (''relegatio''), and not “banishment” (''exsilium''), leaving him, by this choice of terms, the enjoyment of his paternal fortune and some other privileges of a Roman citizen. (''Tristia'', 5, 11, 21.—''Ibid.'', 4, 9.) Nor were other circum-",
+   "c2s1": "stances wanting in his fate which might have contributed to impart consolation. His third wife, to whom he was tenderly attached, though not permitted to accompany him on the voyage to Scythia, continued faithful to her husband during his long exile, and protected his property from the rapacity of his enemies. (''Tristia'', 1, 5.) Many of his friends remained unshaken by his misfortunes, and from time to time he received letters from them, giving him hopes of recall. The Getæ, though they at length became displeased with his incessant complaints of their country (''Ep. e Ponto'', 4, 14), received him at first with kindness and",
+   "c2s2": "sympathy, and long paid him such distinguished honours, that he almost appears to have realized the fables of Orpheus and Amphion, in softening their native ferocity by the magic of the Roman lyre. (''Ep. e Ponto'', 4, 9.—''Ibid.'', 4, 14.)—Nothing, however, could compensate for the deprivations he suffered; nor was anything omitted on Ovid’s part which he thought might prevail on the emperor to recall him to Rome, or assign him, at least, a place of milder exile; and Sicily was particularly pointed at as a suitable spot for such a mitigation of punishment. (''Tristia'', 5, 2.) This is the object of all his epistles from Pontus, the name of the district of Mœsia in which Tomi was situate, and not to be confounded with the Pontus of Asia Minor. He flattered Augustus during his life with an extravagance which bordered on idolatry (''Ep. e Ponto'', 4, 6.—''Tristia'', 2); and the letters address-",
+   "c2s3": "ed to his friends inculcate skilful lessons of choosing the most favourable opportunities for propitiating the despot. It does not appear, however, that any one of his numerous and powerful acquaintances ventured to solicit his recall, or to entreat Augustus in his behalf. Yet the poet seems to suppose that Augustus, previous to his decease, was beginning to feel more favourably towards him. (''Ep. e Ponto'', 4, 6.) After the death of the emperor, with a view, doubtless, of propitiating his successor, Ovid wrote a poem on his Apotheosis, and consecrated to him, as a new deity, a temple, where he daily repaired to offer incense and worship. (''Ep. e Ponto'', 4, 9.) Nor was he sparing in his panegyrics on the new emperor (''Ep. e Ponto'', 4, 13); but he found Tiberius equally inexorable with Augustus.—The health of Ovid had been early and severely affected by his exile and confinement at Tomi. He was naturally of a feeble constitution, and, in the place of his banishment, every circumstance was combined which could wear out the mind and the body.",
+   "c2s4": "The rigour of the climate bore hard on one who had passed a delicate youth of pleasure and repose under an Italian sky. In consequence, soon after his arrival at Tomi, he totally lost his strength and appetite (''Ep. e Ponto'', 1, 10), and became thin, pale, and exhausted. From time to time he recovered and relapsed, till at length, at the age of 60, he sunk under the hardships to which he had been so long subjected. His death happened in the year 771, in the ninth year of his exile, and the fourth of the reign of Tiberius. Before his decease, he expressed a wish that his ashes might be carried to Rome; even this desire, however, was not complied with. His bones were buried in the Scythian soil, and the Getæ erected to him a monument near the spot of his earthly sojourn.—It would seem that Ovid had commenced his poetical career with some attempt at heroic subjects, particularly the ''Gigantomachia''. But he soon directed his attention from such topics to others which were more consonant",
+   "c2s5": "to his disposition. Accordingly, the earliest writings of Ovid now extant are amatory elegies in the style of Tibullus and Propertius. These elegies are styled ''Amores'', amounting in all to forty-nine, and were originally divided by the poet into five books. There are now only three books in the printed editions of Ovid; but it has been doubted whether all the elegies he wrote be still included in this division, or if two"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15218,
+    "output_tokens": 3227,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OVIDIUS.||OVIDIUS.}}</noinclude>His wife, who had wished to accompany him, but was not permitted, fainted the moment he left the house.—After his departure from Rome, Ovid proceeded to Brundisium, where he had an interview with Fabius Maximus. He recommended his wife to the care of his friend, and received repeated assurances of his support.—The destined spot of his perpetual exile was Tomi, the modern ''Temiswar'', on the shore of the Euxine, a few miles to the south of the spot where the most southern branch of the Danube unites with that sea. (''Vid.'' Tomi.) The place had been originally an Athenian colony, and was still inhabited by a few remains of the Greeks, but it was chiefly filled with rude and savage barbarians, of whose manners and habits the poet draws a most vivid description. The town was defended by but feeble ramparts from the incursions of the neighbouring Getæ, or still more formidable tribes to the north of the Danube. Alarms from the foe were constant, and the poet himself had sometimes to grasp a sword and buckler, and place a helmet on his gray head, on a signal given by the sentinel (''Tristia'', 4, 1, 73), when squadrons of barbarians covered the desert which Tomi overlooked, or surrounded the town in order to surprise and pillage it.—Without books or society, Ovid often wished for a field (''Ep. e Ponto'', 1, 8) to remind him of the garden near the Flaminian Way, in which, in his happier days, he had breathed his love-sighs and composed his amorous verses. Some of the barbarian inhabitants were along with our poet in the small and inconvenient house which he inhabited (''Tristia'', 2, 200), and kept him in a state of constant alarm by their ferocious appearance. They neither cut their beards nor hair, which, hanging dishevelled over the face, gave a peculiar horror to their aspect. The whole race were clothed in the shaggy skins of various animals (''Tristia'', 3, 10), and each barbarian carried with him constantly a bow, and a quiver containing poisoned arrows. (''Tristia'', 5, 7.) They daily filled the streets with tumult and uproar, and even the litigants sometimes decided their cause before the tribunals by the sword. (''Tristia'', 5, 10.) But if there was danger within the walls of Tomi, destruction lay beyond them. Tribes, who foraged from a distance, carried off the flocks and burned the cottages. From the insecurity of property and severity of climate, the fields were without grain, the hills without vines, the mountains without oaks, and the banks without willows. (''Tristia'', 3, 10, 71.) Absinthium, or wormwood, alone grew up and covered the plains. (''Ep. e Ponto'', 4, 8.) Spring brought with it neither birds nor flowers. In summer the sun rarely broke through the cloudy and foggy atmosphere. The autumn shed no fruits; but, through every season of the year, wintry winds blew with prodigious violence (''Tristia'', 3, 10, 17), and lashed the waves of the boisterous Euxine on its desert shore. (''Tristia'', 4, 4, 57.) The only animated object was the wild Sarmatian driving his car, yoked with oxen, across the snows, or the frozen depths of the Euxine (''Tristia'', 3, 10, 32), clad in his fur cloak, his countenance alone uncovered, his beard glistening and sparkling with the hoar-frost and flakes of snow. (''Tristia'', 3, 10, 21.) —Such was the spot for which Ovid was compelled to exchange the theatres, the baths, the porticoes, and gardens of Rome, the court of Augustus, the banks of the Tiber, and the sun and soil of Italy.—While thus driving him to the most remote and savage extremity of his empire, Augustus softened the sentence he had pronounced on Ovid with some alleviating qualifications. He did not procure his condemnation by a decree of the senate, but issued his own mandate, in which he employed the word “relegation” (''relegatio''), and not “banishment” (''exsilium''), leaving him, by this choice of terms, the enjoyment of his paternal fortune and some other privileges of a Roman citizen. (''Tristia'', 5, 11, 21.—''Ibid.'', 4, 9.) Nor were other circumstances wanting in his fate which might have contributed to impart consolation. His third wife, to whom he was tenderly attached, though not permitted to accompany him on the voyage to Scythia, continued faithful to her husband during his long exile, and protected his property from the rapacity of his enemies. (''Tristia'', 1, 5.) Many of his friends remained unshaken by his misfortunes, and from time to time he received letters from them, giving him hopes of recall. The Getæ, though they at length became displeased with his incessant complaints of their country (''Ep. e Ponto'', 4, 14), received him at first with kindness and sympathy, and long paid him such distinguished honours, that he almost appears to have realized the fables of Orpheus and Amphion, in softening their native ferocity by the magic of the Roman lyre. (''Ep. e Ponto'', 4, 9.—''Ibid.'', 4, 14.)—Nothing, however, could compensate for the deprivations he suffered; nor was anything omitted on Ovid’s part which he thought might prevail on the emperor to recall him to Rome, or assign him, at least, a place of milder exile; and Sicily was particularly pointed at as a suitable spot for such a mitigation of punishment. (''Tristia'', 5, 2.) This is the object of all his epistles from Pontus, the name of the district of Mœsia in which Tomi was situate, and not to be confounded with the Pontus of Asia Minor. He flattered Augustus during his life with an extravagance which bordered on idolatry (''Ep. e Ponto'', 4, 6.—''Tristia'', 2); and the letters addressed to his friends inculcate skilful lessons of choosing the most favourable opportunities for propitiating the despot. It does not appear, however, that any one of his numerous and powerful acquaintances ventured to solicit his recall, or to entreat Augustus in his behalf. Yet the poet seems to suppose that Augustus, previous to his decease, was beginning to feel more favourably towards him. (''Ep. e Ponto'', 4, 6.) After the death of the emperor, with a view, doubtless, of propitiating his successor, Ovid wrote a poem on his Apotheosis, and consecrated to him, as a new deity, a temple, where he daily repaired to offer incense and worship. (''Ep. e Ponto'', 4, 9.) Nor was he sparing in his panegyrics on the new emperor (''Ep. e Ponto'', 4, 13); but he found Tiberius equally inexorable with Augustus.—The health of Ovid had been early and severely affected by his exile and confinement at Tomi. He was naturally of a feeble constitution, and, in the place of his banishment, every circumstance was combined which could wear out the mind and the body. The rigour of the climate bore hard on one who had passed a delicate youth of pleasure and repose under an Italian sky. In consequence, soon after his arrival at Tomi, he totally lost his strength and appetite (''Ep. e Ponto'', 1, 10), and became thin, pale, and exhausted. From time to time he recovered and relapsed, till at length, at the age of 60, he sunk under the hardships to which he had been so long subjected. His death happened in the year 771, in the ninth year of his exile, and the fourth of the reign of Tiberius. Before his decease, he expressed a wish that his ashes might be carried to Rome; even this desire, however, was not complied with. His bones were buried in the Scythian soil, and the Getæ erected to him a monument near the spot of his earthly sojourn.—It would seem that Ovid had commenced his poetical career with some attempt at heroic subjects, particularly the ''Gigantomachia''. But he soon directed his attention from such topics to others which were more consonant to his disposition. Accordingly, the earliest writings of Ovid now extant are amatory elegies in the style of Tibullus and Propertius. These elegies are styled ''Amores'', amounting in all to forty-nine, and were originally divided by the poet into five books. There are now only three books in the printed editions of Ovid; but it has been doubted whether all the elegies he wrote be still included in this division, or if two<noinclude><references/></noinclude>"
+}

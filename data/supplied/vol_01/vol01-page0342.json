@@ -1,0 +1,210 @@
+{
+ "volume": 1,
+ "page_number": 342,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n341",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n341",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1380,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     5,
+     0,
+     2716,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     188,
+     1399,
+     648
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     648,
+     1399,
+     1674
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1674,
+     1399,
+     2754
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     2754,
+     1399,
+     3181
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     3181,
+     1399,
+     4095
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     4095,
+     1399,
+     4483
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     162,
+     2716,
+     1189
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     1189,
+     2716,
+     2158
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     2158,
+     2716,
+     3074
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     3074,
+     2716,
+     4092
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     4092,
+     2716,
+     4483
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CECROPS.||CEL}}",
+   "c1s1": "table, the first king of Attica; the true autochthon from whom, according to the popular faith, the Attic people had their origin. The story of his being half man, half serpent, is only an expression of his autochthonous nature. For in Herodotus (1, 78), the explanation given by the Telmessians of the serpents devoured by the horses at Sardis is, ὄφιν εἶναι γῆς παῖδα, “that the snake is a child of earth.” The",
+   "c1s2": "story of his leading a colony from Saïs, in Egypt, to Athens, is a comparatively late invention, and entitled to no credit. (''Philol. Museum'', 5, p. 357.) The very name Cecrops (Κέκροψ) itself appears to be nothing else than a synonyme of αὐτόχθων. The τέττιξ, or cicada, was always regarded by the Athenians as a symbol of their ''autochthonia.'' As the eggs of this insect fall to the ground from the stalks on which they are deposited (''Aristot.'', ''Hist. An.'', 5, 24), and are hatched in great numbers in showery weather, it was natural that the vulgar should consider the earth as producing them. Now one of the names of the cicada is κέρκωψ (''Ælian'', ''Hist. An.'', 10, 44), the original form of which would seem to have been κρέκοψ, referring, as well as τέττιξ, to the peculiar sound which the insect emits. Cecrops, therefore (Κέκροψ, Κρέκοψ), is in reality nothing more than the cicada itself, the emblem of ''autochthonia'', converted into the first king of Athens. This is rendered still more probable",
+   "c1s3": "by the names of his daughters. As the ancients supposed the cicada to be produced from the ground, so they thought that it was wholly nourished by the dew. Hence the names Πάνδροσος (“''All-dewy''”) and Ἑρση (“''Dew''”), given to two of the daughters of the fabled Cecrops. The third name, Ἄγραυλος (“''Field-piper''”), is equally appropriate to the cicada, of whose music the ancients thought so highly, that it was doubted whether the Ionians did not wear the golden cicada in their hair in honour of Apollo. (''Schol. ad Aristoph.'', ''Nub.'', 971.)—But what becomes of the legend respecting the part that Cecrops bore in the controversy between Neptune and Minerva? It is not difficult to perceive, that in this tradition a record is preserved of the rivalry that arose between two classes of the Attic population, the one devoted to maritime pursuits, and aiming at commercial eminence, the other contented with their own domestic resources, and preferring the tranquil occupations of agricultural and pastoral life, which were typified by the emblematic symbol of",
+   "c1s4": "peace. The victory of Minerva, which it commemorates, is a true and significant expression of the condition of this country, and of the habits of its people, from the days of Cecrops to those of Themistocles. (''Wordsworth’s Greece'', p. 93).—''Cranaus'' comes next in the list of Attic kings. He was also an autochthon, contemporary with the flood of Deucalion. He married Pedias, and the issue of their wedlock was At-",
+   "c1s5": "this. What is this but the legend of a union between the inhabitants of the hills (Κραναὴ γῆ, ''the rocky country'') with those of the plains of Attica (Πεδιάς, ''the plain country'')? and thus Attica (Ἄτθις) was formed by uniting the rugged district with that belonging to the plain. And yet a hundred histories have repeated the name of Cranaus as a king of Attica!—This state of prosperity, however, does not appear to have been of long duration; for Atthis is said to have died in early youth; and the flood of Deucalion to have inundated the country during the reign of Cranaus, who was himself driven from the throne by the king next in succession, named ''Amphictyon''. This appellation, indicating, as it does, a collector of neighbouring people into one community, appears to indicate an attempt made in this, the next age, to organize afresh the social elements, which had been disturbed",
+   "c1s6": "by the convulsions of the previous generation, and to combine them together into one federal body. This design seems to have been attended with success, and to have produced results favourable to the cultivation",
+   "c2s1": "of the arts of civilized life. For the immediate successor of Amphictyon, and the representative of the state of the Athenian nation, as it existed in that period, was Erichthonius. Erichthonius was, in the language of mythology, the son of Vulcan and Minerva; or, as that tradition may be interpreted, it was in this age that the manual labours which enjoyed the especial patronage of those two deities began to attract the attention and assume the importance which afterward rendered them the source of affluence and of glory to the possessors of the Athenian soil. (''Wordsworth’s Greece'', p. 92, ''seqq.''—''Philological Museum'', 5, p. 345, ''seqq.'')\n\n{{sc|Celænæ}} or {{sc|Celēne}}, a city of Phrygia, in the southwest, at the sources of the Marsyas. This was a small river which flows into the Mæander, and which, according to Xenophon, was named after Marsyas, whom Apollo caused to be flayed alive, and whose",
+   "c2s2": "skin he hung in the cave where the river rises. Cyrus the Younger had a palace there, with a park filled with wild beasts, where he exercised himself in hunting. Within the enclosure of this palace rose the Mæander, and flowed through the park; the Marsyas rose in the market-place. At the sources of the latter, Xerxes, after his return from Greece, built a palace and citadel. The inhabitants of Celænæ were in after days carried off by Antiochus Soter to the city of Apamea, founded by him a few miles to the southeast, at the confluence of the Marsyas and Mæander. (''Liv.'', 38, 13.—''Xenoph.'', ''Anab.'', 1.)\n\n{{sc|Celæno}}, one of the harpies, daughter of Neptune and Terra. (''Virg.'', ''Æn.'', 3, 245.)\n\n{{sc|Celendĕris}}, a city on the coast of Cilicia Trachea, to the northeast of the Anemurian promontory. It was founded by the Phœnicians, and afterward received a Samian colony. Celenderis appears to have",
+   "c2s3": "been a place of great strength, built on a high and craggy precipice, surrounded by the sea. (''Tacit.'', ''Ann.'', 2, 80.) It is now ''Chelindreh.'' (''Cramer’s Asia Minor'', vol. 2, p. 328.)\n\n{{sc|Celĕres}}. ''Vid.'' Equites.\n\n{{sc|Celeus}}, a king of Eleusis, father to Triptolemus by Metanira. He gave a kind reception to Ceres, who taught his son the art of cultivating the earth. (''Hesiod'', ''Op. et D.'', v. 423.—''Apollod.'', 1, 5, 1.—''Pausan.'', 1, 14.—''Virg.'', ''Georg.'', 1, 165.)\n\n{{sc|Celsus}}, I. {{sc|Aulus Cornelius}}, a celebrated physician. His native city is unknown; some writers contending for Rome, others for Verona. (Compare ''Fabricius'', ''Bibl. Lat.'', 2, 4, p. 36, ''seqq.'') Even his very name is partly involved in doubt, some making it ''Aurelius'' Cornelius Celsus, others ''Aulus.'' The time in which he lived has also been made a subject of contro-",
+   "c2s4": "versy. One class of writers infer, from a passage in Columella (''R. R.'', 1, 1, 14, compare 3, 17, 4, and 4, 8, 1), that he was born in the time of Tiberius, and lived until the reign of Trajan. (''Schilling'', ''Quæst. de Corn. Celsi Vita'', ''Lips.'', 1824, p. 19 and 75.) Another class place his birth under the reign of Augustus. (Compare ''Le Clerc'', ''Hist. de la Med.'', vol. 1, p. 517, ''seqq.''—''Schulze'', ''Compend. Hist. Med.'', p. 298, ''seqq.'') The most probable opinion is, that he lived under Augustus and Tiberius, but wrote his works under the latter. Celsus composed a large work, on the plan, in some measure, of an encyclopædia, in which he treated of philosophy, jurisprudence, agriculture, and medicine. It was entitled “''De Artibus.''” Unhappily, however, only the eight books (from the 6th to the 14th) which treat of medicine have come down to us. The best editions are that of Ruhnken, ''Lugd. Bat.'', 1785, and that of Milligan, ''Lond.'', 1826.—Roman literature, otherwise so barren",
+   "c2s5": "of good medical authorities, can boast of possessing in Celsus one, who, for elegance, terseness, learning, good sense, and practical information, stands unrivalled. Every branch of the profession has been treated"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    425,
+    4312,
+    521,
+    4375
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 144,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 16237,
+    "output_tokens": 4508,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CECROPS.||CEL}}</noinclude>table, the first king of Attica; the true autochthon from whom, according to the popular faith, the Attic people had their origin. The story of his being half man, half serpent, is only an expression of his autochthonous nature. For in Herodotus (1, 78), the explanation given by the Telmessians of the serpents devoured by the horses at Sardis is, ὄφιν εἶναι γῆς παῖδα, “that the snake is a child of earth.” The story of his leading a colony from Saïs, in Egypt, to Athens, is a comparatively late invention, and entitled to no credit. (''Philol. Museum'', 5, p. 357.) The very name Cecrops (Κέκροψ) itself appears to be nothing else than a synonyme of αὐτόχθων. The τέττιξ, or cicada, was always regarded by the Athenians as a symbol of their ''autochthonia.'' As the eggs of this insect fall to the ground from the stalks on which they are deposited (''Aristot.'', ''Hist. An.'', 5, 24), and are hatched in great numbers in showery weather, it was natural that the vulgar should consider the earth as producing them. Now one of the names of the cicada is κέρκωψ (''Ælian'', ''Hist. An.'', 10, 44), the original form of which would seem to have been κρέκοψ, referring, as well as τέττιξ, to the peculiar sound which the insect emits. Cecrops, therefore (Κέκροψ, Κρέκοψ), is in reality nothing more than the cicada itself, the emblem of ''autochthonia'', converted into the first king of Athens. This is rendered still more probable by the names of his daughters. As the ancients supposed the cicada to be produced from the ground, so they thought that it was wholly nourished by the dew. Hence the names Πάνδροσος (“''All-dewy''”) and Ἑρση (“''Dew''”), given to two of the daughters of the fabled Cecrops. The third name, Ἄγραυλος (“''Field-piper''”), is equally appropriate to the cicada, of whose music the ancients thought so highly, that it was doubted whether the Ionians did not wear the golden cicada in their hair in honour of Apollo. (''Schol. ad Aristoph.'', ''Nub.'', 971.)—But what becomes of the legend respecting the part that Cecrops bore in the controversy between Neptune and Minerva? It is not difficult to perceive, that in this tradition a record is preserved of the rivalry that arose between two classes of the Attic population, the one devoted to maritime pursuits, and aiming at commercial eminence, the other contented with their own domestic resources, and preferring the tranquil occupations of agricultural and pastoral life, which were typified by the emblematic symbol of peace. The victory of Minerva, which it commemorates, is a true and significant expression of the condition of this country, and of the habits of its people, from the days of Cecrops to those of Themistocles. (''Wordsworth’s Greece'', p. 93).—''Cranaus'' comes next in the list of Attic kings. He was also an autochthon, contemporary with the flood of Deucalion. He married Pedias, and the issue of their wedlock was Atthis. What is this but the legend of a union between the inhabitants of the hills (Κραναὴ γῆ, ''the rocky country'') with those of the plains of Attica (Πεδιάς, ''the plain country'')? and thus Attica (Ἄτθις) was formed by uniting the rugged district with that belonging to the plain. And yet a hundred histories have repeated the name of Cranaus as a king of Attica!—This state of prosperity, however, does not appear to have been of long duration; for Atthis is said to have died in early youth; and the flood of Deucalion to have inundated the country during the reign of Cranaus, who was himself driven from the throne by the king next in succession, named ''Amphictyon''. This appellation, indicating, as it does, a collector of neighbouring people into one community, appears to indicate an attempt made in this, the next age, to organize afresh the social elements, which had been disturbed by the convulsions of the previous generation, and to combine them together into one federal body. This design seems to have been attended with success, and to have produced results favourable to the cultivation of the arts of civilized life. For the immediate successor of Amphictyon, and the representative of the state of the Athenian nation, as it existed in that period, was Erichthonius. Erichthonius was, in the language of mythology, the son of Vulcan and Minerva; or, as that tradition may be interpreted, it was in this age that the manual labours which enjoyed the especial patronage of those two deities began to attract the attention and assume the importance which afterward rendered them the source of affluence and of glory to the possessors of the Athenian soil. (''Wordsworth’s Greece'', p. 92, ''seqq.''—''Philological Museum'', 5, p. 345, ''seqq.'')\n\n{{sc|Celænæ}} or {{sc|Celēne}}, a city of Phrygia, in the southwest, at the sources of the Marsyas. This was a small river which flows into the Mæander, and which, according to Xenophon, was named after Marsyas, whom Apollo caused to be flayed alive, and whose skin he hung in the cave where the river rises. Cyrus the Younger had a palace there, with a park filled with wild beasts, where he exercised himself in hunting. Within the enclosure of this palace rose the Mæander, and flowed through the park; the Marsyas rose in the market-place. At the sources of the latter, Xerxes, after his return from Greece, built a palace and citadel. The inhabitants of Celænæ were in after days carried off by Antiochus Soter to the city of Apamea, founded by him a few miles to the southeast, at the confluence of the Marsyas and Mæander. (''Liv.'', 38, 13.—''Xenoph.'', ''Anab.'', 1.)\n\n{{sc|Celæno}}, one of the harpies, daughter of Neptune and Terra. (''Virg.'', ''Æn.'', 3, 245.)\n\n{{sc|Celendĕris}}, a city on the coast of Cilicia Trachea, to the northeast of the Anemurian promontory. It was founded by the Phœnicians, and afterward received a Samian colony. Celenderis appears to have been a place of great strength, built on a high and craggy precipice, surrounded by the sea. (''Tacit.'', ''Ann.'', 2, 80.) It is now ''Chelindreh.'' (''Cramer’s Asia Minor'', vol. 2, p. 328.)\n\n{{sc|Celĕres}}. ''Vid.'' Equites.\n\n{{sc|Celeus}}, a king of Eleusis, father to Triptolemus by Metanira. He gave a kind reception to Ceres, who taught his son the art of cultivating the earth. (''Hesiod'', ''Op. et D.'', v. 423.—''Apollod.'', 1, 5, 1.—''Pausan.'', 1, 14.—''Virg.'', ''Georg.'', 1, 165.)\n\n{{sc|Celsus}}, I. {{sc|Aulus Cornelius}}, a celebrated physician. His native city is unknown; some writers contending for Rome, others for Verona. (Compare ''Fabricius'', ''Bibl. Lat.'', 2, 4, p. 36, ''seqq.'') Even his very name is partly involved in doubt, some making it ''Aurelius'' Cornelius Celsus, others ''Aulus.'' The time in which he lived has also been made a subject of controversy. One class of writers infer, from a passage in Columella (''R. R.'', 1, 1, 14, compare 3, 17, 4, and 4, 8, 1), that he was born in the time of Tiberius, and lived until the reign of Trajan. (''Schilling'', ''Quæst. de Corn. Celsi Vita'', ''Lips.'', 1824, p. 19 and 75.) Another class place his birth under the reign of Augustus. (Compare ''Le Clerc'', ''Hist. de la Med.'', vol. 1, p. 517, ''seqq.''—''Schulze'', ''Compend. Hist. Med.'', p. 298, ''seqq.'') The most probable opinion is, that he lived under Augustus and Tiberius, but wrote his works under the latter. Celsus composed a large work, on the plan, in some measure, of an encyclopædia, in which he treated of philosophy, jurisprudence, agriculture, and medicine. It was entitled “''De Artibus.''” Unhappily, however, only the eight books (from the 6th to the 14th) which treat of medicine have come down to us. The best editions are that of Ruhnken, ''Lugd. Bat.'', 1785, and that of Milligan, ''Lond.'', 1826.—Roman literature, otherwise so barren of good medical authorities, can boast of possessing in Celsus one, who, for elegance, terseness, learning, good sense, and practical information, stands unrivalled. Every branch of the profession has been treated<noinclude><references/></noinclude>"
+}

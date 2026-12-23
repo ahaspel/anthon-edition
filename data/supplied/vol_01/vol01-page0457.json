@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 457,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n456",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n456",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1413,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2699,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     189,
+     1427,
+     1234
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1234,
+     1427,
+     2203
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2203,
+     1427,
+     3286
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3286,
+     1427,
+     4345
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     187,
+     2699,
+     858
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     858,
+     2699,
+     1939
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     1939,
+     2699,
+     2954
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     2954,
+     2699,
+     3980
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     3980,
+     2699,
+     4345
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DIO||DIOCLETIANUS.}}",
+   "c1s1": "called ''Dindymēne.'' (''Mannert'', ''Anc. Geogr.'', vol. 6, 3, 63.)—II. A mountain in the island of Cyzicus, and overhanging the city. It had on its summit a temple, said to have been erected by the Argonauts in honour of Cybele. (''Strabo'', 575.)\n\n{{sc|Dinia}}, a town of Gallia Narbonensis, and the capital of the Bodiontici. Its name is said to be of Celtic origin, being derived from ''din'', ''water'', and ''ia'', ''hot'', so called from the thermal waters at the distance of a quarter of a league from it. It is now ''Digne''. (Compare ''Mannert'', ''Geogr.'', vol. 2, p. 106.)\n\n{{sc|Dinocrătes}}, a very celebrated Macedonian architect, who offered to cut Mount Athos into a statue of Alexander. (''Vid.'' Athos, at the close of the article.) The monarch took him to Egypt, and employed him in several works of art. Ptolemy Philadelphus directed him to construct a temple for his queen Arsinoë, after her death; and the intention was to have the ceiling of loadstone, and the statue of iron, in order that the lat-",
+   "c1s2": "ter might appear to be suspended in the air. The death of the artist himself frustrated the undertaking. (''Pliny'', 34, 14.)\n\n{{sc|Dinostrătes}}, a famous mathematician of the Platonic school, the brother of Menechares, and disciple of Plato. Pursuing the steps of his brother, who amplified the theory of the conic sections, Dinostrates is said to have made many mathematical discoveries; but he is particularly distinguished as the inventor of the ''quadratrix''. Montucla, however, observes, that there is some reason for ascribing the original invention of this curve to Hippias of Elea, an ingenious philosopher and geometer contemporary with Socrates. (''Proclus'', ''Comment. in Eucl.'', 2, 4.—''Pappus'', ''Coll. Math.'', 4, ''prop.'' 25.)\n\n{{sc|Dioclēa}}, a town of Dalmatia, the birthplace, according to some, of the Emperor Dioclesian. Its ruins are near the modern ''Narenza''.",
+   "c1s3": "¶\n{{sc|Diocletianopŏlis}}, a city of Macedonia, called so in honour of Dioclesian, and supposed by Mannert (''Geogr.'', vol. 7, p. 479) to have been identical with Pella.\n\n{{sc|Diocletiānus, Caius Valerius Jovius}}, a celebrated Roman emperor, born of an obscure family in Dalmatia, at the town of Dioclea or Doclea, from which town he derived his first name, which was probably Docles, afterward lengthened to the more harmonious Greek form of Diocles, and at length, after his accession to the empire, to the Roman form of Diocletianus. He likewise, on this occasion, assumed the patrician name of Valerius. Some, however, make him to have been born at Salona. His birth year also is differently given. The common account says 245 A.D., but other statements make him ten years older. He was first a common soldier, and by merit and success gradually rose to rank. At the commencement of his career, and while he occupied some inferior post, it is said that a Druidess,",
+   "c1s4": "in whose house he lodged, upbraided him with covetousness, to whom he jocosely replied, “I shall be more generous when I am emperor.” “You are joking,” replied the Druidess; “but I tell you, in good earnest, that you will attain to the empire after you have killed a boar.” This circumstance is said to have occurred in the city of ''Tongres'', and present bishopric of ''Liege''.—Dioclesian served in Gaul, in Mœsia, under Probus, and was present at the campaign against the Persians, when Carus perished in so mysterious a manner. He commanded the household or imperial body-guard when young Numerianus, the son of Carus, was secretly put to death by Aper, his father-in-law, while travelling in a close litter on account of illness, on the return of the army from Persia. The death of Numerianus being discovered, after several days, by the soldiers, near Chalcedon, they arrested Aper, and proclaimed Dioclesian emperor, who, addressing the army from his tribunal in the camp,",
+   "c2s1": "protested his innocence of the death of Numerianus, and then, upbraiding Aper for the crime, plunged his sword into his body. The new emperor observed to a friend that he had now “killed the boar,” punning on the word Aper, which means a boar, and alluding to the prediction of the Druidess. Dioclesian, in fact, self-composed and strong-minded in other respects, was all his life an anxious believer in divination, which superstition led him probably to inflict summary punishment upon Aper with his own hands. He made his solemn entry into Nicomedia in September, 284 A.D., and afterward chose this town for his favourite",
+   "c2s2": "residence. Carinus, the other son of Carus, having collected a force to oppose Dioclesian, the two armies met at Margium in Mœsia, where the soldiers of Carinus had the advantage at first, but Carinus himself having been slain by one of his own officers, both armies joined in acknowledging Dioclesian emperor, A.D. 285. Dioclesian was generous after his victory, and, contrary to the common practice, there were no executions, proscriptions, or confiscations of property; he even retained most of the officers of Carinus in their places. Dioclesian, on assuming the imperial power, found the empire assailed in various quarters, but his talents and energy soon succeeded in counteracting these evils. In the year 286, he chose his old friend Maximian, a brave, but rude and uncultivated soldier, as his colleague in the empire, and it is to the credit of both that the latter continued ever after faithful to Dioclesian, and willing to follow his advice. Maximian was stationed in Gaul, and on the German frontier, to repel invasion; Dioclesian resided chiefly",
+   "c2s3": "in the East, to watch the Persians, though he appears to have visited Rome in the early part of his reign. After the lapse of a few years, Dioclesian thought it necessary, in consequence of invasions and revolts in different parts of the empire, to increase the number of his colleagues. On the 1st March, 292, or, according to some, 291, he appointed Galerius a Cæsar, and Maximian, at the same time, adopted, on his part, Constantius Chlorus. The two Cæsars repudiated their respective wives; Galerius married Valeria, Dioclesian’s daughter, and Constantius married Theodora, daughter of Maximian. The two Cæsars remained subordinate to the two Augusti, though each of the four was intrusted with the administration of a part of the empire. Dioclesian kept to himself Asia and Egypt; Maximian had Italy and Africa; Galerius, Thrace and Illyricum; and Constantius, Gaul and Spain. But it was rather an administrative than a political division. At the head of the edicts of each",
+   "c2s4": "prince were put the names of all four, beginning with that of Dioclesian. Dioclesian resorted to this arrangement probably as much for reasons of internal as of external policy. By fixing upon four colleagues, one in each of the great divisions of the empire, each having his army, and all mutually checking one another, Dioclesian put a stop to military insolence and anarchy. The empire was no longer put up for sale; this immediate and intolerable evil was effectually cured, though another danger remained, that of disputes and wars between the various sharers of the imperial power; still it was a small danger, and one which did not manifest itself so long as Dioclesian remained at the helm. Writers have been very free of their censure upon this emperor, for parcelling, as they call it, the empire; but this was the only chance there was of preventing its crumbling to pieces. Italy and Rome, in particular, lost by the change: they no longer monopolized the wealth and power of the world;",
+   "c2s5": "but the other provinces gained by this.—The new Cæsars justified Dioclesian’s expectations. Successful wars were waged in different quarters of the empire; and though Galerius at first met with a defeat from Narses, king of Persia, yet, in the following year, he gave the Persians a terrible overthrow. Nar-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15495,
+    "output_tokens": 3284,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DIO||DIOCLETIANUS.}}</noinclude>called ''Dindymēne.'' (''Mannert'', ''Anc. Geogr.'', vol. 6, 3, 63.)—II. A mountain in the island of Cyzicus, and overhanging the city. It had on its summit a temple, said to have been erected by the Argonauts in honour of Cybele. (''Strabo'', 575.)\n\n{{sc|Dinia}}, a town of Gallia Narbonensis, and the capital of the Bodiontici. Its name is said to be of Celtic origin, being derived from ''din'', ''water'', and ''ia'', ''hot'', so called from the thermal waters at the distance of a quarter of a league from it. It is now ''Digne''. (Compare ''Mannert'', ''Geogr.'', vol. 2, p. 106.)\n\n{{sc|Dinocrătes}}, a very celebrated Macedonian architect, who offered to cut Mount Athos into a statue of Alexander. (''Vid.'' Athos, at the close of the article.) The monarch took him to Egypt, and employed him in several works of art. Ptolemy Philadelphus directed him to construct a temple for his queen Arsinoë, after her death; and the intention was to have the ceiling of loadstone, and the statue of iron, in order that the latter might appear to be suspended in the air. The death of the artist himself frustrated the undertaking. (''Pliny'', 34, 14.)\n\n{{sc|Dinostrătes}}, a famous mathematician of the Platonic school, the brother of Menechares, and disciple of Plato. Pursuing the steps of his brother, who amplified the theory of the conic sections, Dinostrates is said to have made many mathematical discoveries; but he is particularly distinguished as the inventor of the ''quadratrix''. Montucla, however, observes, that there is some reason for ascribing the original invention of this curve to Hippias of Elea, an ingenious philosopher and geometer contemporary with Socrates. (''Proclus'', ''Comment. in Eucl.'', 2, 4.—''Pappus'', ''Coll. Math.'', 4, ''prop.'' 25.)\n\n{{sc|Dioclēa}}, a town of Dalmatia, the birthplace, according to some, of the Emperor Dioclesian. Its ruins are near the modern ''Narenza''.\n\n{{sc|Diocletianopŏlis}}, a city of Macedonia, called so in honour of Dioclesian, and supposed by Mannert (''Geogr.'', vol. 7, p. 479) to have been identical with Pella.\n\n{{sc|Diocletiānus, Caius Valerius Jovius}}, a celebrated Roman emperor, born of an obscure family in Dalmatia, at the town of Dioclea or Doclea, from which town he derived his first name, which was probably Docles, afterward lengthened to the more harmonious Greek form of Diocles, and at length, after his accession to the empire, to the Roman form of Diocletianus. He likewise, on this occasion, assumed the patrician name of Valerius. Some, however, make him to have been born at Salona. His birth year also is differently given. The common account says 245 A.D., but other statements make him ten years older. He was first a common soldier, and by merit and success gradually rose to rank. At the commencement of his career, and while he occupied some inferior post, it is said that a Druidess, in whose house he lodged, upbraided him with covetousness, to whom he jocosely replied, “I shall be more generous when I am emperor.” “You are joking,” replied the Druidess; “but I tell you, in good earnest, that you will attain to the empire after you have killed a boar.” This circumstance is said to have occurred in the city of ''Tongres'', and present bishopric of ''Liege''.—Dioclesian served in Gaul, in Mœsia, under Probus, and was present at the campaign against the Persians, when Carus perished in so mysterious a manner. He commanded the household or imperial body-guard when young Numerianus, the son of Carus, was secretly put to death by Aper, his father-in-law, while travelling in a close litter on account of illness, on the return of the army from Persia. The death of Numerianus being discovered, after several days, by the soldiers, near Chalcedon, they arrested Aper, and proclaimed Dioclesian emperor, who, addressing the army from his tribunal in the camp, protested his innocence of the death of Numerianus, and then, upbraiding Aper for the crime, plunged his sword into his body. The new emperor observed to a friend that he had now “killed the boar,” punning on the word Aper, which means a boar, and alluding to the prediction of the Druidess. Dioclesian, in fact, self-composed and strong-minded in other respects, was all his life an anxious believer in divination, which superstition led him probably to inflict summary punishment upon Aper with his own hands. He made his solemn entry into Nicomedia in September, 284 A.D., and afterward chose this town for his favourite residence. Carinus, the other son of Carus, having collected a force to oppose Dioclesian, the two armies met at Margium in Mœsia, where the soldiers of Carinus had the advantage at first, but Carinus himself having been slain by one of his own officers, both armies joined in acknowledging Dioclesian emperor, A.D. 285. Dioclesian was generous after his victory, and, contrary to the common practice, there were no executions, proscriptions, or confiscations of property; he even retained most of the officers of Carinus in their places. Dioclesian, on assuming the imperial power, found the empire assailed in various quarters, but his talents and energy soon succeeded in counteracting these evils. In the year 286, he chose his old friend Maximian, a brave, but rude and uncultivated soldier, as his colleague in the empire, and it is to the credit of both that the latter continued ever after faithful to Dioclesian, and willing to follow his advice. Maximian was stationed in Gaul, and on the German frontier, to repel invasion; Dioclesian resided chiefly in the East, to watch the Persians, though he appears to have visited Rome in the early part of his reign. After the lapse of a few years, Dioclesian thought it necessary, in consequence of invasions and revolts in different parts of the empire, to increase the number of his colleagues. On the 1st March, 292, or, according to some, 291, he appointed Galerius a Cæsar, and Maximian, at the same time, adopted, on his part, Constantius Chlorus. The two Cæsars repudiated their respective wives; Galerius married Valeria, Dioclesian’s daughter, and Constantius married Theodora, daughter of Maximian. The two Cæsars remained subordinate to the two Augusti, though each of the four was intrusted with the administration of a part of the empire. Dioclesian kept to himself Asia and Egypt; Maximian had Italy and Africa; Galerius, Thrace and Illyricum; and Constantius, Gaul and Spain. But it was rather an administrative than a political division. At the head of the edicts of each prince were put the names of all four, beginning with that of Dioclesian. Dioclesian resorted to this arrangement probably as much for reasons of internal as of external policy. By fixing upon four colleagues, one in each of the great divisions of the empire, each having his army, and all mutually checking one another, Dioclesian put a stop to military insolence and anarchy. The empire was no longer put up for sale; this immediate and intolerable evil was effectually cured, though another danger remained, that of disputes and wars between the various sharers of the imperial power; still it was a small danger, and one which did not manifest itself so long as Dioclesian remained at the helm. Writers have been very free of their censure upon this emperor, for parcelling, as they call it, the empire; but this was the only chance there was of preventing its crumbling to pieces. Italy and Rome, in particular, lost by the change: they no longer monopolized the wealth and power of the world; but the other provinces gained by this.—The new Cæsars justified Dioclesian’s expectations. Successful wars were waged in different quarters of the empire; and though Galerius at first met with a defeat from Narses, king of Persia, yet, in the following year, he gave the Persians a terrible overthrow. Nar-<noinclude><references/></noinclude>"
+}

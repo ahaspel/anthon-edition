@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 768,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n767",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n767",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1375,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2716,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     181,
+     1389,
+     1129
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1129,
+     1389,
+     1832
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1832,
+     1389,
+     2911
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2911,
+     1389,
+     3662
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3662,
+     1389,
+     4350
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     179,
+     2716,
+     1184
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     1184,
+     2716,
+     2257
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     2257,
+     2716,
+     3336
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     3336,
+     2716,
+     4350
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LIVIUS.||LIVIUS.}}",
+   "c1s1": "''Misc. Works'', vol. 4, p. 427.)—In addition, then, to the first ten books of Livy’s history, we have from the 21st to the 45th books, both inclusive; though from the 40th to the 45th they are full of lacunæ. We possess also some fragments, and among them one of the 91st book, discovered in 1772, in a palimpsest manuscript in the Vatican library. This last-mentioned fragment was first published by Bruns (''Hamburg'', 1773), and afterward by Kreyssig (''Chemnitz'', 1807). There also exist brief epitomes of the lost books, as well as of those which have come down to us. They have been frequently supposed, though without sufficient reason, to have been compiled by Florus. We have, however, only epitomes of 140 books; but it has been satisfactorily shown by Sigonius and Drakenborch (''ad Liv.'', ''Epit.'', 136), that the epitomes of the 136th and 137th books have been lost, and that the",
+   "c1s2": "epitome of the 136th book, as it is called, is in reality the epitome of the 138th.—With the aid of this collection of epitomes, and that of other ancient writers, both Greek and Latin, Freinshemius, a learned German scholar of the 17th century, composed a collection of supplements to replace the books that are lost. He has imitated admirably the style and general manner of Livy, and has displayed great care and accuracy in citing his authorities.—Many hopes have been entertained, at various periods, of recovering the lost books of Livy’s work, but they appear at last to have been put to rest. Erpenius and others stated once that there was a translation of them in Arabic, but",
+   "c1s3": "none such has ever been discovered.—Tacitus (''Ann.'', 4, 34) and Seneca (''Suasor.'', 7), among the later Roman writers, speak in the highest terms of the beauty of Livy’s style, and of the fidelity of his history; praises which have been constantly repeated by modern writers. But, while most will be ready to admit that his style is eloquent, his narrative clear, and his powers of description great and striking, it can scarcely be denied that he was deficient in the first and most important requisites of a faithful historian, a love of truth, diligence and care in consulting authorities, and a patient and pains-taking examination of conflicting testimonies. Livy made very little use even of such inscriptions and public documents as were within his reach. He appeals, indeed, to the treaty of Spurius Cassius with the Latins, engraven on a column of brass (2, 33); but in the notable instance of the inscription on the Spolia Opima of Cornelius Cossus, preserved in the temple of Jupiter Feretrius, which was at variance with the received Fasti (or",
+   "c1s4": "register of magistrates) and the common accounts of historians, he does not appear to have had the curiosity to examine the monument itself, but is content with repeating the report of Augustus Cæsar (4, 20). This is one of the few passages in which he descends to a critical comparison of evidence and authorities; and it will serve as a proof how little expert he was in that art of an historian, and how little he valued its results: for, though in his digression he professes to believe in the superior authority of the inscription, in the main course of his narrative he follows the beaten track of writers who had gone before him. He makes no mention of other monuments which we know to have existed; the",
+   "c1s5": "brazen column in the temple of the Aventine Diana, on which was engraven the treaty of Servius Tullius with the Latins, with the names of the tribes who were members of the league (''Dion. Hal.'', 4, 26); the treaty of Tarquinius Superbus with Gabii, written on a bull’s hide, and preserved in the temple of Dius Fidius (''Dion. Hal.'', 4, 59); a treaty with the Sabines, in the time of the kings (''Hor.'', ''Epist.'', 2, 1, 25); the treaty with Carthage in the first year of the republic (''Polyb.'', 3, 22) (and here his negligence is without excuse; for, even though the document itself might have perished before his time, he could have",
+   "c2s1": "found the translation of it in Polybius, if he had consulted him before he began to narrate the Punic wars); and, finally, the treaty with Porsenna, which was known to Pliny (34, 14). He does not, therefore, found his narrative upon contemporary records, but avowedly draws his materials from the works of earlier annalists, such as Fabius Pictor, Calpurnius Piso, Valerius Antias, Licinius Macer, Ælius Tubero, and reposes upon their authority. As long as his guides agree in the main points of their story, he follows them without fear or doubt. When they openly contradict each other, especially on questions of names or dates, then he sometimes honestly confesses the difficulty, and acknowledges in general terms the uncertainty of the history of the first centuries of the city. But very many discrepances less flagrant, and even some as important as those which he has specified, he passes over without notice; and yet we know",
+   "c2s2": "with certainty that they existed, because they appear in the narrative of Dionysius, who drew from the same authorities as Livy. But, though the course of his narrative is sometimes checked by the conflict of external testimony, he is never induced to pause, or doubt, by any internal difficulty, any inconsistency or contradiction, or perplexity in the received story. Nothing less than a miracle is too strange for his acquiescence. It is evident that he has bestowed no labour upon examining the probability of the events which he relates, or investigating their connexion as causes and effects.—There are also sufficient proofs that he wrote hastily and even carelessly. He sometimes mentions incidentally, in a subsequent part of his history, circumstances which he has omitted in their proper place. Thus it is only by his remarks on the proposal for communicating the dignities of pontiff and augur to the plebeians (10, 6) that we learn from him that Ramnes, Tatienses, and Luceres were names of the ancient tribes. He sometimes repeats",
+   "c2s3": "(35, 21 and 39), sometimes contradicts himself (30, 22, and 34, 44). It is an instance and proof of both his carelessness and his want of familiarity with the antiquities of his country, that, though he expressly informs us that till a very short time before the capture of the city, the Roman way of fighting was in close phalanx, with long spears, yet in no description of a battle does he allude to such tactics, but commonly uses of the older times the terms which relate to the more modern structure of the Roman army. We cannot, therefore, feel assured that he always represented accurately the statements of the older annalists from whom he takes his materials.—Any errors, however, which might arise from these causes, would be single and detached, could bear but a very small ratio to the bulk of the history, and would not affect its general spirit. But the very tone and manner of Livy’s work, however great may be his powers of description, however lucid his style of narrative, however much he may dazzle the imagination or interest",
+   "c2s4": "the feelings of his readers, are a warning against implicit belief. He excelled in narration and in the eloquent expression of excited feelings, and he obviously delighted in the exercise of his genius. In reporting the traditions of the early ages of Rome, he seems less desirous to ascertain the truth than to array the popular story in the most attractive garb. He is not so much an historian as a poet. As the history advances and the truth of facts is better ascertained, he is of course compelled to record them with greater fidelity; but still his whole work is a triumphal celebration of the heroic spirit and military glory of Rome. Here, then, is a disturbing force which has borne him away from the strict line of historical truth. To this desire of exalting the glory of his country (and, no doubt, to a similar impulse actuating those from whom he copied) we must ascribe the singular phenomena which appear on the face of the history, that,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15697,
+    "output_tokens": 2966,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LIVIUS.||LIVIUS.}}</noinclude>''Misc. Works'', vol. 4, p. 427.)—In addition, then, to the first ten books of Livy’s history, we have from the 21st to the 45th books, both inclusive; though from the 40th to the 45th they are full of lacunæ. We possess also some fragments, and among them one of the 91st book, discovered in 1772, in a palimpsest manuscript in the Vatican library. This last-mentioned fragment was first published by Bruns (''Hamburg'', 1773), and afterward by Kreyssig (''Chemnitz'', 1807). There also exist brief epitomes of the lost books, as well as of those which have come down to us. They have been frequently supposed, though without sufficient reason, to have been compiled by Florus. We have, however, only epitomes of 140 books; but it has been satisfactorily shown by Sigonius and Drakenborch (''ad Liv.'', ''Epit.'', 136), that the epitomes of the 136th and 137th books have been lost, and that the epitome of the 136th book, as it is called, is in reality the epitome of the 138th.—With the aid of this collection of epitomes, and that of other ancient writers, both Greek and Latin, Freinshemius, a learned German scholar of the 17th century, composed a collection of supplements to replace the books that are lost. He has imitated admirably the style and general manner of Livy, and has displayed great care and accuracy in citing his authorities.—Many hopes have been entertained, at various periods, of recovering the lost books of Livy’s work, but they appear at last to have been put to rest. Erpenius and others stated once that there was a translation of them in Arabic, but none such has ever been discovered.—Tacitus (''Ann.'', 4, 34) and Seneca (''Suasor.'', 7), among the later Roman writers, speak in the highest terms of the beauty of Livy’s style, and of the fidelity of his history; praises which have been constantly repeated by modern writers. But, while most will be ready to admit that his style is eloquent, his narrative clear, and his powers of description great and striking, it can scarcely be denied that he was deficient in the first and most important requisites of a faithful historian, a love of truth, diligence and care in consulting authorities, and a patient and pains-taking examination of conflicting testimonies. Livy made very little use even of such inscriptions and public documents as were within his reach. He appeals, indeed, to the treaty of Spurius Cassius with the Latins, engraven on a column of brass (2, 33); but in the notable instance of the inscription on the Spolia Opima of Cornelius Cossus, preserved in the temple of Jupiter Feretrius, which was at variance with the received Fasti (or register of magistrates) and the common accounts of historians, he does not appear to have had the curiosity to examine the monument itself, but is content with repeating the report of Augustus Cæsar (4, 20). This is one of the few passages in which he descends to a critical comparison of evidence and authorities; and it will serve as a proof how little expert he was in that art of an historian, and how little he valued its results: for, though in his digression he professes to believe in the superior authority of the inscription, in the main course of his narrative he follows the beaten track of writers who had gone before him. He makes no mention of other monuments which we know to have existed; the brazen column in the temple of the Aventine Diana, on which was engraven the treaty of Servius Tullius with the Latins, with the names of the tribes who were members of the league (''Dion. Hal.'', 4, 26); the treaty of Tarquinius Superbus with Gabii, written on a bull’s hide, and preserved in the temple of Dius Fidius (''Dion. Hal.'', 4, 59); a treaty with the Sabines, in the time of the kings (''Hor.'', ''Epist.'', 2, 1, 25); the treaty with Carthage in the first year of the republic (''Polyb.'', 3, 22) (and here his negligence is without excuse; for, even though the document itself might have perished before his time, he could have found the translation of it in Polybius, if he had consulted him before he began to narrate the Punic wars); and, finally, the treaty with Porsenna, which was known to Pliny (34, 14). He does not, therefore, found his narrative upon contemporary records, but avowedly draws his materials from the works of earlier annalists, such as Fabius Pictor, Calpurnius Piso, Valerius Antias, Licinius Macer, Ælius Tubero, and reposes upon their authority. As long as his guides agree in the main points of their story, he follows them without fear or doubt. When they openly contradict each other, especially on questions of names or dates, then he sometimes honestly confesses the difficulty, and acknowledges in general terms the uncertainty of the history of the first centuries of the city. But very many discrepances less flagrant, and even some as important as those which he has specified, he passes over without notice; and yet we know with certainty that they existed, because they appear in the narrative of Dionysius, who drew from the same authorities as Livy. But, though the course of his narrative is sometimes checked by the conflict of external testimony, he is never induced to pause, or doubt, by any internal difficulty, any inconsistency or contradiction, or perplexity in the received story. Nothing less than a miracle is too strange for his acquiescence. It is evident that he has bestowed no labour upon examining the probability of the events which he relates, or investigating their connexion as causes and effects.—There are also sufficient proofs that he wrote hastily and even carelessly. He sometimes mentions incidentally, in a subsequent part of his history, circumstances which he has omitted in their proper place. Thus it is only by his remarks on the proposal for communicating the dignities of pontiff and augur to the plebeians (10, 6) that we learn from him that Ramnes, Tatienses, and Luceres were names of the ancient tribes. He sometimes repeats (35, 21 and 39), sometimes contradicts himself (30, 22, and 34, 44). It is an instance and proof of both his carelessness and his want of familiarity with the antiquities of his country, that, though he expressly informs us that till a very short time before the capture of the city, the Roman way of fighting was in close phalanx, with long spears, yet in no description of a battle does he allude to such tactics, but commonly uses of the older times the terms which relate to the more modern structure of the Roman army. We cannot, therefore, feel assured that he always represented accurately the statements of the older annalists from whom he takes his materials.—Any errors, however, which might arise from these causes, would be single and detached, could bear but a very small ratio to the bulk of the history, and would not affect its general spirit. But the very tone and manner of Livy’s work, however great may be his powers of description, however lucid his style of narrative, however much he may dazzle the imagination or interest the feelings of his readers, are a warning against implicit belief. He excelled in narration and in the eloquent expression of excited feelings, and he obviously delighted in the exercise of his genius. In reporting the traditions of the early ages of Rome, he seems less desirous to ascertain the truth than to array the popular story in the most attractive garb. He is not so much an historian as a poet. As the history advances and the truth of facts is better ascertained, he is of course compelled to record them with greater fidelity; but still his whole work is a triumphal celebration of the heroic spirit and military glory of Rome. Here, then, is a disturbing force which has borne him away from the strict line of historical truth. To this desire of exalting the glory of his country (and, no doubt, to a similar impulse actuating those from whom he copied) we must ascribe the singular phenomena which appear on the face of the history, that,<noinclude><references/></noinclude>"
+}

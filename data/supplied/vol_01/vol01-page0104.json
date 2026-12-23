@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 104,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n103",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n103",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1347,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     27,
+     6,
+     2619,
+     222
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     222,
+     1388,
+     1177
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     1177,
+     1388,
+     2257
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     2257,
+     1388,
+     3331
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     27,
+     3331,
+     1388,
+     4398
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     222,
+     2619,
+     1016
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1016,
+     2619,
+     1500
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1500,
+     2619,
+     2304
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2304,
+     2619,
+     3166
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3166,
+     2619,
+     3861
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3861,
+     2619,
+     4398
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AGRARIÆ LEGES.||AGRARIÆ LEGES.}}",
+   "c1s1": "a protection against the incursions of an enemy; thirdly, to augment their population; fourthly, to free the city of Rome from an excess of inhabitants; fifthly, to quiet seditions; and, sixthly, to reward their veteran soldiers. These reasons abundantly appear in all the best ancient authorities. In the later periods of the republic, a principal motive for establishing colonies was to have the means of disposing of soldiers, and rewarding them with donations of lands; and such colonies were, on this account, denominated ''military'' colonies. Now, for whichever of these causes a colony was to be established, it was necessary that some law respecting it should be passed either by the senate or people. This law in either case was called ''lex agraria'', an agrarian law, which will now be explained.—An agrarian law contained various provisions; it described the land which was to be divided, and the class-",
+   "c1s2": "es of people among whom, and their numbers, and by whom, and in what manner, and by what bounds, the territory was to be parcelled out. The mode of dividing the lands, as far as we now understand it, was twofold; either a Roman population was distributed over the particular territory, without any formal erection of a colony, or general grants of land were made to such citizens as were willing to form a colony there. The lands which were thus distributed were of different descriptions, which we must keep in mind in order to have a just conception of the operation of the agrarian laws. They were either lands taken from an enemy, and not actually treated by the government as public property; or public lands which had been artfully and clandestinely taken possession of by rich and powerful individuals; or, lastly, lands which were bought with money from the public treasury, for the purpose of being distributed. Now all such agrarian laws as comprehended either lands of the enemy, or those which were treated and occupied as public property, or those which had been bought",
+   "c1s3": "with the public money, were carried into effect without any public commotions; but those which operated to disturb the rich and powerful citizens in the possession of the lands which they unjustly occupied, and to place colonists (or settlers) on them, were never promulgated without creating great disturbances. The first law of this kind was proposed by Spurius Cassius; and the same measure was afterward attempted by the tribunes of the commons almost every year, but was as constantly defeated by various artifices of the nobles; it was, however, at length passed It appears, both from Dionysius and Varro, that, at first, Romulus allotted two ''jugera'' (about 1¼ acres) of the public lands to each man; then Numa divided the lands which Romulus had taken in war, and also a portion of the other public lands; afterward Tullus divided those lands which Romulus and Numa had appropriated to the private expenses of the regal government; then Servius distributed among those who had recently become citizens, certain lands which had been taken",
+   "c1s4": "from the Veientes, the Cærites and Tarquinii; and, upon the expulsion of the kings, it appears that the lands of Tarquinius Superbus, with the exception of the Campus Martius, were, by a decree of the senate, granted to the people. After this period, as the republic, by means of its continual wars, received continual accessions of conquered lands, those lands were either occupied by colonists or remained public property, until the period when Spurius Cassius, twenty-four years after the expulsion of the kings, proposed a law (already mentioned) by which one part of the land taken from the Hernici was allotted to the Latins, and the other part to the Roman people; but as this law comprehended certain lands which he accused private persons of having taken from the public, and as the senate also opposed him, he could not accomplish the passage of it. This, according to Livy, was the first proposal of an agrarian law, of which, he adds, not one was ever proposed, down to the period of his re-",
+   "c2s1": "membrance, without very great public commotions Dionysius informs us, farther, that this public land, by the negligence of the magistrates, had been suffered to fall into the possession of rich men; but that, notwithstanding this, a division of the lands would have taken place under this law, if Cassius had not included among the receivers of the bounty the Latins and the Hernici, whom he had but a little while before made citizens. After much debate in the senate on this subject, a decree was passed to the following effect: that commissioners, called ''decemvirs'' (''ten'' in number), appointed from among the persons of consular rank, should mark out, by boundaries, the public lands, and should designate how much was to be let out, and how much was",
+   "c2s2": "to be distributed among the common people; that, if any land had been acquired by joint services in war, it should be divided, according to treaty, with those allies who had been admitted to citizenship; and that the choice of the commissioners, the appointment of the lands, and all other things relating to this subject, should be committed to the care of the succeeding consuls. Seventeen years after this, there was a vehement contest about the division, which the tribunes",
+   "c2s3": "proposed to make, of lands then unjustly occupied by the rich men; and, three years after that, a similar attempt on the part of the tribunes, would, according to Livy, have produced a ferocious controversy, had it not been for Quintus Fabius. Some years after this, the tribunes proposed another law of the same kind, by which the estates of a great part of the nobles would have been seized to the public use; but it was stopped in its progress. Appian says, that the nobles and rich men, partly by getting possession of the public lands, partly by buying out the shares of indigent owners, had made themselves owners of all the lands in Italy, and had thus, by degrees, accomplished the removal of the common people from their possessions. This abuse stimulated Tiberius Gracchus to revive the Licinian",
+   "c2s4": "law, which prohibited any individual from holding more than 500 ''jugera'', or about 350 acres of land; and would, consequently, compel the owners to relinquish all the surplus to the use of the public; but Gracchus proposed that the owners should be paid the value of the lands relinquished. The law, however, did not operate to any great extent, and, after having cost the Gracchi their lives, was by degrees rendered wholly inoperative. After this period, various other Agrarian laws were attempted, and with various success, according to the nature of their provisions and the temper of the times in which they were proposed. One of the most remarkable was that of Rullus, which gave occasion to the celebrated oration against him by Cicero, who prevailed upon the people to reject the law.—From a careful consideration of these laws, and",
+   "c2s5": "the others of the same kind, on which we have not commented, it is apparent that the whole object of the Roman agrarian laws was, the lands belonging to the state, the public lands or national domains, which, as already observed, were acquired by conquest or treaty, and, we may add also, by confiscations or direct seizures of private estates by different factions, either for lawful or unlawful causes; of the last of which we have a well-known example in the time of Sylla’s proscriptions. The lands thus claimed by the public became naturally a subject of extensive speculation with the wealthy capitalists, both among the nobles and other classes. In our own times, we have seen, du-",
+   "c2s6": "ring the revolution in France, the confiscation of the lands belonging to the clergy, the nobility, and emigrants, lead to similar results. The sales and purchases of lands by virtue of the agrarian laws of Rome, under the various complicated circumstances which must ever exist in such cases, and the attempts by the government to resume or regrant such as had been sold, whether by right or by wrong, especially after a purchaser had been long in possession, under a title"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15152,
+    "output_tokens": 3056,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AGRARIÆ LEGES.||AGRARIÆ LEGES.}}</noinclude>a protection against the incursions of an enemy; thirdly, to augment their population; fourthly, to free the city of Rome from an excess of inhabitants; fifthly, to quiet seditions; and, sixthly, to reward their veteran soldiers. These reasons abundantly appear in all the best ancient authorities. In the later periods of the republic, a principal motive for establishing colonies was to have the means of disposing of soldiers, and rewarding them with donations of lands; and such colonies were, on this account, denominated ''military'' colonies. Now, for whichever of these causes a colony was to be established, it was necessary that some law respecting it should be passed either by the senate or people. This law in either case was called ''lex agraria'', an agrarian law, which will now be explained.—An agrarian law contained various provisions; it described the land which was to be divided, and the classes of people among whom, and their numbers, and by whom, and in what manner, and by what bounds, the territory was to be parcelled out. The mode of dividing the lands, as far as we now understand it, was twofold; either a Roman population was distributed over the particular territory, without any formal erection of a colony, or general grants of land were made to such citizens as were willing to form a colony there. The lands which were thus distributed were of different descriptions, which we must keep in mind in order to have a just conception of the operation of the agrarian laws. They were either lands taken from an enemy, and not actually treated by the government as public property; or public lands which had been artfully and clandestinely taken possession of by rich and powerful individuals; or, lastly, lands which were bought with money from the public treasury, for the purpose of being distributed. Now all such agrarian laws as comprehended either lands of the enemy, or those which were treated and occupied as public property, or those which had been bought with the public money, were carried into effect without any public commotions; but those which operated to disturb the rich and powerful citizens in the possession of the lands which they unjustly occupied, and to place colonists (or settlers) on them, were never promulgated without creating great disturbances. The first law of this kind was proposed by Spurius Cassius; and the same measure was afterward attempted by the tribunes of the commons almost every year, but was as constantly defeated by various artifices of the nobles; it was, however, at length passed It appears, both from Dionysius and Varro, that, at first, Romulus allotted two ''jugera'' (about 1¼ acres) of the public lands to each man; then Numa divided the lands which Romulus had taken in war, and also a portion of the other public lands; afterward Tullus divided those lands which Romulus and Numa had appropriated to the private expenses of the regal government; then Servius distributed among those who had recently become citizens, certain lands which had been taken from the Veientes, the Cærites and Tarquinii; and, upon the expulsion of the kings, it appears that the lands of Tarquinius Superbus, with the exception of the Campus Martius, were, by a decree of the senate, granted to the people. After this period, as the republic, by means of its continual wars, received continual accessions of conquered lands, those lands were either occupied by colonists or remained public property, until the period when Spurius Cassius, twenty-four years after the expulsion of the kings, proposed a law (already mentioned) by which one part of the land taken from the Hernici was allotted to the Latins, and the other part to the Roman people; but as this law comprehended certain lands which he accused private persons of having taken from the public, and as the senate also opposed him, he could not accomplish the passage of it. This, according to Livy, was the first proposal of an agrarian law, of which, he adds, not one was ever proposed, down to the period of his remembrance, without very great public commotions Dionysius informs us, farther, that this public land, by the negligence of the magistrates, had been suffered to fall into the possession of rich men; but that, notwithstanding this, a division of the lands would have taken place under this law, if Cassius had not included among the receivers of the bounty the Latins and the Hernici, whom he had but a little while before made citizens. After much debate in the senate on this subject, a decree was passed to the following effect: that commissioners, called ''decemvirs'' (''ten'' in number), appointed from among the persons of consular rank, should mark out, by boundaries, the public lands, and should designate how much was to be let out, and how much was to be distributed among the common people; that, if any land had been acquired by joint services in war, it should be divided, according to treaty, with those allies who had been admitted to citizenship; and that the choice of the commissioners, the appointment of the lands, and all other things relating to this subject, should be committed to the care of the succeeding consuls. Seventeen years after this, there was a vehement contest about the division, which the tribunes proposed to make, of lands then unjustly occupied by the rich men; and, three years after that, a similar attempt on the part of the tribunes, would, according to Livy, have produced a ferocious controversy, had it not been for Quintus Fabius. Some years after this, the tribunes proposed another law of the same kind, by which the estates of a great part of the nobles would have been seized to the public use; but it was stopped in its progress. Appian says, that the nobles and rich men, partly by getting possession of the public lands, partly by buying out the shares of indigent owners, had made themselves owners of all the lands in Italy, and had thus, by degrees, accomplished the removal of the common people from their possessions. This abuse stimulated Tiberius Gracchus to revive the Licinian law, which prohibited any individual from holding more than 500 ''jugera'', or about 350 acres of land; and would, consequently, compel the owners to relinquish all the surplus to the use of the public; but Gracchus proposed that the owners should be paid the value of the lands relinquished. The law, however, did not operate to any great extent, and, after having cost the Gracchi their lives, was by degrees rendered wholly inoperative. After this period, various other Agrarian laws were attempted, and with various success, according to the nature of their provisions and the temper of the times in which they were proposed. One of the most remarkable was that of Rullus, which gave occasion to the celebrated oration against him by Cicero, who prevailed upon the people to reject the law.—From a careful consideration of these laws, and the others of the same kind, on which we have not commented, it is apparent that the whole object of the Roman agrarian laws was, the lands belonging to the state, the public lands or national domains, which, as already observed, were acquired by conquest or treaty, and, we may add also, by confiscations or direct seizures of private estates by different factions, either for lawful or unlawful causes; of the last of which we have a well-known example in the time of Sylla’s proscriptions. The lands thus claimed by the public became naturally a subject of extensive speculation with the wealthy capitalists, both among the nobles and other classes. In our own times, we have seen, during the revolution in France, the confiscation of the lands belonging to the clergy, the nobility, and emigrants, lead to similar results. The sales and purchases of lands by virtue of the agrarian laws of Rome, under the various complicated circumstances which must ever exist in such cases, and the attempts by the government to resume or regrant such as had been sold, whether by right or by wrong, especially after a purchaser had been long in possession, under a title<noinclude><references/></noinclude>"
+}

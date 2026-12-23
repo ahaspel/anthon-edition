@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 998,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n997",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n997",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1224,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     197,
+     141,
+     2616,
+     211
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     211,
+     1405,
+     1219
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     1219,
+     1405,
+     1921
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     1921,
+     1405,
+     2571
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     2571,
+     1405,
+     3164
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     3164,
+     1405,
+     4129
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     197,
+     4129,
+     1405,
+     4391
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     211,
+     2616,
+     1275
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     1275,
+     2616,
+     2355
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     2355,
+     2616,
+     3378
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     3378,
+     2616,
+     4391
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAR||PAR}}",
+   "c1s1": "Grecian sculptors, and celebrated for its whiteness by Pindar (''Nem.'', 4, 262) and by Theocritus (6, 38). We collected several specimens: in breaking them we observed the same whiteness and brilliant fracture which characterizes the marble of Naxos, but with a particular distinction before mentioned, the Parian marble being harder, having a closer grain, and a less foliated texture. Three different stages of crystallization may be observed, by comparing the three different kinds of marble dug at Carrara in Italy, in Paros, and in Naxos: the Carrara marble being milk-white, and less crystalline than the Parian; and the Parian whiter, and less crystallized than the Naxian.” (''Clarke’s Travels'', vol. 6, p. 133, ''seqq.'', ''Lond. ed.'')—Parian marble has been frequently confounded not only with Carrara marble, but also with alabaster, though differing altogether in nature from the latter substance, and in character from the former. The",
+   "c1s2": "true Parian marble has generally somewhat of a faint bluish tinge among the white, and often has blue veins in different parts of it. (''Elme’s Dict. of the Fine Arts, s. v.'')\n\n{{sc|Parrhasĭi}}, a people of Arcadia, apparently on the Laconian frontier; but the extent and position of their territory is not precisely determined. Thucydides says their district was under the subjection of Mantinea, and near Sciritis of Laconia (5, 33). But Pausanias seems rather to assign the Parrhasii a more western situation; for he names as their towns Lycosura, Thocnias, Trapezus, Acacesium, Macarea, and Dasea, all of which were to the west and northwest of",
+   "c1s3": "Megalopolis. (''Cramer’s Anc. Greece'', vol. 3, p. 350.)\n\n{{sc|Parrhasĭus}}, a celebrated painter, son and pupil of Evenor, and a native of Ephesus, but who became eventually a citizen of Athens, having been presented with the freedom of that place. (''Plut.'', ''Vit. Thes.'', 4.—''Junius'', ''Catal.'', p. 142.) The period when he flourished admits of some discussion. From a passage in Pliny (35, 9, 36) it would appear to have been about the 96th Olympiad; and Quintilian (12, 10) places Parrhasius and Zeuxis about the time of the Peloponnesian war, producing, in support of this opinion, the well-known conversation of the former artist",
+   "c1s4": "with Socrates. (''Xen.'', ''Mem.'', 3, 10.) Now Socrates died in the first year of the 95th Olympiad, and this date fully accords with the year to which Parrhasius is assigned by Pliny. (''Sillig'', ''Dict. Art.'', ''s. v.'')—Parrhasius raised the art of painting to perfection in all that is exalted and essential. He compared his three great predecessors with one another, rejected what was exceptionable, and adopted what was admirable in each. The classic invention of Polygnotus, the magic tone of Apollodorus, and the exquisite design of Zeuxis, were all united in the works of Parrhasius;",
+   "c1s5": "what they had produced in practice, he reduced to theory. He so circumscribed and defined, says Quintilian (12, 10), all the powers and objects of art, that he was termed the legislator: and all contemporary and subsequent artists adopted his standard of divine and heroic proportions. Parrhasius gave, in fact, to the divine and heroic character in painting what Polycletus had given to the human in sculpture, by his Doryphorus, namely, a canon of proportion. Phidias had discovered in the nod of the Homeric Jupiter the characteristic of majesty, ''inclination of the head:'' this hinted to him a higher elevation of the neck behind, a bolder protrusion of the front, and the increased perpendicular of the profile. To this conception Parrhasius fixed a maximum; that point from which descends the ultimate line of celestial beauty, the angle within which moves whatever is inferior, beyond which what is portentous.—Parrhasius himself was aware of his own",
+   "c1s6": "ability: he assumed the appellation of the “''Elegant''” (Ἁβροδίαιτος), and styled himself the “Prince of Painters.” He also wrote an epigram upon himself (''Athen.'', 12, p. 543), in which he proclaimed his birth-",
+   "c2s1": "place, celebrated his father, and pretended that in himself the art of painting had attained to perfection. He likewise declared himself to be descended from Apollo, and carried his arrogance so far as to dedicate his own portrait in a temple as Mercury, and thus receive the adoration of the multitude. (''Themist.'', 14.) He wore a purple robe and a golden garland; he carried a staff wound round with tendrils of gold, and his sandals were bound with golden straps. (''Ælian'', ''V. H.'', 9, 11.) It appears, therefore, that Pliny was right in styling him the most insolent and most arrogant of artists. (''Pliny'', 35, 10, 36.) The branch of art in which Parrhasius eminently excelled was a beautiful outline, as well in form as execution, particularly in the extremities, for, says Pliny, when compared with himself, the intermediate parts were inferior. The fault here censured consisted, according to Fuseli, in an affectation of smoothness bordering on insipidity, in something effeminately voluptuous, which absorbed",
+   "c2s2": "the character of his bodies and the idea of elastic vigour; and this Euphranor seems to have hinted at, when, on comparing his own Theseus with that of Parrhasius, he pronounced the Ionian’s to have fed on roses, his own on beef: emasculate softness was not, in his opinion, the proper companion of the contour, nor flowery freshness of colour an adequate substitute for the sterner tints of heroic form. One of the most celebrated works of Parrhasius was his allegorical figure of the Athenian people or Demos. Pliny says that it represented and expressed, in an equal degree, all the good and bad qualities of the Athenians at the same time; one might trace the changeable, the irritable, the kind, the unjust, the forgiving, the vain-glorious, the proud, the humble, the fierce, and the timid. How all these contrasting and counteracting qualities could have been represented at the same time, it is difficult to conceive. If we are to suppose it to have been a single figure, it is very certain that it could not have been such as Pliny has described it; for, except",
+   "c2s3": "by symbols, it is totally incompatible with the means of art. “We know,” observes Fuseli, “that the personification of the Athenian Demos was an object of sculpture, and that its images by Lyson and Leochares were publicly set up; but there is no clew to decide whether they preceded or followed the conceit of Parrhasius.” Pliny enumerates many other works of this eminent painter; and he mentions a contest between him and Timanthes of Cythnus, in which the former was beaten. The subject of the picture was the contest between Ulysses and Ajax: and the proud painter, indignant at the decision of the judges, is said to have remarked, that the unfortunate son of Telamon was for a second time, in the same cause, defeated by an unworthy rival. (''Athenæus'', 12, p. 543.) Pliny records also a trial of skill between Parrhasius and Zeuxis (''vid.'' Zeuxis), in which the latter allowed his grapes to have been surpassed by the curtain of the former: “this contest,” remarks Fuseli, “if not a",
+   "c2s4": "frolic, was an effort of puerile dexterity.”—The story told by Seneca of Parrhasius having crucified an old Olynthian captive when about to paint a “Prometheus chained,” that he might seize from nature the true expression of bodily agony, cannot relate to this Parrhasius, and is probably a fiction: it is nowhere to be found but in the “Controversies” (5, 10) of the preceptor of Nero. Olynthus was taken by Philip in the second year of the 108th Olympiad, or B.C. 347, which is nearly half a century later than the latest accounts we have of Parrhasius. (''Encycl. Us. Knowl.'', vol. 17, p. 287.—''Sillig'', ''Dict. Art.'', ''s. v.''—''Fuseli'', ''Lecture on Ancient Art'', p. 40, ''seqq.'')\n\n{{sc|Parthenĭæ}}, a name given at one period to a certain class of persons at Sparta, whose history is as follows: The absence from home to which the Lacedæmonians had bound themselves, during the first Messenian war (''vid.'' Messenia), became, by the pro-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 13917,
+    "output_tokens": 3854,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAR||PAR}}</noinclude>Grecian sculptors, and celebrated for its whiteness by Pindar (''Nem.'', 4, 262) and by Theocritus (6, 38). We collected several specimens: in breaking them we observed the same whiteness and brilliant fracture which characterizes the marble of Naxos, but with a particular distinction before mentioned, the Parian marble being harder, having a closer grain, and a less foliated texture. Three different stages of crystallization may be observed, by comparing the three different kinds of marble dug at Carrara in Italy, in Paros, and in Naxos: the Carrara marble being milk-white, and less crystalline than the Parian; and the Parian whiter, and less crystallized than the Naxian.” (''Clarke’s Travels'', vol. 6, p. 133, ''seqq.'', ''Lond. ed.'')—Parian marble has been frequently confounded not only with Carrara marble, but also with alabaster, though differing altogether in nature from the latter substance, and in character from the former. The true Parian marble has generally somewhat of a faint bluish tinge among the white, and often has blue veins in different parts of it. (''Elme’s Dict. of the Fine Arts, s. v.'')\n\n{{sc|Parrhasĭi}}, a people of Arcadia, apparently on the Laconian frontier; but the extent and position of their territory is not precisely determined. Thucydides says their district was under the subjection of Mantinea, and near Sciritis of Laconia (5, 33). But Pausanias seems rather to assign the Parrhasii a more western situation; for he names as their towns Lycosura, Thocnias, Trapezus, Acacesium, Macarea, and Dasea, all of which were to the west and northwest of Megalopolis. (''Cramer’s Anc. Greece'', vol. 3, p. 350.)\n\n{{sc|Parrhasĭus}}, a celebrated painter, son and pupil of Evenor, and a native of Ephesus, but who became eventually a citizen of Athens, having been presented with the freedom of that place. (''Plut.'', ''Vit. Thes.'', 4.—''Junius'', ''Catal.'', p. 142.) The period when he flourished admits of some discussion. From a passage in Pliny (35, 9, 36) it would appear to have been about the 96th Olympiad; and Quintilian (12, 10) places Parrhasius and Zeuxis about the time of the Peloponnesian war, producing, in support of this opinion, the well-known conversation of the former artist with Socrates. (''Xen.'', ''Mem.'', 3, 10.) Now Socrates died in the first year of the 95th Olympiad, and this date fully accords with the year to which Parrhasius is assigned by Pliny. (''Sillig'', ''Dict. Art.'', ''s. v.'')—Parrhasius raised the art of painting to perfection in all that is exalted and essential. He compared his three great predecessors with one another, rejected what was exceptionable, and adopted what was admirable in each. The classic invention of Polygnotus, the magic tone of Apollodorus, and the exquisite design of Zeuxis, were all united in the works of Parrhasius; what they had produced in practice, he reduced to theory. He so circumscribed and defined, says Quintilian (12, 10), all the powers and objects of art, that he was termed the legislator: and all contemporary and subsequent artists adopted his standard of divine and heroic proportions. Parrhasius gave, in fact, to the divine and heroic character in painting what Polycletus had given to the human in sculpture, by his Doryphorus, namely, a canon of proportion. Phidias had discovered in the nod of the Homeric Jupiter the characteristic of majesty, ''inclination of the head:'' this hinted to him a higher elevation of the neck behind, a bolder protrusion of the front, and the increased perpendicular of the profile. To this conception Parrhasius fixed a maximum; that point from which descends the ultimate line of celestial beauty, the angle within which moves whatever is inferior, beyond which what is portentous.—Parrhasius himself was aware of his own ability: he assumed the appellation of the “''Elegant''” (Ἁβροδίαιτος), and styled himself the “Prince of Painters.” He also wrote an epigram upon himself (''Athen.'', 12, p. 543), in which he proclaimed his birthplace, celebrated his father, and pretended that in himself the art of painting had attained to perfection. He likewise declared himself to be descended from Apollo, and carried his arrogance so far as to dedicate his own portrait in a temple as Mercury, and thus receive the adoration of the multitude. (''Themist.'', 14.) He wore a purple robe and a golden garland; he carried a staff wound round with tendrils of gold, and his sandals were bound with golden straps. (''Ælian'', ''V. H.'', 9, 11.) It appears, therefore, that Pliny was right in styling him the most insolent and most arrogant of artists. (''Pliny'', 35, 10, 36.) The branch of art in which Parrhasius eminently excelled was a beautiful outline, as well in form as execution, particularly in the extremities, for, says Pliny, when compared with himself, the intermediate parts were inferior. The fault here censured consisted, according to Fuseli, in an affectation of smoothness bordering on insipidity, in something effeminately voluptuous, which absorbed the character of his bodies and the idea of elastic vigour; and this Euphranor seems to have hinted at, when, on comparing his own Theseus with that of Parrhasius, he pronounced the Ionian’s to have fed on roses, his own on beef: emasculate softness was not, in his opinion, the proper companion of the contour, nor flowery freshness of colour an adequate substitute for the sterner tints of heroic form. One of the most celebrated works of Parrhasius was his allegorical figure of the Athenian people or Demos. Pliny says that it represented and expressed, in an equal degree, all the good and bad qualities of the Athenians at the same time; one might trace the changeable, the irritable, the kind, the unjust, the forgiving, the vain-glorious, the proud, the humble, the fierce, and the timid. How all these contrasting and counteracting qualities could have been represented at the same time, it is difficult to conceive. If we are to suppose it to have been a single figure, it is very certain that it could not have been such as Pliny has described it; for, except by symbols, it is totally incompatible with the means of art. “We know,” observes Fuseli, “that the personification of the Athenian Demos was an object of sculpture, and that its images by Lyson and Leochares were publicly set up; but there is no clew to decide whether they preceded or followed the conceit of Parrhasius.” Pliny enumerates many other works of this eminent painter; and he mentions a contest between him and Timanthes of Cythnus, in which the former was beaten. The subject of the picture was the contest between Ulysses and Ajax: and the proud painter, indignant at the decision of the judges, is said to have remarked, that the unfortunate son of Telamon was for a second time, in the same cause, defeated by an unworthy rival. (''Athenæus'', 12, p. 543.) Pliny records also a trial of skill between Parrhasius and Zeuxis (''vid.'' Zeuxis), in which the latter allowed his grapes to have been surpassed by the curtain of the former: “this contest,” remarks Fuseli, “if not a frolic, was an effort of puerile dexterity.”—The story told by Seneca of Parrhasius having crucified an old Olynthian captive when about to paint a “Prometheus chained,” that he might seize from nature the true expression of bodily agony, cannot relate to this Parrhasius, and is probably a fiction: it is nowhere to be found but in the “Controversies” (5, 10) of the preceptor of Nero. Olynthus was taken by Philip in the second year of the 108th Olympiad, or B.C. 347, which is nearly half a century later than the latest accounts we have of Parrhasius. (''Encycl. Us. Knowl.'', vol. 17, p. 287.—''Sillig'', ''Dict. Art.'', ''s. v.''—''Fuseli'', ''Lecture on Ancient Art'', p. 40, ''seqq.'')\n\n{{sc|Parthenĭæ}}, a name given at one period to a certain class of persons at Sparta, whose history is as follows: The absence from home to which the Lacedæmonians had bound themselves, during the first Messenian war (''vid.'' Messenia), became, by the pro-<noinclude><references/></noinclude>"
+}

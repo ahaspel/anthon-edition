@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 980,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n979",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n979",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1324,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     185,
+     0,
+     2714,
+     224
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     221,
+     1403,
+     1121
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1121,
+     1403,
+     2200
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     2200,
+     1403,
+     3174
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     3174,
+     1403,
+     4247
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     4247,
+     1403,
+     4400
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     224,
+     2714,
+     1288
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     1288,
+     2714,
+     2363
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     2363,
+     2714,
+     3281
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     3281,
+     2714,
+     4380
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAL||PALLADIUS.}}",
+   "c1s1": "lowed by Suidas, says it was not Diomede, but Agamemnon. The Argives, on the other hand, maintained that they had the true Palladium in their country (''Pausan.'', 2, 23); while Pausanias himself insists that Æneas carried off with him the true statue to Italy (''l. c.''). It was an established belief among the Romans that their city contained the real Palladium, and that it was preserved in the temple of Vesta. It was regarded as the fated pledge of the continuance of their empire, and not even the Pontifex Maximus was allowed to behold it. (''Ovid'', ''Fast.'', 6, 424, ''seqq.'') Hence on ancient gems we sometimes see Vesta represented with the Palladium. (''Maffei'', ''Gemm. Ant.'', p. 2, n. 76.) Herodian relates (1, 114), that when, in the reign of Commodus, the temple of Vesta was consumed, the Palladium was for the first time ex-",
+   "c1s2": "posed to public view, the Vestal Virgins having conveyed it through the Via Sacra to the palace of the emperor. This was the only instance of its having been disturbed since the time when Metellus the Pontifex rescued it from the flames on a similar occasion. (''Ovid'', ''Fast.'', ''l. c.'') In the reign of Elagabalus, however, that emperor, with daring impiety, caused the sacred statue to be brought into his bedchamber, πρὸς γάμον τῷ θεῷ. (''Herodian'', 5, 6, 8.)—In order to account for the Romans having the Palladium among them, it was pretended that Diomede had, in obedience to the will of heaven, restored it to Æneas when the latter had reached Italy; and that Æneas being engaged at the time in a sacrifice, an individual named Nautes had received the image, and hence the Nautian, not the Julian, family had the performance of the rites of Minerva. (''Varro'', ''ap. Serv. ad Virg.'', ''Æn.'', 2, 166.) This story deserves to be classed with another, which states, that the Ilienses were never deprived by the Greeks of the statue of Minerva, but concealed it in a",
+   "c1s3": "cavern until the period of the Mithradatic war, when it was discovered and sent to Rome by Fimbria. (''Serv.'', ''l. c.'')—From all that has been said, it would appear, that the ancient cities in general were accustomed to have tutelary images, which they held peculiarly sacred, and with which their safety was thought to be intimately connected; and as Pallas or Minerva was in an especial sense the “protectress of cities” (πολιοῦχος), it was but natural that many places should contend for the honour of having the true image of that goddess contained within its walls. (''Du Theil'', ''Mem. de l’Acad. des Inscr.'', &c., vol. 39, p. 238.—''Heyne'', ''Excurs.'', 9, ''ad Æn.'', 2.—''Spanheim'', ''ad Callim.'', ''H. in Lav. Pall.'', 39.)\n\n{{sc|Palladĭus}}, I. a sophist, a native of Methone, who lived in the time of Constantine the Great. He wrote Dissertations or Declamatory Essays, and also a work on the Roman festivals. (''Photius'', ''cod.'', 132, vol. 1,",
+   "c1s4": "p. 97, ''ed. Bekker.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 312.)—II. An eastern prelate and ecclesiastical writer, a native of Galatia, born about A.D. 368, and made bishop of Hellenopolis in Bithynia. He was ordained by Chrysostom, to whose party he attached himself, and, on the banishment of Chrysostom, fell under persecution, and, being obliged to withdraw from his see, retired to Italy, and took refuge at Rome. Some time after, venturing to return to the East, he was banished to Syene. Having regained his liberty, he resigned the see of Hellenopolis, and was appointed to the bishopric of Alexandrea. He is thought to have died A.D. 431. He wrote the “Lausiac History” about the year 421, which contains the lives of persons who were at that time eminent for their extraordinary austerities in Egypt and Palestine. It was called the “Lausiac History,” from Lausus, an officer in the imperial court at Constantinople, to whom it was dedicated. It is by no means certain whether Palladius, author of the “Lausiac History,” and Pal-",
+   "c1s5": "ladius, author of the “Life of Chrysostom,” were different persons, or one and the same. Dupin thinks",
+   "c2s1": "that these were the productions of the same individual; but Tillemont and Fabricius adopt the opposite opinion. The best edition of the history is that of Meursius, ''L. Bat.'', 1616. A work on the nations and Brahmins of India (Περὶ τῶν τῆς Ἰνδίας ἐθνῶν καὶ τῶν Βραχμάνων) is also ascribed to him by the MSS. It would appear, however, that the author of this book had been actually in India, which cannot be affirmed with any certainty of the anchoret Palladius. This latter work is given in the gnomologic Collection of Camerarius. An edition also appeared from the London press in 1665, 4to, and, with a new title-page merely, in 1668. The editor (Bissæus) speaks of the work as previously unedited, not knowing that it had already appeared in the Collection of Camerarius. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 34.)—III. A physician of Alexandrea, distinguished from other individuals of the same name by the appellation of Ἰατροσοφιστής. This title he is supposed to have gained by",
+   "c2s2": "having been a professor of medicine at Alexandrea. His age is very uncertain; but as he quotes Galen, and as he is several times mentioned by Rases, we may safely place him somewhere between the beginning of the third and the end of the ninth century A.D. Palladius wrote a commentary on the work of Hippocrates respecting Fractures, which has reached us in an imperfect state; but, in Freind’s opinion, what remains is enough to let us see that we have not lost much, the text being as full and as instructive as the annotations. He has left also Scholia on the sixth book of Epidemics; others, still unpublished, on the regimen to be observed in acute maladies, and a treatise on Fevers. The scholia on the Epidemics of Hippocrates has, like the work on Fractures, reached us only in part, but is more valuable. In it, according to Freind, he with great perspicuity and exactness illustrates not only Hippocrates, but also several passages of Galen. The treatise on Fevers is too short to be of much value, and almost the whole of it is to",
+   "c2s3": "be found in Galen, Aëtius, and Alexander Trallianus. A work on alchymy is also ascribed to him, but very probably the author of this last production has merely borrowed his name. The commentary is published with the works of Hippocrates. The scholia on the Epidemics have appeared in a Latin translation by Crassus, ''Basil'', 1581, 4to. The Greek text has lately been published, for the first time, by Dietz, in his “''Scholia in Hippocratem et Galenum'',” &c., ''Regiomont. Pruss.'', 1834, 2 vols. 8vo. The treatise on Fevers was edited, with a Latin version, by Chartier, ''Paris'', 1646, 4to; the last and best edition is by St. Bernard, ''Lugd. Bat.'', 1745, 8vo. The commentary on Fractures was translated into Latin by Santalbinus, and is inserted in the edition of Hippocrates by Fœsius, and in that of Hippocrates and Galen by Chartier. Dietz, in his preface, mentions another work",
+   "c2s4": "by Palladius, which he found in MS. in the library at Florence, consisting of Scholia on Galen’s work “''De Secta'',” which he intended to publish, but he found the MS. so corrupt that he was obliged to give it up. Palladius appears to have been well known to the Arabians, since, besides being quoted by Rases, he is mentioned, among other commentators on Hippocrates, by the unknown author of “''Philosoph. Biblioth.'',” quoted in Casiri, “''Biblioth. Arabico-Hisp. Escurial'',” vol. 1, p. 237. (''Encyclop. Use. Knowl.'', vol. 17, p. 171.—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 259.)—IV. Rutilius Taurus Æmilianus, the last of the Latin writers on agriculture. His work is entitled “''De Re Rustica'',” and is divided into fourteen books. It contains materials selected from earlier authors on this subject, and especially from Columella, who is often literally copied. Nevertheless, Palladius treats, in a much more exact manner than Columella, the respective heads of fruit-trees and kitchen-gardens, having followed in these the work of Gargilius Martialis."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 84,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14721,
+    "output_tokens": 3441,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAL||PALLADIUS.}}</noinclude>lowed by Suidas, says it was not Diomede, but Agamemnon. The Argives, on the other hand, maintained that they had the true Palladium in their country (''Pausan.'', 2, 23); while Pausanias himself insists that Æneas carried off with him the true statue to Italy (''l. c.''). It was an established belief among the Romans that their city contained the real Palladium, and that it was preserved in the temple of Vesta. It was regarded as the fated pledge of the continuance of their empire, and not even the Pontifex Maximus was allowed to behold it. (''Ovid'', ''Fast.'', 6, 424, ''seqq.'') Hence on ancient gems we sometimes see Vesta represented with the Palladium. (''Maffei'', ''Gemm. Ant.'', p. 2, n. 76.) Herodian relates (1, 114), that when, in the reign of Commodus, the temple of Vesta was consumed, the Palladium was for the first time exposed to public view, the Vestal Virgins having conveyed it through the Via Sacra to the palace of the emperor. This was the only instance of its having been disturbed since the time when Metellus the Pontifex rescued it from the flames on a similar occasion. (''Ovid'', ''Fast.'', ''l. c.'') In the reign of Elagabalus, however, that emperor, with daring impiety, caused the sacred statue to be brought into his bedchamber, πρὸς γάμον τῷ θεῷ. (''Herodian'', 5, 6, 8.)—In order to account for the Romans having the Palladium among them, it was pretended that Diomede had, in obedience to the will of heaven, restored it to Æneas when the latter had reached Italy; and that Æneas being engaged at the time in a sacrifice, an individual named Nautes had received the image, and hence the Nautian, not the Julian, family had the performance of the rites of Minerva. (''Varro'', ''ap. Serv. ad Virg.'', ''Æn.'', 2, 166.) This story deserves to be classed with another, which states, that the Ilienses were never deprived by the Greeks of the statue of Minerva, but concealed it in a cavern until the period of the Mithradatic war, when it was discovered and sent to Rome by Fimbria. (''Serv.'', ''l. c.'')—From all that has been said, it would appear, that the ancient cities in general were accustomed to have tutelary images, which they held peculiarly sacred, and with which their safety was thought to be intimately connected; and as Pallas or Minerva was in an especial sense the “protectress of cities” (πολιοῦχος), it was but natural that many places should contend for the honour of having the true image of that goddess contained within its walls. (''Du Theil'', ''Mem. de l’Acad. des Inscr.'', &c., vol. 39, p. 238.—''Heyne'', ''Excurs.'', 9, ''ad Æn.'', 2.—''Spanheim'', ''ad Callim.'', ''H. in Lav. Pall.'', 39.)\n\n{{sc|Palladĭus}}, I. a sophist, a native of Methone, who lived in the time of Constantine the Great. He wrote Dissertations or Declamatory Essays, and also a work on the Roman festivals. (''Photius'', ''cod.'', 132, vol. 1, p. 97, ''ed. Bekker.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 312.)—II. An eastern prelate and ecclesiastical writer, a native of Galatia, born about A.D. 368, and made bishop of Hellenopolis in Bithynia. He was ordained by Chrysostom, to whose party he attached himself, and, on the banishment of Chrysostom, fell under persecution, and, being obliged to withdraw from his see, retired to Italy, and took refuge at Rome. Some time after, venturing to return to the East, he was banished to Syene. Having regained his liberty, he resigned the see of Hellenopolis, and was appointed to the bishopric of Alexandrea. He is thought to have died A.D. 431. He wrote the “Lausiac History” about the year 421, which contains the lives of persons who were at that time eminent for their extraordinary austerities in Egypt and Palestine. It was called the “Lausiac History,” from Lausus, an officer in the imperial court at Constantinople, to whom it was dedicated. It is by no means certain whether Palladius, author of the “Lausiac History,” and Palladius, author of the “Life of Chrysostom,” were different persons, or one and the same. Dupin thinks that these were the productions of the same individual; but Tillemont and Fabricius adopt the opposite opinion. The best edition of the history is that of Meursius, ''L. Bat.'', 1616. A work on the nations and Brahmins of India (Περὶ τῶν τῆς Ἰνδίας ἐθνῶν καὶ τῶν Βραχμάνων) is also ascribed to him by the MSS. It would appear, however, that the author of this book had been actually in India, which cannot be affirmed with any certainty of the anchoret Palladius. This latter work is given in the gnomologic Collection of Camerarius. An edition also appeared from the London press in 1665, 4to, and, with a new title-page merely, in 1668. The editor (Bissæus) speaks of the work as previously unedited, not knowing that it had already appeared in the Collection of Camerarius. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 34.)—III. A physician of Alexandrea, distinguished from other individuals of the same name by the appellation of Ἰατροσοφιστής. This title he is supposed to have gained by having been a professor of medicine at Alexandrea. His age is very uncertain; but as he quotes Galen, and as he is several times mentioned by Rases, we may safely place him somewhere between the beginning of the third and the end of the ninth century A.D. Palladius wrote a commentary on the work of Hippocrates respecting Fractures, which has reached us in an imperfect state; but, in Freind’s opinion, what remains is enough to let us see that we have not lost much, the text being as full and as instructive as the annotations. He has left also Scholia on the sixth book of Epidemics; others, still unpublished, on the regimen to be observed in acute maladies, and a treatise on Fevers. The scholia on the Epidemics of Hippocrates has, like the work on Fractures, reached us only in part, but is more valuable. In it, according to Freind, he with great perspicuity and exactness illustrates not only Hippocrates, but also several passages of Galen. The treatise on Fevers is too short to be of much value, and almost the whole of it is to be found in Galen, Aëtius, and Alexander Trallianus. A work on alchymy is also ascribed to him, but very probably the author of this last production has merely borrowed his name. The commentary is published with the works of Hippocrates. The scholia on the Epidemics have appeared in a Latin translation by Crassus, ''Basil'', 1581, 4to. The Greek text has lately been published, for the first time, by Dietz, in his “''Scholia in Hippocratem et Galenum'',” &c., ''Regiomont. Pruss.'', 1834, 2 vols. 8vo. The treatise on Fevers was edited, with a Latin version, by Chartier, ''Paris'', 1646, 4to; the last and best edition is by St. Bernard, ''Lugd. Bat.'', 1745, 8vo. The commentary on Fractures was translated into Latin by Santalbinus, and is inserted in the edition of Hippocrates by Fœsius, and in that of Hippocrates and Galen by Chartier. Dietz, in his preface, mentions another work by Palladius, which he found in MS. in the library at Florence, consisting of Scholia on Galen’s work “''De Secta'',” which he intended to publish, but he found the MS. so corrupt that he was obliged to give it up. Palladius appears to have been well known to the Arabians, since, besides being quoted by Rases, he is mentioned, among other commentators on Hippocrates, by the unknown author of “''Philosoph. Biblioth.'',” quoted in Casiri, “''Biblioth. Arabico-Hisp. Escurial'',” vol. 1, p. 237. (''Encyclop. Use. Knowl.'', vol. 17, p. 171.—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 259.)—IV. Rutilius Taurus Æmilianus, the last of the Latin writers on agriculture. His work is entitled “''De Re Rustica'',” and is divided into fourteen books. It contains materials selected from earlier authors on this subject, and especially from Columella, who is often literally copied. Nevertheless, Palladius treats, in a much more exact manner than Columella, the respective heads of fruit-trees and kitchen-gardens, having followed in these the work of Gargilius Martialis.<noinclude><references/></noinclude>"
+}

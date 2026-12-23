@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 59,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n58",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n58",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1422,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2715,
+     257
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     257,
+     1407,
+     987
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     987,
+     1407,
+     1364
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1364,
+     1407,
+     2446
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2446,
+     1407,
+     3524
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3524,
+     1407,
+     4420
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     255,
+     2715,
+     1040
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     1040,
+     2715,
+     1960
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     1960,
+     2715,
+     2826
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     2826,
+     2715,
+     3913
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     3913,
+     2715,
+     4420
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}",
+   "c1s1": "And yet, even in the statements which we obtain from this quarter, traces may easily be found of what the Egyptian hierarchy once was; so that from these, when taken together, we are enabled to form a tolerably accurate idea of the earlier power which this remarkable order had enjoyed. The sacerdotal caste was spread over the whole of Egypt; their chief places of abode, however, were the great cities, which, at one time or other, had been the capitals of the land, or else had held a high rank among the other Egyptian cities. These were Thebes, Memphis, Sais, Heliopolis, &c. Here, too, were the chief temples, which are so often mentioned in the accounts of Herodotus and other",
+   "c1s2": "writers. Every Egyptian priest had to belong to the service of some particular deity, or, in other words, to be attached to some temple. The number of priests for any deity was never determined; nor could it indeed have been subjected to any regulations on this head, since priesthood was hereditary in families, and these must have been more or less numerous accord-",
+   "c1s3": "ing to circumstances. Not only was the priestly caste hereditary in its nature, but also the priesthoods of individual deities. The sons, for example, of the priests of Vulcan at Memphis, could not enter as members into the sacerdotal college at Heliopolis; nor could the offspring of the priests of Heliopolis belong to the college of Memphis. Strange as this regulation may appear, it was nevertheless a natural one. Each temple had extensive portions of land attached to it, the revenues of which, belonging as they did to those whose forefathers had erected the temple, were received by the priests as matters of hereditary right, and made those who tilled these lands be regarded as their dependants or subjects. Hence, as both the temple-lands and revenues were inherited, the sacerdotal colleges had of consequence to be kept distinct. The priesthood, moreover, of each temple was carefully organized. They had a high-priest over them, whose office was likewise hereditary. It need hardly be remarked, that there must have been gradations also",
+   "c1s4": "among the various high-priests, and that those of Thebes, Memphis, and the other chief cities of the country, must have stood at the head of the order. These were, in a certain sense, a species of hereditary princes, who stood by the side of the monarchs, and enjoyed almost equal privileges. Their Egyptian title was ''Piromis'', which Herodotus translates by καλὸς κἀγαθός, i. e., “noble and good,” and which points not so much to moral excellence as to nobility of origin. (Compare ''Welker'', ''Theognidis Reliquiæ'', p. xxiv.) Their statues were placed in the temples. Whenever they are mentioned in the history of the country, they appear as the first persons in the state, even in the Mosaic age. When Joseph was to be elevated to power, he had to connect himself by marriage with the sacerdotal caste, and was united to the daughter of the high-priest at On, or Heliopolis. The organization of the inferior priesthood was different probably in different cities, according to the situation and wants of the surrounding country. They formed not only the ru-",
+   "c1s5": "ling caste, and supplied from their number all the offices of government, but were in possession likewise of all the learning and knowledge of the land, and the exercise of this last had always immediate reference to the wants of the adjacent population. We must banish the idea, then, that the priests of Egypt were merely the ministers of religion, or that religious observances constituted their principal employment. They were, on the contrary, judges also, physicians, astronomers, architects; in a word, they had charge of every department that was in any way connected with learning and science. It appears, from the whole tenour of Egyptian history, that each of the great cities of the land possessed originally one chief temple, which, in process of time, became the head temple of the surrounding district, and the deity worshipped in it the",
+   "c2s1": "local or patron deity of the adjacent country. The priests of Memphis were always styled (according to the nomenclature of the Greeks) priests of Vulcan; those of Thebes, priests of the Theban Jove; those of Sais, priests of the Sun, &c. These head-temples mark the first settlements of the sacerdotal colonies as they gradually descended the valley of the Nile. The number of deities to whom temples were erected, in Upper Egypt at least, seem to have been always very limited. In this quarter we hear merely of the temples of Ammon, Osiris, Isis, and Typhon. In Middle and Lower Egypt, the number appears to have been gradually enlarged.—The next subject of inquiry has reference to the revenues of the sacerdotal order. Here",
+   "c2s2": "also we must dismiss the too common opinion, that the priests of Egypt were a class supported by the monarch or the state. They were, on the contrary, the principal landholders of the country, and, besides them, the right of holding lands was enjoyed only by the king and the military caste. Changes, of course, must have ensued amid the various political revolutions to which the state has been subject, in this important branch of the sacerdotal power, yet none of such a nature as materially to affect the right itself; and hence we find that a large, if not the largest and fairest, portion of the lands of Egypt, remained always in the hands of the priests. To each temple, as has already been remarked, were attached extensive domains, the common possession of the whole fraternity, and their original place of settlement. These lands were let out for a moderate sum, and the revenue de-",
+   "c2s3": "rived from them went to the common treasury of the temple, over which a superintendent, or treasurer, was placed, who was also a member of the sacerdotal body. From this treasury were supplied the wants of the various families that composed the sacred college. They had also a common table in their respective temples, which was daily provided with all the good things, not excepting imported wines, that their rules allowed. So that no part of their private property was required for their immediate support. For that they possessed private property is not only apparent from the circumstance of their marrying and having families, but it is also expressly asserted by Herodotus. From all that has been said then, it follows, that the sacerdotal families of Egypt were the richest and most distinguished in the land, and that the whole order formed, in fact,",
+   "c2s4": "a ''highly privileged nobility''. The priests of Egypt were distinguished for great cleanliness of person and peculiarity of attire. It cannot be doubted but that the nature of the climate and the character of the country exercised a great influence, not only on these points, but also on their general mode of life; though, independent of this, they would seem to have been well aware how important agents general cleanliness and frequent ablutions become in producing and establishing the blessings of health, both in individuals and communities. Hence the conspicuous example of external cleanliness which they made a point of showing the lower orders. They wore garments of linen, not, as some think, of fine cotton (''Schmidt'', ''de Sacerdotibus Ægypt.'', p. 26), fresh washed, taking particular care to have them always clean. They shaved all parts of their body once in three days. They wore shoes made of byblus, bathed themselves twice in cold water by day and twice by night, and entirely rejected the use of woollen garments. (''Heeren’s Ideen'', 2, 2,",
+   "c2s5": "125, ''seqq.'')\n\n{{c|14. ''Motives for Embalming Bodies.''}}\n\nIt has often been observed, that the practice of embalming the dead, and preserving them with so much care and in so costly a manner, seems to indicate some peculiarity in the opinions of the Egyptian philosophers respecting the fate of the soul. On this subject we have no precise and satisfactory information. The an-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15906,
+    "output_tokens": 2755,
+    "cache_creation_input_tokens": 3167,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆGYPTUS.||ÆGYPTUS.}}</noinclude>And yet, even in the statements which we obtain from this quarter, traces may easily be found of what the Egyptian hierarchy once was; so that from these, when taken together, we are enabled to form a tolerably accurate idea of the earlier power which this remarkable order had enjoyed. The sacerdotal caste was spread over the whole of Egypt; their chief places of abode, however, were the great cities, which, at one time or other, had been the capitals of the land, or else had held a high rank among the other Egyptian cities. These were Thebes, Memphis, Sais, Heliopolis, &c. Here, too, were the chief temples, which are so often mentioned in the accounts of Herodotus and other writers. Every Egyptian priest had to belong to the service of some particular deity, or, in other words, to be attached to some temple. The number of priests for any deity was never determined; nor could it indeed have been subjected to any regulations on this head, since priesthood was hereditary in families, and these must have been more or less numerous according to circumstances. Not only was the priestly caste hereditary in its nature, but also the priesthoods of individual deities. The sons, for example, of the priests of Vulcan at Memphis, could not enter as members into the sacerdotal college at Heliopolis; nor could the offspring of the priests of Heliopolis belong to the college of Memphis. Strange as this regulation may appear, it was nevertheless a natural one. Each temple had extensive portions of land attached to it, the revenues of which, belonging as they did to those whose forefathers had erected the temple, were received by the priests as matters of hereditary right, and made those who tilled these lands be regarded as their dependants or subjects. Hence, as both the temple-lands and revenues were inherited, the sacerdotal colleges had of consequence to be kept distinct. The priesthood, moreover, of each temple was carefully organized. They had a high-priest over them, whose office was likewise hereditary. It need hardly be remarked, that there must have been gradations also among the various high-priests, and that those of Thebes, Memphis, and the other chief cities of the country, must have stood at the head of the order. These were, in a certain sense, a species of hereditary princes, who stood by the side of the monarchs, and enjoyed almost equal privileges. Their Egyptian title was ''Piromis'', which Herodotus translates by καλὸς κἀγαθός, i. e., “noble and good,” and which points not so much to moral excellence as to nobility of origin. (Compare ''Welker'', ''Theognidis Reliquiæ'', p. xxiv.) Their statues were placed in the temples. Whenever they are mentioned in the history of the country, they appear as the first persons in the state, even in the Mosaic age. When Joseph was to be elevated to power, he had to connect himself by marriage with the sacerdotal caste, and was united to the daughter of the high-priest at On, or Heliopolis. The organization of the inferior priesthood was different probably in different cities, according to the situation and wants of the surrounding country. They formed not only the ruling caste, and supplied from their number all the offices of government, but were in possession likewise of all the learning and knowledge of the land, and the exercise of this last had always immediate reference to the wants of the adjacent population. We must banish the idea, then, that the priests of Egypt were merely the ministers of religion, or that religious observances constituted their principal employment. They were, on the contrary, judges also, physicians, astronomers, architects; in a word, they had charge of every department that was in any way connected with learning and science. It appears, from the whole tenour of Egyptian history, that each of the great cities of the land possessed originally one chief temple, which, in process of time, became the head temple of the surrounding district, and the deity worshipped in it the local or patron deity of the adjacent country. The priests of Memphis were always styled (according to the nomenclature of the Greeks) priests of Vulcan; those of Thebes, priests of the Theban Jove; those of Sais, priests of the Sun, &c. These head-temples mark the first settlements of the sacerdotal colonies as they gradually descended the valley of the Nile. The number of deities to whom temples were erected, in Upper Egypt at least, seem to have been always very limited. In this quarter we hear merely of the temples of Ammon, Osiris, Isis, and Typhon. In Middle and Lower Egypt, the number appears to have been gradually enlarged.—The next subject of inquiry has reference to the revenues of the sacerdotal order. Here also we must dismiss the too common opinion, that the priests of Egypt were a class supported by the monarch or the state. They were, on the contrary, the principal landholders of the country, and, besides them, the right of holding lands was enjoyed only by the king and the military caste. Changes, of course, must have ensued amid the various political revolutions to which the state has been subject, in this important branch of the sacerdotal power, yet none of such a nature as materially to affect the right itself; and hence we find that a large, if not the largest and fairest, portion of the lands of Egypt, remained always in the hands of the priests. To each temple, as has already been remarked, were attached extensive domains, the common possession of the whole fraternity, and their original place of settlement. These lands were let out for a moderate sum, and the revenue derived from them went to the common treasury of the temple, over which a superintendent, or treasurer, was placed, who was also a member of the sacerdotal body. From this treasury were supplied the wants of the various families that composed the sacred college. They had also a common table in their respective temples, which was daily provided with all the good things, not excepting imported wines, that their rules allowed. So that no part of their private property was required for their immediate support. For that they possessed private property is not only apparent from the circumstance of their marrying and having families, but it is also expressly asserted by Herodotus. From all that has been said then, it follows, that the sacerdotal families of Egypt were the richest and most distinguished in the land, and that the whole order formed, in fact, a ''highly privileged nobility''. The priests of Egypt were distinguished for great cleanliness of person and peculiarity of attire. It cannot be doubted but that the nature of the climate and the character of the country exercised a great influence, not only on these points, but also on their general mode of life; though, independent of this, they would seem to have been well aware how important agents general cleanliness and frequent ablutions become in producing and establishing the blessings of health, both in individuals and communities. Hence the conspicuous example of external cleanliness which they made a point of showing the lower orders. They wore garments of linen, not, as some think, of fine cotton (''Schmidt'', ''de Sacerdotibus Ægypt.'', p. 26), fresh washed, taking particular care to have them always clean. They shaved all parts of their body once in three days. They wore shoes made of byblus, bathed themselves twice in cold water by day and twice by night, and entirely rejected the use of woollen garments. (''Heeren’s Ideen'', 2, 2, 125, ''seqq.'')\n\n{{c|14. ''Motives for Embalming Bodies.''}}\n\nIt has often been observed, that the practice of embalming the dead, and preserving them with so much care and in so costly a manner, seems to indicate some peculiarity in the opinions of the Egyptian philosophers respecting the fate of the soul. On this subject we have no precise and satisfactory information. The an-<noinclude><references/></noinclude>"
+}

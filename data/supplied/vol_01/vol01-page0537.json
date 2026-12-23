@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 537,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n536",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n536",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1358,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2582,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     213,
+     1372,
+     1202
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1202,
+     1372,
+     2281
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2281,
+     1372,
+     3361
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3361,
+     1372,
+     4361
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     202,
+     2582,
+     1257
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     1257,
+     2582,
+     2336
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     2336,
+     2582,
+     3417
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     3417,
+     2582,
+     4361
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|FID||FLA}}",
+   "c1s1": "''Latinorum Veterum'', vol. 2, 4to, ''Lips.'', 1832.—II. Porcius, governor of Judæa after Felix, whom the Jews solicited to condemn St. Paul or to order him up to Jerusalem. The apostle’s appeal to Cæsar (the Emperor Nero) frustrated the intentions of both Festus and the Jews. (''Acts'', 25, 1, ''seqq.'')\n\n{{sc|Fibrēnus}}, a small stream of Latium, running into the Liris, and forming before its junction a small island. This island belonged to Cicero, and is the spot where the scene is laid of his dialogues with Atticus and his brother Quintus on legislation. He describes it in the opening of the book as the property and residence of his ancestors, who had lived there for many generations; he himself was born there, A.U.C. 646. The Fibrenus, in another passage of the second book, is mentioned as remarkable for the coldness of its waters. The river is now called ''Fiume della Posta'': the island has taken the name of ''S. Domenico Abate.''",
+   "c1s2": "(''Romanelli'', vol. 3, p. 366, ''seqq.''—''Cramer’s Ancient Italy'', vol. 2, p. 113.)\n\n{{sc|Ficulĕa}} or {{sc|Ficulnea}}, a town of Latium, beyond Mount Sacer, to the north of Rome. Cicero had a villa there, and the road that led to the town was called ''Ficulnensis'', afterward ''Nomentana Via''. (''Cic.'', ''Att.'', 12, 34.—''Liv.'', 1, 38; 3, 52.) It is supposed by Nibby to have stood at ''Monte Gentile'', about nine miles from Rome. (''Delle Vie degli Antichi'', p. 94.)\n\n{{sc|Fidēnæ}}, a town of the Sabines, between four and five miles from Rome. It was at first a colony of Alba (''Dion. Hal.'', 2, 54), but fell subsequently into the hands of the Etrurians, or more probably the people of Veii. Fidenæ, according to Dionysius (2, 23), was conquered by Romulus soon after the death of Tatius; he represents it as being at that period a large and populous town. It made several attempts to emancipate itself from the Roman yoke, sometimes with the aid of the Etruscans, at others in conjunction with the Sabines. Its last revolt occurred A.U.C. 329, when the dictator",
+   "c1s3": "Æmilius Mamercus, after having vanquished the Fidenates in the field, stormed their city, which was abandoned to the licentiousness of his soldiery. (''Liv.'', 4, 9.) From this time we hear only of Fidenæ as a deserted place, with a few country-seats in its vicinity. (''Strabo'', 226.—''Cic.'', ''de Leg. Agr.'', 2, 25.—''Horat.'', ''Epist.'', 1, 2, 7.) In the reign of Tiberius a terrible disaster occurred here by the fall of a wooden amphitheatre, during a show of gladiators, by which accident 50,000 persons, as Tacitus reports (''Ann.'', 4, 62), or 20,000, according to Suetonius (''Tib.'', 40), were killed or wounded. From the passage of Tacitus here cited, it appears that Fidenæ had risen again to the rank of a municipal town. (Compare ''Juvenal'', 10, 99.) The distance of five miles, which ancient writers reckon between Rome and Fidenæ, and the remains of antiquity which are yet to be seen there, fix the site of this place near ''Castel Giubileo''. (''Nibby'', ''Viaggio Antiq.'', vol. 1, p. 85.—''Cramer’s Anc. Italy'', vol. 1, p. 302.)\n\n{{sc|Fidĭus Dius}}, a Roman deity, whose name often oc-",
+   "c1s4": "curs in adjurations. The expression ''Me dius fidius'', which is found so frequently in the Roman classics, has been variously explained. Festus makes ''dius fidius'' to be put for Διὸς ''filius'', the son of Jupiter, i. e., Hercules; he cites, at the same time, other opinions, as that it is the same with swearing ''per divi fidem'' or ''per diurni temporis'' (i. e., ''diei'') ''fidem.'' All these etymologies, however, are decidedly erroneous. A passage in Plautus (''Asin.'', 1, 1, 8) furnishes a safer guide, which is as follows: “''Per dium fidium quæris; jurato mihi video necesse esse eloqui, quidquid roges.''” From this passage we may fairly infer, that, in the phrase under consideration, ''dius'' is the same as ''deus'' or ''divus'', and ''fidius'' an adjective formed from ''fides.'' Hence ''dius fidius'', “the god of honour,” or “of good faith,” will be the same as the Ζεὺς πίστιος of the Greeks; and, if we follow the authority of Varro, identical with the Sabine Sancus and Roman Hercules. (''Varro'', ''L. L.'', 4, 10.)",
+   "c2s1": "¶\n\n{{sc|Firmum}}, a city of Picenum, about five miles from the sea, below the river Tinna. It was called Firmum Picenum, and was so termed probably to distinguish it from some other city of the same name, now un known. (''Mich. Catalani'', ''Orig. e Antich. Fermane'', pt. 2, p. 32.) It was colonized, as Velleius Paterculus informs us (1, 14), towards the beginning of the first Punic war. Ancient inscriptions give it the name of Colonia Augusta Firma. The modern town of ''Fermo'' is yet a place of some note in the ''Marca d’Ancona''; and the ''Porto di Fermo'' answers to the Castellum Firmanorum of Pliny (3, 13.—''Cramer’s Ancient Italy'', vol. 1, p. 283).\n\n{{sc|Firmus or Firmĭus}}, one of those ephemeral Roman emperors known in history by the name of tyrants, because they were usurpers of empire under legitimate sovereigns. He was born in Seleucia in Syria, and owned extensive possessions in Egypt. Urged on by the impetuosity and love of change peculiar to the",
+   "c2s2": "Egyptian Greeks, he seized upon Alexandrea, and assumed the title of Augustus, one of his objects being to aid the cause of Zenobia, who had already been conquered by Aurelian, but whose power was still not completely overthrown. Aurelian marched against Firmus with his usual rapidity, defeated him, took him prisoner, and inflicted on him the punishment of the cross. Firmus is described as having been of extraordinary stature and strength of body. His aspect was so forbidding that he obtained in derision the surname of Cyclops. (''Vopisc.'', ''Vit. Firm.'')\n\n{{sc|Fiscellus}}, that part of the chain of the Apennines which separates the Sabines from Picenum. (''Plin.'', 3, 12.) Mount Fiscellus was reported by Varro to be the only spot in Italy in which wild goats were to be found. (''Varro'', ''R. R.'', 2, 1.)\n\n{{sc|Flaccus}}, I. a poet. (''Vid.'' Valerius.)—II. Verrius, a grammarian, tutor to the two grandsons of Augustus, and author of a work entitled “''De Verborum Significatione.''” (''Vid.'' Festus, I.)—III. One of the names",
+   "c2s3": "of Horace. (''Vid.'' Horatius.)\n\n{{sc|Flaminĭa Via}}, one of the Roman roads. It was constructed by C. Flaminius when censor (A.U.C. 533, B.C. 221), and was carried, in the first instance, from Rome to Narnia; whence it branched off in two directions, to Mevania and Spoletum, uniting, however, again at Fulginia. From this place it continued its course to Nuceria, and was there divided a second time, one branch striking off through Picenum to Ancona; whence it followed the coast to Fanum Fortunæ; here it met the other branch, which passed the Apennines more to the north, and descended upon the sea by the pass of Petra Pertusa and Forum Sempronii. These two roads, thus reunited, terminated at Ariminum. (''Cramer’s Anc. Italy'', vol. 1, p. 292.)\n\n{{sc|Flaminĭus}}, C. {{sc|Nepos}}, was consul A.U.C. 531 and 537 (B.C. 223 and 217). Having been sent this latter year against Hannibal, his impetuous character urged him to hazard the battle of the Lake Trasymenus, in which conflict he was slain, with the greater part of his",
+   "c2s4": "army. (''Liv.'', 22, 3.—''Flor.'', 2, 6.—''Val. Max.'', 1, 6.)\n\n{{sc|Flaminīnus, Titus Quintius}}, was made consul B.C. 198, before he was thirty years of age, and had the province of Macedonia assigned to him, with the charge of continuing the war against Philip, which had now lasted for two years, without any definite success on the part of the Romans. In his first campaign he drove Philip from the banks of the Aoüs, and, among other important movements, succeeded in detaching the Achæans from the Macedonian alliance. In the following year Flamininus, being confirmed by the senate in his command as proconsul, before commencing hostilities afresh, held a conference with Philip on the coast of the Maliac Gulf, and allowed him to send ambassadors to Rome to negotiate a peace. These negotiations, however, proving fruitless, Flamininus marched into Thessaly, where Philip had taken up a position,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 14916,
+    "output_tokens": 4009,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|FID||FLA}}</noinclude>''Latinorum Veterum'', vol. 2, 4to, ''Lips.'', 1832.—II. Porcius, governor of Judæa after Felix, whom the Jews solicited to condemn St. Paul or to order him up to Jerusalem. The apostle’s appeal to Cæsar (the Emperor Nero) frustrated the intentions of both Festus and the Jews. (''Acts'', 25, 1, ''seqq.'')\n\n{{sc|Fibrēnus}}, a small stream of Latium, running into the Liris, and forming before its junction a small island. This island belonged to Cicero, and is the spot where the scene is laid of his dialogues with Atticus and his brother Quintus on legislation. He describes it in the opening of the book as the property and residence of his ancestors, who had lived there for many generations; he himself was born there, A.U.C. 646. The Fibrenus, in another passage of the second book, is mentioned as remarkable for the coldness of its waters. The river is now called ''Fiume della Posta'': the island has taken the name of ''S. Domenico Abate.'' (''Romanelli'', vol. 3, p. 366, ''seqq.''—''Cramer’s Ancient Italy'', vol. 2, p. 113.)\n\n{{sc|Ficulĕa}} or {{sc|Ficulnea}}, a town of Latium, beyond Mount Sacer, to the north of Rome. Cicero had a villa there, and the road that led to the town was called ''Ficulnensis'', afterward ''Nomentana Via''. (''Cic.'', ''Att.'', 12, 34.—''Liv.'', 1, 38; 3, 52.) It is supposed by Nibby to have stood at ''Monte Gentile'', about nine miles from Rome. (''Delle Vie degli Antichi'', p. 94.)\n\n{{sc|Fidēnæ}}, a town of the Sabines, between four and five miles from Rome. It was at first a colony of Alba (''Dion. Hal.'', 2, 54), but fell subsequently into the hands of the Etrurians, or more probably the people of Veii. Fidenæ, according to Dionysius (2, 23), was conquered by Romulus soon after the death of Tatius; he represents it as being at that period a large and populous town. It made several attempts to emancipate itself from the Roman yoke, sometimes with the aid of the Etruscans, at others in conjunction with the Sabines. Its last revolt occurred A.U.C. 329, when the dictator Æmilius Mamercus, after having vanquished the Fidenates in the field, stormed their city, which was abandoned to the licentiousness of his soldiery. (''Liv.'', 4, 9.) From this time we hear only of Fidenæ as a deserted place, with a few country-seats in its vicinity. (''Strabo'', 226.—''Cic.'', ''de Leg. Agr.'', 2, 25.—''Horat.'', ''Epist.'', 1, 2, 7.) In the reign of Tiberius a terrible disaster occurred here by the fall of a wooden amphitheatre, during a show of gladiators, by which accident 50,000 persons, as Tacitus reports (''Ann.'', 4, 62), or 20,000, according to Suetonius (''Tib.'', 40), were killed or wounded. From the passage of Tacitus here cited, it appears that Fidenæ had risen again to the rank of a municipal town. (Compare ''Juvenal'', 10, 99.) The distance of five miles, which ancient writers reckon between Rome and Fidenæ, and the remains of antiquity which are yet to be seen there, fix the site of this place near ''Castel Giubileo''. (''Nibby'', ''Viaggio Antiq.'', vol. 1, p. 85.—''Cramer’s Anc. Italy'', vol. 1, p. 302.)\n\n{{sc|Fidĭus Dius}}, a Roman deity, whose name often occurs in adjurations. The expression ''Me dius fidius'', which is found so frequently in the Roman classics, has been variously explained. Festus makes ''dius fidius'' to be put for Διὸς ''filius'', the son of Jupiter, i. e., Hercules; he cites, at the same time, other opinions, as that it is the same with swearing ''per divi fidem'' or ''per diurni temporis'' (i. e., ''diei'') ''fidem.'' All these etymologies, however, are decidedly erroneous. A passage in Plautus (''Asin.'', 1, 1, 8) furnishes a safer guide, which is as follows: “''Per dium fidium quæris; jurato mihi video necesse esse eloqui, quidquid roges.''” From this passage we may fairly infer, that, in the phrase under consideration, ''dius'' is the same as ''deus'' or ''divus'', and ''fidius'' an adjective formed from ''fides.'' Hence ''dius fidius'', “the god of honour,” or “of good faith,” will be the same as the Ζεὺς πίστιος of the Greeks; and, if we follow the authority of Varro, identical with the Sabine Sancus and Roman Hercules. (''Varro'', ''L. L.'', 4, 10.)\n\n{{sc|Firmum}}, a city of Picenum, about five miles from the sea, below the river Tinna. It was called Firmum Picenum, and was so termed probably to distinguish it from some other city of the same name, now un known. (''Mich. Catalani'', ''Orig. e Antich. Fermane'', pt. 2, p. 32.) It was colonized, as Velleius Paterculus informs us (1, 14), towards the beginning of the first Punic war. Ancient inscriptions give it the name of Colonia Augusta Firma. The modern town of ''Fermo'' is yet a place of some note in the ''Marca d’Ancona''; and the ''Porto di Fermo'' answers to the Castellum Firmanorum of Pliny (3, 13.—''Cramer’s Ancient Italy'', vol. 1, p. 283).\n\n{{sc|Firmus or Firmĭus}}, one of those ephemeral Roman emperors known in history by the name of tyrants, because they were usurpers of empire under legitimate sovereigns. He was born in Seleucia in Syria, and owned extensive possessions in Egypt. Urged on by the impetuosity and love of change peculiar to the Egyptian Greeks, he seized upon Alexandrea, and assumed the title of Augustus, one of his objects being to aid the cause of Zenobia, who had already been conquered by Aurelian, but whose power was still not completely overthrown. Aurelian marched against Firmus with his usual rapidity, defeated him, took him prisoner, and inflicted on him the punishment of the cross. Firmus is described as having been of extraordinary stature and strength of body. His aspect was so forbidding that he obtained in derision the surname of Cyclops. (''Vopisc.'', ''Vit. Firm.'')\n\n{{sc|Fiscellus}}, that part of the chain of the Apennines which separates the Sabines from Picenum. (''Plin.'', 3, 12.) Mount Fiscellus was reported by Varro to be the only spot in Italy in which wild goats were to be found. (''Varro'', ''R. R.'', 2, 1.)\n\n{{sc|Flaccus}}, I. a poet. (''Vid.'' Valerius.)—II. Verrius, a grammarian, tutor to the two grandsons of Augustus, and author of a work entitled “''De Verborum Significatione.''” (''Vid.'' Festus, I.)—III. One of the names of Horace. (''Vid.'' Horatius.)\n\n{{sc|Flaminĭa Via}}, one of the Roman roads. It was constructed by C. Flaminius when censor (A.U.C. 533, B.C. 221), and was carried, in the first instance, from Rome to Narnia; whence it branched off in two directions, to Mevania and Spoletum, uniting, however, again at Fulginia. From this place it continued its course to Nuceria, and was there divided a second time, one branch striking off through Picenum to Ancona; whence it followed the coast to Fanum Fortunæ; here it met the other branch, which passed the Apennines more to the north, and descended upon the sea by the pass of Petra Pertusa and Forum Sempronii. These two roads, thus reunited, terminated at Ariminum. (''Cramer’s Anc. Italy'', vol. 1, p. 292.)\n\n{{sc|Flaminĭus}}, C. {{sc|Nepos}}, was consul A.U.C. 531 and 537 (B.C. 223 and 217). Having been sent this latter year against Hannibal, his impetuous character urged him to hazard the battle of the Lake Trasymenus, in which conflict he was slain, with the greater part of his army. (''Liv.'', 22, 3.—''Flor.'', 2, 6.—''Val. Max.'', 1, 6.)\n\n{{sc|Flaminīnus, Titus Quintius}}, was made consul B.C. 198, before he was thirty years of age, and had the province of Macedonia assigned to him, with the charge of continuing the war against Philip, which had now lasted for two years, without any definite success on the part of the Romans. In his first campaign he drove Philip from the banks of the Aoüs, and, among other important movements, succeeded in detaching the Achæans from the Macedonian alliance. In the following year Flamininus, being confirmed by the senate in his command as proconsul, before commencing hostilities afresh, held a conference with Philip on the coast of the Maliac Gulf, and allowed him to send ambassadors to Rome to negotiate a peace. These negotiations, however, proving fruitless, Flamininus marched into Thessaly, where Philip had taken up a position,<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 973,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n972",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n972",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1383,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2711,
+     202
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     202,
+     1367,
+     1028
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1028,
+     1367,
+     1724
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1724,
+     1367,
+     2475
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2475,
+     1367,
+     3388
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3388,
+     1367,
+     4331
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     200,
+     2711,
+     1084
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     1084,
+     2711,
+     1888
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     1888,
+     2711,
+     2962
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     2962,
+     2711,
+     4034
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     4034,
+     2711,
+     4331
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAD||PAD}}",
+   "c1s1": "of these three dramatic poets, belong to the ''Dulorestes'' of Pacuvius, who was, in truth, the only Latin poet that wrote a tragedy with this appellation. What the tenour or subject of the play, however, may have been, he admits, is difficult to determine, as the different passages still extant refer to different periods of the life of Orestes; which is rather adverse, it must be observed, to his idea, that all these fragments were written by the same person, unless, indeed, Pacuvius had utterly set at defiance the observance of the celebrated unities of the ancient drama. On the whole, however, he agrees with Stanley in his remarks on the Choëphori of Æschylus, that the subject of the Choëphori, which is the vengeance taken by Orestes on the murderers of his father, is also that of the ''Dulorestes'' of",
+   "c1s2": "Pacuvius. (''Eberhardt'', ''Zustand der schönen Wissenschaften bei den Römern'', p. 35, ''seqq.'')—In the ''Iliona'', the scene where the shade of Polydorus, who had been assassinated by the King of Thrace, appears to his mother, was long the favourite of a Roman audience, who seemed to have indulged in the same partiality for such spectacles that we still entertain for the goblins in Hamlet and Macbeth.—All the plays of Pacuvius were either imitated or translated from the Greek, except ''Paulus''. This was of his own invention, and was the first Latin tragedy formed on a Roman subject. Unfortunately, there are only five lines of it extant, and these do not enable us to ascertain which Roman of",
+   "c1s3": "the name of Paulus gave his appellation to the tragedy. It was probably either Paulus Æmilius, who fell at Cannæ, or his son, whose story was a memorable instance of the instability of human happiness, as he lost both his children by his second marriage, one five days before and the other five days after, his Macedonian triumph.—From no one play of Pacuvius are there more than fifty lines preserved, and these generally very much detached. It does not appear that his tragedies had much success or popularity in his own age. He was obliged to have recourse for his subjects to foreign mythology and unknown history. Iphigenia and Orestes were always more or less strangers to a Roman audience, and the whole drama in which",
+   "c1s4": "these and similar personages flourished, never attained in Rome to a healthy and perfect existence. (''Dunlop’s Roman Literature'', vol. 1, p. 343, ''seqq.'')—The fragments of Pacuvius are given in the collections of Stephens, Maittaire, &c.\n\n{{sc|Padus}}, now the ''Po'', the largest river of Italy, anciently called also Eridanus, an appellation which is frequently used by the Roman poets, and almost always by Greek authors. (''Vid.'' Eridanus.) This latter name, however, belongs properly to the Ostium Spineticum of the Padus. (''Plin.'', 3, 20.—''Müller'', ''Etrusker'', vol. 1, p. 225.) The name Padus is said to have been derived from a word in the language of the Gauls, which denoted a pine-tree, in consequence of the great number of those trees growing near its source. (''Plin.'', 3, 16.) Whatever be the derivation of the term Padus, the more ancient name of the river,",
+   "c1s5": "which was Bodincus, is certainly of Celtic origin, and is said to signify “''bottomless.''” (Compare the German ''bodenlos.—Dalecamp'', ''ad Plin.'', 3, 16.) The Po rises in Mons Vesulus, now ''Monte Viso'', near the sources of the Druentia or ''Durance'', runs in an easterly direction for more than 500 miles, and discharges its waters into the Adriatic, about 30 miles south of Portus Venetus or ''Venice.'' It is sufficiently deep to bear boats and barges at 30 miles from its source, but the navigation is at all times difficult, and not unfrequently hazardous, on account of the rapidity of the current. Its waters are liable to sudden increase from the melting of the snows and from heavy falls of rain, the rivers that flow into it being almost all mountain-streams; and in the flat country, in the lower part of its course, great dikes are erected on both sides of the river to protect the lands from inundation. During its",
+   "c2s1": "long course it receives a great number of tributaries, its channel being the final receptacle of almost every stream which rises on the eastern and southern declivities of the Alps, and the northern declivity of the Apennines. The mouths of the Po were anciently reckoned seven in number, the principal one, which was the southernmost, being called Padusa, and now ''Po di Primaro.'' It was this mouth also to which the appellations Eridanus and Spineticum Ostium were applied. It sends off a branch from itself near ''Trigaboli'', the modern ''Ferrara'', which was anciently styled Volana Ostium, but is now denominated ''Po di Ferrara.'' (''Polyb.'', 2, 16.) Pliny mentions the following other branches or mouths of the Po: the Caprasiæ Ostium, now ''Bocca di bel Occhio''; Sagis, now ''Fossage''; and Carbonaria, now ''Po d' Ariano'' (3, 16). The Fossa",
+   "c2s2": "Philistina is the ''Po grande''. (''Cramer’s Anc. Italy'', vol. 1, p. 115.)—The Padus is rendered famous in the legends of mythology by the fate of Phaëthon, who fell into it when struck down from heaven by the thunderbolt of Jove. (''Vid.'' Phaëthon.)\n\n{{sc|Padūsa}}, the same with the Ostium Spineticum, or southernmost branch of the river Padus. (''Vid.'' Padus.) A canal was cut by Augustus from the Padusa to Ravenna. (''Valg.'', ''el. ap. Serv. ad Virg.'', ''Æn.'', 11, 456.) Virgil speaks of the swans along its banks (''l. c.''—''Cramer’s Anc. Italy'', vol. 1, p. 114).\n\n{{sc|Pæan}}, an appellation given to Apollo, who under this name was either considered as a destroying (παίω, “''to smite''”), or as a protecting and healing deity, who frees the mind from care and sorrow (παύω. “''to cause''",
+   "c2s3": "''to cease''”). The tragedians, accordingly, by an analogical appellation of the word, also called Death, to whom both these attributes belonged, by the title of Pæan. (''Eurip.'', ''Hippol.'', 1373.—''Æsch.'', ''ap. Stob.'', ''Serm.'', p. 121.) And thus this double character of Apollo, by virtue of which he was equally formidable as a foe and welcome as an ally (''Æsch.'', ''Agam.'', 518), was authorized by the ambiguity of the name. Homer speaks of ''Pæeon'' (Παιήων) as a separate individual, and the physician of Olympus; but this division appears to be merely poetical, without any reference to actual worship. Hesiod also made the same distinction. (''Schol. ad Hom.'', ''Od.'', 4, 231.) Still, however, Apollo must be regarded as the original deity of the healing art. From very early times, the pæan had, in the Pythian temple, been appointed to be sung in honour of Apollo. (''Hom.'', ''Hymn. ad Apoll.''—''Eurip.'', ''Ion'', 128, 140.—''Pind.'', ''Pæan'', ''ap. Fragm.'') The song, like other hymns, derived its name from that of the god to whom it was sung. The god was first",
+   "c2s4": "called Pæan, then the hymn, and lastly the singers themselves. (''Hom.'', ''Hymn. ad Apoll.'', 272, 320.) Now we know that the pæan was originally sung at the cessation of a plague and after a victory; and generally, when any evil was averted, it was performed as a purification from the pollution. (''Proclus'', ''ap. Phot.''—''Soph.'', ''Œd. T.'', 152.—''Schol. ad Soph.'', ''Œd. T.'', 174.—''Suid.'', ''s. v.'' ἰηίων.) The chant was loud and joyous, as celebrating the victory of the preserving and healing deity. (''Callim.'', ''Hymn. ad Apoll.'', 21.) Besides the pæans of victory, however, there were others that were sung at the beginning of a battle (''Æsch.'', ''Sept. c. Theb.'', 250); and there was a tradition, that the chorus of Delphian virgins had chanted “''Io Pæan''” at the contest of Apollo with the Python. (''Callim. ad Apoll.'', 113.—''Apoll. Rh.'', 2, 710.—Compare ''Athenæus'', p. 15, 701, ''c''.) The pæan of victory varied acaccording to the different tribes; all Dorians, namely, Spartans, Argives, Corinthians, and Syracusans, had the same one. (''Thucyd.'', 7, 44.—Compare 4, 43.)",
+   "c2s5": "This use of the pæan as a song of rejoicing for victory, sufficiently explains its double meaning; it bore a mournful sense in reference to the battle, and a joyous one in reference to the victory. (''Müller’s Dorians'', vol. 1, p. 319, ''seqq.'', ''Eng. transl.'')"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15425,
+    "output_tokens": 4291,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAD||PAD}}</noinclude>of these three dramatic poets, belong to the ''Dulorestes'' of Pacuvius, who was, in truth, the only Latin poet that wrote a tragedy with this appellation. What the tenour or subject of the play, however, may have been, he admits, is difficult to determine, as the different passages still extant refer to different periods of the life of Orestes; which is rather adverse, it must be observed, to his idea, that all these fragments were written by the same person, unless, indeed, Pacuvius had utterly set at defiance the observance of the celebrated unities of the ancient drama. On the whole, however, he agrees with Stanley in his remarks on the Choëphori of Æschylus, that the subject of the Choëphori, which is the vengeance taken by Orestes on the murderers of his father, is also that of the ''Dulorestes'' of Pacuvius. (''Eberhardt'', ''Zustand der schönen Wissenschaften bei den Römern'', p. 35, ''seqq.'')—In the ''Iliona'', the scene where the shade of Polydorus, who had been assassinated by the King of Thrace, appears to his mother, was long the favourite of a Roman audience, who seemed to have indulged in the same partiality for such spectacles that we still entertain for the goblins in Hamlet and Macbeth.—All the plays of Pacuvius were either imitated or translated from the Greek, except ''Paulus''. This was of his own invention, and was the first Latin tragedy formed on a Roman subject. Unfortunately, there are only five lines of it extant, and these do not enable us to ascertain which Roman of the name of Paulus gave his appellation to the tragedy. It was probably either Paulus Æmilius, who fell at Cannæ, or his son, whose story was a memorable instance of the instability of human happiness, as he lost both his children by his second marriage, one five days before and the other five days after, his Macedonian triumph.—From no one play of Pacuvius are there more than fifty lines preserved, and these generally very much detached. It does not appear that his tragedies had much success or popularity in his own age. He was obliged to have recourse for his subjects to foreign mythology and unknown history. Iphigenia and Orestes were always more or less strangers to a Roman audience, and the whole drama in which these and similar personages flourished, never attained in Rome to a healthy and perfect existence. (''Dunlop’s Roman Literature'', vol. 1, p. 343, ''seqq.'')—The fragments of Pacuvius are given in the collections of Stephens, Maittaire, &c.\n\n{{sc|Padus}}, now the ''Po'', the largest river of Italy, anciently called also Eridanus, an appellation which is frequently used by the Roman poets, and almost always by Greek authors. (''Vid.'' Eridanus.) This latter name, however, belongs properly to the Ostium Spineticum of the Padus. (''Plin.'', 3, 20.—''Müller'', ''Etrusker'', vol. 1, p. 225.) The name Padus is said to have been derived from a word in the language of the Gauls, which denoted a pine-tree, in consequence of the great number of those trees growing near its source. (''Plin.'', 3, 16.) Whatever be the derivation of the term Padus, the more ancient name of the river, which was Bodincus, is certainly of Celtic origin, and is said to signify “''bottomless.''” (Compare the German ''bodenlos.—Dalecamp'', ''ad Plin.'', 3, 16.) The Po rises in Mons Vesulus, now ''Monte Viso'', near the sources of the Druentia or ''Durance'', runs in an easterly direction for more than 500 miles, and discharges its waters into the Adriatic, about 30 miles south of Portus Venetus or ''Venice.'' It is sufficiently deep to bear boats and barges at 30 miles from its source, but the navigation is at all times difficult, and not unfrequently hazardous, on account of the rapidity of the current. Its waters are liable to sudden increase from the melting of the snows and from heavy falls of rain, the rivers that flow into it being almost all mountain-streams; and in the flat country, in the lower part of its course, great dikes are erected on both sides of the river to protect the lands from inundation. During its long course it receives a great number of tributaries, its channel being the final receptacle of almost every stream which rises on the eastern and southern declivities of the Alps, and the northern declivity of the Apennines. The mouths of the Po were anciently reckoned seven in number, the principal one, which was the southernmost, being called Padusa, and now ''Po di Primaro.'' It was this mouth also to which the appellations Eridanus and Spineticum Ostium were applied. It sends off a branch from itself near ''Trigaboli'', the modern ''Ferrara'', which was anciently styled Volana Ostium, but is now denominated ''Po di Ferrara.'' (''Polyb.'', 2, 16.) Pliny mentions the following other branches or mouths of the Po: the Caprasiæ Ostium, now ''Bocca di bel Occhio''; Sagis, now ''Fossage''; and Carbonaria, now ''Po d' Ariano'' (3, 16). The Fossa Philistina is the ''Po grande''. (''Cramer’s Anc. Italy'', vol. 1, p. 115.)—The Padus is rendered famous in the legends of mythology by the fate of Phaëthon, who fell into it when struck down from heaven by the thunderbolt of Jove. (''Vid.'' Phaëthon.)\n\n{{sc|Padūsa}}, the same with the Ostium Spineticum, or southernmost branch of the river Padus. (''Vid.'' Padus.) A canal was cut by Augustus from the Padusa to Ravenna. (''Valg.'', ''el. ap. Serv. ad Virg.'', ''Æn.'', 11, 456.) Virgil speaks of the swans along its banks (''l. c.''—''Cramer’s Anc. Italy'', vol. 1, p. 114).\n\n{{sc|Pæan}}, an appellation given to Apollo, who under this name was either considered as a destroying (παίω, “''to smite''”), or as a protecting and healing deity, who frees the mind from care and sorrow (παύω. “''to cause to cease''”). The tragedians, accordingly, by an analogical appellation of the word, also called Death, to whom both these attributes belonged, by the title of Pæan. (''Eurip.'', ''Hippol.'', 1373.—''Æsch.'', ''ap. Stob.'', ''Serm.'', p. 121.) And thus this double character of Apollo, by virtue of which he was equally formidable as a foe and welcome as an ally (''Æsch.'', ''Agam.'', 518), was authorized by the ambiguity of the name. Homer speaks of ''Pæeon'' (Παιήων) as a separate individual, and the physician of Olympus; but this division appears to be merely poetical, without any reference to actual worship. Hesiod also made the same distinction. (''Schol. ad Hom.'', ''Od.'', 4, 231.) Still, however, Apollo must be regarded as the original deity of the healing art. From very early times, the pæan had, in the Pythian temple, been appointed to be sung in honour of Apollo. (''Hom.'', ''Hymn. ad Apoll.''—''Eurip.'', ''Ion'', 128, 140.—''Pind.'', ''Pæan'', ''ap. Fragm.'') The song, like other hymns, derived its name from that of the god to whom it was sung. The god was first called Pæan, then the hymn, and lastly the singers themselves. (''Hom.'', ''Hymn. ad Apoll.'', 272, 320.) Now we know that the pæan was originally sung at the cessation of a plague and after a victory; and generally, when any evil was averted, it was performed as a purification from the pollution. (''Proclus'', ''ap. Phot.''—''Soph.'', ''Œd. T.'', 152.—''Schol. ad Soph.'', ''Œd. T.'', 174.—''Suid.'', ''s. v.'' ἰηίων.) The chant was loud and joyous, as celebrating the victory of the preserving and healing deity. (''Callim.'', ''Hymn. ad Apoll.'', 21.) Besides the pæans of victory, however, there were others that were sung at the beginning of a battle (''Æsch.'', ''Sept. c. Theb.'', 250); and there was a tradition, that the chorus of Delphian virgins had chanted “''Io Pæan''” at the contest of Apollo with the Python. (''Callim. ad Apoll.'', 113.—''Apoll. Rh.'', 2, 710.—Compare ''Athenæus'', p. 15, 701, ''c''.) The pæan of victory varied acaccording to the different tribes; all Dorians, namely, Spartans, Argives, Corinthians, and Syracusans, had the same one. (''Thucyd.'', 7, 44.—Compare 4, 43.) This use of the pæan as a song of rejoicing for victory, sufficiently explains its double meaning; it bore a mournful sense in reference to the battle, and a joyous one in reference to the victory. (''Müller’s Dorians'', vol. 1, p. 319, ''seqq.'', ''Eng. transl.'')<noinclude><references/></noinclude>"
+}

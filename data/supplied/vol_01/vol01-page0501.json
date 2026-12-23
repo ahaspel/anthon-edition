@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 501,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n500",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n500",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1349,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2694,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     216,
+     1364,
+     1320
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1320,
+     1364,
+     2349
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2349,
+     1364,
+     3211
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3211,
+     1364,
+     3803
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3803,
+     1364,
+     4386
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     214,
+     2694,
+     1213
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     1213,
+     2694,
+     2295
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     2295,
+     2694,
+     3158
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     3158,
+     2694,
+     3536
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     3536,
+     2694,
+     4386
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EPI||EPI}}",
+   "c1s1": "East one of the most magnificent cities in the world, having been founded, as they imagined, by Hamath, one of the sons of Canaan. Allusion is frequently made to Hamath in the Old Testament. (Compare ''Genesis'', 10, 18.—2 ''Samuel'', 8, 9.—2 ''Kings'', 48, 34.—''Jerem.'', 49, 23.—''Amos'', 6, 2.) Its name was changed to Epiphanea, in honour of Antiochus Epiphanes. It is now ''Hama'', and was in modern times the seat of an Arabian dynasty, to which the geographer Abulfeda belonged. (''Abulfeda'', ''Tab. Syr.'', p. 108.—''Pococke'', vol. 2, p. 210.—''Mannert'', vol. 6, pt. 1, p. 461.)\n\n{{sc|Epiphănes}} (''illustrious''), I. a surname of Antiochus IV., King of Syria.—II. A surname of Ptolemy V., King of Egypt.\n\n{{sc|Epiphanĭus}}, a bishop of Salamis in Cyprus, in the fourth century. He was born of Jewish parents, at a village called Besanducan, near Eleutheropolis, in Palestine, about A.D. 320, and appears to have been educated in Egypt, where he imbibed the principles of the Gnostics. At length he left those heretics, and, be-",
+   "c1s2": "coming an ascetic, returned to Palestine and adopted the discipline of St. Hilarion, the founder of monachism in that country. Epiphanius erected a monastery near the place of his birth, over which he presided till he was made bishop of Salamis in 367. Here he remained about 36 years, and composed most of his writings. In 391 he commenced a controversy with John, bishop of Jerusalem, relative to the Platonic doctrines of the learned and laborious Origen, against which he wrote and preached with implacable bitterness. John favoured Origen’s views, but Epiphanius found in Theophilus, the violent bishop of Alexandrea, a worthy coadjutor, who, in 399, convened a council, and condemned all the works of Origen. Epiphanius himself then called a council in Cyprus, A.D. 401, and reiterated this condemnation, after which he wrote to St. Chrysostom, then bishop of Constantinople, requesting him to do the same. On finding this prelate disinclined to sanction his violent proceedings, he forthwith",
+   "c1s3": "repaired to Constantinople, for the purpose of exciting the bishops of that diocese to join in executing the decrees which his Cyprian council had issued; but, having entered a church in the city in order to repeat his anathemas, he was forewarned by Chrysostom of the illegality of his conduct, and was obliged to desist. Exasperated at this disappointment, he applied to the imperial court for assistance, where he soon embroiled himself with the Empress Eudoxia; for, on the occasion of her asking him to pray for the young Theodosius, who was dangerously ill, he replied that her son should not die, provided she would not patronise the defenders of Origen. To this presumptuous message the empress indignantly answered, that her son’s life was not in the power of Epiphanius, whose prayers were unable to save that of his own archdeacon, who",
+   "c1s4": "had recently died. After thus vainly endeavouring to gratify his sectarian animosity, he resolved to return to Cyprus; but he died at sea on the passage, A.D. 403. The principal works of Epiphanius are, 1. Πανάριον, or a Treatise on Heresies, that is, peculiar sects (αἱρέσεις). This is the most important of his writings. It treats of eighty sects, from the time of Adam to the latter part of the 4th century. 2. Ἀνακεφαλαίωσις, or an Epitome of the Panarion. 3. Ἀγκυρωτόν, or a Discourse on the Faith, explaining the doctrine of the Trinity, Resurrection, &c. 4. A treatise on the",
+   "c1s5": "ancient weights, measures, and coins of the Jews.—Epiphanius was an austere and superstitious ascetic, and, as a bitter controversialist, he often resorts to very false arguments for the refutation of heretics. That his inaccuracy and credulity were equal to his religious zeal, is apparent from his numerous mistakes in important historical facts, and his reliance on any false and foolish reports. Jerome, however, admires Epiphanius for his skill in the Hebrew, Syriac, Egyptian, Greek, and Latin languages, and accordingly styles him",
+   "c2s1": "“Pentaglottus” (Πεντάγλωττος), or the Five-tongued. But Scaliger calls him an ignorant man, who committed the greatest blunders, told the greatest falsehoods, and knew next to nothing about either Hebrew or Greek. Still his writings are of great value, as containing numerous citations from curious works which are no longer extant. The best edition of his works is that of Petavius, ''Paris'', 2 vols. fol., 1622, and ''Col.'', 1682. (''Du Pin'', ''Bibl. Eccl.'', vol. 2.—''Cave’s Lit. Hist.''—''Bayle'', ''Dict.'', ''s. v.''—''Clarke’s Succession of Sacred Literature.''—''Encyc. Useful Knowledge'', vol. 9, p. 477.)\n\n{{sc|Epipŏlæ}}, a piece of elevated and broken ground, sloping down towards the city of Syracuse, but precipitous on the other side. It received its name from the circumstance of its overlooking Syracuse. Hence Thucydides (6, 96) remarks, ὠνόμασται ὑπὸ τῶν Συρακουσίων, διὰ τὸ ἐπιπολῆς τοῦ ἄλλου εἶναι, Ἐπιπο-",
+   "c2s2": "λαί. (Consult ''Göller'', ''de Situ et Origine Syracusarum'', p. 53, ''seqq''.)\n\n{{sc|Epīrus}}, a country to the west of Thessaly, lying along the Hadriatic. The Greek term ἤπειρος, which answers to the English word ''mainland'', appears to have been applied at a very early period to that northwestern portion of Greece which is situated between the chain of Pindus and the Ionian Gulf, and between the Ceraunian Mountains and the river Acheloüs; this name being probably used to distinguish it from the large, populous, and wealthy island of Corcyra, which lay opposite to the coast. It appears that, in very ancient times, Acarnania was also included in the term, and in that case the name must have been used in opposition to all the islands lying along the coast. (''Strab.'', 453.—''Hom.'', ''Od.'', 14, 100.) The ancient geography of Epirus was attended with great difficulties even in the time of Strabo. The country had not then recovered from the effects of the destruction caused by Paulus Æmilius in 167 B.C., who destroyed seventy",
+   "c2s3": "towns, and reduced to slavery 150,000 of the inhabitants. (''Polyb.'', ''ap. Strab.'', p. 322.—''Liv.'', 45, 34.—''Plut.'', ''Vit. Paul. Æmil.'', c. 29.) After this the greater part of the country remained in a state of absolute desolation, and, where there were any inhabitants, they had nothing but villages and ruins to dwell in. (''Strab.'', 327.)—The inhabitants of Epirus were scarcely considered Hellenic. The population in early times had been Pelasgic. (''Strab.'', 221.)—The oracle at Dodona was always called Pelasgic, and many names of places in Epirus were also borne by the Pelasgic cities of the opposite coast of Italy. (''Niebuhr'', ''Hist. Rom.'', vol. 1, p. 34.) But irruptions of Illyrians had barbarized the whole nation ; and though Herodotus speaks of Thesprotia as a part of Hellas, he refers rather to its old condition, when it was a celebrated seat of",
+   "c2s4": "the Pelasgians, than to its state at the time when he wrote his history. In their mode of cutting the hair, in their costume, and in their language, the Epirotes resembled the Macedonians, who were an Illyrian race. (''Strab.'', 327.) Theopompus (''ap. Strab.'', 323) divided the inhabitants of Epirus into fourteen different tribes, of which the most renowned were the Cha-",
+   "c2s5": "onians and Molossians, who successively maintained a preponderance in this country. The Molossians claimed descent from Molossus, son of Neoptolemus and Andromache. Tradition reported, that the son of Achilles, Neoptolemus, or Pyrrhus, as he is also called, having crossed from Thessaly into Epirus on his return from the siege of Troy, was induced, by the advice of an oracle, to settle in the latter country, where, having subjugated a considerable extent of territory, he transmitted his newly-formed kingdom to Molossus, his son by Andromache, from whom his subjects derived the name of Molossi. (''Pind.'', ''Nem.'', 7, 56.) Scymnus of Chios conceives Pyrrhus to have been the son of Neoptolemus (v. 446). The history of Molossia is involved in great obscurity until the period of the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15663,
+    "output_tokens": 3818,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EPI||EPI}}</noinclude>East one of the most magnificent cities in the world, having been founded, as they imagined, by Hamath, one of the sons of Canaan. Allusion is frequently made to Hamath in the Old Testament. (Compare ''Genesis'', 10, 18.—2 ''Samuel'', 8, 9.—2 ''Kings'', 48, 34.—''Jerem.'', 49, 23.—''Amos'', 6, 2.) Its name was changed to Epiphanea, in honour of Antiochus Epiphanes. It is now ''Hama'', and was in modern times the seat of an Arabian dynasty, to which the geographer Abulfeda belonged. (''Abulfeda'', ''Tab. Syr.'', p. 108.—''Pococke'', vol. 2, p. 210.—''Mannert'', vol. 6, pt. 1, p. 461.)\n\n{{sc|Epiphănes}} (''illustrious''), I. a surname of Antiochus IV., King of Syria.—II. A surname of Ptolemy V., King of Egypt.\n\n{{sc|Epiphanĭus}}, a bishop of Salamis in Cyprus, in the fourth century. He was born of Jewish parents, at a village called Besanducan, near Eleutheropolis, in Palestine, about A.D. 320, and appears to have been educated in Egypt, where he imbibed the principles of the Gnostics. At length he left those heretics, and, becoming an ascetic, returned to Palestine and adopted the discipline of St. Hilarion, the founder of monachism in that country. Epiphanius erected a monastery near the place of his birth, over which he presided till he was made bishop of Salamis in 367. Here he remained about 36 years, and composed most of his writings. In 391 he commenced a controversy with John, bishop of Jerusalem, relative to the Platonic doctrines of the learned and laborious Origen, against which he wrote and preached with implacable bitterness. John favoured Origen’s views, but Epiphanius found in Theophilus, the violent bishop of Alexandrea, a worthy coadjutor, who, in 399, convened a council, and condemned all the works of Origen. Epiphanius himself then called a council in Cyprus, A.D. 401, and reiterated this condemnation, after which he wrote to St. Chrysostom, then bishop of Constantinople, requesting him to do the same. On finding this prelate disinclined to sanction his violent proceedings, he forthwith repaired to Constantinople, for the purpose of exciting the bishops of that diocese to join in executing the decrees which his Cyprian council had issued; but, having entered a church in the city in order to repeat his anathemas, he was forewarned by Chrysostom of the illegality of his conduct, and was obliged to desist. Exasperated at this disappointment, he applied to the imperial court for assistance, where he soon embroiled himself with the Empress Eudoxia; for, on the occasion of her asking him to pray for the young Theodosius, who was dangerously ill, he replied that her son should not die, provided she would not patronise the defenders of Origen. To this presumptuous message the empress indignantly answered, that her son’s life was not in the power of Epiphanius, whose prayers were unable to save that of his own archdeacon, who had recently died. After thus vainly endeavouring to gratify his sectarian animosity, he resolved to return to Cyprus; but he died at sea on the passage, A.D. 403. The principal works of Epiphanius are, 1. Πανάριον, or a Treatise on Heresies, that is, peculiar sects (αἱρέσεις). This is the most important of his writings. It treats of eighty sects, from the time of Adam to the latter part of the 4th century. 2. Ἀνακεφαλαίωσις, or an Epitome of the Panarion. 3. Ἀγκυρωτόν, or a Discourse on the Faith, explaining the doctrine of the Trinity, Resurrection, &c. 4. A treatise on the ancient weights, measures, and coins of the Jews.—Epiphanius was an austere and superstitious ascetic, and, as a bitter controversialist, he often resorts to very false arguments for the refutation of heretics. That his inaccuracy and credulity were equal to his religious zeal, is apparent from his numerous mistakes in important historical facts, and his reliance on any false and foolish reports. Jerome, however, admires Epiphanius for his skill in the Hebrew, Syriac, Egyptian, Greek, and Latin languages, and accordingly styles him “Pentaglottus” (Πεντάγλωττος), or the Five-tongued. But Scaliger calls him an ignorant man, who committed the greatest blunders, told the greatest falsehoods, and knew next to nothing about either Hebrew or Greek. Still his writings are of great value, as containing numerous citations from curious works which are no longer extant. The best edition of his works is that of Petavius, ''Paris'', 2 vols. fol., 1622, and ''Col.'', 1682. (''Du Pin'', ''Bibl. Eccl.'', vol. 2.—''Cave’s Lit. Hist.''—''Bayle'', ''Dict.'', ''s. v.''—''Clarke’s Succession of Sacred Literature.''—''Encyc. Useful Knowledge'', vol. 9, p. 477.)\n\n{{sc|Epipŏlæ}}, a piece of elevated and broken ground, sloping down towards the city of Syracuse, but precipitous on the other side. It received its name from the circumstance of its overlooking Syracuse. Hence Thucydides (6, 96) remarks, ὠνόμασται ὑπὸ τῶν Συρακουσίων, διὰ τὸ ἐπιπολῆς τοῦ ἄλλου εἶναι, Ἐπιπολαί. (Consult ''Göller'', ''de Situ et Origine Syracusarum'', p. 53, ''seqq''.)\n\n{{sc|Epīrus}}, a country to the west of Thessaly, lying along the Hadriatic. The Greek term ἤπειρος, which answers to the English word ''mainland'', appears to have been applied at a very early period to that northwestern portion of Greece which is situated between the chain of Pindus and the Ionian Gulf, and between the Ceraunian Mountains and the river Acheloüs; this name being probably used to distinguish it from the large, populous, and wealthy island of Corcyra, which lay opposite to the coast. It appears that, in very ancient times, Acarnania was also included in the term, and in that case the name must have been used in opposition to all the islands lying along the coast. (''Strab.'', 453.—''Hom.'', ''Od.'', 14, 100.) The ancient geography of Epirus was attended with great difficulties even in the time of Strabo. The country had not then recovered from the effects of the destruction caused by Paulus Æmilius in 167 B.C., who destroyed seventy towns, and reduced to slavery 150,000 of the inhabitants. (''Polyb.'', ''ap. Strab.'', p. 322.—''Liv.'', 45, 34.—''Plut.'', ''Vit. Paul. Æmil.'', c. 29.) After this the greater part of the country remained in a state of absolute desolation, and, where there were any inhabitants, they had nothing but villages and ruins to dwell in. (''Strab.'', 327.)—The inhabitants of Epirus were scarcely considered Hellenic. The population in early times had been Pelasgic. (''Strab.'', 221.)—The oracle at Dodona was always called Pelasgic, and many names of places in Epirus were also borne by the Pelasgic cities of the opposite coast of Italy. (''Niebuhr'', ''Hist. Rom.'', vol. 1, p. 34.) But irruptions of Illyrians had barbarized the whole nation ; and though Herodotus speaks of Thesprotia as a part of Hellas, he refers rather to its old condition, when it was a celebrated seat of the Pelasgians, than to its state at the time when he wrote his history. In their mode of cutting the hair, in their costume, and in their language, the Epirotes resembled the Macedonians, who were an Illyrian race. (''Strab.'', 327.) Theopompus (''ap. Strab.'', 323) divided the inhabitants of Epirus into fourteen different tribes, of which the most renowned were the Chaonians and Molossians, who successively maintained a preponderance in this country. The Molossians claimed descent from Molossus, son of Neoptolemus and Andromache. Tradition reported, that the son of Achilles, Neoptolemus, or Pyrrhus, as he is also called, having crossed from Thessaly into Epirus on his return from the siege of Troy, was induced, by the advice of an oracle, to settle in the latter country, where, having subjugated a considerable extent of territory, he transmitted his newly-formed kingdom to Molossus, his son by Andromache, from whom his subjects derived the name of Molossi. (''Pind.'', ''Nem.'', 7, 56.) Scymnus of Chios conceives Pyrrhus to have been the son of Neoptolemus (v. 446). The history of Molossia is involved in great obscurity until the period of the<noinclude><references/></noinclude>"
+}

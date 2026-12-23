@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 636,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n635",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n635",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1374,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     138,
+     2,
+     2716,
+     176
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     165,
+     1356,
+     1164
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     1164,
+     1356,
+     2185
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     2185,
+     1356,
+     3103
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     3103,
+     1356,
+     3369
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     3369,
+     1356,
+     4329
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     176,
+     2716,
+     1055
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1055,
+     2716,
+     2080
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2080,
+     2716,
+     2997
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2997,
+     2716,
+     3904
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3904,
+     2716,
+     4329
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HETRURIA.||HETRURIA.}}",
+   "c1s1": "ancient author describes the Tyrrhenians of Lydia as Pelasgians from Attica and the islands. The genealogy of Herodotus from the Lydian authors makes Tyrrhenus a son of Atys, king of Lydia; in that given in Dionysius without the author’s name, Lydus and Tyrrhenus are brothers; in that of Xanthus the brothers are called Lydus and Torybus or Torrhubus, i. e., according to Müller, Tyrrhenus. Whichever of these we argue from, it appears very improbable that the lineage of a band of Pelasgian pirates, who had settled on the coasts of Lydia, should have been carried up to the ancient kings or gods of the country; and that, too, not by the Greeks, but by the Lydians themselves. We cannot, therefore, avoid the conclusion, that the Tyrrhenians were much more intimately connected with the Lydian population than Müller’s account of them supposes. Niebuhr makes the Mœonians (the Homeric name for the Lydians) to be Pelasgians, ar-",
+   "c1s2": "guging from the name of their stronghold, Larissa, which is found in all countries occupied by Pelasgians; Müller represents them as wholly different, alleging that no ancient author calls the Mœonians Pelasgians. This is true; but they make the Tyrrhenians Mœonians and also Pelasgians, and therefore imply, though they do not assert, the identity of the people who bore these three names. The whole coast of Asia Minor appears to have been occupied by the Pelasgi, or nations differing from them only in name. Menecrates (''ap. Strab.'', 571) related, that the Pelasgi had occupied the whole of Ionia, from Mycale northward, and the adjacent islands; the Carians, the Leleges, and the Caucones, the Trojans, and Mysians, were of the same race, and also allied to the Lydians, as appears from the genealogy given by Herodotus (1, 171). The Greeks themselves attribute the Pelasgic population of Asia Minor to colonies sent from Greece or from the islands; but their accounts of colonies before the",
+   "c1s3": "Homeric age, being founded on no contemporary authority, must generally be regarded as historical hypotheses, chiefly grounded upon similarity of names, which may often be more rationally explained from other causes. It is, however, by no means probable that the Lydians were wholly a Pelasgic people. The phenomena of the history of Asia Minor are most easily solved by the supposition that a nation of Syrian origin was mingled in its two principal districts, Lydia and Phrygia, with another nearly allied to the Greeks. The Mosaic genealogy of nations (''Gen.'', 10, 22) assigns a Semitic origin to the Lydians; while it refers most of the tribes of Asia Minor, along with the Greeks, to the stock of Japheth. The mythology of Lydia, the basis, as usual, of its dynasties of kings, betrays its Syrian as well as Grecian affinities. Their deities Ἄττης or Ἄτυς (the same as Πάπας, ''Hes.''),",
+   "c1s4": "and Mã, father and mother, have probably given their name to the Atyades and the Mœonians; and their worship is clearly the same with that of the Syrian goddess, who was variously denominated Atargatis, Derceto, Semiramis, Rhea, Juno, and Venus. The",
+   "c1s5": "chief seat of her worship at Hierapolis, was the resort of the people of Asia Minor; and Ascalon, in Phœnicia, appears to have been considered as a colony of the Lydians (''Steph. Byz.'', ''s. v.'') for no other reason than that the traditions of the great goddess were in a peculiar manner connected with this place. In the list of the kings of Troy, whose names are generally of Grecian etymology, the Oriental name of Assaracus points to a mixture of Oriental mythology; and this remark is still more applicable to the genealogy of the Heraclid kings of Lydia, in which Greek and Assyrian personages are so strongly mixed, Hercules, Alcæus, Belus, Ninus, Agron. (''Herod.'', 1, 7.) If, then, the Lydians were a people partly Asiatic, partly allied to the Greeks, there is really no contradiction between those historians who call the Tyrrhenians Lydians, and those who speak of Tyrrhenian Pelas-",
+   "c2s1": "gians. The settlement of the Tyrrhenians at Malea, on their progress from Lydia to Italy, rests on very slight grounds. A passage, namely, in the commentator Lactantius or Lutatius on Statius (''Theb.'', 4, 224), who calls the inventor of the Tyrrhenian trumpet Maleus; but the resemblance between the Tuscan and the Lydian or Phrygian music, really adds considerable weight to the other arguments in favour of the Oriental colonization of Etruria. The musical instrument of the Greeks, in the heroic and Homeric age, was the lyre; the flute was unknown, or, at least, not in use. It has been long since remarked that Homer mentions the αὐλός only in two passages (''Il.'', 10,13; 18, 495). In the first of these he is describing the nightly noise of the ''Trojan'' camp, and the Villoison scholiast observes, that these instruments were known",
+   "c2s2": "only to the Barbarians. This observation, though limited, is not contradicted by the other passage, in which youths are represented as dancing at a wedding to the sound of ''lyres and flutes.'' To say nothing of the suspicions which have been entertained, that the description of the shield of Achilles, of which this is a part, is not of the same age with the rest of the Iliad, it is very possible that the Greeks of Ionia may have employed the flute-players of Lydia or Phrygia at their festivities; or, should it be supposed that in the days of Homer the use of the flute was familiar to the Ionians themselves, the entire absence of all mention of it in the Odyssey shows that in Greece itself it had not yet been introduced. It came in there along with the worship of Bacchus, which, whatever may have been its remoter origin, certainly passed from Lydia and Phrygia to Thrace, and thence into southern Greece, devouring with its stormy music the feebler notes of the lyre. The double flute, of which",
+   "c2s3": "the left hand played a treble to the bass of the right hand, is mentioned by Herodotus (1, 7) under the name of αὐλὸς ἀνδρεῖος and γυναικεῖος, as used by the Lydians in war. Now the double flute, as we know both from ancient authors and from monuments (''Inghirami'', ''Monumenti Etruschi'', pt. 3, pl. 20; pt. 2, pl. 96), was in use among the Etrurians; and the Romans not only borrowed their flute-music from them, but generally employed at sacrifices and festive dances a Tuscan flute-player. (Compare ''Virg.'', ''Georg.'', 2, 193.—''Ovid'', ''A. A.'', 1, 111.) It is very improbable that such a coincidence between the Etruscan and Asiatic customs should be accidental; and no more probable explanation of it can be given than that the Tyrrhenians were really a colony of Pelasgi from Lydia. They were probably not numerous, compared with the Rasenæ, whom they found in possession of the",
+   "c2s4": "country; and hence, though some of their arts were communicated to the nation among whom they settled, they were soon so completely absorbed in it, that the language of Etruria bore no traces either of a Greek or a Lydian mixture. The adoption of a story of a Lydian origin by no means requires that we should reject the accounts of migrations of Pelasgi from Thessaly, and from the opposite shore of the Adriatic to the mouths of the Po, which we find in other writers on Etrurian history. Professor Müller thus sums up this part of his researches: “It remains, then, that we regard the Tuscan nation as an original and peculiar people of Italy; their language is widely different from the Greek; the names of their gods are not those which we find among the earliest Greeks whom we call Pelasgi, and which passed from them to the Hellenes; there is much, too, in the doctrine of their",
+   "c2s5": "priests entirely foreign to the Greek theology. But it appears to have been the fate of this nation, which never displayed any independent civilization, but only adopted that of the Greeks, to have been indebted for its first impulse towards improvement to a Greek, or, at best, half-Greek tribe. The Tuscans themselves, in their native legends, referred their polity and civili-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14967,
+    "output_tokens": 3824,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HETRURIA.||HETRURIA.}}</noinclude>ancient author describes the Tyrrhenians of Lydia as Pelasgians from Attica and the islands. The genealogy of Herodotus from the Lydian authors makes Tyrrhenus a son of Atys, king of Lydia; in that given in Dionysius without the author’s name, Lydus and Tyrrhenus are brothers; in that of Xanthus the brothers are called Lydus and Torybus or Torrhubus, i. e., according to Müller, Tyrrhenus. Whichever of these we argue from, it appears very improbable that the lineage of a band of Pelasgian pirates, who had settled on the coasts of Lydia, should have been carried up to the ancient kings or gods of the country; and that, too, not by the Greeks, but by the Lydians themselves. We cannot, therefore, avoid the conclusion, that the Tyrrhenians were much more intimately connected with the Lydian population than Müller’s account of them supposes. Niebuhr makes the Mœonians (the Homeric name for the Lydians) to be Pelasgians, arguging from the name of their stronghold, Larissa, which is found in all countries occupied by Pelasgians; Müller represents them as wholly different, alleging that no ancient author calls the Mœonians Pelasgians. This is true; but they make the Tyrrhenians Mœonians and also Pelasgians, and therefore imply, though they do not assert, the identity of the people who bore these three names. The whole coast of Asia Minor appears to have been occupied by the Pelasgi, or nations differing from them only in name. Menecrates (''ap. Strab.'', 571) related, that the Pelasgi had occupied the whole of Ionia, from Mycale northward, and the adjacent islands; the Carians, the Leleges, and the Caucones, the Trojans, and Mysians, were of the same race, and also allied to the Lydians, as appears from the genealogy given by Herodotus (1, 171). The Greeks themselves attribute the Pelasgic population of Asia Minor to colonies sent from Greece or from the islands; but their accounts of colonies before the Homeric age, being founded on no contemporary authority, must generally be regarded as historical hypotheses, chiefly grounded upon similarity of names, which may often be more rationally explained from other causes. It is, however, by no means probable that the Lydians were wholly a Pelasgic people. The phenomena of the history of Asia Minor are most easily solved by the supposition that a nation of Syrian origin was mingled in its two principal districts, Lydia and Phrygia, with another nearly allied to the Greeks. The Mosaic genealogy of nations (''Gen.'', 10, 22) assigns a Semitic origin to the Lydians; while it refers most of the tribes of Asia Minor, along with the Greeks, to the stock of Japheth. The mythology of Lydia, the basis, as usual, of its dynasties of kings, betrays its Syrian as well as Grecian affinities. Their deities Ἄττης or Ἄτυς (the same as Πάπας, ''Hes.''), and Mã, father and mother, have probably given their name to the Atyades and the Mœonians; and their worship is clearly the same with that of the Syrian goddess, who was variously denominated Atargatis, Derceto, Semiramis, Rhea, Juno, and Venus. The chief seat of her worship at Hierapolis, was the resort of the people of Asia Minor; and Ascalon, in Phœnicia, appears to have been considered as a colony of the Lydians (''Steph. Byz.'', ''s. v.'') for no other reason than that the traditions of the great goddess were in a peculiar manner connected with this place. In the list of the kings of Troy, whose names are generally of Grecian etymology, the Oriental name of Assaracus points to a mixture of Oriental mythology; and this remark is still more applicable to the genealogy of the Heraclid kings of Lydia, in which Greek and Assyrian personages are so strongly mixed, Hercules, Alcæus, Belus, Ninus, Agron. (''Herod.'', 1, 7.) If, then, the Lydians were a people partly Asiatic, partly allied to the Greeks, there is really no contradiction between those historians who call the Tyrrhenians Lydians, and those who speak of Tyrrhenian Pelasgians. The settlement of the Tyrrhenians at Malea, on their progress from Lydia to Italy, rests on very slight grounds. A passage, namely, in the commentator Lactantius or Lutatius on Statius (''Theb.'', 4, 224), who calls the inventor of the Tyrrhenian trumpet Maleus; but the resemblance between the Tuscan and the Lydian or Phrygian music, really adds considerable weight to the other arguments in favour of the Oriental colonization of Etruria. The musical instrument of the Greeks, in the heroic and Homeric age, was the lyre; the flute was unknown, or, at least, not in use. It has been long since remarked that Homer mentions the αὐλός only in two passages (''Il.'', 10,13; 18, 495). In the first of these he is describing the nightly noise of the ''Trojan'' camp, and the Villoison scholiast observes, that these instruments were known only to the Barbarians. This observation, though limited, is not contradicted by the other passage, in which youths are represented as dancing at a wedding to the sound of ''lyres and flutes.'' To say nothing of the suspicions which have been entertained, that the description of the shield of Achilles, of which this is a part, is not of the same age with the rest of the Iliad, it is very possible that the Greeks of Ionia may have employed the flute-players of Lydia or Phrygia at their festivities; or, should it be supposed that in the days of Homer the use of the flute was familiar to the Ionians themselves, the entire absence of all mention of it in the Odyssey shows that in Greece itself it had not yet been introduced. It came in there along with the worship of Bacchus, which, whatever may have been its remoter origin, certainly passed from Lydia and Phrygia to Thrace, and thence into southern Greece, devouring with its stormy music the feebler notes of the lyre. The double flute, of which the left hand played a treble to the bass of the right hand, is mentioned by Herodotus (1, 7) under the name of αὐλὸς ἀνδρεῖος and γυναικεῖος, as used by the Lydians in war. Now the double flute, as we know both from ancient authors and from monuments (''Inghirami'', ''Monumenti Etruschi'', pt. 3, pl. 20; pt. 2, pl. 96), was in use among the Etrurians; and the Romans not only borrowed their flute-music from them, but generally employed at sacrifices and festive dances a Tuscan flute-player. (Compare ''Virg.'', ''Georg.'', 2, 193.—''Ovid'', ''A. A.'', 1, 111.) It is very improbable that such a coincidence between the Etruscan and Asiatic customs should be accidental; and no more probable explanation of it can be given than that the Tyrrhenians were really a colony of Pelasgi from Lydia. They were probably not numerous, compared with the Rasenæ, whom they found in possession of the country; and hence, though some of their arts were communicated to the nation among whom they settled, they were soon so completely absorbed in it, that the language of Etruria bore no traces either of a Greek or a Lydian mixture. The adoption of a story of a Lydian origin by no means requires that we should reject the accounts of migrations of Pelasgi from Thessaly, and from the opposite shore of the Adriatic to the mouths of the Po, which we find in other writers on Etrurian history. Professor Müller thus sums up this part of his researches: “It remains, then, that we regard the Tuscan nation as an original and peculiar people of Italy; their language is widely different from the Greek; the names of their gods are not those which we find among the earliest Greeks whom we call Pelasgi, and which passed from them to the Hellenes; there is much, too, in the doctrine of their priests entirely foreign to the Greek theology. But it appears to have been the fate of this nation, which never displayed any independent civilization, but only adopted that of the Greeks, to have been indebted for its first impulse towards improvement to a Greek, or, at best, half-Greek tribe. The Tuscans themselves, in their native legends, referred their polity and civili-<noinclude><references/></noinclude>"
+}

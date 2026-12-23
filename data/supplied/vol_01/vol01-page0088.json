@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 88,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n87",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n87",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1347,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     22,
+     0,
+     2714,
+     228
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     22,
+     224,
+     1383,
+     1072
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     22,
+     1072,
+     1383,
+     2045
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     22,
+     2045,
+     1383,
+     2531
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     22,
+     2531,
+     1383,
+     3614
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     22,
+     3614,
+     1383,
+     4420
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     228,
+     2714,
+     1291
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     1291,
+     2714,
+     2265
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     2265,
+     2714,
+     3341
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     3341,
+     2714,
+     4420
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AFRICA.||AFRICA.}}",
+   "c1s1": "¶\n{{sc|Afrania}}. ''Vid.'' Supplement.\n\n{{sc|Afrania Gens}}. ''Vid.'' Supplement.\n\n{{sc|Afranĭus}}, I. a Latin comic poet, who flourished about 100 B.C. Cicero (''Brut.'', 45) says, that he imitated C. Titius, and praises him for acuteness of perception, as well as for an easy style. (“''Homo perargutus, in fabulis quidem etiam, ut scitis, disertus.''”) Horace speaks of him as an imitator of Menander. (''Epist.'', 2, 1, 57.—Compare ''Cic.'', ''de Fin.'', 1, 3.) Afranius himself admits, in his ''Compitales'', that he derived many even of his plots from Menander and other Greek writers. In other instances, however, he made the manners and customs of his own country the basis of his pieces. Quintilian (10, 1, 100) praises the talents of Afranius, but censures him, at the same time,",
+   "c1s2": "for his frequent and disgusting obscenities. Of all his works, only some titles, and 266 verses remain, which are to be found in the ''Corpus Poëtarum'' of Mattaire, and have also been published by Bothe and Neukirch. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 111.—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 139.)—II. Nepos, a commander who had served under Pompey, and was named by him consul, A.U.C. 694, a period when Pompey was beginning to dread the power and ambition of Cæsar. Afranius, however, performed nothing remarkable at this particular time, having a distaste for public affairs. Fourteen years later, when Pompey and Cæsar had come to an open rupture, Afranius was in Spain, as the lieutenant of the former, along with Petreius, who held a similar appointment. Cæsar entered the country at this period, and the two lieutenants, uniting their forces, awaited his approach in an advantageous position near Ilerda (the modern ''Lerida''). Cæsar was defeat-",
+   "c1s3": "ed in the first action, and two days afterward saw himself blockaded, as it were, in his very camp, by the sudden rise of the two rivers between which it was situate. His genius, however, triumphed over every obstacle, and he eventually compelled the two lieutenants of Pompey to submit without a second encounter. They disbanded their troops and returned to Italy, after having promised never to bear arms against Cæsar for the future. Afranius, however, either for-",
+   "c1s4": "getful of his word, or having in some way released himself from the obligation he had assumed, took part with Pompey in the battle of Pharsalia, being intrusted with the command of the right wing, although his capitulation in Spain had laid him open to the charge of having betrayed the interests of his chief. After the battle of Thapsus, Afranius and Faustus Sylla moved along the coast of Africa, with a small body of troops, in the design of passing over to Spain, and joining the remains of Pompey’s party in that quarter. They were encountered, however. by Sittius, one of the partisans of Cæsar, who defeated and made them prisoners. It was the intention of Sittius to have saved their lives, but they were both massacred by his soldiers. (''Cæs.'', ''Bell. Civ.'', 1, 38.—''Cic.'', ''ep. ad Att.'', 1, 18.—''Plut.'', ''Vit. Pomp.''—''Sueton.'', ''Vit. Cæs.'', 34—''Florus'', 4, 2.)—III. Potitus, a plebeian, in the reign of Caligula, who, in a spirit of foolish flattery, bound himself by an oath, that he would depart from existence in case the emperor recovered from a dangerous malady under which he",
+   "c1s5": "was labouring. Caligula was restored to health, and Potitus compelled to fulfil his oath. (''Dio Cass.'', 59, 8.—Compare the remarks of ''Reimar'', ''ad loc.'', on the belief prevalent throughout the ancient world, that the life of an individual could be prolonged, if another would lay down his own in its stead.)\n\n{{sc|Afrĭca}}, one of the main divisions of the ancient world, known to history for upward of three thousand years; yet, notwithstanding its ancient celebrity, and notwithstanding its vicinity to Europe, still in a great measure eluding the examination of science. Modern observation and discoveries make it to be a vast peninsula, 5000 miles in length, and almost 4600 in breadth, presenting in an area of nearly 13,430,000 square miles,",
+   "c2s1": "few long or easily-navigated rivers.—The Greeks would seem to have been acquainted, from a very early period, with the Mediterranean coast of this country, since every brisk north wind would carry their vessels to its shores. Hence we find Homer already evincing a knowledge of this portion of the continent. (''Od.'', 4, 84.) A tawny-coloured population roamed along this extensive region, to whom the name of ''Libyans'' (Λίϐυες) was given by the Greeks, a corruption, probably, of some native term; while the country occupied by them was denominated ''Libya'' (ἡ Λιϐύη). To this same coast belonged, in strictness, the lower portion of Egypt; but the name of this latter region had reached the Greeks as early as, if not earlier than, that of Libya, and the two therefore remained always disunited. Egypt, in consequence, was regarded as a separate country, until the now firmly-established idea of three continents superinduced the necessity of attaching it to one of the three. By some, therefore, it",
+   "c2s2": "was considered as a part of Asia, while others made the Nile the dividing limit, and assigned part of Libya to Egypt, while the portion east of the Nile was made to belong to the Asiatic continent. As regarded the extent of Libya inland, but little was at that time known. Popular belief made the African continent of small dimensions, and supposed it to be washed on the south by the great river Oceanus, which encircled also the whole of what was then supposed to be the flat and circular disk of the earth. In this state, or very nearly so, Herodotus found the geographical knowledge and opinions of his contemporaries. The historian opposes many of the speculations of the day on this subject (4, 36, ''seqq.''); he rejects the earth-encompassing Oceanus, as well as the idea that the earth was round as if made by a machine. He condemns also the division into Europe, Asia, and Africa, on account of the great disproportion of these regions. Compelled, however,",
+   "c2s3": "to acquiesce in the more prevalent opinions of the day, he recognises Libya as distinct from Egypt, or, more properly speaking, makes the Nile the dividing line, though, from his own private conviction, it is easy to perceive that he himself takes for the eastern limit of Africa, what is regarded as such at the present day. None of the later geographers, down to the time of Ptolemy, appear to have disturbed this arrangement. Eratosthenes, Timosthenes, and Artemidorus, all adopt it; Strabo also does the same, though he considers the Arabian Gulf, with the isthmus to the north, as affording the far more natural boundary on the east. As Alexandrea, however, was built to the west of the mouths of the Nile, the canal which led off to this city was regarded as a part of the eastern boundary of the continent, and hence we find the city belonging on one side to Libya, and on the other to Asia. (''Hierocles'', ''Bellum Alexandr.'', ''c.'' 14.) The Romans, as in most of their other geographical views, followed here also the usages of the Greeks, and hence Mela (1, 1) re-",
+   "c2s4": "marks, “''Quod terrarum jacet a freto ad Nilum, Africam vocamus.''” As, however, in their subdivisions of territory, the district of Marmarica was added to the government of Africa, they began gradually to contract the limits of Libya, and to consider the Catabathmus Magnus as the dividing point. Hence we find the same Mela remarking (1, 8), “''Catabathmus, vallis devexa in Ægyptum, finit Africam.''” In consequence of this new arrangement, Egypt on both sides of the Nile began to be reckoned a part of the continent of Asia. (“''Ægyptus Asiæ prima pars, inter Catabathmum et Arabas.''”—''Mela'', 1, 9.) Ptolemy laid aside, in his day, all these arbitrary points of separation, and, assuming the Arabian Gulf as the true and natural dividing line on the east, made Egypt a part of Africa, and added to the same continent the whole western coast of the same gulf, which had before been regarded as an appendage of Arabia. (''Mannert'', 10, pt. 2, p. 1, ''seqq.'')—The name of Africa seems to have been"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15687,
+    "output_tokens": 3388,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AFRICA.||AFRICA.}}</noinclude>{{nop}}{{sc|Afrania}}. ''Vid.'' Supplement.\n\n{{sc|Afrania Gens}}. ''Vid.'' Supplement.\n\n{{sc|Afranĭus}}, I. a Latin comic poet, who flourished about 100 B.C. Cicero (''Brut.'', 45) says, that he imitated C. Titius, and praises him for acuteness of perception, as well as for an easy style. (“''Homo perargutus, in fabulis quidem etiam, ut scitis, disertus.''”) Horace speaks of him as an imitator of Menander. (''Epist.'', 2, 1, 57.—Compare ''Cic.'', ''de Fin.'', 1, 3.) Afranius himself admits, in his ''Compitales'', that he derived many even of his plots from Menander and other Greek writers. In other instances, however, he made the manners and customs of his own country the basis of his pieces. Quintilian (10, 1, 100) praises the talents of Afranius, but censures him, at the same time, for his frequent and disgusting obscenities. Of all his works, only some titles, and 266 verses remain, which are to be found in the ''Corpus Poëtarum'' of Mattaire, and have also been published by Bothe and Neukirch. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 111.—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 139.)—II. Nepos, a commander who had served under Pompey, and was named by him consul, A.U.C. 694, a period when Pompey was beginning to dread the power and ambition of Cæsar. Afranius, however, performed nothing remarkable at this particular time, having a distaste for public affairs. Fourteen years later, when Pompey and Cæsar had come to an open rupture, Afranius was in Spain, as the lieutenant of the former, along with Petreius, who held a similar appointment. Cæsar entered the country at this period, and the two lieutenants, uniting their forces, awaited his approach in an advantageous position near Ilerda (the modern ''Lerida''). Cæsar was defeated in the first action, and two days afterward saw himself blockaded, as it were, in his very camp, by the sudden rise of the two rivers between which it was situate. His genius, however, triumphed over every obstacle, and he eventually compelled the two lieutenants of Pompey to submit without a second encounter. They disbanded their troops and returned to Italy, after having promised never to bear arms against Cæsar for the future. Afranius, however, either forgetful of his word, or having in some way released himself from the obligation he had assumed, took part with Pompey in the battle of Pharsalia, being intrusted with the command of the right wing, although his capitulation in Spain had laid him open to the charge of having betrayed the interests of his chief. After the battle of Thapsus, Afranius and Faustus Sylla moved along the coast of Africa, with a small body of troops, in the design of passing over to Spain, and joining the remains of Pompey’s party in that quarter. They were encountered, however. by Sittius, one of the partisans of Cæsar, who defeated and made them prisoners. It was the intention of Sittius to have saved their lives, but they were both massacred by his soldiers. (''Cæs.'', ''Bell. Civ.'', 1, 38.—''Cic.'', ''ep. ad Att.'', 1, 18.—''Plut.'', ''Vit. Pomp.''—''Sueton.'', ''Vit. Cæs.'', 34—''Florus'', 4, 2.)—III. Potitus, a plebeian, in the reign of Caligula, who, in a spirit of foolish flattery, bound himself by an oath, that he would depart from existence in case the emperor recovered from a dangerous malady under which he was labouring. Caligula was restored to health, and Potitus compelled to fulfil his oath. (''Dio Cass.'', 59, 8.—Compare the remarks of ''Reimar'', ''ad loc.'', on the belief prevalent throughout the ancient world, that the life of an individual could be prolonged, if another would lay down his own in its stead.)\n\n{{sc|Afrĭca}}, one of the main divisions of the ancient world, known to history for upward of three thousand years; yet, notwithstanding its ancient celebrity, and notwithstanding its vicinity to Europe, still in a great measure eluding the examination of science. Modern observation and discoveries make it to be a vast peninsula, 5000 miles in length, and almost 4600 in breadth, presenting in an area of nearly 13,430,000 square miles, few long or easily-navigated rivers.—The Greeks would seem to have been acquainted, from a very early period, with the Mediterranean coast of this country, since every brisk north wind would carry their vessels to its shores. Hence we find Homer already evincing a knowledge of this portion of the continent. (''Od.'', 4, 84.) A tawny-coloured population roamed along this extensive region, to whom the name of ''Libyans'' (Λίϐυες) was given by the Greeks, a corruption, probably, of some native term; while the country occupied by them was denominated ''Libya'' (ἡ Λιϐύη). To this same coast belonged, in strictness, the lower portion of Egypt; but the name of this latter region had reached the Greeks as early as, if not earlier than, that of Libya, and the two therefore remained always disunited. Egypt, in consequence, was regarded as a separate country, until the now firmly-established idea of three continents superinduced the necessity of attaching it to one of the three. By some, therefore, it was considered as a part of Asia, while others made the Nile the dividing limit, and assigned part of Libya to Egypt, while the portion east of the Nile was made to belong to the Asiatic continent. As regarded the extent of Libya inland, but little was at that time known. Popular belief made the African continent of small dimensions, and supposed it to be washed on the south by the great river Oceanus, which encircled also the whole of what was then supposed to be the flat and circular disk of the earth. In this state, or very nearly so, Herodotus found the geographical knowledge and opinions of his contemporaries. The historian opposes many of the speculations of the day on this subject (4, 36, ''seqq.''); he rejects the earth-encompassing Oceanus, as well as the idea that the earth was round as if made by a machine. He condemns also the division into Europe, Asia, and Africa, on account of the great disproportion of these regions. Compelled, however, to acquiesce in the more prevalent opinions of the day, he recognises Libya as distinct from Egypt, or, more properly speaking, makes the Nile the dividing line, though, from his own private conviction, it is easy to perceive that he himself takes for the eastern limit of Africa, what is regarded as such at the present day. None of the later geographers, down to the time of Ptolemy, appear to have disturbed this arrangement. Eratosthenes, Timosthenes, and Artemidorus, all adopt it; Strabo also does the same, though he considers the Arabian Gulf, with the isthmus to the north, as affording the far more natural boundary on the east. As Alexandrea, however, was built to the west of the mouths of the Nile, the canal which led off to this city was regarded as a part of the eastern boundary of the continent, and hence we find the city belonging on one side to Libya, and on the other to Asia. (''Hierocles'', ''Bellum Alexandr.'', ''c.'' 14.) The Romans, as in most of their other geographical views, followed here also the usages of the Greeks, and hence Mela (1, 1) remarks, “''Quod terrarum jacet a freto ad Nilum, Africam vocamus.''” As, however, in their subdivisions of territory, the district of Marmarica was added to the government of Africa, they began gradually to contract the limits of Libya, and to consider the Catabathmus Magnus as the dividing point. Hence we find the same Mela remarking (1, 8), “''Catabathmus, vallis devexa in Ægyptum, finit Africam.''” In consequence of this new arrangement, Egypt on both sides of the Nile began to be reckoned a part of the continent of Asia. (“''Ægyptus Asiæ prima pars, inter Catabathmum et Arabas.''”—''Mela'', 1, 9.) Ptolemy laid aside, in his day, all these arbitrary points of separation, and, assuming the Arabian Gulf as the true and natural dividing line on the east, made Egypt a part of Africa, and added to the same continent the whole western coast of the same gulf, which had before been regarded as an appendage of Arabia. (''Mannert'', 10, pt. 2, p. 1, ''seqq.'')—The name of Africa seems to have been<noinclude><references/></noinclude>"
+}

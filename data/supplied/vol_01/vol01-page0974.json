@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 974,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n973",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n973",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1283,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     224,
+     0,
+     2704,
+     232
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     224,
+     243,
+     1433,
+     1339
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     224,
+     1339,
+     1433,
+     1660
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     224,
+     1660,
+     1433,
+     2581
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     224,
+     2581,
+     1433,
+     3604
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     224,
+     3604,
+     1433,
+     4406
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     232,
+     2704,
+     1228
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     1228,
+     2704,
+     2206
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     2206,
+     2704,
+     2745
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     2745,
+     2704,
+     3769
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     3769,
+     2704,
+     4406
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PÆO||PÆS}}",
+   "c1s1": "¶\n{{sc|Pæmāni}}, a people of Belgic Gaul, supposed by D’Anville and Wersebe to have occupied the present district of ''Famene'', in Luxemburg. (''Cæs.'', ''B. G.'', 2, 4.—''D’Anville'', ''Notice de la Gaule'', p. 188.—''Wersebe'', ''über die Völker'', ''des alten Teutschlands'', ''Hanno.'', 1826.) Lemaire, however, thinks the analogy between the ancient and modern names, on which this opinion is founded, too far-fetched. (''Ind. Geogr. ad Cæs.'', ''s. v.'')\n\n{{sc|Pæon}} (Παιών), or, according to the earlier and Homeric form of the name, {{sc|Pæēon}} (Παιήων), the physician of the gods. Nothing is said in Homer about his origin. All we are told is, that he cured Mars when wounded by Diomede (''Il.'', 5, 899), and Pluto of the wound in his shoulder given him by Hercules (''Il.'', 5, 401), and also that the Egyptian physicians were of his race. (''Od.'', 4, 232.) He would seem to have been, in the Homeric conception of the legend, distinct from Apollo, though perhaps originally identical with him. (''Keightley’s Mythology'', p. 200.—Consult remarks under the article Pæan.)",
+   "c1s2": "¶\n{{sc|Pæŏnes}} (Παιόνες), a numerous and ancient nation, that once occupied the greatest part of Macedonia, and even a considerable portion of what is more properly called Thrace, extending along the coast of the Ægean as far as the Euxine. This we collect from Herodotus’s account of the wars of the Pæones with the Pe-",
+   "c1s3": "rinthians, a Greek colony settled on the shores of the Propontis, at no great distance from Byzantium. Homer, who was apparently well acquainted with the Pæones, represents them as following their leader Asteropæus to the siege of Troy in behalf of Priam, and places them in Macedonia, on the banks of the Axius. (''Il.'', 11, 849.) We know also from Livy (40, 3) that Emathia once bore the name of Pæonia, though at what period we cannot well ascertain. From another passage in the same historian, it would seem that the Dardani of Illyria had once exercised dominion over the whole of Macedonian Pæonia (45, 29). This passage seems to agree with what Herodotus states, that the Pæones were a colony of the Teucri, who came from Troy (5, 13.—Compare 7, 20), that is, if we suppose the Dardani to be the same as the Teucri, or at least a branch of them. But these transactions are",
+   "c1s4": "too remote and obscure for examination. Herodotus, who dwells principally on the history of the Pæonians around the Strymon, informs us, that they were early divided into numerous small tribes, most of which were transplanted into Asia by Megabyzus, a Persian general, who had made the conquest of their country, by order of Darius. The circumstances of this event, which are given in detail by Herodotus, will be found in the fourth book, c. 12. It appears, however, from Herodotus, that these Pæonians afterward effected their escape from the Persian dominions, and returned to their own country (5, 98). Those who were found on the line of march pursued by Xerxes were compelled to follow that monarch in his expedition. Herodotus seems to place the main body of the Pæonian nation near the Strymon; but Thucydides (2, 99), with Homer, extends their territory to the river Axius. But if we follow Strabo and Livy, we shall be disposed to remove the western limits of the nation as far as the",
+   "c1s5": "great chain of Mount Scardus and the borders of Illyria. In general terms, then, we may affirm, that the whole of northern Macedonia, from the source of the river Erigonus to the Strymon, was once named Pæonia. This large tract of country was divided into two parts by the Romans, and formed the second and third regions of Macedonia. (''Liv.'', 44, 29.) The Pæonians, though constituting but one nation, were divided into several tribes, each probably governed by a separate chief. We hear, however, of a king of Pæonia, named Autoleon, who is said to have received assistance from Cassander against the Antariatæ, an Illyrian horde, who had invaded his country. (''Diod. Sic.'', 20, 19.—''Cramer’s Anc. Greece'', vol. 1, p. 266, ''seqq.'')",
+   "c2s1": "¶\n{{sc|Pæonĭa}}, the country of the Pæones. (''Vid.'' Pæones.)\n\n{{sc|Pæstānus Sinus}}, a gulf on the lower coast of Italy, its upper shore belonging to Campania, and its lower to Lucania. According to Strabo (251), it extended from the Siren’s Cape to the Promontory of Posidium. The modern name is the Gulf of ''Salerno.'' Its ancient appellation was derived from the city of Pæstum.\n\n{{sc|Pæstum}}, a celebrated city of Lucania, in Lower Italy, below the river Silarus, and not far from the western coast. Its Greek appellation was Posidonia, the place being so called in honour of Neptune (Ποσειδῶν). The name Pæstum is used by the Latin writers more commonly. This latter Mazocchi, on no very good grounds, derives from the Phœnician ''Posetan'' or ''Postan'', the alleged root, with some Oriental scholars, for the Greek Ποσειδῶν. (''Vid.'', however, remarks under the article Neptunus.) Nothing, however, can be more fallacious than Phœnician etymolo-",
+   "c2s2": "gies.—The origin of this once flourishing city has afforded matter of much conjecture and discussion to antiquaries. Mazocchi, who has just been referred to, makes Pæstum to have been founded by a colony from Dora, a city of Phœnicia, to which place he also assigns the origin of the Dorian race! This same writer distinguishes between Pæstum and Posidonia, the latter place having been founded, according to him, in the immediate vicinity of the former, by a Sybarite colony, who expelled at the same time the primitive inhabitants of Pæstum. Eustace (''Class. Tour'', vol. 3, p. 92), following this authority, has fallen into the same error of making Pæstum and Posidonia distinct places.—Those who contend for an earlier origin than that which history assigns to Pæstum, adduce in support of their opinion the Oscan or Etruscan coins of this city, with such barbarous legends as PHISTV, PHISTVL, PHISTELIA, PHISTVLIS, and PHIIS.",
+   "c2s3": "A very eminent numismatic writer, however, attributes them to a different town. But, even supposing that they ought to be referred to Pæstum, it must be proved that they are of an earlier date than those with the retrograde Greek inscriptions ΠΟΜ, ΠΟΣΕΙ, ΠΟΣΕΙΔΑΝ, ΠΟΣΕΙΔΩΝΕΑ. Others inscribed ΠΑΕΣ, ΠΑΙΣ, ΠΑΙΣΤΑΝΟ, are more recent, and belong to Pæstum in its character of a Roman colony. (''Sestini'', ''Monet. Vet.'', p. 16 and 14.—''Paoli'', ''Rovine della città di Pesto Tav.'', 49.—''Micali'', ''Italia avanti il dominio''",
+   "c2s4": "''dei Romani'', vol. 1, p. 233.—''Romanelli'', vol. 1, p. 332.—''Cramer’s Anc. Italy'', vol. 2, p. 362.)—It seems now generally determined, that whether the Œnotri or Tyrrheni were the original possessors of this coast, they can lay no claim to those majestic piles which, under the name of the ruins of Pæstum, form at the present day the admiration and wonder of all who have visited them. The temples of Pæstum too closely resemble in their plan and mode of structure the early edifices of Greece and Sicily, to be the work of any of the native tribes of Italy. The Tuscans, to whom alone they could be referred, have left us no example of a similar style in any of their architectural monuments.—Strabo is the only ancient writer who has transmitted to us any positive account of the foundation of Posidonia. He states, that it was built by a colony of Sybarites, close to the shore in the first instance, but that it was afterward removed more into the interior. (''Strab.'', 251.) This account is farther",
+   "c2s5": "confirmed by Scymnus of Chios, and agrees with what we know of the extent of dominion possessed by Sybaris at an early period on this sea, where she founded also the towns of Laüs and Scidrus. (''Herod.'', 6, 21.) We are left in uncertainty as to the exact date of this establishment of the Sybarites; but we have two fixed points which may assist us in forming a right conclusion on the subject. The first is the foundation of Sybaris itself, which took place about 720 B.C.: the other is that of Velia, a Phocæan colony, built, as we learn from Herodotus, in the reign of Cyrus, or"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    443,
+    4363,
+    536,
+    4414
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 206,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14671,
+    "output_tokens": 3540,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PÆO||PÆS}}</noinclude>{{nop}}{{sc|Pæmāni}}, a people of Belgic Gaul, supposed by D’Anville and Wersebe to have occupied the present district of ''Famene'', in Luxemburg. (''Cæs.'', ''B. G.'', 2, 4.—''D’Anville'', ''Notice de la Gaule'', p. 188.—''Wersebe'', ''über die Völker'', ''des alten Teutschlands'', ''Hanno.'', 1826.) Lemaire, however, thinks the analogy between the ancient and modern names, on which this opinion is founded, too far-fetched. (''Ind. Geogr. ad Cæs.'', ''s. v.'')\n\n{{sc|Pæon}} (Παιών), or, according to the earlier and Homeric form of the name, {{sc|Pæēon}} (Παιήων), the physician of the gods. Nothing is said in Homer about his origin. All we are told is, that he cured Mars when wounded by Diomede (''Il.'', 5, 899), and Pluto of the wound in his shoulder given him by Hercules (''Il.'', 5, 401), and also that the Egyptian physicians were of his race. (''Od.'', 4, 232.) He would seem to have been, in the Homeric conception of the legend, distinct from Apollo, though perhaps originally identical with him. (''Keightley’s Mythology'', p. 200.—Consult remarks under the article Pæan.)\n\n{{sc|Pæŏnes}} (Παιόνες), a numerous and ancient nation, that once occupied the greatest part of Macedonia, and even a considerable portion of what is more properly called Thrace, extending along the coast of the Ægean as far as the Euxine. This we collect from Herodotus’s account of the wars of the Pæones with the Perinthians, a Greek colony settled on the shores of the Propontis, at no great distance from Byzantium. Homer, who was apparently well acquainted with the Pæones, represents them as following their leader Asteropæus to the siege of Troy in behalf of Priam, and places them in Macedonia, on the banks of the Axius. (''Il.'', 11, 849.) We know also from Livy (40, 3) that Emathia once bore the name of Pæonia, though at what period we cannot well ascertain. From another passage in the same historian, it would seem that the Dardani of Illyria had once exercised dominion over the whole of Macedonian Pæonia (45, 29). This passage seems to agree with what Herodotus states, that the Pæones were a colony of the Teucri, who came from Troy (5, 13.—Compare 7, 20), that is, if we suppose the Dardani to be the same as the Teucri, or at least a branch of them. But these transactions are too remote and obscure for examination. Herodotus, who dwells principally on the history of the Pæonians around the Strymon, informs us, that they were early divided into numerous small tribes, most of which were transplanted into Asia by Megabyzus, a Persian general, who had made the conquest of their country, by order of Darius. The circumstances of this event, which are given in detail by Herodotus, will be found in the fourth book, c. 12. It appears, however, from Herodotus, that these Pæonians afterward effected their escape from the Persian dominions, and returned to their own country (5, 98). Those who were found on the line of march pursued by Xerxes were compelled to follow that monarch in his expedition. Herodotus seems to place the main body of the Pæonian nation near the Strymon; but Thucydides (2, 99), with Homer, extends their territory to the river Axius. But if we follow Strabo and Livy, we shall be disposed to remove the western limits of the nation as far as the great chain of Mount Scardus and the borders of Illyria. In general terms, then, we may affirm, that the whole of northern Macedonia, from the source of the river Erigonus to the Strymon, was once named Pæonia. This large tract of country was divided into two parts by the Romans, and formed the second and third regions of Macedonia. (''Liv.'', 44, 29.) The Pæonians, though constituting but one nation, were divided into several tribes, each probably governed by a separate chief. We hear, however, of a king of Pæonia, named Autoleon, who is said to have received assistance from Cassander against the Antariatæ, an Illyrian horde, who had invaded his country. (''Diod. Sic.'', 20, 19.—''Cramer’s Anc. Greece'', vol. 1, p. 266, ''seqq.'')\n\n{{sc|Pæonĭa}}, the country of the Pæones. (''Vid.'' Pæones.)\n\n{{sc|Pæstānus Sinus}}, a gulf on the lower coast of Italy, its upper shore belonging to Campania, and its lower to Lucania. According to Strabo (251), it extended from the Siren’s Cape to the Promontory of Posidium. The modern name is the Gulf of ''Salerno.'' Its ancient appellation was derived from the city of Pæstum.\n\n{{sc|Pæstum}}, a celebrated city of Lucania, in Lower Italy, below the river Silarus, and not far from the western coast. Its Greek appellation was Posidonia, the place being so called in honour of Neptune (Ποσειδῶν). The name Pæstum is used by the Latin writers more commonly. This latter Mazocchi, on no very good grounds, derives from the Phœnician ''Posetan'' or ''Postan'', the alleged root, with some Oriental scholars, for the Greek Ποσειδῶν. (''Vid.'', however, remarks under the article Neptunus.) Nothing, however, can be more fallacious than Phœnician etymologies.—The origin of this once flourishing city has afforded matter of much conjecture and discussion to antiquaries. Mazocchi, who has just been referred to, makes Pæstum to have been founded by a colony from Dora, a city of Phœnicia, to which place he also assigns the origin of the Dorian race! This same writer distinguishes between Pæstum and Posidonia, the latter place having been founded, according to him, in the immediate vicinity of the former, by a Sybarite colony, who expelled at the same time the primitive inhabitants of Pæstum. Eustace (''Class. Tour'', vol. 3, p. 92), following this authority, has fallen into the same error of making Pæstum and Posidonia distinct places.—Those who contend for an earlier origin than that which history assigns to Pæstum, adduce in support of their opinion the Oscan or Etruscan coins of this city, with such barbarous legends as PHISTV, PHISTVL, PHISTELIA, PHISTVLIS, and PHIIS. A very eminent numismatic writer, however, attributes them to a different town. But, even supposing that they ought to be referred to Pæstum, it must be proved that they are of an earlier date than those with the retrograde Greek inscriptions ΠΟΜ, ΠΟΣΕΙ, ΠΟΣΕΙΔΑΝ, ΠΟΣΕΙΔΩΝΕΑ. Others inscribed ΠΑΕΣ, ΠΑΙΣ, ΠΑΙΣΤΑΝΟ, are more recent, and belong to Pæstum in its character of a Roman colony. (''Sestini'', ''Monet. Vet.'', p. 16 and 14.—''Paoli'', ''Rovine della città di Pesto Tav.'', 49.—''Micali'', ''Italia avanti il dominio dei Romani'', vol. 1, p. 233.—''Romanelli'', vol. 1, p. 332.—''Cramer’s Anc. Italy'', vol. 2, p. 362.)—It seems now generally determined, that whether the Œnotri or Tyrrheni were the original possessors of this coast, they can lay no claim to those majestic piles which, under the name of the ruins of Pæstum, form at the present day the admiration and wonder of all who have visited them. The temples of Pæstum too closely resemble in their plan and mode of structure the early edifices of Greece and Sicily, to be the work of any of the native tribes of Italy. The Tuscans, to whom alone they could be referred, have left us no example of a similar style in any of their architectural monuments.—Strabo is the only ancient writer who has transmitted to us any positive account of the foundation of Posidonia. He states, that it was built by a colony of Sybarites, close to the shore in the first instance, but that it was afterward removed more into the interior. (''Strab.'', 251.) This account is farther confirmed by Scymnus of Chios, and agrees with what we know of the extent of dominion possessed by Sybaris at an early period on this sea, where she founded also the towns of Laüs and Scidrus. (''Herod.'', 6, 21.) We are left in uncertainty as to the exact date of this establishment of the Sybarites; but we have two fixed points which may assist us in forming a right conclusion on the subject. The first is the foundation of Sybaris itself, which took place about 720 B.C.: the other is that of Velia, a Phocæan colony, built, as we learn from Herodotus, in the reign of Cyrus, or<noinclude><references/></noinclude>"
+}

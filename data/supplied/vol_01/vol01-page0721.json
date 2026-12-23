@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 721,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n720",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n720",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1425,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2623,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     197,
+     1412,
+     657
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     657,
+     1412,
+     1680
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1680,
+     1412,
+     2325
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2325,
+     1412,
+     3408
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3408,
+     1412,
+     4354
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     195,
+     2623,
+     1294
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     1294,
+     2623,
+     2383
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     2383,
+     2623,
+     3458
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     3458,
+     2623,
+     4354
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|JULIANUS.||JULIANUS.}}",
+   "c1s1": "These three productions were composed by Julian in his youth, when he was striving to conciliate the favour of Constantius, on whom his fortunes depended. They contain some fine thoughts, and are written with more simplicity than one would expect in compositions at this period. In the ''first'' of these harangues, Julian had to pronounce a eulogy on one who had been the murderer of his father, of his brother, in a word,",
+   "c1s2": "as he himself says on another occasion, the executioner of his family, and his personal enemy. It was a theme worthy the pliant and fertile genius of the artful Julian, but just decorated with the title of Cæsar by that very Constantius who had on other occasions sought for pretexts to destroy him. To dissemble, then, the faults of this prince, and to exaggerate his good qualities, in such a panegyric, would be the aim proposed to himself by the writer; and yet, it must in justice be remarked, that, with some exceptions, the character of Constantius, as drawn by Julian, coincides in its general features with that delineated by the historians of the time. In the ''second'' harangue, written probably after he had resided some years in Gaul, Julian but ill conceals his inclination towards paganism. He openly professes in this piece the doctrine of Plato and the heathen philosophers, and constantly affects to substitute the plural form “gods” for the singular “God.” The ''third'' of these discourses, addressed to",
+   "c1s3": "the princess to whom Julian owed his life and his dignity of Cæsar, is too profusely adorned, and burdened, as it were, with erudition.—4. Εἰς τὸν Βασιλέα Ἥλιον, “''In honour of the Sun, the monarch.''” A discourse addressed to the prefect Sallustius.—5. Εἰς τὴν μητέρα ϑεῶν, “''In Honour of the Mother of the Gods.''” These two productions are full of enthusiasm, and are written in a species of poetical prose. They contain many allegorical allusions, which to us can only appear frigid and ridiculous. In the system of Julian, the world existed from all eternity; but there existed at the same time a succession of causes,",
+   "c1s4": "the principal one of which was the Being who subsisted cf himself, the Being supremely good, the primary sun: the other causes or principles, namely, the intelligent world without any sun, and the visible sun, were produced from the primary cause, but necessarily and from all eternity: Cybele, or the mother of the gods, belongs to the third generative principle, and appears to identify herself with it; Attis or Gallus is an attribute of this principle, and consequently of Cybele; and seems, moreover, to make part of the fifth body, which is the soul of the sun and the soul of the universe. Such was the ridiculous jargon which the “''wise''” and “''philosophic''” Julian preferred to the revelations of Christianity! According to the account of Libanius, Julian employed only a single night in the composition of each of these two discourses: both were written A.D. 362; the second at Pessinus in Phrygia, whither Julian had gone to re-establish the worship of Cybele.—6. Εἰς τοὺς ἀπαιδεύτους Κύνας, “''Against the ignorant Cynics.''”—7. Πρὸς Ἡρακλει-",
+   "c1s5": "ον κυνικὸν, περὶ τοῦ πῶς κυνιστέον, καὶ εἰ πρέπει τῷ κυνὶ μύθους πλάττειν, “''Unto the Cynic Heraclius; how one ought to be a Cynic, and whether it is becoming in a Cynic to compose fables.''” In these two discourses or memoirs Julian defines the idea which, according to him, ought to be entertained of the philosophy of Diogenes. He blames the false cynics of his time for openly divulging things of a sacred nature. The second discourse contains some very curious materials for history. Under pretence of showing to Heraclius how one may introduce a fable into a discourse of a serious nature, the writer has inserted an allegorical narrative, which is, in fact, the history of Constantine, of his sons, and his nephew.—8. Ἐπὶ τῇ ἐξόδῳ τοῦ ἀγαθωτάτου Σαλλουστίου παραμυθητικός, “''Consolation on the departure of the excellent Sallustius.''” This prefect of Gaul, the friend and adviser of",
+   "c2s1": "Julian, had been recalled by Constantius, who wished to deprive his cousin of the aid that was to be derived from his great information and experience, and to which the jealousy of the emperor attributed the successes of the young prince. The farewell which Julian takes of his friend is interesting and affecting, and does honour to his feelings: he puts it in the mouth of Pericles compelled to part from Anaxagoras.—9. “''Memoir addressed to the philosopher Themistius.''” This morceau, to which the philosopher has given the form of a letter, has no title: the editors of Julian, however, have separated it, on account of its length, from the other letters of this prince. Themistius had felicitated Julian on his nomination as Cæsar; and foreseeing, no doubt, that the young prince would succeed to the empire, had traced for him the line of his duty, and laid before him what the world expected at his hands. Julian replies to this letter with the greatest ability and moderation.—10. Manifesto against the Emperor Constantius, in the form of ''a letter to the senate and peo-''",
+   "c2s2": "''ple of Athens.'' Julian addresses, as he says, his justification for taking up arms against Constantius, to the people of Athens, on account of the love of justice exhibited by them in ancient times. It is a piece extremely important in an historical point of view, since Julian, no longer caring for his cousin, exposes the crimes and weaknesses of this emperor. The letter appears to have been written a short time previous to the death of Constantius.—11. A long fragment of a letter to a pagan pontiff, containing instructions relative to the duties to be performed towards the ministers of paganism, of whom Julian, by virtue of his imperial station, was sovereign pontiff. This letter appears to have been written during his stay at Antioch. Setting aside the slanders which this piece contains against the Christians, it may be regarded as well deserving a perusal.—12. Καίσαρες, ἢ Συμπόσιον, “''The Cæsars, or the Banquet.''” This is one of the most talented productions of Julian, and, if we throw out of consideration the impious allusions which it contains,",
+   "c2s3": "one of the most agreeable effusions of antiquity. It is a faithful and true picture of the virtues and vices of the predecessors of Julian. The plan of the work is as follows. He relates to a friend a story in the form of a dialogue, after the manner of Lucian. Romulus, named Quirinus after his apotheosis, gives a feast at the Saturnalia, and invites all the gods to it. Wishing, at the same time, to regale the Cæsars, he causes a separate table to be set for them below the moon, in the upper region of the air. The tyrants, who would have disgraced the society of gods and men, are thrown headlong, by the inexorable Nemesis, into the Tartarean abyss. The rest of the Cæsars advance to their seats, and, as they pass, they undergo the scrutiny and remarks of Silenus. A controversy arises about the first place, which all the gods adjudge to Marcus Aurelius. This recital affords Julian an opportunity of painting the character of his uncle, the Emperor Constantine, whom he represents as an effeminate man and a debauchee.—13. Ἀντιοχικὸς, ἢ Μισοπώγων,",
+   "c2s4": "“''The inhabitant of Antioch, or the Beard-hater.''” In this satire, filled with pleasantries of a forced character, Julian avenges himself on the people of Antioch, who had amused themselves with the philosophic costume which he affected. He draws, in a pleasant manner, his own portrait, describing his own figure, his beard, and his unpolished manners; and while he makes an ironical confession of his own faults, he indulges in a severe satire on the licentious and effeminate manners of Antioch. The work betrays marks of the precipitation with which it was composed; for it is full of repetitions.—We have also ninety letters of Julian: these are not treatises of a philosophical or moral nature, to which the epistolary form has been given; they are genuine letters, written in the course of correspondence with others; though occasionally"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15200,
+    "output_tokens": 3802,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|JULIANUS.||JULIANUS.}}</noinclude>These three productions were composed by Julian in his youth, when he was striving to conciliate the favour of Constantius, on whom his fortunes depended. They contain some fine thoughts, and are written with more simplicity than one would expect in compositions at this period. In the ''first'' of these harangues, Julian had to pronounce a eulogy on one who had been the murderer of his father, of his brother, in a word, as he himself says on another occasion, the executioner of his family, and his personal enemy. It was a theme worthy the pliant and fertile genius of the artful Julian, but just decorated with the title of Cæsar by that very Constantius who had on other occasions sought for pretexts to destroy him. To dissemble, then, the faults of this prince, and to exaggerate his good qualities, in such a panegyric, would be the aim proposed to himself by the writer; and yet, it must in justice be remarked, that, with some exceptions, the character of Constantius, as drawn by Julian, coincides in its general features with that delineated by the historians of the time. In the ''second'' harangue, written probably after he had resided some years in Gaul, Julian but ill conceals his inclination towards paganism. He openly professes in this piece the doctrine of Plato and the heathen philosophers, and constantly affects to substitute the plural form “gods” for the singular “God.” The ''third'' of these discourses, addressed to the princess to whom Julian owed his life and his dignity of Cæsar, is too profusely adorned, and burdened, as it were, with erudition.—4. Εἰς τὸν Βασιλέα Ἥλιον, “''In honour of the Sun, the monarch.''” A discourse addressed to the prefect Sallustius.—5. Εἰς τὴν μητέρα ϑεῶν, “''In Honour of the Mother of the Gods.''” These two productions are full of enthusiasm, and are written in a species of poetical prose. They contain many allegorical allusions, which to us can only appear frigid and ridiculous. In the system of Julian, the world existed from all eternity; but there existed at the same time a succession of causes, the principal one of which was the Being who subsisted cf himself, the Being supremely good, the primary sun: the other causes or principles, namely, the intelligent world without any sun, and the visible sun, were produced from the primary cause, but necessarily and from all eternity: Cybele, or the mother of the gods, belongs to the third generative principle, and appears to identify herself with it; Attis or Gallus is an attribute of this principle, and consequently of Cybele; and seems, moreover, to make part of the fifth body, which is the soul of the sun and the soul of the universe. Such was the ridiculous jargon which the “''wise''” and “''philosophic''” Julian preferred to the revelations of Christianity! According to the account of Libanius, Julian employed only a single night in the composition of each of these two discourses: both were written A.D. 362; the second at Pessinus in Phrygia, whither Julian had gone to re-establish the worship of Cybele.—6. Εἰς τοὺς ἀπαιδεύτους Κύνας, “''Against the ignorant Cynics.''”—7. Πρὸς Ἡρακλειον κυνικὸν, περὶ τοῦ πῶς κυνιστέον, καὶ εἰ πρέπει τῷ κυνὶ μύθους πλάττειν, “''Unto the Cynic Heraclius; how one ought to be a Cynic, and whether it is becoming in a Cynic to compose fables.''” In these two discourses or memoirs Julian defines the idea which, according to him, ought to be entertained of the philosophy of Diogenes. He blames the false cynics of his time for openly divulging things of a sacred nature. The second discourse contains some very curious materials for history. Under pretence of showing to Heraclius how one may introduce a fable into a discourse of a serious nature, the writer has inserted an allegorical narrative, which is, in fact, the history of Constantine, of his sons, and his nephew.—8. Ἐπὶ τῇ ἐξόδῳ τοῦ ἀγαθωτάτου Σαλλουστίου παραμυθητικός, “''Consolation on the departure of the excellent Sallustius.''” This prefect of Gaul, the friend and adviser of Julian, had been recalled by Constantius, who wished to deprive his cousin of the aid that was to be derived from his great information and experience, and to which the jealousy of the emperor attributed the successes of the young prince. The farewell which Julian takes of his friend is interesting and affecting, and does honour to his feelings: he puts it in the mouth of Pericles compelled to part from Anaxagoras.—9. “''Memoir addressed to the philosopher Themistius.''” This morceau, to which the philosopher has given the form of a letter, has no title: the editors of Julian, however, have separated it, on account of its length, from the other letters of this prince. Themistius had felicitated Julian on his nomination as Cæsar; and foreseeing, no doubt, that the young prince would succeed to the empire, had traced for him the line of his duty, and laid before him what the world expected at his hands. Julian replies to this letter with the greatest ability and moderation.—10. Manifesto against the Emperor Constantius, in the form of ''a letter to the senate and people of Athens.'' Julian addresses, as he says, his justification for taking up arms against Constantius, to the people of Athens, on account of the love of justice exhibited by them in ancient times. It is a piece extremely important in an historical point of view, since Julian, no longer caring for his cousin, exposes the crimes and weaknesses of this emperor. The letter appears to have been written a short time previous to the death of Constantius.—11. A long fragment of a letter to a pagan pontiff, containing instructions relative to the duties to be performed towards the ministers of paganism, of whom Julian, by virtue of his imperial station, was sovereign pontiff. This letter appears to have been written during his stay at Antioch. Setting aside the slanders which this piece contains against the Christians, it may be regarded as well deserving a perusal.—12. Καίσαρες, ἢ Συμπόσιον, “''The Cæsars, or the Banquet.''” This is one of the most talented productions of Julian, and, if we throw out of consideration the impious allusions which it contains, one of the most agreeable effusions of antiquity. It is a faithful and true picture of the virtues and vices of the predecessors of Julian. The plan of the work is as follows. He relates to a friend a story in the form of a dialogue, after the manner of Lucian. Romulus, named Quirinus after his apotheosis, gives a feast at the Saturnalia, and invites all the gods to it. Wishing, at the same time, to regale the Cæsars, he causes a separate table to be set for them below the moon, in the upper region of the air. The tyrants, who would have disgraced the society of gods and men, are thrown headlong, by the inexorable Nemesis, into the Tartarean abyss. The rest of the Cæsars advance to their seats, and, as they pass, they undergo the scrutiny and remarks of Silenus. A controversy arises about the first place, which all the gods adjudge to Marcus Aurelius. This recital affords Julian an opportunity of painting the character of his uncle, the Emperor Constantine, whom he represents as an effeminate man and a debauchee.—13. Ἀντιοχικὸς, ἢ Μισοπώγων, “''The inhabitant of Antioch, or the Beard-hater.''” In this satire, filled with pleasantries of a forced character, Julian avenges himself on the people of Antioch, who had amused themselves with the philosophic costume which he affected. He draws, in a pleasant manner, his own portrait, describing his own figure, his beard, and his unpolished manners; and while he makes an ironical confession of his own faults, he indulges in a severe satire on the licentious and effeminate manners of Antioch. The work betrays marks of the precipitation with which it was composed; for it is full of repetitions.—We have also ninety letters of Julian: these are not treatises of a philosophical or moral nature, to which the epistolary form has been given; they are genuine letters, written in the course of correspondence with others; though occasionally<noinclude><references/></noinclude>"
+}

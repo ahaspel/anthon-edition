@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 333,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n332",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n332",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1336,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2547,
+     225
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     225,
+     1349,
+     1325
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1325,
+     1349,
+     2187
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2187,
+     1349,
+     2938
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2938,
+     1349,
+     3316
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3316,
+     1349,
+     4404
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4404,
+     1349,
+     4474
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     219,
+     2547,
+     1167
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     1167,
+     2547,
+     2244
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     2244,
+     2547,
+     3157
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     3157,
+     2547,
+     3423
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     3423,
+     2547,
+     4474
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CAT||CAT}}",
+   "c1s1": "as follows: I. {{sc|Castrum Novum}}, a town of Etruria, south of Centum Cellæ, and situate on the coast. It is now ''Santa Marinella.'' D’Anville, however, makes it correspond to the modern ''Torre Chiarruccia.''—II. {{sc|Castrum Inui}}, a place on the coast of Latium, between Antium and Ardea. (''Virg.'', ''Æn.'', 6, 775.) According to Livy (1, 5), Inuus was the same with Pan.—III. {{sc|Castrum Lucii}}, now ''Chalus'' in France, in the department of ''Upper Vienne.'' Here Richard I. of England died.—IV. {{sc|Castrum Sedunum}}, now ''Sion'' in Switzerland. It was also called Civitas Sedunorum. (''Casaub. ad Suet.'', ''Vit. Aug.'', c. 58.)\n\n{{sc|Castŭlo}}, a town of Hispania Bætica, on the Bætis, west of Corduba. Now ''Cazlona.'' (''Plut.'', ''Vit. Sert.''—''Liv.'', 24. 41.)\n\n{{sc|Catabathmus}}, a great declivity, whence its name, Καταϐαθμός, separating Cyrenaïca from Egypt. It is now called by the Arabs ''Akabet-assolom.'' Some ancient writers, and in particular Sallust, make this the point of separation between Asia and Africa. There",
+   "c1s2": "was another Catabathmus in the Libyan nome, called ''parvus'', as this was styled ''magnus''. It lay southeast of Parætonium. (''Sallust'', ''Jug.'', 17 et 19.—''Plin.'', 5, 5.)\n\n{{sc|Catadūpa}}, a name given by the Greek geographers to the smaller cataract of the Nile (Cataractes Minor), and intended to indicate the loud noise occasioned by the fall of the waters (κατά and δοῦπος, ''a heavy'', ''crashing sound''). It was situate in the Thebaïs, at Dodecaschœnus, to the south of Elephantina, and near Philæ. (''Cic.'', ''Som. Scip.'', c. 5.—''Plin.'', 5, 9.—''Senec.'', ''Quæst. Nat.'', 4, 2.) The ancients believed that the neighbouring inhabitants were deprived of hearing by the constant roar of the waters! (''Cic.'', ''l. c.'')\n\n{{sc|Catăna}}, a city of Sicily, on the eastern coast, at the base of Ætna, and a short distance below the river Acis",
+   "c1s3": "and the Cyclopum Scopuli. It was founded by a colony from Chalcis in Eubœa, five years after the settlement of Syracuse. Catana, like all the other colonies of Grecian origin, soon became independent of any foreign control, and, in consequence of the fertility of the surrounding country, attained to a considerable degree of prosperity. It does not appear, however, to have been at any time a populous city; and hence Hiero of Syracuse was enabled without difficulty to transfer the inhabitants to Leontini. A new colony of Peloponnesians and Syracusans was established here by him, and the place called Ætna, from its proximity to the mountain. (''Diod. Sic.'', 11, 49.—''Pind.'', ''Pyth.'', 1.)—After the death of Hiero, the new colonists were",
+   "c1s4": "driven out by the Siculi, and the old inhabitants from Leontini then came, and, recovering possession of the place, changed its name again to Catana. We find Catana after this possessed for a short time by the Athenians, and subsequently falling into the hands of Dionysius of Syracuse. This tyrant, according to Diodorus Siculus (14, 15), sold the inhabitants as slaves,",
+   "c1s5": "and gave the city to his mercenary troops, the Campani, to dwell in. It is probable, however, that he only sold those who were taken with arms in their hands, and that many of the old population remained, since Dionysius afterward persuaded these same Campani to migrate to the city of Ætna. (''Diod. Sic.'', 14, 58.) Catana fell into the power of the Romans during the first Punic war. (''Plin.'', 7, 60.) The modern name is ''Catania'', and the distance from it to the summit of Ætna is reckoned thirty miles. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 287.)\n\n{{sc|Cataonĭa}}, a tract of country in the southern part of Cappadocia. The inhabitants were of Cilician origin. It answers now to the canton of ''Aladeuli'', in the pachalic of ''Adana''. (Compare ''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 222, ''seqq''.)\n\n{{sc|Cataractes}}, I. a river of Pamphylia, falling into the sea near Attalia. It derived its ancient name from its impetuosity. Now ''Dodensoui''.—II. A river",
+   "c1s6": "",
+   "c2s1": "of Asia Minor, the same with the Marsyas. (Compare ''Larcher'', ''Hist. d’Hérodote'', vol. 8, p. 104.—''Table Géographique'', and the authorities there cited.)\n\n{{sc|Cathæa}}, a country of Asia, the precise situation of which is doubtful. Mannert places it northeast of the Malli, in the vicinity of the Hydraotes. The chief town was Sangala. Diodorus Siculus calls the people Catheri. Thevenot is supposed to allude to their descendants under the name of ''Cattry'', that is, the ''Kuttry tribe'' or ''Rajpoots''. (''Mannert'', ''Geogr.'', vol. 5, p. 56.)\n\n{{sc|Catilīna}}, {{sc|L. Sergius}} a Roman of patrician rank, and the last of the ''gens Sergia''. Of his father and grandfather little is known: the former would seem to have been in indigent circumstances, from the language of Quintus Cicero (''de Petitione Consulatus'', c. 2), who speaks of Catiline as having been born amid the poverty of his father (''in patris egestate''). The",
+   "c2s2": "great-grandfather, M. Sergius Silus or Silo, distinguished himself greatly in the second Punic war, and was present in the battles of Ticinus, Trebia, Trasymenus, and Cannæ. Pliny (7, 29) speaks of his exploits in a very animated strain.—The cruelty of Catiline’s disposition, his undaunted resolution, and the depravity of his morals, fitted him for acting a distinguished part in the turbulent and bloody scenes of the period in which he lived. He embraced the interest of Sylla, in whose army he held the office of quæstor. That monster in his victory had in Catiline an able coadjutor, whose heart knew no sympathy and his lewdness no bounds. He rejoiced in the carnage and plunder of the proscribed, gratifying at one time his own private resentments by bringing his enemies to punishment, and executing at another the bloody mandates of the dictator himself. Many citizens of noble birth are said by Quintus Cicero (''de Petit. Cons.'', c. 23) to have fallen by his hand; and, according to Plutarch (''Vit. Syll.'', c. 32.—''Vit. Cic.'', c. 10), he had",
+   "c2s3": "assassinated his own brother during the civil war, and now, to screen himself from prosecution, persuaded Sylla to put him down among the proscribed as a person still alive. He murdered too, with his own hands, his sister’s husband, a Roman knight of a mild and peaceable character. (''Q. Cic.'', ''de Petit. Cons.'', c. 3.) One of the most horrid actions, however, of which he was guilty, would seem to have been the killing of M. Marius Gratidianus, a near relation of the celebrated Marius. Sylla had put the name of this individual on the list of the proscribed, whereupon Catiline entered the dwelling of the unfortunate man, exhausted upon his person all the refinements of cruelty and insult, and having at last put an end to his existence, carried his bloody head in triumph through the streets of Rome, and brought it to Sylla as he sat on his tribunal in the forum. When this was done, the murderer washed",
+   "c2s4": "his hands in the lustral water at the door of Apollo’s temple, which stood in the immediate vicinity. (''Seneca'', ''de Ira'', 3, 18.)—Catiline was peculiarly dangerous and formidable, as his power of dissimulation enabled him to throw a veil over his vices. Such was his",
+   "c2s5": "art, that, while he was poisoning the minds of the Roman youth, he gained the friendship and esteem of the severe Catulus. Equally well qualified to deceive the good, to intimidate the weak, and to inspire his own boldness into his depraved associates, he evaded two accusations brought against him by Clodius, for criminal intercourse with a Vestal, and for monstrous extortions of which he had been guilty while proconsul in Africa (A.U.C. 687). He was suspected also of having murdered his first wife and his son. A confederacy of many young men of high birth and daring character, who saw no other means of extricating themselves from their enormous debts than by obtaining the highest offices of the state, having been formed, Catiline was placed at their head. This eminence he owed chiefly to his connexion with the old soldiers of Sylla, by means of whom he kept in awe the towns"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15292,
+    "output_tokens": 3466,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|CAT||CAT}}</noinclude>as follows: I. {{sc|Castrum Novum}}, a town of Etruria, south of Centum Cellæ, and situate on the coast. It is now ''Santa Marinella.'' D’Anville, however, makes it correspond to the modern ''Torre Chiarruccia.''—II. {{sc|Castrum Inui}}, a place on the coast of Latium, between Antium and Ardea. (''Virg.'', ''Æn.'', 6, 775.) According to Livy (1, 5), Inuus was the same with Pan.—III. {{sc|Castrum Lucii}}, now ''Chalus'' in France, in the department of ''Upper Vienne.'' Here Richard I. of England died.—IV. {{sc|Castrum Sedunum}}, now ''Sion'' in Switzerland. It was also called Civitas Sedunorum. (''Casaub. ad Suet.'', ''Vit. Aug.'', c. 58.)\n\n{{sc|Castŭlo}}, a town of Hispania Bætica, on the Bætis, west of Corduba. Now ''Cazlona.'' (''Plut.'', ''Vit. Sert.''—''Liv.'', 24. 41.)\n\n{{sc|Catabathmus}}, a great declivity, whence its name, Καταϐαθμός, separating Cyrenaïca from Egypt. It is now called by the Arabs ''Akabet-assolom.'' Some ancient writers, and in particular Sallust, make this the point of separation between Asia and Africa. There was another Catabathmus in the Libyan nome, called ''parvus'', as this was styled ''magnus''. It lay southeast of Parætonium. (''Sallust'', ''Jug.'', 17 et 19.—''Plin.'', 5, 5.)\n\n{{sc|Catadūpa}}, a name given by the Greek geographers to the smaller cataract of the Nile (Cataractes Minor), and intended to indicate the loud noise occasioned by the fall of the waters (κατά and δοῦπος, ''a heavy'', ''crashing sound''). It was situate in the Thebaïs, at Dodecaschœnus, to the south of Elephantina, and near Philæ. (''Cic.'', ''Som. Scip.'', c. 5.—''Plin.'', 5, 9.—''Senec.'', ''Quæst. Nat.'', 4, 2.) The ancients believed that the neighbouring inhabitants were deprived of hearing by the constant roar of the waters! (''Cic.'', ''l. c.'')\n\n{{sc|Catăna}}, a city of Sicily, on the eastern coast, at the base of Ætna, and a short distance below the river Acis and the Cyclopum Scopuli. It was founded by a colony from Chalcis in Eubœa, five years after the settlement of Syracuse. Catana, like all the other colonies of Grecian origin, soon became independent of any foreign control, and, in consequence of the fertility of the surrounding country, attained to a considerable degree of prosperity. It does not appear, however, to have been at any time a populous city; and hence Hiero of Syracuse was enabled without difficulty to transfer the inhabitants to Leontini. A new colony of Peloponnesians and Syracusans was established here by him, and the place called Ætna, from its proximity to the mountain. (''Diod. Sic.'', 11, 49.—''Pind.'', ''Pyth.'', 1.)—After the death of Hiero, the new colonists were driven out by the Siculi, and the old inhabitants from Leontini then came, and, recovering possession of the place, changed its name again to Catana. We find Catana after this possessed for a short time by the Athenians, and subsequently falling into the hands of Dionysius of Syracuse. This tyrant, according to Diodorus Siculus (14, 15), sold the inhabitants as slaves, and gave the city to his mercenary troops, the Campani, to dwell in. It is probable, however, that he only sold those who were taken with arms in their hands, and that many of the old population remained, since Dionysius afterward persuaded these same Campani to migrate to the city of Ætna. (''Diod. Sic.'', 14, 58.) Catana fell into the power of the Romans during the first Punic war. (''Plin.'', 7, 60.) The modern name is ''Catania'', and the distance from it to the summit of Ætna is reckoned thirty miles. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 287.)\n\n{{sc|Cataonĭa}}, a tract of country in the southern part of Cappadocia. The inhabitants were of Cilician origin. It answers now to the canton of ''Aladeuli'', in the pachalic of ''Adana''. (Compare ''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 222, ''seqq''.)\n\n{{sc|Cataractes}}, I. a river of Pamphylia, falling into the sea near Attalia. It derived its ancient name from its impetuosity. Now ''Dodensoui''.—II. A river of Asia Minor, the same with the Marsyas. (Compare ''Larcher'', ''Hist. d’Hérodote'', vol. 8, p. 104.—''Table Géographique'', and the authorities there cited.)\n\n{{sc|Cathæa}}, a country of Asia, the precise situation of which is doubtful. Mannert places it northeast of the Malli, in the vicinity of the Hydraotes. The chief town was Sangala. Diodorus Siculus calls the people Catheri. Thevenot is supposed to allude to their descendants under the name of ''Cattry'', that is, the ''Kuttry tribe'' or ''Rajpoots''. (''Mannert'', ''Geogr.'', vol. 5, p. 56.)\n\n{{sc|Catilīna}}, {{sc|L. Sergius}} a Roman of patrician rank, and the last of the ''gens Sergia''. Of his father and grandfather little is known: the former would seem to have been in indigent circumstances, from the language of Quintus Cicero (''de Petitione Consulatus'', c. 2), who speaks of Catiline as having been born amid the poverty of his father (''in patris egestate''). The great-grandfather, M. Sergius Silus or Silo, distinguished himself greatly in the second Punic war, and was present in the battles of Ticinus, Trebia, Trasymenus, and Cannæ. Pliny (7, 29) speaks of his exploits in a very animated strain.—The cruelty of Catiline’s disposition, his undaunted resolution, and the depravity of his morals, fitted him for acting a distinguished part in the turbulent and bloody scenes of the period in which he lived. He embraced the interest of Sylla, in whose army he held the office of quæstor. That monster in his victory had in Catiline an able coadjutor, whose heart knew no sympathy and his lewdness no bounds. He rejoiced in the carnage and plunder of the proscribed, gratifying at one time his own private resentments by bringing his enemies to punishment, and executing at another the bloody mandates of the dictator himself. Many citizens of noble birth are said by Quintus Cicero (''de Petit. Cons.'', c. 23) to have fallen by his hand; and, according to Plutarch (''Vit. Syll.'', c. 32.—''Vit. Cic.'', c. 10), he had assassinated his own brother during the civil war, and now, to screen himself from prosecution, persuaded Sylla to put him down among the proscribed as a person still alive. He murdered too, with his own hands, his sister’s husband, a Roman knight of a mild and peaceable character. (''Q. Cic.'', ''de Petit. Cons.'', c. 3.) One of the most horrid actions, however, of which he was guilty, would seem to have been the killing of M. Marius Gratidianus, a near relation of the celebrated Marius. Sylla had put the name of this individual on the list of the proscribed, whereupon Catiline entered the dwelling of the unfortunate man, exhausted upon his person all the refinements of cruelty and insult, and having at last put an end to his existence, carried his bloody head in triumph through the streets of Rome, and brought it to Sylla as he sat on his tribunal in the forum. When this was done, the murderer washed his hands in the lustral water at the door of Apollo’s temple, which stood in the immediate vicinity. (''Seneca'', ''de Ira'', 3, 18.)—Catiline was peculiarly dangerous and formidable, as his power of dissimulation enabled him to throw a veil over his vices. Such was his art, that, while he was poisoning the minds of the Roman youth, he gained the friendship and esteem of the severe Catulus. Equally well qualified to deceive the good, to intimidate the weak, and to inspire his own boldness into his depraved associates, he evaded two accusations brought against him by Clodius, for criminal intercourse with a Vestal, and for monstrous extortions of which he had been guilty while proconsul in Africa (A.U.C. 687). He was suspected also of having murdered his first wife and his son. A confederacy of many young men of high birth and daring character, who saw no other means of extricating themselves from their enormous debts than by obtaining the highest offices of the state, having been formed, Catiline was placed at their head. This eminence he owed chiefly to his connexion with the old soldiers of Sylla, by means of whom he kept in awe the towns<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1006,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1005",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1005",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1287,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     185,
+     0,
+     2716,
+     198
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     193,
+     1415,
+     935
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     935,
+     1415,
+     1902
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1902,
+     1415,
+     2497
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     2497,
+     1415,
+     3144
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     3144,
+     1415,
+     3732
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     3732,
+     1415,
+     4383
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     198,
+     2716,
+     1263
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1263,
+     2716,
+     2330
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2330,
+     2716,
+     3299
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3299,
+     2716,
+     4383
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAU||PAUSANIAS.}}",
+   "c1s1": "ter, equally unknown, by the name of Heliodorus, is the author of a Commentary on this same work, in 53 chapters, which still remains in MS. There are two editions of the work of Paulus: one by Schaton, ''Witeb.'', 1586, 8vo, and the other in 1588, ''Witeb.'', 4to. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 47.)—IV. Silentiarius, a poet in the time of Justinian. (''Vid.'' Silentiarius.)\n\n{{sc|Pausanĭas}}, I. son of Cleombrotus, was of that royal house in Sparta which traced its descent from Eurysthenes. Aristotle calls him “king,” but he only governed as the cousin-german and guardian of Pleistarchus, who succeeded to the throne on the death of",
+   "c1s2": "Leonidas. Pausanias comes principally into notice as commander of the Grecian army at the battle of Platæa. The Spartan contingent had been delayed as long as was possible; but, owing to the representations made by the Athenian ministers at Lacedæmon, it was at last despatched, though not until the Persians had advanced into Bœotia. This delay, however, had one good effect, that of taking the Argives by surprise, and defeating their design of intercepting any troops hostile to Persia which might march through their territory. The Spartans, under the command of Pausanias, got safe to the Isthmus, met the Athenians at Eleusis, and ultimately took up that position which led to the battle of Platæa. The result is well known. Pausanias, elated by his success, took all methods of showing his own unfitness to enjoy good fortune. Being sent with 20 ships, and in the capacity of commander-in-chief of the confederates, to the coast of",
+   "c1s3": "Asia Minor, he, by his overbearing conduct, disgusted the Greeks under his command, and particularly those Asiatic Greeks who had lately revolted from the Persian rule. To his oppression he added an affectation of Eastern luxury; and what we know of Spartan manners seems to lead to the conclusion, that no mixture could possibly be more repugnant to persons accustomed at once to Persian elegance and Ionic refinement, than a clumsy imitation of both, such as the conduct of Pausanias in all probability presented. Prejudice in favour of the Athenians, who were of the",
+   "c1s4": "Ionic race, was also active; intrigues commenced, the Athenians encouraged them, and Pausanias was recalled. Much criminality was imputed to him by those Greeks who came to Sparta from the seat of war, and his conduct was clearly more like the exercise of arbitrary power than of regular military command. He was accordingly put on his trial. Private and public charges were brought against him; from the former he was acquitted, but his Medism (or leaning to Persia) seemed to be clearly proved. Dorcis was sent in his place; but the Spartan supremacy had received its death-blow, and thenceforward Lacedæmon interfered",
+   "c1s5": "only sparingly in the prosecution of the contest with Persia. Pausanias, however, with the feelings of a disappointed man, went in a private capacity to the Hellespont, on pretence of joining the army. After the taking of Byzantium, which happened during his command, he had winked at the escape of certain Persian fugitives of rank, and, by means of an accomplice, had conveyed a letter to the Persian monarch, containing an offer to subjugate Greece to his dominion, and subjoining the modest request of having his daughter to wife. A favourable answer had elated him to such",
+   "c1s6": "a degree as to disgust the allies in the manner already stated. On his second journey he was forcibly prevented from entering Byzantium, upon which he retired to a city in Troas. There, too, his conduct was unfavourably reported at home, and a messenger was despatched with orders for his immediate return, under threats of declaring him a public enemy. Pausanias returned, but it was still hard to bring home any definite charge against him, and the Spartans were shy of adducing any but the strongest evidence. At last, however, one of his emissaries, having discovered that",
+   "c2s1": "he was, like all his predecessors, the bearer of orders for his own death, as well as of his master’s treason, denounced him to the ephori. By their instructions, this person took sanctuary, and, through a partition made by a preconcerted plan in a hut where he had found refuge, they had the opportunity of hearing Pausanias acknowledge his own treason, during a visit which he paid to his refractory messenger. The ephori proceeded to arrest Pausanias; but a hint from one of their number enabled him to make his escape to the temple of Minerva of the “Brazen House,” only, however, to suffer a more lingering death. He was shut up in the temple, and, when on the brink of starvation, was brought out to die (B.C. 467). His mother is said to have carried the first stone to the temple-door for the purpose of immuring him within. (''Thucyd.'', 1, 132, ''seqq.''—''Encycl. Us. Knowl.'', vol. 17, p. 330.)—II. A youth of noble family, at the court of Philip, and who filled, according to Diodorus Siculus, a post in the royal",
+   "c2s2": "guards. He is rendered memorable in history for the murder of Philip of Macedon, father of Alexander the Great. The motive that impelled him to the deed was, that he had suffered an outrage from Attalus, one of the courtiers, for which Philip had refused to give him satisfaction. (''Vid.'' Philippus.) After committing the deed, the murderer rushed towards the gates of the city, where horses were waiting for him. He was closely pursued by some of the great officers of the royal body-guard, but he would have mounted before they had overtaken him if his sandal had not been caught by the stump of a vine, which brought him to the ground. In the first heat of their passion his pursuers despatched him. (''Justin'', 9, 6.—''Diod. Sic.'', 16, 93.)—III. A traveller and geographical writer, whose native country has not been clearly ascertained. He is supposed by some to have been born in Lydia, from a passage in his own work (5, 13, 4.—Compare the remarks of ''Siebelis'', ''Præf. ad Pausan.'', p. v., ''seqq.''), and to have flourished during the reigns of Hadrian",
+   "c2s3": "and the Antonines. (''Siebelis'', ''Præf. ad Pausan.'', p. viii.) He travelled in Greece, Macedonia, Asia, Egypt, and even in Africa as far as the temple of Jupiter Ammon. After this he appears to have taken up his residence at Rome, and to have there published his ''Travels through Greece'' (Ἑλλάδος περιήγησις), in ten books. It is an important work for antiquities and archæology, combining with a description of public edifices and works of art, the historical records and the legends connected with them. Hence the researches into which this mode of handling the subject has led him, and the discussions on which he enters, serve not only to throw light upon the Grecian mythology, but also to clear up many obscure points of ancient history. Pausanias displays judgment and erudition: occasionally, however, he falls into errors. He describes, moreover, many things too much in the style of a traveller who has not had sufficient leisure to examine ev-",
+   "c2s4": "ery object with attention; and he describes things, too, on the supposition that Greece would always remain nearly in the same state in which he himself saw it. In consequence of this, he is satisfied oftentimes with merely indicating objects; and, even when he gives an account of them, he does it in a manner that is very concise, and sometimes actually obscure. (Compare ''Heyne'', ''Antiq. Aufs.'', vol. 1, p. 11.—''Manso'', ''Versuchen'', &c., p. 377.—''Hemst. ad Lucian'', vol. 1, p. 4, ''ed. Amst.''—''Valck. ad Herodot.'', 7, 50.—''Siebelis'', ''Præf. ad Pausan'',. p. xix.)—In respect of style, Pausanias cannot be cited as a model. His own, which is a bad imitation of that of Herodotus, offends frequently by an affectation of conciseness.—In the ''first'' book of his work Pausanias describes Attica and Megaris; in the ''second'', Corinth, Sicyonia, the territory of Phlius, and Argolis; in the ''third'', Laconia; in the ''fourth'', Messenia; in the ''fifth'' and ''sixth'', Elis; in the ''seventh'', Achaia; in the ''eighth'', Arcadia; in the ''ninth'', Bœotia;"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14884,
+    "output_tokens": 3367,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAU||PAUSANIAS.}}</noinclude>ter, equally unknown, by the name of Heliodorus, is the author of a Commentary on this same work, in 53 chapters, which still remains in MS. There are two editions of the work of Paulus: one by Schaton, ''Witeb.'', 1586, 8vo, and the other in 1588, ''Witeb.'', 4to. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 47.)—IV. Silentiarius, a poet in the time of Justinian. (''Vid.'' Silentiarius.)\n\n{{sc|Pausanĭas}}, I. son of Cleombrotus, was of that royal house in Sparta which traced its descent from Eurysthenes. Aristotle calls him “king,” but he only governed as the cousin-german and guardian of Pleistarchus, who succeeded to the throne on the death of Leonidas. Pausanias comes principally into notice as commander of the Grecian army at the battle of Platæa. The Spartan contingent had been delayed as long as was possible; but, owing to the representations made by the Athenian ministers at Lacedæmon, it was at last despatched, though not until the Persians had advanced into Bœotia. This delay, however, had one good effect, that of taking the Argives by surprise, and defeating their design of intercepting any troops hostile to Persia which might march through their territory. The Spartans, under the command of Pausanias, got safe to the Isthmus, met the Athenians at Eleusis, and ultimately took up that position which led to the battle of Platæa. The result is well known. Pausanias, elated by his success, took all methods of showing his own unfitness to enjoy good fortune. Being sent with 20 ships, and in the capacity of commander-in-chief of the confederates, to the coast of Asia Minor, he, by his overbearing conduct, disgusted the Greeks under his command, and particularly those Asiatic Greeks who had lately revolted from the Persian rule. To his oppression he added an affectation of Eastern luxury; and what we know of Spartan manners seems to lead to the conclusion, that no mixture could possibly be more repugnant to persons accustomed at once to Persian elegance and Ionic refinement, than a clumsy imitation of both, such as the conduct of Pausanias in all probability presented. Prejudice in favour of the Athenians, who were of the Ionic race, was also active; intrigues commenced, the Athenians encouraged them, and Pausanias was recalled. Much criminality was imputed to him by those Greeks who came to Sparta from the seat of war, and his conduct was clearly more like the exercise of arbitrary power than of regular military command. He was accordingly put on his trial. Private and public charges were brought against him; from the former he was acquitted, but his Medism (or leaning to Persia) seemed to be clearly proved. Dorcis was sent in his place; but the Spartan supremacy had received its death-blow, and thenceforward Lacedæmon interfered only sparingly in the prosecution of the contest with Persia. Pausanias, however, with the feelings of a disappointed man, went in a private capacity to the Hellespont, on pretence of joining the army. After the taking of Byzantium, which happened during his command, he had winked at the escape of certain Persian fugitives of rank, and, by means of an accomplice, had conveyed a letter to the Persian monarch, containing an offer to subjugate Greece to his dominion, and subjoining the modest request of having his daughter to wife. A favourable answer had elated him to such a degree as to disgust the allies in the manner already stated. On his second journey he was forcibly prevented from entering Byzantium, upon which he retired to a city in Troas. There, too, his conduct was unfavourably reported at home, and a messenger was despatched with orders for his immediate return, under threats of declaring him a public enemy. Pausanias returned, but it was still hard to bring home any definite charge against him, and the Spartans were shy of adducing any but the strongest evidence. At last, however, one of his emissaries, having discovered that he was, like all his predecessors, the bearer of orders for his own death, as well as of his master’s treason, denounced him to the ephori. By their instructions, this person took sanctuary, and, through a partition made by a preconcerted plan in a hut where he had found refuge, they had the opportunity of hearing Pausanias acknowledge his own treason, during a visit which he paid to his refractory messenger. The ephori proceeded to arrest Pausanias; but a hint from one of their number enabled him to make his escape to the temple of Minerva of the “Brazen House,” only, however, to suffer a more lingering death. He was shut up in the temple, and, when on the brink of starvation, was brought out to die (B.C. 467). His mother is said to have carried the first stone to the temple-door for the purpose of immuring him within. (''Thucyd.'', 1, 132, ''seqq.''—''Encycl. Us. Knowl.'', vol. 17, p. 330.)—II. A youth of noble family, at the court of Philip, and who filled, according to Diodorus Siculus, a post in the royal guards. He is rendered memorable in history for the murder of Philip of Macedon, father of Alexander the Great. The motive that impelled him to the deed was, that he had suffered an outrage from Attalus, one of the courtiers, for which Philip had refused to give him satisfaction. (''Vid.'' Philippus.) After committing the deed, the murderer rushed towards the gates of the city, where horses were waiting for him. He was closely pursued by some of the great officers of the royal body-guard, but he would have mounted before they had overtaken him if his sandal had not been caught by the stump of a vine, which brought him to the ground. In the first heat of their passion his pursuers despatched him. (''Justin'', 9, 6.—''Diod. Sic.'', 16, 93.)—III. A traveller and geographical writer, whose native country has not been clearly ascertained. He is supposed by some to have been born in Lydia, from a passage in his own work (5, 13, 4.—Compare the remarks of ''Siebelis'', ''Præf. ad Pausan.'', p. v., ''seqq.''), and to have flourished during the reigns of Hadrian and the Antonines. (''Siebelis'', ''Præf. ad Pausan.'', p. viii.) He travelled in Greece, Macedonia, Asia, Egypt, and even in Africa as far as the temple of Jupiter Ammon. After this he appears to have taken up his residence at Rome, and to have there published his ''Travels through Greece'' (Ἑλλάδος περιήγησις), in ten books. It is an important work for antiquities and archæology, combining with a description of public edifices and works of art, the historical records and the legends connected with them. Hence the researches into which this mode of handling the subject has led him, and the discussions on which he enters, serve not only to throw light upon the Grecian mythology, but also to clear up many obscure points of ancient history. Pausanias displays judgment and erudition: occasionally, however, he falls into errors. He describes, moreover, many things too much in the style of a traveller who has not had sufficient leisure to examine every object with attention; and he describes things, too, on the supposition that Greece would always remain nearly in the same state in which he himself saw it. In consequence of this, he is satisfied oftentimes with merely indicating objects; and, even when he gives an account of them, he does it in a manner that is very concise, and sometimes actually obscure. (Compare ''Heyne'', ''Antiq. Aufs.'', vol. 1, p. 11.—''Manso'', ''Versuchen'', &c., p. 377.—''Hemst. ad Lucian'', vol. 1, p. 4, ''ed. Amst.''—''Valck. ad Herodot.'', 7, 50.—''Siebelis'', ''Præf. ad Pausan'',. p. xix.)—In respect of style, Pausanias cannot be cited as a model. His own, which is a bad imitation of that of Herodotus, offends frequently by an affectation of conciseness.—In the ''first'' book of his work Pausanias describes Attica and Megaris; in the ''second'', Corinth, Sicyonia, the territory of Phlius, and Argolis; in the ''third'', Laconia; in the ''fourth'', Messenia; in the ''fifth'' and ''sixth'', Elis; in the ''seventh'', Achaia; in the ''eighth'', Arcadia; in the ''ninth'', Bœotia;<noinclude><references/></noinclude>"
+}

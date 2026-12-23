@@ -1,0 +1,178 @@
+{
+ "volume": 1,
+ "page_number": 75,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n74",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n74",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1391,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2688,
+     237
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     237,
+     1406,
+     1116
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1116,
+     1406,
+     1494
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1494,
+     1406,
+     2575
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2575,
+     1406,
+     3436
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3436,
+     1406,
+     4397
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     230,
+     2688,
+     735
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     735,
+     2688,
+     1760
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     1760,
+     2688,
+     2848
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     2848,
+     2688,
+     3927
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     3927,
+     2688,
+     4397
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆSCHYLUS.||ÆSCHYLUS.}}",
+   "c1s1": "marked character, which was also so contrived as to give power and distinctness to the voice. He paid great attention to the choral dances, and invented several figure-dances himself. Among his other improvements, is mentioned the introduction of a practice, which subsequently became established as a fixed and essential rule, the removal of all deeds of bloodshed and murder from the public view (''Philostr.'', ''Vit. Apollon.'', 6, 11), a rule only violated on one occasion, namely, by Sophocles in his play of the Ajax. In short, so many and so important were the alterations and additions of Æschylus, that he was considered by the Athenians as the ''Father of Tragedy'' (''Philostr.'', ''l. c.''), and, as a mark of distinguished honour paid to his merits, they passed a decree, after his death, that a chorus should be allowed to any poet who chose to",
+   "c1s2": "re-exhibit the dramas of Æschylus. (''Philostr.'', ''l. c.'') Aristophanes alludes to this custom of re-exhibiting the plays of Æschylus in the opening of the Acharnians (''v.'' 9, ''seqq.''). Quintilian, however (10, 1), assigns a very different reason for this practice, and makes it to have been adopted for the purpose of presenting these dramas in a more correct form than that in which",
+   "c1s3": "they were left by the author himself. What authority he had for such an assertion, does not now appear. In philosophical sentiments, Æschylus is said to have been a Pythagorean. (''Cic.'' ''Tusc. Disp.'', 2, 9.) In his extant dramas the tenets of this sect may occasionally be traced; as, deep veneration in what concerns the gods (''Agamem.'', 371), high regard for the sanctity of an oath and the nuptial bond (''Eumen.'', 217), the immortality of the soul (''Choëph.'', 321), the origin of names from imposition and not from nature (''Agamem.'', 682.—''Prom. Vinct.'', 84, 742), the importance of numbers (''Prom. Vinct.'', 468), the science of physiognomy (''Agamem.'', 797), the sacred character of suppliants (''Suppl.'', 351.—''Eumen.'', 233), &c. Æschylus, observes Schlegel (''Dram. Lit.'', p. 135, ''seqq.''), must be considered as the creator of tragedy; it sprang forth from his head in complete armour, like Minerva from the brain of Jove. He clothed it as became its dignity, and not only instructed the chorus in the song and the dance, but came forward himself as an actor. (''Athenæus'', 1,",
+   "c1s4": "22.) He sketches characters with a few bold and powerful strokes. His plots are extremely simple. He had not yet arrived at the art of splitting an action into parts numerous and rich, and distributing their complication and denouement into well-proportioned steps. Hence in his writings there often arises a cessation of action, which he makes us feel still more by his unreasonably long choruses. But, on the other hand, all his poetry displays a lofty and grave disposition. No soft emotions, but terror alone remains in him; the head of Medusa is held up before the petrified spectators. His method of considering destiny is extremely harsh; it hovers over mortals in all its gloomy magnificence. The buskin of Æschylus has, as it were, the weight of brass; on it none but gigantic forms stalk before us. It almost seems to cost him",
+   "c1s5": "an effort to paint mere men; he frequently brings gods on the stage, particularly the Titans, those ancient deities who shadow forth the dark primeval powers of nature, and who had long been driven into Tartarus, beneath a world governed in tranquillity. In conformity with the standard of his dramatis personæ, he seeks to swell out the language which they employ to a colossal size; hence there arise rugged compound words, an over-multitude of epithets, and often an extreme intricacy of syntax in the choruses, which is the cause of great obscurity. He is similar to Dante and Shakspeare in the peculiar strangeness of his imaginations and expressions, yet these images are not deficient in that terrible grace which the ancients particularly praise in Æschylus. The poet flourished exactly when the freedom of Greece, rescued from its enemies, was in its first strength, with a consciousness of which he",
+   "c2s1": "seems to be proudly penetrated. He had lived to be an eyewitness of the greatest and most glorious event of which Greece could boast, the defeat and destruction of the enormous hosts of the Persians under Darius and Xerxes, and had fought with distinguished valour in the combats of Marathon and Salamis. In the ''Persæ'', and the ''Seven against Thebes'', he pours forth a warlike strain; the personal inclination of the poet for the life of a hero beams forth in a manner which cannot be",
+   "c2s2": "mistaken. The tragedies of Æschylus are, on the whole, one proof among many, that in art, as in nature, gigantic proportions precede those of the ordinary standard, which then grow less and less, till they reach meanness and insignificance; and also that poetry, on its first appearance, is always next to religion in estimation, whatever form the latter may take among the race of men then existing. The tragic style of Æschylus is far from perfect (compare ''Porson'', ''Prælect. in Eurip.'', p. 6), and frequently deviates into the Epic and the Lyric, elements not qualified to harmonize with the drama. He is often abrupt, disproportioned, and harsh. It was very possible that more skilful tragic writers might compose after him, but he must always remain unsurpassed in his almost superhuman vastness, since even Sophocles, his more fortunate and more youthful rival, could not equal him in this. The latter uttered a sentiment concerning him by which he showed himself to have reflected on the art",
+   "c2s3": "in which he excelled. “Æschylus does what is right, but without knowing it.” Simple words, which, however, exhaust all that we understand by a genius which produces its effects unconsciously. (''Theatre of the Greeks'', p. 114, ''seqq.'', 2''d ed.'')—It only remains to give a brief account of the tragedies of Æschylus which have reached us entire. 1. Προμηθεὺς δεσμώτης (“Prometheus in chains”). All the personages of this tragedy are divinities, and yet the piece, notwithstanding, carries with it an air of general interest. for it involves the well-being of the human race. The subject is Prometheus, punished for having been the benefactor of men in stealing for them the fire from the skies; or, to express the same idea in a moral point of view, it is strength and decision of character struggling against injustice and adversity. In this drama, which stands alone of its kind, we recognise, amid strength and sublimity of conception, a wild and untutored daring, which betrays the rudeness of early tragedy, and the infancy of the art. The scenery is",
+   "c2s4": "awfully terrific: the lonely rock frowning over the waves, the stern and imperious sons of Pallas and Styx holding up Prometheus to its rifted side while Vulcan fixes his chains, Oceanus on his hippogriff, the fury of the whirlwind, the pealing thunder, and Prometheus himself undismayed amid the warfare of the elements, and bidding defiance even to the monarch of the skies, present a picture pregnant with fearful interest, and worthy the genius of Æschylus. This drama was translated into Latin by the poet Attius, some fragments of whose version are preserved for us by Cicero (''Tusc. Quæst.'', 2, 10). The question relative to the remaining pieces of the Tetralogy, of which this play formed a part, may be seen discussed in Schütz’s edition of Æschylus (vol. 5, p. 120, ''seqq.'').—2. Ἐπτὰ ἐπὶ Θήβας (“The Seven Chiefs against Thebes”). The subject of the piece is the siege of Thebes, by the seven confederate chieftains, who had espoused the cause of Polynices against his brother Eteocles. It is said that Æschylus particularly valued",
+   "c2s5": "himself on this tragedy, and certainly not without reason, both as regards the animation of the scenes that are portrayed, the sublimity of the dialogue, and the strong delineations of character which it contains. This drama has the additional merit of having given birth to the Antigone of Sophocles, the Phœnissæ of Euripides, and the Thebaid of Statius. Besides the Siege of Thebes, Æschylus wrote three tragedies also"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15755,
+    "output_tokens": 3431,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆSCHYLUS.||ÆSCHYLUS.}}</noinclude>marked character, which was also so contrived as to give power and distinctness to the voice. He paid great attention to the choral dances, and invented several figure-dances himself. Among his other improvements, is mentioned the introduction of a practice, which subsequently became established as a fixed and essential rule, the removal of all deeds of bloodshed and murder from the public view (''Philostr.'', ''Vit. Apollon.'', 6, 11), a rule only violated on one occasion, namely, by Sophocles in his play of the Ajax. In short, so many and so important were the alterations and additions of Æschylus, that he was considered by the Athenians as the ''Father of Tragedy'' (''Philostr.'', ''l. c.''), and, as a mark of distinguished honour paid to his merits, they passed a decree, after his death, that a chorus should be allowed to any poet who chose to re-exhibit the dramas of Æschylus. (''Philostr.'', ''l. c.'') Aristophanes alludes to this custom of re-exhibiting the plays of Æschylus in the opening of the Acharnians (''v.'' 9, ''seqq.''). Quintilian, however (10, 1), assigns a very different reason for this practice, and makes it to have been adopted for the purpose of presenting these dramas in a more correct form than that in which they were left by the author himself. What authority he had for such an assertion, does not now appear. In philosophical sentiments, Æschylus is said to have been a Pythagorean. (''Cic.'' ''Tusc. Disp.'', 2, 9.) In his extant dramas the tenets of this sect may occasionally be traced; as, deep veneration in what concerns the gods (''Agamem.'', 371), high regard for the sanctity of an oath and the nuptial bond (''Eumen.'', 217), the immortality of the soul (''Choëph.'', 321), the origin of names from imposition and not from nature (''Agamem.'', 682.—''Prom. Vinct.'', 84, 742), the importance of numbers (''Prom. Vinct.'', 468), the science of physiognomy (''Agamem.'', 797), the sacred character of suppliants (''Suppl.'', 351.—''Eumen.'', 233), &c. Æschylus, observes Schlegel (''Dram. Lit.'', p. 135, ''seqq.''), must be considered as the creator of tragedy; it sprang forth from his head in complete armour, like Minerva from the brain of Jove. He clothed it as became its dignity, and not only instructed the chorus in the song and the dance, but came forward himself as an actor. (''Athenæus'', 1, 22.) He sketches characters with a few bold and powerful strokes. His plots are extremely simple. He had not yet arrived at the art of splitting an action into parts numerous and rich, and distributing their complication and denouement into well-proportioned steps. Hence in his writings there often arises a cessation of action, which he makes us feel still more by his unreasonably long choruses. But, on the other hand, all his poetry displays a lofty and grave disposition. No soft emotions, but terror alone remains in him; the head of Medusa is held up before the petrified spectators. His method of considering destiny is extremely harsh; it hovers over mortals in all its gloomy magnificence. The buskin of Æschylus has, as it were, the weight of brass; on it none but gigantic forms stalk before us. It almost seems to cost him an effort to paint mere men; he frequently brings gods on the stage, particularly the Titans, those ancient deities who shadow forth the dark primeval powers of nature, and who had long been driven into Tartarus, beneath a world governed in tranquillity. In conformity with the standard of his dramatis personæ, he seeks to swell out the language which they employ to a colossal size; hence there arise rugged compound words, an over-multitude of epithets, and often an extreme intricacy of syntax in the choruses, which is the cause of great obscurity. He is similar to Dante and Shakspeare in the peculiar strangeness of his imaginations and expressions, yet these images are not deficient in that terrible grace which the ancients particularly praise in Æschylus. The poet flourished exactly when the freedom of Greece, rescued from its enemies, was in its first strength, with a consciousness of which he seems to be proudly penetrated. He had lived to be an eyewitness of the greatest and most glorious event of which Greece could boast, the defeat and destruction of the enormous hosts of the Persians under Darius and Xerxes, and had fought with distinguished valour in the combats of Marathon and Salamis. In the ''Persæ'', and the ''Seven against Thebes'', he pours forth a warlike strain; the personal inclination of the poet for the life of a hero beams forth in a manner which cannot be mistaken. The tragedies of Æschylus are, on the whole, one proof among many, that in art, as in nature, gigantic proportions precede those of the ordinary standard, which then grow less and less, till they reach meanness and insignificance; and also that poetry, on its first appearance, is always next to religion in estimation, whatever form the latter may take among the race of men then existing. The tragic style of Æschylus is far from perfect (compare ''Porson'', ''Prælect. in Eurip.'', p. 6), and frequently deviates into the Epic and the Lyric, elements not qualified to harmonize with the drama. He is often abrupt, disproportioned, and harsh. It was very possible that more skilful tragic writers might compose after him, but he must always remain unsurpassed in his almost superhuman vastness, since even Sophocles, his more fortunate and more youthful rival, could not equal him in this. The latter uttered a sentiment concerning him by which he showed himself to have reflected on the art in which he excelled. “Æschylus does what is right, but without knowing it.” Simple words, which, however, exhaust all that we understand by a genius which produces its effects unconsciously. (''Theatre of the Greeks'', p. 114, ''seqq.'', 2''d ed.'')—It only remains to give a brief account of the tragedies of Æschylus which have reached us entire. 1. Προμηθεὺς δεσμώτης (“Prometheus in chains”). All the personages of this tragedy are divinities, and yet the piece, notwithstanding, carries with it an air of general interest. for it involves the well-being of the human race. The subject is Prometheus, punished for having been the benefactor of men in stealing for them the fire from the skies; or, to express the same idea in a moral point of view, it is strength and decision of character struggling against injustice and adversity. In this drama, which stands alone of its kind, we recognise, amid strength and sublimity of conception, a wild and untutored daring, which betrays the rudeness of early tragedy, and the infancy of the art. The scenery is awfully terrific: the lonely rock frowning over the waves, the stern and imperious sons of Pallas and Styx holding up Prometheus to its rifted side while Vulcan fixes his chains, Oceanus on his hippogriff, the fury of the whirlwind, the pealing thunder, and Prometheus himself undismayed amid the warfare of the elements, and bidding defiance even to the monarch of the skies, present a picture pregnant with fearful interest, and worthy the genius of Æschylus. This drama was translated into Latin by the poet Attius, some fragments of whose version are preserved for us by Cicero (''Tusc. Quæst.'', 2, 10). The question relative to the remaining pieces of the Tetralogy, of which this play formed a part, may be seen discussed in Schütz’s edition of Æschylus (vol. 5, p. 120, ''seqq.'').—2. Ἐπτὰ ἐπὶ Θήβας (“The Seven Chiefs against Thebes”). The subject of the piece is the siege of Thebes, by the seven confederate chieftains, who had espoused the cause of Polynices against his brother Eteocles. It is said that Æschylus particularly valued himself on this tragedy, and certainly not without reason, both as regards the animation of the scenes that are portrayed, the sublimity of the dialogue, and the strong delineations of character which it contains. This drama has the additional merit of having given birth to the Antigone of Sophocles, the Phœnissæ of Euripides, and the Thebaid of Statius. Besides the Siege of Thebes, Æschylus wrote three tragedies also<noinclude><references/></noinclude>"
+}

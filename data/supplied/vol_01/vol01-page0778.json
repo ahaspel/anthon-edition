@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 778,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n777",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n777",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     78,
+     1,
+     2716,
+     149
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     78,
+     145,
+     1361,
+     775
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     78,
+     775,
+     1361,
+     1639
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     78,
+     1639,
+     1361,
+     2665
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     78,
+     2665,
+     1361,
+     3736
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     78,
+     3736,
+     1361,
+     4324
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     149,
+     2716,
+     1215
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     1215,
+     2716,
+     2255
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     2255,
+     2716,
+     3315
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3315,
+     2716,
+     4324
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUCILIUS.||LUCILIUS.}}",
+   "c1s1": "plied by Horace to Lucilius (''Serm.'', 2, 1, 34), namely, ''senex'' or “old,” seems to imply, as Clinton has remarked (''Fast. Hell.'', vol, 2, p. 135), that he lived to a later date.—The period at which Lucilius wrote was favourable to satiric composition. There was a struggle existing between the old and new manners, and the freedom of speaking and writing, though restrained, had not yet been totally checked by law. Lucilius lived with a people among whom luxury and corruption were advancing with fearful rapidity, but among whom some virtuous citizens were anxious to stem the tide which threat-",
+   "c1s2": "ened to overwhelm their countrymen. His satires, therefore, were adapted to please those stanch “''laudatores temporis acti''” who stood up for ancient manners and discipline. The freedom with which he attacked the vices of his contemporaries, without sparing individuals, the strength of colouring with which his pictures were charged, the weight and asperity of the reproaches with which he loaded those who had exposed themselves to his ridicule or indignation, had nothing revolting in an age when no consideration compelled to those forbearances necessary under different forms of society or government. By the time, too, in which he began to write, the Romans, though yet far from the polish of the Augustan age, had become familiar with the delicate and cutting irony of the Greek comedies, of which the more ancient Roman satirists had no con-",
+   "c1s3": "ception. Lucilius chiefly applied himself to the imitation of these dramatic productions, and caught, it is said, much of their fire and spirit. The Roman language likewise had grown more refined in his age, and was thus more capable of receiving the Grecian beauties of style. Nor did Lucilius, like his predecessors, mix iambic with trochaic verses. Twenty books of his satires, from the commencement, were in hexameter verse, and the rest, with the exception of the thirtieth, in iambics or trochaics. His object, too, seems to have been bolder and more extensive than that of his predecessors, and was not so much to excite laughter or ridicule as to correct and chastise vice. Lucilius thus bestowed on satiric composition such additional grace and regularity that he is declared by Horace to have been the first among the Romans who wrote satire in verse. But, although he may have greatly improved this sort of writing, it does not follow that his satires are to be considered as a different",
+   "c1s4": "species from those of Ennius, a light in which they have been regarded by Casaubon and Ruperti; “for,” as Dryden has remarked, “it would thence follow that the satires of Horace are wholly different from those of Lucilius, because Horace has not less surpassed Lucilius in the elegance of his writing, than Lucilius surpassed Ennius in the turn and ornament of his.” The satires of Lucilius extended to not fewer than thirty books, but whether they were so divided by the poet himself, or by some grammarian who lived shortly after him, is uncertain. He was reputed, however, to be a voluminous author, and has been satirized by Horace for his hurried copiousness and facility. Of the thirty books there are only fragments extant; but these are so numerous, that, though they do not capacitate us for catching the full spirit of the poet, we perceive something of his manner. His merits, too, have been so much canvassed by ancient writers, who judged of them while his works were yet entire, that their discussion enables us in some measure to appre-",
+   "c1s5": "ciate his poetical claims. It would appear that he had great vivacity and humour, uncommon command of language, intimate knowledge of life and manners, and considerable acquaintance with the Grecian masters. Virtue appeared in his draughts in native dignity, and he exhibited his distinguished friends, Scipio and Lælius, in the most amiable light. At the same time, it was impossible to portray anything more powerful than the sketches of his vicious characters. His rogue, glutton, and courtesan are drawn in strong, not to say",
+   "c2s1": "coarse, colours. He had, however, much of the old Roman humour, that celebrated but undefined ''urbanitas'', which indeed he possessed in so eminent a degree, that Pliny says it began with Lucilius in composition (''Præf. Hist. Nat.''), while Cicero declares that he carried it to the highest perfection, and that it almost expired with him. But the chief characteristic of Lucilius was his vehement and cutting satire. Macrobius (''Sat.'', 3, 16) calls him “''Acer et violentus poeta'',” and the well-known lines of Juvenal, who relates how he made the guilty tremble with his pen, as much as if he had pursued them sword in hand, have fixed his character as a determined and inexorable persecutor of vice. His Latin is admitted on all hands to have been sufficiently pure (''Aul. Gell.'', 18, 5.—''Horat.'', ''Sat.'', 1, 10), but his versification was rugged and prosaic. Horace, while he allows that he was more polished than his contemporaries, calls his muse “''pedestris'',” talks repeatedly of the looseness of his measures, “''in-''",
+   "c2s2": "''composito pede currere versus'',” and compares his whole poetry to a muddy and troubled stream. Quintilian does not entirely coincide with this opinion of Horace; for, while blaming those who considered him as the greatest of poets, which some persons still did in the age of Domitian, he says, “''Ego quantum ab illis, tantum ab Horatio dissentio, qui Lucilium fluere lutulentum, et esse aliquid quod tollere possis, putat.''” (''Inst. Or.'', 10, 1.) The author of the books ''Rhetoricorum'', addressed to Herennius, and which were at one time ascribed to Cicero, mentions, as a singular awkwardness in the construction of his lines, the disjunction of words, which, according to proper and natural arrangement, ought to have been placed together, as,\n<poem>\n“''Has res ad te scriptas'' Luci ''misimus Aeli.''”\n</poem>\nNay, what is still worse, it would appear from Asconius that he had sometimes barbarously separated the syllables of a word,",
+   "c2s3": "<poem>“''Villa'' Lucani—''mox potieris'' aco.”</poem>\nAs to the learning of Lucilius, the opinions of antiquity are different; and even those of the same author often appear somewhat contradictory on this point. Quintilian says that there is “''Eruditio in eo mira.''” Cicero, in his treatise ''De Finibus'', calls his learning “''Mediocris'';” though afterward, in the person of Crassus, in his treatise ''De Oratore'', he twice terms him “''doctus''” (1, 16; 2, 6). Dacier suspects that Quintilian was led to consider Lucilius as learned, from the pedantic intermixture of Greek words in his compositions, a practice which seems to have excited the applause of his contemporaries, and also of his numerous admirers in the Augustan age, for which they have been severely ridiculed by Horace, who always warmly opposed himself to the excessive popularity of Lucilius during that golden period of literature. It is not unlikely that there may have been something of political spleen in the admiration expressed for Lucilius during the age",
+   "c2s4": "of Augustus, and something of courtly complaisance in the attempts of Horace to counteract it. Augustus had extended the law of the twelve tables respecting libels, and the people who found themselves thus abridged of the liberty of satirizing the great by name, might not improbably seek to avenge themselves by an overstrained attachment to the works of a poet, who, living, as they would insinuate, in better times, practised without fear what he enjoyed without restraint. (''Gifford’s Juvenal'', ''Præf.'', p. 43.) Some motive of this sort doubtless weighed with the Romans of the age of Augustus, since much of the satire of Lucilius must have been unintelligible, or, at least, uninteresting to them. Great part of his compositions appear to have been rather a series of libels than legitimate satire, being occupied with virulent attacks on contemporary citizens of Rome. Douza, who has collected and edited all that remains of the satires of Lucilius, mentions the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15201,
+    "output_tokens": 3777,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUCILIUS.||LUCILIUS.}}</noinclude>plied by Horace to Lucilius (''Serm.'', 2, 1, 34), namely, ''senex'' or “old,” seems to imply, as Clinton has remarked (''Fast. Hell.'', vol, 2, p. 135), that he lived to a later date.—The period at which Lucilius wrote was favourable to satiric composition. There was a struggle existing between the old and new manners, and the freedom of speaking and writing, though restrained, had not yet been totally checked by law. Lucilius lived with a people among whom luxury and corruption were advancing with fearful rapidity, but among whom some virtuous citizens were anxious to stem the tide which threatened to overwhelm their countrymen. His satires, therefore, were adapted to please those stanch “''laudatores temporis acti''” who stood up for ancient manners and discipline. The freedom with which he attacked the vices of his contemporaries, without sparing individuals, the strength of colouring with which his pictures were charged, the weight and asperity of the reproaches with which he loaded those who had exposed themselves to his ridicule or indignation, had nothing revolting in an age when no consideration compelled to those forbearances necessary under different forms of society or government. By the time, too, in which he began to write, the Romans, though yet far from the polish of the Augustan age, had become familiar with the delicate and cutting irony of the Greek comedies, of which the more ancient Roman satirists had no conception. Lucilius chiefly applied himself to the imitation of these dramatic productions, and caught, it is said, much of their fire and spirit. The Roman language likewise had grown more refined in his age, and was thus more capable of receiving the Grecian beauties of style. Nor did Lucilius, like his predecessors, mix iambic with trochaic verses. Twenty books of his satires, from the commencement, were in hexameter verse, and the rest, with the exception of the thirtieth, in iambics or trochaics. His object, too, seems to have been bolder and more extensive than that of his predecessors, and was not so much to excite laughter or ridicule as to correct and chastise vice. Lucilius thus bestowed on satiric composition such additional grace and regularity that he is declared by Horace to have been the first among the Romans who wrote satire in verse. But, although he may have greatly improved this sort of writing, it does not follow that his satires are to be considered as a different species from those of Ennius, a light in which they have been regarded by Casaubon and Ruperti; “for,” as Dryden has remarked, “it would thence follow that the satires of Horace are wholly different from those of Lucilius, because Horace has not less surpassed Lucilius in the elegance of his writing, than Lucilius surpassed Ennius in the turn and ornament of his.” The satires of Lucilius extended to not fewer than thirty books, but whether they were so divided by the poet himself, or by some grammarian who lived shortly after him, is uncertain. He was reputed, however, to be a voluminous author, and has been satirized by Horace for his hurried copiousness and facility. Of the thirty books there are only fragments extant; but these are so numerous, that, though they do not capacitate us for catching the full spirit of the poet, we perceive something of his manner. His merits, too, have been so much canvassed by ancient writers, who judged of them while his works were yet entire, that their discussion enables us in some measure to appreciate his poetical claims. It would appear that he had great vivacity and humour, uncommon command of language, intimate knowledge of life and manners, and considerable acquaintance with the Grecian masters. Virtue appeared in his draughts in native dignity, and he exhibited his distinguished friends, Scipio and Lælius, in the most amiable light. At the same time, it was impossible to portray anything more powerful than the sketches of his vicious characters. His rogue, glutton, and courtesan are drawn in strong, not to say coarse, colours. He had, however, much of the old Roman humour, that celebrated but undefined ''urbanitas'', which indeed he possessed in so eminent a degree, that Pliny says it began with Lucilius in composition (''Præf. Hist. Nat.''), while Cicero declares that he carried it to the highest perfection, and that it almost expired with him. But the chief characteristic of Lucilius was his vehement and cutting satire. Macrobius (''Sat.'', 3, 16) calls him “''Acer et violentus poeta'',” and the well-known lines of Juvenal, who relates how he made the guilty tremble with his pen, as much as if he had pursued them sword in hand, have fixed his character as a determined and inexorable persecutor of vice. His Latin is admitted on all hands to have been sufficiently pure (''Aul. Gell.'', 18, 5.—''Horat.'', ''Sat.'', 1, 10), but his versification was rugged and prosaic. Horace, while he allows that he was more polished than his contemporaries, calls his muse “''pedestris'',” talks repeatedly of the looseness of his measures, “''incomposito pede currere versus'',” and compares his whole poetry to a muddy and troubled stream. Quintilian does not entirely coincide with this opinion of Horace; for, while blaming those who considered him as the greatest of poets, which some persons still did in the age of Domitian, he says, “''Ego quantum ab illis, tantum ab Horatio dissentio, qui Lucilium fluere lutulentum, et esse aliquid quod tollere possis, putat.''” (''Inst. Or.'', 10, 1.) The author of the books ''Rhetoricorum'', addressed to Herennius, and which were at one time ascribed to Cicero, mentions, as a singular awkwardness in the construction of his lines, the disjunction of words, which, according to proper and natural arrangement, ought to have been placed together, as,\n<poem>\n“''Has res ad te scriptas'' Luci ''misimus Aeli.''”\n</poem>\nNay, what is still worse, it would appear from Asconius that he had sometimes barbarously separated the syllables of a word,\n<poem>“''Villa'' Lucani—''mox potieris'' aco.”</poem>\nAs to the learning of Lucilius, the opinions of antiquity are different; and even those of the same author often appear somewhat contradictory on this point. Quintilian says that there is “''Eruditio in eo mira.''” Cicero, in his treatise ''De Finibus'', calls his learning “''Mediocris'';” though afterward, in the person of Crassus, in his treatise ''De Oratore'', he twice terms him “''doctus''” (1, 16; 2, 6). Dacier suspects that Quintilian was led to consider Lucilius as learned, from the pedantic intermixture of Greek words in his compositions, a practice which seems to have excited the applause of his contemporaries, and also of his numerous admirers in the Augustan age, for which they have been severely ridiculed by Horace, who always warmly opposed himself to the excessive popularity of Lucilius during that golden period of literature. It is not unlikely that there may have been something of political spleen in the admiration expressed for Lucilius during the age of Augustus, and something of courtly complaisance in the attempts of Horace to counteract it. Augustus had extended the law of the twelve tables respecting libels, and the people who found themselves thus abridged of the liberty of satirizing the great by name, might not improbably seek to avenge themselves by an overstrained attachment to the works of a poet, who, living, as they would insinuate, in better times, practised without fear what he enjoyed without restraint. (''Gifford’s Juvenal'', ''Præf.'', p. 43.) Some motive of this sort doubtless weighed with the Romans of the age of Augustus, since much of the satire of Lucilius must have been unintelligible, or, at least, uninteresting to them. Great part of his compositions appear to have been rather a series of libels than legitimate satire, being occupied with virulent attacks on contemporary citizens of Rome. Douza, who has collected and edited all that remains of the satires of Lucilius, mentions the<noinclude><references/></noinclude>"
+}

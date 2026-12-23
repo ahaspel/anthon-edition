@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 373,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n372",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n372",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1402,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2695,
+     236
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     236,
+     1416,
+     1290
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1290,
+     1416,
+     1452
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1452,
+     1416,
+     2417
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2417,
+     1416,
+     3498
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3498,
+     1416,
+     4396
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     230,
+     2695,
+     532
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     532,
+     2695,
+     1610
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     1610,
+     2695,
+     2686
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     2686,
+     2695,
+     3708
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     3708,
+     2695,
+     4396
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CLA||CLA}}",
+   "c1s1": "¶\n{{sc|Claudĭa Gens}}, a celebrated patrician house at Rome, from which came many distinguished men in the days of the republic. According to Suetonius (''Vit. Tib.'', 1), this family could boast of 28 consuls, 5 dictators, 7 censors, 7 triumphs, and 2 ovations. The emperors Tiberius and Claudius were of this same line. The Claudian family claimed descent from Appius Claudius. There was also a plebeian branch of the Claudii, named the Claudii Marcelli. (Consult ''Glandorp'', ''Onomast.'', p. 222, ''seqq''.)\n\n{{sc|Claudĭa}}, I. a vestal virgin, suspected of having violated her vow. She proved her innocence by drawing off from a shoal in the Tiber, with the aid of her girdle merely, a vessel which had been stranded there, and on board of which was the statue of Cybele, that had been brought to Italy from Asia Minor. (''Ovid'', ''Fast.'', 4, 305, ''seqq.''—''Sueton.'', ''Vit. Tib.'', c. 2.—''Liv.'', 29, 14.)—II. A sister of Claudius Pulcher, fined by the people on account of an offensive remark made by her. It",
+   "c1s2": "seems, that, as her vehicle (''carpentum'') was retarded in its progress through the streets of Rome by the pressure of the crowd, she exclaimed, in a moment of",
+   "c1s3": "haughty irritation, strikingly characteristic of the Claudian race, “I wish my brother Pulcher were alive again, and would lose another fleet, that there might be less crowding and confusion at Rome!” (''Sueton.'', ''Vit. Tib.'', c. 2.)—III. A vestal virgin, daughter of Appius Claudius Audax. When the tribunes of the commons endeavoured to pull her father from his chariot, in the midst of a triumph (A.U.C. 610), she ascended the triumphal car, took her place by her father’s side, and rode with him to the Capitol, thus securing him by her sacred character from any farther molestation. (''Val. Max.'', 5, 4, 6.—''Cic.'', ''pro. Coel.'', 14.) In Suetonius (''Vit. Tib.'', c. 2), Appius is called her brother (''fratrem''), but this is evidently an error of the copyists for ''patrem''. (''Pigh.'', ''Ann.'', vol. 2, p. 473.)—IV. Augusta, a daughter of Nero and Poppæa. Her birth excited great joy in her profligate father, but she died at the end of four months. Divine honours were de-",
+   "c1s4": "creed unto the royal infant, and a temple and priestess. (''Tacit.'', ''Ann.'', 15, 23.—''Sueton.'', ''Vit. Ner.'', c. 35.)—V. (Via) a Roman road, which branched off from the Via Flaminia, at the Pons Mulvius, near Rome, and, proceeding through the more inland parts of Etruria, joined the Via Aurelia at Lucca. It appears to have fallen into disuse, when the central parts of Etruria, which it crossed, became unfrequented. (''Cramer’s Anc. Italy'', vol. 1, p. 245.)—VI. Antonia, a daughter of the Emperor Claudius, married Cn. Pompey, whom Messalina caused to be put to death. Her second husband, Sylla Faustus, by whom she had a son, was killed by Nero, and she shared his fate when she refused to marry his murderer. (''Sueton.'', ''Vit. Claud.'', c. 27.—''Id.'', ''Vit. Ner.'', 35.)\n\n{{sc|Claudia Lex}}, I. proposed by Claudius the consul, at the request of the allies, A.U.C. 573, that the allies and those of the Latin name should leave Rome, and return to their own cities. According to this law, the consul made an edict; and a decree of the senate",
+   "c1s5": "was added, that, for the future, no person should be manumitted, unless both master and slave swore that the latter was not manumitted for the sake of changing his city. For the allies used to give their children as slaves to any Roman citizen, on condition of their being manumitted. (''Liv.'', 41, 8, ''seq.''—''Cic.'', ''pro Balb.'', 23.)—II. Another by the consul Marcellus, A.U.C. 703, that no one should be allowed to stand candidate for an office while absent; thus taking from Cæsar the privilege granted by the Pompeian law; also, that the freedom of the city should be taken from the colony of Novumcomum, which Cæsar had planted. (''Sueton.'', ''Vit. Jul.'', 28.—''Cic.'', ''Ep. ad Fam.'', 13, 35.)—III. Another, ''de usura'', by the Emperor Claudius, which forbade people to lend money to minors on condition of payment after the decease of their parents. It",
+   "c2s1": "is supposed to be the same with what was called the ''Senatus-consultum Macedonianum'', enforced by Vespasian. (''Tacit.'', ''Ann.'', 11, 13.)—IV. Another, passed A.U.C. 535, and forbidding any senator or father of a senator to have a vessel above a certain burden",
+   "c2s2": "(300 ''amphoræ''). The object it had in view was to prevent their engaging in commercial operations. A clause is supposed to have been added to this law, prohibiting the quæstors' clerks from trading. (''Liv.'', 21, 63.—Compare ''Crusius'', ''ad Sueton.'', ''Vit. Dom.'', c. 9.)\n\n{{sc|Claudiæ aquæ}}, the first water brought to Rome by means of an aqueduct. This was one of 11 miles, erected by the censor Appius Claudius, A.U.C. 441. The supply was obtained from the river Anio. (''Eutrop.'', 2, 4.—''Liv.'', 9, 29.)\n\n{{sc|Claudiānus, Claudius}}, a Latin poet, born at Alexandrea in Egypt, probably about 365 A.D., in the first year of the reign of Valentinian I. His name indicates that his family was originally from Rome; but at Alexandrea Greek was the language of every-day intercourse, and it was in this tongue that Claudian composed his first works. He received a distinguished literary education. It has been supposed, from some passages in his works, that in his youth he bore arms, and that he assisted, A.D. 394, in the battle between",
+   "c2s3": "Theodosius and Eugenius. Gesner, however, has shown that these passages are susceptible of another interpretation. It is more certain, that, after having passed some time at Rome, he followed, A.D. 395, Stilicho, the minister and guardian of Honorius, to Mediolanum, which was, at this period, the residence of the Emperor of the West. The minister; a Vandal by nation, and his spouse, the Princess Serena, became the patrons of the young poet; and the latter expressed his gratitude in verses, which were recompensed by honours of the most exaggerated character. Not only was Claudian raised to stations of which his talents no doubt rendered him worthy, but, on the request of the senate, the two emperors of the East and West united in having a bronze statue raised to him in the forum, the pedestal of which, bearing an inscription in honour of the poet, was discovered at Rome in the 15th century. The authenticity of this monument is doubted by some, but without sufficient reason, since Claudian himself makes mention of the statue in one of his",
+   "c2s4": "poems (25, 7.—Compare ''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 82, ''in notis''). About A.D. 398, Claudian returned to Egypt, armed with a letter from his protector, demanding for the bard the hand of a rich heiress in this province. The marriage was celebrated at Alexandrea, and Claudian conducted his young bride to the imperial court. After having enjoyed, for the space of more than ten years, the favour of his powerful protectors, our poet was involved in one of those catastrophes so common at courts. Accused, probably without any reason, of a design to raise his own son to the imperial throne, Stilicho was delivered over to punishment in 408. Though we know not how far Claudian was involved in the disgrace of his protectors, still we cannot doubt that he lost his official stations, and also a part of his fortune. The period of his death is unknown.—The question is sometimes put, whether Claudian was a Christian or not. There is nothing in his works to indicate that he was; for some Christian",
+   "c2s5": "epigrams that are found among his poems are evidently spurious. It is not a little surprising, indeed, that one who lived in a court which possessed a great zeal for Christianity, should have remained faithful to the religion of his fathers: the regrets, however, of St. Augustine and of Orosius, who state that Claudian was a pagan, are too positive in their character to admit of any doubt on this point. (''Augustin.'', ''de Civ. Dei'', 5, 26.—''Oros.'', ''adv. Pagan. Hist.'', 7, 35.)—Claudian has left poems of various kinds: epic, panegyric, satirical, and also idyls and epigrams. The panegyrics in verse, composed by him, are the earliest with which we are"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15755,
+    "output_tokens": 3381,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CLA||CLA}}</noinclude>{{nop}}{{sc|Claudĭa Gens}}, a celebrated patrician house at Rome, from which came many distinguished men in the days of the republic. According to Suetonius (''Vit. Tib.'', 1), this family could boast of 28 consuls, 5 dictators, 7 censors, 7 triumphs, and 2 ovations. The emperors Tiberius and Claudius were of this same line. The Claudian family claimed descent from Appius Claudius. There was also a plebeian branch of the Claudii, named the Claudii Marcelli. (Consult ''Glandorp'', ''Onomast.'', p. 222, ''seqq''.)\n\n{{sc|Claudĭa}}, I. a vestal virgin, suspected of having violated her vow. She proved her innocence by drawing off from a shoal in the Tiber, with the aid of her girdle merely, a vessel which had been stranded there, and on board of which was the statue of Cybele, that had been brought to Italy from Asia Minor. (''Ovid'', ''Fast.'', 4, 305, ''seqq.''—''Sueton.'', ''Vit. Tib.'', c. 2.—''Liv.'', 29, 14.)—II. A sister of Claudius Pulcher, fined by the people on account of an offensive remark made by her. It seems, that, as her vehicle (''carpentum'') was retarded in its progress through the streets of Rome by the pressure of the crowd, she exclaimed, in a moment of haughty irritation, strikingly characteristic of the Claudian race, “I wish my brother Pulcher were alive again, and would lose another fleet, that there might be less crowding and confusion at Rome!” (''Sueton.'', ''Vit. Tib.'', c. 2.)—III. A vestal virgin, daughter of Appius Claudius Audax. When the tribunes of the commons endeavoured to pull her father from his chariot, in the midst of a triumph (A.U.C. 610), she ascended the triumphal car, took her place by her father’s side, and rode with him to the Capitol, thus securing him by her sacred character from any farther molestation. (''Val. Max.'', 5, 4, 6.—''Cic.'', ''pro. Coel.'', 14.) In Suetonius (''Vit. Tib.'', c. 2), Appius is called her brother (''fratrem''), but this is evidently an error of the copyists for ''patrem''. (''Pigh.'', ''Ann.'', vol. 2, p. 473.)—IV. Augusta, a daughter of Nero and Poppæa. Her birth excited great joy in her profligate father, but she died at the end of four months. Divine honours were decreed unto the royal infant, and a temple and priestess. (''Tacit.'', ''Ann.'', 15, 23.—''Sueton.'', ''Vit. Ner.'', c. 35.)—V. (Via) a Roman road, which branched off from the Via Flaminia, at the Pons Mulvius, near Rome, and, proceeding through the more inland parts of Etruria, joined the Via Aurelia at Lucca. It appears to have fallen into disuse, when the central parts of Etruria, which it crossed, became unfrequented. (''Cramer’s Anc. Italy'', vol. 1, p. 245.)—VI. Antonia, a daughter of the Emperor Claudius, married Cn. Pompey, whom Messalina caused to be put to death. Her second husband, Sylla Faustus, by whom she had a son, was killed by Nero, and she shared his fate when she refused to marry his murderer. (''Sueton.'', ''Vit. Claud.'', c. 27.—''Id.'', ''Vit. Ner.'', 35.)\n\n{{sc|Claudia Lex}}, I. proposed by Claudius the consul, at the request of the allies, A.U.C. 573, that the allies and those of the Latin name should leave Rome, and return to their own cities. According to this law, the consul made an edict; and a decree of the senate was added, that, for the future, no person should be manumitted, unless both master and slave swore that the latter was not manumitted for the sake of changing his city. For the allies used to give their children as slaves to any Roman citizen, on condition of their being manumitted. (''Liv.'', 41, 8, ''seq.''—''Cic.'', ''pro Balb.'', 23.)—II. Another by the consul Marcellus, A.U.C. 703, that no one should be allowed to stand candidate for an office while absent; thus taking from Cæsar the privilege granted by the Pompeian law; also, that the freedom of the city should be taken from the colony of Novumcomum, which Cæsar had planted. (''Sueton.'', ''Vit. Jul.'', 28.—''Cic.'', ''Ep. ad Fam.'', 13, 35.)—III. Another, ''de usura'', by the Emperor Claudius, which forbade people to lend money to minors on condition of payment after the decease of their parents. It is supposed to be the same with what was called the ''Senatus-consultum Macedonianum'', enforced by Vespasian. (''Tacit.'', ''Ann.'', 11, 13.)—IV. Another, passed A.U.C. 535, and forbidding any senator or father of a senator to have a vessel above a certain burden (300 ''amphoræ''). The object it had in view was to prevent their engaging in commercial operations. A clause is supposed to have been added to this law, prohibiting the quæstors' clerks from trading. (''Liv.'', 21, 63.—Compare ''Crusius'', ''ad Sueton.'', ''Vit. Dom.'', c. 9.)\n\n{{sc|Claudiæ aquæ}}, the first water brought to Rome by means of an aqueduct. This was one of 11 miles, erected by the censor Appius Claudius, A.U.C. 441. The supply was obtained from the river Anio. (''Eutrop.'', 2, 4.—''Liv.'', 9, 29.)\n\n{{sc|Claudiānus, Claudius}}, a Latin poet, born at Alexandrea in Egypt, probably about 365 A.D., in the first year of the reign of Valentinian I. His name indicates that his family was originally from Rome; but at Alexandrea Greek was the language of every-day intercourse, and it was in this tongue that Claudian composed his first works. He received a distinguished literary education. It has been supposed, from some passages in his works, that in his youth he bore arms, and that he assisted, A.D. 394, in the battle between Theodosius and Eugenius. Gesner, however, has shown that these passages are susceptible of another interpretation. It is more certain, that, after having passed some time at Rome, he followed, A.D. 395, Stilicho, the minister and guardian of Honorius, to Mediolanum, which was, at this period, the residence of the Emperor of the West. The minister; a Vandal by nation, and his spouse, the Princess Serena, became the patrons of the young poet; and the latter expressed his gratitude in verses, which were recompensed by honours of the most exaggerated character. Not only was Claudian raised to stations of which his talents no doubt rendered him worthy, but, on the request of the senate, the two emperors of the East and West united in having a bronze statue raised to him in the forum, the pedestal of which, bearing an inscription in honour of the poet, was discovered at Rome in the 15th century. The authenticity of this monument is doubted by some, but without sufficient reason, since Claudian himself makes mention of the statue in one of his poems (25, 7.—Compare ''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 82, ''in notis''). About A.D. 398, Claudian returned to Egypt, armed with a letter from his protector, demanding for the bard the hand of a rich heiress in this province. The marriage was celebrated at Alexandrea, and Claudian conducted his young bride to the imperial court. After having enjoyed, for the space of more than ten years, the favour of his powerful protectors, our poet was involved in one of those catastrophes so common at courts. Accused, probably without any reason, of a design to raise his own son to the imperial throne, Stilicho was delivered over to punishment in 408. Though we know not how far Claudian was involved in the disgrace of his protectors, still we cannot doubt that he lost his official stations, and also a part of his fortune. The period of his death is unknown.—The question is sometimes put, whether Claudian was a Christian or not. There is nothing in his works to indicate that he was; for some Christian epigrams that are found among his poems are evidently spurious. It is not a little surprising, indeed, that one who lived in a court which possessed a great zeal for Christianity, should have remained faithful to the religion of his fathers: the regrets, however, of St. Augustine and of Orosius, who state that Claudian was a pagan, are too positive in their character to admit of any doubt on this point. (''Augustin.'', ''de Civ. Dei'', 5, 26.—''Oros.'', ''adv. Pagan. Hist.'', 7, 35.)—Claudian has left poems of various kinds: epic, panegyric, satirical, and also idyls and epigrams. The panegyrics in verse, composed by him, are the earliest with which we are<noinclude><references/></noinclude>"
+}

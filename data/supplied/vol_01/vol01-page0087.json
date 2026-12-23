@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 87,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n86",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n86",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1405,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2618,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     210,
+     1420,
+     1263
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1263,
+     1420,
+     2335
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2335,
+     1420,
+     3415
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3415,
+     1420,
+     4364
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     209,
+     2618,
+     1205
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     1205,
+     2618,
+     1908
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     1908,
+     2618,
+     2987
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     2987,
+     2618,
+     4053
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     4053,
+     2618,
+     4364
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆTOLIA.||AFE}}",
+   "c1s1": "nic war, then raging in Italy, found themselves threatened on the side of Greece by the secret treaty concluded by the King of Macedon with Hannibal, they saw the advantage of an alliance with the Ætolians in order to avert the storm; and, though it might reflect but little credit on their policy, in a moral point of view, to form a league with a people of such questionable character, the soundness of judgment which dictated the measure cannot be doubted; since they were thus enabled, with a small fleet and an army under the command of M. Valerius Lævinus, to keep in check the whole of the Macedonian force, and effectually to preclude Philip from affording aid to the Carthaginians in Italy. (''Livy'', 26, 24.) The Ætolians also proved very useful allies to the Romans in the Macedonian war, during which they displayed much zeal and activity, particularly in the battle of Cynoscephalæ, where their cavalry greatly distinguished itself, and contributed essentially to that decisive victory. (''Liv.'',",
+   "c1s2": "33, 7.) On the conclusion of peace, the Ætolians flattered themselves that their exertions in favour of the Romans would be rewarded with a share of the provinces taken from the enemy. But the crafty Romans considered Ætolia already sufficiently powerful to render any considerable addition to its territory impolitic, and even dangerous. The Ætolians were, at this time, no longer confined within the narrow limits which the early history of Greece assigns to them, but had extended their dominions on the west and northwest as far as Epirus, where they were in possession of Ambracia, leaving to Acarnania a few towns only on the coast: towards the north, they occupied the districts of Amphilochia and Aperantia, a great portion of Dolopia, and, from their connexion with Athamantia, their influence in that direction was felt even to the borders of Macedonia. On the side of Thessaly they had made themselves masters of the country of the Ænianes, a large portion of Phthiotis, with the cantons of the Melians and Trachinians. On the coast",
+   "c1s3": "they had gained the whole of the Locrian shore to the Crissæan Gulf, including Naupactus. In short, they wanted but little to give them the dominion over the whole of Northern Greece. The Romans, therefore, satisfied with having humbled and weakened the Macedonian prince, still left him power enough to check and curb the arrogant and ambitious projects of this people. The Ætolians appear to have keenly felt the disappointment of their expectations. (''Liv.'', 33, 13 and 31.) They now saw all the consequences of the fault they had committed, in opening for the Romans a way to Greece; but, too weak of themselves to eject these formidable intruders, they turned their thoughts towards Antiochus, king of Syria, whom they induced to come over into that country, this monarch having been already urged to the same course by Hannibal. (''Liv.'', 35, 33.) With the assistance of this new ally, they made a bold attempt to seize at once the three important towns of Demetrias, Lacedæmon, and Chalcis, in which they partly succeeded; and, had Antio-",
+   "c1s4": "chus prosecuted the war as vigorously as it was commenced, Greece, in all probability, would have been saved, and Italy might again have seen Hannibal in her territories at the head of a victorious army; but a single defeat at Thermopylæ crushed the hopes of the coalition, and drove the feeble Antiochus back into Asia. (''Liv.'', 36, 19.) The Ætolians, deserted by their ally, remained alone exposed to the vengeance of the foe. Heraclea, Naupactus, and Ambracia were in turn besieged and taken; and no other resource being left, they were forced to sue for peace. This was granted A.U.C. 563; but on conditions that for ever humbled their pride, crippled their strength, and left them but the semblance of a republic. (''Liv.'', 38, 11.—''Polyb.'', ''frag.'', 22, 13.)—The Ætolian polity appears to have consisted of a federal government, somewhat similar to the Achæan league. Deputies from the",
+   "c2s1": "several states met in a common assembly, called Panætolium, and formed one republic under the administration of a prætor. This officer was chosen annually; and upon him devolved more especially the direction of military affairs, subject, however, to the authority of the national assembly. Besides this, there was also a more select council called Apocleti. In addition to the chief magistrate, we hear of other officers, such as a general of cavalry and a public secretary. (''Liv.'', 31, 29.—''Polyb.'', 4, 5.—''Id.'', ''frag.'', 22, 15.—''Tittmann'', ''Griechisch. Staatsverfass.'', p. 386, ''seqq.'') —The following are the limits of Ætolia, according to Strabo (450). To the west it was separated from Acarnania by the Achelous; to the north it bordered on the mountain districts occupied by the Athamanes, Dolopes, and Ænianes; to the east it was contiguous to the country of the Locri Ozolæ, and, more to the north, to that of the Dorians; on the south it was",
+   "c2s2": "washed by the Corinthian Gulf. The same geographer informs us, that it was usual to divide the country within these boundaries into Ætolia ''Antiqua'' and ''Epictetus''. The former extended along the coast from the Achelous to Calydon; and included also a considerable tract of rich champaign country along the Achelous as far as Stratus. This appears to have been the situation chosen by Ætolus for his first settlement. The latter, as its name implies, was a territory subsequently acquired, and comprehended the most mountainous and least fertile parts of the province, stretching towards the Athamanes on the north side, and the Locri Ozolæ on the eastern. (''Cramer’s''",
+   "c2s3": "''Ancient Greece'', vol. 2, p. 60, ''seqq.'') Ætolia was, in general, a rough and mountainous country. (Compare ''Hobhouse'', ''Journey'', &c., ''Letter'' 16, vol. 1, p. 189, ''Am. ed.''—''Pouqueville'', ''Voyage'', &c., vol. 3, p. 231.) Some parts, however, were remarkable for their fertility; such as, 1. The large Ætolian field. (Αἰτωλῶν πεδίον μέγα.—''Dionys.'', ''Perieg.'', v. 432.) 2. Paracheloïtis, or the fruitful region at the mouth of the Achelous, formed from the mud brought down by the river, and drained, or, according to the legend, torn by Hercules from the river-god. (''Vid.'' Achelous). 3. The Lelantian field, at the mouth of the Evenus. (''Kruse'', ''Hellas'', vol. 2, pt. 2, p. 189, ''seqq.'')\n\n{{sc|Ætōlus}}, son of Endymion (the founder of Elis), and of Neïs, or, according to others, Iphianassa. Having accidentally killed Apis, son of Phoroneus, he fled with a band of followers into the country of the Curetes, which received from him the name of Ætolia. (''Apollod.'', 1, 7, 5.—''Vid.'' Ætolia.)\n\n{{sc|Æx}}, I. a rocky island between Tenos and Chios,",
+   "c2s4": "deriving its name from its resemblance to a goat (αἴξ). It is said by some to have given the appellation of “''Ægean''” (Αἰγαῖον) to the sea in which it stood. (''Plin.'', 4, 11.)—II. The goat that suckled Jupiter, changed into a constellation.\n\n{{sc|Afer}}, Cn. Domitius, an orator during the reigns of Tiberius, Caligula, Claudius, and Nero. He was born at Nemausus (''Nismes''), B.C. 15 or 16, of obscure parents, and not, as some maintain (''Faydit'', ''Remarques sur Virgile''), of the Domitian line. After receiving a good education in his native city, he removed, at an early age, to Rome, where he subsequently distinguished himself by his talents at the bar, and rose to high honours under Tiberius. His services as an informer, however, most of all endeared him to the reigning prince, and in this infamous trade he numbered among his victims Claudia Pulchra, the cousin of Agrippina, and Q. Varus, son of the former. A skilful flatterer, he managed to preserve all his favour under the three emperors who came after Tibe-",
+   "c2s5": "rius, and finally died of intemperance under the last of the three, Nero, A.D. 59. He was the preceptor of Quintilian, who has left a very favourable account of his oratorical abilities. (''Tacitus'', ''Ann.'', 4, 52.—''Id. ibid.'', 14, 19.—''Quintil.'', 5, 7.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15177,
+    "output_tokens": 3934,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆTOLIA.||AFE}}</noinclude>nic war, then raging in Italy, found themselves threatened on the side of Greece by the secret treaty concluded by the King of Macedon with Hannibal, they saw the advantage of an alliance with the Ætolians in order to avert the storm; and, though it might reflect but little credit on their policy, in a moral point of view, to form a league with a people of such questionable character, the soundness of judgment which dictated the measure cannot be doubted; since they were thus enabled, with a small fleet and an army under the command of M. Valerius Lævinus, to keep in check the whole of the Macedonian force, and effectually to preclude Philip from affording aid to the Carthaginians in Italy. (''Livy'', 26, 24.) The Ætolians also proved very useful allies to the Romans in the Macedonian war, during which they displayed much zeal and activity, particularly in the battle of Cynoscephalæ, where their cavalry greatly distinguished itself, and contributed essentially to that decisive victory. (''Liv.'', 33, 7.) On the conclusion of peace, the Ætolians flattered themselves that their exertions in favour of the Romans would be rewarded with a share of the provinces taken from the enemy. But the crafty Romans considered Ætolia already sufficiently powerful to render any considerable addition to its territory impolitic, and even dangerous. The Ætolians were, at this time, no longer confined within the narrow limits which the early history of Greece assigns to them, but had extended their dominions on the west and northwest as far as Epirus, where they were in possession of Ambracia, leaving to Acarnania a few towns only on the coast: towards the north, they occupied the districts of Amphilochia and Aperantia, a great portion of Dolopia, and, from their connexion with Athamantia, their influence in that direction was felt even to the borders of Macedonia. On the side of Thessaly they had made themselves masters of the country of the Ænianes, a large portion of Phthiotis, with the cantons of the Melians and Trachinians. On the coast they had gained the whole of the Locrian shore to the Crissæan Gulf, including Naupactus. In short, they wanted but little to give them the dominion over the whole of Northern Greece. The Romans, therefore, satisfied with having humbled and weakened the Macedonian prince, still left him power enough to check and curb the arrogant and ambitious projects of this people. The Ætolians appear to have keenly felt the disappointment of their expectations. (''Liv.'', 33, 13 and 31.) They now saw all the consequences of the fault they had committed, in opening for the Romans a way to Greece; but, too weak of themselves to eject these formidable intruders, they turned their thoughts towards Antiochus, king of Syria, whom they induced to come over into that country, this monarch having been already urged to the same course by Hannibal. (''Liv.'', 35, 33.) With the assistance of this new ally, they made a bold attempt to seize at once the three important towns of Demetrias, Lacedæmon, and Chalcis, in which they partly succeeded; and, had Antiochus prosecuted the war as vigorously as it was commenced, Greece, in all probability, would have been saved, and Italy might again have seen Hannibal in her territories at the head of a victorious army; but a single defeat at Thermopylæ crushed the hopes of the coalition, and drove the feeble Antiochus back into Asia. (''Liv.'', 36, 19.) The Ætolians, deserted by their ally, remained alone exposed to the vengeance of the foe. Heraclea, Naupactus, and Ambracia were in turn besieged and taken; and no other resource being left, they were forced to sue for peace. This was granted A.U.C. 563; but on conditions that for ever humbled their pride, crippled their strength, and left them but the semblance of a republic. (''Liv.'', 38, 11.—''Polyb.'', ''frag.'', 22, 13.)—The Ætolian polity appears to have consisted of a federal government, somewhat similar to the Achæan league. Deputies from the several states met in a common assembly, called Panætolium, and formed one republic under the administration of a prætor. This officer was chosen annually; and upon him devolved more especially the direction of military affairs, subject, however, to the authority of the national assembly. Besides this, there was also a more select council called Apocleti. In addition to the chief magistrate, we hear of other officers, such as a general of cavalry and a public secretary. (''Liv.'', 31, 29.—''Polyb.'', 4, 5.—''Id.'', ''frag.'', 22, 15.—''Tittmann'', ''Griechisch. Staatsverfass.'', p. 386, ''seqq.'') —The following are the limits of Ætolia, according to Strabo (450). To the west it was separated from Acarnania by the Achelous; to the north it bordered on the mountain districts occupied by the Athamanes, Dolopes, and Ænianes; to the east it was contiguous to the country of the Locri Ozolæ, and, more to the north, to that of the Dorians; on the south it was washed by the Corinthian Gulf. The same geographer informs us, that it was usual to divide the country within these boundaries into Ætolia ''Antiqua'' and ''Epictetus''. The former extended along the coast from the Achelous to Calydon; and included also a considerable tract of rich champaign country along the Achelous as far as Stratus. This appears to have been the situation chosen by Ætolus for his first settlement. The latter, as its name implies, was a territory subsequently acquired, and comprehended the most mountainous and least fertile parts of the province, stretching towards the Athamanes on the north side, and the Locri Ozolæ on the eastern. (''Cramer’s Ancient Greece'', vol. 2, p. 60, ''seqq.'') Ætolia was, in general, a rough and mountainous country. (Compare ''Hobhouse'', ''Journey'', &c., ''Letter'' 16, vol. 1, p. 189, ''Am. ed.''—''Pouqueville'', ''Voyage'', &c., vol. 3, p. 231.) Some parts, however, were remarkable for their fertility; such as, 1. The large Ætolian field. (Αἰτωλῶν πεδίον μέγα.—''Dionys.'', ''Perieg.'', v. 432.) 2. Paracheloïtis, or the fruitful region at the mouth of the Achelous, formed from the mud brought down by the river, and drained, or, according to the legend, torn by Hercules from the river-god. (''Vid.'' Achelous). 3. The Lelantian field, at the mouth of the Evenus. (''Kruse'', ''Hellas'', vol. 2, pt. 2, p. 189, ''seqq.'')\n\n{{sc|Ætōlus}}, son of Endymion (the founder of Elis), and of Neïs, or, according to others, Iphianassa. Having accidentally killed Apis, son of Phoroneus, he fled with a band of followers into the country of the Curetes, which received from him the name of Ætolia. (''Apollod.'', 1, 7, 5.—''Vid.'' Ætolia.)\n\n{{sc|Æx}}, I. a rocky island between Tenos and Chios, deriving its name from its resemblance to a goat (αἴξ). It is said by some to have given the appellation of “''Ægean''” (Αἰγαῖον) to the sea in which it stood. (''Plin.'', 4, 11.)—II. The goat that suckled Jupiter, changed into a constellation.\n\n{{sc|Afer}}, Cn. Domitius, an orator during the reigns of Tiberius, Caligula, Claudius, and Nero. He was born at Nemausus (''Nismes''), B.C. 15 or 16, of obscure parents, and not, as some maintain (''Faydit'', ''Remarques sur Virgile''), of the Domitian line. After receiving a good education in his native city, he removed, at an early age, to Rome, where he subsequently distinguished himself by his talents at the bar, and rose to high honours under Tiberius. His services as an informer, however, most of all endeared him to the reigning prince, and in this infamous trade he numbered among his victims Claudia Pulchra, the cousin of Agrippina, and Q. Varus, son of the former. A skilful flatterer, he managed to preserve all his favour under the three emperors who came after Tiberius, and finally died of intemperance under the last of the three, Nero, A.D. 59. He was the preceptor of Quintilian, who has left a very favourable account of his oratorical abilities. (''Tacitus'', ''Ann.'', 4, 52.—''Id. ibid.'', 14, 19.—''Quintil.'', 5, 7.)<noinclude><references/></noinclude>"
+}

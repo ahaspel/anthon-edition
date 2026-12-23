@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 733,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n732",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n732",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1416,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2648,
+     181
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     181,
+     1397,
+     1165
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1165,
+     1397,
+     1978
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1978,
+     1397,
+     2837
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2837,
+     1397,
+     3912
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3912,
+     1397,
+     4326
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     178,
+     2648,
+     1229
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     1229,
+     2648,
+     2196
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2196,
+     2648,
+     2788
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2788,
+     2648,
+     3323
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     3323,
+     2648,
+     4326
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LAC||LÆL}}",
+   "c1s1": "ing their sacred doctrines and rites, they did not become acquainted with the Hebrews; an observation which, had it been earlier admitted, might have prevented many mistakes in the history of philosophy. As a proof, moreover, that Lactantius, notwithstanding all his defects, was capable of thinking justly and liberally, we may refer to an excellent passage in which he strenuously asserts the right of private judgment in religion, and calls upon all men to employ their understandings in a free inquiry after the truth. (''Instit. Div.'', 2, 7.) We have five prose works remaining of this father of the church: 1. ''De Officio Dei'', an apology for Divine Providence against the Epicureans, drawn principally from the miraculous construction of the human frame.—2. ''De morte Persecutorum'', a history of the persecutors of Christianity from Nero to Dioclesian. The object of the writer is to show, by the violent deaths which all the persecutors of Chris-",
+   "c1s2": "tianity experienced, that God punished their crimes. This work has been preserved to us in a single manuscript, from which it was published by Baluze. Nourry has maintained that it is not a work of Lactantius, but of a certain Lucius Cæcilius, an imaginary being, who owes his existence merely to the mutilated title of a manuscript.—3. The principal work of Lactantius is entitled ''Divinæ Institutiones'', and is divided into seven books. It was written in reply to two heathens, who wrote against Christianity at the beginning of Dioclesian’s persecution. The date of the composition of the work cannot be exactly fixed. Basnage, Du Pin, and others, place it about A.D. 320; Cave and Lardner about A.D. 306. Lardner states the arguments on both sides; and, on the whole, the latter",
+   "c1s3": "opinion seems the more probable. Of this treatise he published an abridgment,—4, entitled ''Epitome Institutionum.'' A great portion of this was already lost in the days of St. Jerome; Pfoff, a professor of Tubingen, discovered the entire abridgment in a very ancient manuscript of the Turin library.—5. ''De ira Dei.'' In this work Lactantius examines the question, whether we can attribute anger to the Deity, and decides in the affirmative. The “Banquet” of Lactantius has not reached us. Some ancient manuscripts assign to this father the authorship of a poem, entitled, “''De Phœnice'',” but many of the ablest modern critics regard it as a spurious production. It consists of 170 verses, and turns upon the well-known fable of the Phœnix, which the early Christians regarded as an emblem of the resurrection. The editors of Lactan-",
+   "c1s4": "tius have also joined to his works two other poems, one on the passover, “''De Pascha'',” and the other on our Saviour’s passion, “''De Passione Domini''.” These poems, however, were written by Verrantius Fortunatus, a poet of the sixteenth century. A collection also of enigmas, in verse, has been assigned by some to Lactantius, but incorrectly. Complete editions of the works of Lactantius were published by Heumann, at Göttingen, in 1736 (the preface to this contains a catalogue of former editions), and by the Abbé Langlet, ''Paris'', 2 vols. 4to, 1748. (''Schöll'', ''Hist. Lit. Rom.'', vol. 4, p. 26, ''seqq.''—''Id.'', vol. 3, p. 54.—''Bähr'', ''Gesch. Röm. Lit.'', p. 124, 128, 248, 416, 484.)—II. Placidus, a grammarian, who flourished about 550 A.D. (''Sax. Onomast.'', vol. 2, p. 45.) He was the author of ''Argumenta Metamorphoseon Ovidii'', in prose. (''Müller'', ''V. S.'', p. 139.—''Muncker'', ''Præf. ad Fulgent. in Mythogr. Lat.'')\n\n{{sc|Lacȳdes}}, a philosopher of Cyrene, who filled the chair of the Platonic school at Athens after the death",
+   "c1s5": "of Arcesilaus. He assumed this office in the 4th year of the 134th Olympiad. He is said to have been the founder of a new school, not because he introduced any new doctrines, but because he changed the place of instruction, and held his school in the garden of Attalus, still, however, within the limits of the Academic grove. He died of a palsy, occasioned by ex-",
+   "c2s1": "cessive drinking, in the second year of the 141st Olympiad. (''Diog. Laert.'', 4, 59, ''seqq.''—''Ælian'', ''V. H.'', 2, 41.—''Athenæus'', 10, 50.)\n\n{{sc|Ladon}}, I. a small stream of Elis, flowing into the Peneus, and passing by Pylos. (''Pausan.'', 6, 22.) In modern maps it is called the ''Derviche'' or ''Tcheliber.''—II. A river of Arcadia, rising near the village of Lycuria, between the Peneus and Clitor. It was accounted the most beautiful stream in Greece. It is now called, according to Dodwell (vol. 2, p. 442), ''Kephalo-Brusi'', a general name in Romaic for any abundant source of water. He describes it as gurgling in continual eruptions from the ground, and immediately forming a fine, rapid river. (''Pausan.'', 8, 20.—''Dionys. Perieg.'', v. 417.—''Ovid'', ''Met.'', 1, 702.—''Id.'', ''Fast.'', 5, 89.—''Cramer’s Ancient Greece'', vol. 3, p. 317, ''seqq.'')\n\n{{sc|Lælĭus}}, I. C., surnamed ''Nepos'', an eminent Roman commander, accompanied the elder Africanus into Spain, and had the command of the fleet assigned him,",
+   "c2s2": "which was to co-operate with the land forces. He contributed to the reduction of Carthago Nova, and was highly honoured by Scipio, both for his services on this occasion, and also for his judicious conduct in appeasing a commotion produced by the rivalry that prevailed between the land and naval forces of the Romans. (''Liv.'', 25, 48.) He was afterward sent to Rome to give an account of the successes which had attended the arms of the republic. After the close of the Spanish war, Lælius was despatched by Scipio to the court of Syphax, to sound that prince, and engage him to form an alliance with the Romans. The following year (A.U.C. 548, B.C. 206), Asdrubal, the son of Giscon, having renewed the war in Spain, Lælius was despatched to oppose him, and nearly succeeded in making himself master of Gades. In A.U.C. 549, B.C. 205, he was directed by Scipio to make a descent on the coast of Africa, which he effected, and",
+   "c2s3": "obtained an immense booty. In the course of this war he surprised the camp of Syphax during the night, in conjunction with Masinissa, set fire to it, pursued and overtook the prince himself, and made him prisoner. He conducted Syphax to Rome, and then hastened to rejoin Scipio, and share his glory and his dangers. Lælius was elected prætor A.U.C. 557, B.C. 197, and obtained the government of Sicily. He afterward stood candidate for the consulship, but was defeated by private intrigues, and did not attain to that office until A.U.C. 564, B.C. 190. After his election",
+   "c2s4": "to the consulship, Lælius had some difficulties with his colleague, L. Cornelius Scipio, respecting the division of the provinces. They both desired the government of Greece; but the senate, to whom the question was left, decided in favour of Scipio, and Lælius was obliged to be satisfied with a government in Italy. In discharging the duties of this, he repeopled Cremona and Placentia, which had been ruined by wars and contagious disorders. History, after this, makes no farther mention of him. It was from the narratives of",
+   "c2s5": "Lælius that Polybius wrote his account of the campaigns of Scipio in Spain and Africa. (''Polyb.'', 10, 11.—''Liv.'', 26, 42, ''seqq.''—''Id.'', 27, 7, ''seqq.''—''Id.'', 29, 1, ''seqq.'')—II. Surnamed ''Sapiens'', was son of the preceding. He studied philosophy in early life under Diogenes the Stoic and Panætius, and learned, from these two eminent philosophers, to contemn the allurements of pleasure, and to cherish an ardent love for wisdom and virtue. Turning his attention after this to the profession of the bar, he took a high rank among the orators of his time. His eloquence is described by Cicero as mild and persuasive, although he was negligent in point of style, and too fond of employing antiquated terms. (''Cic.'', ''Brut.'', 21, ''seqq.'') Lælius accompanied his friend, the younger Africanus, to the siege of Carthage, where he signalized his valour. After the destruction of this celebrated city, he was sent as prætor into Spain, and there broke the power"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15269,
+    "output_tokens": 3808,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LAC||LÆL}}</noinclude>ing their sacred doctrines and rites, they did not become acquainted with the Hebrews; an observation which, had it been earlier admitted, might have prevented many mistakes in the history of philosophy. As a proof, moreover, that Lactantius, notwithstanding all his defects, was capable of thinking justly and liberally, we may refer to an excellent passage in which he strenuously asserts the right of private judgment in religion, and calls upon all men to employ their understandings in a free inquiry after the truth. (''Instit. Div.'', 2, 7.) We have five prose works remaining of this father of the church: 1. ''De Officio Dei'', an apology for Divine Providence against the Epicureans, drawn principally from the miraculous construction of the human frame.—2. ''De morte Persecutorum'', a history of the persecutors of Christianity from Nero to Dioclesian. The object of the writer is to show, by the violent deaths which all the persecutors of Christianity experienced, that God punished their crimes. This work has been preserved to us in a single manuscript, from which it was published by Baluze. Nourry has maintained that it is not a work of Lactantius, but of a certain Lucius Cæcilius, an imaginary being, who owes his existence merely to the mutilated title of a manuscript.—3. The principal work of Lactantius is entitled ''Divinæ Institutiones'', and is divided into seven books. It was written in reply to two heathens, who wrote against Christianity at the beginning of Dioclesian’s persecution. The date of the composition of the work cannot be exactly fixed. Basnage, Du Pin, and others, place it about A.D. 320; Cave and Lardner about A.D. 306. Lardner states the arguments on both sides; and, on the whole, the latter opinion seems the more probable. Of this treatise he published an abridgment,—4, entitled ''Epitome Institutionum.'' A great portion of this was already lost in the days of St. Jerome; Pfoff, a professor of Tubingen, discovered the entire abridgment in a very ancient manuscript of the Turin library.—5. ''De ira Dei.'' In this work Lactantius examines the question, whether we can attribute anger to the Deity, and decides in the affirmative. The “Banquet” of Lactantius has not reached us. Some ancient manuscripts assign to this father the authorship of a poem, entitled, “''De Phœnice'',” but many of the ablest modern critics regard it as a spurious production. It consists of 170 verses, and turns upon the well-known fable of the Phœnix, which the early Christians regarded as an emblem of the resurrection. The editors of Lactantius have also joined to his works two other poems, one on the passover, “''De Pascha'',” and the other on our Saviour’s passion, “''De Passione Domini''.” These poems, however, were written by Verrantius Fortunatus, a poet of the sixteenth century. A collection also of enigmas, in verse, has been assigned by some to Lactantius, but incorrectly. Complete editions of the works of Lactantius were published by Heumann, at Göttingen, in 1736 (the preface to this contains a catalogue of former editions), and by the Abbé Langlet, ''Paris'', 2 vols. 4to, 1748. (''Schöll'', ''Hist. Lit. Rom.'', vol. 4, p. 26, ''seqq.''—''Id.'', vol. 3, p. 54.—''Bähr'', ''Gesch. Röm. Lit.'', p. 124, 128, 248, 416, 484.)—II. Placidus, a grammarian, who flourished about 550 A.D. (''Sax. Onomast.'', vol. 2, p. 45.) He was the author of ''Argumenta Metamorphoseon Ovidii'', in prose. (''Müller'', ''V. S.'', p. 139.—''Muncker'', ''Præf. ad Fulgent. in Mythogr. Lat.'')\n\n{{sc|Lacȳdes}}, a philosopher of Cyrene, who filled the chair of the Platonic school at Athens after the death of Arcesilaus. He assumed this office in the 4th year of the 134th Olympiad. He is said to have been the founder of a new school, not because he introduced any new doctrines, but because he changed the place of instruction, and held his school in the garden of Attalus, still, however, within the limits of the Academic grove. He died of a palsy, occasioned by excessive drinking, in the second year of the 141st Olympiad. (''Diog. Laert.'', 4, 59, ''seqq.''—''Ælian'', ''V. H.'', 2, 41.—''Athenæus'', 10, 50.)\n\n{{sc|Ladon}}, I. a small stream of Elis, flowing into the Peneus, and passing by Pylos. (''Pausan.'', 6, 22.) In modern maps it is called the ''Derviche'' or ''Tcheliber.''—II. A river of Arcadia, rising near the village of Lycuria, between the Peneus and Clitor. It was accounted the most beautiful stream in Greece. It is now called, according to Dodwell (vol. 2, p. 442), ''Kephalo-Brusi'', a general name in Romaic for any abundant source of water. He describes it as gurgling in continual eruptions from the ground, and immediately forming a fine, rapid river. (''Pausan.'', 8, 20.—''Dionys. Perieg.'', v. 417.—''Ovid'', ''Met.'', 1, 702.—''Id.'', ''Fast.'', 5, 89.—''Cramer’s Ancient Greece'', vol. 3, p. 317, ''seqq.'')\n\n{{sc|Lælĭus}}, I. C., surnamed ''Nepos'', an eminent Roman commander, accompanied the elder Africanus into Spain, and had the command of the fleet assigned him, which was to co-operate with the land forces. He contributed to the reduction of Carthago Nova, and was highly honoured by Scipio, both for his services on this occasion, and also for his judicious conduct in appeasing a commotion produced by the rivalry that prevailed between the land and naval forces of the Romans. (''Liv.'', 25, 48.) He was afterward sent to Rome to give an account of the successes which had attended the arms of the republic. After the close of the Spanish war, Lælius was despatched by Scipio to the court of Syphax, to sound that prince, and engage him to form an alliance with the Romans. The following year (A.U.C. 548, B.C. 206), Asdrubal, the son of Giscon, having renewed the war in Spain, Lælius was despatched to oppose him, and nearly succeeded in making himself master of Gades. In A.U.C. 549, B.C. 205, he was directed by Scipio to make a descent on the coast of Africa, which he effected, and obtained an immense booty. In the course of this war he surprised the camp of Syphax during the night, in conjunction with Masinissa, set fire to it, pursued and overtook the prince himself, and made him prisoner. He conducted Syphax to Rome, and then hastened to rejoin Scipio, and share his glory and his dangers. Lælius was elected prætor A.U.C. 557, B.C. 197, and obtained the government of Sicily. He afterward stood candidate for the consulship, but was defeated by private intrigues, and did not attain to that office until A.U.C. 564, B.C. 190. After his election to the consulship, Lælius had some difficulties with his colleague, L. Cornelius Scipio, respecting the division of the provinces. They both desired the government of Greece; but the senate, to whom the question was left, decided in favour of Scipio, and Lælius was obliged to be satisfied with a government in Italy. In discharging the duties of this, he repeopled Cremona and Placentia, which had been ruined by wars and contagious disorders. History, after this, makes no farther mention of him. It was from the narratives of Lælius that Polybius wrote his account of the campaigns of Scipio in Spain and Africa. (''Polyb.'', 10, 11.—''Liv.'', 26, 42, ''seqq.''—''Id.'', 27, 7, ''seqq.''—''Id.'', 29, 1, ''seqq.'')—II. Surnamed ''Sapiens'', was son of the preceding. He studied philosophy in early life under Diogenes the Stoic and Panætius, and learned, from these two eminent philosophers, to contemn the allurements of pleasure, and to cherish an ardent love for wisdom and virtue. Turning his attention after this to the profession of the bar, he took a high rank among the orators of his time. His eloquence is described by Cicero as mild and persuasive, although he was negligent in point of style, and too fond of employing antiquated terms. (''Cic.'', ''Brut.'', 21, ''seqq.'') Lælius accompanied his friend, the younger Africanus, to the siege of Carthage, where he signalized his valour. After the destruction of this celebrated city, he was sent as prætor into Spain, and there broke the power<noinclude><references/></noinclude>"
+}

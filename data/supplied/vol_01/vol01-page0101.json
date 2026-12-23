@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 101,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n100",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n100",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1405,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2640,
+     259
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     256,
+     1420,
+     1308
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1308,
+     1420,
+     2380
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2380,
+     1420,
+     3455
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3455,
+     1420,
+     4400
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     259,
+     2640,
+     1358
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     1358,
+     2640,
+     2433
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     2433,
+     2640,
+     3294
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     3294,
+     2640,
+     4088
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     4088,
+     2640,
+     4400
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AGIS.||AGIS.}}",
+   "c1s1": "ginning with Procles), succeeded his father Archidamus B.C. 427, and reigned a little more than 28 years. In the summer of B.C. 426, he led an army of Peloponnesians and their allies as far as the isthmus, with the intention of invading Attica; but they were deterred from advancing farther by a succession of earthquakes which happened when they had got so far. (''Thucyd.'', 3, 89.) In the spring of the following year he led an army into Attica, but quitted it fifteen days after he had entered it. (''Thucyd.'', 4, 2, 6.) In B.C. 419, the Argives, at the instigation of Alcibiades, attacked Epidaurus; and Agis, with the whole force of Lacedæmon, set out at the same time, and marched to the frontier city, Leuctra. No one, Thucydides tells us, knew the purpose of this expedition. It was probably to make a diversion in favour of Epidaurus. (''Thirlwall'', vol. 3, p. 342.) At Leuctra the aspect of the sacrifices deterred him from proceeding. He therefore led his troops back, and sent round notice to the allies",
+   "c1s2": "to be ready for an expedition at the end of the sacred month of the Carnean festival; and when the Argives repeated their attack on Epidaurus, the Spartans again marched to the frontier town, Caryæ, and again turned back, professedly on account of the aspect of the victims. In the middle of the following summer (B.C. 418), the Epidaurians being still hard pressed by the Argives, the Lacedæmonians, with their whole force and some allies, under the command of Agis, invaded Argolis. By a skilful manœuvre, he succeeded in intercepting the Argives, and posted his army advantageously between them and the city. But just as the battle was about to begin, Thrasyllus, one of the Argive generals, and Alciphron came to Agis, and prevailed on him to conclude a truce for four months. Agis, without disclosing his motives, drew off his army. On his return he was severely censured for having thus thrown away the opportunity of reducing Argos, especially as the Argives had seized the opportunity afforded by his return, and taken Orchomenos. It was pro-",
+   "c1s3": "posed to pull down his house, and inflict on him a fine of 100,000 drachmæ. But, on his earnest entreaty, they contented themselves with appointing a council of war, consisting of 10 Spartans, without whom he was not to lead an army out of the city. (''Thucyd.'', 5, 54, 57, &c.) Shortly afterward they received intelligence from Tegea, that, if not promptly succoured, the party favourable to Sparta in that city would be compelled to give way. The Spartans immediately sent their whole force under the command of Agis. He restored tranquillity at Tegea, and then marched to Mantineia. By turning the waters so as to flood the lands of Mantineia, he succeeded in drawing the army of the Mantineans and Athenians down to the level ground. A battle ensued, in which the Spartans were victorious. This was one of the most important battles ever fought between Grecian states. (''Thucyd.'', 5, 71–73.) In B C. 417, when news reached Sparta of the counter-revolution at Argos, in which the oligarchical and Spartan faction was overthrown, an army",
+   "c1s4": "was sent there under Agis. He was unable to restore the defeated party, but he destroyed the long walls which the Argives had begun to carry down to the sea, and took Hysiæ. (''Thucyd.'', 5, 83.) In the spring of B.C. 413, Agis entered Attica with a Peloponnesian army, and fortified Deceleia, a steep eminence about 15 miles northeast of Athens (''Thucyd.'', 7, 19, 27); and in the winter of the same year, after the news of the disastrous fate of the Sicilian expedition had reached Greece, he marched northward to levy contributions on the allies of Sparta, for the purpose of constructing a fleet. While at Deceleia he acted in a great measure independently of the Spartan government, and received embassies as well from the disaffected allies of the Athenians as from the Bœotians and other allies of Sparta. (''Thucyd.'', 8, 3, 5.) He seems to have remained at Deceleia till the end of the Pelopon-",
+   "c2s1": "nesian war. In 411, during the administration of the Four Hundred, he made an unsuccessful attempt on Athens itself. (''Thucyd.'', 8, 71.) In B.C. 401, the command of the war against Elis was intrusted to Agis, who in the third year compelled the Eleans to sue for peace. As he was returning from Delphi, whither he had gone to consecrate a tenth of the spoil, he fell sick at Heræa in Arcadia, and died in the course of a few days after he reached Sparta. (''Xen.'', ''Hell.'', 3, 2, § 21, &c.; 3, § 1–4.) He left a son, Leotychides, who, however, was excluded from the throne, as there was some suspicion with regard to his legitimacy. While Alcibiades was at Sparta he made Agis his implacable enemy. Later writers (''Justin'', 5, 2.—''Plut.'', ''Alcib.'', 23) assign as a reason, that the latter suspected him of having dishonoured his queen Timæa. It was probably at the suggestion of Agis that orders were sent out to Astyochus to put him to death. Alcibiades, however, received timely notice (according to some accounts, from Timæa herself), and kept out of",
+   "c2s2": "the reach of the Spartans. (''Thucyd.'', 8, 12, 45.—''Plut.'', ''Lysand.'', 22.—''Agesil.'', 3.)—III. The eldest son of Archidamus III., was the 20th king of the Eurypontid line. His reign was short, but eventful. He succeeded his father in B.C. 338. In B.C. 333, we find him going with a single trireme to the Persian commanders in the Ægean, Pharnabazus and Autophradates, to request money and an armament for carrying on hostile operations against Alexander in Greece. They gave him 30 talents and 10 triremes. The news of the battle of Issus, however, put a check upon their plans. He sent the galleys to his brother Agesilaus, with instructions to sail with them to Crete, that he might secure that island for the Spartan interest. In this he seems in a great measure to have succeeded. Two years afterward (B.C. 331), the Greek states which were leagued together against Alexander seized the opportunity of the disaster of Zopyrion and the revolt of the Thracians, to declare war against Macedonia. Agis was invested with the command, and with",
+   "c2s3": "the Lacedæmonian troops, and a body of 8000 Greek mercenaries, who had been present at the battle of Issus, gained a decisive victory over a Macedonian army under Corragus. Having been joined by the other forces of the league, he laid siege to Megalopolis. The city held out till Antipater came to its relief, when a battle ensued, in which Agis was defeated and killed. It happened about the time of the battle of Arbela. (''Arrian'', 2, 13.—''Diod.'', 16, 63, 68; 17, 62.—''Æsch.'', ''c. Ctesiph.'', p. 77.—''Curt.'', 6, 1.—''Justin'', 12, 1.)—IV. The elder son of Eudamidas II., was the 24th king of the Eurypontid line. He succeeded his father in B.C. 244, and reigned four years. In B.C. 243, after the liberation of Corinth by Aratus, the general of the Achæan league, Agis led an army against him, but was defeated. (''Paus.'', 2, 8, § 4.) The interest of his",
+   "c2s4": "reign, however, is derived from events of a different kind. Through the influx of wealth and luxury, with their concomitant vices, the Spartans had greatly degenerated from the ancient simplicity and severity of manners. Not above 700 families of the genuine Spartan stock remained, and, in consequence of the innovation introduced by Epitadeus, who procured a repeal of the law which secured to every Spartan head of a family an equal portion of land, the landed property had passed into the hands of a few individuals, of whom a great number were females, so that not above 100 Spartan families possessed estates, while the poor were burdened with debt. Agis, who from his earliest youth had shown his attachment to the ancient discipline, undertook to reform these abuses, and re-estab-",
+   "c2s5": "lish the institutions of Lycurgus. For this end he determined to lay before the Spartan senate a proposition for the abolition of all debts and a new partition of the lands. Another part of his plan was to give landed estates to the Periœci. His schemes were warmly"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15469,
+    "output_tokens": 3300,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AGIS.||AGIS.}}</noinclude>ginning with Procles), succeeded his father Archidamus B.C. 427, and reigned a little more than 28 years. In the summer of B.C. 426, he led an army of Peloponnesians and their allies as far as the isthmus, with the intention of invading Attica; but they were deterred from advancing farther by a succession of earthquakes which happened when they had got so far. (''Thucyd.'', 3, 89.) In the spring of the following year he led an army into Attica, but quitted it fifteen days after he had entered it. (''Thucyd.'', 4, 2, 6.) In B.C. 419, the Argives, at the instigation of Alcibiades, attacked Epidaurus; and Agis, with the whole force of Lacedæmon, set out at the same time, and marched to the frontier city, Leuctra. No one, Thucydides tells us, knew the purpose of this expedition. It was probably to make a diversion in favour of Epidaurus. (''Thirlwall'', vol. 3, p. 342.) At Leuctra the aspect of the sacrifices deterred him from proceeding. He therefore led his troops back, and sent round notice to the allies to be ready for an expedition at the end of the sacred month of the Carnean festival; and when the Argives repeated their attack on Epidaurus, the Spartans again marched to the frontier town, Caryæ, and again turned back, professedly on account of the aspect of the victims. In the middle of the following summer (B.C. 418), the Epidaurians being still hard pressed by the Argives, the Lacedæmonians, with their whole force and some allies, under the command of Agis, invaded Argolis. By a skilful manœuvre, he succeeded in intercepting the Argives, and posted his army advantageously between them and the city. But just as the battle was about to begin, Thrasyllus, one of the Argive generals, and Alciphron came to Agis, and prevailed on him to conclude a truce for four months. Agis, without disclosing his motives, drew off his army. On his return he was severely censured for having thus thrown away the opportunity of reducing Argos, especially as the Argives had seized the opportunity afforded by his return, and taken Orchomenos. It was proposed to pull down his house, and inflict on him a fine of 100,000 drachmæ. But, on his earnest entreaty, they contented themselves with appointing a council of war, consisting of 10 Spartans, without whom he was not to lead an army out of the city. (''Thucyd.'', 5, 54, 57, &c.) Shortly afterward they received intelligence from Tegea, that, if not promptly succoured, the party favourable to Sparta in that city would be compelled to give way. The Spartans immediately sent their whole force under the command of Agis. He restored tranquillity at Tegea, and then marched to Mantineia. By turning the waters so as to flood the lands of Mantineia, he succeeded in drawing the army of the Mantineans and Athenians down to the level ground. A battle ensued, in which the Spartans were victorious. This was one of the most important battles ever fought between Grecian states. (''Thucyd.'', 5, 71–73.) In B C. 417, when news reached Sparta of the counter-revolution at Argos, in which the oligarchical and Spartan faction was overthrown, an army was sent there under Agis. He was unable to restore the defeated party, but he destroyed the long walls which the Argives had begun to carry down to the sea, and took Hysiæ. (''Thucyd.'', 5, 83.) In the spring of B.C. 413, Agis entered Attica with a Peloponnesian army, and fortified Deceleia, a steep eminence about 15 miles northeast of Athens (''Thucyd.'', 7, 19, 27); and in the winter of the same year, after the news of the disastrous fate of the Sicilian expedition had reached Greece, he marched northward to levy contributions on the allies of Sparta, for the purpose of constructing a fleet. While at Deceleia he acted in a great measure independently of the Spartan government, and received embassies as well from the disaffected allies of the Athenians as from the Bœotians and other allies of Sparta. (''Thucyd.'', 8, 3, 5.) He seems to have remained at Deceleia till the end of the Peloponnesian war. In 411, during the administration of the Four Hundred, he made an unsuccessful attempt on Athens itself. (''Thucyd.'', 8, 71.) In B.C. 401, the command of the war against Elis was intrusted to Agis, who in the third year compelled the Eleans to sue for peace. As he was returning from Delphi, whither he had gone to consecrate a tenth of the spoil, he fell sick at Heræa in Arcadia, and died in the course of a few days after he reached Sparta. (''Xen.'', ''Hell.'', 3, 2, § 21, &c.; 3, § 1–4.) He left a son, Leotychides, who, however, was excluded from the throne, as there was some suspicion with regard to his legitimacy. While Alcibiades was at Sparta he made Agis his implacable enemy. Later writers (''Justin'', 5, 2.—''Plut.'', ''Alcib.'', 23) assign as a reason, that the latter suspected him of having dishonoured his queen Timæa. It was probably at the suggestion of Agis that orders were sent out to Astyochus to put him to death. Alcibiades, however, received timely notice (according to some accounts, from Timæa herself), and kept out of the reach of the Spartans. (''Thucyd.'', 8, 12, 45.—''Plut.'', ''Lysand.'', 22.—''Agesil.'', 3.)—III. The eldest son of Archidamus III., was the 20th king of the Eurypontid line. His reign was short, but eventful. He succeeded his father in B.C. 338. In B.C. 333, we find him going with a single trireme to the Persian commanders in the Ægean, Pharnabazus and Autophradates, to request money and an armament for carrying on hostile operations against Alexander in Greece. They gave him 30 talents and 10 triremes. The news of the battle of Issus, however, put a check upon their plans. He sent the galleys to his brother Agesilaus, with instructions to sail with them to Crete, that he might secure that island for the Spartan interest. In this he seems in a great measure to have succeeded. Two years afterward (B.C. 331), the Greek states which were leagued together against Alexander seized the opportunity of the disaster of Zopyrion and the revolt of the Thracians, to declare war against Macedonia. Agis was invested with the command, and with the Lacedæmonian troops, and a body of 8000 Greek mercenaries, who had been present at the battle of Issus, gained a decisive victory over a Macedonian army under Corragus. Having been joined by the other forces of the league, he laid siege to Megalopolis. The city held out till Antipater came to its relief, when a battle ensued, in which Agis was defeated and killed. It happened about the time of the battle of Arbela. (''Arrian'', 2, 13.—''Diod.'', 16, 63, 68; 17, 62.—''Æsch.'', ''c. Ctesiph.'', p. 77.—''Curt.'', 6, 1.—''Justin'', 12, 1.)—IV. The elder son of Eudamidas II., was the 24th king of the Eurypontid line. He succeeded his father in B.C. 244, and reigned four years. In B.C. 243, after the liberation of Corinth by Aratus, the general of the Achæan league, Agis led an army against him, but was defeated. (''Paus.'', 2, 8, § 4.) The interest of his reign, however, is derived from events of a different kind. Through the influx of wealth and luxury, with their concomitant vices, the Spartans had greatly degenerated from the ancient simplicity and severity of manners. Not above 700 families of the genuine Spartan stock remained, and, in consequence of the innovation introduced by Epitadeus, who procured a repeal of the law which secured to every Spartan head of a family an equal portion of land, the landed property had passed into the hands of a few individuals, of whom a great number were females, so that not above 100 Spartan families possessed estates, while the poor were burdened with debt. Agis, who from his earliest youth had shown his attachment to the ancient discipline, undertook to reform these abuses, and re-establish the institutions of Lycurgus. For this end he determined to lay before the Spartan senate a proposition for the abolition of all debts and a new partition of the lands. Another part of his plan was to give landed estates to the Periœci. His schemes were warmly<noinclude><references/></noinclude>"
+}

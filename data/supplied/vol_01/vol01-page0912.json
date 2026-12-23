@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 912,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n911",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n911",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1317,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     173,
+     1,
+     2716,
+     205
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     197,
+     1385,
+     1088
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     1088,
+     1385,
+     2169
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     2169,
+     1385,
+     3255
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     3255,
+     1385,
+     4333
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     173,
+     4333,
+     1385,
+     4374
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     205,
+     2716,
+     1037
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     1037,
+     2716,
+     1738
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     1738,
+     2716,
+     2766
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     2766,
+     2716,
+     3678
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     3678,
+     2716,
+     4374
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NIL||NILUS.}}",
+   "c1s1": "books; another ''On Wind;'' a very large work ''On the Gods;'' but, above all, a ''System of Astrology'', or a theory of the art of divination. Macrobius and Aulus Gellius, in citing these works, have preserved for us some few fragments of them. An extract ''On Thunder'', from one of his productions, exists in Greek, having been translated into that tongue by Lydus, and inserted in his treatise on Prodigies. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 187.)\n\n{{sc|Nīlus}}, the name of the great river of Eastern Africa, the various branches of which have their rise in the high lands north of the equator, and, flowing through ''Abyssinia'' and other regions to the westward of it, meet in the country of ''Sennaar''. The united stream flows northward through ''Nubia'' and ''Egypt'', and, after a course of more than 1800 miles from the farthest",
+   "c1s2": "explored point of its principal branch, enters the Mediterranean by several mouths, which form the delta of Egypt. The word ''Nil'' seems to be an old indigenous appellation, meaning “river,” like that of ''Gir'' in Soudan and other countries south of the Atlas. (''Vid.'' Niger.) The modern Egyptians call the river ''Bahr-Nil'', or simply ''Bahr;'' in Nubia it is known by various names; in Sennaar the central branch, or Blue River, is called ''Adit;'' and in Abyssinia, ''Abawi.'' The three principal branches of the Nile are: 1. The ''Bahr el Abiad'', or ''White River'', to the west, which is now ascertained to be the largest and longest. 2. The ''Bahr el Azrek'', or Blue River, in the centre. 3. The ''Tacazze'', or ''Atbara'', which is the eastern branch. These three branches were known to Ptolemy, who seems to have considered the western as the true Nile, and to have called the ''Bahr el Azrek'' by the name of Astapus, and the ''Tacazze'' by the appellation of Astaboras. He fixed the sources of the western river in numerous lakes at the foot of the Mountains",
+   "c1s3": "of the Moon, which he placed in 10° S. lat. Strabo (821) speaks of the island of Meroë as bounded on the south by the confluence of the Astaboras, Astapus, and Astasobas. In another place (786) he says, that the Nile receives the Astaboras and Astapus; which latter “some call the Astasobas, and say that the Astapus is another river, which flows from some lakes in the south, and makes pretty nearly the direct course of the Nile, and is swollen by summer-rains.” While these passages certainly prove that the ancient geographers knew there were three main streams, they also prove that their notions about them were extremely confused.—The Nile, as if it were doomed for ever to share the obscurity which covers the ancient history of the land to which it ministers, still conceals its true sources from the eager curiosity of modern science. The question which was agitated in the age of the Ptolemies has not yet been solved; and, although 2000 years have elapsed since Eratosthenes published his conjectures as to the origin of the principal branch,",
+   "c1s4": "we possess not more satisfactory knowledge on that particular point than was enjoyed in his days by the philosophers of Alexandrea. The repeated failures which had already attended the various attempts to discover its fountains, convinced the geographers of Greece and Rome that success was impossible, and that it was the will of the gods to conceal from all generations this great secret of nature. Homer, in language sufficiently ambiguous, describes it as a stream descending from heaven. Herodotus made inquiry in regard to its commencement, but soon saw reason to relinquish the attempt as altogether fruitless. Alexander the Great, and Ptolemy Philadelphus, engaged in the same undertaking, and despatched persons well qualified by their knowledge for the arduous task; but who, nevertheless, like the great father of history himself, travelled and inquired in vain. Pomponius Mela was doubtful whether it did not rise in the country of the Antipodes. Pliny traced it in imagination to a mountain in the Lower Mauritania,",
+   "c1s5": "",
+   "c2s1": "while Euthemenes was of opinion that it proceeded from the borders of the Atlantic, and penetrated through the heart of Africa, dividing it into two continents. Virgil (''Georg''., 4, 290) appears to have favoured a conjecture, which also found supporters at a later period, that the Nile proceeded from the east, and might be identified with one of the great rivers of Asia. (''Russell’s Egypt'', p. 32, ''seqq''.)—The numerous reports of the natives, who call the Mountains of the Moon by the Arabic version of the same name ''Ibalu 'l Kamari'', though generally pronounced ''Ibali 'l Kumri'', which would mean “blue mountains,” seem to agree in placing the sources of the ''Abiad'' several degrees north of the equator, at nearly an equal distance between the eastern and western coasts of Af-",
+   "c2s2": "rica. But we have no positive information either as to the true position of the sources or of the mountains themselves. The ''Bahr el Azrek'', or Blue River, which was long supposed to be the main branch of the Nile, and which Bruce also took for such, has three sources in the high land of ''Gojam'', near the village of ''Geesh'', southwest of Lake ''Dembea'', in 10° 59′ 25″ N. lat., and 36° 55′ 30″ E. long., according to Bruce’s observations. The sources of the Azrek appear to have been visited by Father Paez, and perhaps by other missionaries, long before Bruce. The vast importance attached to that discovery has become much diminished since the information which we have",
+   "c2s3": "acquired of the ''Abiad'', whose sources are still unexplored, and still involved in that mystery which the ancients represent as hovering about the fountains of the Nile. The ''Tacazze'' rises in the high mountains of ''Lasta'', in about 11° 40′ N. lat., and 39° 40′ E. long. Its sources were known to the Jesuit missionaries in Abyssinia, and have been visited of late years by Pearce.—The Nile, from the confluence of the Tacazze down to its entrance into the Mediterranean, a distance of 1200 geographical miles measured along the course of the river, receives no permanent streams; but in the season of rains it has wadys or torrents flowing into it from the mountains that lie between it and the Red Sea. North of ''Argo'', in 19° 40′ N. lat., the Nile enters the province of ''Dar Mahass'', in Lower Nubia, where it forms a cataract or rapid, commonly called the third cataract by those who ascend the river. After several windings, the river inclines to the northeast; and near 22° N. lat. forms the sec-",
+   "c2s4": "ond cataract, called ''Wady Halfa'', after which it passes the splendid temple of Ipsambul. Continuing its northeast course, the Nile, at about 24° N. lat., forms the last cataract, between granite rocks which cross the river near ''Assouan'', the ancient Syene. After entering the boundaries of Egypt, the Nile flows through the whole length of that country, which it waters and fertilizes, especially the Delta. Egypt, in fact, owes to the Nile its very existence as a productive and habitable region, and accordingly, in olden times, the people worshipped the beneficent river as their tutelary god.\n\n{{c|1. ''The Delta.''}}\n\nThe Nile, issuing from the valley a few miles north of Cairo, enters the wide low plain which, from its triangular form and its resemblance to the letter Δ, received from the Greeks the name of the Delta. The",
+   "c2s5": "river, at a place called ''Batu el Bahara'', near the ancient Cercasorus, divides into two branches, the one of which, flowing to ''Rosetta'', and the other to ''Damietta'', enclose between them the present Delta. These two arms or branches were anciently called the Canopic and Phatnitic. The figure of the Delta is now determined by these two branches, although the cultivated plain known by that name extends considerably beyond to the east and west, as far as the sandy desert on either side. In ancient times, however, the triangle of the Delta was much more obtuse at its apex, as its right side was formed by the Pelusiac"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14900,
+    "output_tokens": 3483,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|NIL||NILUS.}}</noinclude>books; another ''On Wind;'' a very large work ''On the Gods;'' but, above all, a ''System of Astrology'', or a theory of the art of divination. Macrobius and Aulus Gellius, in citing these works, have preserved for us some few fragments of them. An extract ''On Thunder'', from one of his productions, exists in Greek, having been translated into that tongue by Lydus, and inserted in his treatise on Prodigies. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 187.)\n\n{{sc|Nīlus}}, the name of the great river of Eastern Africa, the various branches of which have their rise in the high lands north of the equator, and, flowing through ''Abyssinia'' and other regions to the westward of it, meet in the country of ''Sennaar''. The united stream flows northward through ''Nubia'' and ''Egypt'', and, after a course of more than 1800 miles from the farthest explored point of its principal branch, enters the Mediterranean by several mouths, which form the delta of Egypt. The word ''Nil'' seems to be an old indigenous appellation, meaning “river,” like that of ''Gir'' in Soudan and other countries south of the Atlas. (''Vid.'' Niger.) The modern Egyptians call the river ''Bahr-Nil'', or simply ''Bahr;'' in Nubia it is known by various names; in Sennaar the central branch, or Blue River, is called ''Adit;'' and in Abyssinia, ''Abawi.'' The three principal branches of the Nile are: 1. The ''Bahr el Abiad'', or ''White River'', to the west, which is now ascertained to be the largest and longest. 2. The ''Bahr el Azrek'', or Blue River, in the centre. 3. The ''Tacazze'', or ''Atbara'', which is the eastern branch. These three branches were known to Ptolemy, who seems to have considered the western as the true Nile, and to have called the ''Bahr el Azrek'' by the name of Astapus, and the ''Tacazze'' by the appellation of Astaboras. He fixed the sources of the western river in numerous lakes at the foot of the Mountains of the Moon, which he placed in 10° S. lat. Strabo (821) speaks of the island of Meroë as bounded on the south by the confluence of the Astaboras, Astapus, and Astasobas. In another place (786) he says, that the Nile receives the Astaboras and Astapus; which latter “some call the Astasobas, and say that the Astapus is another river, which flows from some lakes in the south, and makes pretty nearly the direct course of the Nile, and is swollen by summer-rains.” While these passages certainly prove that the ancient geographers knew there were three main streams, they also prove that their notions about them were extremely confused.—The Nile, as if it were doomed for ever to share the obscurity which covers the ancient history of the land to which it ministers, still conceals its true sources from the eager curiosity of modern science. The question which was agitated in the age of the Ptolemies has not yet been solved; and, although 2000 years have elapsed since Eratosthenes published his conjectures as to the origin of the principal branch, we possess not more satisfactory knowledge on that particular point than was enjoyed in his days by the philosophers of Alexandrea. The repeated failures which had already attended the various attempts to discover its fountains, convinced the geographers of Greece and Rome that success was impossible, and that it was the will of the gods to conceal from all generations this great secret of nature. Homer, in language sufficiently ambiguous, describes it as a stream descending from heaven. Herodotus made inquiry in regard to its commencement, but soon saw reason to relinquish the attempt as altogether fruitless. Alexander the Great, and Ptolemy Philadelphus, engaged in the same undertaking, and despatched persons well qualified by their knowledge for the arduous task; but who, nevertheless, like the great father of history himself, travelled and inquired in vain. Pomponius Mela was doubtful whether it did not rise in the country of the Antipodes. Pliny traced it in imagination to a mountain in the Lower Mauritania, while Euthemenes was of opinion that it proceeded from the borders of the Atlantic, and penetrated through the heart of Africa, dividing it into two continents. Virgil (''Georg''., 4, 290) appears to have favoured a conjecture, which also found supporters at a later period, that the Nile proceeded from the east, and might be identified with one of the great rivers of Asia. (''Russell’s Egypt'', p. 32, ''seqq''.)—The numerous reports of the natives, who call the Mountains of the Moon by the Arabic version of the same name ''Ibalu 'l Kamari'', though generally pronounced ''Ibali 'l Kumri'', which would mean “blue mountains,” seem to agree in placing the sources of the ''Abiad'' several degrees north of the equator, at nearly an equal distance between the eastern and western coasts of Africa. But we have no positive information either as to the true position of the sources or of the mountains themselves. The ''Bahr el Azrek'', or Blue River, which was long supposed to be the main branch of the Nile, and which Bruce also took for such, has three sources in the high land of ''Gojam'', near the village of ''Geesh'', southwest of Lake ''Dembea'', in 10° 59′ 25″ N. lat., and 36° 55′ 30″ E. long., according to Bruce’s observations. The sources of the Azrek appear to have been visited by Father Paez, and perhaps by other missionaries, long before Bruce. The vast importance attached to that discovery has become much diminished since the information which we have acquired of the ''Abiad'', whose sources are still unexplored, and still involved in that mystery which the ancients represent as hovering about the fountains of the Nile. The ''Tacazze'' rises in the high mountains of ''Lasta'', in about 11° 40′ N. lat., and 39° 40′ E. long. Its sources were known to the Jesuit missionaries in Abyssinia, and have been visited of late years by Pearce.—The Nile, from the confluence of the Tacazze down to its entrance into the Mediterranean, a distance of 1200 geographical miles measured along the course of the river, receives no permanent streams; but in the season of rains it has wadys or torrents flowing into it from the mountains that lie between it and the Red Sea. North of ''Argo'', in 19° 40′ N. lat., the Nile enters the province of ''Dar Mahass'', in Lower Nubia, where it forms a cataract or rapid, commonly called the third cataract by those who ascend the river. After several windings, the river inclines to the northeast; and near 22° N. lat. forms the second cataract, called ''Wady Halfa'', after which it passes the splendid temple of Ipsambul. Continuing its northeast course, the Nile, at about 24° N. lat., forms the last cataract, between granite rocks which cross the river near ''Assouan'', the ancient Syene. After entering the boundaries of Egypt, the Nile flows through the whole length of that country, which it waters and fertilizes, especially the Delta. Egypt, in fact, owes to the Nile its very existence as a productive and habitable region, and accordingly, in olden times, the people worshipped the beneficent river as their tutelary god.\n\n{{c|1. ''The Delta.''}}\n\nThe Nile, issuing from the valley a few miles north of Cairo, enters the wide low plain which, from its triangular form and its resemblance to the letter Δ, received from the Greeks the name of the Delta. The river, at a place called ''Batu el Bahara'', near the ancient Cercasorus, divides into two branches, the one of which, flowing to ''Rosetta'', and the other to ''Damietta'', enclose between them the present Delta. These two arms or branches were anciently called the Canopic and Phatnitic. The figure of the Delta is now determined by these two branches, although the cultivated plain known by that name extends considerably beyond to the east and west, as far as the sandy desert on either side. In ancient times, however, the triangle of the Delta was much more obtuse at its apex, as its right side was formed by the Pelusiac<noinclude><references/></noinclude>"
+}

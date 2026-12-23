@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 772,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n771",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n771",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1363,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     156,
+     1,
+     2716,
+     193
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     193,
+     1369,
+     1096
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     1096,
+     1369,
+     2015
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     2015,
+     1369,
+     3097
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     3097,
+     1369,
+     4173
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     156,
+     4173,
+     1369,
+     4487
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     193,
+     2716,
+     1261
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     1261,
+     2716,
+     2343
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     2343,
+     2716,
+     3367
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     3367,
+     2716,
+     4167
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     4167,
+     2716,
+     4487
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LONGINUS.||LON}}",
+   "c1s1": "irritated the Roman emperor, that, having shortly after made himself master of Palmyra, he caused Longinus to be put to death (A.D. 273). Zenobia, overcome by the terrors of impending destruction, became from a heroine a mere woman, and sought to propitiate the forgiveness of her conqueror by imputing the whole blame of the war to the counsels of Longinus. (''Zosimus'', 1, 56.) The spirit of the minister, however, rose in proportion to the danger, and he met his fate with all the calmness of a true philosopher.—The principal work of Longinus is his treatise Περὶ Ὕψους (“''On the Sublime'',” or, more accurately, perhaps, “On elevation of thought and language”). This is one of the most celebrated productions of antiquity, and is probably the fragment of a much larger work. There is, however, some doubt whether this treatise was in",
+   "c1s2": "reality written by him. Modern editors have given the name of the author of the work as “Dionysius Longinus,” but in the best manuscripts it is said to be written “by Dionysius ''or'' Longinus” (Διονυσίου ἢ Λογγίνου), and in the Florence manuscript by an anonymous author. Suidas says, that the name of the counsellor of Zenobia was Longinus Cassius. Some critics have conjectured that this treatise was written by Dionysius of Halicarnassus or by Dionysius of Pergamum, who is mentioned by Strabo (625) as a distinguished teacher of rhetoric; but the difference of style between this work and the acknowledged works of Dionysius of Halicarnassus, renders this conjecture very improbable; and as to the other Dionysius, the conjecture has no foundation. (Consult ''Remarks on the supposed Dionysius Longinus'', &c., ''London'', 1826, 8vo.) The author of the treatise on",
+   "c1s3": "the Sublime, whoever he may have been, develops in it, with a truly philosophical spirit, the nature of sublimity in thought and expression. He establishes the laws for its use, and illustrates these by examples, which constitute, at the same time, an ingenious critique upon the highest productions of antiquity. The style of the work is animated and correct; though critics think that they discover in it forms of expression which could not have been employed prior to the third century, and which stand in direct opposition to the theory of Amati, this scholar making the work to have been composed in the age of Augustus. Ruhnken thought he discovered, in reading Apsines, a Greek rhetorician, all the lost work of Longinus on Rhetoric excepting the first chapter. He found it intermingled with the work of the former, and recognised it by its style. He pronounces it not inferior to the treatise on the Sublime. A communication on this subject was transmitted by him to the editor of a French periodical, “''Bibliotheque des Sciences et des''",
+   "c1s4": "''Beaux-Arts'',” and appeared in 1765 (vol. 24, pt. 1, p. 273). The accuracy of Ruhnken’s opinion, however, in assigning the fragment in question to the critic Longinus, is far from being generally acceded to. Weiske gives a portion of the fragment, with a Latin version, in his edition of Longinus, but can find no similarity between it and the general style and manner of Longinus. His decision is evidently a correct one. (''Weiske'', ''Præf. ad ed. Long.'', p. xxiv.) The best edition of the treatise Περὶ Ὕψους is that of Weiske, ''Lips.'', 1809, 8vo, reprinted at London, 1820.—An enumeration of the works of Longinus, as far they can be ascertained, is given by Ruhnken, in his dissertation on the Life and Writings of Longinus, published under the fictitious name of Schardam, and reprinted in Weiske’s edition (p. LXIX., ''seqq.'') The list is as follows: 1. Οἱ Φιλόλογοι, or, more correctly, perhaps, Φιλόλογοι ὁμιλίαι. (''Weiske'', ''ad Ruhnk.'', ''Vit. Long.'', p. LVI., ''in notis.'') It was a work in more than twenty books, and was devoted to a critical examina-",
+   "c1s5": "tion of the writers of antiquity.—2. Περὶ τοῦ κατὰ Μειδίου (“''On the Oration of Demosthenes against Midias''”).—3. Ἀπορήματα Ὁμηρικά (“''Homeric Diffi''-",
+   "c2s1": "''culties'',” i. e., an examination of difficult points relative to the writings of Homer).—4. Εἰ φιλόσοφος Ὅμηρος (“''Whether Homer was a Philosopher''”).—5. Προβλήματα Ὁμήρου καὶ λύσεις (“''Homeric Problems, and their Solutions''”).—6. Τίνα παρὰ τὰς ἱστορίας οἱ γραμματικοὶ ὡς ἱστορικὰ ἐξηγοῦνται (“''What things contrary to history grammarians state as if they were in accordance with it''”).—7. Περὶ τῶν παρ' Ὁμήρῳ πολλὰ σημαινουσῶν λέξεων (“''On words in Homer that have various significations''”).—8. Ἀττικῶν λέξεων ἐκδόσεις β′ (“''A Lexicon of Attic forms of expression''”).—9. Λέξεις Ἀντιμάχου, καὶ Ἡρακλέωνος (“''Peculiar forms of expression in Antimachus and Heracleon''”). The grammarians called by the name of Λέξεις those words which were remarkable for any peculiarity of form or signification. Antimachus and Heracleon were two poets.—10. Περὶ ἐθνικῶν (“''On names of Nations.''” Gentile nouns).—11. Σχόλια εἰς τὸ τοῦ Ἡφαιστίωνος ἐγχειρίδιον (“''Scholia on the Manual of Hephæstion''”).",
+   "c2s2": "—12. Περὶ συνθέσεως λόγων (“''On the Arrangement of Words''”).—13. Τέχνη ῥητορική (“''Art of Rhetoric''”).—14. Εἰς τὴν ῥητορικὴν Ἑρμογένους (“''On the Rhetoric of Hermogenes''”).—15. Περὶ Ὕψους.—16. Περὶ ἀρχῶν (“''On the Beginning of Things''”) —17. Περὶ τέλους (“''De finibus bonorum et malorum''”).—18. Περὶ ὁρμῆς (“''On Instinct''”).—19. Ἐπιστολὴ πρὸς τὸν Ἀμέλιον (“''Letter to Amelius''”).—20. Περὶ τῆς κατὰ Πλάτωνα δικαιοσύνης (“''On the Platonic definition of just Conduct'')”.—21. Περὶ τῶν ἰδεῶν (“''On Ideas''”). There appear to have been two treatises with this title, one against Plotinus, and the other against Porphyry.—22. Περὶ ψυχῆς (“''On the Soul''”).—23. Ὀδαίναθος (“''Odænathus.''” An eloge on Odænathus, the deceased husband of Zenobia).—24. Commentaries on Plato. (Compare the remarks of Toup, ''ad fragm.'', VIII.—''Long.'', p. 545, ''ed. Weiske'', p. 367, ''ed. Toup.'')—II. C. Cassius Longinus, a friend of Antony the orator, and distinguished for his acquaintance with historical, legal, and antiquarian topics. (''Cic.'', ''Or.'', 1, 60.—''Ernesti'',",
+   "c2s3": "''Clav. Cic.'', ''s. v.'')\n\n{{sc|Longobardi}}. ''Vid.'' Langobardi.\n\n{{sc|Longus}}, a Greek writer, author of a prose romance entitled Ποιμενικὰ τὰ κατὰ Δάφνιν καὶ Χλόην (“''Pastorals relative to Daphnis and Chloe''”), but more commonly cited as the Ποιμενικά (“''Pastorals''”) of Longus, or the Δάφνις καὶ Χλόη (“''Daphnis and Chloe''”). The period when he lived is uncertain, and he is neither named by Suidas nor any ancient writer. Perhaps an author of this name never existed; nor is the matter rendered at all clearer by the circumstance of ''Longus'' being a Latin, not a Greek, word. Harless, in fact, supposes that the name originated in a mistake. The celebrated Florence manuscript has no author’s name whatever. The title runs simply Λεσβιακῶν ἐρωτικῶν λόγοι δ′, the last word of which may have been taken by a copyist for the name of the romancer. All writers agree in assigning to the “Daphnis and Chloe” a date subsequent to the Ethiopics of Heliodorus, but",
+   "c2s4": "some misapprehension has existed among the superficially learned with regard to the evidence of the style The French version of Amyot, deformed as a translation, but beautiful as an original composition by its naïveté, had given the general reader an idea that the simplicity of the subject was reflected in the language of the original. The fact, however, is precisely the reverse. The diction of Longus, as Villemain remarks, “is curiously elegant, ingeniously concise, and richly symmetrical.” The art of composition was never more laboriously or more skilfully applied; every word is placed in its proper position with the most delicate care; the adaptation of terms, the relation even of sounds, are all so skilfully adjusted, as to make the same writer observe, that the effect of the whole is rather",
+   "c2s5": "''coquettish'' than graceful. This very care, however, this laborious elegance, instead of identifying the author, as on a hasty glance it would seem to do, with the classic"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    7
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15432,
+    "output_tokens": 6323,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LONGINUS.||LON}}</noinclude>irritated the Roman emperor, that, having shortly after made himself master of Palmyra, he caused Longinus to be put to death (A.D. 273). Zenobia, overcome by the terrors of impending destruction, became from a heroine a mere woman, and sought to propitiate the forgiveness of her conqueror by imputing the whole blame of the war to the counsels of Longinus. (''Zosimus'', 1, 56.) The spirit of the minister, however, rose in proportion to the danger, and he met his fate with all the calmness of a true philosopher.—The principal work of Longinus is his treatise Περὶ Ὕψους (“''On the Sublime'',” or, more accurately, perhaps, “On elevation of thought and language”). This is one of the most celebrated productions of antiquity, and is probably the fragment of a much larger work. There is, however, some doubt whether this treatise was in reality written by him. Modern editors have given the name of the author of the work as “Dionysius Longinus,” but in the best manuscripts it is said to be written “by Dionysius ''or'' Longinus” (Διονυσίου ἢ Λογγίνου), and in the Florence manuscript by an anonymous author. Suidas says, that the name of the counsellor of Zenobia was Longinus Cassius. Some critics have conjectured that this treatise was written by Dionysius of Halicarnassus or by Dionysius of Pergamum, who is mentioned by Strabo (625) as a distinguished teacher of rhetoric; but the difference of style between this work and the acknowledged works of Dionysius of Halicarnassus, renders this conjecture very improbable; and as to the other Dionysius, the conjecture has no foundation. (Consult ''Remarks on the supposed Dionysius Longinus'', &c., ''London'', 1826, 8vo.) The author of the treatise on the Sublime, whoever he may have been, develops in it, with a truly philosophical spirit, the nature of sublimity in thought and expression. He establishes the laws for its use, and illustrates these by examples, which constitute, at the same time, an ingenious critique upon the highest productions of antiquity. The style of the work is animated and correct; though critics think that they discover in it forms of expression which could not have been employed prior to the third century, and which stand in direct opposition to the theory of Amati, this scholar making the work to have been composed in the age of Augustus. Ruhnken thought he discovered, in reading Apsines, a Greek rhetorician, all the lost work of Longinus on Rhetoric excepting the first chapter. He found it intermingled with the work of the former, and recognised it by its style. He pronounces it not inferior to the treatise on the Sublime. A communication on this subject was transmitted by him to the editor of a French periodical, “''Bibliotheque des Sciences et des Beaux-Arts'',” and appeared in 1765 (vol. 24, pt. 1, p. 273). The accuracy of Ruhnken’s opinion, however, in assigning the fragment in question to the critic Longinus, is far from being generally acceded to. Weiske gives a portion of the fragment, with a Latin version, in his edition of Longinus, but can find no similarity between it and the general style and manner of Longinus. His decision is evidently a correct one. (''Weiske'', ''Præf. ad ed. Long.'', p. xxiv.) The best edition of the treatise Περὶ Ὕψους is that of Weiske, ''Lips.'', 1809, 8vo, reprinted at London, 1820.—An enumeration of the works of Longinus, as far they can be ascertained, is given by Ruhnken, in his dissertation on the Life and Writings of Longinus, published under the fictitious name of Schardam, and reprinted in Weiske’s edition (p. LXIX., ''seqq.'') The list is as follows: 1. Οἱ Φιλόλογοι, or, more correctly, perhaps, Φιλόλογοι ὁμιλίαι. (''Weiske'', ''ad Ruhnk.'', ''Vit. Long.'', p. LVI., ''in notis.'') It was a work in more than twenty books, and was devoted to a critical examination of the writers of antiquity.—2. Περὶ τοῦ κατὰ Μειδίου (“''On the Oration of Demosthenes against Midias''”).—3. Ἀπορήματα Ὁμηρικά (“''Homeric Difficulties'',” i. e., an examination of difficult points relative to the writings of Homer).—4. Εἰ φιλόσοφος Ὅμηρος (“''Whether Homer was a Philosopher''”).—5. Προβλήματα Ὁμήρου καὶ λύσεις (“''Homeric Problems, and their Solutions''”).—6. Τίνα παρὰ τὰς ἱστορίας οἱ γραμματικοὶ ὡς ἱστορικὰ ἐξηγοῦνται (“''What things contrary to history grammarians state as if they were in accordance with it''”).—7. Περὶ τῶν παρ' Ὁμήρῳ πολλὰ σημαινουσῶν λέξεων (“''On words in Homer that have various significations''”).—8. Ἀττικῶν λέξεων ἐκδόσεις β′ (“''A Lexicon of Attic forms of expression''”).—9. Λέξεις Ἀντιμάχου, καὶ Ἡρακλέωνος (“''Peculiar forms of expression in Antimachus and Heracleon''”). The grammarians called by the name of Λέξεις those words which were remarkable for any peculiarity of form or signification. Antimachus and Heracleon were two poets.—10. Περὶ ἐθνικῶν (“''On names of Nations.''” Gentile nouns).—11. Σχόλια εἰς τὸ τοῦ Ἡφαιστίωνος ἐγχειρίδιον (“''Scholia on the Manual of Hephæstion''”). —12. Περὶ συνθέσεως λόγων (“''On the Arrangement of Words''”).—13. Τέχνη ῥητορική (“''Art of Rhetoric''”).—14. Εἰς τὴν ῥητορικὴν Ἑρμογένους (“''On the Rhetoric of Hermogenes''”).—15. Περὶ Ὕψους.—16. Περὶ ἀρχῶν (“''On the Beginning of Things''”) —17. Περὶ τέλους (“''De finibus bonorum et malorum''”).—18. Περὶ ὁρμῆς (“''On Instinct''”).—19. Ἐπιστολὴ πρὸς τὸν Ἀμέλιον (“''Letter to Amelius''”).—20. Περὶ τῆς κατὰ Πλάτωνα δικαιοσύνης (“''On the Platonic definition of just Conduct'')”.—21. Περὶ τῶν ἰδεῶν (“''On Ideas''”). There appear to have been two treatises with this title, one against Plotinus, and the other against Porphyry.—22. Περὶ ψυχῆς (“''On the Soul''”).—23. Ὀδαίναθος (“''Odænathus.''” An eloge on Odænathus, the deceased husband of Zenobia).—24. Commentaries on Plato. (Compare the remarks of Toup, ''ad fragm.'', VIII.—''Long.'', p. 545, ''ed. Weiske'', p. 367, ''ed. Toup.'')—II. C. Cassius Longinus, a friend of Antony the orator, and distinguished for his acquaintance with historical, legal, and antiquarian topics. (''Cic.'', ''Or.'', 1, 60.—''Ernesti'', ''Clav. Cic.'', ''s. v.'')\n\n{{sc|Longobardi}}. ''Vid.'' Langobardi.\n\n{{sc|Longus}}, a Greek writer, author of a prose romance entitled Ποιμενικὰ τὰ κατὰ Δάφνιν καὶ Χλόην (“''Pastorals relative to Daphnis and Chloe''”), but more commonly cited as the Ποιμενικά (“''Pastorals''”) of Longus, or the Δάφνις καὶ Χλόη (“''Daphnis and Chloe''”). The period when he lived is uncertain, and he is neither named by Suidas nor any ancient writer. Perhaps an author of this name never existed; nor is the matter rendered at all clearer by the circumstance of ''Longus'' being a Latin, not a Greek, word. Harless, in fact, supposes that the name originated in a mistake. The celebrated Florence manuscript has no author’s name whatever. The title runs simply Λεσβιακῶν ἐρωτικῶν λόγοι δ′, the last word of which may have been taken by a copyist for the name of the romancer. All writers agree in assigning to the “Daphnis and Chloe” a date subsequent to the Ethiopics of Heliodorus, but some misapprehension has existed among the superficially learned with regard to the evidence of the style The French version of Amyot, deformed as a translation, but beautiful as an original composition by its naïveté, had given the general reader an idea that the simplicity of the subject was reflected in the language of the original. The fact, however, is precisely the reverse. The diction of Longus, as Villemain remarks, “is curiously elegant, ingeniously concise, and richly symmetrical.” The art of composition was never more laboriously or more skilfully applied; every word is placed in its proper position with the most delicate care; the adaptation of terms, the relation even of sounds, are all so skilfully adjusted, as to make the same writer observe, that the effect of the whole is rather ''coquettish'' than graceful. This very care, however, this laborious elegance, instead of identifying the author, as on a hasty glance it would seem to do, with the classic<noinclude><references/></noinclude>"
+}

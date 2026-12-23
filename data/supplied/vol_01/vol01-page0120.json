@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 120,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n119",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n119",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1342,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     55,
+     24,
+     2649,
+     219
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     55,
+     217,
+     1412,
+     1115
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     55,
+     1115,
+     1412,
+     2198
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     55,
+     2198,
+     1412,
+     3278
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     55,
+     3278,
+     1412,
+     3437
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     55,
+     3437,
+     1412,
+     4398
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     219,
+     2649,
+     1113
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     1113,
+     2649,
+     1653
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     1653,
+     2649,
+     2727
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     2727,
+     2649,
+     3489
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     3489,
+     2649,
+     4398
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ALC||ALCMÆON.}}",
+   "c1s1": "For ''Alcidem'' in the passage of Livy here quoted, we should no doubt read, according to Turnebus (''Advers.'', 30, 57), ''Alcidemum'', “the people’s strength.”\n\n{{sc|Alcimachus}}, a painter. (''Vid.'' Supplement.)\n\n{{sc|Alcimĕdon}}, I. an Arcadian hero. (''Vid.'' Supplement.)—II. An embosser or chaser spoken of by Virgil (''Eclog.'', 3, 37, 44), who mentions some goblets of his workmanship. Sillig thinks he was a contemporary of the poet’s.\n\n{{sc|Alcimĕnes}}. ''Vid.'' Supplement.\n\n{{sc|Alcĭmus}}. ''Vid.'' Supplement.\n\n{{sc|Alcinŏus}}, I. a son of Nausithous, king of Phæacia, praised for his love of agriculture. He kindly entertained Ulysses, who had been shipwrecked on his coast. The gardens of Alcinous are beautifully described by Homer, and have afforded, also, a favourite theme for",
+   "c1s2": "succeeding poets. The island of the Phæacians is called by Homer ''Scheria.'' Its more ancient name was ''Drepane.'' After the days of Homer it was called ''Corcyra.'' Now ''Corfu.'' (''Vid.'' Corcyra.—''Homer'', ''Od.'', 7.—''Orph.'', ''in Argon.''—''Virg.'', ''G.'', 2, 87.—''Stat.'', 1.—''Sylv.'', 3, 81.)—II. A Platonic philosopher. (''Vid.'' Supplement.)—III. A son of Hippothoon, who, in conjunction with his father and eleven brothers, expelled Icarion and Tyndareus from Lacedæmon, but was afterward killed, with his father and brothers, by Hercules. (''Apollod.'', 3. 10. 5.)\n\n{{sc|Alcĭphron}}, the most distinguished of the Greek epistolary writers. Nothing is known of his life, and even his era is uncertain. Some critics place him between Lucian, whom he has imitated, and Aristænetus, to whom he served as a model; in other words, between the years 170 and 350 of the present era. Others, however, are inclined to transfer him to the fifth century. Neither side have attended to the circumstance of there being among the letters of Aris-",
+   "c1s3": "tænetus a kind of correspondence between Lucian and Alciphron. This correspondence, it is true, is fictitious; yet it indicates, at the same time, that Aristænetus regarded these two writers as contemporaries, and we have no good reason to accuse him of any error in this respect. Though a contemporary, Alciphron might still have imitated Lucian: it is much more probable, however, that the passages which appear to us to be imitations are borrowed by these two writers from some ancient comic poets. The letters of Alciphron are 116 in number, forming three books. They are distinguished for purity, clearness, and simplicity, and are important as giving us a representation of Athenian manners, drawn from dramatic poets whose writings are now lost. The best portion of the work is the 2d book, containing the letters of the hetæræ, or courtesans; and, among these, that of Menander to Glycerion, and that of Glycerion to Menander. The principal editions are, that of Bergler, ''Lips.'', 1715, 8vo, with an excellent commentary; that of Wagner, ''Lips.'',",
+   "c1s4": "1778, 2 vols. 8vo, containing a corrected text, a Latin version, the commentary of Bergler, and the editor’s own notes; and that of Boissonade, ''Paris'', 1822, 8vo.",
+   "c1s5": "Wagner had been furnished by Bast with the readings of two Vienna MSS., but, according to the Critical Epistle of the last-mentioned scholar, did not make all the use of these collated readings which he might have done. Among the papers of Bast, after his decease, were found various readings of the Letters of Alciphron, derived from four Paris MSS., two of the Vatican, and one of Heidelberg. Many of these were preferable to the received readings. Along with them were found various unedited fragments, and even entire letters, which had never yet been printed. These papers are now in England, and were used by Boissonade in his edition. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 313, ''seqq.''—''Wachler'', ''Handbuch der Gesch. der Lit.'', vol. 1, p. 241.)\n\n{{sc|Alcippe}}, I. a daughter of the god Mars, by Agraulos.—II. The daughter of Œnomaus.",
+   "c2s1": "¶\n{{sc|Alcis}}, a surname of Minerva, and the name of a deity among the Naharvali. (''Vid.'' Supplement.)\n\n{{sc|Alcithŏe}}, a Theban female, who, together with her sisters, contemned and ridiculed the orgies of Bacchus, and, while these rites were getting celebrated without, employed themselves at home with the distaff, and beguiled the time by recounting poetic legends. They were changed into bats, and the spindles and yarn, with which they worked, into vines and ivy. (''Ov.'', ''Met.'', 4, 1, ''seqq.''—''Id. ib.'', 389, ''seqq.'') As regards the terms ''Minyeïas'' and ''Minyeïa proles'', which Ovid applies to the sisters, consult ''Gierig'', ''ad loc.''\n\n{{sc|Alcmæon}}, I. a son of Amphiaraus and Eriphyle, and a native of Argos. When his father went to the Theban war, where he knew he was to perish, Alcmæon was directed by him, when he should hear of his",
+   "c2s2": "death, to kill Eriphyle who had betrayed him. (''Vid.'' Eriphyle.) The son obeyed the father’s injunctions, and was pursued, in consequence, by the furies, the avengers of parricide. According to another account, being chosen chief of the seven Epigoni, he took and destroyed Thebes, and, after this event, put his mother to death, in obedience to an oracle of Apollo. (''Apollod.'', 3, 7, 5.) While in the state of phrensy which was sent upon him as a punishment for this deed, he came first to Arcadia, to Oïcleus, and, from the resi-",
+   "c2s3": "dence of this his paternal grandfather, went subsequently to the city of Psophis, to Phegeus, its king. Being purified of the murder by Phegeus, he married Arsinoë, the daughter of the latter, and gave to her, as a bridal present, the fatal collar and robe (τόν τε ὅρμον καὶ τὸν πέπλον) which his mother Eriphyle had received to betray his father. The country, however, becoming barren, in consequence of his residing in it (δι' αὐτόν), he was directed by an oracle, as the only means of escaping the vengeance of the furies, to find, and dwell in, a land which was not in existence when he slew his parent. (''Pausan.'', 8, 24.—Compare ''Heyne'', ''ad Apollod.'', ''l. c.'') He at last found rest, for a short time, on an island at the mouth of the Achelous, formed by the alluvial deposites of that stream. (''Vid.'' Echinades.) Here he married Callirhoë, the daughter of the river-god, after repudiating his former wife Arsinoë. But he did not long enjoy repose. At the request of his wife, he attempted to recover from his former father-in-law the collar and robe which he had presented to",
+   "c2s4": "his daughter, and, as a pretext for obtaining them, stated that he had been directed by an oracle, as the only means of freeing himself from the furies, to consecrate the articles in question to Apollo at Delphi. Phegeus gave them up, but the imposition being made known to him by an attendant, he ordered his sons to waylay and destroy Alcmæon, which was accordingly done. Alcmæon’s death was avenged by the two sons whom he had by Callirhoë. Their mother entreated of Jupiter that they might speedily attain to manhood, and retaliate on their father’s murderers. The prayer was heard; they became on a sudden men in the prime of life, and slew not only the two sons of Phegeus, but the monarch himself and his wife. The sons of Alc-",
+   "c2s5": "maeon by Callirhoë were Amphoterus and Acarnan, and are said to have settled subsequently in Acarnania, the latter giving name to the country. (''Apollod.'', ''l. c.'') Pausanias calls Arsinoë by the name of Alphesibœa (''vid.'' Alphesibœa), and, in other parts of his narrative also, differs from Apollodorus. On these and other variations, consult ''Heyne'', ''ad Apollod.'', ''l. c.''—II. The founder of an illustrious family at Athens, called after him Alcmæonidæ. He was the son of Sillus, and great grandson of Nestor; and, being driven from Messenia, with the rest of Nestor’s family, by the Heraclidæ, settled at Athens. (''Pausan.'', 2, 18.—Compare the note of Clinton, ''Fast. Hell.'', vol. 1, p. 299, ''2d ed.'', where he disproves the assertion of Larcher, ''ad Herod.'', 6, 125, who makes the Alcmæonidæ to have been descended from Melanthus.)—III. A son of Megacles"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15212,
+    "output_tokens": 3644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ALC||ALCMÆON.}}</noinclude>For ''Alcidem'' in the passage of Livy here quoted, we should no doubt read, according to Turnebus (''Advers.'', 30, 57), ''Alcidemum'', “the people’s strength.”\n\n{{sc|Alcimachus}}, a painter. (''Vid.'' Supplement.)\n\n{{sc|Alcimĕdon}}, I. an Arcadian hero. (''Vid.'' Supplement.)—II. An embosser or chaser spoken of by Virgil (''Eclog.'', 3, 37, 44), who mentions some goblets of his workmanship. Sillig thinks he was a contemporary of the poet’s.\n\n{{sc|Alcimĕnes}}. ''Vid.'' Supplement.\n\n{{sc|Alcĭmus}}. ''Vid.'' Supplement.\n\n{{sc|Alcinŏus}}, I. a son of Nausithous, king of Phæacia, praised for his love of agriculture. He kindly entertained Ulysses, who had been shipwrecked on his coast. The gardens of Alcinous are beautifully described by Homer, and have afforded, also, a favourite theme for succeeding poets. The island of the Phæacians is called by Homer ''Scheria.'' Its more ancient name was ''Drepane.'' After the days of Homer it was called ''Corcyra.'' Now ''Corfu.'' (''Vid.'' Corcyra.—''Homer'', ''Od.'', 7.—''Orph.'', ''in Argon.''—''Virg.'', ''G.'', 2, 87.—''Stat.'', 1.—''Sylv.'', 3, 81.)—II. A Platonic philosopher. (''Vid.'' Supplement.)—III. A son of Hippothoon, who, in conjunction with his father and eleven brothers, expelled Icarion and Tyndareus from Lacedæmon, but was afterward killed, with his father and brothers, by Hercules. (''Apollod.'', 3. 10. 5.)\n\n{{sc|Alcĭphron}}, the most distinguished of the Greek epistolary writers. Nothing is known of his life, and even his era is uncertain. Some critics place him between Lucian, whom he has imitated, and Aristænetus, to whom he served as a model; in other words, between the years 170 and 350 of the present era. Others, however, are inclined to transfer him to the fifth century. Neither side have attended to the circumstance of there being among the letters of Aristænetus a kind of correspondence between Lucian and Alciphron. This correspondence, it is true, is fictitious; yet it indicates, at the same time, that Aristænetus regarded these two writers as contemporaries, and we have no good reason to accuse him of any error in this respect. Though a contemporary, Alciphron might still have imitated Lucian: it is much more probable, however, that the passages which appear to us to be imitations are borrowed by these two writers from some ancient comic poets. The letters of Alciphron are 116 in number, forming three books. They are distinguished for purity, clearness, and simplicity, and are important as giving us a representation of Athenian manners, drawn from dramatic poets whose writings are now lost. The best portion of the work is the 2d book, containing the letters of the hetæræ, or courtesans; and, among these, that of Menander to Glycerion, and that of Glycerion to Menander. The principal editions are, that of Bergler, ''Lips.'', 1715, 8vo, with an excellent commentary; that of Wagner, ''Lips.'', 1778, 2 vols. 8vo, containing a corrected text, a Latin version, the commentary of Bergler, and the editor’s own notes; and that of Boissonade, ''Paris'', 1822, 8vo. Wagner had been furnished by Bast with the readings of two Vienna MSS., but, according to the Critical Epistle of the last-mentioned scholar, did not make all the use of these collated readings which he might have done. Among the papers of Bast, after his decease, were found various readings of the Letters of Alciphron, derived from four Paris MSS., two of the Vatican, and one of Heidelberg. Many of these were preferable to the received readings. Along with them were found various unedited fragments, and even entire letters, which had never yet been printed. These papers are now in England, and were used by Boissonade in his edition. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 313, ''seqq.''—''Wachler'', ''Handbuch der Gesch. der Lit.'', vol. 1, p. 241.)\n\n{{sc|Alcippe}}, I. a daughter of the god Mars, by Agraulos.—II. The daughter of Œnomaus.\n\n{{sc|Alcis}}, a surname of Minerva, and the name of a deity among the Naharvali. (''Vid.'' Supplement.)\n\n{{sc|Alcithŏe}}, a Theban female, who, together with her sisters, contemned and ridiculed the orgies of Bacchus, and, while these rites were getting celebrated without, employed themselves at home with the distaff, and beguiled the time by recounting poetic legends. They were changed into bats, and the spindles and yarn, with which they worked, into vines and ivy. (''Ov.'', ''Met.'', 4, 1, ''seqq.''—''Id. ib.'', 389, ''seqq.'') As regards the terms ''Minyeïas'' and ''Minyeïa proles'', which Ovid applies to the sisters, consult ''Gierig'', ''ad loc.''\n\n{{sc|Alcmæon}}, I. a son of Amphiaraus and Eriphyle, and a native of Argos. When his father went to the Theban war, where he knew he was to perish, Alcmæon was directed by him, when he should hear of his death, to kill Eriphyle who had betrayed him. (''Vid.'' Eriphyle.) The son obeyed the father’s injunctions, and was pursued, in consequence, by the furies, the avengers of parricide. According to another account, being chosen chief of the seven Epigoni, he took and destroyed Thebes, and, after this event, put his mother to death, in obedience to an oracle of Apollo. (''Apollod.'', 3, 7, 5.) While in the state of phrensy which was sent upon him as a punishment for this deed, he came first to Arcadia, to Oïcleus, and, from the residence of this his paternal grandfather, went subsequently to the city of Psophis, to Phegeus, its king. Being purified of the murder by Phegeus, he married Arsinoë, the daughter of the latter, and gave to her, as a bridal present, the fatal collar and robe (τόν τε ὅρμον καὶ τὸν πέπλον) which his mother Eriphyle had received to betray his father. The country, however, becoming barren, in consequence of his residing in it (δι' αὐτόν), he was directed by an oracle, as the only means of escaping the vengeance of the furies, to find, and dwell in, a land which was not in existence when he slew his parent. (''Pausan.'', 8, 24.—Compare ''Heyne'', ''ad Apollod.'', ''l. c.'') He at last found rest, for a short time, on an island at the mouth of the Achelous, formed by the alluvial deposites of that stream. (''Vid.'' Echinades.) Here he married Callirhoë, the daughter of the river-god, after repudiating his former wife Arsinoë. But he did not long enjoy repose. At the request of his wife, he attempted to recover from his former father-in-law the collar and robe which he had presented to his daughter, and, as a pretext for obtaining them, stated that he had been directed by an oracle, as the only means of freeing himself from the furies, to consecrate the articles in question to Apollo at Delphi. Phegeus gave them up, but the imposition being made known to him by an attendant, he ordered his sons to waylay and destroy Alcmæon, which was accordingly done. Alcmæon’s death was avenged by the two sons whom he had by Callirhoë. Their mother entreated of Jupiter that they might speedily attain to manhood, and retaliate on their father’s murderers. The prayer was heard; they became on a sudden men in the prime of life, and slew not only the two sons of Phegeus, but the monarch himself and his wife. The sons of Alcmaeon by Callirhoë were Amphoterus and Acarnan, and are said to have settled subsequently in Acarnania, the latter giving name to the country. (''Apollod.'', ''l. c.'') Pausanias calls Arsinoë by the name of Alphesibœa (''vid.'' Alphesibœa), and, in other parts of his narrative also, differs from Apollodorus. On these and other variations, consult ''Heyne'', ''ad Apollod.'', ''l. c.''—II. The founder of an illustrious family at Athens, called after him Alcmæonidæ. He was the son of Sillus, and great grandson of Nestor; and, being driven from Messenia, with the rest of Nestor’s family, by the Heraclidæ, settled at Athens. (''Pausan.'', 2, 18.—Compare the note of Clinton, ''Fast. Hell.'', vol. 1, p. 299, ''2d ed.'', where he disproves the assertion of Larcher, ''ad Herod.'', 6, 125, who makes the Alcmæonidæ to have been descended from Melanthus.)—III. A son of Megacles<noinclude><references/></noinclude>"
+}

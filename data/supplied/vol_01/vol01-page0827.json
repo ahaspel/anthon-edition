@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 827,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n826",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n826",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1427,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2669,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     179,
+     1442,
+     1235
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1235,
+     1442,
+     2311
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2311,
+     1442,
+     2524
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2524,
+     1442,
+     3593
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3593,
+     1442,
+     4339
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     184,
+     2669,
+     1234
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     1234,
+     2669,
+     2093
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     2093,
+     2669,
+     3164
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     3164,
+     2669,
+     3752
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     3752,
+     2669,
+     4339
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MEDITERRANEUM MARE.||MEDITERRANEUM MARE.}}",
+   "c1s1": "several energies and capabilities would be developed. The comparative shortness of the distances of the several places, rendering navigation easy and pleasant in small and imperfect vessels, would, by facilitating intercourse from an early period, tend to diffuse and promote civilization; while commerce, by bringing together men of different habits, manners, and languages, and thus circulating practical information, would supply the materials for the perfection of the arts and sciences.—The navigation of the Mediterranean must no doubt be of very early date. The story of Minos destroying pirates (''Thucyd.'', 1, 4) takes for granted the fact, that there must have been merchant vessels carrying something worth plundering from the earliest recorded period. If, with Strabo, we allow the accuracy of Homer’s descriptions, it by no means follows that the Greeks knew everything that could have been known to every other nation at that time; and the stories told of the jealousy with which the",
+   "c1s2": "Phœnicians and Carthaginians guarded their discoveries, prove at least that geographical knowledge was not common property: and with regard to these very nations, the knowledge which the Greeks could have had of them, among other barbarians, must have been inferior to that which we possess in the minute accuracy of the Scriptures alone. The story of Utica having been established 130 years before Carthage, proves a regular communication between this place and Syria, a distance of upward of 1200 miles; and we may conclude that occasional voyages of that enterprising people had already extended the bounds of knowledge far beyond these limits. If the precise time of the discovery of places, lying, as it were, in the thoroughfare of this sea, is so uncertain, the history of the places in the deep bays of the northern shores must be still more obscure: we shall therefore give at once a slight sketch of the geography of this sea from Strabo, who wrote in the first century of our era.—The stadium adopted by Strabo was that of",
+   "c1s3": "Eratosthenes, 700 stadia making 1° of latitude or longitude on the equator, or 60 nautical miles; hence a stadium is 0.0857 of a nautical mile, the mile being about 6082 feet. The Mediterranean was divided into",
+   "c1s4": "three basins: the first comprised the sea between the Columns of Hercules and Sicily; the second, between Sicily and Rhodes; the third, between Rhodes and the shores of Syria. Strabo supposed that the parallel of latitude of 36½° passed through the Sacred Promontory (Cape ''St. Vincent'') between the Pillars of Hercules, dividing this part of the Mediterranean in the middle of its breadth, which was believed by navigators to be 5000 stadia, or 428½ nautical miles, from the Gulf of Lyons to the shores of Africa, but which measures only 330. The sea here, however, lies altogether to the north of this parallel; and hence, as the configuration of the European shores seems to have been tolerably good, the coast of Africa must have been proportionably distorted. This parallel was carried through the straits of Sicily, Rhodes, and the Gulf of Issus, now the Gulf of ''Scanderoon''. In consequence of the above supposition, he placed Massilia (''Marseille'') to the southward instead of the northward of Byzantium. He supposed Sardinia and Corsica to lie northwest and southeast",
+   "c1s5": "instead of north and south, and made the distance of Sardinia from the coast of Africa 2400 stadia, or 206 miles instead of 100, which is the true distance. From the Columns of Hercules to the Straits of Sicily he considers to be 12,000 stadia, or 1028 miles: it is only about 800. From Pachynum (Cape ''Passaro'') to the western extremity of Crete he reckoned 4500 stadia, or 386 miles; it measures 400: and he supposed the length of Crete 2000 stadia, or 171 miles, the true length being 140. He supposed that a line drawn through Byzantium, the middle of the Propontis. the Hellespont, and along the capes of the coast of Asia Minor, would coincide with the meridian; this error",
+   "c2s1": "placed Byzantium too far to the north, and not far enough to the east. From Alexandrea to the east end of Crete he considered 3000 stadia, or 257 miles: it measures about 290. From Alexandrea to Rhodes he made 3600 stadia, or 308 miles: it measures 320.—Many of the latitudes given by Strabo are very near, that is, within 10′; those of Massilia and Byzantium excepted, the former being 3° 43′ too little, and the latter 2° 16′ too much. The longitudes, which were all at that time referred to the Sacred Promontory as the first meridian, and the extreme western point, as was believed, of the known world, are without exception too small; that of Carthage, the nearest to the truth, being 1° 9′, and Alexandrea, the most erroneous, 6° 40′ too small. (''Encycl. Useful Knowl.'', vol. 15, p. 59, ''seqq.'')—The Mediterranean Sea afforded a very frequent topic of consideration to the ancient writers. Democritus, Diogenes, and others, maintained that its waters kept constantly de-",
+   "c2s2": "creasing, and would eventually all disappear. Aristotle (''Meteor.'', 2, 3) held to the opinion, that the Mediterranean had at one time covered a large part of Africa and Egypt, and had extended inland as far as the temple of Jupiter Ammon. This doctrine was maintained also by Xanthus the Lydian, Strabo, and Eratosthenes. The ancients appear to have been led to this conclusion by observing in various parts of Africa and Egypt manifest traces and indications of the sea. They found here shells, pebbles evidently rounded or worn smooth by the action of water, incrustations of salt, and many salt lakes. Some of these appearances were particularly frequent on the route through the desert to the temple of Ammon. (''Herod.'', 2, 12.—''Plut.'', ''de Is. et Os.''—''Strab.'', 809.—''Mela'', 1, 6.—''Solin.'', 26.—''Seidel.'', ''ad''",
+   "c2s3": "''Eratosth.'', ''fragm.'', p. 28.) The ancient writers maintained, that the temple and oracle of Ammon never could have become so famous if the only approach to them had always been over vast and dangerous deserts. They insisted that the Oases had all originally been islands in the earlier and more widely extended Mediterranean. In this remote period, according to them, there existed as yet no communication between the Pontus Euxinus and Mediterranean Sea (''vid.'' Lectonia), nor between the latter and the Atlantic. The isthmus connecting Arabia with Egypt was under water, and Eratosthenes believed that Menelaus had sailed over this narrow passage, which is now the Isthmus of ''Suez''. When the waters of the Euxine forced a passage into the Mediterranean (''vid.'' Cyaneæ), the great influx of water opened another outlet for itself through what were called by the ancients the Pillars of Hercules, Spain and Africa having been previously joined. In this tremendous convulsion the ancient land of Lectonia is thought to have been inundated,",
+   "c2s4": "and to have sunk in the sea, leaving merely the islands of the Archipelago, its mountain-tops, to attest its former existence. According to Diodorus Siculus (5, 47), the inhabitants of Samothrace had a tradition that a great part of their island, as well as of Asia, was ravaged and laid under water by this inundation, and that, in fishing near their island, fragments of temples and other buildings were frequently rescued from the waves. (Compare ''Diod. Sic.'', 5, 82.—''Strab.'', 85.—''Plat.'', ''de Leg.'', 3, p. 677, ''Opp.'', ''ed. Bip.'', vol. 8, p. 106.—''Plin.'', 2, 80.—''Philon.'', ''de Mund. non corrupt.'',",
+   "c2s5": "p. 959.—''Lyell’s Principles of Geology'', vol. 1, p. 25, ''seqq''.)—Before bringing the present article to a close, it may not be amiss to enter more fully into one part of the subject, on which we merely touched at the commencement, the different appellations, namely, which have been given to this sea. Herodotus, as we have already remarked, calls it “this sea,” τήνδε τὴν θάλασσαν (4, 39.—Compare ''Aristot''., ''Meteor''., 2, 2.—''Appian'', ''Schweigh. ad Præf''., c. 1.—''Wesseling'', ''ad Diod. Sic''., 4, 18). Polybius, ἡ ἔσω θάλασσα (3,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15376,
+    "output_tokens": 3476,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MEDITERRANEUM MARE.||MEDITERRANEUM MARE.}}</noinclude>several energies and capabilities would be developed. The comparative shortness of the distances of the several places, rendering navigation easy and pleasant in small and imperfect vessels, would, by facilitating intercourse from an early period, tend to diffuse and promote civilization; while commerce, by bringing together men of different habits, manners, and languages, and thus circulating practical information, would supply the materials for the perfection of the arts and sciences.—The navigation of the Mediterranean must no doubt be of very early date. The story of Minos destroying pirates (''Thucyd.'', 1, 4) takes for granted the fact, that there must have been merchant vessels carrying something worth plundering from the earliest recorded period. If, with Strabo, we allow the accuracy of Homer’s descriptions, it by no means follows that the Greeks knew everything that could have been known to every other nation at that time; and the stories told of the jealousy with which the Phœnicians and Carthaginians guarded their discoveries, prove at least that geographical knowledge was not common property: and with regard to these very nations, the knowledge which the Greeks could have had of them, among other barbarians, must have been inferior to that which we possess in the minute accuracy of the Scriptures alone. The story of Utica having been established 130 years before Carthage, proves a regular communication between this place and Syria, a distance of upward of 1200 miles; and we may conclude that occasional voyages of that enterprising people had already extended the bounds of knowledge far beyond these limits. If the precise time of the discovery of places, lying, as it were, in the thoroughfare of this sea, is so uncertain, the history of the places in the deep bays of the northern shores must be still more obscure: we shall therefore give at once a slight sketch of the geography of this sea from Strabo, who wrote in the first century of our era.—The stadium adopted by Strabo was that of Eratosthenes, 700 stadia making 1° of latitude or longitude on the equator, or 60 nautical miles; hence a stadium is 0.0857 of a nautical mile, the mile being about 6082 feet. The Mediterranean was divided into three basins: the first comprised the sea between the Columns of Hercules and Sicily; the second, between Sicily and Rhodes; the third, between Rhodes and the shores of Syria. Strabo supposed that the parallel of latitude of 36½° passed through the Sacred Promontory (Cape ''St. Vincent'') between the Pillars of Hercules, dividing this part of the Mediterranean in the middle of its breadth, which was believed by navigators to be 5000 stadia, or 428½ nautical miles, from the Gulf of Lyons to the shores of Africa, but which measures only 330. The sea here, however, lies altogether to the north of this parallel; and hence, as the configuration of the European shores seems to have been tolerably good, the coast of Africa must have been proportionably distorted. This parallel was carried through the straits of Sicily, Rhodes, and the Gulf of Issus, now the Gulf of ''Scanderoon''. In consequence of the above supposition, he placed Massilia (''Marseille'') to the southward instead of the northward of Byzantium. He supposed Sardinia and Corsica to lie northwest and southeast instead of north and south, and made the distance of Sardinia from the coast of Africa 2400 stadia, or 206 miles instead of 100, which is the true distance. From the Columns of Hercules to the Straits of Sicily he considers to be 12,000 stadia, or 1028 miles: it is only about 800. From Pachynum (Cape ''Passaro'') to the western extremity of Crete he reckoned 4500 stadia, or 386 miles; it measures 400: and he supposed the length of Crete 2000 stadia, or 171 miles, the true length being 140. He supposed that a line drawn through Byzantium, the middle of the Propontis. the Hellespont, and along the capes of the coast of Asia Minor, would coincide with the meridian; this error placed Byzantium too far to the north, and not far enough to the east. From Alexandrea to the east end of Crete he considered 3000 stadia, or 257 miles: it measures about 290. From Alexandrea to Rhodes he made 3600 stadia, or 308 miles: it measures 320.—Many of the latitudes given by Strabo are very near, that is, within 10′; those of Massilia and Byzantium excepted, the former being 3° 43′ too little, and the latter 2° 16′ too much. The longitudes, which were all at that time referred to the Sacred Promontory as the first meridian, and the extreme western point, as was believed, of the known world, are without exception too small; that of Carthage, the nearest to the truth, being 1° 9′, and Alexandrea, the most erroneous, 6° 40′ too small. (''Encycl. Useful Knowl.'', vol. 15, p. 59, ''seqq.'')—The Mediterranean Sea afforded a very frequent topic of consideration to the ancient writers. Democritus, Diogenes, and others, maintained that its waters kept constantly decreasing, and would eventually all disappear. Aristotle (''Meteor.'', 2, 3) held to the opinion, that the Mediterranean had at one time covered a large part of Africa and Egypt, and had extended inland as far as the temple of Jupiter Ammon. This doctrine was maintained also by Xanthus the Lydian, Strabo, and Eratosthenes. The ancients appear to have been led to this conclusion by observing in various parts of Africa and Egypt manifest traces and indications of the sea. They found here shells, pebbles evidently rounded or worn smooth by the action of water, incrustations of salt, and many salt lakes. Some of these appearances were particularly frequent on the route through the desert to the temple of Ammon. (''Herod.'', 2, 12.—''Plut.'', ''de Is. et Os.''—''Strab.'', 809.—''Mela'', 1, 6.—''Solin.'', 26.—''Seidel.'', ''ad Eratosth.'', ''fragm.'', p. 28.) The ancient writers maintained, that the temple and oracle of Ammon never could have become so famous if the only approach to them had always been over vast and dangerous deserts. They insisted that the Oases had all originally been islands in the earlier and more widely extended Mediterranean. In this remote period, according to them, there existed as yet no communication between the Pontus Euxinus and Mediterranean Sea (''vid.'' Lectonia), nor between the latter and the Atlantic. The isthmus connecting Arabia with Egypt was under water, and Eratosthenes believed that Menelaus had sailed over this narrow passage, which is now the Isthmus of ''Suez''. When the waters of the Euxine forced a passage into the Mediterranean (''vid.'' Cyaneæ), the great influx of water opened another outlet for itself through what were called by the ancients the Pillars of Hercules, Spain and Africa having been previously joined. In this tremendous convulsion the ancient land of Lectonia is thought to have been inundated, and to have sunk in the sea, leaving merely the islands of the Archipelago, its mountain-tops, to attest its former existence. According to Diodorus Siculus (5, 47), the inhabitants of Samothrace had a tradition that a great part of their island, as well as of Asia, was ravaged and laid under water by this inundation, and that, in fishing near their island, fragments of temples and other buildings were frequently rescued from the waves. (Compare ''Diod. Sic.'', 5, 82.—''Strab.'', 85.—''Plat.'', ''de Leg.'', 3, p. 677, ''Opp.'', ''ed. Bip.'', vol. 8, p. 106.—''Plin.'', 2, 80.—''Philon.'', ''de Mund. non corrupt.'', p. 959.—''Lyell’s Principles of Geology'', vol. 1, p. 25, ''seqq''.)—Before bringing the present article to a close, it may not be amiss to enter more fully into one part of the subject, on which we merely touched at the commencement, the different appellations, namely, which have been given to this sea. Herodotus, as we have already remarked, calls it “this sea,” τήνδε τὴν θάλασσαν (4, 39.—Compare ''Aristot''., ''Meteor''., 2, 2.—''Appian'', ''Schweigh. ad Præf''., c. 1.—''Wesseling'', ''ad Diod. Sic''., 4, 18). Polybius, ἡ ἔσω θάλασσα (3,<noinclude><references/></noinclude>"
+}

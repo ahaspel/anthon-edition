@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 259,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n258",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n258",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1390,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2716,
+     238
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     238,
+     1404,
+     1281
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1281,
+     1404,
+     1927
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1927,
+     1404,
+     2895
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2895,
+     1404,
+     3973
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3973,
+     1404,
+     4434
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     218,
+     2716,
+     1223
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     1223,
+     2716,
+     2309
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     2309,
+     2716,
+     3388
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3388,
+     2716,
+     4434
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AUL||AUR}}",
+   "c1s1": "pare ''Dio Cass.'', 53, 16.) And hence, as Gronovius correctly remarks, the term in question contains θεῖόν τι, “something of a divine nature.” The Greeks, moreover, rendered ''Augustus'' into their language by Σεβαστός, which Dio Cassius (''l. c.'') explains by σεπτός. (''Creuzer'', ''Röm. Antiq.'', p. 292, ''seqq.'')\n\n{{sc|Aviānus}}, Flavius, a Latin versifier of Æsopic fables, forty-two in number. The measure adopted by him is the elegiac. According to Cannegieter, one of his editors, Avianus flourished about 160 A.D. (''Henric. Canneg. de ætate'', &c., ''Flav. Aviani Dissertatio'', p. 231, ''seqq.'') This opinion, however, is rendered altogether untenable by the inferior character of the Latinity, which Cannegieter endeavours, though unsuccessfully, to defend. Avianus would seem to have lived in the reign of Theodosius, long after the date assigned by the scholar just mentioned. His work is dedicated to a certain Theodosius, supposed to have been the grammarian Macrobius Theodosius. The fables of Avianus",
+   "c1s2": "are sometimes erroneously ascribed to Avienus. The best editions of Avianus are, that of Cannegieter, ''Amstelod.'', 1731, 8vo, and that of Nodell, ''Amstelod.'', 1787, 8vo. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 317.)\n\n{{sc|Aviēnus}}, Rufus Festus, a Roman poet, whose age and country have both been disputed. St. Jerome speaks of him as of a recent writer (''in Epist. ad Titum'', v. 12), and we can scarcely, therefore, with Crinitus, place him in the reign of Dioclesian. (''Crinit.'', ''de poet. Lat.'', c. 80.) The death of Jerome happened A.D. 420, in his ninety-first year: on the supposition, therefore, that Avienus flourished about the middle of that",
+   "c1s3": "father’s protracted life, we may assign him to about A.D. 370, or the period of Valentinian, Valens, and Gratian. Tradition or conjecture has made him a Spaniard by birth; but this opinion is unsupported by written testimony, and even contradicted, if the inscription found in the Cæsarian Villa refer to this poet, which there seems small reason to doubt. From this we learn that he was the son of Musonius Avienus, or the son of Avienus and descendant of Musonius, accordingly as we punctuate the first line (“''Festus Musonî soboles prolesque Avieni''”); that he was born at Vulsinii in Etruria; that he resided at Rome; that he was twice proconsul, and the author of many poetical pieces. The same inscription contradicts the notion, too precipitately grounded on some vague expressions in his writings, that he was a Christian; for it is nothing else than a religious address to the goddess Nortia, the Fortune of the Etrurians. The extant",
+   "c1s4": "and acknowledged works of this poet are versions of the Φαινόμενα of Aratus, and the Περιήγησις of Dionysius; and a portion of a poem “''De Ora Maritima'',” which includes, with some digressions, the coast between Cadiz and Marseilles. The other poems generally believed to be the work of Avienus are, an Epistle to Flavianus Myrmecius, an elegiac piece “''de Cantu Sirenum'',” and some verses addressed to the author’s friends from the country. A poem “''de urbibus Hispaniæ Mediterraneis'',” is cited by some Spanish writers as the production of Avienus (''Nicolaus Antonius'', ''Bibl. Vet. Hisp.'', 2, 9), but it is generally supposed to be the forgery of a Jesuit of Toledo. Servius (''ad Virg.'', ''Æn.'', 10, 272–388) ascribes to Avienus iambic versions of the narrative of Virgil and the history of Livy; which observation of the grammarian, together with a consideration of the genius and habits of this poet, renders it not altogether improbable that he is the author of a very curious and spirited Latin Epitome of the Iliad, which has reached us, and which",
+   "c1s5": "throws some light on the poetical history of the time.—The best edition of Avienus is that of Wernsdorff, in the ''Poetæ Latini Minores'', vol. 5, pt. 2, ''Helmstad.'', 1791, 12mo. (''Encyclop. Metropol.'', ''Div.'' 3, vol. 2, p. 575, ''seq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 185, ''seqq.'')\n\n{{sc|Aulerci}}. Under this name are reckoned three",
+   "c2s1": "nations of Gaul. I. The Aulerci Brannovices, contiguous to the Ædui, and subject to them, answering to what is now ''le Briennois''. (''Cæs.'', ''B. G.'', 7, 75.)—II. The Aulerci Cenomani, situate between the Sarta or ''Sarthe'', and the Lædus, two of the northern branches of the Liger. Their country is now the Department ''de la Sarthe''. (''Cæs.'', ''B. G.'', 7, 75.)—III. The Aulerci Eburovices, on the left bank of the Sequana or ''Seine'', below Lutetia or ''Paris'', answering now to the Department ''de l’Eure''. (''Cæs.'', ''B. G.'', 3, 17.)\n\n{{sc|Aulētes}}, the surname of one of the Ptolemies, father of Cleopatra. The appellation is a Greek one, meaning “flute-player” (Αὐλητής), and was given him on account of his excellence in playing upon the flute, or, more correctly speaking, pipe.\n\n{{sc|Aulis}}, a town of Bœotia, on the shores of the Euripus, and nearly opposite to Chalcis. It is celebrated as being the rendezvous of the Grecian fleet when",
+   "c2s2": "about to sail for Troy, and as the place where they were so long detained by adverse winds. (''Vid.'' Iphigenia.) Strabo (403) remarks, that, as the harbour of Aŭlis could not contain more than fifty ships, the Grecian fleet must have assembled in the neighbouring port of Bathys, which was much more extensive. From Xenophon we learn, that, when Agesilaus was on the point of setting out for Asia Minor, to carry on the war against Persia, he had intended to offer up sacrifice at Aulis, but was opposed in this design by the Bœotarchs, who appeared in the midst of the ceremony with an armed force. (''Hist. Gr.'', 3, 4, 4.) Livy says the distance between Aulis and Chalcis was three miles. (''Liv.'', 45, 27.) Pausanias (9, 19) reports, that the temple of Diana still existed when he visited Aulis, but that the inhabitants of the place were few, and those chiefly potters. (''Cramer’s Ancient Greece'', vol. 2, p. 262, ''seqq.'')\n\n{{sc|Aulon}}, I. a fertile ridge and valley near Tarentum, in Southern Italy, the wine of which equalled the Fa-",
+   "c2s3": "lernian in the opinion of Horace. (''Horat.'', ''Od.'', 2, 6, 18.)—II. A valley of Palestine, extending along the banks of Jordan, called also Magnus Campus.—III. Another in Syria, between the ridges of Libanus and Antilibanus.—IV. A district and city of Messenia, bordering on Triphylia and part of Arcadia, being separated from these two by the Neda. (''Strab.'', 350.—''Steph. Byz.'', ''s. v.'')\n\n{{sc|Aulus}}, I. A prænomen common among the Romans.—II. Gellius. (''Vid.'' Gellius.)\n\n{{sc|Aurelia Lex}}, was enacted A.U.C. 683, and ordained that ''judices'' or jurymen should be chosen from the Senators, Equites, and Tribuni Ærarii.—Another, A.U.C. 678. It abrogated a clause of the Lex Cornelia, and permitted the tribunes to hold other offices after the expiration of the tribuneship.\n\n{{sc|Aureliāni}}. ''Vid.'' Genabum.\n\n{{sc|Aureliānus}}, I. (Lucius Domitius) an emperor of Rome, distinguished for his military abilities and stern severity of character, was the son of a peasant in the",
+   "c2s4": "territory of Sirmium, in Illyria. His father occupied a small farm, the property of Aurelius, a rich senator. The son enlisted in the troops as a common soldier, successively rose to the rank of centurion, tribune, prefect of a legion, inspector of the camp, general, or, as it was then called, duke of a frontier; and at length, during the Gothic war, exercised the important office of commander-in-chief of the cavalry. In every station he distinguished himself by matchless valour, rigid discipline, and successful conduct. Theoclius, as quoted in the Augustan history (p. 211), affirms, that in one day he killed forty-eight Sarmatians, and in several subsequent engagements nine hundred and fifty. This heroic valour was admired by the soldiers, and celebrated in their rude songs, the burden of which was “''Mille, mille, mille, occidit.''” At length Valerian II. raised him to the consulship, and his good fortune was farther favoured by a wealthy and noble marriage."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 16030,
+    "output_tokens": 4448,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AUL||AUR}}</noinclude>pare ''Dio Cass.'', 53, 16.) And hence, as Gronovius correctly remarks, the term in question contains θεῖόν τι, “something of a divine nature.” The Greeks, moreover, rendered ''Augustus'' into their language by Σεβαστός, which Dio Cassius (''l. c.'') explains by σεπτός. (''Creuzer'', ''Röm. Antiq.'', p. 292, ''seqq.'')\n\n{{sc|Aviānus}}, Flavius, a Latin versifier of Æsopic fables, forty-two in number. The measure adopted by him is the elegiac. According to Cannegieter, one of his editors, Avianus flourished about 160 A.D. (''Henric. Canneg. de ætate'', &c., ''Flav. Aviani Dissertatio'', p. 231, ''seqq.'') This opinion, however, is rendered altogether untenable by the inferior character of the Latinity, which Cannegieter endeavours, though unsuccessfully, to defend. Avianus would seem to have lived in the reign of Theodosius, long after the date assigned by the scholar just mentioned. His work is dedicated to a certain Theodosius, supposed to have been the grammarian Macrobius Theodosius. The fables of Avianus are sometimes erroneously ascribed to Avienus. The best editions of Avianus are, that of Cannegieter, ''Amstelod.'', 1731, 8vo, and that of Nodell, ''Amstelod.'', 1787, 8vo. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 317.)\n\n{{sc|Aviēnus}}, Rufus Festus, a Roman poet, whose age and country have both been disputed. St. Jerome speaks of him as of a recent writer (''in Epist. ad Titum'', v. 12), and we can scarcely, therefore, with Crinitus, place him in the reign of Dioclesian. (''Crinit.'', ''de poet. Lat.'', c. 80.) The death of Jerome happened A.D. 420, in his ninety-first year: on the supposition, therefore, that Avienus flourished about the middle of that father’s protracted life, we may assign him to about A.D. 370, or the period of Valentinian, Valens, and Gratian. Tradition or conjecture has made him a Spaniard by birth; but this opinion is unsupported by written testimony, and even contradicted, if the inscription found in the Cæsarian Villa refer to this poet, which there seems small reason to doubt. From this we learn that he was the son of Musonius Avienus, or the son of Avienus and descendant of Musonius, accordingly as we punctuate the first line (“''Festus Musonî soboles prolesque Avieni''”); that he was born at Vulsinii in Etruria; that he resided at Rome; that he was twice proconsul, and the author of many poetical pieces. The same inscription contradicts the notion, too precipitately grounded on some vague expressions in his writings, that he was a Christian; for it is nothing else than a religious address to the goddess Nortia, the Fortune of the Etrurians. The extant and acknowledged works of this poet are versions of the Φαινόμενα of Aratus, and the Περιήγησις of Dionysius; and a portion of a poem “''De Ora Maritima'',” which includes, with some digressions, the coast between Cadiz and Marseilles. The other poems generally believed to be the work of Avienus are, an Epistle to Flavianus Myrmecius, an elegiac piece “''de Cantu Sirenum'',” and some verses addressed to the author’s friends from the country. A poem “''de urbibus Hispaniæ Mediterraneis'',” is cited by some Spanish writers as the production of Avienus (''Nicolaus Antonius'', ''Bibl. Vet. Hisp.'', 2, 9), but it is generally supposed to be the forgery of a Jesuit of Toledo. Servius (''ad Virg.'', ''Æn.'', 10, 272–388) ascribes to Avienus iambic versions of the narrative of Virgil and the history of Livy; which observation of the grammarian, together with a consideration of the genius and habits of this poet, renders it not altogether improbable that he is the author of a very curious and spirited Latin Epitome of the Iliad, which has reached us, and which throws some light on the poetical history of the time.—The best edition of Avienus is that of Wernsdorff, in the ''Poetæ Latini Minores'', vol. 5, pt. 2, ''Helmstad.'', 1791, 12mo. (''Encyclop. Metropol.'', ''Div.'' 3, vol. 2, p. 575, ''seq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 185, ''seqq.'')\n\n{{sc|Aulerci}}. Under this name are reckoned three nations of Gaul. I. The Aulerci Brannovices, contiguous to the Ædui, and subject to them, answering to what is now ''le Briennois''. (''Cæs.'', ''B. G.'', 7, 75.)—II. The Aulerci Cenomani, situate between the Sarta or ''Sarthe'', and the Lædus, two of the northern branches of the Liger. Their country is now the Department ''de la Sarthe''. (''Cæs.'', ''B. G.'', 7, 75.)—III. The Aulerci Eburovices, on the left bank of the Sequana or ''Seine'', below Lutetia or ''Paris'', answering now to the Department ''de l’Eure''. (''Cæs.'', ''B. G.'', 3, 17.)\n\n{{sc|Aulētes}}, the surname of one of the Ptolemies, father of Cleopatra. The appellation is a Greek one, meaning “flute-player” (Αὐλητής), and was given him on account of his excellence in playing upon the flute, or, more correctly speaking, pipe.\n\n{{sc|Aulis}}, a town of Bœotia, on the shores of the Euripus, and nearly opposite to Chalcis. It is celebrated as being the rendezvous of the Grecian fleet when about to sail for Troy, and as the place where they were so long detained by adverse winds. (''Vid.'' Iphigenia.) Strabo (403) remarks, that, as the harbour of Aŭlis could not contain more than fifty ships, the Grecian fleet must have assembled in the neighbouring port of Bathys, which was much more extensive. From Xenophon we learn, that, when Agesilaus was on the point of setting out for Asia Minor, to carry on the war against Persia, he had intended to offer up sacrifice at Aulis, but was opposed in this design by the Bœotarchs, who appeared in the midst of the ceremony with an armed force. (''Hist. Gr.'', 3, 4, 4.) Livy says the distance between Aulis and Chalcis was three miles. (''Liv.'', 45, 27.) Pausanias (9, 19) reports, that the temple of Diana still existed when he visited Aulis, but that the inhabitants of the place were few, and those chiefly potters. (''Cramer’s Ancient Greece'', vol. 2, p. 262, ''seqq.'')\n\n{{sc|Aulon}}, I. a fertile ridge and valley near Tarentum, in Southern Italy, the wine of which equalled the Falernian in the opinion of Horace. (''Horat.'', ''Od.'', 2, 6, 18.)—II. A valley of Palestine, extending along the banks of Jordan, called also Magnus Campus.—III. Another in Syria, between the ridges of Libanus and Antilibanus.—IV. A district and city of Messenia, bordering on Triphylia and part of Arcadia, being separated from these two by the Neda. (''Strab.'', 350.—''Steph. Byz.'', ''s. v.'')\n\n{{sc|Aulus}}, I. A prænomen common among the Romans.—II. Gellius. (''Vid.'' Gellius.)\n\n{{sc|Aurelia Lex}}, was enacted A.U.C. 683, and ordained that ''judices'' or jurymen should be chosen from the Senators, Equites, and Tribuni Ærarii.—Another, A.U.C. 678. It abrogated a clause of the Lex Cornelia, and permitted the tribunes to hold other offices after the expiration of the tribuneship.\n\n{{sc|Aureliāni}}. ''Vid.'' Genabum.\n\n{{sc|Aureliānus}}, I. (Lucius Domitius) an emperor of Rome, distinguished for his military abilities and stern severity of character, was the son of a peasant in the territory of Sirmium, in Illyria. His father occupied a small farm, the property of Aurelius, a rich senator. The son enlisted in the troops as a common soldier, successively rose to the rank of centurion, tribune, prefect of a legion, inspector of the camp, general, or, as it was then called, duke of a frontier; and at length, during the Gothic war, exercised the important office of commander-in-chief of the cavalry. In every station he distinguished himself by matchless valour, rigid discipline, and successful conduct. Theoclius, as quoted in the Augustan history (p. 211), affirms, that in one day he killed forty-eight Sarmatians, and in several subsequent engagements nine hundred and fifty. This heroic valour was admired by the soldiers, and celebrated in their rude songs, the burden of which was “''Mille, mille, mille, occidit.''” At length Valerian II. raised him to the consulship, and his good fortune was farther favoured by a wealthy and noble marriage.<noinclude><references/></noinclude>"
+}

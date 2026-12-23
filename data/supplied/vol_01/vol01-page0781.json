@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 781,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n780",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n780",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1389,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2702,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     145,
+     1403,
+     1062
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1062,
+     1403,
+     2078
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2078,
+     1403,
+     3101
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3101,
+     1403,
+     4177
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4177,
+     1403,
+     4317
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     172,
+     2702,
+     1169
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     1169,
+     2702,
+     2083
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     2083,
+     2702,
+     2890
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     2890,
+     2702,
+     3961
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     3961,
+     2702,
+     4317
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUCRETIUS.||LUCRETIUS.}}",
+   "c1s1": "highly moral on account of its details, even when its systematic scope is erroneous or apparently dangerous. Notwithstanding passages which seem to echo Spinozism, and almost justify crime, the ''Essay on Man'' is rightly considered as the most moral production of the most moral among the English poets. In like manner, where shall we find exhortations more eloquent than those of Lucretius against ambition and cruelty, and luxury and lust; against all the dishonest pleasures of the body, and all the turbulent pleasures of the mind?—In versifying the philosophical system of Epicurus, Lucretius appears to have taken Empedocles as a model. All the old Grecian bards of whom we have any account prior to Homer, as Orpheus, Linus, and Musæus, are said to have written poems on the dryest and most difficult philosophical questions,",
+   "c1s2": "as cosmogony or the generation of the world. The ancients evidently considered philosophic poetry as of the highest kind, and its themes are invariably placed in the mouths of their divinest songsters. Whether Lucretius may have been indebted to any such ancient poems, still extant in his age, or to the subsequent productions of Palæphatus the Athenian, Antiochus, or Eratosthenes, who, as Suidas informs us, wrote poems on the structure of the world, it is impossible now to determine; but he seems to have availed himself considerably of the work of Empedocles. The poem of that philosopher, entitled περὶ φύσεως, and inscribed to his pupil Pausanias, was chiefly illustrative of the Pythagorean philosophy, in which he had been initiated. Aristotle speaks on the subject of the merits of Empedocles in a manner which does not seem to be perfectly consistent (''ap. Eichstädt'', ''Lucret.'', p. lxxxvii., ci., cii., ''ed. Lips.'', 1801), but we know that his poem was sufficiently",
+   "c1s3": "celebrated to be publicly recited at the Olympic games along with the works of Homer. His philosophical system was different from that of Lucretius; but he had discussed almost all the subjects on which the Roman bard afterward expatiated. In particular, Lucretius appears to have derived from his predecessor his notion of the original generation of man from the teeming earth; the production, at the beginning of the world, of a variety of defective monsters, which were not allowed to multiply their kinds; the distribution of animals according to the prevalence of one or other of the four elements over the rest in their composition; the vicissitudes of matter between life and inanimate substance; and the leading doctrine, “''mortem nihil ad nos pertinere'',” because absolute insensibility is the consequence of dissolution. If Lucretius has in any way benefited by the works of Empedocles, he has, in return, been most lavish and eloquent in his commendations. One of the most delightful features in the",
+   "c1s4": "character of the Latin poet, is the glow of admiration with which he writes of his illustrious predecessors. His eulogium of the Sicilian philosopher, which he has so happily combined with that of the country which gave him birth, affords a beautiful example of his manner of infusing into everything poetic sweetness. Ennius had translated into Latin verse the Greek poem of Epicharmus, which, from the fragments preserved, appears to have contained many speculations with regard to the productive elements of which the world is composed, as also concerning the preservative powers of nature. To the works of Ennius our poet seems to have been indebted, partly as a model for enriching the still scanty Latin language with new terms, and partly as a treasury or storehouse of words already provided. Him too he celebrates with the most ardent and unfeigned enthusiasm. These writers, Empedocles and Ennius, were probably Lucretius’ chief guides; and, though the most original of the Latin poets, many of his finest",
+   "c1s5": "passages may be traced to the Greeks. The beautiful lamentation,",
+   "c2s1": "<poem>“''Nam jam non domus accipiet te læta, neque uxor,''\n''Optuma, nec dulceis occurrent oscula nati''\n''Præripere, et tacita pectus dulcedine tangunt'',”</poem>\nis said to be translated from a dirge chanted at Athenian funerals; and the passage where he represents the feigned tortures of hell as but the workings of a guilty and unquiet spirit, is versified from an oration of Æschines against Timarchus. Notwithstanding, indeed, the nature of the subject, which gave the poet little opportunity for those descriptions of the passions and feelings which generally form the chief charm in poetry, Lucretius has succeeded in imparting to his didactic and philosophical work much of the real spirit of poetry; and if he had chosen a subject which would have afforded him greater scope for the exercise of his powers, he might have been ranked among the first of poets. Even in the work which has come down to",
+   "c2s2": "us, we find many passages which are not equalled by the best lines of any Latin poet, and which, for vigour of conception and splendour of diction, will bear a comparison with the best efforts of the poets of any age or country. In no writer does the Latin language display its majesty and stately grandeur so effectively as in Lucretius. There is a power and an energy in his descriptions that we rarely meet with in the Latin poets; and no one who has read his invocation to Venus, at the beginning of the poem, or his delineation of the Demon of Superstition and of the sacrifice of Iphigenia, that come after; or his beautiful picture of the busy pursuits of men, at the commencement of the second book, or the progress of the arts and sciences in the fifth, or his description of the plague which desolated Athens during the Peloponnesian war, at the close of the sixth, can refuse to allow Lucre-",
+   "c2s3": "tius a high rank among the poets of antiquity. In the first and second books he chiefly expounds the cosmogony, or physical part of his system; a system which had originally been founded by Leucippus, and from his time had been successively improved by Democritus and Epicurus. He establishes in these books his two great principles, that nothimg can be made from nothing, and that nothing can ever be annihilated or return to nothing; and that there is in the universe a void or space in which atoms interact. These atoms he believes to be the original component parts of all matter, as well as of animal life; and the modification or arrangement of such corpuscles occasions, according to him, the whole difference in substances. It cannot be denied, that in these two books",
+   "c2s4": "particularly (but the observation is in some degree applicable to the whole poem), there are many barren tracts, many physiological, meteorological, and geological details, which are at once too incorrect for the philosophical, and too dry and abstract for the general reader. It is wonderful, however, how he contrives, by the beauty of his images, to give a picturesque colouring and illustration to the most unpromising topics. In spite, however, of the power of Lucretius, it was impossible, from the very nature of his subject, but that some portions would prove altogether unsusceptible of poetic embellishment. Yet it may be doubted whether these intractable passages, by the charms of contrast, do not add, like deserts to oases in their bosom, an additional deliciousness in proportion to their own sterility. The philosophical analysis, too, employed by Lucretius, impresses the mind with the conviction that the poet is a profound thinker, and adds great force to his moral reflections. It is his bold and fearless manner, however, that most of all",
+   "c2s5": "produces a powerful effect. While in other writers the eulogy of virtue seems in some sort to partake of the nature of a sermon, to be a conventional language, and words of course, we listen to Lucretius as to one who will fearlessly speak out; who has shut his ears to the murmurs of Acheron; and who, if he eulogizes"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15583,
+    "output_tokens": 2848,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUCRETIUS.||LUCRETIUS.}}</noinclude>highly moral on account of its details, even when its systematic scope is erroneous or apparently dangerous. Notwithstanding passages which seem to echo Spinozism, and almost justify crime, the ''Essay on Man'' is rightly considered as the most moral production of the most moral among the English poets. In like manner, where shall we find exhortations more eloquent than those of Lucretius against ambition and cruelty, and luxury and lust; against all the dishonest pleasures of the body, and all the turbulent pleasures of the mind?—In versifying the philosophical system of Epicurus, Lucretius appears to have taken Empedocles as a model. All the old Grecian bards of whom we have any account prior to Homer, as Orpheus, Linus, and Musæus, are said to have written poems on the dryest and most difficult philosophical questions, as cosmogony or the generation of the world. The ancients evidently considered philosophic poetry as of the highest kind, and its themes are invariably placed in the mouths of their divinest songsters. Whether Lucretius may have been indebted to any such ancient poems, still extant in his age, or to the subsequent productions of Palæphatus the Athenian, Antiochus, or Eratosthenes, who, as Suidas informs us, wrote poems on the structure of the world, it is impossible now to determine; but he seems to have availed himself considerably of the work of Empedocles. The poem of that philosopher, entitled περὶ φύσεως, and inscribed to his pupil Pausanias, was chiefly illustrative of the Pythagorean philosophy, in which he had been initiated. Aristotle speaks on the subject of the merits of Empedocles in a manner which does not seem to be perfectly consistent (''ap. Eichstädt'', ''Lucret.'', p. lxxxvii., ci., cii., ''ed. Lips.'', 1801), but we know that his poem was sufficiently celebrated to be publicly recited at the Olympic games along with the works of Homer. His philosophical system was different from that of Lucretius; but he had discussed almost all the subjects on which the Roman bard afterward expatiated. In particular, Lucretius appears to have derived from his predecessor his notion of the original generation of man from the teeming earth; the production, at the beginning of the world, of a variety of defective monsters, which were not allowed to multiply their kinds; the distribution of animals according to the prevalence of one or other of the four elements over the rest in their composition; the vicissitudes of matter between life and inanimate substance; and the leading doctrine, “''mortem nihil ad nos pertinere'',” because absolute insensibility is the consequence of dissolution. If Lucretius has in any way benefited by the works of Empedocles, he has, in return, been most lavish and eloquent in his commendations. One of the most delightful features in the character of the Latin poet, is the glow of admiration with which he writes of his illustrious predecessors. His eulogium of the Sicilian philosopher, which he has so happily combined with that of the country which gave him birth, affords a beautiful example of his manner of infusing into everything poetic sweetness. Ennius had translated into Latin verse the Greek poem of Epicharmus, which, from the fragments preserved, appears to have contained many speculations with regard to the productive elements of which the world is composed, as also concerning the preservative powers of nature. To the works of Ennius our poet seems to have been indebted, partly as a model for enriching the still scanty Latin language with new terms, and partly as a treasury or storehouse of words already provided. Him too he celebrates with the most ardent and unfeigned enthusiasm. These writers, Empedocles and Ennius, were probably Lucretius’ chief guides; and, though the most original of the Latin poets, many of his finest passages may be traced to the Greeks. The beautiful lamentation,\n<poem>“''Nam jam non domus accipiet te læta, neque uxor,''\n''Optuma, nec dulceis occurrent oscula nati''\n''Præripere, et tacita pectus dulcedine tangunt'',”</poem>\nis said to be translated from a dirge chanted at Athenian funerals; and the passage where he represents the feigned tortures of hell as but the workings of a guilty and unquiet spirit, is versified from an oration of Æschines against Timarchus. Notwithstanding, indeed, the nature of the subject, which gave the poet little opportunity for those descriptions of the passions and feelings which generally form the chief charm in poetry, Lucretius has succeeded in imparting to his didactic and philosophical work much of the real spirit of poetry; and if he had chosen a subject which would have afforded him greater scope for the exercise of his powers, he might have been ranked among the first of poets. Even in the work which has come down to us, we find many passages which are not equalled by the best lines of any Latin poet, and which, for vigour of conception and splendour of diction, will bear a comparison with the best efforts of the poets of any age or country. In no writer does the Latin language display its majesty and stately grandeur so effectively as in Lucretius. There is a power and an energy in his descriptions that we rarely meet with in the Latin poets; and no one who has read his invocation to Venus, at the beginning of the poem, or his delineation of the Demon of Superstition and of the sacrifice of Iphigenia, that come after; or his beautiful picture of the busy pursuits of men, at the commencement of the second book, or the progress of the arts and sciences in the fifth, or his description of the plague which desolated Athens during the Peloponnesian war, at the close of the sixth, can refuse to allow Lucretius a high rank among the poets of antiquity. In the first and second books he chiefly expounds the cosmogony, or physical part of his system; a system which had originally been founded by Leucippus, and from his time had been successively improved by Democritus and Epicurus. He establishes in these books his two great principles, that nothimg can be made from nothing, and that nothing can ever be annihilated or return to nothing; and that there is in the universe a void or space in which atoms interact. These atoms he believes to be the original component parts of all matter, as well as of animal life; and the modification or arrangement of such corpuscles occasions, according to him, the whole difference in substances. It cannot be denied, that in these two books particularly (but the observation is in some degree applicable to the whole poem), there are many barren tracts, many physiological, meteorological, and geological details, which are at once too incorrect for the philosophical, and too dry and abstract for the general reader. It is wonderful, however, how he contrives, by the beauty of his images, to give a picturesque colouring and illustration to the most unpromising topics. In spite, however, of the power of Lucretius, it was impossible, from the very nature of his subject, but that some portions would prove altogether unsusceptible of poetic embellishment. Yet it may be doubted whether these intractable passages, by the charms of contrast, do not add, like deserts to oases in their bosom, an additional deliciousness in proportion to their own sterility. The philosophical analysis, too, employed by Lucretius, impresses the mind with the conviction that the poet is a profound thinker, and adds great force to his moral reflections. It is his bold and fearless manner, however, that most of all produces a powerful effect. While in other writers the eulogy of virtue seems in some sort to partake of the nature of a sermon, to be a conventional language, and words of course, we listen to Lucretius as to one who will fearlessly speak out; who has shut his ears to the murmurs of Acheron; and who, if he eulogizes<noinclude><references/></noinclude>"
+}

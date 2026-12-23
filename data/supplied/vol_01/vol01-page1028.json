@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1028,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1027",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1027",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     89,
+     2,
+     2716,
+     223
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     213,
+     1396,
+     1210
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     1210,
+     1396,
+     2288
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     2288,
+     1396,
+     3255
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     3255,
+     1396,
+     4223
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     89,
+     4223,
+     1396,
+     4385
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     223,
+     2716,
+     1310
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1310,
+     2716,
+     1849
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1849,
+     2716,
+     2826
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     2826,
+     2716,
+     3686
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     3686,
+     2716,
+     4385
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PERSIA.||PERSIA.}}",
+   "c1s1": "is generally conceded, however, that the Bactrians, Medes, and Persians bore at first the common name of ''Arii'', which recalls to mind that of ''Iran;'' but with respect to the primitive country of these ''Arii'' there is little unanimity of opinion. Some make them to have come from Caucasus; others seek for their earliest settlement among the mountains to the northeast of India, and, it must be confessed, with great probability. Görres persists in his hypothesis of making the Assyrians, Medes, and Persians to have descended from the chain of Caucasus, speaking the same language, and forming one and the same race; and to this race, thus combined, he assigns a great monarchy of Iran, extending from Caucasus to the Himmalayan Mountains. He brings together and compares with each other the names ''Iran'', ''Aria'', ''Aturia'', ''Assyria'', ''Assur'', &c., and appears to identify ''Shem'' with ''Djem'' or ''Djemschid'', the first mythic chief of this early em-",
+   "c1s2": "pire. (''Mythengesch.'', vol. 1, p. 213, ''seqq.''—Compare ''Schah. Nameh'', ''Einleit.'', p. vi., ''seqq.'') Another system has been more recently started by Rhode, and has been developed with great ability. According to this writer, the Bactrians, Medes, and Persians composed the common and primitive Iran, speaking the Zend language or its different dialects, and coming originally from ''Eeriene Veedjo'', and from Mount ''Albordj'', which he finds near the sources of the Oxus and the mountains to the north of India, the names of which were transferred in a later age to Caucasus and Armenia. The arguments adduced by this writer in support of his hypothesis are drawn from the Zend books, and in particular from the Vendidad, at the commencement of which latter work an account is given of the creation, or, as Rhode expresses it, of the successive inhabitings of various countries, and in the number of which we find, after ''Eeriene Veedjo'', ''Soghdo'' (Sogdiana), ''Moore'' (Merou), ''Bakhdi'' (probably ''Balk''), ''Nevæ'' (Nysa), ''Haroiou'' (Herat), &c. Rhode",
+   "c1s3": "sees in this enumeration an ancient tradition respecting the migrations of a race, for a long period of nomadic habits, who kept moving on gradually towards the south, under the conduct of Djemschid, as far as ''Ver'' or ''Var'', a delightful country, where they finally established themselves, and where Djemschid built a city and palace, ''Var-Djemsgherd'', which Rhode, after Herder, takes for Persia proper (''Persis'') or ''Pars'', with its capital Persepolis, identifying at the same time Achæmenes with Djemschid. M. Von Hammer adopts, in general, this opinion of Rhode in regard to the geography of the Vendidad, with the exception of the last point. He thinks that ''Ver'' and ''Var-Djemschid'' cannot be ''Pars'' or ''Fars'' and Persepolis, but the country more to the north, where are at the present day ''Damaghan'' and ''Kaswin'', and where stood in former days Hecatompylos, the true city of Djemschid. The celebrated traveller and Orientalist, Sir W. Ouse-",
+   "c1s4": "ly, without identifying ''Var'' and ''Pars'' as Rhode does, inclines, nevertheless, to the belief that it is to Persepolis, its edifices, and the plain in which it is situated, that the Zend-Avesta refers under the names already mentioned, as well as under that of ''Djemkand.'' Without presuming to offer any opinion on this disputed point, we may take the liberty of remarking, that the Greeks themselves speak of the ''Arii'' as a large family of nations, to which the Magi, and, in general, all the Median tribes or castes were considered as belonging. (Μαγοὶ δὲ καὶ πᾶν τὸ Ἄρειον γένος.—''Damasc.'', ''ap. Wolf'', ''Anecd. Græc.'', 3, p. 259.—Compare ''Herod.'', 7, 62, and 1, 101.) The Persians called their ancient heroes Ἀρταῖοι (''Herod.'', 7, 61.—''Id.'', 6, 98.—''Hellanic.'', ''ap. Steph. Byz.'', ''s.v.'' Ἀρταῖα), and ''Artaxerxes'' is said to signify, as an appellation, “a great warrior,” and to be compounded of ''Art'' or ''Ard'', “strong,” and the Zendic ''Khshetra'', “a warrior,” which is almost iden-",
+   "c1s5": "tical in form with the Sanscrit ''Arta-Kchatryia.'' Moreover, the terms ''Arii'' and ''Aria'' or ''Ariana'', together",
+   "c2s1": "with ''Artæa'' and ''Ari'' or ''Eeri'' (a root found in various Zendic terms, such as ''Ariema'', ''Eeriene'', ''Eeriemeno'', ''Eeriene-Veedjo'', &c.), re-appear in the ''Aryas'' and ''Aria-Verta'' of the Sanscrit books, “the illustrious,” and “the land of the illustrious,” or “of heroes.” (Compare the Greek Ἥρωες, a word of the same origin.) All these analogies, joined to the striking resemblance between the Zend, the Parsi, and the Sanscrit, point to a primitive race of one and the same origin, speaking at first one and the same language, but subsequently divided into various nations and dialects. The tribes in Bactriana and the neighbouring country, continuing to dwell in the neighbourhood of the parent source, remained more faithful than others to the ancient name and language. Other tribes moved off in a southeast direction, and towards the region of Caucasus, whither they transported with them the names of both ''Albordj'' and ''Ariema'' (''Armenia''). Hence we have both Eastern and Western ''Arii'', and these last became in time a separate nation, the Medes, known to the Hindus",
+   "c2s2": "under the name of ''Pahlavas'' (''Pehlavan'' is “a hero” in Firdousi), which recalls to mind the ''Pehlvi'', their language, the fruit of their intermixture with people of another race. Finally, the Persians, the antiquity of whose name (''Parsi'', “the clear,” “the pure,” “the brilliant,” “the inhabitants of the country of light”), as well as their idiom, worship, and traditions, would seem to indicate a close and long-continued connexion with the first branch, established themselves, we know not at what epoch, in the country of ''Pares'' or ''Pars'',",
+   "c2s3": "which became, in the time of Cyrus, the centre of an empire, that recalled to mind in some degree the fabulous sway of his great progenitor Djemschid. (''Rhode'', ''Heilige Sage'', p. 60, ''seqq.''—''Id.'', ''über Alter.'', &c., p. 18, ''seqq.''—''Von Hammer'', ''Heidelb. Jahrb.'', 1823, p. 84, ''seqq.''—''Ousely’s Travels'', vol. 2, p. 305, ''seqq.''—''F. Von Schlegel'', ''Wien. Jahrb.'', vol. 8, p. 458, ''seqq.''—''D’Anquetil'', ''Zend-Avesta'', vol. 1, p. 2, 263, ''seqq.''; vol. 2, p. 408.—''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 2, p. 677, ''seqq.'')—According to the Pehlvi traditions, the first dynasty in Iran was that of the Pischdadians. ''Keïoumaratz'', say the same legends, was the first who governed in the world. He lived a thousand years, and reigned thirty. Covered with the skin of a tiger, he descended from the mountains and taught men the use of vestments and more nutritive food. Abriman, the genius of evil, sent a demon to attack him. ''Siamek'', the son of Keïoumaratz, was slain in",
+   "c2s4": "the conflict. ''Houcheng'' avenged the death of his father. He came to the throne at the age of forty years. He reigned with justice, taught men the art of cultivating and sowing the fields, and made them acquainted with the use of grain. Meeting, on one occasion, a monster in a forest, he seized an enormous stone to attack him; the stone, striking against a rock, flew into a thousand pieces, and fire was discovered. With the aid of this element he invented the art of working metals: he thus formed the pincers, the saw, and the hammer. He directed also the courses of rivers, and constructed canals. He taught his subjects, moreover, the art of raising cattle and of substituting woollen stuffs for the skins of animals. ''Theioumouratz'', son of Houcheng, succeeded. He was the first that pursued the chase with the onca and the falcon, and",
+   "c2s5": "taught music to men. An angel, sent from heaven, presented him with a lance and horse, to combat and subdue the evil spirits. He gave them battle at the head of the Iranians, completely defeated them, and took a great number prisoners. These begged for life, and, in return for the boon, taught him writing and the elements of knowledge. ''Theioumouratz'', the conqueror of these demons, reigned thirty years. He was succeeded by his son ''Djemschid.'' The birds, and the ''peris'' or good spirits, obeyed him. He invented the cuirass, precious stuffs, and the art of embroidery. He built the city of Var Djemschid, divided his sub-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15313,
+    "output_tokens": 3925,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PERSIA.||PERSIA.}}</noinclude>is generally conceded, however, that the Bactrians, Medes, and Persians bore at first the common name of ''Arii'', which recalls to mind that of ''Iran;'' but with respect to the primitive country of these ''Arii'' there is little unanimity of opinion. Some make them to have come from Caucasus; others seek for their earliest settlement among the mountains to the northeast of India, and, it must be confessed, with great probability. Görres persists in his hypothesis of making the Assyrians, Medes, and Persians to have descended from the chain of Caucasus, speaking the same language, and forming one and the same race; and to this race, thus combined, he assigns a great monarchy of Iran, extending from Caucasus to the Himmalayan Mountains. He brings together and compares with each other the names ''Iran'', ''Aria'', ''Aturia'', ''Assyria'', ''Assur'', &c., and appears to identify ''Shem'' with ''Djem'' or ''Djemschid'', the first mythic chief of this early empire. (''Mythengesch.'', vol. 1, p. 213, ''seqq.''—Compare ''Schah. Nameh'', ''Einleit.'', p. vi., ''seqq.'') Another system has been more recently started by Rhode, and has been developed with great ability. According to this writer, the Bactrians, Medes, and Persians composed the common and primitive Iran, speaking the Zend language or its different dialects, and coming originally from ''Eeriene Veedjo'', and from Mount ''Albordj'', which he finds near the sources of the Oxus and the mountains to the north of India, the names of which were transferred in a later age to Caucasus and Armenia. The arguments adduced by this writer in support of his hypothesis are drawn from the Zend books, and in particular from the Vendidad, at the commencement of which latter work an account is given of the creation, or, as Rhode expresses it, of the successive inhabitings of various countries, and in the number of which we find, after ''Eeriene Veedjo'', ''Soghdo'' (Sogdiana), ''Moore'' (Merou), ''Bakhdi'' (probably ''Balk''), ''Nevæ'' (Nysa), ''Haroiou'' (Herat), &c. Rhode sees in this enumeration an ancient tradition respecting the migrations of a race, for a long period of nomadic habits, who kept moving on gradually towards the south, under the conduct of Djemschid, as far as ''Ver'' or ''Var'', a delightful country, where they finally established themselves, and where Djemschid built a city and palace, ''Var-Djemsgherd'', which Rhode, after Herder, takes for Persia proper (''Persis'') or ''Pars'', with its capital Persepolis, identifying at the same time Achæmenes with Djemschid. M. Von Hammer adopts, in general, this opinion of Rhode in regard to the geography of the Vendidad, with the exception of the last point. He thinks that ''Ver'' and ''Var-Djemschid'' cannot be ''Pars'' or ''Fars'' and Persepolis, but the country more to the north, where are at the present day ''Damaghan'' and ''Kaswin'', and where stood in former days Hecatompylos, the true city of Djemschid. The celebrated traveller and Orientalist, Sir W. Ousely, without identifying ''Var'' and ''Pars'' as Rhode does, inclines, nevertheless, to the belief that it is to Persepolis, its edifices, and the plain in which it is situated, that the Zend-Avesta refers under the names already mentioned, as well as under that of ''Djemkand.'' Without presuming to offer any opinion on this disputed point, we may take the liberty of remarking, that the Greeks themselves speak of the ''Arii'' as a large family of nations, to which the Magi, and, in general, all the Median tribes or castes were considered as belonging. (Μαγοὶ δὲ καὶ πᾶν τὸ Ἄρειον γένος.—''Damasc.'', ''ap. Wolf'', ''Anecd. Græc.'', 3, p. 259.—Compare ''Herod.'', 7, 62, and 1, 101.) The Persians called their ancient heroes Ἀρταῖοι (''Herod.'', 7, 61.—''Id.'', 6, 98.—''Hellanic.'', ''ap. Steph. Byz.'', ''s.v.'' Ἀρταῖα), and ''Artaxerxes'' is said to signify, as an appellation, “a great warrior,” and to be compounded of ''Art'' or ''Ard'', “strong,” and the Zendic ''Khshetra'', “a warrior,” which is almost identical in form with the Sanscrit ''Arta-Kchatryia.'' Moreover, the terms ''Arii'' and ''Aria'' or ''Ariana'', together with ''Artæa'' and ''Ari'' or ''Eeri'' (a root found in various Zendic terms, such as ''Ariema'', ''Eeriene'', ''Eeriemeno'', ''Eeriene-Veedjo'', &c.), re-appear in the ''Aryas'' and ''Aria-Verta'' of the Sanscrit books, “the illustrious,” and “the land of the illustrious,” or “of heroes.” (Compare the Greek Ἥρωες, a word of the same origin.) All these analogies, joined to the striking resemblance between the Zend, the Parsi, and the Sanscrit, point to a primitive race of one and the same origin, speaking at first one and the same language, but subsequently divided into various nations and dialects. The tribes in Bactriana and the neighbouring country, continuing to dwell in the neighbourhood of the parent source, remained more faithful than others to the ancient name and language. Other tribes moved off in a southeast direction, and towards the region of Caucasus, whither they transported with them the names of both ''Albordj'' and ''Ariema'' (''Armenia''). Hence we have both Eastern and Western ''Arii'', and these last became in time a separate nation, the Medes, known to the Hindus under the name of ''Pahlavas'' (''Pehlavan'' is “a hero” in Firdousi), which recalls to mind the ''Pehlvi'', their language, the fruit of their intermixture with people of another race. Finally, the Persians, the antiquity of whose name (''Parsi'', “the clear,” “the pure,” “the brilliant,” “the inhabitants of the country of light”), as well as their idiom, worship, and traditions, would seem to indicate a close and long-continued connexion with the first branch, established themselves, we know not at what epoch, in the country of ''Pares'' or ''Pars'', which became, in the time of Cyrus, the centre of an empire, that recalled to mind in some degree the fabulous sway of his great progenitor Djemschid. (''Rhode'', ''Heilige Sage'', p. 60, ''seqq.''—''Id.'', ''über Alter.'', &c., p. 18, ''seqq.''—''Von Hammer'', ''Heidelb. Jahrb.'', 1823, p. 84, ''seqq.''—''Ousely’s Travels'', vol. 2, p. 305, ''seqq.''—''F. Von Schlegel'', ''Wien. Jahrb.'', vol. 8, p. 458, ''seqq.''—''D’Anquetil'', ''Zend-Avesta'', vol. 1, p. 2, 263, ''seqq.''; vol. 2, p. 408.—''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 2, p. 677, ''seqq.'')—According to the Pehlvi traditions, the first dynasty in Iran was that of the Pischdadians. ''Keïoumaratz'', say the same legends, was the first who governed in the world. He lived a thousand years, and reigned thirty. Covered with the skin of a tiger, he descended from the mountains and taught men the use of vestments and more nutritive food. Abriman, the genius of evil, sent a demon to attack him. ''Siamek'', the son of Keïoumaratz, was slain in the conflict. ''Houcheng'' avenged the death of his father. He came to the throne at the age of forty years. He reigned with justice, taught men the art of cultivating and sowing the fields, and made them acquainted with the use of grain. Meeting, on one occasion, a monster in a forest, he seized an enormous stone to attack him; the stone, striking against a rock, flew into a thousand pieces, and fire was discovered. With the aid of this element he invented the art of working metals: he thus formed the pincers, the saw, and the hammer. He directed also the courses of rivers, and constructed canals. He taught his subjects, moreover, the art of raising cattle and of substituting woollen stuffs for the skins of animals. ''Theioumouratz'', son of Houcheng, succeeded. He was the first that pursued the chase with the onca and the falcon, and taught music to men. An angel, sent from heaven, presented him with a lance and horse, to combat and subdue the evil spirits. He gave them battle at the head of the Iranians, completely defeated them, and took a great number prisoners. These begged for life, and, in return for the boon, taught him writing and the elements of knowledge. ''Theioumouratz'', the conqueror of these demons, reigned thirty years. He was succeeded by his son ''Djemschid.'' The birds, and the ''peris'' or good spirits, obeyed him. He invented the cuirass, precious stuffs, and the art of embroidery. He built the city of Var Djemschid, divided his sub-<noinclude><references/></noinclude>"
+}

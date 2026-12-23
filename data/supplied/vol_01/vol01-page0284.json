@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 284,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n283",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n283",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1349,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     50,
+     0,
+     2716,
+     205
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     198,
+     1383,
+     1201
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     1201,
+     1383,
+     1688
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     1688,
+     1383,
+     2769
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     2769,
+     1383,
+     3737
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     3737,
+     1383,
+     4378
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     205,
+     2716,
+     1304
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     1304,
+     2716,
+     2338
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     2338,
+     2716,
+     3418
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     3418,
+     2716,
+     4378
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|BRI||BRI}}",
+   "c1s1": "given to Hecate, and chiefly employed to denote her terrific appearance, especially when she came summoned by magic arts. Apollonius describes her as having her head surrounded by serpents twining through branches of oak, while torches flamed in her hands, and the infernal dogs howled around her. (''Apoll. R.'', 3, 1214, ''seqq.'')\n\n{{sc|Brisēis}}, a patronymic of Hippodamia, or Lyrnesseïs, daughter of Brises, high-priest of Jupiter at Pedasus in Troas. She was remarkable for her beauty, and was the wife of Mines, who was killed in the siege carried on by Achilles against Lyrnessus. From Lyrnessus the Grecian warrior brought her away captive. She was taken from him by Agamemnon, during the quarrel occasioned by the restoration of Chryseïs, but she was given back to him, when a reconciliation took place. (''Hom.'', ''Il.'', 1, 336, &c.—''Ovid'', ''A. A.'', 3, 2.—''Propert.'', 2, 8, 20, &c.)",
+   "c1s2": "¶\n{{sc|Brisēus}}, a surname of Bacchus, said to signify “the discoverer of honey.” Some derive the appellation from the nymphs called Brisæ, the nurses of the god. Cornutus, the interpreter of Persius, deduces it from ''bris'', equivalent, as he informs us, to ''jucundus''. Bochart gives a Syriac derivation, ''briz doubsa'', “a lake of honey.” (''Rolle'', ''Recherches'', &c., vol. 3, p. 390.)\n\n{{sc|Britanni}}, the inhabitants of Britain. (''Vid.'' Britannia.)",
+   "c1s3": "¶\n{{sc|Britannĭa}}, called also Albion. (''Vid.'' Albion.) An island in the Atlantic Ocean, and the largest in Europe. The Phœnicians appear to have been early acquainted with it, and to have carried on here a traffic for tin. (''Vid.'' Cassiterides.) Commercial jealousy, however, induced them to keep their discoveries a profound secret. The Carthaginians succeeded to the Phœnicians, but were equally mysterious. Avienus, in his small poem entitled ''Ora Maritima'', v. 412, makes mention of the voyages of a certain Himilco in this quarter, and professes to draw his information from the long-concealed Punic Annals. Little was known of Britain until Cæsar’s time, who invaded and endeavoured, although ineffectually, to conquer the island. After a long interval, Ostorius, in the reign of Claudius, reduced the southern part of the island, and Agricola, subsequently, in the reign of Domitian, extended the Roman dominion to the Frith of Forth and the Clyde. The whole force of the empire, although exerted to the utmost under Severus, could not, however, reduce to",
+   "c1s4": "subjection the hardy natives of the highlands. Britain continued a Roman province until A.D. 426, when the troops were in a great measure withdrawn, to assist Valentinian the Third against the Huns, and never returned. The Britains had become so enervated under the Roman yoke as to be unable to repel the incursions of the inhabitants of the north. They invoked, therefore, the aid of the Saxons, by whom they were themselves subjugated, and at length obliged to take refuge in the mountains of Wales.—The name of Britain was unknown to the Romans before the time of Cæsar. Bochart derives it from the Phœnician or Hebrew term ''Baratanac'', “the land of tin.” Others deduce the name of Britons from the Gallic ''Britti'', “painted,” in allusion to the custom on the part of the inhabitants of painting their bodies. (''Adelung'', ''Mithridates'', vol. 2, p. 50.) Britain was famous for the Roman walls built in it, of which traces remain at the",
+   "c1s5": "present day. The first was built by Agricola, A.D 79, nearly in the situation of the rampart of Hadrian, and wall of Severus mentioned below. In A.D. 81, Agricola built a line of very strong forts from the ''Frith of Forth'' to the ''Frith of Clyde.'' This, however, was insufficient to check the barbarians after his departure. In A.D. 120, therefore, Hadrian erected a famous wall from ''Boulness'' on ''Solway Frith'', to a spot a little beyond ''Newcastle upon Tyne.'' It was sixty-eight English or seventy-four Roman miles long. Twenty years after this, Lollius Urbicus, under the Emperor Anto-",
+   "c2s1": "ninus, restored the ''second'' wall of Agricola, which is commonly called the Vallum Antonini. But the greatest of all was that of Severus, begun A.D. 209, and finished the next year, and which was only a few yards north of Hadrian’s wall. It was garrisoned by ten thousand men. (''Cæs.'', ''B. G.'', 4, 21, ''seq.''—''Id. ib.'', 5, 2, &c.—''Id. ib.'', 6, 13.—''Plin.'', 4, 16.—''Mela'', 3, 6.—''Vell. Paterc.'', 2, 46, &c.)\n\n{{sc|Britannĭcus, Cæsar}} (Tiberius Claudius Germanicus), son of the Emperor Claudius and Messalina, was born a few days after the accession of his father to the throne. After the return of the emperor from his expedition to Britain, the surname of Britannicus was bestowed on both the father and son. As the eldest son of the emperor, Britannicus was the lawful heir to the empire; but Claudius was prevailed upon by his second wife, the ambitious Agrippina, to adopt Domitius Nero, her son by a former marriage, who was three years older than Britannicus, and to declare him his successor. The venal senate gave its consent.",
+   "c2s2": "In the mean time, Agrippina, under the pretext of motherly tenderness, strove to keep Britannicus as much as possible in a state of imbecility. She removed his servants, and substituted her own creatures. Sosibius, his tutor, was murdered by her contrivance. She did not permit him to appear beyond the precincts of the palace, and even kept him out of his father’s sight, under the pretence that he was insane and epileptic. Although the weak emperor showed that he penetrated the artifices of Agrippina, yet his death, which she effected by poison, prevented him from retrieving his error. Nero was proclaimed emperor, while Britannicus was kept in close confinement. In a dispute with Nero, Agrippina threatened to place Britannicus, who was then fourteen years of age, on the throne, upon which Nero caused him to be poisoned at a banquet. His funeral took place the same night. His body was burned, without any pomp, in the Campus Martius, amid a violent storm, which the",
+   "c2s3": "people regarded as announcing the anger of the gods. It is said that Nero had caused the face of his victim, already blackened with the poison, to be painted white, but that the heavy rain washed off this artificial colour, and the gleam of the lightning revealed the crime which had been confided to the bosom of the night. According to some authorities, Britannicus was naturally characterized by the same feebleness of spirit as his father, and Nero corrupted and abused his youth. They also state, that Agrippina advised his death. Racine has immortalized the name of this young prince by one of his finest tragedies. (''Tacit.'', ''Ann.'', 11, 11.—''Id. ib.'', 12, 2.—''Id. ib.'', 12, 25, ''et'' 41.—''Id. ib.'', 13, 16.—''Encyclop. Americ.'', vol. 2, p. 275, ''seqq.''—''Biogr. Univ.'', vol. 5, p. 627, ''seqq.'')\n\n{{sc|Britomartis}}, a Cretan nymph, daughter of Jupiter and Charme, and a favourite companion of Diana. Minos, falling in love with her, pursued her for the space of nine months, the nymph at times concealing herself from him amid the trees, at times among the reeds",
+   "c2s4": "and sedge of the marshes. At length, being nearly overtaken by him, she sprang from a cliff into the sea, where she was saved in the nets (δίκτυα) of some fishermen. The Cretans afterward worshipped her as a goddess, under the name of ''Dictynna'', from the above circumstance, which was also assigned as the reason for the cliff from which she threw herself being called Dictæon. At the rites sacred to her, wreaths of pine or lentisk were used instead of myrtle, as a branch of the latter had caught her garments, and impeded her flight. Leaving Crete, Britomartis then sailed for Ægina in a boat: the boatman attempted to offer her violence, but she got to shore and took refuge in a grove on that island, where she became invisible (ἀφανῆς): hence she was worshipped in Ægina under the name of Aphæa. (''Callim.'', ''H. in Dian.'', 190, ''seqq.''—''Diod. Sic.'', 5, 76.—''Anton.'', lib. 40.—''Pausan.'', 2,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15487,
+    "output_tokens": 4296,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|BRI||BRI}}</noinclude>given to Hecate, and chiefly employed to denote her terrific appearance, especially when she came summoned by magic arts. Apollonius describes her as having her head surrounded by serpents twining through branches of oak, while torches flamed in her hands, and the infernal dogs howled around her. (''Apoll. R.'', 3, 1214, ''seqq.'')\n\n{{sc|Brisēis}}, a patronymic of Hippodamia, or Lyrnesseïs, daughter of Brises, high-priest of Jupiter at Pedasus in Troas. She was remarkable for her beauty, and was the wife of Mines, who was killed in the siege carried on by Achilles against Lyrnessus. From Lyrnessus the Grecian warrior brought her away captive. She was taken from him by Agamemnon, during the quarrel occasioned by the restoration of Chryseïs, but she was given back to him, when a reconciliation took place. (''Hom.'', ''Il.'', 1, 336, &c.—''Ovid'', ''A. A.'', 3, 2.—''Propert.'', 2, 8, 20, &c.)\n\n{{sc|Brisēus}}, a surname of Bacchus, said to signify “the discoverer of honey.” Some derive the appellation from the nymphs called Brisæ, the nurses of the god. Cornutus, the interpreter of Persius, deduces it from ''bris'', equivalent, as he informs us, to ''jucundus''. Bochart gives a Syriac derivation, ''briz doubsa'', “a lake of honey.” (''Rolle'', ''Recherches'', &c., vol. 3, p. 390.)\n\n{{sc|Britanni}}, the inhabitants of Britain. (''Vid.'' Britannia.)\n\n{{sc|Britannĭa}}, called also Albion. (''Vid.'' Albion.) An island in the Atlantic Ocean, and the largest in Europe. The Phœnicians appear to have been early acquainted with it, and to have carried on here a traffic for tin. (''Vid.'' Cassiterides.) Commercial jealousy, however, induced them to keep their discoveries a profound secret. The Carthaginians succeeded to the Phœnicians, but were equally mysterious. Avienus, in his small poem entitled ''Ora Maritima'', v. 412, makes mention of the voyages of a certain Himilco in this quarter, and professes to draw his information from the long-concealed Punic Annals. Little was known of Britain until Cæsar’s time, who invaded and endeavoured, although ineffectually, to conquer the island. After a long interval, Ostorius, in the reign of Claudius, reduced the southern part of the island, and Agricola, subsequently, in the reign of Domitian, extended the Roman dominion to the Frith of Forth and the Clyde. The whole force of the empire, although exerted to the utmost under Severus, could not, however, reduce to subjection the hardy natives of the highlands. Britain continued a Roman province until A.D. 426, when the troops were in a great measure withdrawn, to assist Valentinian the Third against the Huns, and never returned. The Britains had become so enervated under the Roman yoke as to be unable to repel the incursions of the inhabitants of the north. They invoked, therefore, the aid of the Saxons, by whom they were themselves subjugated, and at length obliged to take refuge in the mountains of Wales.—The name of Britain was unknown to the Romans before the time of Cæsar. Bochart derives it from the Phœnician or Hebrew term ''Baratanac'', “the land of tin.” Others deduce the name of Britons from the Gallic ''Britti'', “painted,” in allusion to the custom on the part of the inhabitants of painting their bodies. (''Adelung'', ''Mithridates'', vol. 2, p. 50.) Britain was famous for the Roman walls built in it, of which traces remain at the present day. The first was built by Agricola, A.D 79, nearly in the situation of the rampart of Hadrian, and wall of Severus mentioned below. In A.D. 81, Agricola built a line of very strong forts from the ''Frith of Forth'' to the ''Frith of Clyde.'' This, however, was insufficient to check the barbarians after his departure. In A.D. 120, therefore, Hadrian erected a famous wall from ''Boulness'' on ''Solway Frith'', to a spot a little beyond ''Newcastle upon Tyne.'' It was sixty-eight English or seventy-four Roman miles long. Twenty years after this, Lollius Urbicus, under the Emperor Antoninus, restored the ''second'' wall of Agricola, which is commonly called the Vallum Antonini. But the greatest of all was that of Severus, begun A.D. 209, and finished the next year, and which was only a few yards north of Hadrian’s wall. It was garrisoned by ten thousand men. (''Cæs.'', ''B. G.'', 4, 21, ''seq.''—''Id. ib.'', 5, 2, &c.—''Id. ib.'', 6, 13.—''Plin.'', 4, 16.—''Mela'', 3, 6.—''Vell. Paterc.'', 2, 46, &c.)\n\n{{sc|Britannĭcus, Cæsar}} (Tiberius Claudius Germanicus), son of the Emperor Claudius and Messalina, was born a few days after the accession of his father to the throne. After the return of the emperor from his expedition to Britain, the surname of Britannicus was bestowed on both the father and son. As the eldest son of the emperor, Britannicus was the lawful heir to the empire; but Claudius was prevailed upon by his second wife, the ambitious Agrippina, to adopt Domitius Nero, her son by a former marriage, who was three years older than Britannicus, and to declare him his successor. The venal senate gave its consent. In the mean time, Agrippina, under the pretext of motherly tenderness, strove to keep Britannicus as much as possible in a state of imbecility. She removed his servants, and substituted her own creatures. Sosibius, his tutor, was murdered by her contrivance. She did not permit him to appear beyond the precincts of the palace, and even kept him out of his father’s sight, under the pretence that he was insane and epileptic. Although the weak emperor showed that he penetrated the artifices of Agrippina, yet his death, which she effected by poison, prevented him from retrieving his error. Nero was proclaimed emperor, while Britannicus was kept in close confinement. In a dispute with Nero, Agrippina threatened to place Britannicus, who was then fourteen years of age, on the throne, upon which Nero caused him to be poisoned at a banquet. His funeral took place the same night. His body was burned, without any pomp, in the Campus Martius, amid a violent storm, which the people regarded as announcing the anger of the gods. It is said that Nero had caused the face of his victim, already blackened with the poison, to be painted white, but that the heavy rain washed off this artificial colour, and the gleam of the lightning revealed the crime which had been confided to the bosom of the night. According to some authorities, Britannicus was naturally characterized by the same feebleness of spirit as his father, and Nero corrupted and abused his youth. They also state, that Agrippina advised his death. Racine has immortalized the name of this young prince by one of his finest tragedies. (''Tacit.'', ''Ann.'', 11, 11.—''Id. ib.'', 12, 2.—''Id. ib.'', 12, 25, ''et'' 41.—''Id. ib.'', 13, 16.—''Encyclop. Americ.'', vol. 2, p. 275, ''seqq.''—''Biogr. Univ.'', vol. 5, p. 627, ''seqq.'')\n\n{{sc|Britomartis}}, a Cretan nymph, daughter of Jupiter and Charme, and a favourite companion of Diana. Minos, falling in love with her, pursued her for the space of nine months, the nymph at times concealing herself from him amid the trees, at times among the reeds and sedge of the marshes. At length, being nearly overtaken by him, she sprang from a cliff into the sea, where she was saved in the nets (δίκτυα) of some fishermen. The Cretans afterward worshipped her as a goddess, under the name of ''Dictynna'', from the above circumstance, which was also assigned as the reason for the cliff from which she threw herself being called Dictæon. At the rites sacred to her, wreaths of pine or lentisk were used instead of myrtle, as a branch of the latter had caught her garments, and impeded her flight. Leaving Crete, Britomartis then sailed for Ægina in a boat: the boatman attempted to offer her violence, but she got to shore and took refuge in a grove on that island, where she became invisible (ἀφανῆς): hence she was worshipped in Ægina under the name of Aphæa. (''Callim.'', ''H. in Dian.'', 190, ''seqq.''—''Diod. Sic.'', 5, 76.—''Anton.'', lib. 40.—''Pausan.'', 2,<noinclude><references/></noinclude>"
+}

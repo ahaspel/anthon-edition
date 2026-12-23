@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 777,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n776",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n776",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1417,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2648,
+     159
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     159,
+     1438,
+     730
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     730,
+     1438,
+     1594
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1594,
+     1438,
+     2239
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2239,
+     1438,
+     3207
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3207,
+     1438,
+     3530
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3530,
+     1438,
+     4317
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     159,
+     2648,
+     1220
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     1220,
+     2648,
+     2296
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     2296,
+     2648,
+     3368
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     3368,
+     2648,
+     4317
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUCIANUS.||LUC}}",
+   "c1s1": "great object he had in view. This object was, to expose all kinds of delusion, fanaticism, and imposture; the quackery and imposition of the priests, the folly and absurdity of the superstitious, and especially the solemn nonsense, the prating insolence, and the immoral lives of the philosophical charlatans of his age. His study was human nature in all its varieties, and the age in which he lived furnished ample materials for his observation. Many of his pictures, though drawn from the circumstances of his own times, are",
+   "c1s2": "true for every age and country. If he sometimes discloses the follies and vices of mankind too freely, and occasionally uses expressions which are revolting to our ideas of morality, it should be recollected that every author ought to be judged by the age in which he lived, and not by a standard of religion and morality which was unknown to the writer. The character of Lucian’s mind was decidedly practical: he was not disposed to believe anything without sufficient evidence of its truth; and nothing that was ridiculous or absurd escaped his raillery and sarcasm. The tales of the poets respecting the attributes and exploits of the gods, which were still firmly believed by the common people of his age, were especially the objects of his satire and ridicule in his dialogues between the gods, and in many other of his works; and that he should have at-",
+   "c1s3": "tacked the Christians in common with the false systems of the pagan religion, will not appear surprising to any one who considers that Lucian probably never took the trouble to inquire into the doctrines of a religion which was almost universally despised in his time by the higher orders of society.—The greater part, if not all, of the dialogues of Lucian appear to have been written after his return from Gaul and while he was residing at Athens; but most of his other pieces were probably written during the time that he taught rhetoric in the former country.—Our limits, of course, will not allow an examination of the numerous",
+   "c1s4": "writings of Lucian. We will content ourselves with noticing merely one piece, partly on account of its peculiar character, which has made it a subject of frequent reference, and partly because the general opinion of scholars at the present day is adverse to its being regarded as one of the productions of Lucian. It is the Φιλόπατρις, ἢ διδασκόμενος (“''The lover of his country, or the student''”). The author of this piece, whoever he was, ridicules, after the manner of Lucian, the absurdities of the Greek mythology; but his satire has, in fact, no other end than to serve as an introduction to an unsparing attack on the Christians: they are represented as wicked men, continually offering up prayers for the evil of the state. The authenticity of this piece has been much disputed. Mention is made in it of events, which some place under Nero or even under Claudius, others under Trajan or Marcus Aurelius, and some under Julian. The first of",
+   "c1s5": "these, as, for example, Theodore Marcilius, think, in consequence, that the author of the piece lived during the first century. What appears to favour this opinion is a passage in which the writer alludes, without naming him, to St. Paul, or even, according to the Socinian Crell, to our Saviour himself. Some orthodox",
+   "c1s6": "theologians have shown themselves favourably inclined to this system, because in a passage of the dialogue the question of the Trinity is openly stated, and they have taken this as a proof that this doctrine was taught prior to the council of Nice. Marcilius, however, is mistaken. Artemidorus, author of the Oneirocritica, is cited in the Philopatris: it is true, critics are not agreed as to the period when this writer flourished, but in any event he cannot be placed lower than Hadrian. In the dialogue under consideration, so strong a resemblance to the other works of Lucian is perceptible, there occur so many phrases and forms of expression which are familiar to him, that, if it be not the work of Lucian himself, it could only have been composed by",
+   "c2s1": "some writer that came after him. Huet and Gesner have found in it a much more accurate acquaintance with Christianity than we can suppose Lucian to have possessed, after having read his Peregrinus. Schöll, following the side espoused by Gesner, takes the Philopatris to have been the work of a man who, after having been initiated into the mysteries of Christianity, had renounced the gospel, not to return to paganism, but to throw himself into the arms of incredulity. The tone which pervades it betrays the bitterness of an apostate.—We have remaining, besides his other works, fifty ''Epigrams'' ascribed to Lucian. The greater part are of that hyperbolic cast which was so much in vogue during the first centuries of the Christian era. Lucian, however, has not carried this kind of poetry to that point of extravagance to which later writers pushed it. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 243, ''seqq.'') The best editions of Lucian are, that of Hemsterhuys, completed by Reitz, ''Amst.'', 1730–36, 4 vols. 4to, ed-",
+   "c2s2": "ited in a more complete manner by Gesner, ''Amst.'', 1743, 3 vols. 4to, and to which must be added, although of inferior value, the ''Lexicon Lucianeum'' of C. R. Reitz, brother to the former, ''Ultraj.'', 1746, 4to; that of the Bipont editors, in 10 vols. 8vo, a reprint of the preceding, but containing, besides, the various readings of six manuscripts in the library of the king of France, collected by ''M. Belin de Ballu;'' and that of Lehmann, ''Lips.'', 1822–1831, 8vo, of which 9 volumes have thus far appeared. This last edition, however, is much disfigured by typographical errors. (''Hoffmann'', ''Lex. Bibliograph.'', vol. 3, p. 32.)\n\n{{sc|Lucifer}}, the name of the planet Venus, or morning star. It is called ''Lucifer'' when appearing in the morning before the sun; but when it follows it, and appears some time after its setting, it is called ''Hesperus''. (''Vid.'' Hesperus.)\n\n{{sc|Lucilĭus}}, I. C., a Roman knight, born at Suessa, a town in the Auruncian territory, A.U.C. 605, B.C. 149. He was descended of a good family, and was",
+   "c2s3": "grand-uncle, by the mother’s side, to Pompey the Great. In early youth he served at the siege of Numantia, in the same camp with Marius and Jugurtha, under the younger Africanus, whose friendship and protection he had thus the good fortune to acquire. (''Vell. Paterc.'', 2, 9.) On his return to Rome from his Spanish campaign, he dwelt in the house which had been built at the public expense, and had been inhabited by Seleucus Philopator, prince of Syria, while he resided in his youth as an hostage at Rome. (''Ascon. Pedian.'', ''in Cic.'', ''contr. L. Pis.'') Lucilius continued to live on terms of the closest intimacy with the brave Scipio and the wise Lælius. (''Horat.'', ''Serm.'', 2, 1, 71.) These powerful protectors enabled him to satirize the vicious without restraint or fear of punishment. In his writings he drew a genuine picture of himself, acknowledged his faults, made a frank confession of his inclinations, gave an account of his adventures, and, in short, exhibited a true and spirited representation of his whole life. Fresh from business or pleasure, he",
+   "c2s4": "seized his pen while his fancy was yet warm and his passions were still awake, as elated with success or depressed with disappointment. All these feelings or incidents he faithfully related, and made his remarks on them with the utmost freedom. (''Horat.'', ''Serm.'', 2, 1, 30.) Unfortunately, however, his writings are so mutilated, that few particulars of his life and manners can be gleaned from them. Little farther is known concerning him than that he died at Naples, but at what age has been much disputed. Eusebius and most other writers have fixed it at 45, which, as he was born in A.U.C. 605, would be in the 651st year of the city. But Dacier and Bayle assert that he must have been much older, as he speaks in his Satires of the Licinian law against exorbitant expenditure at entertainments, which was not promulgated till B.C. 97 or 96 (A.U.C. 657 or 658). The expression, moreover, ap-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15336,
+    "output_tokens": 3182,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUCIANUS.||LUC}}</noinclude>great object he had in view. This object was, to expose all kinds of delusion, fanaticism, and imposture; the quackery and imposition of the priests, the folly and absurdity of the superstitious, and especially the solemn nonsense, the prating insolence, and the immoral lives of the philosophical charlatans of his age. His study was human nature in all its varieties, and the age in which he lived furnished ample materials for his observation. Many of his pictures, though drawn from the circumstances of his own times, are true for every age and country. If he sometimes discloses the follies and vices of mankind too freely, and occasionally uses expressions which are revolting to our ideas of morality, it should be recollected that every author ought to be judged by the age in which he lived, and not by a standard of religion and morality which was unknown to the writer. The character of Lucian’s mind was decidedly practical: he was not disposed to believe anything without sufficient evidence of its truth; and nothing that was ridiculous or absurd escaped his raillery and sarcasm. The tales of the poets respecting the attributes and exploits of the gods, which were still firmly believed by the common people of his age, were especially the objects of his satire and ridicule in his dialogues between the gods, and in many other of his works; and that he should have attacked the Christians in common with the false systems of the pagan religion, will not appear surprising to any one who considers that Lucian probably never took the trouble to inquire into the doctrines of a religion which was almost universally despised in his time by the higher orders of society.—The greater part, if not all, of the dialogues of Lucian appear to have been written after his return from Gaul and while he was residing at Athens; but most of his other pieces were probably written during the time that he taught rhetoric in the former country.—Our limits, of course, will not allow an examination of the numerous writings of Lucian. We will content ourselves with noticing merely one piece, partly on account of its peculiar character, which has made it a subject of frequent reference, and partly because the general opinion of scholars at the present day is adverse to its being regarded as one of the productions of Lucian. It is the Φιλόπατρις, ἢ διδασκόμενος (“''The lover of his country, or the student''”). The author of this piece, whoever he was, ridicules, after the manner of Lucian, the absurdities of the Greek mythology; but his satire has, in fact, no other end than to serve as an introduction to an unsparing attack on the Christians: they are represented as wicked men, continually offering up prayers for the evil of the state. The authenticity of this piece has been much disputed. Mention is made in it of events, which some place under Nero or even under Claudius, others under Trajan or Marcus Aurelius, and some under Julian. The first of these, as, for example, Theodore Marcilius, think, in consequence, that the author of the piece lived during the first century. What appears to favour this opinion is a passage in which the writer alludes, without naming him, to St. Paul, or even, according to the Socinian Crell, to our Saviour himself. Some orthodox theologians have shown themselves favourably inclined to this system, because in a passage of the dialogue the question of the Trinity is openly stated, and they have taken this as a proof that this doctrine was taught prior to the council of Nice. Marcilius, however, is mistaken. Artemidorus, author of the Oneirocritica, is cited in the Philopatris: it is true, critics are not agreed as to the period when this writer flourished, but in any event he cannot be placed lower than Hadrian. In the dialogue under consideration, so strong a resemblance to the other works of Lucian is perceptible, there occur so many phrases and forms of expression which are familiar to him, that, if it be not the work of Lucian himself, it could only have been composed by some writer that came after him. Huet and Gesner have found in it a much more accurate acquaintance with Christianity than we can suppose Lucian to have possessed, after having read his Peregrinus. Schöll, following the side espoused by Gesner, takes the Philopatris to have been the work of a man who, after having been initiated into the mysteries of Christianity, had renounced the gospel, not to return to paganism, but to throw himself into the arms of incredulity. The tone which pervades it betrays the bitterness of an apostate.—We have remaining, besides his other works, fifty ''Epigrams'' ascribed to Lucian. The greater part are of that hyperbolic cast which was so much in vogue during the first centuries of the Christian era. Lucian, however, has not carried this kind of poetry to that point of extravagance to which later writers pushed it. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 243, ''seqq.'') The best editions of Lucian are, that of Hemsterhuys, completed by Reitz, ''Amst.'', 1730–36, 4 vols. 4to, edited in a more complete manner by Gesner, ''Amst.'', 1743, 3 vols. 4to, and to which must be added, although of inferior value, the ''Lexicon Lucianeum'' of C. R. Reitz, brother to the former, ''Ultraj.'', 1746, 4to; that of the Bipont editors, in 10 vols. 8vo, a reprint of the preceding, but containing, besides, the various readings of six manuscripts in the library of the king of France, collected by ''M. Belin de Ballu;'' and that of Lehmann, ''Lips.'', 1822–1831, 8vo, of which 9 volumes have thus far appeared. This last edition, however, is much disfigured by typographical errors. (''Hoffmann'', ''Lex. Bibliograph.'', vol. 3, p. 32.)\n\n{{sc|Lucifer}}, the name of the planet Venus, or morning star. It is called ''Lucifer'' when appearing in the morning before the sun; but when it follows it, and appears some time after its setting, it is called ''Hesperus''. (''Vid.'' Hesperus.)\n\n{{sc|Lucilĭus}}, I. C., a Roman knight, born at Suessa, a town in the Auruncian territory, A.U.C. 605, B.C. 149. He was descended of a good family, and was grand-uncle, by the mother’s side, to Pompey the Great. In early youth he served at the siege of Numantia, in the same camp with Marius and Jugurtha, under the younger Africanus, whose friendship and protection he had thus the good fortune to acquire. (''Vell. Paterc.'', 2, 9.) On his return to Rome from his Spanish campaign, he dwelt in the house which had been built at the public expense, and had been inhabited by Seleucus Philopator, prince of Syria, while he resided in his youth as an hostage at Rome. (''Ascon. Pedian.'', ''in Cic.'', ''contr. L. Pis.'') Lucilius continued to live on terms of the closest intimacy with the brave Scipio and the wise Lælius. (''Horat.'', ''Serm.'', 2, 1, 71.) These powerful protectors enabled him to satirize the vicious without restraint or fear of punishment. In his writings he drew a genuine picture of himself, acknowledged his faults, made a frank confession of his inclinations, gave an account of his adventures, and, in short, exhibited a true and spirited representation of his whole life. Fresh from business or pleasure, he seized his pen while his fancy was yet warm and his passions were still awake, as elated with success or depressed with disappointment. All these feelings or incidents he faithfully related, and made his remarks on them with the utmost freedom. (''Horat.'', ''Serm.'', 2, 1, 30.) Unfortunately, however, his writings are so mutilated, that few particulars of his life and manners can be gleaned from them. Little farther is known concerning him than that he died at Naples, but at what age has been much disputed. Eusebius and most other writers have fixed it at 45, which, as he was born in A.U.C. 605, would be in the 651st year of the city. But Dacier and Bayle assert that he must have been much older, as he speaks in his Satires of the Licinian law against exorbitant expenditure at entertainments, which was not promulgated till B.C. 97 or 96 (A.U.C. 657 or 658). The expression, moreover, ap-<noinclude><references/></noinclude>"
+}

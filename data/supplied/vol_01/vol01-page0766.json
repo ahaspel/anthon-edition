@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 766,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n765",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n765",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1357,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     39,
+     0,
+     2716,
+     174
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     174,
+     1374,
+     1231
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     1231,
+     1374,
+     2259
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     2259,
+     1374,
+     3121
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     3121,
+     1374,
+     3441
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     39,
+     3441,
+     1374,
+     4345
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     174,
+     2716,
+     691
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     691,
+     2716,
+     1771
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     1771,
+     2716,
+     2312
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     2312,
+     2716,
+     3390
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3390,
+     2716,
+     4345
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LIVIUS.||LIVIUS.}}",
+   "c1s1": "self a youth (c. 14). Now Cato was born B.C. 235, and since the period of youth among the Romans was considered as commencing at fifteen, it may be presumed that the existence of Livius was at least protracted till B.C. 220. It has been frequently said that he lived till the year B.C. 208, A.U.C. 546, because Livy (27, 37) mentions, that a hymn composed by this ancient poet was publicly sung in that year, to avert the disasters threatened by an alarming prodigy; but the historian does not declare that it was written for the occasion, or even recently before. Festus, however, informs us (''s. v. Scribas''), that the Romans paid distinguished honour to Livius, in consequence of the success which attended their arms in the second Punic war, after the public recitation of a hymn which he had composed.—Livius wrote both tragedies and comedies. The earliest play of his was represented B.C. 240, A.U.C. 514, about a year after the termination of the first Punic war. Like Thes-",
+   "c1s2": "pis, and most other dramatists in the commencement of the theatrical art, Livius was an actor, and for a considerable time the sole performer of his own pieces. Afterward, however, his voice failing, in consequence of the audience insisting on a repetition of favourite passages, he introduced a boy, who relieved him by declaiming the recitative part in concert with the flute, while he himself executed the corresponding gesticulations in the monologues, and, in parts where high exertion was required, only employing his own voice in the conversational and less elevated scenes.—“Hence,” observes Livy (7, 2), “the practice arose of dividing the representation between two actors, and of reciting, as it were, to the gesture and action of the comedian. Thenceforth the custom so far prevailed, that the comedians never uttered anything except the verses of the dialogue.” And this system, apparently so well calculated to destroy all theatrical illusion, continued, under certain modifications, to subsist on",
+   "c1s3": "the Roman stage during the most refined periods of taste and literature. The popularity of Livius increasing from these performances, as well as from a propitiatory hymn he had composed, and which had been followed by great public success, a building was assigned to him on the Aventine Hill. This edifice was partly converted into a theatre, and was also inhabited by a troop of players, for whom Livius wrote his pieces, and frequently acted along with them. (''Festus'', ''s. v. Scribas''.) It has been disputed whether the first drama represented by Livius Andronicus at Rome was a tragedy or comedy. (''Osann.'', ''Analect. Crit.'', c. 13.) However this may be, it appears from the names which have been preserved of his plays, that he wrote, as we have already said, both tragedies and comedies. These titles, which have been col-",
+   "c1s4": "lected by Fabricius and other writers, are ''Achilles'', ''Adonis'', ''Ægisthus'', ''Ajax'', ''Andromeda'', ''Antiopa'', ''Centauri'', ''Equus Trojanus'', ''Helena'', ''Hermione'', ''Ino'', ''Lydius'', ''Protesilaodamia'', ''Serenus'', ''Tereus'', ''Teucer'', ''Virgo''. (''Bibl. Lat.'', vol. 3, l. 4, c. 1.) Such names also evince, that most of his dramas were translated or",
+   "c1s5": "imitated from the works of his countrymen of Magna Græcia, or from the great tragedians of Greece. Thus, Æschylus wrote a tragedy on the subject of Ægisthus: there is still a play of Sophocles extant by the name of Ajax, and he is known to have written an Andromeda: Stobæus mentions the Antiopa of Euripides: four Greek dramatists, Sophocles, Euripides, Anaxandrides, and Philætus, composed tragedies on the subject of Tereus; and Epicharmus, as well as others, chose for their comedies the story of the Sirens.—Little, however except the titles, remain to us of the dramas of Livius. The longest passage we possess, in connexion, is four lines from the tragedy of Ino, forming part of a hymn to Diana, recited by the chorus, and containing a poetical and animated exhortation to a person about to proceed to the chase.",
+   "c2s1": "This passage testifies the vast improvement effected by Livius on the Latin tongue; and, indeed, the polish of the language, and metrical correctness of these hexameter lines, have led to a suspicion that they are not the production of a period so ancient as the age of Livius, or, at least, that they have been modernized by some later hand. (''Jos. Scaliger'', ''Lect. Auson.''—''Osann.'', ''Analect. Crit.'', p. 36.) Some verses in the ''Carmen de Arte Metrica'' of Terentianus",
+   "c2s2": "Maurus are the chief authority for these hexameters being by Livius. As the verses in the chorus of the Ino are the only passage among the fragments of Livius from which a connected meaning can be elicited, we must take our opinion of his poetical merits from those who judged of them while his writings were yet wholly extant. Cicero has pronounced an unfavourable decision, declaring that they were scarcely worthy a second perusal. (''Brutus'', c. 18.) They long, however, continued popular in Rome, and were read by the youth in schools even during the Augustan age of poetry. It is evident, indeed, that at that period of Roman literature there was a good deal of what corresponds with modern black-letter taste, and which led to the inordinate admiration of the works of Livius, and the bitter complaints of Horace, that they should be extolled as perfect, or held up by old pedants to the imitation of youth, in an age when so much better models existed. (''Hor.'', ''Epist.'', 2, 1.) But, although Livius may have been too much read in the schools, and too much",
+   "c2s3": "admired in an age which could boast of models so greatly superior, he is at least entitled to praise as the first inventor among the Romans of a species of poetry which was afterward carried by them to much higher perfection. By translating the Odyssey, too, into Latin verse, he adopted the means, which, of all others, was most likely to foster the infant literature of his country, as he thus presented it with an image of the most pure and perfect taste, and, at the same time, with those wild and romantic adventures, which are",
+   "c2s4": "best suited to attract the sympathy and interest of a half-civilized nation. This happy influence could not be prevented even by the use of the rugged Saturnian verses, which led Cicero to compare the translation of Livius to the ancient statues that might be attributed to Dædalus. (''Brutus'', c. 18.—''Dunlop’s Rom. Lit.'', vol. 1, p. 66, ''seqq.'', ''Lond. ed.'')—II. M. Salinator, obtained the consulship B.C. 219, and again in 207. During his first term of office he carried on a successful war in Illyricum; during the second he had for his colleague Claudius Nero. Livius and Nero were personal enemies, but the interests of their common country reunited them for a time in the bonds of friendship. They marched together against Hasdrubal, and gained the victory at the Metaurus in Umbria. Livius received the honours of a triumph for this exploit, and his colleague only an ovation, although the former insisted that his colleague was entitled to the same distinctions with himself. Three years after he was censor with the same Nero, and caused an un-",
+   "c2s5": "popular tax to be levied on salt, whence he obtained the soubriquet of ''Salinator'' (from ''salinæ'', “salt-works”). The old enmity between Livius and Nero broke out afresh in their censorship, as Livy (29, 37) informs us. (''Liv.'', 27, 34.—''Id.'', 28, 9, ''seqq.''—''Id.'', 29, 5, &c.)—III. Drusus, a tribune. (''Vid.'' Liviæ Leges.)—IV. Titus, a celebrated historian. He was born at Patavium, the modern ''Padua'', of a consular family, in the year of Rome 695, B.C. 59. Titus Livius Optimus was the first of the Livian family that came to Rome; and from him was descended Caius Livius, the father of the historian. (''Zarabella'', ''Storia della gente Livia''.) Livy seems to have received his early instruction in his native city. But, though his education was provincial, he was taught all the useful learning of his age; and it has been conjectured, from several passages of his history, and the general colour"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15376,
+    "output_tokens": 2975,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LIVIUS.||LIVIUS.}}</noinclude>self a youth (c. 14). Now Cato was born B.C. 235, and since the period of youth among the Romans was considered as commencing at fifteen, it may be presumed that the existence of Livius was at least protracted till B.C. 220. It has been frequently said that he lived till the year B.C. 208, A.U.C. 546, because Livy (27, 37) mentions, that a hymn composed by this ancient poet was publicly sung in that year, to avert the disasters threatened by an alarming prodigy; but the historian does not declare that it was written for the occasion, or even recently before. Festus, however, informs us (''s. v. Scribas''), that the Romans paid distinguished honour to Livius, in consequence of the success which attended their arms in the second Punic war, after the public recitation of a hymn which he had composed.—Livius wrote both tragedies and comedies. The earliest play of his was represented B.C. 240, A.U.C. 514, about a year after the termination of the first Punic war. Like Thespis, and most other dramatists in the commencement of the theatrical art, Livius was an actor, and for a considerable time the sole performer of his own pieces. Afterward, however, his voice failing, in consequence of the audience insisting on a repetition of favourite passages, he introduced a boy, who relieved him by declaiming the recitative part in concert with the flute, while he himself executed the corresponding gesticulations in the monologues, and, in parts where high exertion was required, only employing his own voice in the conversational and less elevated scenes.—“Hence,” observes Livy (7, 2), “the practice arose of dividing the representation between two actors, and of reciting, as it were, to the gesture and action of the comedian. Thenceforth the custom so far prevailed, that the comedians never uttered anything except the verses of the dialogue.” And this system, apparently so well calculated to destroy all theatrical illusion, continued, under certain modifications, to subsist on the Roman stage during the most refined periods of taste and literature. The popularity of Livius increasing from these performances, as well as from a propitiatory hymn he had composed, and which had been followed by great public success, a building was assigned to him on the Aventine Hill. This edifice was partly converted into a theatre, and was also inhabited by a troop of players, for whom Livius wrote his pieces, and frequently acted along with them. (''Festus'', ''s. v. Scribas''.) It has been disputed whether the first drama represented by Livius Andronicus at Rome was a tragedy or comedy. (''Osann.'', ''Analect. Crit.'', c. 13.) However this may be, it appears from the names which have been preserved of his plays, that he wrote, as we have already said, both tragedies and comedies. These titles, which have been collected by Fabricius and other writers, are ''Achilles'', ''Adonis'', ''Ægisthus'', ''Ajax'', ''Andromeda'', ''Antiopa'', ''Centauri'', ''Equus Trojanus'', ''Helena'', ''Hermione'', ''Ino'', ''Lydius'', ''Protesilaodamia'', ''Serenus'', ''Tereus'', ''Teucer'', ''Virgo''. (''Bibl. Lat.'', vol. 3, l. 4, c. 1.) Such names also evince, that most of his dramas were translated or imitated from the works of his countrymen of Magna Græcia, or from the great tragedians of Greece. Thus, Æschylus wrote a tragedy on the subject of Ægisthus: there is still a play of Sophocles extant by the name of Ajax, and he is known to have written an Andromeda: Stobæus mentions the Antiopa of Euripides: four Greek dramatists, Sophocles, Euripides, Anaxandrides, and Philætus, composed tragedies on the subject of Tereus; and Epicharmus, as well as others, chose for their comedies the story of the Sirens.—Little, however except the titles, remain to us of the dramas of Livius. The longest passage we possess, in connexion, is four lines from the tragedy of Ino, forming part of a hymn to Diana, recited by the chorus, and containing a poetical and animated exhortation to a person about to proceed to the chase. This passage testifies the vast improvement effected by Livius on the Latin tongue; and, indeed, the polish of the language, and metrical correctness of these hexameter lines, have led to a suspicion that they are not the production of a period so ancient as the age of Livius, or, at least, that they have been modernized by some later hand. (''Jos. Scaliger'', ''Lect. Auson.''—''Osann.'', ''Analect. Crit.'', p. 36.) Some verses in the ''Carmen de Arte Metrica'' of Terentianus Maurus are the chief authority for these hexameters being by Livius. As the verses in the chorus of the Ino are the only passage among the fragments of Livius from which a connected meaning can be elicited, we must take our opinion of his poetical merits from those who judged of them while his writings were yet wholly extant. Cicero has pronounced an unfavourable decision, declaring that they were scarcely worthy a second perusal. (''Brutus'', c. 18.) They long, however, continued popular in Rome, and were read by the youth in schools even during the Augustan age of poetry. It is evident, indeed, that at that period of Roman literature there was a good deal of what corresponds with modern black-letter taste, and which led to the inordinate admiration of the works of Livius, and the bitter complaints of Horace, that they should be extolled as perfect, or held up by old pedants to the imitation of youth, in an age when so much better models existed. (''Hor.'', ''Epist.'', 2, 1.) But, although Livius may have been too much read in the schools, and too much admired in an age which could boast of models so greatly superior, he is at least entitled to praise as the first inventor among the Romans of a species of poetry which was afterward carried by them to much higher perfection. By translating the Odyssey, too, into Latin verse, he adopted the means, which, of all others, was most likely to foster the infant literature of his country, as he thus presented it with an image of the most pure and perfect taste, and, at the same time, with those wild and romantic adventures, which are best suited to attract the sympathy and interest of a half-civilized nation. This happy influence could not be prevented even by the use of the rugged Saturnian verses, which led Cicero to compare the translation of Livius to the ancient statues that might be attributed to Dædalus. (''Brutus'', c. 18.—''Dunlop’s Rom. Lit.'', vol. 1, p. 66, ''seqq.'', ''Lond. ed.'')—II. M. Salinator, obtained the consulship B.C. 219, and again in 207. During his first term of office he carried on a successful war in Illyricum; during the second he had for his colleague Claudius Nero. Livius and Nero were personal enemies, but the interests of their common country reunited them for a time in the bonds of friendship. They marched together against Hasdrubal, and gained the victory at the Metaurus in Umbria. Livius received the honours of a triumph for this exploit, and his colleague only an ovation, although the former insisted that his colleague was entitled to the same distinctions with himself. Three years after he was censor with the same Nero, and caused an unpopular tax to be levied on salt, whence he obtained the soubriquet of ''Salinator'' (from ''salinæ'', “salt-works”). The old enmity between Livius and Nero broke out afresh in their censorship, as Livy (29, 37) informs us. (''Liv.'', 27, 34.—''Id.'', 28, 9, ''seqq.''—''Id.'', 29, 5, &c.)—III. Drusus, a tribune. (''Vid.'' Liviæ Leges.)—IV. Titus, a celebrated historian. He was born at Patavium, the modern ''Padua'', of a consular family, in the year of Rome 695, B.C. 59. Titus Livius Optimus was the first of the Livian family that came to Rome; and from him was descended Caius Livius, the father of the historian. (''Zarabella'', ''Storia della gente Livia''.) Livy seems to have received his early instruction in his native city. But, though his education was provincial, he was taught all the useful learning of his age; and it has been conjectured, from several passages of his history, and the general colour<noinclude><references/></noinclude>"
+}

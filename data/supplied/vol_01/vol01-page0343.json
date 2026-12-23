@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 343,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n342",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n342",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1333,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2612,
+     237
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     234,
+     1348,
+     1329
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1329,
+     1348,
+     2408
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2408,
+     1348,
+     3434
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3434,
+     1348,
+     4382
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     237,
+     2612,
+     476
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     476,
+     2612,
+     1443
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     1443,
+     2612,
+     2471
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     2471,
+     2612,
+     3436
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     3436,
+     2612,
+     4382
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CELSUS.||CEL}}",
+   "c1s1": "of by him, and it may be well said of him, ''Nihil quod tetigit non ornavit.'' So complete a specimen of professional knowledge, selected by a sound judgment, and adorned with philosophy, is nowhere else to be met with. As a Roman historian said of Homer, that he who can believe him to have been born blind must himself be devoid of every sense, so may we venture to affirm respecting Celsus, that he who can suppose him to have been a mere compiler, and never to have practised the art of medicine, must be totally destitute of all professional experience. His preface contains an admirable exposition of the principles of the different sects which had risen up in medicine before his time; and in the remaining part of the 1st book there are many pertinent remarks on the best method of preserving the health. In the 2d, which treats of the general symptoms and phænomena of diseases in general, he has copied freely from Hippocrates, having, no doubt, discovered that “to copy nature was to copy him.” The last part of this book is devoted to the",
+   "c1s2": "subject of diet and regimen; and here his views will, with a few exceptions, even now be admitted by the unprejudiced to be wonderfully correct. Dr. Cullen, with all his prejudices against ancient authors, allows that, “in most instances, his judgment, if understood well, might be found perhaps to be very good.”—In the 3d book he has treated of fevers; and here his distinctions, remarks upon critical days, and treatment, will be found to be particularly deserving of attention. Venesection and cold applications to the head are the general remedies which he most approves of, and happy would it have been for mankind if the masters of the profession had been content to follow this simple plan of treatment, instead of being carried away by such specious theories as the Cullenian and Brunonian, which all must now admit have introduced very mistaken and fatal views of practice. The other parts of his work it is unnecessary to go over minutely; but we would point out, as particularly valuable, his divisions and treatment of ulcers. It is remarkable that",
+   "c1s3": "no one has treated of diseases of the “''obscœnæ partes''” with the same precision that he has done. The different shades of cutaneous diseases, which are found so difficult to define, he has marked with a surprising degree of precision. But, of the whole work, the most interesting part, perhaps, is the 7th book, which treats of the operations of surgery. His account of those performed upon the eye may be instanced as particularly excellent. The operating for couching the cataract is described in much the same manner as it is now performed. The ancients were not acquainted with the mode of extracting. The operation of lithotomy, as described by him, though not exactly the same as that now generally practised, has, even at the present day, its admirers, among whom we may mention the celebrated Dupuytrens, who has revived it at Paris, and considers it to possess the advantage over the common plan of affording a freer passage to the stone. Mr. Charles Bell, of London,",
+   "c1s4": "has also operated much in the same way upon boys, to whom, by-the-by, Celsus restricts his practice. Celsus has the merit of being the first author who makes mention of the application of the ligature to arteries for stopping hemorrhage. The ligature is also mentioned by Heliodorus in a short tract on amputation preserved by Nicetas, by Galen in nearly twenty places, by Aëtius, Paulus Ægineta, Avicenna, Rhazez, Avenzoar, and Albucasis; so that it cannot with any propriety be called a modern invention.—In the last book he treats minutely of fractures and dislocations; and here, of course, he avails himself of the correct views previously laid down by Hippocrates. One may venture to affirm that, even at the present day, he who is thoroughly acquainted with the writings of Celsus, and has learned to reduce his knowledge to practice, will prove a useful and distinguished",
+   "c2s1": "member of his profession.—II. A Platonic, or, according to others, Epicurean philosopher, who lived towards the close of the reign of Hadrian. His name is famous as that of one of the bitterest enemies of",
+   "c2s2": "Christianity. From a motive of curiosity, or, perhaps, in order to be better able to combat the new religion, Celsus caused himself to be initiated into the mysteries of Christianity, and to be received into that secret society which St. Clement of Rome is supposed to have founded. (Compare ''Kestner'', ''Agape, oder der geheime Weltbunde der Christen'', &c., ''Jena'', 1819, 8vo.) It appears, however, that the sincerity of the neophyte was distrusted, and that he was refused admittance into the higher ceremonies. The discontent to which this gave rise in the breast of Celsus, inflamed his resentment against the Christians, and he wrote a work against them, entitled Ἀληθὴς λόγος, “A true discourse,” in which he employed all the resources of his intellect and eloquence to paint Christianity as a ridiculous and contemptible system, and its followers as a sect dangerous to the well-being of the state. There is no falsehood to which he has not recourse in",
+   "c2s3": "order to represent in an untrue light the Christian scheme of morals, to parody and falsify the text of the Old and New Testaments, and to calumniate the character of Jesus Christ and his disciples. He styles Christianity a doctrine tending to pervert and corrupt the human race (λόγος λυμαινόμενος τὸν τῶν ἀνθρώπων βιόν), and exhorts the government to extirpate the sect, if it wishes to save the empire. The discourse itself is lost; but Origen, who refuted it, in a work divided into eight books, has given us so complete an extract from it, that, by the aid of this, we can follow all the principal reasonings of the author. Celsus wrote also a work against magicians and sorcerers (Κατὰ Μάγων), which is cited by Origen and Lucian. The latter, who was his friend, addressed to him his memoir on Alexander, the false-prophet, in which he extols the wisdom of Celsus, his love for truth, and his amiable manners. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 103, ''seqq.'')—III. Albinovanus, a friend of Horace,",
+   "c2s4": "warned against plagiarism (''Epist.'', 1, 3, 15) and pleasantly ridiculed (''Epist.'', 1, 8) for his foibles.\n\n{{sc|Celtæ}}, a general name for the whole Gallic race, but, in a special sense, an appellation given to the most indigenous and extensive of the three great tribes that occupied Gaul in the days of Cæsar. (''Vid.'' Gallia.)\n\n{{sc|Celtibēri}}, a people of Spain, brave and powerful, who occupied the greater part of the interior of the country. According to Diodorus Siculus (5, 33), they were composed of two nations, the Celtæ and Iberi, whence their name, which, perhaps, was used for distinction' sake from that of the Celtæ beyond the Pyrenees in Gaul. Their cavalry were excellent, and fought equally well on foot and on horseback. Niebuhr considers the fact far from proved that the Celts of Iberia were strangers from Gaul who had migrated into that country. No definite tradition of this event is, according to him, to be found; not even in Diodorus. This as-",
+   "c2s5": "sertion, however, is altogether untenable, and is based upon the strange hypothesis that different races of human beings were originally created, and that mankind did not spring from one common parent. (Compare ''Niebuhr'', ''Rom. Hist.'', vol. 2, p. 256.) The Celtiberi were reduced beneath the Roman sway in the Sertorian war, after a long and brave resistance. They were divided into six tribes, the Bellones, Arevaci, Pelendones, Ditthi, Belli, and Lusones. The country of the Celtiberi was sometimes called Celtiberia, and bordered, on the east, upon the Edetani and the range of Mount Ortospeda; on the north upon the Iberus; on the west upon the Tagus and the Carpetani; on the south upon the Oretani. It comprised, therefore, what is now the southwestern part of ''Aragon'', the southern part of ''Navarre'', the eastern portion of ''Old Castile'', and the northeastern division of ''New Castile''. (''Plin.'', 3,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15333,
+    "output_tokens": 3440,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CELSUS.||CEL}}</noinclude>of by him, and it may be well said of him, ''Nihil quod tetigit non ornavit.'' So complete a specimen of professional knowledge, selected by a sound judgment, and adorned with philosophy, is nowhere else to be met with. As a Roman historian said of Homer, that he who can believe him to have been born blind must himself be devoid of every sense, so may we venture to affirm respecting Celsus, that he who can suppose him to have been a mere compiler, and never to have practised the art of medicine, must be totally destitute of all professional experience. His preface contains an admirable exposition of the principles of the different sects which had risen up in medicine before his time; and in the remaining part of the 1st book there are many pertinent remarks on the best method of preserving the health. In the 2d, which treats of the general symptoms and phænomena of diseases in general, he has copied freely from Hippocrates, having, no doubt, discovered that “to copy nature was to copy him.” The last part of this book is devoted to the subject of diet and regimen; and here his views will, with a few exceptions, even now be admitted by the unprejudiced to be wonderfully correct. Dr. Cullen, with all his prejudices against ancient authors, allows that, “in most instances, his judgment, if understood well, might be found perhaps to be very good.”—In the 3d book he has treated of fevers; and here his distinctions, remarks upon critical days, and treatment, will be found to be particularly deserving of attention. Venesection and cold applications to the head are the general remedies which he most approves of, and happy would it have been for mankind if the masters of the profession had been content to follow this simple plan of treatment, instead of being carried away by such specious theories as the Cullenian and Brunonian, which all must now admit have introduced very mistaken and fatal views of practice. The other parts of his work it is unnecessary to go over minutely; but we would point out, as particularly valuable, his divisions and treatment of ulcers. It is remarkable that no one has treated of diseases of the “''obscœnæ partes''” with the same precision that he has done. The different shades of cutaneous diseases, which are found so difficult to define, he has marked with a surprising degree of precision. But, of the whole work, the most interesting part, perhaps, is the 7th book, which treats of the operations of surgery. His account of those performed upon the eye may be instanced as particularly excellent. The operating for couching the cataract is described in much the same manner as it is now performed. The ancients were not acquainted with the mode of extracting. The operation of lithotomy, as described by him, though not exactly the same as that now generally practised, has, even at the present day, its admirers, among whom we may mention the celebrated Dupuytrens, who has revived it at Paris, and considers it to possess the advantage over the common plan of affording a freer passage to the stone. Mr. Charles Bell, of London, has also operated much in the same way upon boys, to whom, by-the-by, Celsus restricts his practice. Celsus has the merit of being the first author who makes mention of the application of the ligature to arteries for stopping hemorrhage. The ligature is also mentioned by Heliodorus in a short tract on amputation preserved by Nicetas, by Galen in nearly twenty places, by Aëtius, Paulus Ægineta, Avicenna, Rhazez, Avenzoar, and Albucasis; so that it cannot with any propriety be called a modern invention.—In the last book he treats minutely of fractures and dislocations; and here, of course, he avails himself of the correct views previously laid down by Hippocrates. One may venture to affirm that, even at the present day, he who is thoroughly acquainted with the writings of Celsus, and has learned to reduce his knowledge to practice, will prove a useful and distinguished member of his profession.—II. A Platonic, or, according to others, Epicurean philosopher, who lived towards the close of the reign of Hadrian. His name is famous as that of one of the bitterest enemies of Christianity. From a motive of curiosity, or, perhaps, in order to be better able to combat the new religion, Celsus caused himself to be initiated into the mysteries of Christianity, and to be received into that secret society which St. Clement of Rome is supposed to have founded. (Compare ''Kestner'', ''Agape, oder der geheime Weltbunde der Christen'', &c., ''Jena'', 1819, 8vo.) It appears, however, that the sincerity of the neophyte was distrusted, and that he was refused admittance into the higher ceremonies. The discontent to which this gave rise in the breast of Celsus, inflamed his resentment against the Christians, and he wrote a work against them, entitled Ἀληθὴς λόγος, “A true discourse,” in which he employed all the resources of his intellect and eloquence to paint Christianity as a ridiculous and contemptible system, and its followers as a sect dangerous to the well-being of the state. There is no falsehood to which he has not recourse in order to represent in an untrue light the Christian scheme of morals, to parody and falsify the text of the Old and New Testaments, and to calumniate the character of Jesus Christ and his disciples. He styles Christianity a doctrine tending to pervert and corrupt the human race (λόγος λυμαινόμενος τὸν τῶν ἀνθρώπων βιόν), and exhorts the government to extirpate the sect, if it wishes to save the empire. The discourse itself is lost; but Origen, who refuted it, in a work divided into eight books, has given us so complete an extract from it, that, by the aid of this, we can follow all the principal reasonings of the author. Celsus wrote also a work against magicians and sorcerers (Κατὰ Μάγων), which is cited by Origen and Lucian. The latter, who was his friend, addressed to him his memoir on Alexander, the false-prophet, in which he extols the wisdom of Celsus, his love for truth, and his amiable manners. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 103, ''seqq.'')—III. Albinovanus, a friend of Horace, warned against plagiarism (''Epist.'', 1, 3, 15) and pleasantly ridiculed (''Epist.'', 1, 8) for his foibles.\n\n{{sc|Celtæ}}, a general name for the whole Gallic race, but, in a special sense, an appellation given to the most indigenous and extensive of the three great tribes that occupied Gaul in the days of Cæsar. (''Vid.'' Gallia.)\n\n{{sc|Celtibēri}}, a people of Spain, brave and powerful, who occupied the greater part of the interior of the country. According to Diodorus Siculus (5, 33), they were composed of two nations, the Celtæ and Iberi, whence their name, which, perhaps, was used for distinction' sake from that of the Celtæ beyond the Pyrenees in Gaul. Their cavalry were excellent, and fought equally well on foot and on horseback. Niebuhr considers the fact far from proved that the Celts of Iberia were strangers from Gaul who had migrated into that country. No definite tradition of this event is, according to him, to be found; not even in Diodorus. This assertion, however, is altogether untenable, and is based upon the strange hypothesis that different races of human beings were originally created, and that mankind did not spring from one common parent. (Compare ''Niebuhr'', ''Rom. Hist.'', vol. 2, p. 256.) The Celtiberi were reduced beneath the Roman sway in the Sertorian war, after a long and brave resistance. They were divided into six tribes, the Bellones, Arevaci, Pelendones, Ditthi, Belli, and Lusones. The country of the Celtiberi was sometimes called Celtiberia, and bordered, on the east, upon the Edetani and the range of Mount Ortospeda; on the north upon the Iberus; on the west upon the Tagus and the Carpetani; on the south upon the Oretani. It comprised, therefore, what is now the southwestern part of ''Aragon'', the southern part of ''Navarre'', the eastern portion of ''Old Castile'', and the northeastern division of ''New Castile''. (''Plin.'', 3,<noinclude><references/></noinclude>"
+}

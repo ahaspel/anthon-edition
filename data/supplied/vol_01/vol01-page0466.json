@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 466,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n465",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n465",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1397,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     19,
+     1,
+     2716,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     199,
+     1333,
+     1148
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     1148,
+     1333,
+     1900
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     1900,
+     1333,
+     2972
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     2972,
+     1333,
+     4001
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     4001,
+     1333,
+     4453
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     200,
+     2716,
+     1257
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     1257,
+     2716,
+     2282
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     2282,
+     2716,
+     3252
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     3252,
+     2716,
+     4266
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     4266,
+     2716,
+     4453
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DIOSCORIDES.||DIOSCORIDES.}}",
+   "c1s1": "(Ὑπομνήματα); and, 3. A treatise on the manners in Homer (Οἱ παρ' Ὁμήρῳ νόμοι). Athenæus, who cites the first two of these works, has preserved a long fragment of the last. It treats of the mode in which the Homeric heroes subsisted, and is extremely curious. (''Athenæus'', ''Ep.'', 1, p. 8.—''Ed. Schweigh.'', vol. 1, p. 31.)—II. A poet of Alexandrea, some of whose epigrams are preserved in the Anthology (''ed. Jacobs'', vol. 1, p. 224, ''seqq.'').—III. A native of Anazarbus in Cilicia, who lived, according to some, in the time of Antony and Cleopatra, while others place him in the reign of Nero. One circumstance in favour of the latter supposition is, that Pliny, who faithfully mentions the authors whence he borrows, does not once mention Dioscorides, although we find in the work of the former a great number of passages which appear to have been borrowed from the latter. This silence on",
+   "c1s2": "the one hand, and conformity on the other, prove that Pliny and Dioscorides wrote nearly at the same period, and derived some of their materials from the same sources, particularly from the lost work of Sextius Niger. Dioscorides himself informs us, that, as a military man, he visited many countries. He received the surname of Phacas, from his having on his person a spot resembling a ''lentil'' (φακῆ). Dioscorides is the most celebrated herbalist of antiquity, and for sixteen or seventeen centuries there was nothing known that could be regarded as superior to his work Περὶ Ὕλης ἰατρικῆς, “''On the Materia Medica'',” in five books. This is the more surprising, considering the real nature of this famous work. The author introduces no",
+   "c1s3": "order into the arrangement of his matter, unless by consulting a similarity of sound in the names he gives his plants. Thus, ''medium'' was placed with ''epimedium'', ''althæa cannabina'' with ''cannabis'', ''hippophæstum'' (cnicus stellatus) with ''hippophaë'', and so on. The mere separation of aromatic and gum-bearing trees, esculents and corn-plants, hardly forms an exception to this statement. Of many of his plants no description is given, but they are merely designated by a name. In others the descriptions are comparative, contradictory, or unintelligible. He employs the same word in different senses, and evidently attached no exactness to the terms he made use of. He described the same plant twice under the same name or different names; he was often notoriously careless, and he appears to have been very ready to state too much upon the authority of others. Nevertheless, his writings are extremely interesting, as showing the amount of Materia Medica knowledge in the author’s day, and his descriptions are in many cases far from bad: but we must be care-",
+   "c1s4": "ful not to look upon them as evidence of the state of botany at the same period; for Dioscorides has no pretensions to be ranked among the botanists of antiquity, considering that the writings of Theophrastus, four centuries earlier, show that botany had even at that time begun to be cultivated as a science distinct from the art of the herbalist.—It was only at last, when the rapidly increasing number of new plants, and the general advance in all branches of physical knowledge, compelled the moderns to admit that the vegetable kingdom might contain more things than were dreamed of by the Anazarbian philosopher, that the authority of Dioscorides ceased to be acknowledged.—Dioscorides, in his preface, criticises the authors who had treated of this subject before him: Iolas of Bithynia, and Heraclides of Tarentum, had neglected plants and metals; Craterus, the botanist (ῥιζοτόμος), and Andreas the physician, who had been regarded as the best writers on this subject, had nevertheless omitted many plants",
+   "c1s5": "or roots; the disciples of Asclepiades, namely, Julius Bassus, Niceratus, Petronius, Sextius Niger, and Diodotus, had described very exactly what all the world knew, but had passed over in silence the sanative virtues of medicaments. He also states, in his preface, that his work is divided into five books. Photius, how-",
+   "c2s1": "ever, cites as a sixth and seventh book, two small treatises which have come down to us, the one on Alexipharmacs, and the other on Theriacs. The authenticity of these is doubted by critics; and yet not only are these two books found in manuscript, but the whole work is often arranged in a very different manner; being distributed sometimes into five, and at other times into seven, eight, or nine books. The text also has experienced various interpolations, which have in some degree been removed by the diligence and learning of later editors. Among these may be mentioned the synonyms for the names of the plants in the several chapters, which are taken from the ancient Egyptian, Dacian, and Celtic languages. These have been now placed at the end of the work, as they are generally supposed not to have come from the pen of Dioscorides. Many passages, too, have been discovered, which have been added to the text, being taken from authors of a later period, such as Aëtius, Oribasius, Constantinus Af-",
+   "c2s2": "ricanus, or else being translations from Pliny. Many transpositions, too, have been made in the text by copyists and possessors of manuscripts, with a view of introducing into the work an alphabetical arrangement. Besides the Alexipharmacs and Theriacs, there exists another work attributed to Dioscorides, and entitled Περὶ εὐποριστων ἁπλῶν τε καὶ συνθέτων Φαρμάκων, “Of Simple and Compound Medicines which are easy to be prepared.” It is divided into two books: the authenticity of the treatise, however, is extremely doubtful. Finally, we have a work entitled Περὶ Φαρμάκων ἐμπειρίας, “Of the Knowledge of Medicines.” It is a species of alphabetical repertory of the works of Dioscorides and Stephen of Athens.—Dr. Alston affirms, that Dioscorides brought the Greek ''Materia Medica'' to perfection; or, at least, that it was never much improved afterward. “In him I have counted,” he says, “above 90 minerals, 700 plants, and 168 animal substances, that is, 958 in all.”",
+   "c2s3": "“Even Galen,” remarks Dr. Adams, “who is so parsimonious of praise, seldom mentions Dioscorides but in terms of high eulogy; and neither Galen nor Aëtius, Oribasius nor Paulus Ægineta, have made any material addition to the list of medical articles described by Dioscorides. The only fault with which his work is at all chargeable, is his attributing, in some instances, too many virtues to one and the same substance; and probably some which one cannot always admit to have been founded upon actual experience. On this ground Dr. Cullen founds a severe charge against the accuracy of our author; but, as the mania for exalting modern literature at the expense of the ancient was then at its height in Edinburgh, the opinion of such a critic ought to be received with considerable allowance, more especially as Cullen is constantly betraying his ignorance of the works which he depreciates.”—The most celebrated MS. of Dioscorides is one at Vi-",
+   "c2s4": "enna, illuminated with rude figures. It was sent by Busbequius, the Austrian ambassador at Constantinople, to Mathiolus, who quotes it under the name of the “Cantacuzene Codex,” and it is believed to have been written in the sixth century. Copies of some of the figures were inserted by Dodœus in his ''Historia Stirpium'', and others were engraved in the reign of the Empress Maria Theresa, under the inspection of Jaquin. Two impressions only of these plates have ever been taken off, as the work was not continued. One of them is now in the library of the Linnæan Society, the other with Sibthorp’s collection at Oxford. They are of little importance, as the figures are of the rudest imaginable description. Another MS., of the ninth century, exists at Paris, and was used by Salmasius: this also is illustrated with figures, and has both Arabic and Coptic names introduced, on which account it is supposed to have been written in Egypt. Besides these, there is at Vienna a MS., believed to be still",
+   "c2s5": "more ancient than that first mentioned; and three"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15862,
+    "output_tokens": 3243,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DIOSCORIDES.||DIOSCORIDES.}}</noinclude>(Ὑπομνήματα); and, 3. A treatise on the manners in Homer (Οἱ παρ' Ὁμήρῳ νόμοι). Athenæus, who cites the first two of these works, has preserved a long fragment of the last. It treats of the mode in which the Homeric heroes subsisted, and is extremely curious. (''Athenæus'', ''Ep.'', 1, p. 8.—''Ed. Schweigh.'', vol. 1, p. 31.)—II. A poet of Alexandrea, some of whose epigrams are preserved in the Anthology (''ed. Jacobs'', vol. 1, p. 224, ''seqq.'').—III. A native of Anazarbus in Cilicia, who lived, according to some, in the time of Antony and Cleopatra, while others place him in the reign of Nero. One circumstance in favour of the latter supposition is, that Pliny, who faithfully mentions the authors whence he borrows, does not once mention Dioscorides, although we find in the work of the former a great number of passages which appear to have been borrowed from the latter. This silence on the one hand, and conformity on the other, prove that Pliny and Dioscorides wrote nearly at the same period, and derived some of their materials from the same sources, particularly from the lost work of Sextius Niger. Dioscorides himself informs us, that, as a military man, he visited many countries. He received the surname of Phacas, from his having on his person a spot resembling a ''lentil'' (φακῆ). Dioscorides is the most celebrated herbalist of antiquity, and for sixteen or seventeen centuries there was nothing known that could be regarded as superior to his work Περὶ Ὕλης ἰατρικῆς, “''On the Materia Medica'',” in five books. This is the more surprising, considering the real nature of this famous work. The author introduces no order into the arrangement of his matter, unless by consulting a similarity of sound in the names he gives his plants. Thus, ''medium'' was placed with ''epimedium'', ''althæa cannabina'' with ''cannabis'', ''hippophæstum'' (cnicus stellatus) with ''hippophaë'', and so on. The mere separation of aromatic and gum-bearing trees, esculents and corn-plants, hardly forms an exception to this statement. Of many of his plants no description is given, but they are merely designated by a name. In others the descriptions are comparative, contradictory, or unintelligible. He employs the same word in different senses, and evidently attached no exactness to the terms he made use of. He described the same plant twice under the same name or different names; he was often notoriously careless, and he appears to have been very ready to state too much upon the authority of others. Nevertheless, his writings are extremely interesting, as showing the amount of Materia Medica knowledge in the author’s day, and his descriptions are in many cases far from bad: but we must be careful not to look upon them as evidence of the state of botany at the same period; for Dioscorides has no pretensions to be ranked among the botanists of antiquity, considering that the writings of Theophrastus, four centuries earlier, show that botany had even at that time begun to be cultivated as a science distinct from the art of the herbalist.—It was only at last, when the rapidly increasing number of new plants, and the general advance in all branches of physical knowledge, compelled the moderns to admit that the vegetable kingdom might contain more things than were dreamed of by the Anazarbian philosopher, that the authority of Dioscorides ceased to be acknowledged.—Dioscorides, in his preface, criticises the authors who had treated of this subject before him: Iolas of Bithynia, and Heraclides of Tarentum, had neglected plants and metals; Craterus, the botanist (ῥιζοτόμος), and Andreas the physician, who had been regarded as the best writers on this subject, had nevertheless omitted many plants or roots; the disciples of Asclepiades, namely, Julius Bassus, Niceratus, Petronius, Sextius Niger, and Diodotus, had described very exactly what all the world knew, but had passed over in silence the sanative virtues of medicaments. He also states, in his preface, that his work is divided into five books. Photius, however, cites as a sixth and seventh book, two small treatises which have come down to us, the one on Alexipharmacs, and the other on Theriacs. The authenticity of these is doubted by critics; and yet not only are these two books found in manuscript, but the whole work is often arranged in a very different manner; being distributed sometimes into five, and at other times into seven, eight, or nine books. The text also has experienced various interpolations, which have in some degree been removed by the diligence and learning of later editors. Among these may be mentioned the synonyms for the names of the plants in the several chapters, which are taken from the ancient Egyptian, Dacian, and Celtic languages. These have been now placed at the end of the work, as they are generally supposed not to have come from the pen of Dioscorides. Many passages, too, have been discovered, which have been added to the text, being taken from authors of a later period, such as Aëtius, Oribasius, Constantinus Africanus, or else being translations from Pliny. Many transpositions, too, have been made in the text by copyists and possessors of manuscripts, with a view of introducing into the work an alphabetical arrangement. Besides the Alexipharmacs and Theriacs, there exists another work attributed to Dioscorides, and entitled Περὶ εὐποριστων ἁπλῶν τε καὶ συνθέτων Φαρμάκων, “Of Simple and Compound Medicines which are easy to be prepared.” It is divided into two books: the authenticity of the treatise, however, is extremely doubtful. Finally, we have a work entitled Περὶ Φαρμάκων ἐμπειρίας, “Of the Knowledge of Medicines.” It is a species of alphabetical repertory of the works of Dioscorides and Stephen of Athens.—Dr. Alston affirms, that Dioscorides brought the Greek ''Materia Medica'' to perfection; or, at least, that it was never much improved afterward. “In him I have counted,” he says, “above 90 minerals, 700 plants, and 168 animal substances, that is, 958 in all.” “Even Galen,” remarks Dr. Adams, “who is so parsimonious of praise, seldom mentions Dioscorides but in terms of high eulogy; and neither Galen nor Aëtius, Oribasius nor Paulus Ægineta, have made any material addition to the list of medical articles described by Dioscorides. The only fault with which his work is at all chargeable, is his attributing, in some instances, too many virtues to one and the same substance; and probably some which one cannot always admit to have been founded upon actual experience. On this ground Dr. Cullen founds a severe charge against the accuracy of our author; but, as the mania for exalting modern literature at the expense of the ancient was then at its height in Edinburgh, the opinion of such a critic ought to be received with considerable allowance, more especially as Cullen is constantly betraying his ignorance of the works which he depreciates.”—The most celebrated MS. of Dioscorides is one at Vienna, illuminated with rude figures. It was sent by Busbequius, the Austrian ambassador at Constantinople, to Mathiolus, who quotes it under the name of the “Cantacuzene Codex,” and it is believed to have been written in the sixth century. Copies of some of the figures were inserted by Dodœus in his ''Historia Stirpium'', and others were engraved in the reign of the Empress Maria Theresa, under the inspection of Jaquin. Two impressions only of these plates have ever been taken off, as the work was not continued. One of them is now in the library of the Linnæan Society, the other with Sibthorp’s collection at Oxford. They are of little importance, as the figures are of the rudest imaginable description. Another MS., of the ninth century, exists at Paris, and was used by Salmasius: this also is illustrated with figures, and has both Arabic and Coptic names introduced, on which account it is supposed to have been written in Egypt. Besides these, there is at Vienna a MS., believed to be still more ancient than that first mentioned; and three<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 206,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n205",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n205",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1387,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     13,
+     2,
+     2716,
+     225
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     13,
+     240,
+     1414,
+     1337
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     13,
+     1337,
+     1414,
+     2415
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     13,
+     2415,
+     1414,
+     2690
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     13,
+     2690,
+     1414,
+     3603
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     13,
+     3603,
+     1414,
+     4412
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     223,
+     2716,
+     1068
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     1068,
+     2716,
+     2045
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     2045,
+     2716,
+     3126
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     3126,
+     2716,
+     4088
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     4088,
+     2716,
+     4412
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARGONAUTÆ.||ARG}}",
+   "c1s1": "the fleece, and the sleepless dragon which watched over it, into their commander Draco: but yet not more satisfactory; for it explains a casual, immaterial circumstance, while it leaves the essential point in the legend wholly untouched. The epithet ''golden'', to which it relates, is merely poetical and ornamental, and signified nothing more, as to the nature of the fleece, than the epithets white or purple, which were also applied to it by early poets. (''Schol. ad Apoll. Rh.'', 4, 177.) According to the original and genuine tradition, the fleece was a sacred relic, and its importance arose out of its connexion with the tragical story of Phrixus, the main feature of which is the human sacrifice which the gods had required from the house of Athamas. This legend was not a mere poetic fiction, but was grounded on a peculiar form of religion, which prevailed in that part of Greece from which the Argonauts are said to have set out on their expedition, and which remained in vigour even down to the Persian wars. Herodotus informs us, that",
+   "c1s2": "when Xerxes, on his march to Greece, had come to Alus, a town of the Thessalian Achaia, situate near the Gulf of Pagasæ, in a tract sometimes called the Athamantian plain, his guides described to him the rites belonging to the temple of the Laphystian Jupiter, an epithet equivalent to that under which Phrixus is said to have sacrificed the ram to the same deity, as the god who had favoured his escape. (Ζεὺς Φύξιος.—''Müller'', ''Orchomenus'', p. 164.) The eldest among the descendants of Phrixus was forbidden to enter the council-house at Alus, though their ancestor Athamas was the founder of the city. If the head of the family was detected on the forbidden ground, he was led in solemn procession, covered with garlands, like an ordinary victim, and sacrificed. Many of the devoted race were said to have quitted their country to avoid this danger, and to have fallen into the snare when they returned after a long absence. The origin assigned to this rite was, that, after the escape of Phrixus, the Achæans had been on the point of sac-",
+   "c1s3": "rificing Athamas himself to appease the anger of the gods; but that he was rescued by the timely interference of Cytissorus, son of Phrixus, who had returned from the Colchian Æa, the land of his father’s exile: hence the curse, unfulfilled, was transmitted for ever",
+   "c1s4": "to the posterity of Phrixus. This story, strange as it may sound, not only rests on unquestionable authority, but might be confirmed by parallel instances of Greek superstition; and it scarcely leaves room to doubt, that it was from this religious belief of the people, among whom the Argonautic legend sprang up, that it derived its peculiar character; and that the expedition, so far as it was the adventure of the golden fleece, was equally unconnected with piracy, commerce, and discovery. It closely resembled one of the romantic enterprises celebrated in the poetry of the middle ages, the object of which was imaginary, and the direction uncertain. And so Pindar represents it as undertaken for the purpose of bringing back, with the golden fleece, the soul of Phrixus, which could not rest in the foreign land to which it had been banished.—But the tradition must also have had an his-",
+   "c1s5": "torical foundation in some real voyages and adventures, without which it would scarcely have arisen at all, or become so generally credited. The voyage of the Argonauts must no doubt be regarded, like the expedition of the Tyrian Hercules, as representing a succession of enterprises, which may have been the employment of several generations. And this is perfectly consistent with the manner in which the adventurers are most properly described. They are Minyans, a branch of the Greek nation whose attention was very early drawn by their situation, not perhaps without some influence from the example and intercourse of the Phœnicians, to maritime pursuits. The form which the legend assumed was probably determined by the",
+   "c2s1": "course of their earliest naval expeditions. They were naturally attracted towards the northeast, first by the islands that lay before the Hellespont, and then by the shores of the Propontis and its two straits. Their successive colonies, or spots signalized either by hostilities or peaceful transactions, would become the landing-places of the Argonauts.—If, however, it should be asked, in what light the hero and heroine of the legend are to be viewed on this hypothesis, it must be answered that both are most probably purely ideal personages, connected with the religion of the people to whose poetry they belong. Jason was perhaps no other than the Samothracian god or hero Jasion, whose name was sometimes written in the same manner, the favourite of Ceres, as his namesake was",
+   "c2s2": "of Juno, and the protector of mariners, as the Thessalian hero was the chief of the Argonauts. Medea seems to have been originally another form of Juno herself, and to have descended, by a common transition, from the rank of a goddess into that of a heroine, when an epithet had been mistaken for a distinct name. The Corinthian tradition claimed her as belonging properly to Corinth, one of the principal seats of the Minyan race. The tragical scenes, which rendered her story there so celebrated, were commemorated by religious rites, which continued to be observed until the city was destroyed by the Romans. According to the local legend, she had not murdered her children; they had been killed by the Corinthians; and the public guilt was expiated by annual sacrifices offered to Juno, in whose temple fourteen boys, chosen every twelvemonth from noble families, were appointed to spend a year in all the ceremonies of solemn",
+   "c2s3": "mourning. The historical side of the legend seems to exhibit an opening intercourse between the opposite shores of the Ægean. If, however, it was begun by the northern Greeks, it was probably not long confined to them, but was early shared by those of Peloponnesus. It would be inconsistent with the piratical habits of the early navigators to suppose, that this intercourse was always of a friendly nature; and it may therefore not have been without a real ground that the Argonautic expedition was sometimes represented as the occasion of the first conflict between the Greeks and the Trojans. (''Thirlwall’s History of Greece'', vol. 1, p. 142, ''seqq.''—''Müller'', ''Orchomenus'', p. 258, ''seqq.''—''Id. ibid.'', p. 302, 357.—For other, but far less satisfactory theories on the subject, consult ''Bryant’s Mythology'', vol. 3, p. 362, ''seqq.''—''Ritter'', ''Vorhalle'', p. 420, ''seqq.''—''Knight'', ''Inquiry'', &c., § 220, ''Class. Journ.'', No. 53, p. 75.—''Plass'', ''Vor-,und Urgeschichte der Hellenen'', vol. 1, p. 414, ''seqq.'') Apollonius Rhodius gives another account, equally improbable.",
+   "c2s4": "He says that they sailed from the Euxine up one of the mouths of the Danube, and that Absyrtus pursued them by entering another mouth of the river. After they had continued their voyage for some leagues, the waters decreased, and they were obliged to carry the ship Argo across the country to the Adriatic, upward of 150 miles. Here they met with Absyrtus, who had pursued the same measure, and conveyed his ship in like manner over the land. Absyrtus was immediately put to death; and soon after, the beam of Dodona (''vid.'' Argo) gave an oracle, that Jason should never return home if he was not previously purified of the murder. Upon this they sailed to the island of Æa, where Circe, who was the sister of Æëtes, expiated him without knowing who he was. There is a third tradition, which maintains, that they returned to Colchis a second time, and visited many places of Asia.",
+   "c2s5": "¶\n{{sc|Argos}} (''sing. neut. et'' {{sc|Argi}}, ''masc. plur.''), I. the capital of Argolis, situate on the river Inachus, and generally regarded as the most ancient city of Greece. (''Diod. Sic.'', 1, 17.) Its early prosperity and commercial connexion with the Phœnicians are"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15861,
+    "output_tokens": 2947,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARGONAUTÆ.||ARG}}</noinclude>the fleece, and the sleepless dragon which watched over it, into their commander Draco: but yet not more satisfactory; for it explains a casual, immaterial circumstance, while it leaves the essential point in the legend wholly untouched. The epithet ''golden'', to which it relates, is merely poetical and ornamental, and signified nothing more, as to the nature of the fleece, than the epithets white or purple, which were also applied to it by early poets. (''Schol. ad Apoll. Rh.'', 4, 177.) According to the original and genuine tradition, the fleece was a sacred relic, and its importance arose out of its connexion with the tragical story of Phrixus, the main feature of which is the human sacrifice which the gods had required from the house of Athamas. This legend was not a mere poetic fiction, but was grounded on a peculiar form of religion, which prevailed in that part of Greece from which the Argonauts are said to have set out on their expedition, and which remained in vigour even down to the Persian wars. Herodotus informs us, that when Xerxes, on his march to Greece, had come to Alus, a town of the Thessalian Achaia, situate near the Gulf of Pagasæ, in a tract sometimes called the Athamantian plain, his guides described to him the rites belonging to the temple of the Laphystian Jupiter, an epithet equivalent to that under which Phrixus is said to have sacrificed the ram to the same deity, as the god who had favoured his escape. (Ζεὺς Φύξιος.—''Müller'', ''Orchomenus'', p. 164.) The eldest among the descendants of Phrixus was forbidden to enter the council-house at Alus, though their ancestor Athamas was the founder of the city. If the head of the family was detected on the forbidden ground, he was led in solemn procession, covered with garlands, like an ordinary victim, and sacrificed. Many of the devoted race were said to have quitted their country to avoid this danger, and to have fallen into the snare when they returned after a long absence. The origin assigned to this rite was, that, after the escape of Phrixus, the Achæans had been on the point of sacrificing Athamas himself to appease the anger of the gods; but that he was rescued by the timely interference of Cytissorus, son of Phrixus, who had returned from the Colchian Æa, the land of his father’s exile: hence the curse, unfulfilled, was transmitted for ever to the posterity of Phrixus. This story, strange as it may sound, not only rests on unquestionable authority, but might be confirmed by parallel instances of Greek superstition; and it scarcely leaves room to doubt, that it was from this religious belief of the people, among whom the Argonautic legend sprang up, that it derived its peculiar character; and that the expedition, so far as it was the adventure of the golden fleece, was equally unconnected with piracy, commerce, and discovery. It closely resembled one of the romantic enterprises celebrated in the poetry of the middle ages, the object of which was imaginary, and the direction uncertain. And so Pindar represents it as undertaken for the purpose of bringing back, with the golden fleece, the soul of Phrixus, which could not rest in the foreign land to which it had been banished.—But the tradition must also have had an historical foundation in some real voyages and adventures, without which it would scarcely have arisen at all, or become so generally credited. The voyage of the Argonauts must no doubt be regarded, like the expedition of the Tyrian Hercules, as representing a succession of enterprises, which may have been the employment of several generations. And this is perfectly consistent with the manner in which the adventurers are most properly described. They are Minyans, a branch of the Greek nation whose attention was very early drawn by their situation, not perhaps without some influence from the example and intercourse of the Phœnicians, to maritime pursuits. The form which the legend assumed was probably determined by the course of their earliest naval expeditions. They were naturally attracted towards the northeast, first by the islands that lay before the Hellespont, and then by the shores of the Propontis and its two straits. Their successive colonies, or spots signalized either by hostilities or peaceful transactions, would become the landing-places of the Argonauts.—If, however, it should be asked, in what light the hero and heroine of the legend are to be viewed on this hypothesis, it must be answered that both are most probably purely ideal personages, connected with the religion of the people to whose poetry they belong. Jason was perhaps no other than the Samothracian god or hero Jasion, whose name was sometimes written in the same manner, the favourite of Ceres, as his namesake was of Juno, and the protector of mariners, as the Thessalian hero was the chief of the Argonauts. Medea seems to have been originally another form of Juno herself, and to have descended, by a common transition, from the rank of a goddess into that of a heroine, when an epithet had been mistaken for a distinct name. The Corinthian tradition claimed her as belonging properly to Corinth, one of the principal seats of the Minyan race. The tragical scenes, which rendered her story there so celebrated, were commemorated by religious rites, which continued to be observed until the city was destroyed by the Romans. According to the local legend, she had not murdered her children; they had been killed by the Corinthians; and the public guilt was expiated by annual sacrifices offered to Juno, in whose temple fourteen boys, chosen every twelvemonth from noble families, were appointed to spend a year in all the ceremonies of solemn mourning. The historical side of the legend seems to exhibit an opening intercourse between the opposite shores of the Ægean. If, however, it was begun by the northern Greeks, it was probably not long confined to them, but was early shared by those of Peloponnesus. It would be inconsistent with the piratical habits of the early navigators to suppose, that this intercourse was always of a friendly nature; and it may therefore not have been without a real ground that the Argonautic expedition was sometimes represented as the occasion of the first conflict between the Greeks and the Trojans. (''Thirlwall’s History of Greece'', vol. 1, p. 142, ''seqq.''—''Müller'', ''Orchomenus'', p. 258, ''seqq.''—''Id. ibid.'', p. 302, 357.—For other, but far less satisfactory theories on the subject, consult ''Bryant’s Mythology'', vol. 3, p. 362, ''seqq.''—''Ritter'', ''Vorhalle'', p. 420, ''seqq.''—''Knight'', ''Inquiry'', &c., § 220, ''Class. Journ.'', No. 53, p. 75.—''Plass'', ''Vor-,und Urgeschichte der Hellenen'', vol. 1, p. 414, ''seqq.'') Apollonius Rhodius gives another account, equally improbable. He says that they sailed from the Euxine up one of the mouths of the Danube, and that Absyrtus pursued them by entering another mouth of the river. After they had continued their voyage for some leagues, the waters decreased, and they were obliged to carry the ship Argo across the country to the Adriatic, upward of 150 miles. Here they met with Absyrtus, who had pursued the same measure, and conveyed his ship in like manner over the land. Absyrtus was immediately put to death; and soon after, the beam of Dodona (''vid.'' Argo) gave an oracle, that Jason should never return home if he was not previously purified of the murder. Upon this they sailed to the island of Æa, where Circe, who was the sister of Æëtes, expiated him without knowing who he was. There is a third tradition, which maintains, that they returned to Colchis a second time, and visited many places of Asia.\n\n{{sc|Argos}} (''sing. neut. et'' {{sc|Argi}}, ''masc. plur.''), I. the capital of Argolis, situate on the river Inachus, and generally regarded as the most ancient city of Greece. (''Diod. Sic.'', 1, 17.) Its early prosperity and commercial connexion with the Phœnicians are<noinclude><references/></noinclude>"
+}

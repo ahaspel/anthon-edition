@@ -1,0 +1,194 @@
+{
+ "volume": 1,
+ "page_number": 230,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n229",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n229",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1356,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     56,
+     0,
+     2715,
+     236
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     236,
+     1374,
+     1076
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     1076,
+     1374,
+     1724
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     1724,
+     1374,
+     2588
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     2588,
+     1374,
+     3612
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     56,
+     3612,
+     1374,
+     4421
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     231,
+     2715,
+     1286
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     1286,
+     2715,
+     2257
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     2257,
+     2715,
+     3287
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3287,
+     2715,
+     4306
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     4306,
+     2715,
+     4421
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ASC||ASCLEPIADES.}}",
+   "c1s1": "the son of Ascanius, disputed the crown with him; but the Latins gave it in favour of Sylvius, as he was descended from the family of Latinus, and Iulus was invested with the office of high-priest, which remained a long while in his family. (''Liv.'', 1, 3.—''Serv.'', ''ad Virg.'', ''Æn.'', 1, 270.—''Dionys. Hal.'', 1, 76.—''Plut.'', ''Vit. Rom.'')—II. A river of Bithynia, which discharged into the Propontis the waters of the Lake Ascanius. (''Plin.'', 5, 32.—''Aristot.'', ''ap Schol. Apollon. R.'', 1, 1177.)—III. A lake in the western part of Bithynia, near the head waters of the Sinus Cianus. At its eastern extremity stood the city of Nicæa. Aristotle observes, that the waters of this lake were so impregnated with nitre, as to cleanse the clothes dipped into them. (''Mirab. Auscult.'', c. 54.—''Plin.'', 31, 10.)",
+   "c1s2": "According to Colonel Leake, the Ascanian Lake is about ten miles long and four wide, surrounded on three sides by steep woody slopes, behind which rise the snowy summits of the range of Olympus. (''Leake’s Asia Minor'', p. 7.—''Cramer’s Asia Minor'', vol. 1, p. 180.)\n\n{{sc|Asclepiēa}} (Ἀσκληπιεῖα), a festival in honour of Æsculapius (Ἀσκληπιός), celebrated in several parts of Greece, but nowhere with so much solemnity as at Epidaurus. One part of the celebration, as we learn from Plato, consisted of contests in poetry and music. (''Plat.'', ''Ion. init.''—''Jul. Poll.'', 1, 37.—''Pausan.'', 2,",
+   "c1s3": "26, 7.) Another form of the name is ''Asclepēa'' (Ἀσκληπεῖα), respecting which, consult the remarks of Siebelis (''ad Pausan.'', ''l. c.'').\n\n{{sc|Asclepiădes}}, I. the reputed descendants of Æsculapius (Ἀσκληπιός), consisting of several families spread over Greece, and professing to have among them certain secrets of the healing art handed down to them from their great progenitor. The Asclepiades of Epidaurus were among the most famous of the name. The Asclepiades compelled all who were initiated into the mysteries of their science, to swear by Apollo, Æsculapius, Hygiea, Panacea, and all the other gods and goddesses, that they would not profane the secrets of the healing art, but would only unfold them to the children of their masters, or to those who should have bound themselves by the same oath.",
+   "c1s4": "(Consult ''Hippocr.'', ὅρκος ''illustratus a Meibomio'', 4to, ''L. B.'', 1643.) We may, in this point of view, regard as a ''locus classicus'' a passage of Galen, wherein he states that medical knowledge was at first hereditary, and that parents imparted it to their offspring as a kind of family prerogative or possession. This usage, however, became in process of time more relaxed, and then medical secrets began to be imparted to strangers who had gone through the forms of initiation (τέλειοι ἄνδρες), and were in this way rendered less exclusive in their character. (''Galen'', ''Administr. Anatom.'', lib. 2, p. 128.) It is for this reason that Aristides, in a later age, remarks, that a knowledge of medicine was for a long time regarded as the attribute of the family of the Asclepiades. (''Orat. Sacr.'', vol. 1, p. 80.) And hence, too, Lucian makes a physician say, “My sacred and mysterious oath compels me to be silent.” (''Tragopod.'', p. 818.) The theurgic physicians of the Alexandrean school re-established, at a",
+   "c1s5": "subsequent period, this ancient custom, in order to impart, by the obligation of religious silence, a greater degree of consideration to their superstitious practices. (''Alex. Trall.'', lib. 10, p. 593, ''ed. Guinth. Andernac.'') The Asclepiades appear to have established, among their disciples and in their manner of instructing, a distinction which we find existing also in the schools of the philosophers. They imparted the ordinary branches of medical knowledge to those who were not yet initiated, but their profound secrets (αἱ ἀπόῤῥητοι διδασκαλίαι) only to those who had been admitted into their mysteries. The Asclepiades neglected entirely two essential parts of the healing art, diet and anatomy. Plato says that an acquaintance with die-",
+   "c2s1": "tetics was not cultivated before the time of Prodicus of Selymbria, and Hippocrates confirms the assertion of the philosopher. (''Sprengel'', ''Apol. d’Hippocr.'', pt. 11, p. 271.) Anatomy, again, could not flourish in Greece, through the force of popular prejudice, and these prejudices took their rise from the belief, that the soul, after being disengaged from its material envelope, was obliged to wander on the banks of the Styx until the body was consigned to the earth or devoured by the flames. (''Hom.'', ''Il.'', 23, 71.—''Sprengel'', ''Hist. Med.'', vol. 1, p. 169, ''seqq.'')—II. A Greek physician, a native of Prusa in Bithynia, who lived in the age of Cicero, and who was the first that brought the art of medicine into reputation at Rome. After having acquired a name in Asia, he came to the capital of Italy, B.C. 110, rejecting the offers of Mithradates, king of Pontus, who wished him to reside at his court. Asclepiades was one of those ardent spirits destined to bring about a revolution in whatever career they",
+   "c2s2": "move, and nature had endowed him with an attractive kind of eloquence, which he often abused. At Rome he commenced giving lessons in rhetoric, but all of a sudden, persuading himself, after a very superficial acquaintance with medicine, that he was thoroughly master of the art, he began to practice it. Unhappily, he brought into this new pursuit all the rash eagerness of his independent spirit, and all the philosophical errors of opinion which, as a rhetorician, he had successively adopted. The Romans had given a favourable reception to Archagathus before Asclepiades came among them, but they soon began to dislike his practice, from his having recourse frequently to painful remedies. Asclepiades, in order to gain a reputation, pursued a course directly opposite to this. He made it a point to give only such remedies as were agreeable and easy to bear. He applied, moreover, to the medical art all the erroneous philosophic notions of his",
+   "c2s3": "day; and, speaking in this way to the Romans of things that entered into the plan of their studies, and alluring them also by the charms of his eloquence, he was enabled to gain their confidence the more easily, from being himself deceived into the belief that he was near the truth. Adopting the corpuscular philosophy of Epicurus, he made it the basis of his doctrine. He misunderstood that of Hippocrates, the only true one. He even criticised openly the method of this great physician, namely, the calm observation of nature, and called it, in derision, “the study of death” (ϑανάτον μελέτην.—''Galen'', ''de venæ sect. adv. Erasistr.'', p. 3). From Pliny’s account of him, Asclepiades would appear to have been nothing more than a successful charlatan, who flattered the whims of his patients, and rejected all the tortures which, under the name of regular remedies, had been previously in vogue. He admitted only five means of cure; dieting, occasional abstinence from wine, frictions, exercise on foot, and the",
+   "c2s4": "being carried in litters. (''Plin.'', 26, 3.) The appearance, too, for the first time in Italy, of the disorder termed elephantiasis, and the alarm which it occasioned, could not fail to add greatly to the reputation of a medical man who was skilful in curing it. (''Plut.'', ''Sympos.'' 8, ''qu.'' 9.) Finally, the relations subsisting between him and the most distinguished Romans of his time, especially Cicero, contributed greatly to his celebrity. (''De Orat.'', 1, 14.) A singular circumstance also gained him great credit among the lower orders. Happening to pass, on one occasion, near a funeral train, he perceived that the body which was being conveyed to the funeral pile exhibited signs of life. He immediately employed the most active measures for its resuscitation, and succeeded, to the great astonishment of the by-standers, who regarded what he had done as a restoring from death to life, rather than as an act of ordinary healing. Asclepiades used to boast that he had never been sick; and if we credit",
+   "c2s5": "Pliny, he did not even die of any malady, but from an"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    338,
+    4357,
+    500,
+    4420
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 200,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15652,
+    "output_tokens": 4384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ASC||ASCLEPIADES.}}</noinclude>the son of Ascanius, disputed the crown with him; but the Latins gave it in favour of Sylvius, as he was descended from the family of Latinus, and Iulus was invested with the office of high-priest, which remained a long while in his family. (''Liv.'', 1, 3.—''Serv.'', ''ad Virg.'', ''Æn.'', 1, 270.—''Dionys. Hal.'', 1, 76.—''Plut.'', ''Vit. Rom.'')—II. A river of Bithynia, which discharged into the Propontis the waters of the Lake Ascanius. (''Plin.'', 5, 32.—''Aristot.'', ''ap Schol. Apollon. R.'', 1, 1177.)—III. A lake in the western part of Bithynia, near the head waters of the Sinus Cianus. At its eastern extremity stood the city of Nicæa. Aristotle observes, that the waters of this lake were so impregnated with nitre, as to cleanse the clothes dipped into them. (''Mirab. Auscult.'', c. 54.—''Plin.'', 31, 10.) According to Colonel Leake, the Ascanian Lake is about ten miles long and four wide, surrounded on three sides by steep woody slopes, behind which rise the snowy summits of the range of Olympus. (''Leake’s Asia Minor'', p. 7.—''Cramer’s Asia Minor'', vol. 1, p. 180.)\n\n{{sc|Asclepiēa}} (Ἀσκληπιεῖα), a festival in honour of Æsculapius (Ἀσκληπιός), celebrated in several parts of Greece, but nowhere with so much solemnity as at Epidaurus. One part of the celebration, as we learn from Plato, consisted of contests in poetry and music. (''Plat.'', ''Ion. init.''—''Jul. Poll.'', 1, 37.—''Pausan.'', 2, 26, 7.) Another form of the name is ''Asclepēa'' (Ἀσκληπεῖα), respecting which, consult the remarks of Siebelis (''ad Pausan.'', ''l. c.'').\n\n{{sc|Asclepiădes}}, I. the reputed descendants of Æsculapius (Ἀσκληπιός), consisting of several families spread over Greece, and professing to have among them certain secrets of the healing art handed down to them from their great progenitor. The Asclepiades of Epidaurus were among the most famous of the name. The Asclepiades compelled all who were initiated into the mysteries of their science, to swear by Apollo, Æsculapius, Hygiea, Panacea, and all the other gods and goddesses, that they would not profane the secrets of the healing art, but would only unfold them to the children of their masters, or to those who should have bound themselves by the same oath. (Consult ''Hippocr.'', ὅρκος ''illustratus a Meibomio'', 4to, ''L. B.'', 1643.) We may, in this point of view, regard as a ''locus classicus'' a passage of Galen, wherein he states that medical knowledge was at first hereditary, and that parents imparted it to their offspring as a kind of family prerogative or possession. This usage, however, became in process of time more relaxed, and then medical secrets began to be imparted to strangers who had gone through the forms of initiation (τέλειοι ἄνδρες), and were in this way rendered less exclusive in their character. (''Galen'', ''Administr. Anatom.'', lib. 2, p. 128.) It is for this reason that Aristides, in a later age, remarks, that a knowledge of medicine was for a long time regarded as the attribute of the family of the Asclepiades. (''Orat. Sacr.'', vol. 1, p. 80.) And hence, too, Lucian makes a physician say, “My sacred and mysterious oath compels me to be silent.” (''Tragopod.'', p. 818.) The theurgic physicians of the Alexandrean school re-established, at a subsequent period, this ancient custom, in order to impart, by the obligation of religious silence, a greater degree of consideration to their superstitious practices. (''Alex. Trall.'', lib. 10, p. 593, ''ed. Guinth. Andernac.'') The Asclepiades appear to have established, among their disciples and in their manner of instructing, a distinction which we find existing also in the schools of the philosophers. They imparted the ordinary branches of medical knowledge to those who were not yet initiated, but their profound secrets (αἱ ἀπόῤῥητοι διδασκαλίαι) only to those who had been admitted into their mysteries. The Asclepiades neglected entirely two essential parts of the healing art, diet and anatomy. Plato says that an acquaintance with dietetics was not cultivated before the time of Prodicus of Selymbria, and Hippocrates confirms the assertion of the philosopher. (''Sprengel'', ''Apol. d’Hippocr.'', pt. 11, p. 271.) Anatomy, again, could not flourish in Greece, through the force of popular prejudice, and these prejudices took their rise from the belief, that the soul, after being disengaged from its material envelope, was obliged to wander on the banks of the Styx until the body was consigned to the earth or devoured by the flames. (''Hom.'', ''Il.'', 23, 71.—''Sprengel'', ''Hist. Med.'', vol. 1, p. 169, ''seqq.'')—II. A Greek physician, a native of Prusa in Bithynia, who lived in the age of Cicero, and who was the first that brought the art of medicine into reputation at Rome. After having acquired a name in Asia, he came to the capital of Italy, B.C. 110, rejecting the offers of Mithradates, king of Pontus, who wished him to reside at his court. Asclepiades was one of those ardent spirits destined to bring about a revolution in whatever career they move, and nature had endowed him with an attractive kind of eloquence, which he often abused. At Rome he commenced giving lessons in rhetoric, but all of a sudden, persuading himself, after a very superficial acquaintance with medicine, that he was thoroughly master of the art, he began to practice it. Unhappily, he brought into this new pursuit all the rash eagerness of his independent spirit, and all the philosophical errors of opinion which, as a rhetorician, he had successively adopted. The Romans had given a favourable reception to Archagathus before Asclepiades came among them, but they soon began to dislike his practice, from his having recourse frequently to painful remedies. Asclepiades, in order to gain a reputation, pursued a course directly opposite to this. He made it a point to give only such remedies as were agreeable and easy to bear. He applied, moreover, to the medical art all the erroneous philosophic notions of his day; and, speaking in this way to the Romans of things that entered into the plan of their studies, and alluring them also by the charms of his eloquence, he was enabled to gain their confidence the more easily, from being himself deceived into the belief that he was near the truth. Adopting the corpuscular philosophy of Epicurus, he made it the basis of his doctrine. He misunderstood that of Hippocrates, the only true one. He even criticised openly the method of this great physician, namely, the calm observation of nature, and called it, in derision, “the study of death” (ϑανάτον μελέτην.—''Galen'', ''de venæ sect. adv. Erasistr.'', p. 3). From Pliny’s account of him, Asclepiades would appear to have been nothing more than a successful charlatan, who flattered the whims of his patients, and rejected all the tortures which, under the name of regular remedies, had been previously in vogue. He admitted only five means of cure; dieting, occasional abstinence from wine, frictions, exercise on foot, and the being carried in litters. (''Plin.'', 26, 3.) The appearance, too, for the first time in Italy, of the disorder termed elephantiasis, and the alarm which it occasioned, could not fail to add greatly to the reputation of a medical man who was skilful in curing it. (''Plut.'', ''Sympos.'' 8, ''qu.'' 9.) Finally, the relations subsisting between him and the most distinguished Romans of his time, especially Cicero, contributed greatly to his celebrity. (''De Orat.'', 1, 14.) A singular circumstance also gained him great credit among the lower orders. Happening to pass, on one occasion, near a funeral train, he perceived that the body which was being conveyed to the funeral pile exhibited signs of life. He immediately employed the most active measures for its resuscitation, and succeeded, to the great astonishment of the by-standers, who regarded what he had done as a restoring from death to life, rather than as an act of ordinary healing. Asclepiades used to boast that he had never been sick; and if we credit Pliny, he did not even die of any malady, but from an<noinclude><references/></noinclude>"
+}

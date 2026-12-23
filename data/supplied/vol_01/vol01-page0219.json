@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 219,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n218",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n218",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1408,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2593,
+     248
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     242,
+     1394,
+     1189
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1189,
+     1394,
+     1783
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1783,
+     1394,
+     2853
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2853,
+     1394,
+     3873
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3873,
+     1394,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     248,
+     2593,
+     1293
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1293,
+     2593,
+     2207
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     2207,
+     2593,
+     3232
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3232,
+     2593,
+     4296
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     4296,
+     2593,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARI||ARISTOTELES.}}",
+   "c1s1": "dar, and Aristophanes. His edition of Homer, in particular, enjoyed a high reputation, and was only obscured by the labours of his disciple Aristarchus. It is to Aristophanes that the grammarian Arcadius attributes the invention of accents and marks of punctuation. He is regarded also as the first who arranged the Canon of writers, to which Aristarchus subsequently put the finishing hand. (''Vid.'' Alexandrina Schola.) We have nothing remaining of the works of Aristophanes, excepting a small fragment, containing the explanation of some Greek words, which Boissonade found in the library of the King of France. It is published by this scholar at the end of his edition of the Ἐπιμερισμοί of Herodian. ''Lond.'', 1819, 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 188.)\n\n¶\n{{sc|Aristŏphon}}, I. a Greek comic poet, contemporary with Alexander.—II. An Athenian orator, whom De-",
+   "c1s2": "mosthenes, in his speech against Leptines, ranks among the most eloquent men of the republic.—III. Another orator of Athens, also distinguished in his profession. He was one of the masters of Æschines. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 268.)—IV. A painter, a native of Thasos, and brother of Polygnotus. He is supposed to have flourished about Olymp. 80. Pliny mentions several of his productions (35, 11.—Compare ''Plut.'', ''de aud. poet.'', 3, p. 69, vol. 7, ''ed. Hutten.'')\n\n{{sc|Aristotelēa}}, annual feasts in honour of Aristotle,",
+   "c1s3": "celebrated by the inhabitants of Stagira, in gratitude for his having obtained from Alexander the rebuilding and repeopling of that city, which had been demolished by King Philip. (''Plut.'', ''Vit. Alex.'', 7.—''Ælian'', ''V. H.'', 3, 17.—''Diog. Laert.'', 5, 9.)\n\n{{sc|Aristotĕles}}, a celebrated philosopher, born at Stagira, B.C. 384. His father was Nicomachus, who is said to have left behind him many works on medicine and natural history (''Suidas'', ''s. v.'' Νικόμαχος), and who was the physician and friend of Amyntas, king of Macedonia. From the place of his birth Aristotle is frequently called the Stagirite. Having lost both his parents at a very early age, he received the first rudiments of learning from Proxenus of Atarneus in Mysia, of whom he always retained a respectful remembrance. In gratitude for the care which he had taken of his early education, he afterward honoured his memory with a statue, instructed his son Nicanor in the liberal sciences, and adopted him as his heir. At the age of seventeen Aristotle went to Athens, and devoted him-",
+   "c1s4": "self to philosophy in the school of Plato. The uncommon acuteness of his apprehension, and his indefatigable industry, soon attracted the attention of Plato, and obtained his applause. Plato used to call him the ''Mind of the School'', and to say, when he was absent, “Intellect is not here.” His acquaintance with books was extensive and accurate, as sufficiently appears from the concise abridgment of opinions, and the numerous quotations which are found in his works. The zeal, in fact, with which he strove to master the treasures not only of the olden philosophy, but of the whole literature of Greece, may be inferred from another name, “''the Reader'',” which Plato gave him, as well as by the remark made by that philosopher, when, on comparing him with Xenocrates, he said that the latter required the spur, but Aristotle the bit. (''Diog. Laert.'', 4, 6.) He continued to reside at Athens for the space of 20 years, all of which time assuredly he did not devote to the instructions of Plato; on the",
+   "c1s5": "contrary, we must assign to this period the preparatory labours of the great works of his after life. (''Ritter'', ''Hist. Phil.'', vol. 3, p. 2.) It would appear from the language of some eminent writers, that, in the last years of Plato’s life, the earlier friendship between the master and disciple had given place to mutual misunderstanding, not to say animosity. Aristotle is accused of ingratitude towards Plato, and the charge is sought to be substantiated, not only by several anecdotes, but",
+   "c2s1": "by an appeal to the writings of Aristotle himself, who takes every occasion, it is alleged, to refute the theory of his master. The anecdotes, however, which are adduced in support of this opinion, will be found, on examination, to be as unworthy of notice as the similar statements which speak of Plato’s ingratitude to Socrates. As regards his writings themselves, it is very true that Aristotle nowhere prominently exhibits the signal merit of Plato in the service of philosophy. This, however, may be explained, partly from the scope and design of Aristotle’s works, and partly from his scientific character. The object of the former was not so much to give a due estimate of every philosopher, as, by an examination of their systems, to prevent his own disciples being disheartened or perplexed by erroneous opinions, however widely or speciously diffused. The scientific character of Aristotle, on the other hand, prevented him from reviewing the system of Plato in its spirit; for it cannot be denied that the Aristotelian criticism attaches",
+   "c2s2": "itself by preference to single tenets, which it estimates, not so much by their philosophical import, and relation to the system to which they belong, as by the form of expression. It cannot be denied, however, that Aristotle often finds fault with Plato, and never mentions him except to refute his doctrines; nay, that he at times evinces something of a bitterness in the zeal with which he attacks the system of Plato and the Platonists, and usually represents its tendency as fatal to science. (''Ritter'', p. 5, ''seqq.'')—On the death of Plato he left Athens, and some time after was chosen by Philip preceptor to his son Alexander, which office he discharged with the greatest ability during eight years, until his pupil’s accession to the throne. The letter which Philip wrote to Aristotle when he chose him preceptor to his son, was couched in the following terms: “Be informed that I have a son, and that I am thank-",
+   "c2s3": "ful to the gods, not so much for his birth, as that he was born in the same age with you; for if you will undertake the charge of his education, I assure myself that he will become worthy of his father, and of the kingdom which he will inherit.” After Aristotle had left his pupil, he returned to Athens, but the two still carried on a friendly correspondence, in which the philosopher prevailed upon Alexander to employ his power and wealth in the service of philosophy. Alexander accordingly employed several thousand persons in different parts of Europe and Asia to collect animals of various kinds, birds, beasts, and fishes, and sent them to Aristotle, who, from the information which this collection afforded him, wrote fifty volumes on the history of animated nature, only a small portion of which is now extant. Upon his return to Athens, Aristotle resolved to found a new sect in opposition to the Academy. He chose for his school a grove and enclosure in the suburbs of Athens, called the Lyceum.",
+   "c2s4": "(''Vid.'' Lyceum.) From his walking about as he discoursed with his pupils, his followers, according to the common account, were termed ''Peripatetics'' (Περιπατητικοὶ, ἀπὸ τοῦ περιπατεῖν). Others, however, more correctly derive the appellation from the public walk (περίπατος) in the Lyceum which Aristotle and his disciples were accustomed to frequent. (Compare ''Brucker'', ''Hist. Crit. Phil.'', vol. 1, p. 788.) His instructions were not confined to philosophy, but comprised every branch of inquiry which could profit the youth of an enlightened age, and especially rhetoric. (''Diog. Laert.'', 5, 3.—''Cic.'', ''de Orat.'', 3, 35.) His more abstruse discourses were delivered in the morning to his select disciples ; this he called his morning walk. He delivered lectures to a more promiscuous auditory in the evening, when the Lyceum was open to all young men without distinction ; this he termed his evening walk. The former investigations were called acroatic or acroamatic, the latter exoterical. Both were much frequented. Aristotle continued his school in the Lyceum for",
+   "c2s5": "thirteen years, employed at the same time in the com-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15437,
+    "output_tokens": 3249,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARI||ARISTOTELES.}}</noinclude>dar, and Aristophanes. His edition of Homer, in particular, enjoyed a high reputation, and was only obscured by the labours of his disciple Aristarchus. It is to Aristophanes that the grammarian Arcadius attributes the invention of accents and marks of punctuation. He is regarded also as the first who arranged the Canon of writers, to which Aristarchus subsequently put the finishing hand. (''Vid.'' Alexandrina Schola.) We have nothing remaining of the works of Aristophanes, excepting a small fragment, containing the explanation of some Greek words, which Boissonade found in the library of the King of France. It is published by this scholar at the end of his edition of the Ἐπιμερισμοί of Herodian. ''Lond.'', 1819, 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 188.)\n\n{{sc|Aristŏphon}}, I. a Greek comic poet, contemporary with Alexander.—II. An Athenian orator, whom Demosthenes, in his speech against Leptines, ranks among the most eloquent men of the republic.—III. Another orator of Athens, also distinguished in his profession. He was one of the masters of Æschines. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 268.)—IV. A painter, a native of Thasos, and brother of Polygnotus. He is supposed to have flourished about Olymp. 80. Pliny mentions several of his productions (35, 11.—Compare ''Plut.'', ''de aud. poet.'', 3, p. 69, vol. 7, ''ed. Hutten.'')\n\n{{sc|Aristotelēa}}, annual feasts in honour of Aristotle, celebrated by the inhabitants of Stagira, in gratitude for his having obtained from Alexander the rebuilding and repeopling of that city, which had been demolished by King Philip. (''Plut.'', ''Vit. Alex.'', 7.—''Ælian'', ''V. H.'', 3, 17.—''Diog. Laert.'', 5, 9.)\n\n{{sc|Aristotĕles}}, a celebrated philosopher, born at Stagira, B.C. 384. His father was Nicomachus, who is said to have left behind him many works on medicine and natural history (''Suidas'', ''s. v.'' Νικόμαχος), and who was the physician and friend of Amyntas, king of Macedonia. From the place of his birth Aristotle is frequently called the Stagirite. Having lost both his parents at a very early age, he received the first rudiments of learning from Proxenus of Atarneus in Mysia, of whom he always retained a respectful remembrance. In gratitude for the care which he had taken of his early education, he afterward honoured his memory with a statue, instructed his son Nicanor in the liberal sciences, and adopted him as his heir. At the age of seventeen Aristotle went to Athens, and devoted himself to philosophy in the school of Plato. The uncommon acuteness of his apprehension, and his indefatigable industry, soon attracted the attention of Plato, and obtained his applause. Plato used to call him the ''Mind of the School'', and to say, when he was absent, “Intellect is not here.” His acquaintance with books was extensive and accurate, as sufficiently appears from the concise abridgment of opinions, and the numerous quotations which are found in his works. The zeal, in fact, with which he strove to master the treasures not only of the olden philosophy, but of the whole literature of Greece, may be inferred from another name, “''the Reader'',” which Plato gave him, as well as by the remark made by that philosopher, when, on comparing him with Xenocrates, he said that the latter required the spur, but Aristotle the bit. (''Diog. Laert.'', 4, 6.) He continued to reside at Athens for the space of 20 years, all of which time assuredly he did not devote to the instructions of Plato; on the contrary, we must assign to this period the preparatory labours of the great works of his after life. (''Ritter'', ''Hist. Phil.'', vol. 3, p. 2.) It would appear from the language of some eminent writers, that, in the last years of Plato’s life, the earlier friendship between the master and disciple had given place to mutual misunderstanding, not to say animosity. Aristotle is accused of ingratitude towards Plato, and the charge is sought to be substantiated, not only by several anecdotes, but by an appeal to the writings of Aristotle himself, who takes every occasion, it is alleged, to refute the theory of his master. The anecdotes, however, which are adduced in support of this opinion, will be found, on examination, to be as unworthy of notice as the similar statements which speak of Plato’s ingratitude to Socrates. As regards his writings themselves, it is very true that Aristotle nowhere prominently exhibits the signal merit of Plato in the service of philosophy. This, however, may be explained, partly from the scope and design of Aristotle’s works, and partly from his scientific character. The object of the former was not so much to give a due estimate of every philosopher, as, by an examination of their systems, to prevent his own disciples being disheartened or perplexed by erroneous opinions, however widely or speciously diffused. The scientific character of Aristotle, on the other hand, prevented him from reviewing the system of Plato in its spirit; for it cannot be denied that the Aristotelian criticism attaches itself by preference to single tenets, which it estimates, not so much by their philosophical import, and relation to the system to which they belong, as by the form of expression. It cannot be denied, however, that Aristotle often finds fault with Plato, and never mentions him except to refute his doctrines; nay, that he at times evinces something of a bitterness in the zeal with which he attacks the system of Plato and the Platonists, and usually represents its tendency as fatal to science. (''Ritter'', p. 5, ''seqq.'')—On the death of Plato he left Athens, and some time after was chosen by Philip preceptor to his son Alexander, which office he discharged with the greatest ability during eight years, until his pupil’s accession to the throne. The letter which Philip wrote to Aristotle when he chose him preceptor to his son, was couched in the following terms: “Be informed that I have a son, and that I am thankful to the gods, not so much for his birth, as that he was born in the same age with you; for if you will undertake the charge of his education, I assure myself that he will become worthy of his father, and of the kingdom which he will inherit.” After Aristotle had left his pupil, he returned to Athens, but the two still carried on a friendly correspondence, in which the philosopher prevailed upon Alexander to employ his power and wealth in the service of philosophy. Alexander accordingly employed several thousand persons in different parts of Europe and Asia to collect animals of various kinds, birds, beasts, and fishes, and sent them to Aristotle, who, from the information which this collection afforded him, wrote fifty volumes on the history of animated nature, only a small portion of which is now extant. Upon his return to Athens, Aristotle resolved to found a new sect in opposition to the Academy. He chose for his school a grove and enclosure in the suburbs of Athens, called the Lyceum. (''Vid.'' Lyceum.) From his walking about as he discoursed with his pupils, his followers, according to the common account, were termed ''Peripatetics'' (Περιπατητικοὶ, ἀπὸ τοῦ περιπατεῖν). Others, however, more correctly derive the appellation from the public walk (περίπατος) in the Lyceum which Aristotle and his disciples were accustomed to frequent. (Compare ''Brucker'', ''Hist. Crit. Phil.'', vol. 1, p. 788.) His instructions were not confined to philosophy, but comprised every branch of inquiry which could profit the youth of an enlightened age, and especially rhetoric. (''Diog. Laert.'', 5, 3.—''Cic.'', ''de Orat.'', 3, 35.) His more abstruse discourses were delivered in the morning to his select disciples ; this he called his morning walk. He delivered lectures to a more promiscuous auditory in the evening, when the Lyceum was open to all young men without distinction ; this he termed his evening walk. The former investigations were called acroatic or acroamatic, the latter exoterical. Both were much frequented. Aristotle continued his school in the Lyceum for thirteen years, employed at the same time in the com-<noinclude><references/></noinclude>"
+}

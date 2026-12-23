@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 921,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n920",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n920",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1462,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2652,
+     177
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     177,
+     1449,
+     1272
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1272,
+     1449,
+     2244
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2244,
+     1449,
+     2675
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2675,
+     1449,
+     3692
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3692,
+     1449,
+     4317
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1449,
+     176,
+     2652,
+     1170
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1449,
+     1170,
+     2652,
+     2194
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1449,
+     2194,
+     2652,
+     3267
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1449,
+     3267,
+     2652,
+     4317
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NONNUS.||NOR}}",
+   "c1s1": "a vowel placed before a mute followed by a liquid, in which they directly departed from Homeric usage. Nonnus, on his part, replaced a portion of the spondees by dactyls, introduced the trochaic cæsura in the third foot, banished the trochees from the fourth, made long the vowels followed by a mute with a liquid, excluded the hiatus excepting in phrases borrowed from Homer, and which had received the sanction of ages, and interdicted himself the license of making the cæsura fall upon a short syllable. If by these changes the hexameter lost somewhat of its stateliness and gravity, it gained, at the same time, in point of fulness and elegance. In fine, versification, which had become too easy, now resumed the rank of an art. (''Hermann'', ''Orphica'', p. 60.—''Id.'', ''Elem. Doctr. Metr.'', p. 333, ''ed. Lips.'', 1816.) A good edition of Nonnus is still a desideratum. The first edition of the Διονυσιακά was given by Falckenberg, from a manuscript which is now at Vienna, from the Plantin press, Antwerp, 1569, in 4to. It contained merely the Greek",
+   "c1s2": "text. This edition was reprinted by Wechel, with a poor translation by Lubin, at Hanover, in 1605, in 8vo. Cunæus published in 1610, at Leyden, ''Animadversiones in Nonnum'', with a dissertation on the poet by Daniel Heinsius, and conjectures by Scaliger, which Wechel afterward joined to his edition of 1605, prefixing, at the same time, a new title-page. Few of the learned, after this, occupied themselves with Nonnus. In 1783, Villoison published in his ''Epistolæ Vinarienses'' (Turin, 4to), some good corrections made by an anonymous scholar on the margin of a copy of the edition of 1605. In 1819, Moser gave an edition of six books of the Διονυσιακά (namely, from the 8th to the 13th inclusive) at Heidelberg. The part here edited contains the exploits of Bacchus previously to his Indian expedition. It is accompanied with notes, and with arguments for the entire poem. The latest and best edition, however, of the Διονυσιακά is that of",
+   "c1s3": "Græfe, ''Lips.'', 1819–1826, 2 vols. 8vo. The notes to this are merely critical. The editor has promised an explanatory and copious commentary; but this has not yet appeared. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 79, ''seqq.'')—The other work of Nonnus, the paraphrase of St. John’s Gospel, was published for the first time by Aldus Manutius at Venice, about 1501. (Compare, in relation to this rare edition, ''Annal. des Aldes'', vol. 1,",
+   "c1s4": "p. 438.) The best edition, however, is that of Passow, ''Lips.'', 1834. The Paraphrase was translated into Latin by several scholars, and has been very frequently reprinted. (Consult ''Fabricius'', ''Bibl. Gr.'', vol. 7, p. 687, ''seqq.'') Daniel Heinsius has criticized this production too severely in his ''Aristarchus Sacer'' (''Lugd. Bat.'', 1627, 8vo). The style is clear and easy, though not very remarkable for poetry: the reproach, however, which some make against it, that the work contains expressions which cause his orthodoxy to be suspected, is not well grounded. The work is, in fact, of some value, as it contains a few important readings, which have been of considerable use to the editors of the Greek Testament. It omits the woman taken in adultery which we have at the beginning of the eighth chapter of St. John’s Gospel, and which is considered by Griesbach and many other critics to be an interpolation. In chapter 19, verse 14, Nonnus appears to have read “about the ''third'' hour” instead of “the ''sixth''.”",
+   "c1s5": "(Consult ''Griesbach'', ''ad loc.'')—There is also extant “A Collection of Histories or Fables,” which is cited by Gregory Nazianzen in his work against Julian, and which is ascribed by some critics to the author of the “Dionysiaca.” But Bentley has given good reasons for believing that the collection was composed by another individual of the same name. (''Bentley'', ''Diss. on Phalaris'', p. 80, ed. 1816.)—II. An ecclesiastical writer, whose era is not ascertained. He is supposed, however, to have flourished subsequently to the fourth or fifth century, and before the eleventh.",
+   "c2s1": "This Nonnus must not be confounded with the preceding. (''Bentley on Phalaris'', p. 80, ed. 1816.) He was the author of a commentary on Gregory Nazianzen’s invectives against Julian, and of another on the funeral discourse pronounced by the same father in memory of St. Basil. The first of these commentaries, if they strictly deserve this name, contains a collection of all the mythological notices and legends to which Gregory makes allusion in the course of his two works against Julian: the second contains all the notices of Greek history introduced into the funeral discourse on St. Basil. An edition of the former was given by Montague, ''Eton'', 1610, 4to, and of the latter in Creuzer’s ''Opuscula Mythologica, etc.'', ''Lips.'', 1817. 8vo. Bentley gives some amusing examples of the mistakes commited by this Nonnus. (''Diss. on Phal.'', ''l. c.'')—III. (sometimes called Nonus) A Greek physician, and author of a medical work still extant, en-",
+   "c2s2": "tiled Ἐπιτομὴ τῆς ἰατρικῆς ἁπάσης τέχνης, “''An epitome of the whole Medical Art.''” Nothing is known of his life, except that he composed his work at the command of the Emperor Constantine Porphyrogenitus (to whom also it is dedicated), who was most probably the seventh of that name, and who died A.D. 959. The real name of Nonnus is supposed by Freind, Sprengel, and Bernard to have been Theophanes, as he is called so in one MS., and as a physician of that name is found to have lived in the 10th century. In three MSS. the work is anonymous, and there is only one which mentions the name of Nonnus. This epitome is divided into 297 chapters, and contains a short account of most diseases and their treatment. It contains very little that is original, and is almost entirely compiled from Aëtius, Alexander Trallianus, and Paulus Ægineta, from whom whole sentences are transcribed with hardly any variation.—There are only two editions of this work. The first is by Martius",
+   "c2s3": "(who writes the author’s name ''Nonus''), ''Argent.'', 1568, 8vo. The last and best is by Bernard, and was published after his death in two vols. 8vo, ''Gothæ et Amst.'', 1794, 1795, with copious and learned notes by the editor.\n\n{{sc|Norba}}, I. a town of Latium, northeast of Antium, the position of which will nearly agree with the little place now called ''Norma.'' It is mentioned among the early Latin cities by Pliny (3, 5); and Dionysius of Halicarnassus speaks of it as no obscure city of that nation (7, 13). It was early colonized by the Romans as an advantageous station to check the inroads of the Volsci. (''Liv.'', 2, 34.) The zeal which it displayed, at a later day, in the cause of Marius, drew upon it the vengeance of the adverse faction. Besieged by Lepidus, one of Sylla’s generals, it was opened to him by treachery; but the undaunted inhabitants chose rather to perish by their own hands than become the victims of a bloody conqueror. (''Appian, Bell. Civ.'', 1, 94.) The name of C. Norbanus, who was descend-",
+   "c2s4": "ed from a distinguished family of this city, occurs frequently in the history of those disastrous times as a conspicuous leader on the side of Marius. (''Cramer’s Anc. Italy'', vol. 2, p. 106.)—II. A town of Apulia, northwest of Egnatia. The intervening distance is given on the Tabula Theodosiana at 16 miles. This ancient site is supposed to answer nearly to that of ''Conversano''. (''Romanelli'', vol. 2, p. 179.—''Cramer’s Anc. Italy'', vol. 2, p. 300.)—III. Cæsarea, a city in the northwestern part of Lusitania. It was also called ''Colonia Norbensis'' or ''Cæsariana''. (''Plin.'', 4, 22.—''Id.'', 4, 35.) The ruins of this place are in the vicinity of the modern ''Alcantara''. (''Ukert'', ''Geogr.'', v. 2, p. 396.)\n\n{{sc|Norbānus}}, C., a native of Norba, of a distinguished family, and a conspicuous leader on the side of Marius. (''Vid.'' Norba I.)\n\n{{sc|Norĭcum}}, a province of the Roman empire, was bounded on the north by the Danube, on the west by Vindelicia and Rhætia, on the east by Pannonia, and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15201,
+    "output_tokens": 3817,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|NONNUS.||NOR}}</noinclude>a vowel placed before a mute followed by a liquid, in which they directly departed from Homeric usage. Nonnus, on his part, replaced a portion of the spondees by dactyls, introduced the trochaic cæsura in the third foot, banished the trochees from the fourth, made long the vowels followed by a mute with a liquid, excluded the hiatus excepting in phrases borrowed from Homer, and which had received the sanction of ages, and interdicted himself the license of making the cæsura fall upon a short syllable. If by these changes the hexameter lost somewhat of its stateliness and gravity, it gained, at the same time, in point of fulness and elegance. In fine, versification, which had become too easy, now resumed the rank of an art. (''Hermann'', ''Orphica'', p. 60.—''Id.'', ''Elem. Doctr. Metr.'', p. 333, ''ed. Lips.'', 1816.) A good edition of Nonnus is still a desideratum. The first edition of the Διονυσιακά was given by Falckenberg, from a manuscript which is now at Vienna, from the Plantin press, Antwerp, 1569, in 4to. It contained merely the Greek text. This edition was reprinted by Wechel, with a poor translation by Lubin, at Hanover, in 1605, in 8vo. Cunæus published in 1610, at Leyden, ''Animadversiones in Nonnum'', with a dissertation on the poet by Daniel Heinsius, and conjectures by Scaliger, which Wechel afterward joined to his edition of 1605, prefixing, at the same time, a new title-page. Few of the learned, after this, occupied themselves with Nonnus. In 1783, Villoison published in his ''Epistolæ Vinarienses'' (Turin, 4to), some good corrections made by an anonymous scholar on the margin of a copy of the edition of 1605. In 1819, Moser gave an edition of six books of the Διονυσιακά (namely, from the 8th to the 13th inclusive) at Heidelberg. The part here edited contains the exploits of Bacchus previously to his Indian expedition. It is accompanied with notes, and with arguments for the entire poem. The latest and best edition, however, of the Διονυσιακά is that of Græfe, ''Lips.'', 1819–1826, 2 vols. 8vo. The notes to this are merely critical. The editor has promised an explanatory and copious commentary; but this has not yet appeared. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 79, ''seqq.'')—The other work of Nonnus, the paraphrase of St. John’s Gospel, was published for the first time by Aldus Manutius at Venice, about 1501. (Compare, in relation to this rare edition, ''Annal. des Aldes'', vol. 1, p. 438.) The best edition, however, is that of Passow, ''Lips.'', 1834. The Paraphrase was translated into Latin by several scholars, and has been very frequently reprinted. (Consult ''Fabricius'', ''Bibl. Gr.'', vol. 7, p. 687, ''seqq.'') Daniel Heinsius has criticized this production too severely in his ''Aristarchus Sacer'' (''Lugd. Bat.'', 1627, 8vo). The style is clear and easy, though not very remarkable for poetry: the reproach, however, which some make against it, that the work contains expressions which cause his orthodoxy to be suspected, is not well grounded. The work is, in fact, of some value, as it contains a few important readings, which have been of considerable use to the editors of the Greek Testament. It omits the woman taken in adultery which we have at the beginning of the eighth chapter of St. John’s Gospel, and which is considered by Griesbach and many other critics to be an interpolation. In chapter 19, verse 14, Nonnus appears to have read “about the ''third'' hour” instead of “the ''sixth''.” (Consult ''Griesbach'', ''ad loc.'')—There is also extant “A Collection of Histories or Fables,” which is cited by Gregory Nazianzen in his work against Julian, and which is ascribed by some critics to the author of the “Dionysiaca.” But Bentley has given good reasons for believing that the collection was composed by another individual of the same name. (''Bentley'', ''Diss. on Phalaris'', p. 80, ed. 1816.)—II. An ecclesiastical writer, whose era is not ascertained. He is supposed, however, to have flourished subsequently to the fourth or fifth century, and before the eleventh. This Nonnus must not be confounded with the preceding. (''Bentley on Phalaris'', p. 80, ed. 1816.) He was the author of a commentary on Gregory Nazianzen’s invectives against Julian, and of another on the funeral discourse pronounced by the same father in memory of St. Basil. The first of these commentaries, if they strictly deserve this name, contains a collection of all the mythological notices and legends to which Gregory makes allusion in the course of his two works against Julian: the second contains all the notices of Greek history introduced into the funeral discourse on St. Basil. An edition of the former was given by Montague, ''Eton'', 1610, 4to, and of the latter in Creuzer’s ''Opuscula Mythologica, etc.'', ''Lips.'', 1817. 8vo. Bentley gives some amusing examples of the mistakes commited by this Nonnus. (''Diss. on Phal.'', ''l. c.'')—III. (sometimes called Nonus) A Greek physician, and author of a medical work still extant, entiled Ἐπιτομὴ τῆς ἰατρικῆς ἁπάσης τέχνης, “''An epitome of the whole Medical Art.''” Nothing is known of his life, except that he composed his work at the command of the Emperor Constantine Porphyrogenitus (to whom also it is dedicated), who was most probably the seventh of that name, and who died A.D. 959. The real name of Nonnus is supposed by Freind, Sprengel, and Bernard to have been Theophanes, as he is called so in one MS., and as a physician of that name is found to have lived in the 10th century. In three MSS. the work is anonymous, and there is only one which mentions the name of Nonnus. This epitome is divided into 297 chapters, and contains a short account of most diseases and their treatment. It contains very little that is original, and is almost entirely compiled from Aëtius, Alexander Trallianus, and Paulus Ægineta, from whom whole sentences are transcribed with hardly any variation.—There are only two editions of this work. The first is by Martius (who writes the author’s name ''Nonus''), ''Argent.'', 1568, 8vo. The last and best is by Bernard, and was published after his death in two vols. 8vo, ''Gothæ et Amst.'', 1794, 1795, with copious and learned notes by the editor.\n\n{{sc|Norba}}, I. a town of Latium, northeast of Antium, the position of which will nearly agree with the little place now called ''Norma.'' It is mentioned among the early Latin cities by Pliny (3, 5); and Dionysius of Halicarnassus speaks of it as no obscure city of that nation (7, 13). It was early colonized by the Romans as an advantageous station to check the inroads of the Volsci. (''Liv.'', 2, 34.) The zeal which it displayed, at a later day, in the cause of Marius, drew upon it the vengeance of the adverse faction. Besieged by Lepidus, one of Sylla’s generals, it was opened to him by treachery; but the undaunted inhabitants chose rather to perish by their own hands than become the victims of a bloody conqueror. (''Appian, Bell. Civ.'', 1, 94.) The name of C. Norbanus, who was descended from a distinguished family of this city, occurs frequently in the history of those disastrous times as a conspicuous leader on the side of Marius. (''Cramer’s Anc. Italy'', vol. 2, p. 106.)—II. A town of Apulia, northwest of Egnatia. The intervening distance is given on the Tabula Theodosiana at 16 miles. This ancient site is supposed to answer nearly to that of ''Conversano''. (''Romanelli'', vol. 2, p. 179.—''Cramer’s Anc. Italy'', vol. 2, p. 300.)—III. Cæsarea, a city in the northwestern part of Lusitania. It was also called ''Colonia Norbensis'' or ''Cæsariana''. (''Plin.'', 4, 22.—''Id.'', 4, 35.) The ruins of this place are in the vicinity of the modern ''Alcantara''. (''Ukert'', ''Geogr.'', v. 2, p. 396.)\n\n{{sc|Norbānus}}, C., a native of Norba, of a distinguished family, and a conspicuous leader on the side of Marius. (''Vid.'' Norba I.)\n\n{{sc|Norĭcum}}, a province of the Roman empire, was bounded on the north by the Danube, on the west by Vindelicia and Rhætia, on the east by Pannonia, and<noinclude><references/></noinclude>"
+}

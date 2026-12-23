@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 207,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n206",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n206",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1356,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2679,
+     220
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     220,
+     1346,
+     1118
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1118,
+     1346,
+     2195
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2195,
+     1346,
+     3000
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3000,
+     1346,
+     3539
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3539,
+     1346,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1346,
+     220,
+     2679,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1346,
+     1279,
+     2679,
+     2358
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1346,
+     2358,
+     2679,
+     3438
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1346,
+     3438,
+     2679,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARGOS.||ARGOS.}}",
+   "c1s1": "attested by Herodotus (1, 1). The walls of the city were constructed of massive blocks of stone, a mode of building which was generally attributed to the Cyclopes (''Euripides'', ''Troad.'', 1087.—''Id.'', ''Herc. Fur.'', 15), but which evidently shows the Pelasgic origin of the place. It was also protected by two citadels, situated on towering rocks, and surrounded by fortifications equally strong. The principal one was named Larissa. (''Strabo'', 370.—''Livy'', 34, 25.) In the time of Strabo, Argos was inferior only to Sparta in extent and population, and from the description of Pausanias, it is evident that, when he visited this celebrated town, it was adorned with many sumptuous buildings and noble works of art. Argos produced some of the first sculptors of Greece, among whom were Ageladas, the master of Phidias, and",
+   "c1s2": "Polycletus, who surpassed all the artists of antiquity in correctness of design. Music also was highly cultivated in this city; and, as early as the reign of Darius, the Argives, according to Herodotus, were accounted the first musicians of the age. (''Herodot.'', 3, 131.)—Argos, if we follow the common tradition, was founded by Inachus, B.C. 1856. On the arrival of Danaus, who is said to have come from Egypt, the inhabitants changed their ancient appellation of Pelasgi to that of Danai. (''Eurip.'', ''Archel.'', ''frag.'' 2.—Compare ''Strabo'', 371.) At that time the whole of what was afterward called Argolis acknowledged the authority of one sovereign; but, after the lapse of two generations, a division took place, by which Argos and its territory were allotted to Acrisius, the lineal descendant of Danaus, while Tiryns and the maritime country became the inheritance of his brother Prœtus. A third kingdom was subsequently established by Perseus, son of the former, who founded Mycenæ; but these were all finally reunited in the person of At-",
+   "c1s3": "reus, son of Pelops; who, having been left regent by his nephew Eurystheus, during his expedition against the Heraclidæ, naturally assumed the sovereign power after his death. Atreus thus acquired, in right of the houses of Pelops and Perseus, which he represented, possession of nearly the whole of Peloponnesus, which ample territory he transmitted to his son Agamemnon, who is called by Homer sovereign of all Argos and the islands. (''Il.'', 2, 107.—Compare ''Thucyd.'', 1, 9.—''Strabo'', 372.) After the death of Agamemnon the crown descended to Orestes, and subsequently to his son Tisamenes, who was forced to evacuate the throne by the invasion of the Dorians and Heraclidæ eighty years after the siege of Troy. (''Pausan.'', 2, 18.) Temenus, the lineal descendant of Hercules, now became",
+   "c1s4": "the founder of a new dynasty; but the Argives, having acquired a taste for liberty, curtailed so much the power of their sovereigns as to leave them but the name and semblance of kings: at length, having deposed Meltas, the last of the Temenic dynasty, they changed the constitution into a republican government. (''Pausan.'', 2, 19.) As regards the inward organization of this government, we only know, that in Argos, a senate, a college of eighty men, and magistrates, stood at the head. In the time of the Achæan",
+   "c1s5": "league the first officer of the state appears to have been elected by the people. (''Liv.'', 32, 25.) The Argives, after the establishment of their republican form of government, were engaged in frequent hostilities with the Spartans, each people claiming the possession of the small district of Cynuria. In the reign of Cleomenes, king of Sparta, the Argives met with a total defeat, and Argos itself was only saved from the enemy by the daring courage of a female, Telesilla, who incited the rest of the population, and even those of her own sex, to take up arms in defence of their city. (''Pausan.'', 2, 20.) Subsequently, however, the slaves of Argos, taking advantage of the enfeebled state of the country, openly rebelled, and, overturning the existing government, retained the sovereign power",
+   "c2s1": "in their own hands, till the sons of their former masters, arriving at the age of manhood, expelled them from the city. It was partly owing to these internal commotions, and partly also to the jealousy which subsisted between the Argives and the Lacedæmonians, that the former took no part in the Persian war. Not long after the termination of this war, the Argives, actuated by motives of envy against the Mycenæans, who had distinguished themselves at Thermopylæ, made war upon that people, and, after taking Mycenæ, finally destroyed that city, B.C. 468. (''Diod. Sic.'', 11, 65.—''Pausan.'', 2, 16.) At a subsequent period, we find the Argives uniting with the Athenians, Corinthians, and other powers against the Spartans. The judicious measures, however, pursued by King Agis and the Spartan allies, frustrated the operations of their Argive foes, and had the Lacedæmonian king pressed his advantage, the latter must have been totally routed. The following year, the hostile armies",
+   "c2s2": "met in the plains of Mantinea, where a decisive battle was fought, whic ended in the total defeat of the Argives and their allies. This event dissolved the confederacy against the Lacedæmonians; and the Argives not only made peace with that people, but were even persuaded by them to convert their hitherto democratical constitution into an aristocracy. (''Thucyd.'', 5, 65, ''seqq.'') Not long after, however, a counter-revolution took place, when the people revolted, and, after overpowering the oligarchical party, entered once more into an alliance with Athens. Having obtained the assistance of that power, they now erected long walls, extending from the city to the sea, which ensurea to them a constant communication with their allies by means of that element. (''Thucyd.'', 5, 82.) The Argives, induced by gratitude for the interest which Alcibiades had taken in their affairs, joined the Sicilian expedition (''Thucyd.'', 6, 29); and, even after the disastrous termination of that enterprise, they continued to support the Athenian cause, till the defeat they sus-",
+   "c2s3": "tained near Miletus obliged them to recall their forces. Argos, adhering to the principle of opposing the aggrandizement of Sparta, joined the league which was afterward set on foot against that power by the influence of Persia; and furnished troops for the battles of Nemea, Coronea, and the other engagements which took place during what is usually termed the Corinthian war, which was concluded by the peace of Antalcidas. On the renewal of hostilities between the Bœotians and Lacedæmonians, the Argives again joined the former, and fought at the battle of Mantinea. (''Xen.'', ''Hist. Gr.'', 7, 5.) After this period, no event of interest or importance occurs in the history of Argos until the unsuccessful attempt made to surprise and capture that city by Pyrrhus. This prince, being then at war with Antigonus Gonatas, whom he had driven from Macedonia, having failed in the enterprise he meditated against Sparta, marched rapidly on Argos, which he reached during the night, and had already penetrated into the town, when succours ar-",
+   "c2s4": "rived from Antigonus. Pyrrhus being slain, his troops were all destroyed or made prisoners. (''Plut.'', ''Vit. Pyrrh.''—''Pausanias'', 1, 13.—''Strabo'', 377.) Argos, like other Peloponnesian states, became afterward subject to the domination of a tyrant; but when, by the talents and energy of Aratus, Corinth and Sicyon had been emancipated, Aristomachus, who then reigned in Argos, voluntarily abdicated his authority, and persuaded the Argives to join the Achæan league. (''Polyb.'', 2, 44.) During the momentary success obtained by Cleomenes, Argos fell into the hands of that prince, but it was presently recovered by the Achæans, and continued to form part of their confederacy till its final dissolution by the Romans. (''Polyb.'', 2, 52, ''seqq.''—''Strabo'', ''l. c.'') The population of Argolis was divided into three classes, consisting of citizens, inhabitants of the country, or περίοικοι, and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15978,
+    "output_tokens": 3135,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARGOS.||ARGOS.}}</noinclude>attested by Herodotus (1, 1). The walls of the city were constructed of massive blocks of stone, a mode of building which was generally attributed to the Cyclopes (''Euripides'', ''Troad.'', 1087.—''Id.'', ''Herc. Fur.'', 15), but which evidently shows the Pelasgic origin of the place. It was also protected by two citadels, situated on towering rocks, and surrounded by fortifications equally strong. The principal one was named Larissa. (''Strabo'', 370.—''Livy'', 34, 25.) In the time of Strabo, Argos was inferior only to Sparta in extent and population, and from the description of Pausanias, it is evident that, when he visited this celebrated town, it was adorned with many sumptuous buildings and noble works of art. Argos produced some of the first sculptors of Greece, among whom were Ageladas, the master of Phidias, and Polycletus, who surpassed all the artists of antiquity in correctness of design. Music also was highly cultivated in this city; and, as early as the reign of Darius, the Argives, according to Herodotus, were accounted the first musicians of the age. (''Herodot.'', 3, 131.)—Argos, if we follow the common tradition, was founded by Inachus, B.C. 1856. On the arrival of Danaus, who is said to have come from Egypt, the inhabitants changed their ancient appellation of Pelasgi to that of Danai. (''Eurip.'', ''Archel.'', ''frag.'' 2.—Compare ''Strabo'', 371.) At that time the whole of what was afterward called Argolis acknowledged the authority of one sovereign; but, after the lapse of two generations, a division took place, by which Argos and its territory were allotted to Acrisius, the lineal descendant of Danaus, while Tiryns and the maritime country became the inheritance of his brother Prœtus. A third kingdom was subsequently established by Perseus, son of the former, who founded Mycenæ; but these were all finally reunited in the person of Atreus, son of Pelops; who, having been left regent by his nephew Eurystheus, during his expedition against the Heraclidæ, naturally assumed the sovereign power after his death. Atreus thus acquired, in right of the houses of Pelops and Perseus, which he represented, possession of nearly the whole of Peloponnesus, which ample territory he transmitted to his son Agamemnon, who is called by Homer sovereign of all Argos and the islands. (''Il.'', 2, 107.—Compare ''Thucyd.'', 1, 9.—''Strabo'', 372.) After the death of Agamemnon the crown descended to Orestes, and subsequently to his son Tisamenes, who was forced to evacuate the throne by the invasion of the Dorians and Heraclidæ eighty years after the siege of Troy. (''Pausan.'', 2, 18.) Temenus, the lineal descendant of Hercules, now became the founder of a new dynasty; but the Argives, having acquired a taste for liberty, curtailed so much the power of their sovereigns as to leave them but the name and semblance of kings: at length, having deposed Meltas, the last of the Temenic dynasty, they changed the constitution into a republican government. (''Pausan.'', 2, 19.) As regards the inward organization of this government, we only know, that in Argos, a senate, a college of eighty men, and magistrates, stood at the head. In the time of the Achæan league the first officer of the state appears to have been elected by the people. (''Liv.'', 32, 25.) The Argives, after the establishment of their republican form of government, were engaged in frequent hostilities with the Spartans, each people claiming the possession of the small district of Cynuria. In the reign of Cleomenes, king of Sparta, the Argives met with a total defeat, and Argos itself was only saved from the enemy by the daring courage of a female, Telesilla, who incited the rest of the population, and even those of her own sex, to take up arms in defence of their city. (''Pausan.'', 2, 20.) Subsequently, however, the slaves of Argos, taking advantage of the enfeebled state of the country, openly rebelled, and, overturning the existing government, retained the sovereign power in their own hands, till the sons of their former masters, arriving at the age of manhood, expelled them from the city. It was partly owing to these internal commotions, and partly also to the jealousy which subsisted between the Argives and the Lacedæmonians, that the former took no part in the Persian war. Not long after the termination of this war, the Argives, actuated by motives of envy against the Mycenæans, who had distinguished themselves at Thermopylæ, made war upon that people, and, after taking Mycenæ, finally destroyed that city, B.C. 468. (''Diod. Sic.'', 11, 65.—''Pausan.'', 2, 16.) At a subsequent period, we find the Argives uniting with the Athenians, Corinthians, and other powers against the Spartans. The judicious measures, however, pursued by King Agis and the Spartan allies, frustrated the operations of their Argive foes, and had the Lacedæmonian king pressed his advantage, the latter must have been totally routed. The following year, the hostile armies met in the plains of Mantinea, where a decisive battle was fought, whic ended in the total defeat of the Argives and their allies. This event dissolved the confederacy against the Lacedæmonians; and the Argives not only made peace with that people, but were even persuaded by them to convert their hitherto democratical constitution into an aristocracy. (''Thucyd.'', 5, 65, ''seqq.'') Not long after, however, a counter-revolution took place, when the people revolted, and, after overpowering the oligarchical party, entered once more into an alliance with Athens. Having obtained the assistance of that power, they now erected long walls, extending from the city to the sea, which ensurea to them a constant communication with their allies by means of that element. (''Thucyd.'', 5, 82.) The Argives, induced by gratitude for the interest which Alcibiades had taken in their affairs, joined the Sicilian expedition (''Thucyd.'', 6, 29); and, even after the disastrous termination of that enterprise, they continued to support the Athenian cause, till the defeat they sustained near Miletus obliged them to recall their forces. Argos, adhering to the principle of opposing the aggrandizement of Sparta, joined the league which was afterward set on foot against that power by the influence of Persia; and furnished troops for the battles of Nemea, Coronea, and the other engagements which took place during what is usually termed the Corinthian war, which was concluded by the peace of Antalcidas. On the renewal of hostilities between the Bœotians and Lacedæmonians, the Argives again joined the former, and fought at the battle of Mantinea. (''Xen.'', ''Hist. Gr.'', 7, 5.) After this period, no event of interest or importance occurs in the history of Argos until the unsuccessful attempt made to surprise and capture that city by Pyrrhus. This prince, being then at war with Antigonus Gonatas, whom he had driven from Macedonia, having failed in the enterprise he meditated against Sparta, marched rapidly on Argos, which he reached during the night, and had already penetrated into the town, when succours arrived from Antigonus. Pyrrhus being slain, his troops were all destroyed or made prisoners. (''Plut.'', ''Vit. Pyrrh.''—''Pausanias'', 1, 13.—''Strabo'', 377.) Argos, like other Peloponnesian states, became afterward subject to the domination of a tyrant; but when, by the talents and energy of Aratus, Corinth and Sicyon had been emancipated, Aristomachus, who then reigned in Argos, voluntarily abdicated his authority, and persuaded the Argives to join the Achæan league. (''Polyb.'', 2, 44.) During the momentary success obtained by Cleomenes, Argos fell into the hands of that prince, but it was presently recovered by the Achæans, and continued to form part of their confederacy till its final dissolution by the Romans. (''Polyb.'', 2, 52, ''seqq.''—''Strabo'', ''l. c.'') The population of Argolis was divided into three classes, consisting of citizens, inhabitants of the country, or περίοικοι, and<noinclude><references/></noinclude>"
+}

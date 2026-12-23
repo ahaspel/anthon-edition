@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 569,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n568",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n568",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1350,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2687,
+     201
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     201,
+     1365,
+     1252
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1252,
+     1365,
+     2336
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2336,
+     1365,
+     3414
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3414,
+     1365,
+     4387
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     199,
+     2687,
+     1256
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     1256,
+     2687,
+     2337
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     2337,
+     2687,
+     3412
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     3412,
+     2687,
+     4387
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|GERMANIA.||GERMANIA.}}",
+   "c1s1": "ises be true, and they are acknowledged to be so by every scholar who has examined them, the commonly-received derivation of the name ''Germani'' falls to the ground. The advocates for this etymology maintain, that the appellation in question comes from ''wer'', “war,” and ''mann'', “a man,” and that “''Germani''” therefore means “men of war” or “warriors,” the Roman alphabet, in consequence of its not having any ''w'', converting this letter into a soft ''g''. They refer also to Tacitus, who states, that the Tungri first assumed this name on crossing the Rhine, and that it gradually spread over the whole nation. (''De Mor. Germ.'', 2.) Others again assert, that the term is of Celtic origin, and was first applied by the Gauls to their German conquerors, and they deduce it from the Celtic ''gerr'', “war,” and ''mann'', “a man.” (''Lemaire'', ''Ind. Geogr.'', ''ad Cæs.'', ''s. v.'', p. 269.) The true origin of the name, however, as has already been remarked, must be sought in the remote East.—There was also another nation-",
+   "c1s2": "al name which the Germans applied to themselves, and that was ''Teutones''. In this we recognise at once the root of the modern term ''Deutsche'' or ''Teutsche;'' and the appellation would seem to have come from the old German word ''Diet'', “a people,” and to have been used as a name for the whole German race, considered as forming but one people, though divided into many independent tribes. (''Klemm'', ''Germ. Alterthumsk.'', p. 79.)\n\n2. ''Geographical acquaintance with Ancient Germany.''\n\nThe Greeks and Romans had very little knowledge of Germany before the time of Julius Cæsar, who met with several Germanic tribes in Gaul, and crossed the Rhine on two occasions, rather with the view of preventing their incursions into Gaul, than of making any permanent conquests. His acquaintance was, however, limited to those tribes which dwelt on the banks of the Rhine. Under the early Roman emperors many of these tribes were subdued, and the coun-",
+   "c1s3": "try west of the Visurgis (or ''Weser'') was frequently traversed by the Roman armies. But at no period had the Romans any accurate knowledge of the country east of this river; and it is therefore difficult to fix with certainty the position of the German tribes, particularly as the Germans were a nomade people. Some parts of Germany were inhabited by the Gauls, who were, according to Cæsar (''B. G.'', 6, 24), the more warlike nation in early times. Tacitus, at a later day, divides the Germans into three great tribes, which were subdivided into many smaller ones: 1. the Ingævones, bordering on the ocean. 2. Hermiones, inhabiting the central parts. 3. Istævones, including all the others. Pliny (4, 14) makes five divisions: 1. Vindili, including the Burgundiones, Varini, Carini, and Gullones. 2. Ingævones, including the Cimbri, Teutones, and Chauci. 3. Istævones, near the Rhine, including the midland Cimbri. 4. Hermiones, inhabiting the central parts, including the Suevi, Hermunduri, Catti, and Cherusci. 5. Peuci-",
+   "c1s4": "ni and Bastarnæ, bordering on the Dacians.\n\n3. ''Manners and Customs of the Ancient Germans.''\n\nOur principal information on this subject is derived from Tacitus, who wrote a separate treatise on the manners and customs of the Germanic tribes, entitled “''De Situ, Moribus, et Populis Germaniæ.''” Occasional notices and scattered hints are also found in the works of other ancient authors, particularly in the Gallic commentaries of Cæsar.—A nation free from any foreign intermixture (say the Roman writers), as is proved by their peculiar national physiognomy, inhabits the countries beyond the Rhine, with fierce blue eyes, deep yellow hair, a robust frame, and a gigantic height; inured to cold and hunger, but not to thirst and heat, warlike, honest, faithful, friendly and unsuspicious towards friends, but towards enemies cunning and dis-",
+   "c2s1": "sembling; scorning every restraint, considering independence as the most precious of all things, and therefore ready to give up life rather than liberty. Unacquainted with the arts of civilization, ignorant of agriculture and of the use of metals and letters, the German lives in his forests and pastures, supported by the chase, and the produce of his herds and flocks; his life being divided between inaction, sensual pleasures, and great hardships. In time of peace, sleep and idleness, by day and night, are the sole pleasure of the indolent, discontented warrior, who longs for war, and manly, dangerous adventures. Till these arrive, he surrenders himself, with all the passion of unrestrained nature, to drinking and gaming. A beverage, prepared with little art from wheat and barley, indemnifies him for the absence of the juice of the grape, which nature has denied him, and exhilarates his noisy feasts. His personal liberty is not too precious to be staked on the cast of a die; and, faithful to his word, he suffers him-",
+   "c2s2": "self to be fettered, without resistance, by the lucky winner, and sold into distant slavery. The form of government, in the greater part of Germany, is democratic. The German obeys general and positive laws less than the casual ascendancy of birth or valour, or eloquence or superstitious reverence. On the shores of the Baltic there are several tribes which acknowledge the authority of kings, without, however, resigning the natural rights of man. Mutual protection forming the tie which unites the Germans, the necessity was early felt of rendering individual opinion subject to that of the majority; and these few rude outlines of political society are sufficient for a nation destitute of high ambition. The youth, born of free parents and ripened to manhood, is conducted into the general assembly of his countrymen, furnished with the shield and spear, and received as an equal and worthy member of their warlike republic. These assemblies, consisting of men able to bear arms, and belonging to the same tribe, are summoned at fixed periods or on",
+   "c2s3": "sudden emergencies. The free vote of the members of these councils decides on public offences, the election of magistrates, on war or peace. For though the leaders are allowed to discuss all subjects previously, yet the right of deciding and executing is solely with the people. Impatient of delay, and obeying the impulse of their passions, without regard to justice or policy, the Germans are quick in adopting resolutions. Their applause or dissatisfaction is announced by the clashing of their arms or by a murmur. In times of danger a leader is chosen, to whom several tribes submit. The most valiant is selected for this purpose, to lead his countrymen more by his example than his authority. As soon as the danger is past, his authority, reluctantly borne by his free-minded countrymen, ceases. In times of peace, no other superior is known than the princes, who are chosen in the assemblies to distribute justice, or compose differences in their respective districts. Every prince has a guard and a council of 100 persons. Although the Romans called",
+   "c2s4": "several German princes ''kings'', yet these rulers had not so much as the right of punishing a freeman with death, or imprisonment, or blows. A nation to which every kind of restraint was thus odious, and which acknowledged no authority, respected no obligations but those which they imposed upon themselves. To leaders of approved valour the noblest youths voluntarily devoted their arms and services; and as the former vied with each other in assembling the bravest companions around them, so the latter contended for the favour of their leaders. It was the duty of the leader to be the first in courage in the hour of danger, and the duty of his companions not to be inferior to him. To survive his fall was an indelible disgrace to his companions, for it was their most sacred duty to defend his person, and to heighten his glory by their own deeds. The leader fought for victory, his companions, for their"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15521,
+    "output_tokens": 3128,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|GERMANIA.||GERMANIA.}}</noinclude>ises be true, and they are acknowledged to be so by every scholar who has examined them, the commonly-received derivation of the name ''Germani'' falls to the ground. The advocates for this etymology maintain, that the appellation in question comes from ''wer'', “war,” and ''mann'', “a man,” and that “''Germani''” therefore means “men of war” or “warriors,” the Roman alphabet, in consequence of its not having any ''w'', converting this letter into a soft ''g''. They refer also to Tacitus, who states, that the Tungri first assumed this name on crossing the Rhine, and that it gradually spread over the whole nation. (''De Mor. Germ.'', 2.) Others again assert, that the term is of Celtic origin, and was first applied by the Gauls to their German conquerors, and they deduce it from the Celtic ''gerr'', “war,” and ''mann'', “a man.” (''Lemaire'', ''Ind. Geogr.'', ''ad Cæs.'', ''s. v.'', p. 269.) The true origin of the name, however, as has already been remarked, must be sought in the remote East.—There was also another national name which the Germans applied to themselves, and that was ''Teutones''. In this we recognise at once the root of the modern term ''Deutsche'' or ''Teutsche;'' and the appellation would seem to have come from the old German word ''Diet'', “a people,” and to have been used as a name for the whole German race, considered as forming but one people, though divided into many independent tribes. (''Klemm'', ''Germ. Alterthumsk.'', p. 79.)\n\n2. ''Geographical acquaintance with Ancient Germany.''\n\nThe Greeks and Romans had very little knowledge of Germany before the time of Julius Cæsar, who met with several Germanic tribes in Gaul, and crossed the Rhine on two occasions, rather with the view of preventing their incursions into Gaul, than of making any permanent conquests. His acquaintance was, however, limited to those tribes which dwelt on the banks of the Rhine. Under the early Roman emperors many of these tribes were subdued, and the country west of the Visurgis (or ''Weser'') was frequently traversed by the Roman armies. But at no period had the Romans any accurate knowledge of the country east of this river; and it is therefore difficult to fix with certainty the position of the German tribes, particularly as the Germans were a nomade people. Some parts of Germany were inhabited by the Gauls, who were, according to Cæsar (''B. G.'', 6, 24), the more warlike nation in early times. Tacitus, at a later day, divides the Germans into three great tribes, which were subdivided into many smaller ones: 1. the Ingævones, bordering on the ocean. 2. Hermiones, inhabiting the central parts. 3. Istævones, including all the others. Pliny (4, 14) makes five divisions: 1. Vindili, including the Burgundiones, Varini, Carini, and Gullones. 2. Ingævones, including the Cimbri, Teutones, and Chauci. 3. Istævones, near the Rhine, including the midland Cimbri. 4. Hermiones, inhabiting the central parts, including the Suevi, Hermunduri, Catti, and Cherusci. 5. Peucini and Bastarnæ, bordering on the Dacians.\n\n3. ''Manners and Customs of the Ancient Germans.''\n\nOur principal information on this subject is derived from Tacitus, who wrote a separate treatise on the manners and customs of the Germanic tribes, entitled “''De Situ, Moribus, et Populis Germaniæ.''” Occasional notices and scattered hints are also found in the works of other ancient authors, particularly in the Gallic commentaries of Cæsar.—A nation free from any foreign intermixture (say the Roman writers), as is proved by their peculiar national physiognomy, inhabits the countries beyond the Rhine, with fierce blue eyes, deep yellow hair, a robust frame, and a gigantic height; inured to cold and hunger, but not to thirst and heat, warlike, honest, faithful, friendly and unsuspicious towards friends, but towards enemies cunning and dissembling; scorning every restraint, considering independence as the most precious of all things, and therefore ready to give up life rather than liberty. Unacquainted with the arts of civilization, ignorant of agriculture and of the use of metals and letters, the German lives in his forests and pastures, supported by the chase, and the produce of his herds and flocks; his life being divided between inaction, sensual pleasures, and great hardships. In time of peace, sleep and idleness, by day and night, are the sole pleasure of the indolent, discontented warrior, who longs for war, and manly, dangerous adventures. Till these arrive, he surrenders himself, with all the passion of unrestrained nature, to drinking and gaming. A beverage, prepared with little art from wheat and barley, indemnifies him for the absence of the juice of the grape, which nature has denied him, and exhilarates his noisy feasts. His personal liberty is not too precious to be staked on the cast of a die; and, faithful to his word, he suffers himself to be fettered, without resistance, by the lucky winner, and sold into distant slavery. The form of government, in the greater part of Germany, is democratic. The German obeys general and positive laws less than the casual ascendancy of birth or valour, or eloquence or superstitious reverence. On the shores of the Baltic there are several tribes which acknowledge the authority of kings, without, however, resigning the natural rights of man. Mutual protection forming the tie which unites the Germans, the necessity was early felt of rendering individual opinion subject to that of the majority; and these few rude outlines of political society are sufficient for a nation destitute of high ambition. The youth, born of free parents and ripened to manhood, is conducted into the general assembly of his countrymen, furnished with the shield and spear, and received as an equal and worthy member of their warlike republic. These assemblies, consisting of men able to bear arms, and belonging to the same tribe, are summoned at fixed periods or on sudden emergencies. The free vote of the members of these councils decides on public offences, the election of magistrates, on war or peace. For though the leaders are allowed to discuss all subjects previously, yet the right of deciding and executing is solely with the people. Impatient of delay, and obeying the impulse of their passions, without regard to justice or policy, the Germans are quick in adopting resolutions. Their applause or dissatisfaction is announced by the clashing of their arms or by a murmur. In times of danger a leader is chosen, to whom several tribes submit. The most valiant is selected for this purpose, to lead his countrymen more by his example than his authority. As soon as the danger is past, his authority, reluctantly borne by his free-minded countrymen, ceases. In times of peace, no other superior is known than the princes, who are chosen in the assemblies to distribute justice, or compose differences in their respective districts. Every prince has a guard and a council of 100 persons. Although the Romans called several German princes ''kings'', yet these rulers had not so much as the right of punishing a freeman with death, or imprisonment, or blows. A nation to which every kind of restraint was thus odious, and which acknowledged no authority, respected no obligations but those which they imposed upon themselves. To leaders of approved valour the noblest youths voluntarily devoted their arms and services; and as the former vied with each other in assembling the bravest companions around them, so the latter contended for the favour of their leaders. It was the duty of the leader to be the first in courage in the hour of danger, and the duty of his companions not to be inferior to him. To survive his fall was an indelible disgrace to his companions, for it was their most sacred duty to defend his person, and to heighten his glory by their own deeds. The leader fought for victory, his companions, for their<noinclude><references/></noinclude>"
+}

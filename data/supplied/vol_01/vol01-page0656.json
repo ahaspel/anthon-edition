@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 656,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n655",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n655",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1369,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     12,
+     1,
+     2716,
+     167
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     12,
+     165,
+     1394,
+     1230
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     12,
+     1230,
+     1394,
+     2312
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     12,
+     2312,
+     1394,
+     3383
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     12,
+     3383,
+     1394,
+     4344
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     167,
+     2716,
+     1120
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1120,
+     2716,
+     2090
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     2090,
+     2716,
+     3176
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3176,
+     2716,
+     4137
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     4137,
+     2716,
+     4344
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HOMERUS.||HOMERUS.}}",
+   "c1s1": "lates that the poet, being on his voyage to Thebes, to attend a musical or poetical contest at the feast of Saturn in that city, landed in the island of Io, and, while sitting on a rock by the seashore, observed some young fishermen in a boat; that Homer asked them if they had anything (εἴ τι ἔχοιεν), and that the young wags, who, having had no sport, had been diligently catching, and killing as many as they could catch, of certain personal companions of a race not even yet extinct, answered, “as many as we caught we left; as many as we could not catch we carry with us.” The catastrophe is, that Homer, being utterly unable to guess the meaning of this riddle, broke his heart out of pure vexation, and that the inhabitants of the island buried him with great magnificence.—There has been as much doubt and controversy about the age of Homer as about himself and his poems. According to the argument of Wood (''Essay on the Original Genius'', ''&c.'', ''of Homer''), Haller (''Heyne'', ''Excurs.'' 4, ''ad Il.'',",
+   "c1s2": "24), and Mitford (''History of Greece'', c. 1), he lived about the middle of the ninth century before Christ; which date agrees exactly with the conjecture of Herodotus, who wrote B.C. 444, and is founded on the assumption that Homer must have lived before the return of the Heraclidæ into Peloponnesus, an event which took place within eighty years after the Trojan war. The Newtonian calculation is also adopted, which fixes the capture of Troy as low as B.C. 904. The argument is based upon the great improbability that Homer, so minute as he is in his descriptions of Greece, and so full of the histories of the reigning dynasties in its various districts, should never notice so very remarkable an occurrence as the almost total abolition of the kingly government throughout Greece, and the substitution of the republican form in its stead. Now this national revolution was coincident with, or immediately consequent on, the return of the descendants of Hercules. It is said, also, that the poet mentions the grandchildren of Æneas as reigning in Troy,",
+   "c1s3": "in the prophecy of Neptune in the Iliad (20, 308), and that, in another speech of Juno’s, he seems to intimate the insecure state of the chief existing dynasties of the race of Pelops; and it is inferred from this, that he flourished during the third generation, or upward of sixty years after the destruction of Troy. Upon this argument Heyne remarks (''Excurs.'', ''ad Il.'', 24), that, in the first place, a poet who was celebrating heroes of the Pelopid race had no occasion to notice a revolution by which their families were expatriated and their kingdoms abolished; and next, which seems an insurmountable objection, that the Ionic migration took place sixty years ''later'' than the return of the Heraclidæ; yet that Homer was an Ionian, and a resident in, or at least perfectly conversant with, Ionian Asia, is admitted on all hands, and is indeed incontestable; and as he never notices this migration, though it was certainly a very remarkable event, and one which he must have known, he may just as well, for other or the same reasons, have been silent on the subject of a",
+   "c1s4": "revolution by which that migration was caused. The Arundelian marbles place Homer B.C. 907, the Ionian migration B.C. 1044, the return of the Heraclidæ B.C. 1104, and the capture of Troy B.C. 1184. Heyne approves of this calculation, as, upon the whole, the most consistent with all the authorities; but it is at variance with Newton’s Chronology, and is therefore a calculation, of the exactness of which we can never feel confident.—The vicissitudes to which Homer’s reputation and influence have been subject, deserves notice. From the first known collection of the Iliad and Odyssey in the time of the Pisistratidæ to the promulgation of Christianity, the love and reverence with which the name of Homer was regarded went on constantly increasing, till at last public games were instituted in his honour, statues dedicated, temples erected, and sacrifices offered to him as a divinity. There",
+   "c2s1": "were such temples at Smyrna, Chios, and Alexandrea; and, according to Ælian (''V. H.'', 9, 15), the Argives sacrificed to, and invoked the names and presence of Apollo and Homer together. But about the beginning of the second century of the Christian era, when the struggle between the old and new religion was warm and active, the tide turned. “Heathenism,” says Pope (''Essay on Homer''), “was then to be destroyed, and Homer appeared the father of it, whose fictions were at once the belief of the pagan religion, and the objections of Christianity against it. He became, therefore, deeply involved in the question, and not with that honour which hitherto attended him, but as a criminal who had drawn the world into folly. He was, on the one hand (''Just. Mart.'', ''admon. ad gentes''), accused of having formed fables upon the works of Moses; as the rebellion of the Giants from the",
+   "c2s2": "building of Babel, and the casting of Ate out of Heaven from the fall of Lucifer. He was exposed, on the other hand, for those which he is said to invent, as when Arnobius (''adv. gentes'', lib. 7) cries out, ‘This is the man who wounded your Venus, imprisoned your Mars, who freed even your Jupiter by Briareus, and who finds authority for all your vices,’ &c. Mankind were derided (''Tertull.'', ''Apollod.'', c. 14) for whatever he had hitherto made them believe; and Plato (''Arnobius'', ''ib.''—''Euseb.'', ''Præp. Evang.'', 14, 10), who expelled him his commonwealth, has, of all the philosophers, found the best quarter from the fathers for passing that sentence. His finest beauties began to take a new appearance of pernicious qualities; and because they might be considered as allurements to fancy, or supports to those errors with which they were mingled, they were to be depreciated while the contest of faith was in being. It was hence that the",
+   "c2s3": "reading of them was discouraged, that we hear Rufinus accusing St. Jerome of it, and that St. Augustin (''Confess.'', 1, 14) rejects him as the grand master of fable; though indeed the ''dulcissime vanus'' which he applies to Homer, looks but like a fondling manner of parting with him. Those days are past; and, happily for us, the obnoxious poems have weathered the storms of zeal which ''might'' have destroyed them. Homer will have no temples, nor games, nor sacrifices in Christendom; but his statue is yet to be seen in the palaces of kings, and his name will remain in honour among the nations to the world’s end. He stands, by prescription, alone and aloof on Parnassus, where it is not possible ''now'' that any human genius should stand with him, the father and the prince of all heroic poets, the boast and the glory of his own Greece, and the love and the admiration of all mankind.” (''Müller'', ''Hist. Greek Lit.'', p. 41, ''seqq.''—''Coleridge'', ''Introduction to the Study of the Greek Classic Poets'', pt. 1, p. 57, ''seqq.'')—This Homer, then (of the circumstances of whose life we",
+   "c2s4": "know so little that may be relied upon), was the person who gave epic poetry its first great impulse. Before his time, in general, only single actions and adventures were celebrated in short lays. The heroic mythology had prepared the way for the poets by grouping the deeds of the principal heroes into large masses, so that they had a natural connexion with each other, and referred to some common fundamental notion. Now, as the general features of the more considerable legendary collections were known, the poet before the time of Homer had the advantage of being able to narrate any one action of Hercules, or of one of the Argive champions against Thebes, or of the Achæans against Troy; and, at the same time, of being certain that the scope and purport of the action (namely, the elevation of Hercules to the gods, and the fated destruction of Thebes and Troy) would be present to the minds of his hearers, and that the individual ad-",
+   "c2s5": "venture would thus be viewed in its proper connexion. Thus, doubtless, for a long time, the bards were satisfied with illustrating single points of the heroic mythol-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15703,
+    "output_tokens": 3469,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HOMERUS.||HOMERUS.}}</noinclude>lates that the poet, being on his voyage to Thebes, to attend a musical or poetical contest at the feast of Saturn in that city, landed in the island of Io, and, while sitting on a rock by the seashore, observed some young fishermen in a boat; that Homer asked them if they had anything (εἴ τι ἔχοιεν), and that the young wags, who, having had no sport, had been diligently catching, and killing as many as they could catch, of certain personal companions of a race not even yet extinct, answered, “as many as we caught we left; as many as we could not catch we carry with us.” The catastrophe is, that Homer, being utterly unable to guess the meaning of this riddle, broke his heart out of pure vexation, and that the inhabitants of the island buried him with great magnificence.—There has been as much doubt and controversy about the age of Homer as about himself and his poems. According to the argument of Wood (''Essay on the Original Genius'', ''&c.'', ''of Homer''), Haller (''Heyne'', ''Excurs.'' 4, ''ad Il.'', 24), and Mitford (''History of Greece'', c. 1), he lived about the middle of the ninth century before Christ; which date agrees exactly with the conjecture of Herodotus, who wrote B.C. 444, and is founded on the assumption that Homer must have lived before the return of the Heraclidæ into Peloponnesus, an event which took place within eighty years after the Trojan war. The Newtonian calculation is also adopted, which fixes the capture of Troy as low as B.C. 904. The argument is based upon the great improbability that Homer, so minute as he is in his descriptions of Greece, and so full of the histories of the reigning dynasties in its various districts, should never notice so very remarkable an occurrence as the almost total abolition of the kingly government throughout Greece, and the substitution of the republican form in its stead. Now this national revolution was coincident with, or immediately consequent on, the return of the descendants of Hercules. It is said, also, that the poet mentions the grandchildren of Æneas as reigning in Troy, in the prophecy of Neptune in the Iliad (20, 308), and that, in another speech of Juno’s, he seems to intimate the insecure state of the chief existing dynasties of the race of Pelops; and it is inferred from this, that he flourished during the third generation, or upward of sixty years after the destruction of Troy. Upon this argument Heyne remarks (''Excurs.'', ''ad Il.'', 24), that, in the first place, a poet who was celebrating heroes of the Pelopid race had no occasion to notice a revolution by which their families were expatriated and their kingdoms abolished; and next, which seems an insurmountable objection, that the Ionic migration took place sixty years ''later'' than the return of the Heraclidæ; yet that Homer was an Ionian, and a resident in, or at least perfectly conversant with, Ionian Asia, is admitted on all hands, and is indeed incontestable; and as he never notices this migration, though it was certainly a very remarkable event, and one which he must have known, he may just as well, for other or the same reasons, have been silent on the subject of a revolution by which that migration was caused. The Arundelian marbles place Homer B.C. 907, the Ionian migration B.C. 1044, the return of the Heraclidæ B.C. 1104, and the capture of Troy B.C. 1184. Heyne approves of this calculation, as, upon the whole, the most consistent with all the authorities; but it is at variance with Newton’s Chronology, and is therefore a calculation, of the exactness of which we can never feel confident.—The vicissitudes to which Homer’s reputation and influence have been subject, deserves notice. From the first known collection of the Iliad and Odyssey in the time of the Pisistratidæ to the promulgation of Christianity, the love and reverence with which the name of Homer was regarded went on constantly increasing, till at last public games were instituted in his honour, statues dedicated, temples erected, and sacrifices offered to him as a divinity. There were such temples at Smyrna, Chios, and Alexandrea; and, according to Ælian (''V. H.'', 9, 15), the Argives sacrificed to, and invoked the names and presence of Apollo and Homer together. But about the beginning of the second century of the Christian era, when the struggle between the old and new religion was warm and active, the tide turned. “Heathenism,” says Pope (''Essay on Homer''), “was then to be destroyed, and Homer appeared the father of it, whose fictions were at once the belief of the pagan religion, and the objections of Christianity against it. He became, therefore, deeply involved in the question, and not with that honour which hitherto attended him, but as a criminal who had drawn the world into folly. He was, on the one hand (''Just. Mart.'', ''admon. ad gentes''), accused of having formed fables upon the works of Moses; as the rebellion of the Giants from the building of Babel, and the casting of Ate out of Heaven from the fall of Lucifer. He was exposed, on the other hand, for those which he is said to invent, as when Arnobius (''adv. gentes'', lib. 7) cries out, ‘This is the man who wounded your Venus, imprisoned your Mars, who freed even your Jupiter by Briareus, and who finds authority for all your vices,’ &c. Mankind were derided (''Tertull.'', ''Apollod.'', c. 14) for whatever he had hitherto made them believe; and Plato (''Arnobius'', ''ib.''—''Euseb.'', ''Præp. Evang.'', 14, 10), who expelled him his commonwealth, has, of all the philosophers, found the best quarter from the fathers for passing that sentence. His finest beauties began to take a new appearance of pernicious qualities; and because they might be considered as allurements to fancy, or supports to those errors with which they were mingled, they were to be depreciated while the contest of faith was in being. It was hence that the reading of them was discouraged, that we hear Rufinus accusing St. Jerome of it, and that St. Augustin (''Confess.'', 1, 14) rejects him as the grand master of fable; though indeed the ''dulcissime vanus'' which he applies to Homer, looks but like a fondling manner of parting with him. Those days are past; and, happily for us, the obnoxious poems have weathered the storms of zeal which ''might'' have destroyed them. Homer will have no temples, nor games, nor sacrifices in Christendom; but his statue is yet to be seen in the palaces of kings, and his name will remain in honour among the nations to the world’s end. He stands, by prescription, alone and aloof on Parnassus, where it is not possible ''now'' that any human genius should stand with him, the father and the prince of all heroic poets, the boast and the glory of his own Greece, and the love and the admiration of all mankind.” (''Müller'', ''Hist. Greek Lit.'', p. 41, ''seqq.''—''Coleridge'', ''Introduction to the Study of the Greek Classic Poets'', pt. 1, p. 57, ''seqq.'')—This Homer, then (of the circumstances of whose life we know so little that may be relied upon), was the person who gave epic poetry its first great impulse. Before his time, in general, only single actions and adventures were celebrated in short lays. The heroic mythology had prepared the way for the poets by grouping the deeds of the principal heroes into large masses, so that they had a natural connexion with each other, and referred to some common fundamental notion. Now, as the general features of the more considerable legendary collections were known, the poet before the time of Homer had the advantage of being able to narrate any one action of Hercules, or of one of the Argive champions against Thebes, or of the Achæans against Troy; and, at the same time, of being certain that the scope and purport of the action (namely, the elevation of Hercules to the gods, and the fated destruction of Thebes and Troy) would be present to the minds of his hearers, and that the individual adventure would thus be viewed in its proper connexion. Thus, doubtless, for a long time, the bards were satisfied with illustrating single points of the heroic mythol-<noinclude><references/></noinclude>"
+}

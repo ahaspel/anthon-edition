@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 802,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n801",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n801",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1392,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     106,
+     0,
+     2716,
+     154
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     154,
+     1339,
+     1160
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     1160,
+     1339,
+     2240
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     2240,
+     1339,
+     3317
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     3317,
+     1339,
+     4235
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     106,
+     4235,
+     1339,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     154,
+     2716,
+     1212
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     1212,
+     2716,
+     2285
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     2285,
+     2716,
+     3317
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     3317,
+     2716,
+     3756
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     3756,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MAGI.||MAG}}",
+   "c1s1": "gods, to whom all things are open, are not to be confined within the walls of a temple. The account which Diogenes Laertius gives of the Magi is this (1, 6, ''seqq.''): “They are employed in worshipping the gods by prayers and sacrifices, as if their worship alone would be accepted; they teach their doctrine concerning the nature and origin of the gods, whom they think to be fire, earth, and water; they reject the use of pictures and images, and reprobate the opinion that the gods are male and female; they discourse to the people concerning justice; they think it impious to consume dead bodies with fire; they allow of marriage between mother and son; they practise divination and prophecy, pretending that the gods appear to them; they forbid the use of ornaments in dress; they clothe themselves in a white robe; they make use of the ground as their bed, of herbs, cheese, and bread for food, and of a reed for their staff.” And Strabo re-",
+   "c1s2": "lates, that there were in Cappadocia a great number of Magi, who were called ''Pyrethi'', or worshippers of fire, and many temples of the Persian gods, in the midst of which were altars, attended by priests, who daily renewed the sacred fire, accompanying the ceremony with music. The religious system of the Magi was materially improved by Zoroaster. Plutarch, speaking of his doctrine (''Is. et Os.'', p. 369.—''Op.'', ''ed. Reiske'', vol. 7, p. 468), says: “Some maintain, that neither is the world governed by blind chance without intelligence, nor is there one mind alone at the head of the universe; but since good and evil are blended, and nature produces nothing unmixed, we are to conceive, not that there is one storekeeper, who, after the manner of a host, dispenses adulterated liquors to his guests, but that there are in nature two opposite powers, counteracting each other’s operations, the one accomplishing good designs, the other evil. To the better power Zoroaster gave the name of Oromasdes, to the worse that of Arimanius; and affirmed that, of sensible ob-",
+   "c1s3": "jects, the former most resembled light, the latter darkness. He also taught that Mithras was a divinity, who acted as a moderator between them, whence he was called by the Persians the Mediator.” After relating several fabulous tales concerning the contests between the good and evil demon, Plutarch, still reciting the doctrines of Zoroaster, proceeds: “The fated time is approaching in which Arimanius himself shall be utterly destroyed; in which the surface of the earth shall become a perfect plain, and all men shall speak one language, and live happily together in one society.” He adds, on the authority of Theopompus, “It is the opinion of the Magi, that each of these gods shall subdue and be subdued by turns, for six thousand years, but that, at last, the evil principle shall perish, and men shall live in happiness, neither needing food nor yielding a shadow; the God who directs these things taking his repose for a time, which, though it may seem long to man, is but short.” Diogenes Laertius (''l. c.''), after Hecatæus, gives it as the doctrine of",
+   "c1s4": "Zoroaster, that the gods (meaning, doubtless, those of whom he last speaks, Oromasdes and Arimanius) were derived beings.—It will appear probable, from a comparison of these with other authorities, that Zoroaster, adopting the principle commonly held by the ancients, that from nothing, nothing can be produced, conceived light, or those spiritual substances which partake of the active nature of fire and darkness, or the impenetrable, opaque, and passive mass of matter, to be emanations from one eternal source; that to derived substances he gave the names, already applied by the Magi to the causes of good and evil, Oromasdes and Arimanius; and that the first fountain of being, or the supreme divinity, he called Mithras. These active and passive principles he conceived to be perpetually at variance; the former tending to produce good, the latter evil; but that, through the mediation or intervention of the",
+   "c1s5": "Supreme Being, the contest would at last terminate in",
+   "c2s1": "favour of the good principle. (''Enfield’s History of Philosophy'', vol. 1, p. 63, ''seqq.'')\n\n{{sc|Magna Græcĭa}} or {{sc|Major Græcĭa}} (''Liv.'', 31, 7.—''Justin'', 20, 2), an appellation used to designate the southern part of Italy, in consequence of the numerous and flourishing colonies which were founded by the Greeks in that part of the country. There is some difficulty in determining how far this name extended, but it does not appear to have been applied to the country beyond Cumæ and Neapolis; and some geographers have even thought, though without sufficient reasons, that it was confined to the colonies on the Gulf of Tarentum. Pliny apparently considers Magna Græcia to begin at the Locri Epizephyrii (3, 15); but Strabo (175) even includes the Grecian towns of Sicily under this name. The time when the name of Magna Græcia (Μεγάλη Ἑλλάς) was first applied to the south of Italy is uncertain. It does not occur, as far as we are aware, in the early Greek writers, such as",
+   "c2s2": "Herodotus, Thucydides, &c., but it is used by Polybius (2, 39), and succeeding Greek and Roman writers. Taking the name in the widest signification which is given to it by Strabo, Magna Græcia may be justly considered as an appropriate name; since it contained many cities far superior in size and population to any in Greece itself. The most important of these were, Tarentum, founded by the Lacedæmonians; Sybaris, Crotona, and Metapontum, by the Achæans; Locri Epizephyrii, by the Locrians; and Rhegium, by the Chalcidians; and in Sicily, Syracuse, founded by the Corinthians; Gela, by the Cretans and Rhodians; and Agrigentum, by the inhabitants of Gela. (''Encycl. Us. Knowl.'', vol. 14, p. 283.—Compare ''Cramer’s Anc. Italy'', vol. 2, p. 339.)\n\n{{sc|Magna Mater}}, a name given to Cybele. (''Vid.'' Cybele, Pessinus, and Ludi Megalesii.)\n\n{{sc|Magnentĭus}}, a German by birth, who, from being a private soldier, rose to the head of the Roman empire in the West. He was at first a prisoner of war,",
+   "c2s3": "but, to free himself from chains, he joined the Roman troops, and became distinguished for valour. He was commander of the Jovian and Herculean bands, stationed to guard the banks of the Rhine at the time when Constans I. had incurred the contempt of the army by his indolence and voluptuousness, and having revolted against that prince, and caused him to be killed near the Pyrenees, A.D. 350, he proclaimed himself Emperor of the West. At Rome he acted with great tyranny, and by his extortions was enabled to keep in pay a large army to support his usurped authority. So formidable, indeed, did he appear, that Constantius, emperor of the East, and brother of the deceased Constans, offered him peace, with the possession of Gaul, Spain, and Britain, but his offer was rejected. A war ensued, and Magnentius was totally defeated. He fled to Aquileia, and afterward obtained a victory over the van of the pursuing army at Ticinum. Another defeat, however, soon followed, and",
+   "c2s4": "Magnentius took refuge in Lugdunum (''Lyons''). Here his own soldiers, who had accompanied him in his flight, surrounded the house in which he was, and sought to get possession of his person and deliver him up to the conqueror; but he prevented this by despatching himself with his own sword, after having slain several of his relations and friends who were around him. (''Le Beau'', ''Hist. du Bas-Empire'', vol. 1, p. 354,",
+   "c2s5": "''seq.'')\n\n{{sc|Magnesĭa}}, I. a city of Lydia, described by Strabc (14, 647) as situate in a plain, at the foot of a mountain called Thorax, and not far from the Mæander. Hence, for distinction’ sake from Magnesia near Mount Sipylus, it was usually styled “''Magnesia at the Mæander''” (Μαγνησία ἐπὶ Μαιάνδρῳ). In its immediate neighbourhood flowed the small stream Lethæus, which issued from Mount Pactyas lying to the north, and joined the Mæander not far from this place. Mag-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15747,
+    "output_tokens": 3563,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MAGI.||MAG}}</noinclude>gods, to whom all things are open, are not to be confined within the walls of a temple. The account which Diogenes Laertius gives of the Magi is this (1, 6, ''seqq.''): “They are employed in worshipping the gods by prayers and sacrifices, as if their worship alone would be accepted; they teach their doctrine concerning the nature and origin of the gods, whom they think to be fire, earth, and water; they reject the use of pictures and images, and reprobate the opinion that the gods are male and female; they discourse to the people concerning justice; they think it impious to consume dead bodies with fire; they allow of marriage between mother and son; they practise divination and prophecy, pretending that the gods appear to them; they forbid the use of ornaments in dress; they clothe themselves in a white robe; they make use of the ground as their bed, of herbs, cheese, and bread for food, and of a reed for their staff.” And Strabo relates, that there were in Cappadocia a great number of Magi, who were called ''Pyrethi'', or worshippers of fire, and many temples of the Persian gods, in the midst of which were altars, attended by priests, who daily renewed the sacred fire, accompanying the ceremony with music. The religious system of the Magi was materially improved by Zoroaster. Plutarch, speaking of his doctrine (''Is. et Os.'', p. 369.—''Op.'', ''ed. Reiske'', vol. 7, p. 468), says: “Some maintain, that neither is the world governed by blind chance without intelligence, nor is there one mind alone at the head of the universe; but since good and evil are blended, and nature produces nothing unmixed, we are to conceive, not that there is one storekeeper, who, after the manner of a host, dispenses adulterated liquors to his guests, but that there are in nature two opposite powers, counteracting each other’s operations, the one accomplishing good designs, the other evil. To the better power Zoroaster gave the name of Oromasdes, to the worse that of Arimanius; and affirmed that, of sensible objects, the former most resembled light, the latter darkness. He also taught that Mithras was a divinity, who acted as a moderator between them, whence he was called by the Persians the Mediator.” After relating several fabulous tales concerning the contests between the good and evil demon, Plutarch, still reciting the doctrines of Zoroaster, proceeds: “The fated time is approaching in which Arimanius himself shall be utterly destroyed; in which the surface of the earth shall become a perfect plain, and all men shall speak one language, and live happily together in one society.” He adds, on the authority of Theopompus, “It is the opinion of the Magi, that each of these gods shall subdue and be subdued by turns, for six thousand years, but that, at last, the evil principle shall perish, and men shall live in happiness, neither needing food nor yielding a shadow; the God who directs these things taking his repose for a time, which, though it may seem long to man, is but short.” Diogenes Laertius (''l. c.''), after Hecatæus, gives it as the doctrine of Zoroaster, that the gods (meaning, doubtless, those of whom he last speaks, Oromasdes and Arimanius) were derived beings.—It will appear probable, from a comparison of these with other authorities, that Zoroaster, adopting the principle commonly held by the ancients, that from nothing, nothing can be produced, conceived light, or those spiritual substances which partake of the active nature of fire and darkness, or the impenetrable, opaque, and passive mass of matter, to be emanations from one eternal source; that to derived substances he gave the names, already applied by the Magi to the causes of good and evil, Oromasdes and Arimanius; and that the first fountain of being, or the supreme divinity, he called Mithras. These active and passive principles he conceived to be perpetually at variance; the former tending to produce good, the latter evil; but that, through the mediation or intervention of the Supreme Being, the contest would at last terminate in favour of the good principle. (''Enfield’s History of Philosophy'', vol. 1, p. 63, ''seqq.'')\n\n{{sc|Magna Græcĭa}} or {{sc|Major Græcĭa}} (''Liv.'', 31, 7.—''Justin'', 20, 2), an appellation used to designate the southern part of Italy, in consequence of the numerous and flourishing colonies which were founded by the Greeks in that part of the country. There is some difficulty in determining how far this name extended, but it does not appear to have been applied to the country beyond Cumæ and Neapolis; and some geographers have even thought, though without sufficient reasons, that it was confined to the colonies on the Gulf of Tarentum. Pliny apparently considers Magna Græcia to begin at the Locri Epizephyrii (3, 15); but Strabo (175) even includes the Grecian towns of Sicily under this name. The time when the name of Magna Græcia (Μεγάλη Ἑλλάς) was first applied to the south of Italy is uncertain. It does not occur, as far as we are aware, in the early Greek writers, such as Herodotus, Thucydides, &c., but it is used by Polybius (2, 39), and succeeding Greek and Roman writers. Taking the name in the widest signification which is given to it by Strabo, Magna Græcia may be justly considered as an appropriate name; since it contained many cities far superior in size and population to any in Greece itself. The most important of these were, Tarentum, founded by the Lacedæmonians; Sybaris, Crotona, and Metapontum, by the Achæans; Locri Epizephyrii, by the Locrians; and Rhegium, by the Chalcidians; and in Sicily, Syracuse, founded by the Corinthians; Gela, by the Cretans and Rhodians; and Agrigentum, by the inhabitants of Gela. (''Encycl. Us. Knowl.'', vol. 14, p. 283.—Compare ''Cramer’s Anc. Italy'', vol. 2, p. 339.)\n\n{{sc|Magna Mater}}, a name given to Cybele. (''Vid.'' Cybele, Pessinus, and Ludi Megalesii.)\n\n{{sc|Magnentĭus}}, a German by birth, who, from being a private soldier, rose to the head of the Roman empire in the West. He was at first a prisoner of war, but, to free himself from chains, he joined the Roman troops, and became distinguished for valour. He was commander of the Jovian and Herculean bands, stationed to guard the banks of the Rhine at the time when Constans I. had incurred the contempt of the army by his indolence and voluptuousness, and having revolted against that prince, and caused him to be killed near the Pyrenees, A.D. 350, he proclaimed himself Emperor of the West. At Rome he acted with great tyranny, and by his extortions was enabled to keep in pay a large army to support his usurped authority. So formidable, indeed, did he appear, that Constantius, emperor of the East, and brother of the deceased Constans, offered him peace, with the possession of Gaul, Spain, and Britain, but his offer was rejected. A war ensued, and Magnentius was totally defeated. He fled to Aquileia, and afterward obtained a victory over the van of the pursuing army at Ticinum. Another defeat, however, soon followed, and Magnentius took refuge in Lugdunum (''Lyons''). Here his own soldiers, who had accompanied him in his flight, surrounded the house in which he was, and sought to get possession of his person and deliver him up to the conqueror; but he prevented this by despatching himself with his own sword, after having slain several of his relations and friends who were around him. (''Le Beau'', ''Hist. du Bas-Empire'', vol. 1, p. 354, ''seq.'')\n\n{{sc|Magnesĭa}}, I. a city of Lydia, described by Strabc (14, 647) as situate in a plain, at the foot of a mountain called Thorax, and not far from the Mæander. Hence, for distinction’ sake from Magnesia near Mount Sipylus, it was usually styled “''Magnesia at the Mæander''” (Μαγνησία ἐπὶ Μαιάνδρῳ). In its immediate neighbourhood flowed the small stream Lethæus, which issued from Mount Pactyas lying to the north, and joined the Mæander not far from this place. Mag-<noinclude><references/></noinclude>"
+}

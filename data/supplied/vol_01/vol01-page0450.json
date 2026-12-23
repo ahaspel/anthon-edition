@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 450,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n449",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n449",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1439,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     66,
+     1,
+     2716,
+     203
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     200,
+     1291,
+     1208
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     1208,
+     1291,
+     2063
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     2063,
+     1291,
+     3028
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     3028,
+     1291,
+     4053
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     4053,
+     1291,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     203,
+     2716,
+     1205
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     1205,
+     2716,
+     2231
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     2231,
+     2716,
+     3254
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     3254,
+     2716,
+     3787
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     3787,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DEMOSTHENES.||DER}}",
+   "c1s1": "tet, translativa dicitur constitutio, quia actio translationis et commutationis indigere videtur. Atque harum aliquam in omne causæ genus incidere necesse est. Nam in quam rem non inciderit, in ea nihil esse potest controversiæ; quare eam ne causam quidem convenit putari.” We have seven discourses of this class from the pen of Demosthenes, viz., against Zenothemis, against Apaturius, against Lacritus, against Phormion, against Pantænetus, against Nausimachus, and Xenopithæa.—3. Discourses relative to the rights of succession and to questions of dower. These are four in number: against Macartatus, against Leochares, against Spudias, against Bœtus for his mother’s dowry.—4. Discourses in matters of commerce and of debt. These are three in number: against Calippus, against Nicostratus, against Timotheus.—5. Actions for indemnity and for damages (βλάϐη, αἰκία). The discourses under this head are five in number: against",
+   "c1s2": "Bœotus, against Olympiodorus, against Conon, against Dionysiodorus, against Callicles.—6. Actions for perjury: two discourses against Stephanus, and one against Euergus and Mnesibulus.—7. Three discourses on the subject of the ἀντίδοσις, or exchange of estates. According to the laws of Athens, if any person appointed to undergo any public charge, or λειτουργία, could find another who was richer than himself, and who was free from all duties, the informer was excused. But if the person thus substituted denied that he was the richer of the two, they then exchanged estates. The discourses under this head are the following: against Phœnippus, against Polycles, and respecting the crown of the trierarchia.—It would be useless to speak of each of these thirty pleadings: a few remarks on some of them must suffice. The",
+   "c1s3": "five discourses which Demosthenes pronounced against his guardians contain valuable details respecting his youth, his fortune, the Athenian laws, &c. Aphobus, one of the guardians, was condemned to pay Demosthenes the sum of ten talents. It does not appear whether he brought the two other guardians to trial or not: it is probable that he settled the matter with them. These discourses have some resemblance to those of Isæus, his master.—The ''paragraph'' for Phormio against Apollodorus has furnished occasion for a reproach to the memory of Demosthenes. We are told by Plutarch (''Vit. Dem.''—vol. 4, p. 717, ''ed. Reiske''), that Demosthenes “wrote an oration for Apollodorus, by which he carried his cause against the general Timotheus, in an action for debt to the public treasury; as also those others against Phormio and Stephanus, which formed a just exception against his character. For he composed likewise the oration",
+   "c1s4": "which Phormio had pronounced against Apollodorus. This, therefore, was like furnishing the enemies with weapons out of the same shop.”—The discourse against Macartatus respecting the succession of Hagnias is interesting from the circumstance of our having the defence of Macartatus by Isæus, and from our being thus able to compare the pupil with his former master.—It remains to speak of the third class of Demosthenes’ orations, the λόγοι ἐπιδείκτικοι, “studied or set speeches.” We have only two remaining, and these, very probably, are spurious. The one, ἐπιτάφιος λόγος, is an eloge on the Athenians who had perished at Chæronea: the other, ἐρώτικος λόγος, is written in praise of the beauty of the young Epicrates.—There are also ''six letters'' of Demosthenes, written by him during his exile: five of them are addressed to the people of Athens.—The best editions of the entire works of Demosthenes are, that of Reiske, in the ''Corpus Oratorum Græcorum'', and that of Bekker, in the",
+   "c1s5": "''Oratores Attici'', 10 vols., 8vo, ''Oxon.'', 1828. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 224.—''Encyclop. Metropol.'', div. 2, vol. 1, p. 699, ''seqq.''—''Recollections of an Irish Barrister'', ''s. v. Demosth.'')—II. An Athenian general, son of Alcisthenes, who obtained considerable reputa-",
+   "c2s1": "tion during a part of the Peloponnesian war. When the Spartan monarch Agis made an inroad into Attica, Demosthenes, on his part, infested the coasts of the Peloponnesus, and seized upon and fortified the Messenian Pylos. This led to the affair of Sphacteria, in which he had a conspicuous, or, rather, the principal share. He was afterward sent with an armament to the relief of Nicias before Syracuse; but, by his precipitate measures there, brought defeat upon himself, and the consequent ruin of the whole expedition. Demosthenes and Nicias were both put to death while in prison, notwithstanding the endeavours of the Spartan commander Gylippus to save their lives. Another account, alluded to by Plutarch, makes them to have been stoned to death. (''Thucyd.'', 4, 3, ''seqq.''—''Plut.'', ''Vit. Nic.'')—III. The father of the orator Demosthenes, a rich manufacturer of arms. (''Plut.'', ''Vit. Demosth.'')—IV. A",
+   "c2s2": "Greek physician, a disciple of Alexander Philalethes, who obtained the same surname as his master, namely, Philalethes, or “''Lover of Truth.''” He flourished about the commencement of our era, and turned his attention particularly to diseases of the eye. We have some fragments remaining of his writings on this subject, which appear to have formed part of a work often cited by Galen, Oribasius, and Aëtius. (''Sprengel'', ''Hist. de la Med.'', vol. 1, p. 458.—''Renauldin'', ''in Biogr. Univ.'', vol. 11, p. 64.)\n\n{{sc|Deo}} (Δηώ), a name given to Ceres. According to the common account, it means “the finder” or “inventress,” and alludes to the search for, and discovery of, her daughter, on the part of the goddess. (Compare ''Eustath.'', ''ad Hom.'', ''Od.'', 11, 115.—''Apollon. Lex. Hom.'', p. 221, ''ed. Toll.'') Knight, however, gives a different and much superior explanation. “Ceres, he observes, “was not a personification of the brute matter which composed the earth, but of the passive",
+   "c2s3": "productive principle supposed to pervade it; which joined to the active, was held to be the cause of the organization and animation of its substance; whence arose her other Greek name, ΔΗΩ, the inventress.” (''Enquiry'', &c., § 36.)—Some etymologists are in favour of an Oriental derivation for the name. Thus, Sickler (''Hymn. ad Cer.'', p. 112) deduces it from the Hebrew ''davah'', “to be feeble” or “afflicted,” in allusion to the sorrow of Ceres for the loss of her daughter; or, as he explains it, the condition of the vegetable kingdom, when the quickening principle does not act. Schelling also makes Deo signify “the one that has become feeble and dejected with sorrow and fruitless search.” (''Gotth. der Samothrak.'', p. 13.—''Id. ib.'', p. 57.—''Creuzer'', ''Symbolik'', vol. 4, p. 275, ''not.'') The term Δηώ occurs in the Homeric hymn to Ceres (v. 47, 211, 497), but is suspected by Hermann of being an interpolation. (''Hom.'', ''Hymn.'', ''ed. Herm.''—''Epist. ed.'', p. ci., ''seq.'')",
+   "c2s4": "¶\n{{sc|Deoīne}} (Δηωΐνη), a name given by the Greek poets to Proserpina, as the daughter of Deo or Ceres. ''Vid.'' Deo. (''Callim.'', ''fragm.'', 48.—''Valck.'', ''ad loc.'')\n\n{{sc|Derbe}}, a city of Asia Minor, in Lycaonia, near Isauria. D’Anville places it in a district of Isauria called Antiochiana, agreeing with Ptolemy (p. 124) and Stephanus of Byzantium; but St. Luke (''Acts'', 14, 6) and Hierocles (p. 675) assign it to Lycaonia. Derbe and the adjacent town of Lystra derive considerable interest from what befell St. Paul and Barna-",
+   "c2s5": "bas there on leaving Iconium. Stephanus reports, that this place was called by some Delbia, which, in the Lycaonian language, signified “the juniper.” The same lexicographer describes it as a fortress and port of Isauria; but we ought, in his account, to substitute λίμνη for λιμήν, which would imply, that the town was situated near some one of the numerous lakes that are to be found in this part of Asia Minor. Derbe, as we learn from Strabo (569), was at one time the residence and capital of Antipater, the robber chieftain of Lyca-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15700,
+    "output_tokens": 4102,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DEMOSTHENES.||DER}}</noinclude>tet, translativa dicitur constitutio, quia actio translationis et commutationis indigere videtur. Atque harum aliquam in omne causæ genus incidere necesse est. Nam in quam rem non inciderit, in ea nihil esse potest controversiæ; quare eam ne causam quidem convenit putari.” We have seven discourses of this class from the pen of Demosthenes, viz., against Zenothemis, against Apaturius, against Lacritus, against Phormion, against Pantænetus, against Nausimachus, and Xenopithæa.—3. Discourses relative to the rights of succession and to questions of dower. These are four in number: against Macartatus, against Leochares, against Spudias, against Bœtus for his mother’s dowry.—4. Discourses in matters of commerce and of debt. These are three in number: against Calippus, against Nicostratus, against Timotheus.—5. Actions for indemnity and for damages (βλάϐη, αἰκία). The discourses under this head are five in number: against Bœotus, against Olympiodorus, against Conon, against Dionysiodorus, against Callicles.—6. Actions for perjury: two discourses against Stephanus, and one against Euergus and Mnesibulus.—7. Three discourses on the subject of the ἀντίδοσις, or exchange of estates. According to the laws of Athens, if any person appointed to undergo any public charge, or λειτουργία, could find another who was richer than himself, and who was free from all duties, the informer was excused. But if the person thus substituted denied that he was the richer of the two, they then exchanged estates. The discourses under this head are the following: against Phœnippus, against Polycles, and respecting the crown of the trierarchia.—It would be useless to speak of each of these thirty pleadings: a few remarks on some of them must suffice. The five discourses which Demosthenes pronounced against his guardians contain valuable details respecting his youth, his fortune, the Athenian laws, &c. Aphobus, one of the guardians, was condemned to pay Demosthenes the sum of ten talents. It does not appear whether he brought the two other guardians to trial or not: it is probable that he settled the matter with them. These discourses have some resemblance to those of Isæus, his master.—The ''paragraph'' for Phormio against Apollodorus has furnished occasion for a reproach to the memory of Demosthenes. We are told by Plutarch (''Vit. Dem.''—vol. 4, p. 717, ''ed. Reiske''), that Demosthenes “wrote an oration for Apollodorus, by which he carried his cause against the general Timotheus, in an action for debt to the public treasury; as also those others against Phormio and Stephanus, which formed a just exception against his character. For he composed likewise the oration which Phormio had pronounced against Apollodorus. This, therefore, was like furnishing the enemies with weapons out of the same shop.”—The discourse against Macartatus respecting the succession of Hagnias is interesting from the circumstance of our having the defence of Macartatus by Isæus, and from our being thus able to compare the pupil with his former master.—It remains to speak of the third class of Demosthenes’ orations, the λόγοι ἐπιδείκτικοι, “studied or set speeches.” We have only two remaining, and these, very probably, are spurious. The one, ἐπιτάφιος λόγος, is an eloge on the Athenians who had perished at Chæronea: the other, ἐρώτικος λόγος, is written in praise of the beauty of the young Epicrates.—There are also ''six letters'' of Demosthenes, written by him during his exile: five of them are addressed to the people of Athens.—The best editions of the entire works of Demosthenes are, that of Reiske, in the ''Corpus Oratorum Græcorum'', and that of Bekker, in the ''Oratores Attici'', 10 vols., 8vo, ''Oxon.'', 1828. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 224.—''Encyclop. Metropol.'', div. 2, vol. 1, p. 699, ''seqq.''—''Recollections of an Irish Barrister'', ''s. v. Demosth.'')—II. An Athenian general, son of Alcisthenes, who obtained considerable reputation during a part of the Peloponnesian war. When the Spartan monarch Agis made an inroad into Attica, Demosthenes, on his part, infested the coasts of the Peloponnesus, and seized upon and fortified the Messenian Pylos. This led to the affair of Sphacteria, in which he had a conspicuous, or, rather, the principal share. He was afterward sent with an armament to the relief of Nicias before Syracuse; but, by his precipitate measures there, brought defeat upon himself, and the consequent ruin of the whole expedition. Demosthenes and Nicias were both put to death while in prison, notwithstanding the endeavours of the Spartan commander Gylippus to save their lives. Another account, alluded to by Plutarch, makes them to have been stoned to death. (''Thucyd.'', 4, 3, ''seqq.''—''Plut.'', ''Vit. Nic.'')—III. The father of the orator Demosthenes, a rich manufacturer of arms. (''Plut.'', ''Vit. Demosth.'')—IV. A Greek physician, a disciple of Alexander Philalethes, who obtained the same surname as his master, namely, Philalethes, or “''Lover of Truth.''” He flourished about the commencement of our era, and turned his attention particularly to diseases of the eye. We have some fragments remaining of his writings on this subject, which appear to have formed part of a work often cited by Galen, Oribasius, and Aëtius. (''Sprengel'', ''Hist. de la Med.'', vol. 1, p. 458.—''Renauldin'', ''in Biogr. Univ.'', vol. 11, p. 64.)\n\n{{sc|Deo}} (Δηώ), a name given to Ceres. According to the common account, it means “the finder” or “inventress,” and alludes to the search for, and discovery of, her daughter, on the part of the goddess. (Compare ''Eustath.'', ''ad Hom.'', ''Od.'', 11, 115.—''Apollon. Lex. Hom.'', p. 221, ''ed. Toll.'') Knight, however, gives a different and much superior explanation. “Ceres, he observes, “was not a personification of the brute matter which composed the earth, but of the passive productive principle supposed to pervade it; which joined to the active, was held to be the cause of the organization and animation of its substance; whence arose her other Greek name, ΔΗΩ, the inventress.” (''Enquiry'', &c., § 36.)—Some etymologists are in favour of an Oriental derivation for the name. Thus, Sickler (''Hymn. ad Cer.'', p. 112) deduces it from the Hebrew ''davah'', “to be feeble” or “afflicted,” in allusion to the sorrow of Ceres for the loss of her daughter; or, as he explains it, the condition of the vegetable kingdom, when the quickening principle does not act. Schelling also makes Deo signify “the one that has become feeble and dejected with sorrow and fruitless search.” (''Gotth. der Samothrak.'', p. 13.—''Id. ib.'', p. 57.—''Creuzer'', ''Symbolik'', vol. 4, p. 275, ''not.'') The term Δηώ occurs in the Homeric hymn to Ceres (v. 47, 211, 497), but is suspected by Hermann of being an interpolation. (''Hom.'', ''Hymn.'', ''ed. Herm.''—''Epist. ed.'', p. ci., ''seq.'')\n\n{{sc|Deoīne}} (Δηωΐνη), a name given by the Greek poets to Proserpina, as the daughter of Deo or Ceres. ''Vid.'' Deo. (''Callim.'', ''fragm.'', 48.—''Valck.'', ''ad loc.'')\n\n{{sc|Derbe}}, a city of Asia Minor, in Lycaonia, near Isauria. D’Anville places it in a district of Isauria called Antiochiana, agreeing with Ptolemy (p. 124) and Stephanus of Byzantium; but St. Luke (''Acts'', 14, 6) and Hierocles (p. 675) assign it to Lycaonia. Derbe and the adjacent town of Lystra derive considerable interest from what befell St. Paul and Barnabas there on leaving Iconium. Stephanus reports, that this place was called by some Delbia, which, in the Lycaonian language, signified “the juniper.” The same lexicographer describes it as a fortress and port of Isauria; but we ought, in his account, to substitute λίμνη for λιμήν, which would imply, that the town was situated near some one of the numerous lakes that are to be found in this part of Asia Minor. Derbe, as we learn from Strabo (569), was at one time the residence and capital of Antipater, the robber chieftain of Lyca-<noinclude><references/></noinclude>"
+}

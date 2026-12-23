@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 893,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n892",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n892",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1420,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2672,
+     203
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     203,
+     1435,
+     1303
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1303,
+     1435,
+     2391
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2391,
+     1435,
+     3414
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3414,
+     1435,
+     4476
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     199,
+     2672,
+     1202
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     1202,
+     2672,
+     2116
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     2116,
+     2672,
+     3200
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     3200,
+     2672,
+     4103
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     4103,
+     2672,
+     4476
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NEAPOLIS.||NEB}}",
+   "c1s1": "account of the origin of Neapolis. Scymnus of Chios mentions both the Phocæans and Cumæans as its founders, while Stephanus of Byzantium names the Rhodians. But by far the most numerous and respectable authorities attribute its foundation to the Cumæans, a circumstance which their proximity renders highly probable. (''Strabo'', 246.—''Livy'', 8, 22.—''Vell. Paterc.'', 1, 4.) Hence the connexion of this city with Eubœa, so frequently alluded to by the poets, and especially by Statius, who was born here. (''Silv.'', 1, 2; 3, 5; 2, 2, &c.) A Greek inscription mentions a hero of the name of Eumèlus as having had divine honours paid to him, probably as founder of the city. (''Capacio'', ''Hist. Nap.'', p. 105.) This fact serves to illustrate another passage of Statius. (''Silv.'', 4, 8, 45.)—The date of the foundation of this colony is not recorded. Velleius Paterculus observes only that it was much posterior to that of the parent city. Strabo seems to recognise another colony subsequent to that of the Cumæans, composed of Chalcidians, Pithecusans, and",
+   "c1s2": "Athenians. (''Strab.'', 246.) The latter were probably the same who are mentioned in a fragment of Timæus, quoted by Tzetzes (''ad Lycophr.'', v. 732–37), as having migrated to Italy under the command of Diotimus, who also instituted a λαμπαδοφορία, still observed at Neapolis in the time of Statius (''Sylv.'', 4, 8, 50). The passage of Strabo above cited will account also for the important change in the condition of the city now under consideration, which is marked by the terms Palæpolis and Neapolis, both of which are applied to it by the ancient writers. It is to be noticed, that Palæpolis is the name under which Livy mentions it when describing the first transactions which connect its history with that of Rome, A.U.C. 429 (''Livy'', 8, 23); while Polybius, speaking of events which occurred in the beginning of the first Punic war, that is, about sixty years afterward, employs only that of Neapolis (1, 51).—Livy, however, clearly alludes to the two cities as existing at the same time; but we hear no more of Palæpolis after it had under-",
+   "c1s3": "gone a siege and surrendered to the Roman arms. According to the same historian, this town stood at no great distance from the site of Neapolis, certainly nearer to Vesuvius, and in the plain. (''Romanelli'', vol. 3, p. 530.) It was betrayed by two of its chief citizens to the Roman consul, A.U.C. 429. (''Liv.'', 8, 25.) Respecting the position of Neapolis, it may be seen from Pliny, that it was placed between the river Sebethus, now ''il Fiume Madalona'', and the small island Megaris, or Megalia, as Statius calls it (''Sylv.'', 2, 2, 80), on which the ''Castel del Ovo'' now stands. (''Plin.'', 3, 6.—''Columella'', ''R. R.'', 10.)—It is probable that Neapolis sought the alliance of the Romans not long after the fall of the neighbouring city; for we find that they were supplied with ships by that town in the first Punic war, for the purpose of crossing over into Sicily. (''Polyb.'', 1, 51.) At that time we may suppose the inhabitants of Neapolis, like those of Cumæ, to have lost much of their Greek character,",
+   "c1s4": "from being compelled to admit the Campanians into their commonwealth; a circumstance that has been noticed by Strabo (246). In that geographer’s time, however, there still remained abundant traces of their first origin. Their gymnasia, clubs, and societies were formed after the Greek manner. Public games were celebrated every five years, which might rival in celebrity the most famous institutions of that nature in Greece; while the indolence and luxury of Grecian manners were also very prevalent, and allured to Neapolis many a Roman, whose age and temperament inclined him to a life of ease. (''Ovid'', ''Met.'', 15, 711.—''Hor.'', ''Epod.'', 5, 24, 3.—''Sil. Ital.'', 12, 31.—''Stat.'', ''Silv.'', 3, 5, 85.) Claudius and Nero seem to have shown a like predilection for Neapolis as a residence. (''Tacit.'', ''Ann.'', 15, 53.—''Id.'', 16, 10.) The epithet of ''docta'', applied to this city by Martial (5, 79), proves",
+   "c2s1": "that literature continued to flourish here in his time.—Among other superstitions, we learn from Macrobius (''Sat.'' 1, 18), that the people of Neapolis worshipped the sun, under the image of a bull with a human face, which they called Hebon. This fact is confirmed by numerous coins, and also by an inscription which has come down to us. (''Cramer’s Anc. Italy'', vol 2, p. 168, ''seqq.'')\n\n{{sc|Nearchus}}, a celebrated naval commander in the time of Alexander the Great. He was a native of Crete, and one of the friends of Alexander in early life, sharing with the young prince the disgraces incurred during the reign of Philip. When Alexander had subdued the empire of Darius, he sent Nearchus on a voyage of discovery, from the mouth of the Hydaspes down the Indus, and from the embouchure of the Indus to the Euphrates, along the coast of Gedrosia, Carmania, and Persia. The narrative of this",
+   "c2s2": "voyage has been preserved to us by Arrian, who professes to give an extract from the journal of Nearchus. It is contained in his ''Indica.'' The authenticity of the account has been questioned by Hardouin and Dodwell, but is fully established by Sainte-Croix (''Examen Critique des Historiens d’Alexandre''), Gossellin (''Recherches sur la Geographie Ancienne''), and Vincent (''Voyage of Nearchus'', ''Lond.'', 1807.—''Commerce and Navigation of the Ancients in the Indian Ocean'', vol. 1). It must be confessed, however, that the three writers just mentioned differ in other respects as regards this celebrated voyage. Gossellin thinks, for example, that all the statements made by Nearchus can be rigorously confirmed by modern geography. Vincent, on the other hand, supposes that the defective system of the ancients must necessarily have introduced into the narrative of the Greek commander",
+   "c2s3": "many errors and contradictions. Sainte-Croix, again, is deserted by his usual good sense and judgment when he assigns to the expedition of Nearchus no other motive but the foolish ambition of Alexander. If this had been the case, why would Nearchus have kept a journal so full of nautical and geographical observations?—Nearchus was recompensed by Alexander with a golden crown, which the monarch placed upon his head. A new route was marked out. Alexander was to undertake an expedition against Arabia, and Nearchus and his fleet were to accompany him, and to coast the Arabian shore; but the death of the monarch put an end to the design. After the decease of Alexander, Nearchus, who had obtained the prefecture or satrapy of Pamphylia and Lycia, exerted himself, but to no purpose, to secure the throne of Alexander to Hercules, son of Barsine.—He also wrote a history, or historical memoirs of the reign of Alexander; but of this work the title alone remains. The voyage of Nearchus, besides being contained in the",
+   "c2s4": "common text of Arrian, may be found in Hudson’s ''Geographi Minores Græci'', vol. 1. It appeared also in 1806, from the Vienna press, under the title of Νεάρχου περιπλοῦς ἐκ τοῦ Ἀῤῥιανοῦ. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 114.)\n\n{{sc|Nebo}}, a mountain situate east of the river Jordau, and forming part of the chain of Abarim, north of the Dead Sea. The Israelites encamped at the foot of this mountain in the 46th year of their Exodus, and Moses, having executed the commission with which he was intrusted, and having pronounced his blessing on the twelve tribes assembled to receive his last charge, ascended this mountain, from the summit of which, called Pisgah, he had a view of the Promised Land, into which he was not permitted to enter: on this mountain he soon afterward died. Burckhardt supposes the ''Djebel Attarous'', about 15 miles north",
+   "c2s5": "of the Arnon, and a little to the right of the route from Madeba to Araayr or Aroer, and which is the highest point in the neighbourhood, to be Nebo. (''Mansford’s Scripture Gazetteer'', p. 335.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15882,
+    "output_tokens": 3849,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|NEAPOLIS.||NEB}}</noinclude>account of the origin of Neapolis. Scymnus of Chios mentions both the Phocæans and Cumæans as its founders, while Stephanus of Byzantium names the Rhodians. But by far the most numerous and respectable authorities attribute its foundation to the Cumæans, a circumstance which their proximity renders highly probable. (''Strabo'', 246.—''Livy'', 8, 22.—''Vell. Paterc.'', 1, 4.) Hence the connexion of this city with Eubœa, so frequently alluded to by the poets, and especially by Statius, who was born here. (''Silv.'', 1, 2; 3, 5; 2, 2, &c.) A Greek inscription mentions a hero of the name of Eumèlus as having had divine honours paid to him, probably as founder of the city. (''Capacio'', ''Hist. Nap.'', p. 105.) This fact serves to illustrate another passage of Statius. (''Silv.'', 4, 8, 45.)—The date of the foundation of this colony is not recorded. Velleius Paterculus observes only that it was much posterior to that of the parent city. Strabo seems to recognise another colony subsequent to that of the Cumæans, composed of Chalcidians, Pithecusans, and Athenians. (''Strab.'', 246.) The latter were probably the same who are mentioned in a fragment of Timæus, quoted by Tzetzes (''ad Lycophr.'', v. 732–37), as having migrated to Italy under the command of Diotimus, who also instituted a λαμπαδοφορία, still observed at Neapolis in the time of Statius (''Sylv.'', 4, 8, 50). The passage of Strabo above cited will account also for the important change in the condition of the city now under consideration, which is marked by the terms Palæpolis and Neapolis, both of which are applied to it by the ancient writers. It is to be noticed, that Palæpolis is the name under which Livy mentions it when describing the first transactions which connect its history with that of Rome, A.U.C. 429 (''Livy'', 8, 23); while Polybius, speaking of events which occurred in the beginning of the first Punic war, that is, about sixty years afterward, employs only that of Neapolis (1, 51).—Livy, however, clearly alludes to the two cities as existing at the same time; but we hear no more of Palæpolis after it had undergone a siege and surrendered to the Roman arms. According to the same historian, this town stood at no great distance from the site of Neapolis, certainly nearer to Vesuvius, and in the plain. (''Romanelli'', vol. 3, p. 530.) It was betrayed by two of its chief citizens to the Roman consul, A.U.C. 429. (''Liv.'', 8, 25.) Respecting the position of Neapolis, it may be seen from Pliny, that it was placed between the river Sebethus, now ''il Fiume Madalona'', and the small island Megaris, or Megalia, as Statius calls it (''Sylv.'', 2, 2, 80), on which the ''Castel del Ovo'' now stands. (''Plin.'', 3, 6.—''Columella'', ''R. R.'', 10.)—It is probable that Neapolis sought the alliance of the Romans not long after the fall of the neighbouring city; for we find that they were supplied with ships by that town in the first Punic war, for the purpose of crossing over into Sicily. (''Polyb.'', 1, 51.) At that time we may suppose the inhabitants of Neapolis, like those of Cumæ, to have lost much of their Greek character, from being compelled to admit the Campanians into their commonwealth; a circumstance that has been noticed by Strabo (246). In that geographer’s time, however, there still remained abundant traces of their first origin. Their gymnasia, clubs, and societies were formed after the Greek manner. Public games were celebrated every five years, which might rival in celebrity the most famous institutions of that nature in Greece; while the indolence and luxury of Grecian manners were also very prevalent, and allured to Neapolis many a Roman, whose age and temperament inclined him to a life of ease. (''Ovid'', ''Met.'', 15, 711.—''Hor.'', ''Epod.'', 5, 24, 3.—''Sil. Ital.'', 12, 31.—''Stat.'', ''Silv.'', 3, 5, 85.) Claudius and Nero seem to have shown a like predilection for Neapolis as a residence. (''Tacit.'', ''Ann.'', 15, 53.—''Id.'', 16, 10.) The epithet of ''docta'', applied to this city by Martial (5, 79), proves that literature continued to flourish here in his time.—Among other superstitions, we learn from Macrobius (''Sat.'' 1, 18), that the people of Neapolis worshipped the sun, under the image of a bull with a human face, which they called Hebon. This fact is confirmed by numerous coins, and also by an inscription which has come down to us. (''Cramer’s Anc. Italy'', vol 2, p. 168, ''seqq.'')\n\n{{sc|Nearchus}}, a celebrated naval commander in the time of Alexander the Great. He was a native of Crete, and one of the friends of Alexander in early life, sharing with the young prince the disgraces incurred during the reign of Philip. When Alexander had subdued the empire of Darius, he sent Nearchus on a voyage of discovery, from the mouth of the Hydaspes down the Indus, and from the embouchure of the Indus to the Euphrates, along the coast of Gedrosia, Carmania, and Persia. The narrative of this voyage has been preserved to us by Arrian, who professes to give an extract from the journal of Nearchus. It is contained in his ''Indica.'' The authenticity of the account has been questioned by Hardouin and Dodwell, but is fully established by Sainte-Croix (''Examen Critique des Historiens d’Alexandre''), Gossellin (''Recherches sur la Geographie Ancienne''), and Vincent (''Voyage of Nearchus'', ''Lond.'', 1807.—''Commerce and Navigation of the Ancients in the Indian Ocean'', vol. 1). It must be confessed, however, that the three writers just mentioned differ in other respects as regards this celebrated voyage. Gossellin thinks, for example, that all the statements made by Nearchus can be rigorously confirmed by modern geography. Vincent, on the other hand, supposes that the defective system of the ancients must necessarily have introduced into the narrative of the Greek commander many errors and contradictions. Sainte-Croix, again, is deserted by his usual good sense and judgment when he assigns to the expedition of Nearchus no other motive but the foolish ambition of Alexander. If this had been the case, why would Nearchus have kept a journal so full of nautical and geographical observations?—Nearchus was recompensed by Alexander with a golden crown, which the monarch placed upon his head. A new route was marked out. Alexander was to undertake an expedition against Arabia, and Nearchus and his fleet were to accompany him, and to coast the Arabian shore; but the death of the monarch put an end to the design. After the decease of Alexander, Nearchus, who had obtained the prefecture or satrapy of Pamphylia and Lycia, exerted himself, but to no purpose, to secure the throne of Alexander to Hercules, son of Barsine.—He also wrote a history, or historical memoirs of the reign of Alexander; but of this work the title alone remains. The voyage of Nearchus, besides being contained in the common text of Arrian, may be found in Hudson’s ''Geographi Minores Græci'', vol. 1. It appeared also in 1806, from the Vienna press, under the title of Νεάρχου περιπλοῦς ἐκ τοῦ Ἀῤῥιανοῦ. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 114.)\n\n{{sc|Nebo}}, a mountain situate east of the river Jordau, and forming part of the chain of Abarim, north of the Dead Sea. The Israelites encamped at the foot of this mountain in the 46th year of their Exodus, and Moses, having executed the commission with which he was intrusted, and having pronounced his blessing on the twelve tribes assembled to receive his last charge, ascended this mountain, from the summit of which, called Pisgah, he had a view of the Promised Land, into which he was not permitted to enter: on this mountain he soon afterward died. Burckhardt supposes the ''Djebel Attarous'', about 15 miles north of the Arnon, and a little to the right of the route from Madeba to Araayr or Aroer, and which is the highest point in the neighbourhood, to be Nebo. (''Mansford’s Scripture Gazetteer'', p. 335.)<noinclude><references/></noinclude>"
+}

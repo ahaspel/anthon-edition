@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 89,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n88",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n88",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2619,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2619,
+     223
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     223,
+     1402,
+     1273
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1273,
+     1402,
+     2347
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2347,
+     1402,
+     3260
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3260,
+     1402,
+     3908
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3908,
+     1402,
+     4485
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     223,
+     2619,
+     1222
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     1222,
+     2619,
+     2300
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     2300,
+     2619,
+     3326
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     3326,
+     2619,
+     4123
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     4123,
+     2619,
+     4485
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AFRICA.||AFRICA.}}",
+   "c1s1": "originally applied by the Romans to the country around Carthage, the first part of the continent with which they became acquainted, and the appellation is said to have been derived from a small Carthaginian district on the northern coast, called ''Frigi.'' (''Ritter'', ''Erdkunde'', 1, p. 955, 2d ''ed.'') Hence, even when the name had become applied to the whole continent, there still remained, in Roman geography, the district of Africa Proper, on the Mediterranean coast, corresponding to the modern kingdom of ''Tunis'', with part of that of ''Tripoli.'' The term Libya, on the other hand, though used by the Greeks to designate the entire country, became limited with the Romans to a part merely; and thus we have with the latter, the region of Libya, extending along the coast from the Greater Syrtis to Egypt, and stretching inland to the deserts.—The knowledge which Herodotus possessed of this continent was far from extensive. He considered Africa as terminating north of the equinoctial line; and, even in these nar-",
+   "c1s2": "row limits, Egypt alone, ranking it as a part of Africa in fact, is clearly described. If we exclude Egypt, the acquaintance possessed by the historian relative to the other parts of the continent, and which is founded on the information imparted by others, follows merely three lines of direction: one proceeds along the Nile, and reaches probably the limit of modern discoveries in that quarter; another, leaving the temple and Oasis of Ammon, loses itself in the great desert; while a third advances along the Mediterranean coast as far as the environs of Carthage. (''Malte-Brun'', 1, p. 26, ''Brussels ed.'') The natives of Africa are divided by Herodotus into two races, the Africans, or, to adopt the Greek phraseology, Libyans, and the Æthiopians; one possessing the northern, the other the southern part (4, 197). By these appear to be meant the Moors, and the Negroes, or the darker-coloured nations of the interior. The common boundary of the Africans and Æthiopians in ancient times may be placed at the southern border of the Great Desert. Hanno",
+   "c1s3": "found the Æthiopians in possession of the western coast, about the parallel of 19°; and Pliny (5, 31) places them at five journeys beyond Cerne. At present the negroes are not found higher up than the Senegal river, or about 17°, and that only in the inland parts. (''Rennell'', ''Geography of Herodotus'', p. 427, ''seqq''.) Nothing, however, can be more indeterminate than the terms Æthiopia and Æthiopian; and it is certain that many distinct races were included under the latter denomination. (''Vid.'' Æthiopia.) The whole of Africa, except where it is joined to Asia, was known by the ancients in general to be surrounded by the sea; but of its general figure and extension towards the south they had no accurate knowledge. There is strong reason, however, to believe, that, at an era anterior to the earliest records of history, the circumnavigation of Africa was accomplished by the Phœnicians in the ser-",
+   "c1s4": "vice of Necho, king of Egypt. Herodotus, to whom we are indebted for the knowledge of this interesting fact, speaking of the peninsular figure of the continent of Africa, says (4, 42): “This discovery was first made by Necho, king of Egypt, as far as we are able to judge. When he had desisted from opening the canal that leads from the Nile to the Arabian Gulf, he sent certain Phœnicians in ships, with orders to pass by the Columns of Hercules into the sea that lies to the north of Africa, and then to return to Egypt. These Phœnicians thereupon set sail from the Red Sea, and entered into the Southern Ocean. On the",
+   "c1s5": "approach of autumn, they landed in Africa, and planted some grain in the quarter to which they had come: when this was ripe and they had cut it down, they put to sea again. Having spent two years in this way, they in the third passed the Columns of Hercules, and returned to Egypt. Their relation may obtain credit from others, but to me it seems impossible to be believed; for they affirmed, that, as they sailed around",
+   "c2s1": "the coast of Africa, they had the sun on their right hand.” The report which Herodotus thought so strange as to throw discredit on the whole narrative, namely, that in passing round Africa the navigators had the sun to the right, affords to us, as has been well remarked, the strongest presumption in favour of its truth, since this never could have been imagined in an age when astronomy was yet in its infancy. The Phœnicians must of course have had the sun on their right after having passed the line. (''Larcher'', ''ad Herod.'', ''l. c.''—vol. 3, p. 458.—Compare ''Rennell'', ''Geography of Herodotus'', p. 718.) Many writers, however, have laboured to prove that the voyage, in all probability, never took place; that the time in which it is said to have been performed was too short for such an enterprise at that early day; in a word, that the undertaking was altogether beyond any means which navigation at that era could command. (''Gossellin'', ''Re-''",
+   "c2s2": "''cherches'', &c., vol. 1, p. 199, ''seqq.''—''Mannert'', 1, p. 21, ''seqq.''—''Malte-Brun'', 1, p. 30.) But the learned arguments of Rennell impart to the tradition a strong aspect of probability. (''Rennell'', ''Geography of Herodotus'', p. 672, ''seqq.''—Compare ''Larcher'', ''ad Herod.'', ''l. c.'', vol. 3, p. 458, ''seqq.''—''Murray'', ''Account of discoveries in Africa'', 1, p. 10, ''seqq.'') The date of this first circumnavigation of Africa is supposed to be about 600 B.C. In that rude stage of the art of navigation, however, the knowledge of a passage by the Southern Ocean was as unavailable for any mercantile or practical purposes, as the discovery of a north-west passage in modern days. The precarious and tardy nature of the voyage, as well as the great expense attending it, would necessarily preclude its being made the channel of a regular commerce; nor was there any sufficient inducement for repeating the attempt, as the articles of merchandise most in request were to be had much nearer home. Exaggerated representations, moreover, of the frightful coast, and of the stormy and",
+   "c2s3": "boundless ocean into which it projected, would naturally concur in intimidating future adventurers. Accordingly, we are informed by Herodotus (4, 43), that Sataspes, a Persian nobleman, who was condemned by Xerxes to be impaled, had his sentence commuted for the task of sailing round the African continent. He made the attempt from the west, passing the Columns of Hercules, and sailing southward along the western coast for several months; till baffled probably by the adverse winds and currents, or finding himself carried out into an immense and apparently boundless sea, he in despair abandoned the enterprise as impracticable, and returned by the way of the Straits to Egypt; upon which the monarch ordered the original sentence to be executed upon him. These attempts to circumnavigate Africa were made under the direction of the most powerful monarchs of the age; the next was undertaken by a private adventurer. We are informed by Strabo (98), who cites Posidonius as his authority,",
+   "c2s4": "that a certain Eudoxus, a native of Cyzicus, having been deputed by his fellow-citizens to convey their solemn offering to the Isthmian celebration at Corinth, went, after having executed this commission, to Egypt, and had several conferences with the reigning monarch, Euergetes II., and also with his ministers, respecting various topics, but particularly concerning the navigation of the Nile in the upper part of its course. This man was an enthusiast in topographical researches, and not wanting in erudition. It happened that, about this same time, the guard-vessels on the coast of the Arabian Gulf picked up an Indian, whom they found alone in a bark and half dead. He was brought to the king; but no one understanding his language, the monarch ordered him to be instructed in Greek; and when he",
+   "c2s5": "could speak that tongue, the Indian stated that, having set sail from the coast of India, he had lost his way, and had seen all his companions perish through famine. He promised, if the king would send him back, to show"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15697,
+    "output_tokens": 3322,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AFRICA.||AFRICA.}}</noinclude>originally applied by the Romans to the country around Carthage, the first part of the continent with which they became acquainted, and the appellation is said to have been derived from a small Carthaginian district on the northern coast, called ''Frigi.'' (''Ritter'', ''Erdkunde'', 1, p. 955, 2d ''ed.'') Hence, even when the name had become applied to the whole continent, there still remained, in Roman geography, the district of Africa Proper, on the Mediterranean coast, corresponding to the modern kingdom of ''Tunis'', with part of that of ''Tripoli.'' The term Libya, on the other hand, though used by the Greeks to designate the entire country, became limited with the Romans to a part merely; and thus we have with the latter, the region of Libya, extending along the coast from the Greater Syrtis to Egypt, and stretching inland to the deserts.—The knowledge which Herodotus possessed of this continent was far from extensive. He considered Africa as terminating north of the equinoctial line; and, even in these narrow limits, Egypt alone, ranking it as a part of Africa in fact, is clearly described. If we exclude Egypt, the acquaintance possessed by the historian relative to the other parts of the continent, and which is founded on the information imparted by others, follows merely three lines of direction: one proceeds along the Nile, and reaches probably the limit of modern discoveries in that quarter; another, leaving the temple and Oasis of Ammon, loses itself in the great desert; while a third advances along the Mediterranean coast as far as the environs of Carthage. (''Malte-Brun'', 1, p. 26, ''Brussels ed.'') The natives of Africa are divided by Herodotus into two races, the Africans, or, to adopt the Greek phraseology, Libyans, and the Æthiopians; one possessing the northern, the other the southern part (4, 197). By these appear to be meant the Moors, and the Negroes, or the darker-coloured nations of the interior. The common boundary of the Africans and Æthiopians in ancient times may be placed at the southern border of the Great Desert. Hanno found the Æthiopians in possession of the western coast, about the parallel of 19°; and Pliny (5, 31) places them at five journeys beyond Cerne. At present the negroes are not found higher up than the Senegal river, or about 17°, and that only in the inland parts. (''Rennell'', ''Geography of Herodotus'', p. 427, ''seqq''.) Nothing, however, can be more indeterminate than the terms Æthiopia and Æthiopian; and it is certain that many distinct races were included under the latter denomination. (''Vid.'' Æthiopia.) The whole of Africa, except where it is joined to Asia, was known by the ancients in general to be surrounded by the sea; but of its general figure and extension towards the south they had no accurate knowledge. There is strong reason, however, to believe, that, at an era anterior to the earliest records of history, the circumnavigation of Africa was accomplished by the Phœnicians in the service of Necho, king of Egypt. Herodotus, to whom we are indebted for the knowledge of this interesting fact, speaking of the peninsular figure of the continent of Africa, says (4, 42): “This discovery was first made by Necho, king of Egypt, as far as we are able to judge. When he had desisted from opening the canal that leads from the Nile to the Arabian Gulf, he sent certain Phœnicians in ships, with orders to pass by the Columns of Hercules into the sea that lies to the north of Africa, and then to return to Egypt. These Phœnicians thereupon set sail from the Red Sea, and entered into the Southern Ocean. On the approach of autumn, they landed in Africa, and planted some grain in the quarter to which they had come: when this was ripe and they had cut it down, they put to sea again. Having spent two years in this way, they in the third passed the Columns of Hercules, and returned to Egypt. Their relation may obtain credit from others, but to me it seems impossible to be believed; for they affirmed, that, as they sailed around the coast of Africa, they had the sun on their right hand.” The report which Herodotus thought so strange as to throw discredit on the whole narrative, namely, that in passing round Africa the navigators had the sun to the right, affords to us, as has been well remarked, the strongest presumption in favour of its truth, since this never could have been imagined in an age when astronomy was yet in its infancy. The Phœnicians must of course have had the sun on their right after having passed the line. (''Larcher'', ''ad Herod.'', ''l. c.''—vol. 3, p. 458.—Compare ''Rennell'', ''Geography of Herodotus'', p. 718.) Many writers, however, have laboured to prove that the voyage, in all probability, never took place; that the time in which it is said to have been performed was too short for such an enterprise at that early day; in a word, that the undertaking was altogether beyond any means which navigation at that era could command. (''Gossellin'', ''Recherches'', &c., vol. 1, p. 199, ''seqq.''—''Mannert'', 1, p. 21, ''seqq.''—''Malte-Brun'', 1, p. 30.) But the learned arguments of Rennell impart to the tradition a strong aspect of probability. (''Rennell'', ''Geography of Herodotus'', p. 672, ''seqq.''—Compare ''Larcher'', ''ad Herod.'', ''l. c.'', vol. 3, p. 458, ''seqq.''—''Murray'', ''Account of discoveries in Africa'', 1, p. 10, ''seqq.'') The date of this first circumnavigation of Africa is supposed to be about 600 B.C. In that rude stage of the art of navigation, however, the knowledge of a passage by the Southern Ocean was as unavailable for any mercantile or practical purposes, as the discovery of a north-west passage in modern days. The precarious and tardy nature of the voyage, as well as the great expense attending it, would necessarily preclude its being made the channel of a regular commerce; nor was there any sufficient inducement for repeating the attempt, as the articles of merchandise most in request were to be had much nearer home. Exaggerated representations, moreover, of the frightful coast, and of the stormy and boundless ocean into which it projected, would naturally concur in intimidating future adventurers. Accordingly, we are informed by Herodotus (4, 43), that Sataspes, a Persian nobleman, who was condemned by Xerxes to be impaled, had his sentence commuted for the task of sailing round the African continent. He made the attempt from the west, passing the Columns of Hercules, and sailing southward along the western coast for several months; till baffled probably by the adverse winds and currents, or finding himself carried out into an immense and apparently boundless sea, he in despair abandoned the enterprise as impracticable, and returned by the way of the Straits to Egypt; upon which the monarch ordered the original sentence to be executed upon him. These attempts to circumnavigate Africa were made under the direction of the most powerful monarchs of the age; the next was undertaken by a private adventurer. We are informed by Strabo (98), who cites Posidonius as his authority, that a certain Eudoxus, a native of Cyzicus, having been deputed by his fellow-citizens to convey their solemn offering to the Isthmian celebration at Corinth, went, after having executed this commission, to Egypt, and had several conferences with the reigning monarch, Euergetes II., and also with his ministers, respecting various topics, but particularly concerning the navigation of the Nile in the upper part of its course. This man was an enthusiast in topographical researches, and not wanting in erudition. It happened that, about this same time, the guard-vessels on the coast of the Arabian Gulf picked up an Indian, whom they found alone in a bark and half dead. He was brought to the king; but no one understanding his language, the monarch ordered him to be instructed in Greek; and when he could speak that tongue, the Indian stated that, having set sail from the coast of India, he had lost his way, and had seen all his companions perish through famine. He promised, if the king would send him back, to show<noinclude><references/></noinclude>"
+}

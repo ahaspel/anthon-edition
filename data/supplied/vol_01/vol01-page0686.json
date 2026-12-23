@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 686,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n685",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n685",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1292,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     141,
+     0,
+     2714,
+     180
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     141,
+     180,
+     1438,
+     429
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     141,
+     429,
+     1438,
+     1510
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     141,
+     1510,
+     1438,
+     2534
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     141,
+     2534,
+     1438,
+     3609
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     141,
+     3609,
+     1438,
+     4349
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     175,
+     2714,
+     1186
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     1186,
+     2714,
+     3177
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     3177,
+     2714,
+     3816
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     3816,
+     2714,
+     4349
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ILIAS.||ILIAS}}",
+   "c1s1": "dividers of the Iliad, have zealously sought out every apparent discrepance and contradiction in the several parts of the poem, some diligent student, on the other side, would examine into all the fine and delicate al-",
+   "c1s2": "lusions between the most remote parts—the preparations in one book for events which are developed in another—the slight prophetic anticipations of what is to come, and the equally evanescent references to the past—those inartificial and undesigned touches which indisputably indicate that the same mind has been perpetually at work in a subtler manner than is conceivable in a more recent compiler. This has been done in a few instances by M. Lange, in his fervent vindication of the unity of the Iliad, addressed to the celebrated Goethe; in more by Mr. Knight, who has applied himself to obviating the objections of Heyne, but still not so fully or so perfectly as, we are persuaded, might be done. It is obviously impossible for us, in our limited space, to attempt an investigation at once so minute and so extensive, nor can we find room for more than a brief and rapid outline of that unity of interest which appears to us to combine the several books of the Iliad, if not into one preconceived and predistributed whole, yet into one con-",
+   "c1s3": "tinuous story; in which, however the main object be at times suspended, and apparently almost lost sight of, it rises again before us, and asserts its predominant importance, while all the other parts of the design, however prominent and in bold relief, recede and acknowledge their due subordination to that which is the central, the great leading figure of the majestic group. The general design of the Iliad, then, was to celebrate the glory of the Grecian chieftains at the most eventful period of the war before Troy; the especial object, the pre-eminent glory of the great Thessalian chieftain, during this at the same time the most important crisis of his life. The first book shows us at once who is to be what is vulgarly called the hero of the poem: Achilles stands forth as the assertor of the power of the gods—the avenger of the injured priesthood—taking the lead with the acknowledged superiority due to his valour, bearding the sovereign of men, the great monarch, who commands the expedition.",
+   "c1s4": "Wronged by Agamemnon, so as to enlist the generous sympathies on his side, yet without any disparagement to the dignity of his character, he recedes into inaction, but it is an inaction which more forcibly enthrals our interest. In another respect, nothing shows the good fortune, or, rather, the excellent judgment of the poet, so much as this dignified secession through so large a part of this poem. Had Achilles been brought more frequently forward, he must have been successfully resisted, and thus his pre-eminent valour have been disparaged; or the poet must have constantly raised up antagonists more and more valiant and formidable, in the same manner as the romancers are obliged, in order to keep up the fame of their Amadis or Esplandian, to go on creating more tall, and monstrous, and many-headed giants, till they have exhausted all imaginable dimensions, and all calculable multiplication of heads and arms. The endless diversity of his adventures permits Ulysses, in the Odyssey, to be constantly on the scene. His character rises with the dangers to",
+   "c1s5": "which he is exposed, for he contends with the elements and the gods. Achilles could scarcely be in danger, for his antagonists must almost always be men. It is surprising how much the sameness of war is varied in the Iliad, but this chiefly arises from its fluctuations, which could scarcely have taken place in the presence of Achilles, without lowering his transcendent powers. Yet, though he recedes, Achilles is not lost to our sight; like the image of Brutus in the Roman procession, his absence, particularly as on every opportunity some allusion is made to his superior valour, power, or even beauty and swiftness, rivets our attention. In the mean time, the occasion is seized for displaying",
+   "c2s1": "the prowess of the other great chieftains; they are led forth in succession, exhibiting splendid valour and enterprise, but still are found wanting in the hour of trial; the gallantry of Diomed, the spirit of Menelaüs, the heavy brute force of Ajax, the obstinate courage of Idomeneus—even the power and craft of the deities, are employed in vain to arrest the still advancing, still conquering forces of Hector and the Trojans, till at last they are thundering before the outworks of the camp, and forcing their way into its precincts. Not that the progress of Trojan success is rapid and continuous; the war fluctuates with the utmost variety of fortune; the hope and fear of the hearer is in a constant state of excitement, lest Hector should fall by a meaner hand, and, notwithstanding the proud secession of Achilles, Greece maintain her uninterrupted superiority. Still, on the whole, Jove is inexorable; the tide of Trojan success swells onward to its height;",
+   "c2s2": "Patroclus, in the arms of Achilles, arrests it for a time, but in vain; it recoils with redoubled fury; up to the instant, the turning point of the poem, the tremendous crisis for which the whole Iliad has hitherto been, as it were, a skilful prelude; when, unarmed and naked, Achilles, with his voice alone, and by the majesty of his appearance, blazing with the manifest terrors of the deity, arrests at once and throws back the tide of victory; and from that moment the safety, the triumph of Greece, are secure, the fate of Hector and of Troy sealed for ever. This passage, as expressive of human energy, mingled with the mysterious awe attendant on a being environed by the gods, is the most sublime in the whole range of poetry. (''Il.'', 18, 245.) The only parallel to this unrivalled passage is the crisis or turning point in the fortunes of the Odyssey, when Ulysses throws off at once his base disguise, leaps on the threshold, and rains his terrible arrows among the cowering suiters. There is the same mingling of the supernatural as Ulysses tries his bow.—These two passages we have never read and compared, without feeling, however from all other reasons sceptics as to the single authorship of the two great poems, an inward and almost irresistible conviction of the identity of mind from which they sprang—this convergence, as it were, of the whole interest to a single point, and that point—that περιπέτεια, as the Greek critics would call it—brought out with such intense and transcendent energy, the whole power of the leading character condensed, and bursting forth in one unrivalled effort. Each seems too original to be an imitation, and though apparently of the same master, of that master by no means servilely copying himself.—On no part of the Iliad has so much been written as on the armour framed by Vulcan, more especially on the shield of Achilles. We would only point out the singular felicity of its position, as a quiet relief and resting-place between the first sudden break-",
+   "c2s3": "ing forth of the unarmed Achilles, and his more prepared and final going out to battle; two passages which, if they had followed too close upon each other, would have injured the distinctness and completeness of each. Of the final going forth of Achilles to battle, his irresistible prowess, his conflict with the River God, and his immediate superiority over the appalled and flying Hector, nothing need be said, but that it fully equals the high-wrought expectations excited by the whole previous preparation. That single trumpet-sound, which preluded with its terrific blast, grows into the most awful din of martial sound that ever was",
+   "c2s4": "awakened by the animating power of poet.—Even the last two books, if we suppose the main object of the poet to be the glory of the great Thessalian hero, with only such regard to the unity of his fable as that it should never cease to interest, are by no means superfluous. The religious influence which funeral rites held over the minds of the Greeks, and the opportunity of displaying Achilles in the interchange of free and noble courtesy, as liberal as he was valiant, might well"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14988,
+    "output_tokens": 2725,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ILIAS.||ILIAS}}</noinclude>dividers of the Iliad, have zealously sought out every apparent discrepance and contradiction in the several parts of the poem, some diligent student, on the other side, would examine into all the fine and delicate allusions between the most remote parts—the preparations in one book for events which are developed in another—the slight prophetic anticipations of what is to come, and the equally evanescent references to the past—those inartificial and undesigned touches which indisputably indicate that the same mind has been perpetually at work in a subtler manner than is conceivable in a more recent compiler. This has been done in a few instances by M. Lange, in his fervent vindication of the unity of the Iliad, addressed to the celebrated Goethe; in more by Mr. Knight, who has applied himself to obviating the objections of Heyne, but still not so fully or so perfectly as, we are persuaded, might be done. It is obviously impossible for us, in our limited space, to attempt an investigation at once so minute and so extensive, nor can we find room for more than a brief and rapid outline of that unity of interest which appears to us to combine the several books of the Iliad, if not into one preconceived and predistributed whole, yet into one continuous story; in which, however the main object be at times suspended, and apparently almost lost sight of, it rises again before us, and asserts its predominant importance, while all the other parts of the design, however prominent and in bold relief, recede and acknowledge their due subordination to that which is the central, the great leading figure of the majestic group. The general design of the Iliad, then, was to celebrate the glory of the Grecian chieftains at the most eventful period of the war before Troy; the especial object, the pre-eminent glory of the great Thessalian chieftain, during this at the same time the most important crisis of his life. The first book shows us at once who is to be what is vulgarly called the hero of the poem: Achilles stands forth as the assertor of the power of the gods—the avenger of the injured priesthood—taking the lead with the acknowledged superiority due to his valour, bearding the sovereign of men, the great monarch, who commands the expedition. Wronged by Agamemnon, so as to enlist the generous sympathies on his side, yet without any disparagement to the dignity of his character, he recedes into inaction, but it is an inaction which more forcibly enthrals our interest. In another respect, nothing shows the good fortune, or, rather, the excellent judgment of the poet, so much as this dignified secession through so large a part of this poem. Had Achilles been brought more frequently forward, he must have been successfully resisted, and thus his pre-eminent valour have been disparaged; or the poet must have constantly raised up antagonists more and more valiant and formidable, in the same manner as the romancers are obliged, in order to keep up the fame of their Amadis or Esplandian, to go on creating more tall, and monstrous, and many-headed giants, till they have exhausted all imaginable dimensions, and all calculable multiplication of heads and arms. The endless diversity of his adventures permits Ulysses, in the Odyssey, to be constantly on the scene. His character rises with the dangers to which he is exposed, for he contends with the elements and the gods. Achilles could scarcely be in danger, for his antagonists must almost always be men. It is surprising how much the sameness of war is varied in the Iliad, but this chiefly arises from its fluctuations, which could scarcely have taken place in the presence of Achilles, without lowering his transcendent powers. Yet, though he recedes, Achilles is not lost to our sight; like the image of Brutus in the Roman procession, his absence, particularly as on every opportunity some allusion is made to his superior valour, power, or even beauty and swiftness, rivets our attention. In the mean time, the occasion is seized for displaying the prowess of the other great chieftains; they are led forth in succession, exhibiting splendid valour and enterprise, but still are found wanting in the hour of trial; the gallantry of Diomed, the spirit of Menelaüs, the heavy brute force of Ajax, the obstinate courage of Idomeneus—even the power and craft of the deities, are employed in vain to arrest the still advancing, still conquering forces of Hector and the Trojans, till at last they are thundering before the outworks of the camp, and forcing their way into its precincts. Not that the progress of Trojan success is rapid and continuous; the war fluctuates with the utmost variety of fortune; the hope and fear of the hearer is in a constant state of excitement, lest Hector should fall by a meaner hand, and, notwithstanding the proud secession of Achilles, Greece maintain her uninterrupted superiority. Still, on the whole, Jove is inexorable; the tide of Trojan success swells onward to its height; Patroclus, in the arms of Achilles, arrests it for a time, but in vain; it recoils with redoubled fury; up to the instant, the turning point of the poem, the tremendous crisis for which the whole Iliad has hitherto been, as it were, a skilful prelude; when, unarmed and naked, Achilles, with his voice alone, and by the majesty of his appearance, blazing with the manifest terrors of the deity, arrests at once and throws back the tide of victory; and from that moment the safety, the triumph of Greece, are secure, the fate of Hector and of Troy sealed for ever. This passage, as expressive of human energy, mingled with the mysterious awe attendant on a being environed by the gods, is the most sublime in the whole range of poetry. (''Il.'', 18, 245.) The only parallel to this unrivalled passage is the crisis or turning point in the fortunes of the Odyssey, when Ulysses throws off at once his base disguise, leaps on the threshold, and rains his terrible arrows among the cowering suiters. There is the same mingling of the supernatural as Ulysses tries his bow.—These two passages we have never read and compared, without feeling, however from all other reasons sceptics as to the single authorship of the two great poems, an inward and almost irresistible conviction of the identity of mind from which they sprang—this convergence, as it were, of the whole interest to a single point, and that point—that περιπέτεια, as the Greek critics would call it—brought out with such intense and transcendent energy, the whole power of the leading character condensed, and bursting forth in one unrivalled effort. Each seems too original to be an imitation, and though apparently of the same master, of that master by no means servilely copying himself.—On no part of the Iliad has so much been written as on the armour framed by Vulcan, more especially on the shield of Achilles. We would only point out the singular felicity of its position, as a quiet relief and resting-place between the first sudden breaking forth of the unarmed Achilles, and his more prepared and final going out to battle; two passages which, if they had followed too close upon each other, would have injured the distinctness and completeness of each. Of the final going forth of Achilles to battle, his irresistible prowess, his conflict with the River God, and his immediate superiority over the appalled and flying Hector, nothing need be said, but that it fully equals the high-wrought expectations excited by the whole previous preparation. That single trumpet-sound, which preluded with its terrific blast, grows into the most awful din of martial sound that ever was awakened by the animating power of poet.—Even the last two books, if we suppose the main object of the poet to be the glory of the great Thessalian hero, with only such regard to the unity of his fable as that it should never cease to interest, are by no means superfluous. The religious influence which funeral rites held over the minds of the Greeks, and the opportunity of displaying Achilles in the interchange of free and noble courtesy, as liberal as he was valiant, might well<noinclude><references/></noinclude>"
+}

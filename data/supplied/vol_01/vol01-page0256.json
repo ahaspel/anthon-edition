@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 256,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n255",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n255",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1374,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     1,
+     2716,
+     219
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     219,
+     1356,
+     1278
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1278,
+     1356,
+     2305
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2305,
+     1356,
+     3168
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3168,
+     1356,
+     4243
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     4243,
+     1356,
+     4396
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     219,
+     2716,
+     1171
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1171,
+     2716,
+     2195
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2195,
+     2716,
+     3271
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3271,
+     2716,
+     4185
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     4185,
+     2716,
+     4396
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AUG||AUGUSTUS.}}",
+   "c1s1": "aries on Scripture; epistles on a great variety of subjects, doctrinal, moral, and personal; sermons and homilies; treatises on various points of discipline; and elaborate arguments against heretics. With the exception of those of Aristotle, no writings contributed more than Augustine’s to encourage the spirit of subtle disputation which distinguished the scholastic ages. They exhibit much facility of invention and strength of reasoning, with more argument than eloquence, and more wit than learning. Erasmus calls Augustine a writer of obscure subtlety, who requires in the reader acute penetration, close attention, and quick recollection, and by no means repays him for the application of all these requisites. His works are now almost wholly neglected. (''Encyclop. Americ.'', vol. 1, p. 468.)—Among the sources of information in modern times respecting the life and productions of St. Augustine, the following may be mentioned: ''Ceillier'', ''Hist. General. des Aut. Eccles.'' (''Paris'', 1744, 4to),",
+   "c1s2": "vols. 11 and 12.—''Tillemont'', ''Memoires'', &c., vol. 13.—''Vit. August. Vaillant, et Du Frische: ed. Op. Benedict.'', vol. 11.—''Act. Sanct. Mens. Aug.'', vol. 6, p. 213, ''seqq.''—''L. Berti, de rebus gestis S. August.'' (''Venet.'', 1746, 4to).—''Rösler'', ''Bibl. der Kirchenvät.'', vol. 9, p. 257.—''Fabric.'', ''Bibl. Lat.'', vol. 3, p. 519, ''seqq.''—''Schröckh'', ''Kircheng.'', vol. 15, p. 219, ''seqq.''—''Biogr. Univ.'', vol. 3, p. 54, ''seqq.''—''Wiggers'', ''Versuch. einer pragmat. Darstellung des August. und Pelagianismus'' (''Hamburg'', 1822, 8vo), vol. 1., p. 7, ''seqq.''\n\n{{sc|Augustŭlus}} (Romulus Momyllus, surnamed Augustus, or, in derision, Augustulus), the last Roman emperor of the West. He was the son of Orestes, a patrician and commander of the Roman forces in Gaul. Augustulus was crowned by his father A.D. 475; but was dethroned the next year by Odoacer, king of the Heruli, who put Orestes to death, and banished the young monarch to Campania, allowing him at the same time a revenue for his support. The true",
+   "c1s3": "name of this emperor was Augustus, but the Romans of his time gave him, in derision, the appellation of Augustulus (''The Little Augustus''), which has become the historical name of this feeble sovereign. His father Orestes was the actual emperor, and the son a mere puppet in his hands. (''Cassiod. et Marcell. in Chron.''—''Jornandes.''—''Procopius.'')\n\n{{sc|Augustus}} ({{sc|Caius Octavius Cæsar Augustus}}), originally called Caius Octavius, was the son of Caius Octavius, and of Attia daughter of Julia the sister of Julius Cæsar. The family of the Octavii were originally from Velitræ, a city of the Volsci. The branch from which Augustus sprung was rich, and of equestrian rank. His father was the first of the name that obtained the title of senator, but died when his son was only four years old. The mother",
+   "c1s4": "of the young Octavius soon after married L. Philippus, under whose care he was brought up, until his great uncle Julius Cæsar, having no children, began to regard him as his heir (''Vell. Paterc.'', 2, 85), and, when he was between sixteen and seventeen years of age, bestowed upon him some military rewards at the celebration of his triumph for his victories in Africa. (''Suet.'', ''Aug.'', 8.) In the following year he accompanied his uncle into Spain, where he is said to have given indications of talent and activity; and in the winter of that same year he was sent to Apollonia in Epirus, there to employ himself in completing his education, till Cæsar should be ready to take him with him on his expedition against the Parthians. He was accordingly living quietly at Apollonia when the news of his uncle’s death called him forth, though he was then hardly more than eighteen years of age, to act a principal part in the contentions of the times. On Cæsar’s death being known, M. Vipsanius Agrippa and Q. Sabidienus Rufus, who are here first spoken",
+   "c1s5": "of as his friends (''Vell. Paterc.'', 2, 85), advised him to embrace the offers which many of the centurions and",
+   "c2s1": "soldiers made him, of assisting him to revenge his uncle’s murder. But, as he was not yet aware of the strength of that party which he would find opposed to him, he judged it expedient to return to Italy, in the first instance, in a private manner. On his arrival at Brundisium, he learned the particulars of Cæsar’s death, and was informed also of the contents of his will, by which he himself was declared his heir and his adopted son. (''Dio Cassius'', 45, 3.—''Vell. Paterc.'', 2, 85.) He did not hesitate instantly to accept this adoption, and to assume the name of Cæsar; and it is said that numerous parties of his uncle’s veterans, who had obtained settlements in the districts of Italy through which he passed, came from their homes to meet him, and to assure him of their support. (''Appian'', ''Bell. Civ.'', 3, 12.) At Rome two parties divided the state, that of the republicans, who had made",
+   "c2s2": "away with Cæsar, and that of Antony and Lepidus, who pretended to avenge his death, but who had, in reality, no other intention but to elevate their authority above that of the laws. The latter of these two parties was in the ascendant when Octavius visited the capital, and the consul Antony exercised an almost absolute control. He received Octavius with great coolness, and declined any co-operation with him. It is even said, that, not content with slighting him as a political associate, Antony endeavoured to obstruct, or, at least, to delay, his adoption into the Julian family, since Octavius could not claim the possession of his uncle’s inheritance till he had gone through the forms by which he became Cæsar’s adopted son. (''Florus'', 4, 4.—''Dio Cassius'', 45, 5.) On this provocation, Octavius resolved to do himself justice by the most atrocious means; and, although he was only nineteen years of age, he suborned some ruffians to assassinate Antony, the consul of the re-",
+   "c2s3": "public, in his own house. (''Cic.'', ''ep. ad fam.'', 12, 23.—''Senec.'', ''de Clem.'', 1, 9.) The attempt was discovered in time, but it threw Antony into the utmost perplexity and alarm. As it had not succeeded, a large portion of the people doubted its reality, and believed that the charge had been falsely brought against Octavius, in order to procure his ruin, that Antony might enjoy his property without disturbance. So strong, in fact, was the public feeling, and so unpopular was Antony at this period, that he did not think it advisable to bring his intended assassins to trial. But he trembled at the insecurity of his situation, and determined to employ a stronger military force than the guard with which he had hitherto protected his person, and by which he had overawed the senate and the forum. With this view Antony endeavoured to gain over the veterans of Cæsar that were stationed at Brundisium, but the more liberal offers of the young Octavius drew them over to the side of the latter. At length the two competitors for empire had recourse to arms, and",
+   "c2s4": "Cisalpine Gaul became the theatre of warfare. Decimus Brutus, who held the command of this province, threw himself into Mutina, where Antony besieged him, but the latter was defeated by Octavius and the consuls Hirtius and Pansa, and compelled to retreat towards Transalpine Gaul. All the veteran legions which had been commanded by the late consuls (these leaders had fallen in the battle of Mutina) were now, with one exception, under the orders of Octavius, and neither they nor their general were inclined to obey any longer the authority of the senate. Marching to Rome at the head of his forces, Octavius was now elected consul by open intimidation of the senate and people, and the liberty of the commonwealth was lost for ever. Antony and Lepidus, meanwhile, had united their forces, and recrossed the Alps; and Octavius, now invested with the title of consul, and command-",
+   "c2s5": "ing a numerous army, marched back again towards Cisalpine Gaul, and found the two leaders in the neighbourhood of Mutina. A friendly correspondence"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15814,
+    "output_tokens": 3837,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AUG||AUGUSTUS.}}</noinclude>aries on Scripture; epistles on a great variety of subjects, doctrinal, moral, and personal; sermons and homilies; treatises on various points of discipline; and elaborate arguments against heretics. With the exception of those of Aristotle, no writings contributed more than Augustine’s to encourage the spirit of subtle disputation which distinguished the scholastic ages. They exhibit much facility of invention and strength of reasoning, with more argument than eloquence, and more wit than learning. Erasmus calls Augustine a writer of obscure subtlety, who requires in the reader acute penetration, close attention, and quick recollection, and by no means repays him for the application of all these requisites. His works are now almost wholly neglected. (''Encyclop. Americ.'', vol. 1, p. 468.)—Among the sources of information in modern times respecting the life and productions of St. Augustine, the following may be mentioned: ''Ceillier'', ''Hist. General. des Aut. Eccles.'' (''Paris'', 1744, 4to), vols. 11 and 12.—''Tillemont'', ''Memoires'', &c., vol. 13.—''Vit. August. Vaillant, et Du Frische: ed. Op. Benedict.'', vol. 11.—''Act. Sanct. Mens. Aug.'', vol. 6, p. 213, ''seqq.''—''L. Berti, de rebus gestis S. August.'' (''Venet.'', 1746, 4to).—''Rösler'', ''Bibl. der Kirchenvät.'', vol. 9, p. 257.—''Fabric.'', ''Bibl. Lat.'', vol. 3, p. 519, ''seqq.''—''Schröckh'', ''Kircheng.'', vol. 15, p. 219, ''seqq.''—''Biogr. Univ.'', vol. 3, p. 54, ''seqq.''—''Wiggers'', ''Versuch. einer pragmat. Darstellung des August. und Pelagianismus'' (''Hamburg'', 1822, 8vo), vol. 1., p. 7, ''seqq.''\n\n{{sc|Augustŭlus}} (Romulus Momyllus, surnamed Augustus, or, in derision, Augustulus), the last Roman emperor of the West. He was the son of Orestes, a patrician and commander of the Roman forces in Gaul. Augustulus was crowned by his father A.D. 475; but was dethroned the next year by Odoacer, king of the Heruli, who put Orestes to death, and banished the young monarch to Campania, allowing him at the same time a revenue for his support. The true name of this emperor was Augustus, but the Romans of his time gave him, in derision, the appellation of Augustulus (''The Little Augustus''), which has become the historical name of this feeble sovereign. His father Orestes was the actual emperor, and the son a mere puppet in his hands. (''Cassiod. et Marcell. in Chron.''—''Jornandes.''—''Procopius.'')\n\n{{sc|Augustus}} ({{sc|Caius Octavius Cæsar Augustus}}), originally called Caius Octavius, was the son of Caius Octavius, and of Attia daughter of Julia the sister of Julius Cæsar. The family of the Octavii were originally from Velitræ, a city of the Volsci. The branch from which Augustus sprung was rich, and of equestrian rank. His father was the first of the name that obtained the title of senator, but died when his son was only four years old. The mother of the young Octavius soon after married L. Philippus, under whose care he was brought up, until his great uncle Julius Cæsar, having no children, began to regard him as his heir (''Vell. Paterc.'', 2, 85), and, when he was between sixteen and seventeen years of age, bestowed upon him some military rewards at the celebration of his triumph for his victories in Africa. (''Suet.'', ''Aug.'', 8.) In the following year he accompanied his uncle into Spain, where he is said to have given indications of talent and activity; and in the winter of that same year he was sent to Apollonia in Epirus, there to employ himself in completing his education, till Cæsar should be ready to take him with him on his expedition against the Parthians. He was accordingly living quietly at Apollonia when the news of his uncle’s death called him forth, though he was then hardly more than eighteen years of age, to act a principal part in the contentions of the times. On Cæsar’s death being known, M. Vipsanius Agrippa and Q. Sabidienus Rufus, who are here first spoken of as his friends (''Vell. Paterc.'', 2, 85), advised him to embrace the offers which many of the centurions and soldiers made him, of assisting him to revenge his uncle’s murder. But, as he was not yet aware of the strength of that party which he would find opposed to him, he judged it expedient to return to Italy, in the first instance, in a private manner. On his arrival at Brundisium, he learned the particulars of Cæsar’s death, and was informed also of the contents of his will, by which he himself was declared his heir and his adopted son. (''Dio Cassius'', 45, 3.—''Vell. Paterc.'', 2, 85.) He did not hesitate instantly to accept this adoption, and to assume the name of Cæsar; and it is said that numerous parties of his uncle’s veterans, who had obtained settlements in the districts of Italy through which he passed, came from their homes to meet him, and to assure him of their support. (''Appian'', ''Bell. Civ.'', 3, 12.) At Rome two parties divided the state, that of the republicans, who had made away with Cæsar, and that of Antony and Lepidus, who pretended to avenge his death, but who had, in reality, no other intention but to elevate their authority above that of the laws. The latter of these two parties was in the ascendant when Octavius visited the capital, and the consul Antony exercised an almost absolute control. He received Octavius with great coolness, and declined any co-operation with him. It is even said, that, not content with slighting him as a political associate, Antony endeavoured to obstruct, or, at least, to delay, his adoption into the Julian family, since Octavius could not claim the possession of his uncle’s inheritance till he had gone through the forms by which he became Cæsar’s adopted son. (''Florus'', 4, 4.—''Dio Cassius'', 45, 5.) On this provocation, Octavius resolved to do himself justice by the most atrocious means; and, although he was only nineteen years of age, he suborned some ruffians to assassinate Antony, the consul of the republic, in his own house. (''Cic.'', ''ep. ad fam.'', 12, 23.—''Senec.'', ''de Clem.'', 1, 9.) The attempt was discovered in time, but it threw Antony into the utmost perplexity and alarm. As it had not succeeded, a large portion of the people doubted its reality, and believed that the charge had been falsely brought against Octavius, in order to procure his ruin, that Antony might enjoy his property without disturbance. So strong, in fact, was the public feeling, and so unpopular was Antony at this period, that he did not think it advisable to bring his intended assassins to trial. But he trembled at the insecurity of his situation, and determined to employ a stronger military force than the guard with which he had hitherto protected his person, and by which he had overawed the senate and the forum. With this view Antony endeavoured to gain over the veterans of Cæsar that were stationed at Brundisium, but the more liberal offers of the young Octavius drew them over to the side of the latter. At length the two competitors for empire had recourse to arms, and Cisalpine Gaul became the theatre of warfare. Decimus Brutus, who held the command of this province, threw himself into Mutina, where Antony besieged him, but the latter was defeated by Octavius and the consuls Hirtius and Pansa, and compelled to retreat towards Transalpine Gaul. All the veteran legions which had been commanded by the late consuls (these leaders had fallen in the battle of Mutina) were now, with one exception, under the orders of Octavius, and neither they nor their general were inclined to obey any longer the authority of the senate. Marching to Rome at the head of his forces, Octavius was now elected consul by open intimidation of the senate and people, and the liberty of the commonwealth was lost for ever. Antony and Lepidus, meanwhile, had united their forces, and recrossed the Alps; and Octavius, now invested with the title of consul, and commanding a numerous army, marched back again towards Cisalpine Gaul, and found the two leaders in the neighbourhood of Mutina. A friendly correspondence<noinclude><references/></noinclude>"
+}

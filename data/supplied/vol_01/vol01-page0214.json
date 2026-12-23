@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 214,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n213",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n213",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     58,
+     1,
+     2716,
+     236
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     236,
+     1397,
+     1188
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     1188,
+     1397,
+     2162
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     2162,
+     1397,
+     3242
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     3242,
+     1397,
+     4101
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     4101,
+     1397,
+     4419
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     236,
+     2716,
+     1290
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     1290,
+     2716,
+     2211
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2211,
+     2716,
+     3295
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     3295,
+     2716,
+     4320
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     4320,
+     2716,
+     4419
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARI||ARISTIDES.}}",
+   "c1s1": "ed with advantage in relation to this astronomer: ''Histoire d’Aristarque de Samos, suivie de la traduction de son ouvrage sur les distances du soleil de la lune'', &c., ''par M. de F''(''ortia d’Urban''). ''Paris'', 1810, 8vo.\n\n{{sc|Aristĕas}}, I. a poet of Proconnesus, who, as Herodotus relates, appeared seven years after his death to his countrymen, and composed a poem on the Arimaspians. He then disappeared a second time, and, after the lapse of three hundred and forty years, appeared in the city of Metapontum in Magna Græcia, and directed the inhabitants to erect an altar to Apollo, and a statue by that altar, which should bear the name of Aristeas the Proconnesian. He informed them also that he attended this god, and was at such times a crow, though now he went under the name of Aristeas. Having uttered these words he vanished. (''Herod.'',",
+   "c1s2": "4, 15.—Compare the somewhat different account given by ''Pliny'', 7, 52.) The poem alluded to above was epic in its character, and in three books. The subject of it was the wars between Griffons and Arimaspians. Longinus (§ 10) has recorded six of the verses of Aristeas, which he justly considers more florid than sublime; and Tzetzes (''Chil.'', 7, 688) has preserved six more. (''Larcher'', ''ad Herod.'', ''l. c.'')—Ritter has made this singular legend the basis of some profound investigations. He sees in Aristeas a priest of the Sun (the Koros or Buddha of the early nations of India); and he compares with this the remark of Porphyry (''de Abstin.'', 4, p. 399, ''ed. Lugd. Bat.'', 1620), that, among the magi, a crow was the symbol of a priest of the sun. He discovers also in the earlier name of that part of Italy where Metapontum was situate, namely, ''Bottiæa'', an obscure reference to the worship of ''Buddha''. Whatever our opinion of his",
+   "c1s3": "theory may be, the legend of Aristeas certainly involves the doctrines of the metempsychosis. (''Ritter'', ''Vorhalle'', p. 278, ''seqq.'')—II. An officer under Ptolemy Philadelphus, to whom is ascribed a Greek work still extant, entitled, “A History of the Interpreters of Scripture,” giving an account of the manner in which the Septuagint was written. The best edition is that printed at Oxford in 1692, in 8vo. It is found also, with a very learned refutation, in a work entitled ''Hodii de Bibliorum textibus originalibus libri'' iv., ''Oxon.'', 1705, fol.; and likewise in the second volume of Havercamp’s edition of Josephus; and at the end of Van Dale’s Dissertation, ''de LXX. Interpretibus super Aristeam'', ''Amstelod.'', 1705, 4to. As to other works by Aristeas, consult ''Schard'' (''Arg.'', ''sub fin.''—''Joseph.'', ''ed. Hav.'', vol. 2. p. 102).\n\n{{sc|Aristĕra}}, an island lying to the southeast of the peninsula of Argolis, in the Sinus Hermionicus. (''Pausan.'', 2, 34).\n\n{{sc|Aristīdes}}, I. a celebrated Athenian, son of Lysim-",
+   "c1s4": "achus, and a contemporary of Themistocles. He entered upon public affairs at a comparatively early age, and distinguished himself so much by his integrity, that, although inclined to the aristocracy, he nevertheless received from the people the remarkable appellation of the ''Just.'' His conduct at Marathon did no less honour to his military talents than to his disinterestedness. Of the ten Athenian generals, he was the only one who agreed with Miltiades upon the propriety of risking a battle; and, renouncing his day of command in favour of this commander, he prevailed upon the other generals to do the same. After services so important as these, he was, nevertheless, finally banished through the intrigues of Themistocles, and it was on this occasion that a singular circumstance is related to have taken place. While the shells were",
+   "c1s5": "getting inscribed at the assembly that passed upon him the sentence of ostracism, a peasant approached Aristides, and taking him for a person of ordinary stamp, requested him to write upon his shell the name of Aristides, he himself being too illiterate to do so.",
+   "c2s1": "Aristides, without betraying who he was, asked the peasant what harm Aristides had done him. “''None'',” replied the man, “''nor do I even know him; but I am tired with hearing him called the Just''.” Aristides quitted his native city, praying the gods that nothing might occur to induce his countrymen to regret his absence; but this very thing happened during the sixth year of his exile, when Xerxes invaded Greece. He was then recalled, and was associated with Themistocles in the command of the Athenian forces. He took part in the battle of Salamis, and also shared with Pausanias the glory of the field of Platæa. After the total defeat of the Persian forces, he played an important part in the affairs of Athens and Greece, and by his wise counsels and successful negotiations he secured to his native city a decided pre-eminence over the neighbouring republics. When the Greek confederacy were to have the quotas regulated which they paid towards a common fund for the purposes of de-",
+   "c2s2": "fence, Aristides was chosen to execute this commission, which he did to the satisfaction of all. Although having the control of large sums of money, in the management of the public finances, he notwithstanding died so poor, that the people had to pay the expenses of his funeral, and furnish marriage-portions to his two daughters. The Athenians, on one occasion, rendered a singular homage to the virtues of this distinguished man. During the representation of one of the tragedies of Æschylus, a passage occurred having reference to the character of a virtuous and upright man, whereupon the whole audience, with one common impulse, turned their eyes upon Aristides, and applied the passage to him alone of all who were present. When he sat as judge in a certain cause, the accuser began to make mention of injuries which had been done by the accused to Aristides himself. “''Tell''",
+   "c2s3": "''me'',” exclaimed the upright Athenian, “''of the wrongs which he has done to you; for I sit here to dispense justice to you, not unto myself.''” (''Plut.'', ''in Vit.''—''Corn. Nep.'', ''in Vit.'')—II. An historian of Miletus, frequently quoted by Plutarch in his Parallels. (''Op.'', ''ed. Reiske'', vol. 7, p. 216, ''seqq.'') He was anterior to Sylla, and composed a history of Italy, in forty books, and Sicilian and Persian Annals. He was the inventor, also, of what were called “Milesian Tales,” ingenious fictions, but too free in their character, which Lucian and Apuleius imitated, the former in his ''Lucius sive Asinus'', and the latter in his ''Asinus Aureus''. The Milesian Tales of Aristides were translated into Latin in the time of Sylla. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 157.)—III. A statuary, one of the pupils of Polycletus, celebrated on account of the chariots for two and for four horses which he constructed. (''Plin.'', 34, 8.)—IV. A very celebrated painter, rather older than Apelles, but contemporary with him. He was a native of Thebes. The refinements of the art were",
+   "c2s4": "applied by him to the mind. “''Primus animum pinxit'',” says Pliny, “''et sensus hominum expressit, quæ vocant Græci'' ἤθη, ''item perturbationes''” (35, 10). The passions which tradition had organized for Timanthes, Aristides caught as they rose from the breast, or escaped from the lips of Nature herself. His volume was man, his scene society: he drew the subtile discriminations of mind in every stage of life, the whispers, the simple cry of passion, and its most complex accents. Such, as history informs us, was his suppliant, whose voice you seemed to hear; such his sick man’s half-extinguished eye and labouring breast; such, above all, the half-slain mother, shuddering lest the eager babe should suck the blood from her palsied nipple. This picture was probably at Thebes when Alexander sacked that town; what his feelings were when he saw it, we may guess from his sending it to Pella. (''Fuseli'', ''Lectures on Painting'', vol. 2 p. 64.) Attalus is said to have given a hundred talents for a",
+   "c2s5": "single painting by this artist. (''Plin.'', ''l. c.'') Some o"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15604,
+    "output_tokens": 4270,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARI||ARISTIDES.}}</noinclude>ed with advantage in relation to this astronomer: ''Histoire d’Aristarque de Samos, suivie de la traduction de son ouvrage sur les distances du soleil de la lune'', &c., ''par M. de F''(''ortia d’Urban''). ''Paris'', 1810, 8vo.\n\n{{sc|Aristĕas}}, I. a poet of Proconnesus, who, as Herodotus relates, appeared seven years after his death to his countrymen, and composed a poem on the Arimaspians. He then disappeared a second time, and, after the lapse of three hundred and forty years, appeared in the city of Metapontum in Magna Græcia, and directed the inhabitants to erect an altar to Apollo, and a statue by that altar, which should bear the name of Aristeas the Proconnesian. He informed them also that he attended this god, and was at such times a crow, though now he went under the name of Aristeas. Having uttered these words he vanished. (''Herod.'', 4, 15.—Compare the somewhat different account given by ''Pliny'', 7, 52.) The poem alluded to above was epic in its character, and in three books. The subject of it was the wars between Griffons and Arimaspians. Longinus (§ 10) has recorded six of the verses of Aristeas, which he justly considers more florid than sublime; and Tzetzes (''Chil.'', 7, 688) has preserved six more. (''Larcher'', ''ad Herod.'', ''l. c.'')—Ritter has made this singular legend the basis of some profound investigations. He sees in Aristeas a priest of the Sun (the Koros or Buddha of the early nations of India); and he compares with this the remark of Porphyry (''de Abstin.'', 4, p. 399, ''ed. Lugd. Bat.'', 1620), that, among the magi, a crow was the symbol of a priest of the sun. He discovers also in the earlier name of that part of Italy where Metapontum was situate, namely, ''Bottiæa'', an obscure reference to the worship of ''Buddha''. Whatever our opinion of his theory may be, the legend of Aristeas certainly involves the doctrines of the metempsychosis. (''Ritter'', ''Vorhalle'', p. 278, ''seqq.'')—II. An officer under Ptolemy Philadelphus, to whom is ascribed a Greek work still extant, entitled, “A History of the Interpreters of Scripture,” giving an account of the manner in which the Septuagint was written. The best edition is that printed at Oxford in 1692, in 8vo. It is found also, with a very learned refutation, in a work entitled ''Hodii de Bibliorum textibus originalibus libri'' iv., ''Oxon.'', 1705, fol.; and likewise in the second volume of Havercamp’s edition of Josephus; and at the end of Van Dale’s Dissertation, ''de LXX. Interpretibus super Aristeam'', ''Amstelod.'', 1705, 4to. As to other works by Aristeas, consult ''Schard'' (''Arg.'', ''sub fin.''—''Joseph.'', ''ed. Hav.'', vol. 2. p. 102).\n\n{{sc|Aristĕra}}, an island lying to the southeast of the peninsula of Argolis, in the Sinus Hermionicus. (''Pausan.'', 2, 34).\n\n{{sc|Aristīdes}}, I. a celebrated Athenian, son of Lysimachus, and a contemporary of Themistocles. He entered upon public affairs at a comparatively early age, and distinguished himself so much by his integrity, that, although inclined to the aristocracy, he nevertheless received from the people the remarkable appellation of the ''Just.'' His conduct at Marathon did no less honour to his military talents than to his disinterestedness. Of the ten Athenian generals, he was the only one who agreed with Miltiades upon the propriety of risking a battle; and, renouncing his day of command in favour of this commander, he prevailed upon the other generals to do the same. After services so important as these, he was, nevertheless, finally banished through the intrigues of Themistocles, and it was on this occasion that a singular circumstance is related to have taken place. While the shells were getting inscribed at the assembly that passed upon him the sentence of ostracism, a peasant approached Aristides, and taking him for a person of ordinary stamp, requested him to write upon his shell the name of Aristides, he himself being too illiterate to do so. Aristides, without betraying who he was, asked the peasant what harm Aristides had done him. “''None'',” replied the man, “''nor do I even know him; but I am tired with hearing him called the Just''.” Aristides quitted his native city, praying the gods that nothing might occur to induce his countrymen to regret his absence; but this very thing happened during the sixth year of his exile, when Xerxes invaded Greece. He was then recalled, and was associated with Themistocles in the command of the Athenian forces. He took part in the battle of Salamis, and also shared with Pausanias the glory of the field of Platæa. After the total defeat of the Persian forces, he played an important part in the affairs of Athens and Greece, and by his wise counsels and successful negotiations he secured to his native city a decided pre-eminence over the neighbouring republics. When the Greek confederacy were to have the quotas regulated which they paid towards a common fund for the purposes of defence, Aristides was chosen to execute this commission, which he did to the satisfaction of all. Although having the control of large sums of money, in the management of the public finances, he notwithstanding died so poor, that the people had to pay the expenses of his funeral, and furnish marriage-portions to his two daughters. The Athenians, on one occasion, rendered a singular homage to the virtues of this distinguished man. During the representation of one of the tragedies of Æschylus, a passage occurred having reference to the character of a virtuous and upright man, whereupon the whole audience, with one common impulse, turned their eyes upon Aristides, and applied the passage to him alone of all who were present. When he sat as judge in a certain cause, the accuser began to make mention of injuries which had been done by the accused to Aristides himself. “''Tell me'',” exclaimed the upright Athenian, “''of the wrongs which he has done to you; for I sit here to dispense justice to you, not unto myself.''” (''Plut.'', ''in Vit.''—''Corn. Nep.'', ''in Vit.'')—II. An historian of Miletus, frequently quoted by Plutarch in his Parallels. (''Op.'', ''ed. Reiske'', vol. 7, p. 216, ''seqq.'') He was anterior to Sylla, and composed a history of Italy, in forty books, and Sicilian and Persian Annals. He was the inventor, also, of what were called “Milesian Tales,” ingenious fictions, but too free in their character, which Lucian and Apuleius imitated, the former in his ''Lucius sive Asinus'', and the latter in his ''Asinus Aureus''. The Milesian Tales of Aristides were translated into Latin in the time of Sylla. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 157.)—III. A statuary, one of the pupils of Polycletus, celebrated on account of the chariots for two and for four horses which he constructed. (''Plin.'', 34, 8.)—IV. A very celebrated painter, rather older than Apelles, but contemporary with him. He was a native of Thebes. The refinements of the art were applied by him to the mind. “''Primus animum pinxit'',” says Pliny, “''et sensus hominum expressit, quæ vocant Græci'' ἤθη, ''item perturbationes''” (35, 10). The passions which tradition had organized for Timanthes, Aristides caught as they rose from the breast, or escaped from the lips of Nature herself. His volume was man, his scene society: he drew the subtile discriminations of mind in every stage of life, the whispers, the simple cry of passion, and its most complex accents. Such, as history informs us, was his suppliant, whose voice you seemed to hear; such his sick man’s half-extinguished eye and labouring breast; such, above all, the half-slain mother, shuddering lest the eager babe should suck the blood from her palsied nipple. This picture was probably at Thebes when Alexander sacked that town; what his feelings were when he saw it, we may guess from his sending it to Pella. (''Fuseli'', ''Lectures on Painting'', vol. 2 p. 64.) Attalus is said to have given a hundred talents for a single painting by this artist. (''Plin.'', ''l. c.'') Some o<noinclude><references/></noinclude>"
+}

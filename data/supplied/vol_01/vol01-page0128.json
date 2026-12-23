@@ -1,0 +1,194 @@
+{
+ "volume": 1,
+ "page_number": 128,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n127",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n127",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1319,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     85,
+     51,
+     2630,
+     215
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     215,
+     1417,
+     1211
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     1211,
+     1417,
+     1706
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     1706,
+     1417,
+     2787
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     2787,
+     1417,
+     3808
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     85,
+     3808,
+     1417,
+     4392
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     215,
+     2630,
+     1276
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     1276,
+     2630,
+     1867
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     1867,
+     2630,
+     2839
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     2839,
+     2630,
+     3697
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     3697,
+     2630,
+     4392
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ALEXANDER.||ALEXANDREA.}}",
+   "c1s1": "commentary on Aristotle, which commonly passes under the name of Alexander of Aphrodisia. (''Schöll'', ''Hist. Litt. Gr.'', vol. 5, p. 156.)—XIV. A native of Aphrodisia in Caria, who flourished in the beginning of the third century. He is regarded as the restorer of the true doctrine of Aristotle, and he is the principal peripatetic, after the founder of this school, who adopted the system of the latter in all its purity, without intermingling along with it, as Alexander of Ægæ and his disciples did, the precepts of other schools. He was surnamed, by way of compliment, Ἐξηγητής, ''Exegetes'' (“the interpreter,” or “expounder”), and became the head of a particular class of Aristotelian commentators, styled “Alexandreans.” He wrote, 1. A treatise on Destiny and Free Agency (Περὶ Εἱμαρμένης καὶ τοῦ ἐφ' ἡμῖν), a work held in high estimation, and which the author addressed to the emperors Septimius Severus and Antoninus Caracalla. In it",
+   "c1s2": "he combats the Stoic dogma, as hostile to free agency, and destructive, in consequence, of all morality. The best edition of this work is that printed at London, in 1658, 12mo. It is inserted also, with new corrections, in the 3d vol. of Grotius’s Theological Works, ''Amst.'', 1679, fol. 2. A commentary on the first book of the first Analytics of Aristotle, Gr., fol., ''Venet.'', 1489, and 4to., ''Florent.'', 1521. Translated into Latin by Felicianus, fol., ''Venet.'', 1542, 1546, and 1560. 3. A com-",
+   "c1s3": "mentary on the eight books of the Topica, fol., ''Venet.'', 1513 and 1526. A Latin translation by Dorotheus, which appeared for the first time in 1524, fol., ''Venet.'', has been often reprinted. In 1563, a translation by Rasarius appeared, fol , ''Venet.'', which is preferable to the other. 4. Commentaries on the Elenchi sophistici of Aristotle, Gr., fol., ''Venet.'', 1520, and 4to, ''Florent.'', 1552. Translated into Latin by Rasarius, ''Venet.'', 1557. 5. A commentary on the twelve books of the metaphysics of Aristotle. The Greek text has never been printed, although there are many MS. copies in the Royal Library at Paris, and other libraries. A Latin translation, however, by Sepulveda, appeared at Rome, 1527, in fol., and has been often reprinted. 6. A commentary on Aristotle’s work ''De Sensu'', &c., Gr., at the end of Simplicius’s commentary on the work of Aristotle respecting the Soul, fol., ''Venet.'', 1527. 7. A commentary on the Meteorologica of Aristotle, Gr., fol., ''Venet.'', 1527, and in the Latin of Alex. Picolomini, fol., 1540, 1548, 1575. 8. A treatise περὶ",
+   "c1s4": "μίξεως (De Mistione), directed against the dogma of the Stoics respecting the penetrability of bodies, Gr., with the preceding. Two Latin translations have appeared, one by Caninius, ''Venet.'', 1555, fol., and the other by Schegk, ''Tubing''., 1540, 4to. 9. A treatise on the Soul, in two books, or, more correctly speaking, two treatises on this subject, since there is little if any connexion between these books. Gr., at the end of Themistius; and in Latin by Donati, ''Venet.'', 1502, fol. 10. Physica Scholia, &c. (Φυσικῶν σχολίων, ἀποριῶν, καὶ λύσεων, βιβλία δ′), Gr., fol., ''Venet.'', 1536, and in Latin by Bagolinus, ''Venet.'', 1541, 1549, 1555, 1589. 11. Problemata Medica, &c., the best Greek edition of which is in Sylburgius’s works of Aristotle; this is attributed by some to Alexander Trallianus. 12. A treatise on Fevers; never published in Greek, but translated by Valla, and inserted in a collection of various works, ''Venet.'', 1488. For medical works ''Vid.'' Supplement.—XV. A",
+   "c1s5": "native of Myndus, quoted by Athenæus. (Compare ''Meurs.'', ''Bibl.'', ''in Thes. Gronov.'', vol. 10, p. 1208, ''seqq.'') He is supposed by some to be the same with the writer mentioned by Athenæus under the name of Alexon. (''Schweigh.'', ''Index Auct. ad Athen.''—''Op.'', vol. 9, p. 24, ''seqq.'')—XVI. A native of Tralles, who lived in the sixth century, and distinguished himself as a physician. He wrote several treatises on medicine, some of which are extant, and have been published at different times; namely, a Greek edition, fol., ''Paris'',",
+   "c2s1": "1548; a Latin edition among the “Medicæ artis Principes,” fol., ''Paris'', 1567, &c. Alexander Trallianus is a most judicious, elegant, and original author. No medical writer, whether of ancient or modern times, has treated of diseases more methodically than he has done; for, after all the Nosological systems which have been proposed and tried, we can name none more advantageous to the student than the method adopted by him, of treating of diseases according to the part of the body which they affect, beginning with the head and proceeding downward. The same plan is pursued in the third book of Paulus Ægineta, who has copied freely from Alexander. Of the ancient medical writers subsequent to Galen, Alexander shows the least of that blind deference to his authority for which all have been censured: nay, in many instances he ventures to differ from him; not, however, apparently from a spirit of rivalship, but from a commendable love of truth. In his eleventh book, he has given",
+   "c2s2": "the fullest account of the causes, symptoms, and treatment of gout which is to be met with in any ancient writer; and as it contains many things not to be met with elsewhere, it deserves to be carefully studied. He judiciously suits the treatment to the circumstances of the case, but his general plan of cure appears to have consisted in the administration of purgative medicines, either cathartic salts or drastic purgatives, such as scammony, aloes, and hermodactylus. The last-mentioned medicine was most probably a species of ''Colchicum Autumnale'', which forms the active in-",
+   "c2s3": "gredient of a French patent medicine called ''L’Eau Medicinale d’Hyssop'', much celebrated some years ago for the cure of gout and rheumatism. Dr. Haden lately published a small pamphlet, wherein ''Colchicum'' was strongly recommended as an antiphlogistic remedy of great powers. The writers, both Greek and Arabian, subsequent to Alexander Trallianus, repeat the praises bestowed by him upon the virtues of hermodactylus. Demetrius Pepagomenos has written a professed treatise to recommend this medicine in gout.—The style of Alexander, although less pointed than that of Celsus, and less brilliant than that of Aretæus, is remarkable for perspicuity and elegance. It must be mentioned with regret, however, as a lamentable instance of a sound judgment being blinded by superstition, that our author had great confidence in charms and amulets. Such weakness is to be bewailed, but need not be wondered at, when we recollect that Wise-",
+   "c2s4": "man, one of the best English authorities on surgery, had great confidence in the royal touch for the cure of Scrofula.—XVII. Isius. (''Vid.'' Supplement.)—XVIII. Lychnus. (''Vid.'' Supplement.)—XIX. Myndius. (''Vid.'' Supplement.)—XX. ''Noumenius.'' (''Vid.'' Supplement.)—XXI. A Greek rhetorician. (''Vid.'' Supplement.)—XXII. Philalethes. (''Vid.'' Supplement.)—XXIII. A Roman usurper. (''Vid.'' Supplement.)—XXIV. Tiberius. (''Vid.'' Supplement.)\n\n{{sc|Alexandrēa}} (less correctly Alexandria, ''Burmann'', ''ad Propert.'', 3, 9, 33.—''Ursin.'', ''ad Cic.'', ''Ep. ad Fam.'', 4, 2, 10.—''Fea'', ''ad Horat.'', ''Od.'', 4, 14, 35), the name of eighteen cities, founded by Alexander during his conquests in Asia, among which the most deserving of mention are the following: I. The capital of Egypt, under the Ptolemies, built B.C. 332. It was situate",
+   "c2s5": "about 12 miles to the west of the Canopic mouth of the Nile, between the Lake Mareotis and the beautiful harbour formed by the Isle of Pharos. It was the intention of its founder to make Alexandrea at once the seat of empire and the first commercial city in the world. The latter of these plans completely succeeded; and for a long period of years, from the time of the Ptolemies to the discovery of the Cape of Good Hope, the capital of Egypt was the link of connexion between the commerce of the east and west. The goods and other articles of traffic were brought up the Red Sea, and landed at one of three different points"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    422,
+    4342,
+    530,
+    4396
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 113,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14718,
+    "output_tokens": 4208,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ALEXANDER.||ALEXANDREA.}}</noinclude>commentary on Aristotle, which commonly passes under the name of Alexander of Aphrodisia. (''Schöll'', ''Hist. Litt. Gr.'', vol. 5, p. 156.)—XIV. A native of Aphrodisia in Caria, who flourished in the beginning of the third century. He is regarded as the restorer of the true doctrine of Aristotle, and he is the principal peripatetic, after the founder of this school, who adopted the system of the latter in all its purity, without intermingling along with it, as Alexander of Ægæ and his disciples did, the precepts of other schools. He was surnamed, by way of compliment, Ἐξηγητής, ''Exegetes'' (“the interpreter,” or “expounder”), and became the head of a particular class of Aristotelian commentators, styled “Alexandreans.” He wrote, 1. A treatise on Destiny and Free Agency (Περὶ Εἱμαρμένης καὶ τοῦ ἐφ' ἡμῖν), a work held in high estimation, and which the author addressed to the emperors Septimius Severus and Antoninus Caracalla. In it he combats the Stoic dogma, as hostile to free agency, and destructive, in consequence, of all morality. The best edition of this work is that printed at London, in 1658, 12mo. It is inserted also, with new corrections, in the 3d vol. of Grotius’s Theological Works, ''Amst.'', 1679, fol. 2. A commentary on the first book of the first Analytics of Aristotle, Gr., fol., ''Venet.'', 1489, and 4to., ''Florent.'', 1521. Translated into Latin by Felicianus, fol., ''Venet.'', 1542, 1546, and 1560. 3. A commentary on the eight books of the Topica, fol., ''Venet.'', 1513 and 1526. A Latin translation by Dorotheus, which appeared for the first time in 1524, fol., ''Venet.'', has been often reprinted. In 1563, a translation by Rasarius appeared, fol , ''Venet.'', which is preferable to the other. 4. Commentaries on the Elenchi sophistici of Aristotle, Gr., fol., ''Venet.'', 1520, and 4to, ''Florent.'', 1552. Translated into Latin by Rasarius, ''Venet.'', 1557. 5. A commentary on the twelve books of the metaphysics of Aristotle. The Greek text has never been printed, although there are many MS. copies in the Royal Library at Paris, and other libraries. A Latin translation, however, by Sepulveda, appeared at Rome, 1527, in fol., and has been often reprinted. 6. A commentary on Aristotle’s work ''De Sensu'', &c., Gr., at the end of Simplicius’s commentary on the work of Aristotle respecting the Soul, fol., ''Venet.'', 1527. 7. A commentary on the Meteorologica of Aristotle, Gr., fol., ''Venet.'', 1527, and in the Latin of Alex. Picolomini, fol., 1540, 1548, 1575. 8. A treatise περὶ μίξεως (De Mistione), directed against the dogma of the Stoics respecting the penetrability of bodies, Gr., with the preceding. Two Latin translations have appeared, one by Caninius, ''Venet.'', 1555, fol., and the other by Schegk, ''Tubing''., 1540, 4to. 9. A treatise on the Soul, in two books, or, more correctly speaking, two treatises on this subject, since there is little if any connexion between these books. Gr., at the end of Themistius; and in Latin by Donati, ''Venet.'', 1502, fol. 10. Physica Scholia, &c. (Φυσικῶν σχολίων, ἀποριῶν, καὶ λύσεων, βιβλία δ′), Gr., fol., ''Venet.'', 1536, and in Latin by Bagolinus, ''Venet.'', 1541, 1549, 1555, 1589. 11. Problemata Medica, &c., the best Greek edition of which is in Sylburgius’s works of Aristotle; this is attributed by some to Alexander Trallianus. 12. A treatise on Fevers; never published in Greek, but translated by Valla, and inserted in a collection of various works, ''Venet.'', 1488. For medical works ''Vid.'' Supplement.—XV. A native of Myndus, quoted by Athenæus. (Compare ''Meurs.'', ''Bibl.'', ''in Thes. Gronov.'', vol. 10, p. 1208, ''seqq.'') He is supposed by some to be the same with the writer mentioned by Athenæus under the name of Alexon. (''Schweigh.'', ''Index Auct. ad Athen.''—''Op.'', vol. 9, p. 24, ''seqq.'')—XVI. A native of Tralles, who lived in the sixth century, and distinguished himself as a physician. He wrote several treatises on medicine, some of which are extant, and have been published at different times; namely, a Greek edition, fol., ''Paris'', 1548; a Latin edition among the “Medicæ artis Principes,” fol., ''Paris'', 1567, &c. Alexander Trallianus is a most judicious, elegant, and original author. No medical writer, whether of ancient or modern times, has treated of diseases more methodically than he has done; for, after all the Nosological systems which have been proposed and tried, we can name none more advantageous to the student than the method adopted by him, of treating of diseases according to the part of the body which they affect, beginning with the head and proceeding downward. The same plan is pursued in the third book of Paulus Ægineta, who has copied freely from Alexander. Of the ancient medical writers subsequent to Galen, Alexander shows the least of that blind deference to his authority for which all have been censured: nay, in many instances he ventures to differ from him; not, however, apparently from a spirit of rivalship, but from a commendable love of truth. In his eleventh book, he has given the fullest account of the causes, symptoms, and treatment of gout which is to be met with in any ancient writer; and as it contains many things not to be met with elsewhere, it deserves to be carefully studied. He judiciously suits the treatment to the circumstances of the case, but his general plan of cure appears to have consisted in the administration of purgative medicines, either cathartic salts or drastic purgatives, such as scammony, aloes, and hermodactylus. The last-mentioned medicine was most probably a species of ''Colchicum Autumnale'', which forms the active ingredient of a French patent medicine called ''L’Eau Medicinale d’Hyssop'', much celebrated some years ago for the cure of gout and rheumatism. Dr. Haden lately published a small pamphlet, wherein ''Colchicum'' was strongly recommended as an antiphlogistic remedy of great powers. The writers, both Greek and Arabian, subsequent to Alexander Trallianus, repeat the praises bestowed by him upon the virtues of hermodactylus. Demetrius Pepagomenos has written a professed treatise to recommend this medicine in gout.—The style of Alexander, although less pointed than that of Celsus, and less brilliant than that of Aretæus, is remarkable for perspicuity and elegance. It must be mentioned with regret, however, as a lamentable instance of a sound judgment being blinded by superstition, that our author had great confidence in charms and amulets. Such weakness is to be bewailed, but need not be wondered at, when we recollect that Wiseman, one of the best English authorities on surgery, had great confidence in the royal touch for the cure of Scrofula.—XVII. Isius. (''Vid.'' Supplement.)—XVIII. Lychnus. (''Vid.'' Supplement.)—XIX. Myndius. (''Vid.'' Supplement.)—XX. ''Noumenius.'' (''Vid.'' Supplement.)—XXI. A Greek rhetorician. (''Vid.'' Supplement.)—XXII. Philalethes. (''Vid.'' Supplement.)—XXIII. A Roman usurper. (''Vid.'' Supplement.)—XXIV. Tiberius. (''Vid.'' Supplement.)\n\n{{sc|Alexandrēa}} (less correctly Alexandria, ''Burmann'', ''ad Propert.'', 3, 9, 33.—''Ursin.'', ''ad Cic.'', ''Ep. ad Fam.'', 4, 2, 10.—''Fea'', ''ad Horat.'', ''Od.'', 4, 14, 35), the name of eighteen cities, founded by Alexander during his conquests in Asia, among which the most deserving of mention are the following: I. The capital of Egypt, under the Ptolemies, built B.C. 332. It was situate about 12 miles to the west of the Canopic mouth of the Nile, between the Lake Mareotis and the beautiful harbour formed by the Isle of Pharos. It was the intention of its founder to make Alexandrea at once the seat of empire and the first commercial city in the world. The latter of these plans completely succeeded; and for a long period of years, from the time of the Ptolemies to the discovery of the Cape of Good Hope, the capital of Egypt was the link of connexion between the commerce of the east and west. The goods and other articles of traffic were brought up the Red Sea, and landed at one of three different points<noinclude><references/></noinclude>"
+}

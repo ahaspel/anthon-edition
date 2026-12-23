@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 415,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n414",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n414",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1398,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2686,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     221,
+     1382,
+     1267
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1267,
+     1382,
+     2339
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2339,
+     1382,
+     3255
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3255,
+     1382,
+     4385
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     221,
+     2686,
+     1211
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     1211,
+     2686,
+     2180
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     2180,
+     2686,
+     3254
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3254,
+     2686,
+     3626
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     3626,
+     2686,
+     4385
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CYCLOPES.||CYD}}",
+   "c1s1": "When the Thunder, the Lightning, and the rapid Flame had been converted by poetry into one-eyed giants, and localized in the neighbourhood of volcanoes, it was an easy process to convert them into smiths, the assistants of Vulcan. (''Callim. H. in Dian.'', 46, ''seqq.''—''Virg.'', ''Georg.'', 4, 173.—''Æn.'', 8, 416, ''seqq.'') As they were now artists in one line, it gave no surprise to find them engaged in a task adapted to their huge strength, namely, that of rearing the massive walls of Tiryns, for which purpose they were brought by Prœtus from Lycia. (''Schol. ad Eurip.'', ''Orest.'', 955.—''Keightley’s Mythology'', p. 259, ''seqq.'') Hence, too, the name Cyclopian, is applied to this species of architecture, respecting which we will give some explanation at the close of this article.—This last-mentioned circumstance has led some to imagine, that the Cyclopes were nothing more than a caste or race of miners, or, rather, workers in quarries, who descended into, and came forth from, the bowels of the earth, with",
+   "c1s2": "a lamp attached to their foreheads, to light them on their way, and which at a distance would appear like a large, flaming eye: an explanation more ingenious than satisfactory. (''Hirt'', ''Geschichte der Baukunst'', vol. 1, p. 198.—''Agatharch.'', ''ap. Phot.'', ''Cod.'', 250.) Another solution is that which refers the name Cyclops to the circular buildings constructed by the Pelasgi, of which we have so remarkable a specimen in what is called the Treasury of Atreus, at Mycenæ. From the form of these buildings, resembling within a hollow cone or beehive, and the round opening at the top, the individuals who constructed them are thought to have derived their appellation. (''Kruse'', ''Hellas'', vol. 1, p. 440.—Compare ''Gell’s Argolis'', p. 34.)—As regards the country occupied by the Homeric Cyclopes, it may be remarked, that this is usually supposed to have been the island of Sicily. But it would be very inconsistent in the poet to place the Cyclopes, a race contemning the gods, in an island sacred to, and in which were pastured the herds of, the Sun. The distance, too,",
+   "c1s3": "between the land of the Lotophagi and that of the Cyclopes, could not have been very considerable; since, as has already been remarked, it is not given in days and nights, a mode of measurement always adopted by Homer when the distance mentioned is a great one. Everything conspires, therefore, to induce the belief, that the Cyclopes of Homer were placed by him on the coast of Africa, a little to the north of the Syrtis Minor. (Compare ''Mannert'', ''Geogr.'', vol. 4, p. 9, ''seqq.'') They who make them to have dwelt in Sicily blend an old tradition with one of more recent date. This last probably took its rise when Ætna and the Lipari islands were assigned to Vulcan, by the popular belief of the day, as his workshops; which could only have happened when Ætna had become better known, and Mount Moschylus, in the isle of Lemnos, had ceased to be volcanic.—Before we conclude this article, a few",
+   "c1s4": "remarks will be made on the subject of Cyclopian architecture. This style of building is frequently alluded to by the ancient writers. In fact, every architectural work of extraordinary magnitude, to the execution of which human labour appeared inadequate, was ascribed to the Cyclopes. (''Eurip.'', ''Iph. in Aul.'', 534.—''Id.'', ''Herc. Fur.'', 15.—''Id.'', ''Troad.'', 108.—''Strabo'', 373.—''Senec.'', ''Herc. Fur.'', 996.—''Statius'', ''Theb.'', 4, 151.—''Pausan.'', 2, 25.) The general character of the Cyclopian style is immense blocks of stone, without cement, placed upon each other, sometimes irregularly, and with smaller stones filling up the interstices, sometimes in regular and horizontal rows. The Cyclopian style is commonly divided into four eras. The ''first'', or oldest, is that employed at Tiryns and Mycenæ, consisting of blocks of various sizes, some of them very large, the interstices of which are, or were once, filled up with small stones. The ''second'' era is marked by polygonal stones, which nevertheless fit into each other with great nicety. Specimens exist at Delphi,",
+   "c2s1": "Iulis, and at Cosa in Etruria. In this style there are no courses. The ''third'' era appears in the Phocian cities, and in some of Bœotia and Argolis. It is distinguished by the work being made in courses, and the stones, though of unequal size, being of the same height. The ''fourth'' and youngest style presents horizontal courses of masonry, not always of the same height, but formed of stones which are all rectangular. This style is chiefly confined to Attica. (''Hamilton'', ''Archæolog''., 15, 320.) Drawings of Cyclopian walls are given in ''Gell’s Argolis'', pl. 7.—''Micali'', ''Antichi Monumenti'', ''tav''. 9, 10, 11, 12.—''Hirt'', ''Geschichte der Baukunst'', taf. 7, fig. 5, 6, 8, 9, 10. The most rational opinion relative to the Cyclopian walls of antiquity, is that which ascribes their erection to the ancient Pelasgi. (''Dodwell'', ''Tour'', vol. 2, p. 219.—''Hirt'', ''Gesch. der Bauk''., vol. 1, p. 199, &c.)\n\n{{sc|Cycnus}}, I. a son of Mars, killed by Hercules. As",
+   "c2s2": "the latter was passing by the temple of Apollo at Pagasæ, he was opposed by Cycnus, who was in the habit of plundering those who brought the sacrifices to the god. Both Cycnus and his parent Mars were standing in the same chariot ready for the conflict. Hercules engaged, and slew the former; and when Mars, who had witnessed the fate of his son, would avenge him, he received a wound in the thigh from the spear of the hero. The two combats are described in the Hesiodean fragment called the “Shield of Hercules.” (''Vid.'' Hesiod.)—II. A son of Neptune, whom his father had made invulnerable. He fought on the side of the Trojans at the landing of the Greeks, and had Achilles for an antagonist. When the latter saw that his weapons were of no effect, he took advantage of a fall on the part of Cycnus, occasioned by a stone with which he came in contact, as he was retreating before the Grecian hero, and choked him to death by",
+   "c2s3": "means of the strap of his helmet. Neptune immediately changed the corpse of his son into a swan (κύκνος, ''cycnus''.—''Ovid'', ''Met.'', 12, 72, ''seqq.'')—III. Son of Stheneleus, and king of the Ligurians. He was a relation and friend of Phaëthon’s, and was standing on the banks of the Po when the sisters of the latter were transformed into poplars. While mourning at the sight he was himself changed into a swan. (''Ovid'', ''Met.'', 2, 367.)\n\n{{sc|Cydĭas}}, a painter, born in the island of Cythnus, one of the Cyclades, and who flourished Olymp. 104. Hortensius, the orator, purchased his painting of the Argonauts for 144,000 sesterces (nearly $5600). This same piece was afterward transferred by Agrippa to the portico of Neptune. (''Plin.'', 35, 40.—''Dio Cass.'', 53, 27.)\n\n{{sc|Cydippe}}. ''Vid.'' Acontius.\n\n{{sc|Cydnus}}, a river of Cilicia Campestris, rising in the chain of Mount Taurus, and falling into the sea a little below Tarsus, which stood on its banks. (''Xen.'',",
+   "c2s4": "''Anab.'', 1, 2.) Its waters were extremely cold, and Alexander nearly lost his life by bathing in them when overheated and fatigued. The illness of Alexander resulting from this, is connected with the well-known story of the physician Philip. (''Arrian'', ''Exp. Alex.'', 2, 4.—''Quint. Curt.'', 3, 4, 7, ''seqq.'') The river Cydnus expanded about a mile below Tarsus, near the",
+   "c2s5": "sea, and formed a port for the city, called Rhegma, or the ''aperture''. (''Strabo'', 672.) The ''Geogr. Nub. Clima'', 4, p. 5, gives the castle of Arlow as the harbour of Tarsus. (''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 65.) The Cydnus is now the ''Tersoos'', and, according to Captain Beaufort, is at present inaccessible to any but the smallest boats; though within the bar that obstructs the entrance, it is deep enough, and about 160 feet wide. That this river was navigable, however, anciently, we learn from Plutarch’s description of Cleopatra’s splendid pageant in sailing down its stream; a passage so well known to the English reader from Shakspeare’s beautiful version. (''Plut.'', ''Vit. Ant.'', c"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15685,
+    "output_tokens": 3999,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CYCLOPES.||CYD}}</noinclude>When the Thunder, the Lightning, and the rapid Flame had been converted by poetry into one-eyed giants, and localized in the neighbourhood of volcanoes, it was an easy process to convert them into smiths, the assistants of Vulcan. (''Callim. H. in Dian.'', 46, ''seqq.''—''Virg.'', ''Georg.'', 4, 173.—''Æn.'', 8, 416, ''seqq.'') As they were now artists in one line, it gave no surprise to find them engaged in a task adapted to their huge strength, namely, that of rearing the massive walls of Tiryns, for which purpose they were brought by Prœtus from Lycia. (''Schol. ad Eurip.'', ''Orest.'', 955.—''Keightley’s Mythology'', p. 259, ''seqq.'') Hence, too, the name Cyclopian, is applied to this species of architecture, respecting which we will give some explanation at the close of this article.—This last-mentioned circumstance has led some to imagine, that the Cyclopes were nothing more than a caste or race of miners, or, rather, workers in quarries, who descended into, and came forth from, the bowels of the earth, with a lamp attached to their foreheads, to light them on their way, and which at a distance would appear like a large, flaming eye: an explanation more ingenious than satisfactory. (''Hirt'', ''Geschichte der Baukunst'', vol. 1, p. 198.—''Agatharch.'', ''ap. Phot.'', ''Cod.'', 250.) Another solution is that which refers the name Cyclops to the circular buildings constructed by the Pelasgi, of which we have so remarkable a specimen in what is called the Treasury of Atreus, at Mycenæ. From the form of these buildings, resembling within a hollow cone or beehive, and the round opening at the top, the individuals who constructed them are thought to have derived their appellation. (''Kruse'', ''Hellas'', vol. 1, p. 440.—Compare ''Gell’s Argolis'', p. 34.)—As regards the country occupied by the Homeric Cyclopes, it may be remarked, that this is usually supposed to have been the island of Sicily. But it would be very inconsistent in the poet to place the Cyclopes, a race contemning the gods, in an island sacred to, and in which were pastured the herds of, the Sun. The distance, too, between the land of the Lotophagi and that of the Cyclopes, could not have been very considerable; since, as has already been remarked, it is not given in days and nights, a mode of measurement always adopted by Homer when the distance mentioned is a great one. Everything conspires, therefore, to induce the belief, that the Cyclopes of Homer were placed by him on the coast of Africa, a little to the north of the Syrtis Minor. (Compare ''Mannert'', ''Geogr.'', vol. 4, p. 9, ''seqq.'') They who make them to have dwelt in Sicily blend an old tradition with one of more recent date. This last probably took its rise when Ætna and the Lipari islands were assigned to Vulcan, by the popular belief of the day, as his workshops; which could only have happened when Ætna had become better known, and Mount Moschylus, in the isle of Lemnos, had ceased to be volcanic.—Before we conclude this article, a few remarks will be made on the subject of Cyclopian architecture. This style of building is frequently alluded to by the ancient writers. In fact, every architectural work of extraordinary magnitude, to the execution of which human labour appeared inadequate, was ascribed to the Cyclopes. (''Eurip.'', ''Iph. in Aul.'', 534.—''Id.'', ''Herc. Fur.'', 15.—''Id.'', ''Troad.'', 108.—''Strabo'', 373.—''Senec.'', ''Herc. Fur.'', 996.—''Statius'', ''Theb.'', 4, 151.—''Pausan.'', 2, 25.) The general character of the Cyclopian style is immense blocks of stone, without cement, placed upon each other, sometimes irregularly, and with smaller stones filling up the interstices, sometimes in regular and horizontal rows. The Cyclopian style is commonly divided into four eras. The ''first'', or oldest, is that employed at Tiryns and Mycenæ, consisting of blocks of various sizes, some of them very large, the interstices of which are, or were once, filled up with small stones. The ''second'' era is marked by polygonal stones, which nevertheless fit into each other with great nicety. Specimens exist at Delphi, Iulis, and at Cosa in Etruria. In this style there are no courses. The ''third'' era appears in the Phocian cities, and in some of Bœotia and Argolis. It is distinguished by the work being made in courses, and the stones, though of unequal size, being of the same height. The ''fourth'' and youngest style presents horizontal courses of masonry, not always of the same height, but formed of stones which are all rectangular. This style is chiefly confined to Attica. (''Hamilton'', ''Archæolog''., 15, 320.) Drawings of Cyclopian walls are given in ''Gell’s Argolis'', pl. 7.—''Micali'', ''Antichi Monumenti'', ''tav''. 9, 10, 11, 12.—''Hirt'', ''Geschichte der Baukunst'', taf. 7, fig. 5, 6, 8, 9, 10. The most rational opinion relative to the Cyclopian walls of antiquity, is that which ascribes their erection to the ancient Pelasgi. (''Dodwell'', ''Tour'', vol. 2, p. 219.—''Hirt'', ''Gesch. der Bauk''., vol. 1, p. 199, &c.)\n\n{{sc|Cycnus}}, I. a son of Mars, killed by Hercules. As the latter was passing by the temple of Apollo at Pagasæ, he was opposed by Cycnus, who was in the habit of plundering those who brought the sacrifices to the god. Both Cycnus and his parent Mars were standing in the same chariot ready for the conflict. Hercules engaged, and slew the former; and when Mars, who had witnessed the fate of his son, would avenge him, he received a wound in the thigh from the spear of the hero. The two combats are described in the Hesiodean fragment called the “Shield of Hercules.” (''Vid.'' Hesiod.)—II. A son of Neptune, whom his father had made invulnerable. He fought on the side of the Trojans at the landing of the Greeks, and had Achilles for an antagonist. When the latter saw that his weapons were of no effect, he took advantage of a fall on the part of Cycnus, occasioned by a stone with which he came in contact, as he was retreating before the Grecian hero, and choked him to death by means of the strap of his helmet. Neptune immediately changed the corpse of his son into a swan (κύκνος, ''cycnus''.—''Ovid'', ''Met.'', 12, 72, ''seqq.'')—III. Son of Stheneleus, and king of the Ligurians. He was a relation and friend of Phaëthon’s, and was standing on the banks of the Po when the sisters of the latter were transformed into poplars. While mourning at the sight he was himself changed into a swan. (''Ovid'', ''Met.'', 2, 367.)\n\n{{sc|Cydĭas}}, a painter, born in the island of Cythnus, one of the Cyclades, and who flourished Olymp. 104. Hortensius, the orator, purchased his painting of the Argonauts for 144,000 sesterces (nearly $5600). This same piece was afterward transferred by Agrippa to the portico of Neptune. (''Plin.'', 35, 40.—''Dio Cass.'', 53, 27.)\n\n{{sc|Cydippe}}. ''Vid.'' Acontius.\n\n{{sc|Cydnus}}, a river of Cilicia Campestris, rising in the chain of Mount Taurus, and falling into the sea a little below Tarsus, which stood on its banks. (''Xen.'', ''Anab.'', 1, 2.) Its waters were extremely cold, and Alexander nearly lost his life by bathing in them when overheated and fatigued. The illness of Alexander resulting from this, is connected with the well-known story of the physician Philip. (''Arrian'', ''Exp. Alex.'', 2, 4.—''Quint. Curt.'', 3, 4, 7, ''seqq.'') The river Cydnus expanded about a mile below Tarsus, near the sea, and formed a port for the city, called Rhegma, or the ''aperture''. (''Strabo'', 672.) The ''Geogr. Nub. Clima'', 4, p. 5, gives the castle of Arlow as the harbour of Tarsus. (''Mannert'', ''Geogr.'', vol. 6, pt. 2, p. 65.) The Cydnus is now the ''Tersoos'', and, according to Captain Beaufort, is at present inaccessible to any but the smallest boats; though within the bar that obstructs the entrance, it is deep enough, and about 160 feet wide. That this river was navigable, however, anciently, we learn from Plutarch’s description of Cleopatra’s splendid pageant in sailing down its stream; a passage so well known to the English reader from Shakspeare’s beautiful version. (''Plut.'', ''Vit. Ant.'', c<noinclude><references/></noinclude>"
+}

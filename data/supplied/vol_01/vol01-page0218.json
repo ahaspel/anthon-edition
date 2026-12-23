@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 218,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n217",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n217",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1344,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     41,
+     0,
+     2715,
+     224
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     224,
+     1386,
+     576
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     576,
+     1386,
+     1665
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     1665,
+     1386,
+     2698
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     2698,
+     1386,
+     3562
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     41,
+     3562,
+     1386,
+     4415
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     220,
+     2715,
+     1277
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     1277,
+     2715,
+     2318
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     2318,
+     2715,
+     2802
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     2802,
+     2715,
+     3668
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     3668,
+     2715,
+     4415
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ARISTOPHANES.||ARISTOPHANES.}}",
+   "c1s1": "of the Styx, over which stream Bacchus passes, in order to bring back to earth the poet Æschylus, in preference to Euripides.—''The Females met in Assembly'' (Ἐκκλησιάζουσαι), represented B.C. 392, is directed against the demagogues that disturbed the tranquillity of the state. It contains also some attacks levelled at",
+   "c1s2": "the republic of Plato, and, above all, at the community of goods, of women, and of children, which formed the basis of Plato’s system. The wife of one of the leading men in the state forms a plot with her female companions, the object of which is to force the people to give the reins of government into their hands. They succeed by a stratagem, and pass some absurd laws, which are a parody on those in existence at Athens.—The ''Plutus'' (Πλοῦτος) appears to have been first represented B.C. 409. It was re-exhibited twenty years after this. It would seem that our present text is made up of these two editions of the play. The play has no parabasis, and belongs to the Middle Comedy. A citizen of Athens meets with a blind man, and entertains him at his house. This blind personage is Plutus, the god of riches. Having recovered his sight by sleeping in the temple of Æsculapius, he is made to take the place of the ruler of Olympus, which affords the poet an opportunity of satirizing the cupidity and corruption of his countrymen.—“Never,” observes",
+   "c1s3": "Schlegel, “did a sovereign power, for such was the Athenian people, show greater good-humour in permitting the boldest truths to be spoken of it; nay, more, jestingly thrown in its teeth, than in the case of Aristophanes. Even though the abuses of government might not be corrected thereby, yet it was a mark of magnanimity to permit this unsparing exposure of them. Besides, Aristophanes shows himself throughout to be a zealous patriot: he attacks the powerful misleaders of the people, the same who are represented as so destructive by the grave Thucydides; he advises them to conclude that internal war which irreparably destroyed the prosperity of Greece; he recommends the simplicity and rigour of ancient manners.—But I hear it asserted that Aristophanes was an immoral buffoon. Why, yes; among other things he was this too; nor do I mean to justify him for sinking so low with all his great qualifications, whether he was incited to it by natural coarseness, or whether he thought it ne-",
+   "c1s4": "cessary to gain over the mob, in order to be able to tell the people such bold truths. At any rate, he boasts of having striven for the laughter of the commonalty, by merely sensual jests, much less than any of his competitors, and of having thus contributed to the perfection of his art. To be reasonable, we must judge him, in those things which give us so much offence, from the point of view of a contemporary. The ancients had, in certain respects, a completely different and much freer system of morals than we have. This was derived from their religion, which was really the worship of nature, and which had hallowed many public usages grossly offensive to decency. Moreover, since, from the retired manner in which the women lived, the men were almost always by themselves, the language of social intercourse had obtained a certain coarseness,",
+   "c1s5": "which always seems to be the case under similar circumstances. Since the age of chivalry, women have given the tone to society in modern Europe, and we are indebted to the homage which is paid them for the sway of a loftier morality in speech, in the fine arts, and in poetry. Lastly, the ancient comic writer, who took the world as it was, had a very corrupted state of morals before his eyes. The most honourable testimony for Aristophanes is that of the wise Plato, who says, in an epigram, that the graces had selected his mind as their place of habitation, who read him constantly, and sent the ''Clouds'' to the elder Dionysius with the information, that from this piece (in which, however, together with the trifling of the sophists, philosophy itself and his teacher Socrates were attacked) he",
+   "c2s1": "might learn to know the state of Athens. It is not likely that he merely meant that the piece was a proof of the unbridled democratic freedom which prevailed at Athens, but that he confessed the deep knowledge of the world displayed by the poet, and his sound views of the whole machinery of that government of citizens. But, however low and corrupt Aristophanes may have been in his personal inclinations, and however much he may have offended morals and taste by several of his jests, yet, in the general management and conduct of his poems, we cannot deny him the praise of the diligence and masterly excellence of an accomplished artist. His language is elegant to the last degree; it is a specimen of the purest Attic; and he employs it with the greatest dexterity in all its shades of difference, from the most familiar dialogue to the lofty flights of dithyrambic songs. We cannot doubt, that he would have succeeded in more serious poetry, when we see how he sometimes lavishes it in the mere wan-",
+   "c2s2": "tonness of abundance in order immediately to destroy its effect. This high degree of elegance is the more attractive by contrast; as, on the one hand, he employs the roughest dialects and provincialisms of the common people, and even the broken Greek of foreigners; and, on the other hand, applies the same caprice, to which he subjects all nature, to speech likewise, and creates the most astonishing words by composition, by allusion to proper names, or by imitating sounds. We may boldly assert, that, in spite of all the explanations which have come down to us, in spite of all the learning which has been accumulated on him, half of the wit of Aristophanes is lost to us. It was only from the incredible quickness of Attic intellect that these comedies, which, with all their buffoonery, are connected with the most important relations of life, could be regarded as a diversion for the common people. We may envy the poet who could come before the public with such pre-suppositions; but it was a dan-",
+   "c2s3": "gerous privilege. It was not easy to please spectators who understood with so much ease. Aristophanes complains of the too fastidious taste of the Athenians, with whom the best of his predecessors were no longer in favour as soon as the smallest decay in their faculties was perceptible. On the contrary, he says, the rest of the Greeks were out of the question as judges of the dramatic art. All persons who had talents in this line endeavoured to shine at Athens; and here",
+   "c2s4": "again their contest was compressed into the short space of a few festivals, when the people always desired something new, and obtained it in abundance. It was settled, by a single representation, to whom the prize was to be given, and every one contended for it, as there were no other means of publication.” (''Schlegel'', ''über Dram. Kunst'', &c., vol. 1, p. 286, ''seqq.''—p. 283, ''Eng. trans.''—''Theatre of the Greeks'', ''2d ed.'', p. 175, ''seqq.'')—Among the numerous editions of Aristophanes the following are most worthy of notice: that of Kuster, ''Amst.'', 1710, fol.; that of Brunck, ''Argent.'', 1783, 6 vols. 8vo, which would be more complete did it contain the scholia; and that of Invernitz, based on the readings of the Ravenna MS., and continued by Beck and Dindorff, ''Lips.'', 11 vols. 8vo, 1794–1826. We have also a variorum edition, 5 vols. 8vo, 1829, from",
+   "c2s5": "the London press. Hoffmann censures severely the carelessness evinced by the anonymous editor in compiling the notes to this edition, and in assigning many of them to wrong commentators. (''Lex. Bibl.'', vol. 1, p. 273.) Of the editions of separate plays, we may particularize those by Mitchell as displaying very great ability. Five of the series have already appeared, the ''Frogs'', ''Acharnians'', ''Wasps'', ''Knights'', and ''Clouds''. (''Lond.'', 8vo, 1835–1838.)—II. A famous grammarian, a native of Byzantium, who flourished about B.C. 240. He was keeper of the library of Alexandrea, under Ptolemy Euergetes; and arranged and commented upon the productions of Homer, Hesiod, Alcæus, Pin-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15711,
+    "output_tokens": 2912,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ARISTOPHANES.||ARISTOPHANES.}}</noinclude>of the Styx, over which stream Bacchus passes, in order to bring back to earth the poet Æschylus, in preference to Euripides.—''The Females met in Assembly'' (Ἐκκλησιάζουσαι), represented B.C. 392, is directed against the demagogues that disturbed the tranquillity of the state. It contains also some attacks levelled at the republic of Plato, and, above all, at the community of goods, of women, and of children, which formed the basis of Plato’s system. The wife of one of the leading men in the state forms a plot with her female companions, the object of which is to force the people to give the reins of government into their hands. They succeed by a stratagem, and pass some absurd laws, which are a parody on those in existence at Athens.—The ''Plutus'' (Πλοῦτος) appears to have been first represented B.C. 409. It was re-exhibited twenty years after this. It would seem that our present text is made up of these two editions of the play. The play has no parabasis, and belongs to the Middle Comedy. A citizen of Athens meets with a blind man, and entertains him at his house. This blind personage is Plutus, the god of riches. Having recovered his sight by sleeping in the temple of Æsculapius, he is made to take the place of the ruler of Olympus, which affords the poet an opportunity of satirizing the cupidity and corruption of his countrymen.—“Never,” observes Schlegel, “did a sovereign power, for such was the Athenian people, show greater good-humour in permitting the boldest truths to be spoken of it; nay, more, jestingly thrown in its teeth, than in the case of Aristophanes. Even though the abuses of government might not be corrected thereby, yet it was a mark of magnanimity to permit this unsparing exposure of them. Besides, Aristophanes shows himself throughout to be a zealous patriot: he attacks the powerful misleaders of the people, the same who are represented as so destructive by the grave Thucydides; he advises them to conclude that internal war which irreparably destroyed the prosperity of Greece; he recommends the simplicity and rigour of ancient manners.—But I hear it asserted that Aristophanes was an immoral buffoon. Why, yes; among other things he was this too; nor do I mean to justify him for sinking so low with all his great qualifications, whether he was incited to it by natural coarseness, or whether he thought it necessary to gain over the mob, in order to be able to tell the people such bold truths. At any rate, he boasts of having striven for the laughter of the commonalty, by merely sensual jests, much less than any of his competitors, and of having thus contributed to the perfection of his art. To be reasonable, we must judge him, in those things which give us so much offence, from the point of view of a contemporary. The ancients had, in certain respects, a completely different and much freer system of morals than we have. This was derived from their religion, which was really the worship of nature, and which had hallowed many public usages grossly offensive to decency. Moreover, since, from the retired manner in which the women lived, the men were almost always by themselves, the language of social intercourse had obtained a certain coarseness, which always seems to be the case under similar circumstances. Since the age of chivalry, women have given the tone to society in modern Europe, and we are indebted to the homage which is paid them for the sway of a loftier morality in speech, in the fine arts, and in poetry. Lastly, the ancient comic writer, who took the world as it was, had a very corrupted state of morals before his eyes. The most honourable testimony for Aristophanes is that of the wise Plato, who says, in an epigram, that the graces had selected his mind as their place of habitation, who read him constantly, and sent the ''Clouds'' to the elder Dionysius with the information, that from this piece (in which, however, together with the trifling of the sophists, philosophy itself and his teacher Socrates were attacked) he might learn to know the state of Athens. It is not likely that he merely meant that the piece was a proof of the unbridled democratic freedom which prevailed at Athens, but that he confessed the deep knowledge of the world displayed by the poet, and his sound views of the whole machinery of that government of citizens. But, however low and corrupt Aristophanes may have been in his personal inclinations, and however much he may have offended morals and taste by several of his jests, yet, in the general management and conduct of his poems, we cannot deny him the praise of the diligence and masterly excellence of an accomplished artist. His language is elegant to the last degree; it is a specimen of the purest Attic; and he employs it with the greatest dexterity in all its shades of difference, from the most familiar dialogue to the lofty flights of dithyrambic songs. We cannot doubt, that he would have succeeded in more serious poetry, when we see how he sometimes lavishes it in the mere wantonness of abundance in order immediately to destroy its effect. This high degree of elegance is the more attractive by contrast; as, on the one hand, he employs the roughest dialects and provincialisms of the common people, and even the broken Greek of foreigners; and, on the other hand, applies the same caprice, to which he subjects all nature, to speech likewise, and creates the most astonishing words by composition, by allusion to proper names, or by imitating sounds. We may boldly assert, that, in spite of all the explanations which have come down to us, in spite of all the learning which has been accumulated on him, half of the wit of Aristophanes is lost to us. It was only from the incredible quickness of Attic intellect that these comedies, which, with all their buffoonery, are connected with the most important relations of life, could be regarded as a diversion for the common people. We may envy the poet who could come before the public with such pre-suppositions; but it was a dangerous privilege. It was not easy to please spectators who understood with so much ease. Aristophanes complains of the too fastidious taste of the Athenians, with whom the best of his predecessors were no longer in favour as soon as the smallest decay in their faculties was perceptible. On the contrary, he says, the rest of the Greeks were out of the question as judges of the dramatic art. All persons who had talents in this line endeavoured to shine at Athens; and here again their contest was compressed into the short space of a few festivals, when the people always desired something new, and obtained it in abundance. It was settled, by a single representation, to whom the prize was to be given, and every one contended for it, as there were no other means of publication.” (''Schlegel'', ''über Dram. Kunst'', &c., vol. 1, p. 286, ''seqq.''—p. 283, ''Eng. trans.''—''Theatre of the Greeks'', ''2d ed.'', p. 175, ''seqq.'')—Among the numerous editions of Aristophanes the following are most worthy of notice: that of Kuster, ''Amst.'', 1710, fol.; that of Brunck, ''Argent.'', 1783, 6 vols. 8vo, which would be more complete did it contain the scholia; and that of Invernitz, based on the readings of the Ravenna MS., and continued by Beck and Dindorff, ''Lips.'', 11 vols. 8vo, 1794–1826. We have also a variorum edition, 5 vols. 8vo, 1829, from the London press. Hoffmann censures severely the carelessness evinced by the anonymous editor in compiling the notes to this edition, and in assigning many of them to wrong commentators. (''Lex. Bibl.'', vol. 1, p. 273.) Of the editions of separate plays, we may particularize those by Mitchell as displaying very great ability. Five of the series have already appeared, the ''Frogs'', ''Acharnians'', ''Wasps'', ''Knights'', and ''Clouds''. (''Lond.'', 8vo, 1835–1838.)—II. A famous grammarian, a native of Byzantium, who flourished about B.C. 240. He was keeper of the library of Alexandrea, under Ptolemy Euergetes; and arranged and commented upon the productions of Homer, Hesiod, Alcæus, Pin-<noinclude><references/></noinclude>"
+}

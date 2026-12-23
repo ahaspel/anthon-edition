@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 539,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n538",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n538",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1423,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2617,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     215,
+     1411,
+     1210
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1210,
+     1411,
+     2023
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2023,
+     1411,
+     2939
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2939,
+     1411,
+     3640
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3640,
+     1411,
+     4375
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     216,
+     2617,
+     1210
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     1210,
+     2617,
+     2291
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     2291,
+     2617,
+     3319
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     3319,
+     2617,
+     4375
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|FOR||FOR}}",
+   "c1s1": "ace has addressed two of his epistles. It is true that some manuscripts give the historian the name of Julius; in order, however, to admit the hypothesis of Titze, we must regard as interpolated a passage of the Prœmium of Florus, where mention is made of Trajan. (Consult the work of Titze, “''De Epitome rerum Romanarum, quæ sub nomine Lucii Annæi, sive Flori, Senecæ fertur, ætate probabilissima, vero auctore, operis antiqui forma'',” Lincii, 1804, 8vo.) Florus has left us an abridgment of Roman History, entitled “''Epitome de gestis Romanorum'',” divided into four books. It commences with the origin of Rome, and extends to A.U.C. 725, when Augustus closed the temple of Janus, a ceremony which had not taken place for 206 years previous. This work is an extract not merely from Livy, but from many other ancient historians, no part of whose works any longer remain. It is less a history than an eulogium on the Roman",
+   "c1s2": "people, written with elegance, but, at the same time, in an oratorical style, and not without affectation. Oftentimes facts are merely hinted at, events are passed over with a flourish of rhetoric; while the declamatory tone which everywhere prevails, and the concise and sententious phrases in which he is fond of indulging, impart an air of coldness to his writings, and render them monotonous, and sometimes obscure. Florus likewise commits many errors of a geographical nature, and on many occasions is defective in point of chronology. His text has reached us in a very corrupt state, and abounds with interpolations.—Some manuscripts give to the author of this work the name of Seneca: in fact, a branch of the Annæan family bore the name of Seneca; and there is even reason to believe that",
+   "c1s3": "this family took indiscriminately the surname of Seneca or Florus. (Consult ''Wernsdorff'', ''Poët. Lat. Min.'', vol. 3, p. 452.) From this title, as given by certain manuscripts, and from a passage of Lactantius, some critics have concluded that the Epitome is the work of Seneca the philosopher. Lactantius (''Inst. divin.'', 7, 15) says, that Seneca divided the history of the Roman people into four periods; that of infancy, youth, manhood, and old age. This division occurs also in Florus, but in no other writer of antiquity, which would tend to strengthen the opinion that Lactantius has cited Florus under the name of Seneca. To this, however, it may be objected, that, though Florus adopts four periods or divisions in his work, his arrangement is not exactly the same with that mentioned by Lactantius; besides, Florus might have borrowed from Seneca. The best edition of Florus is that of Duker,",
+   "c1s4": "''Lugd. Bat.'', 1722, and 1744, 2 vols. 8vo. The edition of Fischer is also valuable, ''Lips.'', 1760, 8vo. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 389, ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 452, ''seqq.'')—II. A young Roman, the friend of Horace, who accompanied Tiberius in his expedition into Dalmatia (A.U.C. 731), and subsequently into Armenia (A.U.C. 734). Horace addresses two epistles to him (1, 3, and 2, 2). Some make him the same with Florus the historian. (Consult preceding article.)\n\n{{sc|Fons Solis}}. ''Vid.'' Ammon.\n\n{{sc|Fontēius}}, {{sc|Capīto}}, I. an intimate friend of Horace, and who, in the conference at Brundisium, acted for",
+   "c1s5": "Antony, while Mæcenas had charge of the interests of Octavius. (''Horat.'', ''Sat.'', 1, 5, 32.)—II. A Roman who raised commotions in Germany during the reign of Galba. He was put to death by the lieutenants stationed there, before even orders reached them from home. (''Tacit.'', ''Hist.'', 1, 7.)\n\n{{sc|Formĭæ}}, a town of Latium, to the northeast of Caieta. It was a place of great antiquity, and is looked upon by the most ancient writers as the abode and capital of the Læstrygones, of which Homer speaks in the Odyssey, and where his hero met with so inhospitable a reception. The description of the place, however, is so indefinite, though it may agree in the prin-",
+   "c2s1": "cipal features, that, unless the consenting voice of antiquity had fixed upon this spot as the scene of Ulysses' disaster, we could have had no clew for discovering in Formiæ the seat of these savage cannibals. Every one, however, is at liberty to indulge his fancy with the supposition that the harbour which Homer describes was actually that of ''Gaeta'' (the ancient Formiæ), and he may there recognise in it the towering rocks, the prominent shores, and the narrow entrance. (''Odyss.'', 10, 80.—''Eustace’s Classical Tour'', vol. 2, p. 367.) According to Strabo (233), Formiæ was a Laconian colony, and its first appellation was Hormiæ, in allusion to the excellent anchorage which its port afforded to vessels. (Compare ''Plin.'', 3, 5.) This place, however, is chiefly interesting from having been long a favourite residence of Cicero, and finally the scene of the tragical event which terminated his existence. He sometimes talks of his retreat here as his Caietan vil-",
+   "c2s2": "la (''Ep. ad Att.'', 1, 2, and 3), but more commonly terms it his Formianum. He appears to have resided there during the most turbulent part of the civil war between Cæsar and Pompey; for, in one of his letters to Atticus (7, 8), he mentions a long conference he held with the latter at this place, and from which he inferred that no alternative was left but that of war. In the reign of Augustus we find Formiæ distinguished as the birthplace and residence of Mamurra, a Roman senator of enormous wealth: hence the appellation by which Horace designates it in the narrative of his journey to Brundisium, “''In'' Mamurrarum ''lassi deinde'' urbe ''manemus'',” &c. (''Sat.'', 1, 5, 37.) The retirement and ease which this delightful spot afforded is well described by Martial (''Ep.'', 10, 30). The Formian hills are often extolled for the superior wine which they produced. (''Horat.'', ''Od.'', 1, 20.—''Id. ibid.'', 3, 16.) The modern name of Formiæ is ''Mola di Gaeta''. (''Cramer’s Ancient Italy'', vol. 2, p. 125.)\n\n{{sc|Formiānum}}, a villa of Cicero near Formiæ, near",
+   "c2s3": "which the orator was assassinated. (''Vid.'' Formiæ.)\n\n{{sc|Formĭo}}, a small river of Venetia, now the ''Risano'', considered before the reign of Augustus as the boundary of Italy towards its northeastern extremity; but, when Histria was included in Cisalpine Gaul, this limit was removed to the little river Arsia. (''Plin.'', 3, 18.)\n\n{{sc|Fortūna}} (in Greek Τύχη), the Goddess of Fortune, or that unseen power which was believed to exercise such arbitrary dominion over human affairs. By Hesiod and by one of the Homeridæ (''Theog.'', 260.—''Hom.'', ''Hymn. ad Cer.'', 420) she is classed among the Ocean-nymphs. Pindar in one place (''Ol.'', 13, 1) calls her “the child of Jupiter Eleutherius;” elsewhere he says that she is one of the Destinies. (''Frag.'', ''Incert.'', 75.) Alcman called her the sister of Law and Persuasion, and daughter of Forethought (Προμήθεια.—''Ap. Plut. de Fort. Rom.'', 4). In her temple at Thebes Fortune held Wealth (Πλοῦτος) in her arms, whether as mother or nurse was uncertain. (''Pausan.'', 9, 16.)",
+   "c2s4": "The image of this goddess made by Bupalus for the people of Smyrna had a hemisphere (πόλος) on its head, and a horn of Amalthæa in its hand. (''Pausan.'', 4, 30, 6.—Compare ''Siebelis, ad Pausan.'', 2, 10, 4.) The Goddess Fortune was, however, of much greater importance in the eyes of the Italians than in those of the Greeks. Under the name of Nortia she was adored in Etruria. She was also worshipped at Antium, where she had a splendid temple, at Præneste, and elsewhere. At Rome there were two temples to her, both ascribed to Servius Tullius, the one of ''Bona'' or ''Virgo Fortuna'', the other of ''Fors Fortuna''. (''Ovid'', ''Fast.'', 6, 569, ''seqq.''—''Keightley'', ''ad loc.''—''Id.'', ''Mythology'', p. 202, 533.)\n\n{{sc|Fortunātæ Insulæ}}, islands lying off the western coast of Africa, and deriving their name from their remarkable beauty, and the abundance of all things desirable which they were supposed to contain. Their climate was one continual spring, their soil was covered"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15343,
+    "output_tokens": 4107,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|FOR||FOR}}</noinclude>ace has addressed two of his epistles. It is true that some manuscripts give the historian the name of Julius; in order, however, to admit the hypothesis of Titze, we must regard as interpolated a passage of the Prœmium of Florus, where mention is made of Trajan. (Consult the work of Titze, “''De Epitome rerum Romanarum, quæ sub nomine Lucii Annæi, sive Flori, Senecæ fertur, ætate probabilissima, vero auctore, operis antiqui forma'',” Lincii, 1804, 8vo.) Florus has left us an abridgment of Roman History, entitled “''Epitome de gestis Romanorum'',” divided into four books. It commences with the origin of Rome, and extends to A.U.C. 725, when Augustus closed the temple of Janus, a ceremony which had not taken place for 206 years previous. This work is an extract not merely from Livy, but from many other ancient historians, no part of whose works any longer remain. It is less a history than an eulogium on the Roman people, written with elegance, but, at the same time, in an oratorical style, and not without affectation. Oftentimes facts are merely hinted at, events are passed over with a flourish of rhetoric; while the declamatory tone which everywhere prevails, and the concise and sententious phrases in which he is fond of indulging, impart an air of coldness to his writings, and render them monotonous, and sometimes obscure. Florus likewise commits many errors of a geographical nature, and on many occasions is defective in point of chronology. His text has reached us in a very corrupt state, and abounds with interpolations.—Some manuscripts give to the author of this work the name of Seneca: in fact, a branch of the Annæan family bore the name of Seneca; and there is even reason to believe that this family took indiscriminately the surname of Seneca or Florus. (Consult ''Wernsdorff'', ''Poët. Lat. Min.'', vol. 3, p. 452.) From this title, as given by certain manuscripts, and from a passage of Lactantius, some critics have concluded that the Epitome is the work of Seneca the philosopher. Lactantius (''Inst. divin.'', 7, 15) says, that Seneca divided the history of the Roman people into four periods; that of infancy, youth, manhood, and old age. This division occurs also in Florus, but in no other writer of antiquity, which would tend to strengthen the opinion that Lactantius has cited Florus under the name of Seneca. To this, however, it may be objected, that, though Florus adopts four periods or divisions in his work, his arrangement is not exactly the same with that mentioned by Lactantius; besides, Florus might have borrowed from Seneca. The best edition of Florus is that of Duker, ''Lugd. Bat.'', 1722, and 1744, 2 vols. 8vo. The edition of Fischer is also valuable, ''Lips.'', 1760, 8vo. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 389, ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 452, ''seqq.'')—II. A young Roman, the friend of Horace, who accompanied Tiberius in his expedition into Dalmatia (A.U.C. 731), and subsequently into Armenia (A.U.C. 734). Horace addresses two epistles to him (1, 3, and 2, 2). Some make him the same with Florus the historian. (Consult preceding article.)\n\n{{sc|Fons Solis}}. ''Vid.'' Ammon.\n\n{{sc|Fontēius}}, {{sc|Capīto}}, I. an intimate friend of Horace, and who, in the conference at Brundisium, acted for Antony, while Mæcenas had charge of the interests of Octavius. (''Horat.'', ''Sat.'', 1, 5, 32.)—II. A Roman who raised commotions in Germany during the reign of Galba. He was put to death by the lieutenants stationed there, before even orders reached them from home. (''Tacit.'', ''Hist.'', 1, 7.)\n\n{{sc|Formĭæ}}, a town of Latium, to the northeast of Caieta. It was a place of great antiquity, and is looked upon by the most ancient writers as the abode and capital of the Læstrygones, of which Homer speaks in the Odyssey, and where his hero met with so inhospitable a reception. The description of the place, however, is so indefinite, though it may agree in the principal features, that, unless the consenting voice of antiquity had fixed upon this spot as the scene of Ulysses' disaster, we could have had no clew for discovering in Formiæ the seat of these savage cannibals. Every one, however, is at liberty to indulge his fancy with the supposition that the harbour which Homer describes was actually that of ''Gaeta'' (the ancient Formiæ), and he may there recognise in it the towering rocks, the prominent shores, and the narrow entrance. (''Odyss.'', 10, 80.—''Eustace’s Classical Tour'', vol. 2, p. 367.) According to Strabo (233), Formiæ was a Laconian colony, and its first appellation was Hormiæ, in allusion to the excellent anchorage which its port afforded to vessels. (Compare ''Plin.'', 3, 5.) This place, however, is chiefly interesting from having been long a favourite residence of Cicero, and finally the scene of the tragical event which terminated his existence. He sometimes talks of his retreat here as his Caietan villa (''Ep. ad Att.'', 1, 2, and 3), but more commonly terms it his Formianum. He appears to have resided there during the most turbulent part of the civil war between Cæsar and Pompey; for, in one of his letters to Atticus (7, 8), he mentions a long conference he held with the latter at this place, and from which he inferred that no alternative was left but that of war. In the reign of Augustus we find Formiæ distinguished as the birthplace and residence of Mamurra, a Roman senator of enormous wealth: hence the appellation by which Horace designates it in the narrative of his journey to Brundisium, “''In'' Mamurrarum ''lassi deinde'' urbe ''manemus'',” &c. (''Sat.'', 1, 5, 37.) The retirement and ease which this delightful spot afforded is well described by Martial (''Ep.'', 10, 30). The Formian hills are often extolled for the superior wine which they produced. (''Horat.'', ''Od.'', 1, 20.—''Id. ibid.'', 3, 16.) The modern name of Formiæ is ''Mola di Gaeta''. (''Cramer’s Ancient Italy'', vol. 2, p. 125.)\n\n{{sc|Formiānum}}, a villa of Cicero near Formiæ, near which the orator was assassinated. (''Vid.'' Formiæ.)\n\n{{sc|Formĭo}}, a small river of Venetia, now the ''Risano'', considered before the reign of Augustus as the boundary of Italy towards its northeastern extremity; but, when Histria was included in Cisalpine Gaul, this limit was removed to the little river Arsia. (''Plin.'', 3, 18.)\n\n{{sc|Fortūna}} (in Greek Τύχη), the Goddess of Fortune, or that unseen power which was believed to exercise such arbitrary dominion over human affairs. By Hesiod and by one of the Homeridæ (''Theog.'', 260.—''Hom.'', ''Hymn. ad Cer.'', 420) she is classed among the Ocean-nymphs. Pindar in one place (''Ol.'', 13, 1) calls her “the child of Jupiter Eleutherius;” elsewhere he says that she is one of the Destinies. (''Frag.'', ''Incert.'', 75.) Alcman called her the sister of Law and Persuasion, and daughter of Forethought (Προμήθεια.—''Ap. Plut. de Fort. Rom.'', 4). In her temple at Thebes Fortune held Wealth (Πλοῦτος) in her arms, whether as mother or nurse was uncertain. (''Pausan.'', 9, 16.) The image of this goddess made by Bupalus for the people of Smyrna had a hemisphere (πόλος) on its head, and a horn of Amalthæa in its hand. (''Pausan.'', 4, 30, 6.—Compare ''Siebelis, ad Pausan.'', 2, 10, 4.) The Goddess Fortune was, however, of much greater importance in the eyes of the Italians than in those of the Greeks. Under the name of Nortia she was adored in Etruria. She was also worshipped at Antium, where she had a splendid temple, at Præneste, and elsewhere. At Rome there were two temples to her, both ascribed to Servius Tullius, the one of ''Bona'' or ''Virgo Fortuna'', the other of ''Fors Fortuna''. (''Ovid'', ''Fast.'', 6, 569, ''seqq.''—''Keightley'', ''ad loc.''—''Id.'', ''Mythology'', p. 202, 533.)\n\n{{sc|Fortunātæ Insulæ}}, islands lying off the western coast of Africa, and deriving their name from their remarkable beauty, and the abundance of all things desirable which they were supposed to contain. Their climate was one continual spring, their soil was covered<noinclude><references/></noinclude>"
+}

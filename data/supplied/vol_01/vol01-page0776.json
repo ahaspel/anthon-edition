@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 776,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n775",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n775",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1387,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     119,
+     0,
+     2716,
+     161
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     119,
+     159,
+     1345,
+     1223
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     119,
+     1223,
+     1345,
+     1927
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     119,
+     1927,
+     1345,
+     2899
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     119,
+     2899,
+     1345,
+     3598
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     119,
+     3598,
+     1345,
+     4416
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     161,
+     2716,
+     1223
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     1223,
+     2716,
+     2301
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     2301,
+     2716,
+     3376
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     3376,
+     2716,
+     4416
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUC||LUCIANUS.}}",
+   "c1s1": "whose offerings to Minerva were still to be seen in the temple of that goddess in the time of Strabo (294). Luceria was the first Apulian city which the Romans appear to have been solicitous to possess; and though it was long an object of contention with the Samnites, they finally secured their conquest and sent a colony there, A.U.C. 440. (''Liv.'', 9, 2.—''Diod. Sic.'', 18.—''Vell. Paterc.'', 1, 14.) We find Luceria afterward enumerated among those cities which remained most firm in their allegiance to Rome during the invasion of Hannibal. (''Liv.'', 27, 10.—''Polyb.'', 3, 88.) In the civil wars of Pompey and Cæsar, Luceria is mentioned by Cicero as a place which the former was anxious to retain, and where he invited Cicero to join him. (''Ep. ad Att.'', 8, 1.—''Cæs.'', ''Bell. Civ.'', 1, 24.) It seems to have been noted for the excellence of its wool, a property, indeed, which, according to Strabo (284), was common to the whole of Apulia. This place still retains its ancient site under the modern",
+   "c1s2": "name of ''Lucera.'' (''Cramer’s Anc. Italy'', vol. 2, p. 285, ''seqq''.)\n\n{{sc|Lucĕres}}, the third of the three original tribes at Rome. These three original tribes were the Ramnenses or Ramnes, the Tatienses or Titienses, and the Luceres. (''Vid.'' Roma.)\n\n{{sc|Luciānus}}, a celebrated Greek writer, born at Samosata in Syria. The period when he flourished is uncertain. Suidas, who is the only ancient writer that makes mention of him, informs us that he lived in the time of Trajan, and also before that prince (λέγεται δὲ γενέσθαι ἐπὶ τοῦ Καίσαρος Τραϊανοῦ, καὶ ἐπέκεινα). This, however, Vossius denies to be correct. (''Hist.''",
+   "c1s3": "''Gr.'', 2, 15.) The same Suidas also states, that, after having followed the profession of an advocate at Antioch with little success, he turned his attention to literary composition; and that he was finally torn to pieces by dogs, which this writer considers a well-merited punishment for his impiety in attacking the Christian religion. Lucian himself, however (''Reviv.'', § 29), assigns as the reason for his quitting the profession of an advocate, his disgust at the fraud and chicanery of the lawyers of the day; and as for the story of his death, we may safely pronounce it a pious falsehood. In a dissertation on Isidorus of Charax, Dodwell endeavours to prove that Lucian was born A.D. 135; which will coincide, in some degree, with the opinion of Hemsterhuys, who (''Præf. ad Jul. Poll.'') places him under the Antonines and Commodus. Vossius also (''l. c.'') makes him a contemporary of Athenæus, who lived under Marcus Aurelius, and Isonius",
+   "c1s4": "(''Script. Hist. Phil'', 3, 10, p. 60) inclines to the same opinion, considering him as contemporary with Demonax, who flourished under Antoninus Pius and his successor. Reitz (''De Ætate'', &c , ''Luciani'', p. 63.—''Op.'', ''ed. Hemst.'', vol. 1), agreeing in opinion with Hemsterhuys, places him under the Antonines and Commodus, and makes him to have lived from 120 B.C. until 200.—Destined at first, by his father, who was in humble circumstances, to the profession of a sculptor, he was placed with that view under the instruction of his uncle. But, becoming soon disgusted with the employment, he turned his attention to literature, and travelled into Asia Minor and Greece, in the latter",
+   "c1s5": "of which countries he was present, according to the computation of Dodwell, at the celebration of the 233d, 234th, and 235th Olympiads (A.D. 157, 161, 165), answering to the 22d, 26th, and 30th years of his age. In his 29th year he appears to have heard historical lectures in Ionia. His principal place of residence while in this country was the city of Ephesus. Whether Lucian entered upon the profession of an advocate before or after this period is not clearly ascertained: the latter is perhaps the more correct opinion. Antioch was the scene of his labours in this new vocation; but he soon became disgusted with forensic pursuits, and turned his attention to others of a more purely",
+   "c2s1": "rhetorical nature. Eloquence applied to sophistic declamations and improvisaziones, if we may be allowed the expression, opened at this time the surest path to fortune and fame. The sophists were constantly engaged in travelling to and fro among the great cities: they announced a discourse as an itinerant musician at the present day would announce a concert; and people flocked from all quarters to hear and see them, and to pay liberally for the harmonious and polished periods with which their ears were gratified. Lucian yielded to the fashion of the day, and abandoned the bar for the tribune. He again directed his thoughts to travel, and visited Asia, Greece, and particularly Gaul, in which last-mentioned country he settled for a time as a teacher of rhetoric, and soon obtained great celebrity and a numerous school. He appears to have remained in Gaul till he was about forty, when he gave up the profession of rhetoric, after having acquired considerable wealth. On his return from Gaul he",
+   "c2s2": "visited Italy, and paints in vivid colours, in his “Nigrinus,” the corruption of the capital. During the remainder of his life we find him travelling about from place to place, and visiting successively Macedonia, Cappadocia, Paphlagonia, and Bithynia. The greater part of his time, however, was passed in Athens, where he lived on terms of the greatest intimacy with Demonax, a philosopher of great celebrity. Having here made the study of man his particular object, we find him embracing no one of the systems then in vogue, but following, as far as he could bc said to have followed any sect, the tenets of the school of Epicurus. In his old age he obtained from Marcus Aurelius an honourable employment in Egypt. Some make him to have been placed over a part of this province; but it appears more probable that he was appointed register to one of the higher tribunals. He died at a very advanced age.—What distinguishes Lucian as a writer is a genius eminently satirical, a brilliancy of thought, and a larger share of humour than any other author of",
+   "c2s3": "antiquity, with the exception, perhaps, of Aristophanes and Horace. His irony spares no folly and no prejudice on the part of his contemporaries, but wages against their failings a continual warfare. The writings of Lucian very rarely betray any marks of the decline of taste which characterized the period in which he is said to have lived. His style, formed by the study of the best models, and especially of Aristophanes, would never lead us to suspect that he was a native of the distant province of northern Syria: it is as pure, as elegant, and as Attic as if he had flourished in the classic periods of Grecian literature, and the defects of the age in which he lived merely show themselves in the desire to coin new expressions, and to divert others from their more ancient and legitimate meaning; faults from which he has not been able to save himself, although he ridicules them in one of his own productions, the “Lexiphanes.” Neither has he been always able to resist the inclination of adorning his style with the tinsel of quotations and phrases bor-",
+   "c2s4": "rowed from the ancient poets and historians, and frequently misplaced. The greater part of his productions have the dialogue form; but they are not, like the dialogues of Plato, dissertations put into the mouth of interlocutors, merely to destroy the monotonous uniformity of a continued discourse. The dialogues of Lucian are true conversations; they are in every sense dramatic. He says himself (Δὶς κατηγ., c. 33) that he has restored dialogue to earth, after it had been lost in the regions of the clouds; and that, despoiling it of its tragic garb, he has brought it in contact with pleasantry and the comic muse.—The subjects on which he treats are various and interesting: history, philosophy, and all the sciences furnish him with materials. Lucian may, in fact, be regarded as the Aristophanes of his age, and, like the great comic poet, he had recourse to raillery and satire to accomplish the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15129,
+    "output_tokens": 3539,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUC||LUCIANUS.}}</noinclude>whose offerings to Minerva were still to be seen in the temple of that goddess in the time of Strabo (294). Luceria was the first Apulian city which the Romans appear to have been solicitous to possess; and though it was long an object of contention with the Samnites, they finally secured their conquest and sent a colony there, A.U.C. 440. (''Liv.'', 9, 2.—''Diod. Sic.'', 18.—''Vell. Paterc.'', 1, 14.) We find Luceria afterward enumerated among those cities which remained most firm in their allegiance to Rome during the invasion of Hannibal. (''Liv.'', 27, 10.—''Polyb.'', 3, 88.) In the civil wars of Pompey and Cæsar, Luceria is mentioned by Cicero as a place which the former was anxious to retain, and where he invited Cicero to join him. (''Ep. ad Att.'', 8, 1.—''Cæs.'', ''Bell. Civ.'', 1, 24.) It seems to have been noted for the excellence of its wool, a property, indeed, which, according to Strabo (284), was common to the whole of Apulia. This place still retains its ancient site under the modern name of ''Lucera.'' (''Cramer’s Anc. Italy'', vol. 2, p. 285, ''seqq''.)\n\n{{sc|Lucĕres}}, the third of the three original tribes at Rome. These three original tribes were the Ramnenses or Ramnes, the Tatienses or Titienses, and the Luceres. (''Vid.'' Roma.)\n\n{{sc|Luciānus}}, a celebrated Greek writer, born at Samosata in Syria. The period when he flourished is uncertain. Suidas, who is the only ancient writer that makes mention of him, informs us that he lived in the time of Trajan, and also before that prince (λέγεται δὲ γενέσθαι ἐπὶ τοῦ Καίσαρος Τραϊανοῦ, καὶ ἐπέκεινα). This, however, Vossius denies to be correct. (''Hist. Gr.'', 2, 15.) The same Suidas also states, that, after having followed the profession of an advocate at Antioch with little success, he turned his attention to literary composition; and that he was finally torn to pieces by dogs, which this writer considers a well-merited punishment for his impiety in attacking the Christian religion. Lucian himself, however (''Reviv.'', § 29), assigns as the reason for his quitting the profession of an advocate, his disgust at the fraud and chicanery of the lawyers of the day; and as for the story of his death, we may safely pronounce it a pious falsehood. In a dissertation on Isidorus of Charax, Dodwell endeavours to prove that Lucian was born A.D. 135; which will coincide, in some degree, with the opinion of Hemsterhuys, who (''Præf. ad Jul. Poll.'') places him under the Antonines and Commodus. Vossius also (''l. c.'') makes him a contemporary of Athenæus, who lived under Marcus Aurelius, and Isonius (''Script. Hist. Phil'', 3, 10, p. 60) inclines to the same opinion, considering him as contemporary with Demonax, who flourished under Antoninus Pius and his successor. Reitz (''De Ætate'', &c , ''Luciani'', p. 63.—''Op.'', ''ed. Hemst.'', vol. 1), agreeing in opinion with Hemsterhuys, places him under the Antonines and Commodus, and makes him to have lived from 120 B.C. until 200.—Destined at first, by his father, who was in humble circumstances, to the profession of a sculptor, he was placed with that view under the instruction of his uncle. But, becoming soon disgusted with the employment, he turned his attention to literature, and travelled into Asia Minor and Greece, in the latter of which countries he was present, according to the computation of Dodwell, at the celebration of the 233d, 234th, and 235th Olympiads (A.D. 157, 161, 165), answering to the 22d, 26th, and 30th years of his age. In his 29th year he appears to have heard historical lectures in Ionia. His principal place of residence while in this country was the city of Ephesus. Whether Lucian entered upon the profession of an advocate before or after this period is not clearly ascertained: the latter is perhaps the more correct opinion. Antioch was the scene of his labours in this new vocation; but he soon became disgusted with forensic pursuits, and turned his attention to others of a more purely rhetorical nature. Eloquence applied to sophistic declamations and improvisaziones, if we may be allowed the expression, opened at this time the surest path to fortune and fame. The sophists were constantly engaged in travelling to and fro among the great cities: they announced a discourse as an itinerant musician at the present day would announce a concert; and people flocked from all quarters to hear and see them, and to pay liberally for the harmonious and polished periods with which their ears were gratified. Lucian yielded to the fashion of the day, and abandoned the bar for the tribune. He again directed his thoughts to travel, and visited Asia, Greece, and particularly Gaul, in which last-mentioned country he settled for a time as a teacher of rhetoric, and soon obtained great celebrity and a numerous school. He appears to have remained in Gaul till he was about forty, when he gave up the profession of rhetoric, after having acquired considerable wealth. On his return from Gaul he visited Italy, and paints in vivid colours, in his “Nigrinus,” the corruption of the capital. During the remainder of his life we find him travelling about from place to place, and visiting successively Macedonia, Cappadocia, Paphlagonia, and Bithynia. The greater part of his time, however, was passed in Athens, where he lived on terms of the greatest intimacy with Demonax, a philosopher of great celebrity. Having here made the study of man his particular object, we find him embracing no one of the systems then in vogue, but following, as far as he could bc said to have followed any sect, the tenets of the school of Epicurus. In his old age he obtained from Marcus Aurelius an honourable employment in Egypt. Some make him to have been placed over a part of this province; but it appears more probable that he was appointed register to one of the higher tribunals. He died at a very advanced age.—What distinguishes Lucian as a writer is a genius eminently satirical, a brilliancy of thought, and a larger share of humour than any other author of antiquity, with the exception, perhaps, of Aristophanes and Horace. His irony spares no folly and no prejudice on the part of his contemporaries, but wages against their failings a continual warfare. The writings of Lucian very rarely betray any marks of the decline of taste which characterized the period in which he is said to have lived. His style, formed by the study of the best models, and especially of Aristophanes, would never lead us to suspect that he was a native of the distant province of northern Syria: it is as pure, as elegant, and as Attic as if he had flourished in the classic periods of Grecian literature, and the defects of the age in which he lived merely show themselves in the desire to coin new expressions, and to divert others from their more ancient and legitimate meaning; faults from which he has not been able to save himself, although he ridicules them in one of his own productions, the “Lexiphanes.” Neither has he been always able to resist the inclination of adorning his style with the tinsel of quotations and phrases borrowed from the ancient poets and historians, and frequently misplaced. The greater part of his productions have the dialogue form; but they are not, like the dialogues of Plato, dissertations put into the mouth of interlocutors, merely to destroy the monotonous uniformity of a continued discourse. The dialogues of Lucian are true conversations; they are in every sense dramatic. He says himself (Δὶς κατηγ., c. 33) that he has restored dialogue to earth, after it had been lost in the regions of the clouds; and that, despoiling it of its tragic garb, he has brought it in contact with pleasantry and the comic muse.—The subjects on which he treats are various and interesting: history, philosophy, and all the sciences furnish him with materials. Lucian may, in fact, be regarded as the Aristophanes of his age, and, like the great comic poet, he had recourse to raillery and satire to accomplish the<noinclude><references/></noinclude>"
+}

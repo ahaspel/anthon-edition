@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 542,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n541",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n541",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1418,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     2,
+     2716,
+     193
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     192,
+     1436,
+     1254
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1254,
+     1436,
+     2337
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2337,
+     1436,
+     3357
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3357,
+     1436,
+     4369
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     193,
+     2716,
+     1147
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     1147,
+     2716,
+     1740
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     1740,
+     2716,
+     2820
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     2820,
+     2716,
+     3889
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     3889,
+     2716,
+     4369
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|FRO||FUL}}",
+   "c1s1": "he was succeeded by Pliny. Frontinus wrote a work on the Roman aqueducts, and another on military stratagems. The former of these, to which the copyists of the middle ages have given the barbarous title of “''De aquæductibus urbis Romæ Commentarius'',” is written in an easy style, but without the least elegance. It is important, however, for archæology, since we find in it a detailed history of those remarkable monuments, the aqueducts of Rome. As regards the title of the work, it may be remarked, that the term ''aquæductus'' does not appear in the treatise itself: and an old edition gives as the superscription, “''De Aquis, quæ in Urbem influunt, libellus mirabilis.''” The other work, entitled “''Stratagematicon libri IV.'',” is partly of a military and partly of an historical character; it is a mere compilation, sometimes written with great negligence, especially in the historical part. Still, even in an historical point of view, the work is not without interest, since it contains some particulars which",
+   "c1s2": "are not to be found in the other historians that have come down to us. To Frontinus are ascribed other productions, which are, however, of a later age. One is entitled “''De Re Agraria'',” or “''De Agrorum Qualitate'';” the others, “''De Limitibus''” and “''De Coloniis''.” The last two are merely fragments, and their authors lived after the time of the Antonines, who are mentioned in them. The best edition of Frontinus is that of Oudendorp, ''Lugd. Bat.'', 1779, 8vo. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 671, ''seqq.'')\n\n{{sc|Fronto}}, I. a Latin writer, born at Cirta, in Africa, of an Italian family. After studying in his own country, he came to Rome in the reign of Hadrian, and acquired great reputation as a rhetorician and grammarian. Antoninus Pius appointed him preceptor to his two adopted sons Marcus Aurelius and Lucius Verus, whose confidence and affection he gained, as is proved by their letters. After being consul, Fronto was appointed to a government in Asia, which his bad health prevented him from filling. His learning and his in-",
+   "c1s3": "structive conversation are mentioned with praise by Aulus Gellius, the historian Appian, and others of his contemporaries. He died in the reign of Marcus Aurelius, at an advanced age. (''Klügling'', ''Suppl. ad. Harles. Notit. Brev.'', p. 320.—''Mai'', ''Comment. præv.'', § iv., ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 595.)—Until of late years we had nothing of Fronto’s works, except fragments of his treatise “''De Differentia Verborum'',” being a vocabulary of the so-called synonyms. But in 1815, Angelo Mai having discovered in the Ambrosian Library at Milan a palimpsest MS., on which had been originally written some letters of Fronto to his two pupils, deciphered the text wherever the writing was not entirely obliterated, and published it with notes. It happened, by singular good fortune, that Mai, being some years after appointed librarian of the Vatican, discovered in another palimpsest volume another part of Fronto’s letters, with the answers of Marcus Aurelius and Verus. Both the volumes came",
+   "c1s4": "originally from the monastery of St. Columbanus, at Bobbio, the monks having written them over with the Acts of the First Council of Chalcedon. It happened, that one of the volumes was transferred to Milan, and the other to Rome. Mai published the whole in a new edition, entitled, “''M. Cornelii Frontonis et M. Aurelii imperatoris epistulæ; L. Veri et Antonini Pii et Appiani epistularum reliquiæ: Fragmenta Frontonis et Scripta Grammatica'', 8vo, ''Rom.'', 1823.” These letters are very valuable, as throwing additional light on the age of the Antonines, confirming what we know of the excellent character of Marcus Aurelius, and also showing his colleague Verus in a more favourable light than he had been viewed in before. The affectionate manner in which both emperors continue to address their former preceptor is very touching. Two or three short epistles of Antoninus Pius are also interesting. There are, besides, many letters",
+   "c2s1": "of Fronto to various friends, a few of which are in Greek. (''Encycl. Us. Knowl.'', vol. 10, p. 498.)—II. A native of Emesa, a rhetorician, who lived at Rome in the time of Alexander Severus. He taught eloquence also at Athens, and was the rival of the first Philostratus. The critic Longinus was his nephew. He wrote various works, of which only a few fragments remain. (''Suid.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 204.)\n\n{{sc|Frusĭno}}, a city of Latium, now ''Frosinone'', situate on the river Cosa. (''Strabo'', 238.) This place was deprived by Rome of its territory for having incited the Hernici to war, A.U.C. 450. Frontinus names it among the colonies, and Festus among the præfecturæ.\n\n{{sc|Fucĭnus}}, a lake of Italy, in the country of the Marsi, now sometimes called ''Lago Fucino'', but more commonly ''Lago di Celano''. It is of considerable extent,",
+   "c2s2": "being not less than forty miles in circumference. As it was subject to inundation (''Strabo'', 241), Julius Cæsar, it appears, had intended to find a vent for its waters (''Sueton.'', ''Vit. Cæs.'', 44), but this design was not carried into execution till the reign of Claudius. After a continued labour of three years, during which 30,000 men were constantly employed, a canal of three miles in length was carried through a mountain from the lake to the river Liris. On its completion, the splendid but sanguinary show of a real ''naumachia'' was exhibited on the lake in the presence of Claudius and",
+   "c2s3": "Agrippina, and a numerous retinue, while the surrounding hills were thronged with the population of the neighbouring country. The reader will find these events fully detailed in Suetonius (''Vit. Claud.'', 20), Tacitus (''Annal.'', 12, 56), and Dio Cassius (60, 11). Hadrian afterward is said to have repaired this work of Claudius. (''Æl.'', ''Spart.'', ''Vit. Hadr.'') Considerable remains of this undertaking of Claudius are yet to be seen between ''Avezzano'' and ''Lugo''. (Consult ''Fabretti'', ''Dissert. de Emissario Lacus Fucini.''—''Romanelli'', vol. 3, p. 194.—''Cramer’s Ancient Italy'', vol. 1, p. 328.)\n\n{{sc|Fulvĭa Gens}}, an illustrious family at Rome, the branches of which were those of Curvus, Nobilior, Flaccus, Pætinus, Maximus, Centumalus, &c.\n\n{{sc|Fulvĭa}}, I. a female of good family, but licentious principles. She disclosed to Cicero the details of the conspiracy of Catiline, which she had learned from Quintus Curius. (''Sall.'', ''Cat.'', c. 23.)—II. A bold, ambitious woman, at first the wife of Clodius the tur-",
+   "c2s4": "bulent tribune, and, after his death, of Marcus Antonius the triumvir. She first came into notice on the assassination of Clodius, when, having caused the corpse to be brought into the vestibule of her dwelling, and having assembled the populace, she caused, by her tears and language, a violent sedition. Some years after this, on having become the spouse of Antony, she took an active part in the proscriptions of her husband, and is said to have even sacrificed to her own vengeance several individuals who had given her offence. After the head of Cicero was brought to Antony, she took it on her knees, broke forth into cowardly insult of the character of the deceased, and then, with fiendish malice, pierced the tongue with her golden bodkin. Having been left at Rome by Antony during the war against Brutus and Cassius, she became all powerful in that city, named the prætors at her own pleasure, sold the government of the provinces, and even decreed a triumph to Lucius, the brother of Antony, who had no claim whatever to one.",
+   "c2s5": "When, after the battle of Philippi, Antony had passed into the East to regulate affairs in that quarter, Fulvia, irritated by his intercourse with Cleopatra, tried to induce Octavius to take up arms against him. Not succeeding in this, she took them up against Octavius himself, in conjunction with her brother-in-law Lucius, who now professed open opposition to the illegal power of the Triumvirate. After very bold and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15789,
+    "output_tokens": 3388,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|FRO||FUL}}</noinclude>he was succeeded by Pliny. Frontinus wrote a work on the Roman aqueducts, and another on military stratagems. The former of these, to which the copyists of the middle ages have given the barbarous title of “''De aquæductibus urbis Romæ Commentarius'',” is written in an easy style, but without the least elegance. It is important, however, for archæology, since we find in it a detailed history of those remarkable monuments, the aqueducts of Rome. As regards the title of the work, it may be remarked, that the term ''aquæductus'' does not appear in the treatise itself: and an old edition gives as the superscription, “''De Aquis, quæ in Urbem influunt, libellus mirabilis.''” The other work, entitled “''Stratagematicon libri IV.'',” is partly of a military and partly of an historical character; it is a mere compilation, sometimes written with great negligence, especially in the historical part. Still, even in an historical point of view, the work is not without interest, since it contains some particulars which are not to be found in the other historians that have come down to us. To Frontinus are ascribed other productions, which are, however, of a later age. One is entitled “''De Re Agraria'',” or “''De Agrorum Qualitate'';” the others, “''De Limitibus''” and “''De Coloniis''.” The last two are merely fragments, and their authors lived after the time of the Antonines, who are mentioned in them. The best edition of Frontinus is that of Oudendorp, ''Lugd. Bat.'', 1779, 8vo. (''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 671, ''seqq.'')\n\n{{sc|Fronto}}, I. a Latin writer, born at Cirta, in Africa, of an Italian family. After studying in his own country, he came to Rome in the reign of Hadrian, and acquired great reputation as a rhetorician and grammarian. Antoninus Pius appointed him preceptor to his two adopted sons Marcus Aurelius and Lucius Verus, whose confidence and affection he gained, as is proved by their letters. After being consul, Fronto was appointed to a government in Asia, which his bad health prevented him from filling. His learning and his instructive conversation are mentioned with praise by Aulus Gellius, the historian Appian, and others of his contemporaries. He died in the reign of Marcus Aurelius, at an advanced age. (''Klügling'', ''Suppl. ad. Harles. Notit. Brev.'', p. 320.—''Mai'', ''Comment. præv.'', § iv., ''seqq.''—''Bähr'', ''Gesch. Röm. Lit.'', vol. 1, p. 595.)—Until of late years we had nothing of Fronto’s works, except fragments of his treatise “''De Differentia Verborum'',” being a vocabulary of the so-called synonyms. But in 1815, Angelo Mai having discovered in the Ambrosian Library at Milan a palimpsest MS., on which had been originally written some letters of Fronto to his two pupils, deciphered the text wherever the writing was not entirely obliterated, and published it with notes. It happened, by singular good fortune, that Mai, being some years after appointed librarian of the Vatican, discovered in another palimpsest volume another part of Fronto’s letters, with the answers of Marcus Aurelius and Verus. Both the volumes came originally from the monastery of St. Columbanus, at Bobbio, the monks having written them over with the Acts of the First Council of Chalcedon. It happened, that one of the volumes was transferred to Milan, and the other to Rome. Mai published the whole in a new edition, entitled, “''M. Cornelii Frontonis et M. Aurelii imperatoris epistulæ; L. Veri et Antonini Pii et Appiani epistularum reliquiæ: Fragmenta Frontonis et Scripta Grammatica'', 8vo, ''Rom.'', 1823.” These letters are very valuable, as throwing additional light on the age of the Antonines, confirming what we know of the excellent character of Marcus Aurelius, and also showing his colleague Verus in a more favourable light than he had been viewed in before. The affectionate manner in which both emperors continue to address their former preceptor is very touching. Two or three short epistles of Antoninus Pius are also interesting. There are, besides, many letters of Fronto to various friends, a few of which are in Greek. (''Encycl. Us. Knowl.'', vol. 10, p. 498.)—II. A native of Emesa, a rhetorician, who lived at Rome in the time of Alexander Severus. He taught eloquence also at Athens, and was the rival of the first Philostratus. The critic Longinus was his nephew. He wrote various works, of which only a few fragments remain. (''Suid.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 204.)\n\n{{sc|Frusĭno}}, a city of Latium, now ''Frosinone'', situate on the river Cosa. (''Strabo'', 238.) This place was deprived by Rome of its territory for having incited the Hernici to war, A.U.C. 450. Frontinus names it among the colonies, and Festus among the præfecturæ.\n\n{{sc|Fucĭnus}}, a lake of Italy, in the country of the Marsi, now sometimes called ''Lago Fucino'', but more commonly ''Lago di Celano''. It is of considerable extent, being not less than forty miles in circumference. As it was subject to inundation (''Strabo'', 241), Julius Cæsar, it appears, had intended to find a vent for its waters (''Sueton.'', ''Vit. Cæs.'', 44), but this design was not carried into execution till the reign of Claudius. After a continued labour of three years, during which 30,000 men were constantly employed, a canal of three miles in length was carried through a mountain from the lake to the river Liris. On its completion, the splendid but sanguinary show of a real ''naumachia'' was exhibited on the lake in the presence of Claudius and Agrippina, and a numerous retinue, while the surrounding hills were thronged with the population of the neighbouring country. The reader will find these events fully detailed in Suetonius (''Vit. Claud.'', 20), Tacitus (''Annal.'', 12, 56), and Dio Cassius (60, 11). Hadrian afterward is said to have repaired this work of Claudius. (''Æl.'', ''Spart.'', ''Vit. Hadr.'') Considerable remains of this undertaking of Claudius are yet to be seen between ''Avezzano'' and ''Lugo''. (Consult ''Fabretti'', ''Dissert. de Emissario Lacus Fucini.''—''Romanelli'', vol. 3, p. 194.—''Cramer’s Ancient Italy'', vol. 1, p. 328.)\n\n{{sc|Fulvĭa Gens}}, an illustrious family at Rome, the branches of which were those of Curvus, Nobilior, Flaccus, Pætinus, Maximus, Centumalus, &c.\n\n{{sc|Fulvĭa}}, I. a female of good family, but licentious principles. She disclosed to Cicero the details of the conspiracy of Catiline, which she had learned from Quintus Curius. (''Sall.'', ''Cat.'', c. 23.)—II. A bold, ambitious woman, at first the wife of Clodius the turbulent tribune, and, after his death, of Marcus Antonius the triumvir. She first came into notice on the assassination of Clodius, when, having caused the corpse to be brought into the vestibule of her dwelling, and having assembled the populace, she caused, by her tears and language, a violent sedition. Some years after this, on having become the spouse of Antony, she took an active part in the proscriptions of her husband, and is said to have even sacrificed to her own vengeance several individuals who had given her offence. After the head of Cicero was brought to Antony, she took it on her knees, broke forth into cowardly insult of the character of the deceased, and then, with fiendish malice, pierced the tongue with her golden bodkin. Having been left at Rome by Antony during the war against Brutus and Cassius, she became all powerful in that city, named the prætors at her own pleasure, sold the government of the provinces, and even decreed a triumph to Lucius, the brother of Antony, who had no claim whatever to one. When, after the battle of Philippi, Antony had passed into the East to regulate affairs in that quarter, Fulvia, irritated by his intercourse with Cleopatra, tried to induce Octavius to take up arms against him. Not succeeding in this, she took them up against Octavius himself, in conjunction with her brother-in-law Lucius, who now professed open opposition to the illegal power of the Triumvirate. After very bold and<noinclude><references/></noinclude>"
+}

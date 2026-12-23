@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 970,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n969",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n969",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1297,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     162,
+     3,
+     2683,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     162,
+     204,
+     1364,
+     1268
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     162,
+     1268,
+     1364,
+     2340
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     162,
+     2340,
+     1364,
+     3370
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     162,
+     3370,
+     1364,
+     4381
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     223,
+     2683,
+     1317
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     1317,
+     2683,
+     2399
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     2399,
+     2683,
+     3479
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     3479,
+     2683,
+     4381
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OVIDIUS.||OVIDIUS.}}",
+   "c1s1": "sun’s course in the zodiac, and with the rising or setting of the stars. A book is assigned to each month, but the work concludes with June. The six other books, which would have completed the Roman calendar, may have perished during the middle ages; but it seems more probable that they never were written. No ancient author or grammarian quotes a single phrase or word from any of the last six books of the ''Fasti''; and, in some lines of the ''Tristia'' (2, 549, ''seqq.''), the author himself informs us that the composition had been interrupted. This subject itself does not afford much scope for the display of poetic genius. Its arrangement was prescribed by the series of the festivals, while the proper names, which required to be so often introduced, and the chronological researches, were alike unfavourable to the harmony of versification. The ''Fasti'', however, is a work highly esteemed by the learned on account of the antiquarian knowledge which may be derived from it. The author has",
+   "c1s2": "poured a rich and copious erudition over the steril indications of the calendar, he has traced mythological worship to its source, and explained many of the mysteries of that theology which peopled all nature with divinities. Even Scaliger, whose opinions are generally so unfavourable to Ovid, admits the ancient and extensive erudition displayed in the ''Fasti''. (''Poet.'', 6, 7.) In particular, much mythological information may be obtained from it as to the points in which the superstitions and rites of the Romans differed from those of the Greeks, and also the manner in which they were blended. “The account,” says Gibbon, “of the different etymologies of the month of May, is curious and well expressed. We may distinguish in it an Oriental allegory, a Greek fable, and a Roman tradition.” Some truths concerning the ancient history of Rome may be also elicited from the ''Fasti''. It may appear absurd to appeal to a poet in preference or contradiction to annalists and chroniclers; but it must be recollected, that these annalists themselves originally obtained many of",
+   "c1s3": "their facts from poetical tradition. Ovid, besides, had studied the Registers of the Pontifex Maximus, which are now lost, and which recorded, along with religious observances, many historical events. Occasional light may therefore be thrown by the ''Fasti'' of Ovid on some of the most ancient and dubious points of Roman story. For example, our poet completely vindicates Romulus from the charge of having slain his brother in a momentary transport of passion. Remus was legally sentenced to death, in consequence of having violated a salutary law enacted by the founder of Rome, and which, in an infant state, it was requisite to maintain inviolably.—The circumstance of the melancholy exile of Ovid gave occasion to the last of his works, the ''Tristia'', and the ''Epistolæ e Ponto''. The first book of the Tristia, containing ten elegies, was written by Ovid at sea, during his perilous voyage from Rome to Pontus. (''Tristia'', 1, 1, 42.—''Ibid.'', 1, 10.) It may be doubted, however, whether this, which is",
+   "c1s4": "the generally received opinion, will hold good with respect to all the elegies of the first book. He speaks in the sixth of copies of his ''Metamorphoses'' being circulated at Rome, and it is not likely that he could receive this intelligence while on his way to Pontus. The first book is chiefly occupied with detailing the occurrences at his departure from the capital, the storms he encountered, and the places he saw in the course of his navigation. The remaining four books were composed during the first three years of his gloomy residence at Tomi. In the second book, addressed to Augustus, he apologizes for his former life and writings. In some of the elegies of the third, fourth, and fifth books, he complains to himself of the hard fate he had suffered in being exiled from Italy to the inhospitable shores of the Euxine: in others he exhorts his correspondents at Rome to endeavour to mitigate the anger of Augustus and obtain his recall.",
+   "c2s1": "The names, however, of the friends and patrons whom he addressed are not mentioned (''Tristia'', 1, 4, 7), since, during this time, his relatives and acquaintances were afraid lest they should incur the displeasure of Augustus by holding any communication with the unhappy exile. At the end of three years, this apprehension, which, perhaps, had been all along imaginary, was no longer entertained; and, accordingly, the epistles which he wrote from Pontus during the remainder of his severe sojourn are inscribed with the names of his friends, among whom we find the most distinguished characters of the day. These elegiac epistles differ from the ''Tristia'' merely in the poet’s correspondents being addressed by name, instead of receiving no appellation whatever, or being only mentioned under some private and conventional title. The subjects of the four books of epistles from Pontus are precisely the same with those in the ''Tristia'', complaints of the region to which the poet had been banished, and exhortations to his friends to obtain his recall. From the first line of the",
+   "c2s2": "''Tristia'' to the last of the epistles from Pontus, the lyre of the exiled bard sounds but one continued strain of wailing and complaint. All the melancholy events of his former life are recalled to his recollection, and each dismal circumstance in his present condition is immeasurably deplored. But he speaks of his old age, mortifications, and sorrows with such touching and natural eloquence, and in a tone so truly mournful, that no one can read his plaintive lines without being deeply affected. The only elegies in which Ovid quits even for a moment this tone of complaint, are those where he celebrates the victories of Tiberius in Germany; and the commencement of a poem on the return of spring, which contains the sole lines in the Tristia that give any indication of a mind soothed by the improving season or the reviving charms of nature.—During his exile, Ovid appears to have been much indebted to the kindness and commiseration of the friends whom he had left behind him at Rome. A few, however, with whom he had been bound in ties of the clo-",
+   "c2s3": "sest intimacy, not only neglected him during his banishment, but attempted to despoil him of the patrimony which he still retained by the indulgence of the emperor. The conduct of one who had been his warmest friend in prosperity, and became his bitterest foe in adversity, prompted him, while at Tomi, to dip his pen in the gall of satire, from which, during a long life, he had meritoriously abstained. The friend, now changed to foe, whose altered conduct drove our poet to pen a vehement satire, is generally supposed to have been Hyginus, the celebrated mythograph, and at this time the keeper of the imperial library. Ovid, however, does not name his enemy, but execrates him in his Ibis. Callimachus, having had a quarrel with Apollonius Rhodius, satirized him under the appellation of Ibis, an unclean Egyptian bird, and hence Ovid bestowed it on Hyginus, who, though a native of Spain, had gone in early youth to Egypt, and was brought from Alexandrea to Rome. He had offended our poet by attempting to persuade his wife to accept another hus-",
+   "c2s4": "band, and by soliciting the emperor to confiscate his property, with a view of having it bestowed on himself. The poem which Ovid directed against this selfish and ungrateful friend cannot, perhaps, be properly termed a satire, being a series of curses in the style of the ''Diræ'' of Valerius Cato. They are of such a description that, compared with them, the Anathemas of Ernulphus and the Curse of Kehama may be considered as benedictions.—Besides the works of Ovid which yet remain entire, and which have now been fully enumerated, there are fragments still extant from some poems of which he is reputed to have been the author. The ''Halieuticon'', which is much mutilated, is attributed to Ovid on the authority of the elder Pliny (32, 2), who says that he has told many wonderful things concerning the nature of fishes in his ''Hali''-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 14699,
+    "output_tokens": 2775,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OVIDIUS.||OVIDIUS.}}</noinclude>sun’s course in the zodiac, and with the rising or setting of the stars. A book is assigned to each month, but the work concludes with June. The six other books, which would have completed the Roman calendar, may have perished during the middle ages; but it seems more probable that they never were written. No ancient author or grammarian quotes a single phrase or word from any of the last six books of the ''Fasti''; and, in some lines of the ''Tristia'' (2, 549, ''seqq.''), the author himself informs us that the composition had been interrupted. This subject itself does not afford much scope for the display of poetic genius. Its arrangement was prescribed by the series of the festivals, while the proper names, which required to be so often introduced, and the chronological researches, were alike unfavourable to the harmony of versification. The ''Fasti'', however, is a work highly esteemed by the learned on account of the antiquarian knowledge which may be derived from it. The author has poured a rich and copious erudition over the steril indications of the calendar, he has traced mythological worship to its source, and explained many of the mysteries of that theology which peopled all nature with divinities. Even Scaliger, whose opinions are generally so unfavourable to Ovid, admits the ancient and extensive erudition displayed in the ''Fasti''. (''Poet.'', 6, 7.) In particular, much mythological information may be obtained from it as to the points in which the superstitions and rites of the Romans differed from those of the Greeks, and also the manner in which they were blended. “The account,” says Gibbon, “of the different etymologies of the month of May, is curious and well expressed. We may distinguish in it an Oriental allegory, a Greek fable, and a Roman tradition.” Some truths concerning the ancient history of Rome may be also elicited from the ''Fasti''. It may appear absurd to appeal to a poet in preference or contradiction to annalists and chroniclers; but it must be recollected, that these annalists themselves originally obtained many of their facts from poetical tradition. Ovid, besides, had studied the Registers of the Pontifex Maximus, which are now lost, and which recorded, along with religious observances, many historical events. Occasional light may therefore be thrown by the ''Fasti'' of Ovid on some of the most ancient and dubious points of Roman story. For example, our poet completely vindicates Romulus from the charge of having slain his brother in a momentary transport of passion. Remus was legally sentenced to death, in consequence of having violated a salutary law enacted by the founder of Rome, and which, in an infant state, it was requisite to maintain inviolably.—The circumstance of the melancholy exile of Ovid gave occasion to the last of his works, the ''Tristia'', and the ''Epistolæ e Ponto''. The first book of the Tristia, containing ten elegies, was written by Ovid at sea, during his perilous voyage from Rome to Pontus. (''Tristia'', 1, 1, 42.—''Ibid.'', 1, 10.) It may be doubted, however, whether this, which is the generally received opinion, will hold good with respect to all the elegies of the first book. He speaks in the sixth of copies of his ''Metamorphoses'' being circulated at Rome, and it is not likely that he could receive this intelligence while on his way to Pontus. The first book is chiefly occupied with detailing the occurrences at his departure from the capital, the storms he encountered, and the places he saw in the course of his navigation. The remaining four books were composed during the first three years of his gloomy residence at Tomi. In the second book, addressed to Augustus, he apologizes for his former life and writings. In some of the elegies of the third, fourth, and fifth books, he complains to himself of the hard fate he had suffered in being exiled from Italy to the inhospitable shores of the Euxine: in others he exhorts his correspondents at Rome to endeavour to mitigate the anger of Augustus and obtain his recall. The names, however, of the friends and patrons whom he addressed are not mentioned (''Tristia'', 1, 4, 7), since, during this time, his relatives and acquaintances were afraid lest they should incur the displeasure of Augustus by holding any communication with the unhappy exile. At the end of three years, this apprehension, which, perhaps, had been all along imaginary, was no longer entertained; and, accordingly, the epistles which he wrote from Pontus during the remainder of his severe sojourn are inscribed with the names of his friends, among whom we find the most distinguished characters of the day. These elegiac epistles differ from the ''Tristia'' merely in the poet’s correspondents being addressed by name, instead of receiving no appellation whatever, or being only mentioned under some private and conventional title. The subjects of the four books of epistles from Pontus are precisely the same with those in the ''Tristia'', complaints of the region to which the poet had been banished, and exhortations to his friends to obtain his recall. From the first line of the ''Tristia'' to the last of the epistles from Pontus, the lyre of the exiled bard sounds but one continued strain of wailing and complaint. All the melancholy events of his former life are recalled to his recollection, and each dismal circumstance in his present condition is immeasurably deplored. But he speaks of his old age, mortifications, and sorrows with such touching and natural eloquence, and in a tone so truly mournful, that no one can read his plaintive lines without being deeply affected. The only elegies in which Ovid quits even for a moment this tone of complaint, are those where he celebrates the victories of Tiberius in Germany; and the commencement of a poem on the return of spring, which contains the sole lines in the Tristia that give any indication of a mind soothed by the improving season or the reviving charms of nature.—During his exile, Ovid appears to have been much indebted to the kindness and commiseration of the friends whom he had left behind him at Rome. A few, however, with whom he had been bound in ties of the closest intimacy, not only neglected him during his banishment, but attempted to despoil him of the patrimony which he still retained by the indulgence of the emperor. The conduct of one who had been his warmest friend in prosperity, and became his bitterest foe in adversity, prompted him, while at Tomi, to dip his pen in the gall of satire, from which, during a long life, he had meritoriously abstained. The friend, now changed to foe, whose altered conduct drove our poet to pen a vehement satire, is generally supposed to have been Hyginus, the celebrated mythograph, and at this time the keeper of the imperial library. Ovid, however, does not name his enemy, but execrates him in his Ibis. Callimachus, having had a quarrel with Apollonius Rhodius, satirized him under the appellation of Ibis, an unclean Egyptian bird, and hence Ovid bestowed it on Hyginus, who, though a native of Spain, had gone in early youth to Egypt, and was brought from Alexandrea to Rome. He had offended our poet by attempting to persuade his wife to accept another husband, and by soliciting the emperor to confiscate his property, with a view of having it bestowed on himself. The poem which Ovid directed against this selfish and ungrateful friend cannot, perhaps, be properly termed a satire, being a series of curses in the style of the ''Diræ'' of Valerius Cato. They are of such a description that, compared with them, the Anathemas of Ernulphus and the Curse of Kehama may be considered as benedictions.—Besides the works of Ovid which yet remain entire, and which have now been fully enumerated, there are fragments still extant from some poems of which he is reputed to have been the author. The ''Halieuticon'', which is much mutilated, is attributed to Ovid on the authority of the elder Pliny (32, 2), who says that he has told many wonderful things concerning the nature of fishes in his ''Hali''-<noinclude><references/></noinclude>"
+}

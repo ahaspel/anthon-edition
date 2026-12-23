@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 317,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n316",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n316",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1338,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2580,
+     220
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     220,
+     1353,
+     1152
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1152,
+     1353,
+     2021
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2021,
+     1353,
+     2989
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2989,
+     1353,
+     4070
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4070,
+     1353,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     218,
+     2580,
+     456
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     456,
+     2580,
+     1429
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     1429,
+     2580,
+     2508
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     2508,
+     2580,
+     3427
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3427,
+     2580,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CAR||CARACALLA.}}",
+   "c1s1": "Pelasgian descent. Capua deeply offended them by opening its gates to Hannibal after the victory of Cannæ. The vengeance inflicted by the Romans was of a most fearful nature, when, five years after, the city again fell under their dominion. Most of the senators and principal inhabitants were put to death, the greater part of the remaining citizens were sold into slavery, and by a decree of the senate the Capuani ceased to exist as a people. The city and territory, however, did not become thereupon deserted. A few inhabitants were allowed to remain in the former, and the latter was in a great measure sold by the Romans to the neighbouring communities. Julius Cæsar sent a powerful colony to Capua, and under the emperors it again flourished. But it suffered greatly from the barbarians in a later age; so much so, in fact, that the Bishop Landulfus and the Lombard Count Lando transferred the",
+   "c1s2": "inhabitants to Casilinum, on the Vulturnus, 19 stadia distant. This is the site of modern ''Capua.'' (''Mannert'', ''Geogr.'', vol. 9, pt. 1, p. 701, 766.)\n\n{{sc|Capys}}, I. a Trojan who came with Æneas into Italy, and, according to the common, but erroneous, account, founded the city of Capua. (''Vid.'' Capua.)—II. A son of Assaracus, by a daughter of the Simoïs. He was father of Anchises by Themis. (''Ovid'', ''Fast.'', 4, 33.)\n\n{{sc|Car}}, I. a son of Phoroneus, king of Megara. (''Pausan.'', 1, 40.)—II. A son of Manes, and regarded by the Carians as the patriarch of their race. (''Herod.'', 1, 171.—''Strab.'', 659.)\n\n{{sc|Caracalla}}, Antoninus Bassianus, eldest son of the Emperor Severus. His name Caracalla was derived from a species of Gallic cassock which he was fond of",
+   "c1s3": "wearing; that of Bassianus from his maternal grandfather. Caracalla was born at Lugdunum (''Lyons''), A.D. 188, and appointed by his father his colleague in the government at the age of thirteen years. And yet he is said, even at this early age, to have attempted his father’s life. Severus died A.D. 211, and was succeeded by his two sons Caracalla and Geta. These two brothers bore towards each other, even from infancy, the most inveterate hatred. After a campaign against the Caledonians, they concluded a disgraceful peace. They then wished to divide the empire between them; but their design was opposed by their mother, Julia, and by the principal men in the state, and Caracalla now resolved to get rid of his brother, by causing him to be assassinated. After many unsuccessful attempts, he pretended to desire a reconciliation, and requested his mother to procure him an interview with his brother in her own apartment:",
+   "c1s4": "Geta appeared, and was stabbed in his mother’s arms, A.D. 212, by several centurions, who had received orders to this effect. The prætorian guards were prevailed upon, by rich donations, to proclaim Caracalla sole emperor, and to declare Geta an enemy to the state, and the senate confirmed the nomination of the soldiers. After this, the whole life of Caracalla was only one series of cruelties and acts of extravagant folly. All who had been in any way connected with Geta were put to death, not even their children being spared. The historian Dio Cassius makes the whole number of victims to have amounted to 20,000. (''Dio Cass.'', 77, 4.) Among those who fell in this horrid butchery was the celebrated lawyer Papinian. And yet, after this, by a singular act of contradiction, he not only put to death many of those who had been concerned in the murder of his brother, but even demanded of the senate that he should be enrolled among the gods. His pattern was Sylla, whose tomb he restored and adorned. Like this dictator, he enriched his soldiers with",
+   "c1s5": "the most extravagant largesses which extortion enabled him to furnish. The augmentation of pay received by them is said to have amounted to 280 millions of sesterces a year. As cruel as Caligula and Nero, but weaker than either, he regarded the senate and people",
+   "c2s1": "with equal hatred and contempt. From motives of avarice, he gave all the freemen of the empire the right of citizenship, and was the first who received Egyptians into the senate. Of all his follies, however, the",
+   "c2s2": "greatest was his admiration of Alexander of Macedon. From his infancy he made this monarch his model, and copied him in everything which it was easy to imitate. He had even a Macedonian phalanx of sixteen thousand men, all born in Macedonia, and commanded by officers bearing the same names with those who had served under Alexander. Convinced, moreover, that Aristotle had participated in the conspiracy against the son of Philip, he caused the works of the philosopher to be burned. With equally foolish enthusiasm for Achilles, he made him the object of his deepest veneration. He went to Ilium to visit the grave of Homer’s hero, and poisoned his favourite freedman named Festus, to imitate Achilles in his grief for Patroclus. His conduct in his campaigns in Gaul, where he committed all sorts of cruelties, was still more degrading. He crossed over the Rhine into the countries of the Catti and Alemanni. The Catti defeated",
+   "c2s3": "him, and permitted him to repass the river only on condition of paying them a large sum of money. He next marched through the land of the Alemanni as an ally, and built several fortifications. He then called together the young men of the tribe, as if he intended to take them into his service, and caused his own troops to surround them and cut them in pieces. For this barbarous exploit he assumed the surname of ''Alemannicus.'' In Dacia he gained some advantages over the Goths. He signed a treaty of peace at Antioch with Artabanus, the Parthian king, who submitted to all his demands. He invited Abgares, the king of Edessa, an ally of the Romans, to Antioch, loaded him with chains, and took possession of his estates. He exercised the same treachery towards Vologeses, king of Armenia; but the Armenians flew to arms and repulsed the Romans. After this Caracalla went to Alexandrea, to punish the people of that city for ridiculing him. While preparations were making for a great massacre, he offered hecatombs to Serapis, and",
+   "c2s4": "visited the tomb of Alexander, on which he left his imperial ornaments by way of offering. He afterward devoted the inhabitants for several days and nights to plunder and butchery, and seated himself, in order to have a view of the bloody spectacle, on the top of the temple of Serapis, where he consecrated the dagger which he had drawn, some years before, against his own brother. His desire to triumph over the Parthians induced him to violate the peace, under the pretence that Artabanus had refused him his daughter in marriage. He found the country undefended, ravaged it, marched through Media, and approached the capital. The Parthians, who had retired beyond the Tigris to the mountains, were preparing to attack the Romans the following year with all their forces. Caracalla returned without delay to Mesopotamia, without having even seen the Parthians. When the senate received from",
+   "c2s5": "him information of the submission of the East, they decreed him a triumph and the surname ''Parthicus.'' Being informed of the warlike preparations of the Parthians, he prepared to renew the contest; but Macrinus, the prætorian prefect, whom he had offended, assassinated him at Edessa, A.D. 217, on his way to the temple of Lunus. His reign had lasted more than six years. It is remarkable, that this prince, although he did so much to degrade the throne of the Cæsars, yet raised at Rome some of the most splendid structures that graced the capital. Magnificent thermæ bore his name, and among other monuments of lavish expenditure was a triumphal arch, on which were represented the victories and achievements of his father Severus. Notwithstanding his crimes, Caracalla was deified after death by a decree of the senate. (''Dio Cass.'', 122, 1, ''seqq.''—''Spartian.'',"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15387,
+    "output_tokens": 3024,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CAR||CARACALLA.}}</noinclude>Pelasgian descent. Capua deeply offended them by opening its gates to Hannibal after the victory of Cannæ. The vengeance inflicted by the Romans was of a most fearful nature, when, five years after, the city again fell under their dominion. Most of the senators and principal inhabitants were put to death, the greater part of the remaining citizens were sold into slavery, and by a decree of the senate the Capuani ceased to exist as a people. The city and territory, however, did not become thereupon deserted. A few inhabitants were allowed to remain in the former, and the latter was in a great measure sold by the Romans to the neighbouring communities. Julius Cæsar sent a powerful colony to Capua, and under the emperors it again flourished. But it suffered greatly from the barbarians in a later age; so much so, in fact, that the Bishop Landulfus and the Lombard Count Lando transferred the inhabitants to Casilinum, on the Vulturnus, 19 stadia distant. This is the site of modern ''Capua.'' (''Mannert'', ''Geogr.'', vol. 9, pt. 1, p. 701, 766.)\n\n{{sc|Capys}}, I. a Trojan who came with Æneas into Italy, and, according to the common, but erroneous, account, founded the city of Capua. (''Vid.'' Capua.)—II. A son of Assaracus, by a daughter of the Simoïs. He was father of Anchises by Themis. (''Ovid'', ''Fast.'', 4, 33.)\n\n{{sc|Car}}, I. a son of Phoroneus, king of Megara. (''Pausan.'', 1, 40.)—II. A son of Manes, and regarded by the Carians as the patriarch of their race. (''Herod.'', 1, 171.—''Strab.'', 659.)\n\n{{sc|Caracalla}}, Antoninus Bassianus, eldest son of the Emperor Severus. His name Caracalla was derived from a species of Gallic cassock which he was fond of wearing; that of Bassianus from his maternal grandfather. Caracalla was born at Lugdunum (''Lyons''), A.D. 188, and appointed by his father his colleague in the government at the age of thirteen years. And yet he is said, even at this early age, to have attempted his father’s life. Severus died A.D. 211, and was succeeded by his two sons Caracalla and Geta. These two brothers bore towards each other, even from infancy, the most inveterate hatred. After a campaign against the Caledonians, they concluded a disgraceful peace. They then wished to divide the empire between them; but their design was opposed by their mother, Julia, and by the principal men in the state, and Caracalla now resolved to get rid of his brother, by causing him to be assassinated. After many unsuccessful attempts, he pretended to desire a reconciliation, and requested his mother to procure him an interview with his brother in her own apartment: Geta appeared, and was stabbed in his mother’s arms, A.D. 212, by several centurions, who had received orders to this effect. The prætorian guards were prevailed upon, by rich donations, to proclaim Caracalla sole emperor, and to declare Geta an enemy to the state, and the senate confirmed the nomination of the soldiers. After this, the whole life of Caracalla was only one series of cruelties and acts of extravagant folly. All who had been in any way connected with Geta were put to death, not even their children being spared. The historian Dio Cassius makes the whole number of victims to have amounted to 20,000. (''Dio Cass.'', 77, 4.) Among those who fell in this horrid butchery was the celebrated lawyer Papinian. And yet, after this, by a singular act of contradiction, he not only put to death many of those who had been concerned in the murder of his brother, but even demanded of the senate that he should be enrolled among the gods. His pattern was Sylla, whose tomb he restored and adorned. Like this dictator, he enriched his soldiers with the most extravagant largesses which extortion enabled him to furnish. The augmentation of pay received by them is said to have amounted to 280 millions of sesterces a year. As cruel as Caligula and Nero, but weaker than either, he regarded the senate and people with equal hatred and contempt. From motives of avarice, he gave all the freemen of the empire the right of citizenship, and was the first who received Egyptians into the senate. Of all his follies, however, the greatest was his admiration of Alexander of Macedon. From his infancy he made this monarch his model, and copied him in everything which it was easy to imitate. He had even a Macedonian phalanx of sixteen thousand men, all born in Macedonia, and commanded by officers bearing the same names with those who had served under Alexander. Convinced, moreover, that Aristotle had participated in the conspiracy against the son of Philip, he caused the works of the philosopher to be burned. With equally foolish enthusiasm for Achilles, he made him the object of his deepest veneration. He went to Ilium to visit the grave of Homer’s hero, and poisoned his favourite freedman named Festus, to imitate Achilles in his grief for Patroclus. His conduct in his campaigns in Gaul, where he committed all sorts of cruelties, was still more degrading. He crossed over the Rhine into the countries of the Catti and Alemanni. The Catti defeated him, and permitted him to repass the river only on condition of paying them a large sum of money. He next marched through the land of the Alemanni as an ally, and built several fortifications. He then called together the young men of the tribe, as if he intended to take them into his service, and caused his own troops to surround them and cut them in pieces. For this barbarous exploit he assumed the surname of ''Alemannicus.'' In Dacia he gained some advantages over the Goths. He signed a treaty of peace at Antioch with Artabanus, the Parthian king, who submitted to all his demands. He invited Abgares, the king of Edessa, an ally of the Romans, to Antioch, loaded him with chains, and took possession of his estates. He exercised the same treachery towards Vologeses, king of Armenia; but the Armenians flew to arms and repulsed the Romans. After this Caracalla went to Alexandrea, to punish the people of that city for ridiculing him. While preparations were making for a great massacre, he offered hecatombs to Serapis, and visited the tomb of Alexander, on which he left his imperial ornaments by way of offering. He afterward devoted the inhabitants for several days and nights to plunder and butchery, and seated himself, in order to have a view of the bloody spectacle, on the top of the temple of Serapis, where he consecrated the dagger which he had drawn, some years before, against his own brother. His desire to triumph over the Parthians induced him to violate the peace, under the pretence that Artabanus had refused him his daughter in marriage. He found the country undefended, ravaged it, marched through Media, and approached the capital. The Parthians, who had retired beyond the Tigris to the mountains, were preparing to attack the Romans the following year with all their forces. Caracalla returned without delay to Mesopotamia, without having even seen the Parthians. When the senate received from him information of the submission of the East, they decreed him a triumph and the surname ''Parthicus.'' Being informed of the warlike preparations of the Parthians, he prepared to renew the contest; but Macrinus, the prætorian prefect, whom he had offended, assassinated him at Edessa, A.D. 217, on his way to the temple of Lunus. His reign had lasted more than six years. It is remarkable, that this prince, although he did so much to degrade the throne of the Cæsars, yet raised at Rome some of the most splendid structures that graced the capital. Magnificent thermæ bore his name, and among other monuments of lavish expenditure was a triumphal arch, on which were represented the victories and achievements of his father Severus. Notwithstanding his crimes, Caracalla was deified after death by a decree of the senate. (''Dio Cass.'', 122, 1, ''seqq.''—''Spartian.'',<noinclude><references/></noinclude>"
+}

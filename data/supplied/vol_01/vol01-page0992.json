@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 992,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n991",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n991",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1392,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     0,
+     2626,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     201,
+     1409,
+     1269
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1269,
+     1409,
+     1860
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1860,
+     1409,
+     2890
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2890,
+     1409,
+     3639
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3639,
+     1409,
+     4339
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     204,
+     2626,
+     1161
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     1161,
+     2626,
+     2242
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     2242,
+     2626,
+     3312
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     3312,
+     2626,
+     4339
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     2,
+     4339,
+     2626,
+     4387
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAP||PAP}}",
+   "c1s1": "(''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 584, ''seqq.'')—II. Neapaphos (New Paphos), a city of Cyprus, on the western coast of the island, and north of Palæpaphos. According to Strabo (683), the distance between the two places was sixty stadia, while the Peutinger Tables give eleven miles. The place had a good harbour, was adorned with handsome temples, and was the capital of a separate principality. (''Diod. Sic.'', 20, 21.) Under the Roman sway, it was the chief city of the whole western coast. Strabo and Pausanias (8, 5) make the Arcadian Agapenor to have been the founder of the place, having been driven hither by a storm on his return from Troy. Stephanus of Byzantium asserts, that the previous name of this city was Erythra; and, if he be correct, Agapenor could only have enlarged and strengthened it. Paphos suffered severely from earthquakes, and particularly from one in the reign of Augustus. That emperor not only aided the suffering inhabitants, but also",
+   "c1s2": "directed the city, when rebuilt, to be called by his name. The earlier appellation, however, eventually prevailed. Strabo and Ptolemy make no mention of any Augusta, but merely of a city called Paphos. It appears from Tacitus, that the worship of Venus was yet remaining in the reign of Titus, who visited Paphos, and made many inquiries about the rites and customs of the place. (''Tacit.'', ''Hist.'', 2, 2.—''Id.'', ''Ann.'', 3, 62.—''Sueton.'', ''Vit. Tit.'', 5.) Paphos appears in later writings, both civil and ecclesiastical, as an episcopal town, and one of the most noted in the island. The",
+   "c1s3": "site is yet marked by some ruins, and the name of ''Baffo'' serves sufficiently to attest their identity. (''Cramer’s Asia Minor'', vol. 2, p. 376.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 585.) For an account of the remains of antiquity in this quarter, consult ''Turner’s Tour in the Levant'', vol. 2, p. 557.\n\n{{sc|Papia Lex}}, I. ''de peregrinis'', by C. Papius Celsus, tribune of the commons, A.U.C. 638, which required that all foreigners should depart from Rome, excepting those who were inhabitants of Italia Propria. (''Dio Cass.'', 37, 9.—''Cic.'', ''de Off.'', 3, 11.—''Heinecc.'', ''Antiq. Rom.'', p. 345, ''ed. Haubold.'')—II. Another, called ''Papia Poppæa'', because it was proposed by the consuls Papius and Poppæus, A.U.C. 762. It was passed at the desire of Augustus, and enforced and enlarged the Julian law for promoting population, and repairing the desolation occasioned by the civil wars. (''Vid. Julia lex de maritandis ordinibus''.)\n\n{{sc|Papĭas}}, one of the early Christian writers in the",
+   "c1s4": "Greek language, was bishop of Hierapolis in Asia at the beginning of the second century. According to Cave, he flourished in the year 110; according to others, in 115 or 116. He wrote a work in five books, entitled “''An Explanation of the Words'' (or Oracles) ''of the Lord'',” which is now lost. In a passage of this work, quoted by Eusebius, Papias professes to have taken great pains to gain information respecting Christianity from those who had known the Apostles, and some remarkable statements of his respecting the Apostles and Evangelists are still preserved. According to Irenæus, he was himself a hearer of John and a companion of Polycarp. He is said by Eusebius to have been a Millenarian, and a man of little",
+   "c1s5": "mind, “as appears,” says Eusebius, “from his own writings.” (''Euseb.'', ''Hist. Eccles.'', 3, 39.—''Cave'', ''Hist. Lit.'', ''s. v.''—''Lardner’s Credibility'', pt. 2, c. 9.)\n\n{{sc|Papiniānus}}, Æmilius, a celebrated Roman lawyer. He was born A.D. 175, and was a pupil of the jurist Q. Cervidius Scævola at the same time with Septimius Severus, afterward emperor. Under Marcus Aurelius he held the office of ''advocatus fisci'', in which he succeeded S. Severus. After Severus became emperor, Papinian was his ''libellorum magister'' and ''præfectus prætorio''; and the monarch had so high an opinion of him, that at his death he recommended his sons Caracalla and Geta to his care. The former,",
+   "c2s1": "having brutally murdered his brother Geta, enjoined on Papinian to compose a discourse in accusation of the deceased, in order to excuse his barbarity in the eyes of the senate and people. With this mandate the prefect not only refused to comply, but he nobly observed that it was easier to commit a parricide than to excuse it, and that slander of innocence was a second parricide. Caracalla, enraged by this refusal, secretly induced the prætorian guards to mutiny, and demand their leader’s head; and, apparently to satisfy them, Papinian was executed in 212, and his body dragged through the streets of Rome. The reputation of Papinian as a lawyer was so high, that Valentinian III. ordered that, whenever the opinions of the judges were divided, Papinian’s should be followed. The Roman law-students, too, when they had reached the third year of their studies (the whole",
+   "c2s2": "number of years being five), were called Papinianists (''Papinianistæ''), and a festival was celebrated on the occasion of commencing his work. Papinian composed several works, among which were twenty-seven books of “Questions on the Law;” nineteen of “Responses” or “Opinions;” two of “Definitions;” two upon “Adultery;” and one upon the “Laws of Ædiles.” Extracts from all his works are found in the “Digest.” (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 285.)\n\n{{sc|Papirĭi}}, the name of a patrician and plebeian gens in Rome, who were at first called Papisii. (''Cic.'', ''Ep. ad Fam.'', 9, 21.) This gens was divided into several families, such as the Mugillani, Crassi, Cursores, and Massones, and the most celebrated of the different individuals of these families was L. {{sc|Papirius Cursor}}. He was the grandson of the L. Papirius Cursor who was censor in the year in which Rome was taken by the Gauls, and son of Spurius Papirius Cursor, who was military tribune B.C. 379. (''Liv.'', 6, 27.)—We",
+   "c2s3": "first read of L. Papirius Cursor as master of the horse to L. Papirius Crassus, who was created dictator B.C. 339, by the consul Manlius, in order to carry on the war against the Antiates. (''Liv.'', 8, 12.—''Cic.'', ''Ep. ad Fam.'', 9, 21.) The time of his first consulship is doubtful. Livy mentions C. Pœtilius and L. Papirius Mugillanus as consuls B.C. 325; but he adds, that, instead of Papirius Mugillanus, the name of Papirius Cursor was found in some annals. (''Livy'', 8, 28.) During the year of their consulship the ''Lex Pœtilia-Papiria'' was passed, which enacted that no one should be kept in fetters or bonds except for a crime which deserved them, and only until he had suffered the punishment which the law provided: it also enacted that creditors should have a right to attach the goods, but not the persons, of their debtors. (''Liv.'', ''l. c.'') In the following year, Papirius Cursor, who is said by Livy (8, 29) to have been considered at that time the most illustrious general of his age, was appointed dictator to carry on the war against the Samnites. He ap-",
+   "c2s4": "pointed Q. Fabius Maximus his master of the horse: and during his absence at Rome to renew the auspices, Fabius attacked the enemy contrary to his commands, and gained a signal victory. On his return to the camp he commanded Fabius to be put to death; but the soldiers espousing the cause of the latter, the execution was delayed till the following day, before which time Fabius had an opportunity of escaping to Rome, where he placed himself under the protection of the senate. The proceedings which followed are interesting to the student of the constitutional history of Rome, as they show that an appeal could be made to the people from the decision of a dictator, which is in accordance with a remark of Livy in another part of his history (3, 55), that, after the decemvirs were expelled from Rome, a law was passed, enacting that, in future, no magistrate should be made from whom there should be no appeal. Papirius demanded Fabius of the senate; and as neither the entreaties of",
+   "c0s1": "{{RunningHeader||974|}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    1237,
+    4336,
+    1413,
+    4393
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    1,
+    1
+   ],
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15450,
+    "output_tokens": 3254,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAP||PAP}}</noinclude>(''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 584, ''seqq.'')—II. Neapaphos (New Paphos), a city of Cyprus, on the western coast of the island, and north of Palæpaphos. According to Strabo (683), the distance between the two places was sixty stadia, while the Peutinger Tables give eleven miles. The place had a good harbour, was adorned with handsome temples, and was the capital of a separate principality. (''Diod. Sic.'', 20, 21.) Under the Roman sway, it was the chief city of the whole western coast. Strabo and Pausanias (8, 5) make the Arcadian Agapenor to have been the founder of the place, having been driven hither by a storm on his return from Troy. Stephanus of Byzantium asserts, that the previous name of this city was Erythra; and, if he be correct, Agapenor could only have enlarged and strengthened it. Paphos suffered severely from earthquakes, and particularly from one in the reign of Augustus. That emperor not only aided the suffering inhabitants, but also directed the city, when rebuilt, to be called by his name. The earlier appellation, however, eventually prevailed. Strabo and Ptolemy make no mention of any Augusta, but merely of a city called Paphos. It appears from Tacitus, that the worship of Venus was yet remaining in the reign of Titus, who visited Paphos, and made many inquiries about the rites and customs of the place. (''Tacit.'', ''Hist.'', 2, 2.—''Id.'', ''Ann.'', 3, 62.—''Sueton.'', ''Vit. Tit.'', 5.) Paphos appears in later writings, both civil and ecclesiastical, as an episcopal town, and one of the most noted in the island. The site is yet marked by some ruins, and the name of ''Baffo'' serves sufficiently to attest their identity. (''Cramer’s Asia Minor'', vol. 2, p. 376.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 585.) For an account of the remains of antiquity in this quarter, consult ''Turner’s Tour in the Levant'', vol. 2, p. 557.\n\n{{sc|Papia Lex}}, I. ''de peregrinis'', by C. Papius Celsus, tribune of the commons, A.U.C. 638, which required that all foreigners should depart from Rome, excepting those who were inhabitants of Italia Propria. (''Dio Cass.'', 37, 9.—''Cic.'', ''de Off.'', 3, 11.—''Heinecc.'', ''Antiq. Rom.'', p. 345, ''ed. Haubold.'')—II. Another, called ''Papia Poppæa'', because it was proposed by the consuls Papius and Poppæus, A.U.C. 762. It was passed at the desire of Augustus, and enforced and enlarged the Julian law for promoting population, and repairing the desolation occasioned by the civil wars. (''Vid. Julia lex de maritandis ordinibus''.)\n\n{{sc|Papĭas}}, one of the early Christian writers in the Greek language, was bishop of Hierapolis in Asia at the beginning of the second century. According to Cave, he flourished in the year 110; according to others, in 115 or 116. He wrote a work in five books, entitled “''An Explanation of the Words'' (or Oracles) ''of the Lord'',” which is now lost. In a passage of this work, quoted by Eusebius, Papias professes to have taken great pains to gain information respecting Christianity from those who had known the Apostles, and some remarkable statements of his respecting the Apostles and Evangelists are still preserved. According to Irenæus, he was himself a hearer of John and a companion of Polycarp. He is said by Eusebius to have been a Millenarian, and a man of little mind, “as appears,” says Eusebius, “from his own writings.” (''Euseb.'', ''Hist. Eccles.'', 3, 39.—''Cave'', ''Hist. Lit.'', ''s. v.''—''Lardner’s Credibility'', pt. 2, c. 9.)\n\n{{sc|Papiniānus}}, Æmilius, a celebrated Roman lawyer. He was born A.D. 175, and was a pupil of the jurist Q. Cervidius Scævola at the same time with Septimius Severus, afterward emperor. Under Marcus Aurelius he held the office of ''advocatus fisci'', in which he succeeded S. Severus. After Severus became emperor, Papinian was his ''libellorum magister'' and ''præfectus prætorio''; and the monarch had so high an opinion of him, that at his death he recommended his sons Caracalla and Geta to his care. The former, having brutally murdered his brother Geta, enjoined on Papinian to compose a discourse in accusation of the deceased, in order to excuse his barbarity in the eyes of the senate and people. With this mandate the prefect not only refused to comply, but he nobly observed that it was easier to commit a parricide than to excuse it, and that slander of innocence was a second parricide. Caracalla, enraged by this refusal, secretly induced the prætorian guards to mutiny, and demand their leader’s head; and, apparently to satisfy them, Papinian was executed in 212, and his body dragged through the streets of Rome. The reputation of Papinian as a lawyer was so high, that Valentinian III. ordered that, whenever the opinions of the judges were divided, Papinian’s should be followed. The Roman law-students, too, when they had reached the third year of their studies (the whole number of years being five), were called Papinianists (''Papinianistæ''), and a festival was celebrated on the occasion of commencing his work. Papinian composed several works, among which were twenty-seven books of “Questions on the Law;” nineteen of “Responses” or “Opinions;” two of “Definitions;” two upon “Adultery;” and one upon the “Laws of Ædiles.” Extracts from all his works are found in the “Digest.” (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 285.)\n\n{{sc|Papirĭi}}, the name of a patrician and plebeian gens in Rome, who were at first called Papisii. (''Cic.'', ''Ep. ad Fam.'', 9, 21.) This gens was divided into several families, such as the Mugillani, Crassi, Cursores, and Massones, and the most celebrated of the different individuals of these families was L. {{sc|Papirius Cursor}}. He was the grandson of the L. Papirius Cursor who was censor in the year in which Rome was taken by the Gauls, and son of Spurius Papirius Cursor, who was military tribune B.C. 379. (''Liv.'', 6, 27.)—We first read of L. Papirius Cursor as master of the horse to L. Papirius Crassus, who was created dictator B.C. 339, by the consul Manlius, in order to carry on the war against the Antiates. (''Liv.'', 8, 12.—''Cic.'', ''Ep. ad Fam.'', 9, 21.) The time of his first consulship is doubtful. Livy mentions C. Pœtilius and L. Papirius Mugillanus as consuls B.C. 325; but he adds, that, instead of Papirius Mugillanus, the name of Papirius Cursor was found in some annals. (''Livy'', 8, 28.) During the year of their consulship the ''Lex Pœtilia-Papiria'' was passed, which enacted that no one should be kept in fetters or bonds except for a crime which deserved them, and only until he had suffered the punishment which the law provided: it also enacted that creditors should have a right to attach the goods, but not the persons, of their debtors. (''Liv.'', ''l. c.'') In the following year, Papirius Cursor, who is said by Livy (8, 29) to have been considered at that time the most illustrious general of his age, was appointed dictator to carry on the war against the Samnites. He appointed Q. Fabius Maximus his master of the horse: and during his absence at Rome to renew the auspices, Fabius attacked the enemy contrary to his commands, and gained a signal victory. On his return to the camp he commanded Fabius to be put to death; but the soldiers espousing the cause of the latter, the execution was delayed till the following day, before which time Fabius had an opportunity of escaping to Rome, where he placed himself under the protection of the senate. The proceedings which followed are interesting to the student of the constitutional history of Rome, as they show that an appeal could be made to the people from the decision of a dictator, which is in accordance with a remark of Livy in another part of his history (3, 55), that, after the decemvirs were expelled from Rome, a law was passed, enacting that, in future, no magistrate should be made from whom there should be no appeal. Papirius demanded Fabius of the senate; and as neither the entreaties of\n\n{{RunningHeader||974|}}<noinclude><references/></noinclude>"
+}

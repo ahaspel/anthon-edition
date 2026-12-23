@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 232,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n231",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n231",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1369,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     47,
+     1,
+     2716,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     210,
+     1362,
+     1013
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     1013,
+     1362,
+     1768
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     1768,
+     1362,
+     2856
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     2856,
+     1362,
+     3498
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     47,
+     3498,
+     1362,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     200,
+     2716,
+     1284
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1284,
+     2716,
+     1990
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1990,
+     2716,
+     3069
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3069,
+     2716,
+     3715
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3715,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ASI||ASI}}",
+   "c1s1": "about forty stadia from Thespiæ. (''Cramer’s Ancient Greece'', vol. 2, p. 207, ''seqq.'')\n\n{{sc|Ascŭlum}}, I. Picenum, a city of Picenum, so named to distinguish it from the Asculum of Apulia. It was situate in the interior, on the river Truentus, and some distance to the southwest of Firmum. Strabo describes it as a place of great strength, surrounded by walls and inaccessible heights. It was the first city to declare against the Romans when the Social war broke out, and its example was followed by the whole of Picenum. Asculum sustained, in the course of that war, a long and memorable siege against Pompey, who finally, however, compelled the place to surrender, and caused several of the chiefs of the rebels to be",
+   "c1s2": "beheaded. (''Liv.'', ''Epit.'', 76.—''Vell. Paterc.'', 2, 21.—''Florus'', 3, 18.—''Appian, Bell. Civ.'', 1, 38.—''Plut.'', ''Vit. Pomp.'') We learn from Pliny (3, 13) that Asculum was a Roman colony, and regarded as the chief city of the province. It is now ''Ascoli''.—II. Apulum, a city of Apulia, to which the epithet ''Apulum'' was attached to distinguish it from Asculum in Picenum. It was situate in the interior of Daunia, near the confines of Samnium, and is supposed to be represented by the modern town of ''Ascoli'', which is about six miles to the southwest of ''Ordona''. It was under the walls of this place that Pyrrhus encountered a second time the Roman army, after having gained a signal victory in Lucania. The action was attended with no advan-",
+   "c1s3": "tage to either side. (''Florus'', 1, 18.—''Plut.'', ''Vit. Pyrrh.''—''Frontin.'', ''Strateg.'', 1, 3.) Frontinus, who classes it among the colonies of Apulia, terms it Ausclum. This is probably the correct orthography, as may be seen from coins, the inscription on which is ΑΥϹΑΙΩΝ, and ΑΥϹΚΛ. (''Cramer’s Ancient Italy'', vol. 2, p. 288.)\n\n{{sc|Asdrŭbal}}. ''Vid.'' Hasdrubal.\n\n{{sc|Asi}}, or {{sc|Asæ}} (in the old Scandinavian ''Æsir'' or ''Esir'', the plural form of ''As''), a general appellation given, in the mythology of northern Europe, to the deities that came in with Odin from the East. Including this latter divinity they were twelve in number, according to some, thirteen (''Magnusen'', ''Boreal. Mythol. Lex.'', p. 720), and there was the same number of female deities or ''Asyniæ''.—While some are inclined to see in the Asi merely an Asiatic colony, wandering in from the vicinity of the Don, others, with much more propriety, find in the name a curious chain of connexion between the early religions of the Eastern and European",
+   "c1s4": "worlds. The term ''As'', in fact, appears to have been an old appellation for deity, and meets us in numerous quarters, under various though not very dissimilar forms. Thus, in the Coptic, ''Os'' is said to signify “Lord” or “Deity;” in the old Persian, good deities or spirits were called ''Ized'', while by Berosus the gods are termed ''Isi''. (''Kanne'', ''System der Ind. Myth.'', p. 228.) Again, in Sanscrit we have ''Isha'', “a lord” or “master,” the feminine of which, ''Ishana'', reminds us at once of ''Asynia'', a female deity, or Asa. Among the ancient Gauls, the supreme Being was denominated ''Esus'' or ''Hesus'', a name that connects the Druidical",
+   "c1s5": "worship with the East; while among many nations of Finnish origin, in Asiatic Russia, we have such terms for deity as ''Eis'', ''Ess'', ''Essi'', and ''Oss''. (''Magnusen'', p. 719, ''note''.—''Heyd'', ''Etymol. Versuch.'', ''Tubingen'', 1824.) It is curious to connect with this the account given by the Roman writers, that in the Etrurian language ''Æsar'' signified “God.” (''Sueton.'', ''Aug.'', 97.—''Dio Cass.'', 56, 29.—''Hesych.'', ''s. v.'' Αἶσοι.—''Müller'', ''Etrusk.'', vol. 2, p. 81.) We may compare with this the old augural doctrine among the Etrurian priesthood, that the gods had their home or dwelling in the north, by which we see Scandinavia and Etruria brought singularly into contact. (''Serv.'', ''ad Æn.'', 2, 693.—''Dion. Hal.'', 2, 5.—''Plut.'', ''Quæst. Rom.'', 78.—''Müller'', ''Etrusk.'', vol. 2, p. 126.)—Again, the traditions in the north of Europe are uniform, that the Asi came in",
+   "c2s1": "from the east or rather southeast, and mention is made of a country called ''Asa-land'', and its metropolis ''Asgard'', in the vicinity, or to the east, of the Tanaïs, from which Odin and the Asæ are said to have come into Europe. (''Saga Olafs Trygg. Ed. Skalh.'', 2, 49.—''Havn.'', 2, 183.—''Append. Ed Jun.'', ''ed. Rask.'', p. 354.—''Magnusen'', p. 287, 293.) We see here, at once, the striking analogy between ''Asen-land'' and ''Asia'', and may easily suppose that by the former is meant merely a part of the latter, and that the name ''Asia'' itself means nothing more than the “land of the Asi,” or “the Holy Land.” (“{{sc|Asa}}, {{sc|Asia}}, ''solum divinum'', ''sacra terra.''”—''Hickes'', ''Thes. Ling. Septentr.'', 1, p. 193.) As Odin and Buddha are the same deity (''vid.'' Odinus), the worship of the Asi is to be referred to the remote East as its native home, and Asgard near the Tanaïs must be regarded as merely one of many sacerdotal stations where this worship was observed, and whence colonies were sent forth.",
+   "c2s2": "Traces of the root from which these names are derived may be found in several geographical appellations connected with the country around the Tanaïs. Thus we have ''Caucasus'' (''Cauc-asos'', i. e., the mountain of the Asi), the river ''Phasis'' (''Ph-asis'', i. e., the holy stream), the name ''Amazonius'', sometimes applied to the Tanaïs (''Am-azonius'', i. e., ''Am-azon''), and we find it retained even in the modern term ''Az-oph''. (''Ritter'', ''Vorhalle'', p. 465.)—Many other curious analogies present themselves. Pausanias (3, 2, 45) makes mention of an ancient city in Laconia, named ''Las'' (''L-as''), which had succeeded a still earlier city of the same name, that had stood on Mount ''Asia'' (''As-ia''), and amid",
+   "c2s3": "the ruins of this latter place were the remains of a temple of Minerva ''Asia'' (''As-ia'', i. e., ''Asynia''). Pausanias adds that Minerva ''Asia'' had also a temple among the Colchians. We may compare with this the Doric form of the name of the goddess, as appearing in Aristophanes, Ἀσανᾶ (''Asana'', i. e., ''Asa-na'' or ''Asynia''). There was also in Crete a very ancient sanctuary of Jupiter Asius. (''Steph. Byz.'', p. 181, ''ed. Berk.'') The Greek adjective ὅσιος (''hos-ios''), “sacred,” may be traced to the same source, as well as the earlier form of the Latin term ''ara'', “an altar,” namely, ''asa'' (''as-a.''—''Aul. Gell.'', 4, 3.) We may even carry our speculations into the Hebrew tongue, and connect with our subject the term ''Az'', “mighty” or “strong,” and the appellation ''Azazel'' (''Asa-el''), given to an idol or false deity. (Consult ''Gesen.'', ''Lex. Hebr.'', ''s. v.'')—If an etymology be sought for the name ''Asi'', we may find it in the Sanscrit verb ''as'', “to be,” the participle of which, namely, ''sant'', is analogous to the Greek ὤν, and reminds us of Ζάν, one of the old",
+   "c2s4": "Greek names for Jupiter or the Supreme Being. The Asi, then, are the “''Beings'',” κατ’ ἐξοχήν.\n\n{{sc|Asia}}, I. one of the three parts of the ancient world, separated from Europe by the Ægean, the Euxine, the Palus Mæotis, the Tanaïs or ''Don'', and the ''Dwina''; from Africa by the ''Red Sea'' and Isthmus of ''Suez''. Asia is in its extent the largest continent, and in its situation the most favoured by nature. Its square contents amount to 14,000.000 miles. In comparison with other countries it has advantages, and especially over Africa. These advantages consist in the character of its broken shore, the fruitful islands",
+   "c2s5": "which lie around it, its numerous gulfs that enter far into the land, its large rivers, and its few deserts in the interior. There are two principal chains of mountains extending from west to east. In the north, the Altai, which in antiquity was still without a name; in the south, the range of Taurus. Branches of both are the Caucasus, between the Black and Caspian Seas; the Imaus, along the golden desert (the desert of ''Cobi''); the Paropamisus, on the northern side of India; the Uralian chain, in antiquity still without a name, unless these are the Rhiphæan mountains of the ancients. Of the chief rivers, four flow from"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15898,
+    "output_tokens": 4225,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ASI||ASI}}</noinclude>about forty stadia from Thespiæ. (''Cramer’s Ancient Greece'', vol. 2, p. 207, ''seqq.'')\n\n{{sc|Ascŭlum}}, I. Picenum, a city of Picenum, so named to distinguish it from the Asculum of Apulia. It was situate in the interior, on the river Truentus, and some distance to the southwest of Firmum. Strabo describes it as a place of great strength, surrounded by walls and inaccessible heights. It was the first city to declare against the Romans when the Social war broke out, and its example was followed by the whole of Picenum. Asculum sustained, in the course of that war, a long and memorable siege against Pompey, who finally, however, compelled the place to surrender, and caused several of the chiefs of the rebels to be beheaded. (''Liv.'', ''Epit.'', 76.—''Vell. Paterc.'', 2, 21.—''Florus'', 3, 18.—''Appian, Bell. Civ.'', 1, 38.—''Plut.'', ''Vit. Pomp.'') We learn from Pliny (3, 13) that Asculum was a Roman colony, and regarded as the chief city of the province. It is now ''Ascoli''.—II. Apulum, a city of Apulia, to which the epithet ''Apulum'' was attached to distinguish it from Asculum in Picenum. It was situate in the interior of Daunia, near the confines of Samnium, and is supposed to be represented by the modern town of ''Ascoli'', which is about six miles to the southwest of ''Ordona''. It was under the walls of this place that Pyrrhus encountered a second time the Roman army, after having gained a signal victory in Lucania. The action was attended with no advantage to either side. (''Florus'', 1, 18.—''Plut.'', ''Vit. Pyrrh.''—''Frontin.'', ''Strateg.'', 1, 3.) Frontinus, who classes it among the colonies of Apulia, terms it Ausclum. This is probably the correct orthography, as may be seen from coins, the inscription on which is ΑΥϹΑΙΩΝ, and ΑΥϹΚΛ. (''Cramer’s Ancient Italy'', vol. 2, p. 288.)\n\n{{sc|Asdrŭbal}}. ''Vid.'' Hasdrubal.\n\n{{sc|Asi}}, or {{sc|Asæ}} (in the old Scandinavian ''Æsir'' or ''Esir'', the plural form of ''As''), a general appellation given, in the mythology of northern Europe, to the deities that came in with Odin from the East. Including this latter divinity they were twelve in number, according to some, thirteen (''Magnusen'', ''Boreal. Mythol. Lex.'', p. 720), and there was the same number of female deities or ''Asyniæ''.—While some are inclined to see in the Asi merely an Asiatic colony, wandering in from the vicinity of the Don, others, with much more propriety, find in the name a curious chain of connexion between the early religions of the Eastern and European worlds. The term ''As'', in fact, appears to have been an old appellation for deity, and meets us in numerous quarters, under various though not very dissimilar forms. Thus, in the Coptic, ''Os'' is said to signify “Lord” or “Deity;” in the old Persian, good deities or spirits were called ''Ized'', while by Berosus the gods are termed ''Isi''. (''Kanne'', ''System der Ind. Myth.'', p. 228.) Again, in Sanscrit we have ''Isha'', “a lord” or “master,” the feminine of which, ''Ishana'', reminds us at once of ''Asynia'', a female deity, or Asa. Among the ancient Gauls, the supreme Being was denominated ''Esus'' or ''Hesus'', a name that connects the Druidical worship with the East; while among many nations of Finnish origin, in Asiatic Russia, we have such terms for deity as ''Eis'', ''Ess'', ''Essi'', and ''Oss''. (''Magnusen'', p. 719, ''note''.—''Heyd'', ''Etymol. Versuch.'', ''Tubingen'', 1824.) It is curious to connect with this the account given by the Roman writers, that in the Etrurian language ''Æsar'' signified “God.” (''Sueton.'', ''Aug.'', 97.—''Dio Cass.'', 56, 29.—''Hesych.'', ''s. v.'' Αἶσοι.—''Müller'', ''Etrusk.'', vol. 2, p. 81.) We may compare with this the old augural doctrine among the Etrurian priesthood, that the gods had their home or dwelling in the north, by which we see Scandinavia and Etruria brought singularly into contact. (''Serv.'', ''ad Æn.'', 2, 693.—''Dion. Hal.'', 2, 5.—''Plut.'', ''Quæst. Rom.'', 78.—''Müller'', ''Etrusk.'', vol. 2, p. 126.)—Again, the traditions in the north of Europe are uniform, that the Asi came in from the east or rather southeast, and mention is made of a country called ''Asa-land'', and its metropolis ''Asgard'', in the vicinity, or to the east, of the Tanaïs, from which Odin and the Asæ are said to have come into Europe. (''Saga Olafs Trygg. Ed. Skalh.'', 2, 49.—''Havn.'', 2, 183.—''Append. Ed Jun.'', ''ed. Rask.'', p. 354.—''Magnusen'', p. 287, 293.) We see here, at once, the striking analogy between ''Asen-land'' and ''Asia'', and may easily suppose that by the former is meant merely a part of the latter, and that the name ''Asia'' itself means nothing more than the “land of the Asi,” or “the Holy Land.” (“{{sc|Asa}}, {{sc|Asia}}, ''solum divinum'', ''sacra terra.''”—''Hickes'', ''Thes. Ling. Septentr.'', 1, p. 193.) As Odin and Buddha are the same deity (''vid.'' Odinus), the worship of the Asi is to be referred to the remote East as its native home, and Asgard near the Tanaïs must be regarded as merely one of many sacerdotal stations where this worship was observed, and whence colonies were sent forth. Traces of the root from which these names are derived may be found in several geographical appellations connected with the country around the Tanaïs. Thus we have ''Caucasus'' (''Cauc-asos'', i. e., the mountain of the Asi), the river ''Phasis'' (''Ph-asis'', i. e., the holy stream), the name ''Amazonius'', sometimes applied to the Tanaïs (''Am-azonius'', i. e., ''Am-azon''), and we find it retained even in the modern term ''Az-oph''. (''Ritter'', ''Vorhalle'', p. 465.)—Many other curious analogies present themselves. Pausanias (3, 2, 45) makes mention of an ancient city in Laconia, named ''Las'' (''L-as''), which had succeeded a still earlier city of the same name, that had stood on Mount ''Asia'' (''As-ia''), and amid the ruins of this latter place were the remains of a temple of Minerva ''Asia'' (''As-ia'', i. e., ''Asynia''). Pausanias adds that Minerva ''Asia'' had also a temple among the Colchians. We may compare with this the Doric form of the name of the goddess, as appearing in Aristophanes, Ἀσανᾶ (''Asana'', i. e., ''Asa-na'' or ''Asynia''). There was also in Crete a very ancient sanctuary of Jupiter Asius. (''Steph. Byz.'', p. 181, ''ed. Berk.'') The Greek adjective ὅσιος (''hos-ios''), “sacred,” may be traced to the same source, as well as the earlier form of the Latin term ''ara'', “an altar,” namely, ''asa'' (''as-a.''—''Aul. Gell.'', 4, 3.) We may even carry our speculations into the Hebrew tongue, and connect with our subject the term ''Az'', “mighty” or “strong,” and the appellation ''Azazel'' (''Asa-el''), given to an idol or false deity. (Consult ''Gesen.'', ''Lex. Hebr.'', ''s. v.'')—If an etymology be sought for the name ''Asi'', we may find it in the Sanscrit verb ''as'', “to be,” the participle of which, namely, ''sant'', is analogous to the Greek ὤν, and reminds us of Ζάν, one of the old Greek names for Jupiter or the Supreme Being. The Asi, then, are the “''Beings'',” κατ’ ἐξοχήν.\n\n{{sc|Asia}}, I. one of the three parts of the ancient world, separated from Europe by the Ægean, the Euxine, the Palus Mæotis, the Tanaïs or ''Don'', and the ''Dwina''; from Africa by the ''Red Sea'' and Isthmus of ''Suez''. Asia is in its extent the largest continent, and in its situation the most favoured by nature. Its square contents amount to 14,000.000 miles. In comparison with other countries it has advantages, and especially over Africa. These advantages consist in the character of its broken shore, the fruitful islands which lie around it, its numerous gulfs that enter far into the land, its large rivers, and its few deserts in the interior. There are two principal chains of mountains extending from west to east. In the north, the Altai, which in antiquity was still without a name; in the south, the range of Taurus. Branches of both are the Caucasus, between the Black and Caspian Seas; the Imaus, along the golden desert (the desert of ''Cobi''); the Paropamisus, on the northern side of India; the Uralian chain, in antiquity still without a name, unless these are the Rhiphæan mountains of the ancients. Of the chief rivers, four flow from<noinclude><references/></noinclude>"
+}

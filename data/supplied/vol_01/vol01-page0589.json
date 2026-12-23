@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 589,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n588",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n588",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1354,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2596,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     204,
+     1374,
+     1205
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1205,
+     1374,
+     2284
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2284,
+     1374,
+     3306
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3306,
+     1374,
+     3628
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3628,
+     1374,
+     4421
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     192,
+     2596,
+     1259
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     1259,
+     2596,
+     2338
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     2338,
+     2596,
+     3417
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3417,
+     2596,
+     4421
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HANNIBAL.||HANNIBAL.}}",
+   "c1s1": "battle which ensued the Romans were defeated, and Scipio, with the remainder of the army, retreating along the left bank of the Po, crossed the river before Hannibal could overtake him, and encamped near Placentia. He afterward retreated more to the south, and intrenched himself strongly on the right bank of the Trebia, where he waited for the arrival of the army under the other consul T. Sempronius. Sempronius had already crossed over into Sicily with the intention of sailing to Africa, when he was recalled to join his colleague. After the union of the two armies, Sempronius determined, against the advice of Scipio, to risk another battle. The skill and fortune of Hannibal again prevailed; the Romans were entirely defeated, and the troops which survived took refuge in the fortified cities. In consequence of these victories, the whole of Cisalpine Gaul fell into the hands of Hannibal; and the Gauls, who, on his first arrival, were pre-",
+   "c1s2": "vented from joining him by the presence of Scipio’s army in their country, now eagerly assisted him with men and supplies. In the following year, B.C. 217, the Romans made great preparations to oppose their formidable enemy. Two new armies were levied; one was posted at Arretium, under the command of the consul Flaminius, and the other at Ariminum, under the consul Servilius. Hannibal determined to attack Flaminius first. In his march southward through the swamps of the basin of the Arnus, his army suffered greatly, and he himself lost the sight of one eye. After resting his troops for a short time in the neighbourhood of Fæsulæ, he marched past Arretium, ravaging the country as he went, with the view of drawing out Flaminius to a battle. Flaminius, who appears to have been a rash, headstrong man, hastily followed Hannibal; and, being attacked in the basin of the Lake Trasimenus, was completely defeated by the Carthaginians, who were posted on the mountains which encircled the valley. Three or four days after Hanni-",
+   "c1s3": "bal cut off a detachment of Roman cavalry, amounting to 4000 men, which had been sent by Servilius to assist his colleague. Hannibal appears to have entertained hopes of overthrowing the Roman dominion, and to have expected that the other states of Italy would take up arms against Rome, in order to recover their independence. To conciliate the affections of the Italians, he dismissed without ransom all the prisoners whom he took in battle; and, to give them an opportunity of joining his army, he marched slowly along the eastern side of the peninsula, through Umbria and Picenum, into Apulia; but he did not meet with that co-operation which he appears to have expected. After the defeat of Flaminius, Q. Fabius Maximus was appointed dictator, and a defensive system of warfare was adopted by the Romans till the end of the year. In the following year, B.C. 216, the Romans resolved upon another battle. An army of 80,000 foot and 6000 horse was raised, which was",
+   "c1s4": "commanded by the consuls L. Æmilius Paulus and C. Terentius Varro. The Carthaginian army now amounted to 40,000 foot and 10,000 horse. The armies were encamped in the neighbourhood of Cannæ in Apulia. In the battle which was fought near this place, the Romans were defeated with dreadful car-",
+   "c1s5": "nage, and with a loss which, as stated by Polybius, is quite incredible; the whole of the infantry engaged in battle, amounting to 70,000, was destroyed, with the exception of 3000 men, who escaped to the neighbouring cities, and also all the cavalry, with the exception of 300 belonging to the allies, and 70 that escaped with Varro. A detachment of 10,000 foot, which had been sent to surprise the Carthaginian camp, was obliged to surrender as prisoners. The consul L. Æmilius, and the two consuls of the former year, Servilius and Attilius, were also among the slain. Hannibal lost only 4000 Gauls, 1500 Africans and Spaniards, and 200 horse. This victory placed",
+   "c2s1": "the whole of Lower Italy in the power of Hannibal, but it was not followed by such important results as might have been expected. Capua and most of the cities of Campania espoused his cause, but the majority of the Italian states continued firm to Rome. The defensive system was now strictly adopted by the Romans, and Hannibal was unable to make any active exertions for the farther conquest of Italy till he received a reinforcement of troops. He was in hopes of obtaining support from Philip of Macedon and from the Syracusans, with both of whom he formed an alliance; but the Romans found means to keep Philip employed in Greece, and Syracuse was besieged and taken by Marcellus, B.C. 214–12. In addition to this, Capua was taken by the Romans, B.C. 211. Hannibal was therefore obliged to depend upon the Carthaginians for help, and Hasdrubal was accordingly ordered to march from Spain to his assistance. Cnæus Scipio, as already observed, was left in Spain to op-",
+   "c2s2": "pose Hannibal. He was afterward joined by P. Cornelius Scipio, and the war was carried on with various success for many years, till at length the Roman army was entirely defeated by Hasdrubal, B.C. 212. Both the Scipios fell in the battle. Hasdrubal was now preparing to join his brother, but was prevented by the arrival of young P. Cornelius Scipio in Spain, B.C. 210, who quickly recovered what the Romans had lost. In B.C. 210 he took New Carthage; and it was not till B.C. 207, when the Carthaginians had lost almost all their dominions in Spain, that Hasdrubal set out to join his brother in Italy. He crossed the Alps without meeting with any opposition from the Gauls, and arrived at Placentia before the Romans were aware that he had entered Italy. After besieging this town without success, he continued his march southward; but, before he could effect a junction with Hannibal, he was attacked by the consuls C. Claudius Nero and M. Livius, on the banks of the Metaurus in Umbria; his army was cut to pieces, and he himself",
+   "c2s3": "fell in the battle. This misfortune obliged Hannibal to act on the defensive; and from this time till his departure from Italy, B.C. 203, he was confined to Brutium; but, by his superior military skill, he maintained his army in a hostile country without any assistance from his government at home. After effecting the conquest of Spain, Scipio passed over into Africa to carry the war into the enemy’s country, B.C. 204. With the assistance of Masinissa, a Numidian prince, he gained two victories over the Carthaginians, who hastily recalled their great commander from Italy to defend his native state. Hannibal landed at Septis, and advanced near Zama, five days' journey from Carthage towards the west. Here he was entirely defeated by Scipio, B.C. 202; 20,000 Carthaginians fell in the battle, and an equal number were taken prisoners. The Carthaginians were obliged to sue for peace, and thus ended the second Punic war, B.C. 201. After the conclusion of the war, Hannibal vigorously applied himself to correct the abuses which",
+   "c2s4": "existed in the Carthaginian government. He reduced the power of the perpetual judges (as Livy, 23, 46, calls them), and provided for the proper collection of the public revenue, which had been embezzled. He was supported by the people in these reforms; but he incurred the enmity of many powerful men, who represented to the Romans that he was endeavouring to persuade his countrymen to join Antiochus, king of Syria, in a war against them. A Roman embassy was consequently sent to Carthage, to demand the punishment of Hannibal as a disturber of the public peace; but Hannibal, aware that he should not be able to resist his enemies supported by the Roman power, escaped from the city and sailed to Tyre. From Tyre he went to Ephesus to join Antiochus, B.C. 196, and contributed to fix him in his determination to make war against the Romans. If Hannibal’s advice as to"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15373,
+    "output_tokens": 3025,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HANNIBAL.||HANNIBAL.}}</noinclude>battle which ensued the Romans were defeated, and Scipio, with the remainder of the army, retreating along the left bank of the Po, crossed the river before Hannibal could overtake him, and encamped near Placentia. He afterward retreated more to the south, and intrenched himself strongly on the right bank of the Trebia, where he waited for the arrival of the army under the other consul T. Sempronius. Sempronius had already crossed over into Sicily with the intention of sailing to Africa, when he was recalled to join his colleague. After the union of the two armies, Sempronius determined, against the advice of Scipio, to risk another battle. The skill and fortune of Hannibal again prevailed; the Romans were entirely defeated, and the troops which survived took refuge in the fortified cities. In consequence of these victories, the whole of Cisalpine Gaul fell into the hands of Hannibal; and the Gauls, who, on his first arrival, were prevented from joining him by the presence of Scipio’s army in their country, now eagerly assisted him with men and supplies. In the following year, B.C. 217, the Romans made great preparations to oppose their formidable enemy. Two new armies were levied; one was posted at Arretium, under the command of the consul Flaminius, and the other at Ariminum, under the consul Servilius. Hannibal determined to attack Flaminius first. In his march southward through the swamps of the basin of the Arnus, his army suffered greatly, and he himself lost the sight of one eye. After resting his troops for a short time in the neighbourhood of Fæsulæ, he marched past Arretium, ravaging the country as he went, with the view of drawing out Flaminius to a battle. Flaminius, who appears to have been a rash, headstrong man, hastily followed Hannibal; and, being attacked in the basin of the Lake Trasimenus, was completely defeated by the Carthaginians, who were posted on the mountains which encircled the valley. Three or four days after Hannibal cut off a detachment of Roman cavalry, amounting to 4000 men, which had been sent by Servilius to assist his colleague. Hannibal appears to have entertained hopes of overthrowing the Roman dominion, and to have expected that the other states of Italy would take up arms against Rome, in order to recover their independence. To conciliate the affections of the Italians, he dismissed without ransom all the prisoners whom he took in battle; and, to give them an opportunity of joining his army, he marched slowly along the eastern side of the peninsula, through Umbria and Picenum, into Apulia; but he did not meet with that co-operation which he appears to have expected. After the defeat of Flaminius, Q. Fabius Maximus was appointed dictator, and a defensive system of warfare was adopted by the Romans till the end of the year. In the following year, B.C. 216, the Romans resolved upon another battle. An army of 80,000 foot and 6000 horse was raised, which was commanded by the consuls L. Æmilius Paulus and C. Terentius Varro. The Carthaginian army now amounted to 40,000 foot and 10,000 horse. The armies were encamped in the neighbourhood of Cannæ in Apulia. In the battle which was fought near this place, the Romans were defeated with dreadful carnage, and with a loss which, as stated by Polybius, is quite incredible; the whole of the infantry engaged in battle, amounting to 70,000, was destroyed, with the exception of 3000 men, who escaped to the neighbouring cities, and also all the cavalry, with the exception of 300 belonging to the allies, and 70 that escaped with Varro. A detachment of 10,000 foot, which had been sent to surprise the Carthaginian camp, was obliged to surrender as prisoners. The consul L. Æmilius, and the two consuls of the former year, Servilius and Attilius, were also among the slain. Hannibal lost only 4000 Gauls, 1500 Africans and Spaniards, and 200 horse. This victory placed the whole of Lower Italy in the power of Hannibal, but it was not followed by such important results as might have been expected. Capua and most of the cities of Campania espoused his cause, but the majority of the Italian states continued firm to Rome. The defensive system was now strictly adopted by the Romans, and Hannibal was unable to make any active exertions for the farther conquest of Italy till he received a reinforcement of troops. He was in hopes of obtaining support from Philip of Macedon and from the Syracusans, with both of whom he formed an alliance; but the Romans found means to keep Philip employed in Greece, and Syracuse was besieged and taken by Marcellus, B.C. 214–12. In addition to this, Capua was taken by the Romans, B.C. 211. Hannibal was therefore obliged to depend upon the Carthaginians for help, and Hasdrubal was accordingly ordered to march from Spain to his assistance. Cnæus Scipio, as already observed, was left in Spain to oppose Hannibal. He was afterward joined by P. Cornelius Scipio, and the war was carried on with various success for many years, till at length the Roman army was entirely defeated by Hasdrubal, B.C. 212. Both the Scipios fell in the battle. Hasdrubal was now preparing to join his brother, but was prevented by the arrival of young P. Cornelius Scipio in Spain, B.C. 210, who quickly recovered what the Romans had lost. In B.C. 210 he took New Carthage; and it was not till B.C. 207, when the Carthaginians had lost almost all their dominions in Spain, that Hasdrubal set out to join his brother in Italy. He crossed the Alps without meeting with any opposition from the Gauls, and arrived at Placentia before the Romans were aware that he had entered Italy. After besieging this town without success, he continued his march southward; but, before he could effect a junction with Hannibal, he was attacked by the consuls C. Claudius Nero and M. Livius, on the banks of the Metaurus in Umbria; his army was cut to pieces, and he himself fell in the battle. This misfortune obliged Hannibal to act on the defensive; and from this time till his departure from Italy, B.C. 203, he was confined to Brutium; but, by his superior military skill, he maintained his army in a hostile country without any assistance from his government at home. After effecting the conquest of Spain, Scipio passed over into Africa to carry the war into the enemy’s country, B.C. 204. With the assistance of Masinissa, a Numidian prince, he gained two victories over the Carthaginians, who hastily recalled their great commander from Italy to defend his native state. Hannibal landed at Septis, and advanced near Zama, five days' journey from Carthage towards the west. Here he was entirely defeated by Scipio, B.C. 202; 20,000 Carthaginians fell in the battle, and an equal number were taken prisoners. The Carthaginians were obliged to sue for peace, and thus ended the second Punic war, B.C. 201. After the conclusion of the war, Hannibal vigorously applied himself to correct the abuses which existed in the Carthaginian government. He reduced the power of the perpetual judges (as Livy, 23, 46, calls them), and provided for the proper collection of the public revenue, which had been embezzled. He was supported by the people in these reforms; but he incurred the enmity of many powerful men, who represented to the Romans that he was endeavouring to persuade his countrymen to join Antiochus, king of Syria, in a war against them. A Roman embassy was consequently sent to Carthage, to demand the punishment of Hannibal as a disturber of the public peace; but Hannibal, aware that he should not be able to resist his enemies supported by the Roman power, escaped from the city and sailed to Tyre. From Tyre he went to Ephesus to join Antiochus, B.C. 196, and contributed to fix him in his determination to make war against the Romans. If Hannibal’s advice as to<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 708,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n707",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n707",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1371,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     6,
+     131,
+     2716,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     210,
+     1395,
+     778
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     778,
+     1395,
+     1590
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     1590,
+     1395,
+     2669
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     2669,
+     1395,
+     3478
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     6,
+     3478,
+     1395,
+     4358
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     210,
+     2716,
+     1158
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     1158,
+     2716,
+     1968
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     1968,
+     2716,
+     2988
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     2988,
+     2716,
+     3370
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1395,
+     3370,
+     2716,
+     4358
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ISOCRATES.||ISOCRATES.}}",
+   "c1s1": "is the discourse entitled Πανηγυρικός, ''Panegyricus'', or “Panegyrical Oration,” i. e., a discourse pronounced before the assembled people. The ''Panegyric'' of Isocrates was delivered at the Olympic games, and was written in the time of the Lacedæmonian ascendancy. He exhorts the Lacedæmonians and Athenians to vie with each other in a noble emulation, and to unite their forces in an expedition against Asia; and he descants eloquently on the merits and glories of the Athenian commonwealth, on the services it had ren-",
+   "c1s2": "dered to Greece, and on its high intellectual cultivation; while he defends it from the charges, urged by its enemies, of tyranny by sea, and of oppression towards its colonies. Among the other twenty discourses of Isocrates, there are three of the parenetic or moral kind: 1. Πρὸς Δημόνικον, “''Discourse addressed to Demonicus'',” the son of Hipponicus, who, with his brother Callias, belonged to the highest class of Athenian citizens. It consists of moral precepts for the conduct of life and the regulation of the deportment of the young. Many critics have thought that this piece, abounding with excellent morality, and resembling an epistle rather than a discourse, is not the work of the Athenian Isocrates, but of one of two other orators of the same name, of whom mention is",
+   "c1s3": "made by the ancient writers, namely, Isocrates of Apollonia, or Heraclea in Pontus, who was a disciple of the Athenian philosopher; and Isocrates the friend of Dionysius of Halicarnassus. One thing is certain, that Harpocration cites a discourse of the Apollonian Isocrates, under the title of Παραίνεσις πρὸς Δημόνικον, and it is not probable that the master and his disciple would have written exhortations addressed to the same individual. As regards the third Isocrates just mentioned, it is very doubtful whether he ever existed.—2. Πρὸς Νικόκλεα, ''Discourse addressed to Nicocles'' II., son of Evagoras, and prince of Salamis in Cyprus, on the art of reigning.—3. Νικοκλῆς, ''Nicocles'', a discourse composed for this prince, to be pronounced by him, and treating of the duties of subjects towards their sovereigns. Nicocles is said to have presented Isocrates, in return, with twenty talents. This piece is sometimes cited under the name of the ''Cyprian Discourse'', Κύπριος λόγος. Five other discourses of Isocrates are of the deliberative kind. 1.",
+   "c1s4": "The Panegyric, of which we have already spoken.—2. Φίλιππος, or Πρὸς Φίλιππον, “''Discourse addressed to Philip of Macedon'',” to induce him to act as mediator between the Greek cities, and to make war against Persia.—3. Ἀρχίδαμος, ''Archidamus''. Under the name of this prince, who afterward ascended the throne of Sparta, the orator endeavours to persuade the Lacedæmonians, after the battle of Mantinea, not to relinquish Messenia.—4 Ἀρειοπαγιτικός, ''Areopagiticus''. One of the best discourses of Isocrates. In it he counsels the Athenians to re-establish the constitution of Solon, as modified by Clisthenes.—5. Περὶ εἰρήνης, ἢ συμμαχικός, “''Of Peace'',” or, “''Respecting the Allies.''” In this discourse, pronounced after the commencement of the social war, Isocrates advises",
+   "c1s5": "the Athenians to make peace with the inhabitants of Chios, Rhodes, and Byzantium. We have also four discourses by this writer that fall under the head of ''éloges'' (ἐγκωμιαστικοί): viz., 1. Εὐαγόρας, ''Evagoras'' A funeral oration on Evagoras, king of Cyprus, and father of Nicocles, who had been assassinated, Ol. 101, 3.—2. Ἑλένης ἐγκώμιον, ''Eloge on Helen'', a piece full of pleasing digressions.—3. Βούσιρις, ''Busiris''. The Grecian mythology speaks of this son of Neptune and Lysianassa, who reigned in Egypt, and introduced into that country human sacrifices. Hercules delivered the earth from this monster. The sophist Polycrates had written on Busiris; Isocrates, who hated him because he had published an accusation of Socrates, wished, in treating of the same sub-",
+   "c2s1": "ject, to mortify the sophist and make his work a failure.—4. Παναθηναϊκός, ''Panathenaicus.'' An éloge on the Athenians; one of the best pieces of Isocrates, but which has reached us in a defective state.—We have likewise from the pen of Isocrates eight discourses of a legal nature, or λόγοι δικάνικοι.—1. Πλαταϊκός, Complaint of the inhabitants of ''Platæa'' against the Thebans.—2. Περὶ τῆς ἀντιδόσεως, “''Of the exchanging of property with another.''” According to the Athenian laws, the three hundred richest citizens were obliged to equip triremes, furnish the commonwealth with necessary supplies of money, &c. If any person appointed to undergo one of these duties could find another citizen of better substance than himself who was not on the list, then the informer was excused and the other put in his place. If the person named, however, denied that he was the richer of the two,",
+   "c2s2": "then they exchanged estates. Isocrates, having acquired great riches, had twice to undergo this species of prosecution. The first time he was defended by his adopted son Alphareus, and gained his cause; the second time he was attacked by a certain Lysimachus, was unsuccessful in his defence, and compelled to equip a trireme. The present discourse was delivered by Isocrates on this latter occasion. It has reached us in an imperfect state, but has been completed in our own days by the discoveries of a modern scholar, Moustoxydes.—3. Περὶ τοῦ ζεύγους. A pleading respecting a team of horses, pronounced for the son of Alcibiades.—4. Τραπεζιτικός, a pleading against the banker Pasion, pronounced by the son of Sopæus, who had confided a sum of money to his care. Pasion had",
+   "c2s3": "denied the deposite.—5. Παραγραφικὸς πρὸς Καλλίμαχον. An “''actio translativa''” against Callimachus.—6. Αἰγινητικός, a pleading pronounced at Ægina in a matter of succession.—7. Κατὰ τοῦ Λοχίτου, a pleading against Lochites for personal violence against a certain individual whose name is not given. We have only the second part of this discourse.—8. Ἀμάρτυρος, or Πρὸς Εὐθύνουν ὑπὲρ Νικίου, “''Pleading for Nicias against Euthynus.''” The latter was a faithless depositary, who reckoned on the impossibility of proving a certain deposite through want of witnesses to the transaction.—We have finally a discourse of Isocrates against the Sophists (κατὰ τῶν σοφιστῶν), which must be placed in a class by itself. There was also a work on Rhetoric composed by him, more commonly called a Τέχνη, “''Theory.''” Cicero states that he was unable to procure this work (''De Invent.'', 2, 2): it is cited, however, by Quintilian (''Inst. Or.'', 3, 1, ''et'' 14.)—The best edition of the Greek text is that of Bek-",
+   "c2s4": "ker, forming part of his ''Oratores Attici.'' (''Berol.'', 1822–1823, 8vo.—''Orat. Att.'', vol. 2.) The two most useful editions are, that of Lange, ''Hal.'', 1803, 8vo, and that of Coray, ''Paris'', 1807, 8vo, forming the second volume of the Βιβλιοθήκη Ἑλληνική. This last is based upon a MS. brought from Italy to France, which is the earliest one extant of our author. Co-",
+   "c2s5": "ray’s edition is accompanied with very learned notes, and may, upon the whole, be regarded as the ''editio optima.'' The editions of Battie, ''Cantab.'', 1729, 2 vols. 8vo, and of Auger, ''Paris'', 1782, 3 vols. 8vo, are not remarkable, especially the latter, for a very accurate text. Auger’s work abounds with typographical errors, and he is also charged with a careless collating of MSS. The best edition of the ''Panegyricus'' is that of Morus and Spohn, with the notes and additions of Baiter, ''Lips.'', 1831, 8vo. In the preface of this edition (p. xxxi), there are some very just remarks on the Greek text of Bekker.—We have already alluded to the completing of the oration Περὶ ἀντιδόσεως, by Moustoxydes. This scholar found a perfect MS. of the discourse in question in the Ambrosian Library at Milan, and published an edition of the entire piece in 1812 at Milan. It is, however, very inaccurately"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15256,
+    "output_tokens": 4818,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ISOCRATES.||ISOCRATES.}}</noinclude>is the discourse entitled Πανηγυρικός, ''Panegyricus'', or “Panegyrical Oration,” i. e., a discourse pronounced before the assembled people. The ''Panegyric'' of Isocrates was delivered at the Olympic games, and was written in the time of the Lacedæmonian ascendancy. He exhorts the Lacedæmonians and Athenians to vie with each other in a noble emulation, and to unite their forces in an expedition against Asia; and he descants eloquently on the merits and glories of the Athenian commonwealth, on the services it had rendered to Greece, and on its high intellectual cultivation; while he defends it from the charges, urged by its enemies, of tyranny by sea, and of oppression towards its colonies. Among the other twenty discourses of Isocrates, there are three of the parenetic or moral kind: 1. Πρὸς Δημόνικον, “''Discourse addressed to Demonicus'',” the son of Hipponicus, who, with his brother Callias, belonged to the highest class of Athenian citizens. It consists of moral precepts for the conduct of life and the regulation of the deportment of the young. Many critics have thought that this piece, abounding with excellent morality, and resembling an epistle rather than a discourse, is not the work of the Athenian Isocrates, but of one of two other orators of the same name, of whom mention is made by the ancient writers, namely, Isocrates of Apollonia, or Heraclea in Pontus, who was a disciple of the Athenian philosopher; and Isocrates the friend of Dionysius of Halicarnassus. One thing is certain, that Harpocration cites a discourse of the Apollonian Isocrates, under the title of Παραίνεσις πρὸς Δημόνικον, and it is not probable that the master and his disciple would have written exhortations addressed to the same individual. As regards the third Isocrates just mentioned, it is very doubtful whether he ever existed.—2. Πρὸς Νικόκλεα, ''Discourse addressed to Nicocles'' II., son of Evagoras, and prince of Salamis in Cyprus, on the art of reigning.—3. Νικοκλῆς, ''Nicocles'', a discourse composed for this prince, to be pronounced by him, and treating of the duties of subjects towards their sovereigns. Nicocles is said to have presented Isocrates, in return, with twenty talents. This piece is sometimes cited under the name of the ''Cyprian Discourse'', Κύπριος λόγος. Five other discourses of Isocrates are of the deliberative kind. 1. The Panegyric, of which we have already spoken.—2. Φίλιππος, or Πρὸς Φίλιππον, “''Discourse addressed to Philip of Macedon'',” to induce him to act as mediator between the Greek cities, and to make war against Persia.—3. Ἀρχίδαμος, ''Archidamus''. Under the name of this prince, who afterward ascended the throne of Sparta, the orator endeavours to persuade the Lacedæmonians, after the battle of Mantinea, not to relinquish Messenia.—4 Ἀρειοπαγιτικός, ''Areopagiticus''. One of the best discourses of Isocrates. In it he counsels the Athenians to re-establish the constitution of Solon, as modified by Clisthenes.—5. Περὶ εἰρήνης, ἢ συμμαχικός, “''Of Peace'',” or, “''Respecting the Allies.''” In this discourse, pronounced after the commencement of the social war, Isocrates advises the Athenians to make peace with the inhabitants of Chios, Rhodes, and Byzantium. We have also four discourses by this writer that fall under the head of ''éloges'' (ἐγκωμιαστικοί): viz., 1. Εὐαγόρας, ''Evagoras'' A funeral oration on Evagoras, king of Cyprus, and father of Nicocles, who had been assassinated, Ol. 101, 3.—2. Ἑλένης ἐγκώμιον, ''Eloge on Helen'', a piece full of pleasing digressions.—3. Βούσιρις, ''Busiris''. The Grecian mythology speaks of this son of Neptune and Lysianassa, who reigned in Egypt, and introduced into that country human sacrifices. Hercules delivered the earth from this monster. The sophist Polycrates had written on Busiris; Isocrates, who hated him because he had published an accusation of Socrates, wished, in treating of the same subject, to mortify the sophist and make his work a failure.—4. Παναθηναϊκός, ''Panathenaicus.'' An éloge on the Athenians; one of the best pieces of Isocrates, but which has reached us in a defective state.—We have likewise from the pen of Isocrates eight discourses of a legal nature, or λόγοι δικάνικοι.—1. Πλαταϊκός, Complaint of the inhabitants of ''Platæa'' against the Thebans.—2. Περὶ τῆς ἀντιδόσεως, “''Of the exchanging of property with another.''” According to the Athenian laws, the three hundred richest citizens were obliged to equip triremes, furnish the commonwealth with necessary supplies of money, &c. If any person appointed to undergo one of these duties could find another citizen of better substance than himself who was not on the list, then the informer was excused and the other put in his place. If the person named, however, denied that he was the richer of the two, then they exchanged estates. Isocrates, having acquired great riches, had twice to undergo this species of prosecution. The first time he was defended by his adopted son Alphareus, and gained his cause; the second time he was attacked by a certain Lysimachus, was unsuccessful in his defence, and compelled to equip a trireme. The present discourse was delivered by Isocrates on this latter occasion. It has reached us in an imperfect state, but has been completed in our own days by the discoveries of a modern scholar, Moustoxydes.—3. Περὶ τοῦ ζεύγους. A pleading respecting a team of horses, pronounced for the son of Alcibiades.—4. Τραπεζιτικός, a pleading against the banker Pasion, pronounced by the son of Sopæus, who had confided a sum of money to his care. Pasion had denied the deposite.—5. Παραγραφικὸς πρὸς Καλλίμαχον. An “''actio translativa''” against Callimachus.—6. Αἰγινητικός, a pleading pronounced at Ægina in a matter of succession.—7. Κατὰ τοῦ Λοχίτου, a pleading against Lochites for personal violence against a certain individual whose name is not given. We have only the second part of this discourse.—8. Ἀμάρτυρος, or Πρὸς Εὐθύνουν ὑπὲρ Νικίου, “''Pleading for Nicias against Euthynus.''” The latter was a faithless depositary, who reckoned on the impossibility of proving a certain deposite through want of witnesses to the transaction.—We have finally a discourse of Isocrates against the Sophists (κατὰ τῶν σοφιστῶν), which must be placed in a class by itself. There was also a work on Rhetoric composed by him, more commonly called a Τέχνη, “''Theory.''” Cicero states that he was unable to procure this work (''De Invent.'', 2, 2): it is cited, however, by Quintilian (''Inst. Or.'', 3, 1, ''et'' 14.)—The best edition of the Greek text is that of Bekker, forming part of his ''Oratores Attici.'' (''Berol.'', 1822–1823, 8vo.—''Orat. Att.'', vol. 2.) The two most useful editions are, that of Lange, ''Hal.'', 1803, 8vo, and that of Coray, ''Paris'', 1807, 8vo, forming the second volume of the Βιβλιοθήκη Ἑλληνική. This last is based upon a MS. brought from Italy to France, which is the earliest one extant of our author. Coray’s edition is accompanied with very learned notes, and may, upon the whole, be regarded as the ''editio optima.'' The editions of Battie, ''Cantab.'', 1729, 2 vols. 8vo, and of Auger, ''Paris'', 1782, 3 vols. 8vo, are not remarkable, especially the latter, for a very accurate text. Auger’s work abounds with typographical errors, and he is also charged with a careless collating of MSS. The best edition of the ''Panegyricus'' is that of Morus and Spohn, with the notes and additions of Baiter, ''Lips.'', 1831, 8vo. In the preface of this edition (p. xxxi), there are some very just remarks on the Greek text of Bekker.—We have already alluded to the completing of the oration Περὶ ἀντιδόσεως, by Moustoxydes. This scholar found a perfect MS. of the discourse in question in the Ambrosian Library at Milan, and published an edition of the entire piece in 1812 at Milan. It is, however, very inaccurately<noinclude><references/></noinclude>"
+}

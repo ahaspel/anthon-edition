@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 745,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n744",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n744",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1421,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2644,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     191,
+     1436,
+     1144
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1144,
+     1436,
+     2060
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2060,
+     1436,
+     2976
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2976,
+     1436,
+     3887
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3887,
+     1436,
+     4351
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     189,
+     2644,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     1249,
+     2644,
+     2111
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     2111,
+     2644,
+     3133
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     3133,
+     2644,
+     3456
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     3456,
+     2644,
+     4351
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LAURION.||LAU}}",
+   "c1s1": "house (''Travels'', vol. 1, p. 417, ''Lond. ed.'') describes Laurium as a high and abrupt hill, covered with pine-trees and abounding with marble. Stewart also recognised in ''Legrina'' and ''Lagriona'', near Sunium, the name Laurion, which has also evidently been preserved in the names Lauronoris, Mauronoris, Mauronorise (Λαύριον ὄρος). According to his statement, it is an uneven range of hills full of exhausted mines and scoriæ. (''Antiq. of Attica'', vol. 3, p. 13.) Mr. Hawkins, in his survey of this part of the Attic coast, discovered many veins of the argentiferous lead ore, with which the country seems to abound; he observed traces of the silver-mines not far beyond ''Keratia.'' The site of the smelting furnaces may be traced to the southward of ''Thorico'' for some miles, immense quantities of scoriæ occurring there. These were probably placed near the seacoast for the convenience of fuel, which it soon",
+   "c1s2": "became necessary to import. (''Walpole’s Memoirs'', vol. 1, p. 430.—''Gell’s Itinerary'', p. 79.—''Dodwell’s Tour'', vol. 1, p. 358.)—The mines at Laurium were worked either by shafts (φρέατα, ''putei'') or adits (ὑπόνομοι, ''cunei''); and by neither of these two modes of working did they, in the time of Xenophon, arrive at the termination of the ore (''Xen.'', ''de Vectig.'', 24, 6). For the chambering of the mines timber was probably imported by sea (''Demosth. in Mid.'', p. 568, 17), which, according to Pliny (33, 21), was the case also in Spain. Hobhouse mentions (''l. c.'') that one or two shafts have been discovered in a small shrubby plain not far from the sea, on the eastern coast; and he states also that a specimen of ore, lately found, was shown to him at Athens. If the hole which Chandler (''Travels'', c. 30) saw upon Mount Hymettus was really, as he conjectures, a shaft, it follows that some, at least, had a con-",
+   "c1s3": "siderable width, for the circular opening was of more than forty feet in diameter; at the bottom of the hole two narrow passages led into the hill in opposite directions. It was also the practice, according to Vitruvius, to make large hollows in the silver mines (7, 7). The pillars which were left standing for the support of the overlying mountain were called ὅρμοι, and more commonly μεσοκρινεῖς (''Plut.'', ''Vit. X.'', ''Orat.''—''Op.'', vol. 6, p. 256, ''ed. Hutt.''—''Pollux'', 3, 87.—''Id.'', 7, 98), as they, at the same time, served for the divisions between the different compartments, or, as they were called, workshops. As these pillars contained ore, the proprietors were tempted by their avarice to remove them, although by law they were strictly prohibited from doing so; in the time of the orator Lycurgus, the wealthy Diphilus was condemned to death for this offence. (''Vit. X.'', ''Orat.'', ''l. c.'') The",
+   "c1s4": "opening of new mines was called καινοτομία, and on account of the great risk and expense, no one would willingly undertake it. If the speculator was successful, he was amply remunerated for his undertaking; if unsuccessful, he lost all his trouble and expense; on which account Xenophon proposed to form companies for this purpose. The ancients speak in general terms of the unwholesome evaporations from silver-mines (''Casaub.'', ''ad Strab.'', 101), and the noxious atmosphere of those in Attica is particularly mentioned (''Xen.'', ''Mem.'', 3, 6, 12.—''Plut.'', ''Comp. Nic. et Crass. init.''), although the Greeks as well as the Romans were acquainted with the use of shafts for ventilation, which the former called ψυχαγώγια. (''Lex. Seg.'', p. 317.) In what manner the water was withdrawn from the mines we are not informed; it is, however, probable that the Greeks made use of the same artificial",
+   "c1s5": "means as the Romans. (Consult ''Reitemeier'', ''Art of Mining'', &c., ''among the Ancients'', p. 114, of the German work.) The removal of the one appears to have been performed partly by machinery and partly by men, as was the case in Egypt and Spain, in which latter country the younger slaves brought the ore through the adits to the surface of the soil; whether, however, the miners in Attica used leather bags for",
+   "c2s1": "this purpose, and were on that account called ''bag-carriers'' (θυλακοφόροι), is, to say the least, uncertain; for, according to the grammarians, these bags contained their food. (''Pollux'', 7, 100.—''Id.'', 10, 149.—''Hesych.'', ''s. v.'') The stamping of the ore at the founderies, in order to facilitate its separation from the useless parts of the stone, was generally performed in stone mortars with iron pestles. In this manner the Egyptians reduced the gold ore to the size of a vetch, then ground it in handmills and washed it on separate planks, after water had been poured over it; which is the account given by a Hippocratean writer of the treatment of gold ore. (''Diod. Sic.'', 13, 12.—''Agatharch.'', ''ap. Phot.'', p. 1342.—''Hippocrates'', ''de victus rat.'', 1, 4.) In Spain it was bruised in the same manner, and then, if Pliny does not invert the proper order, first washed, and afterward calcined and pounded. Even the quicksilver ore, from which cinnabar was prepared, was similarly treated; that is, first burned off, in which operation a",
+   "c2s2": "part of the quicksilver flowed off, and then pounded with iron pestles, ground, and washed. (''Plin.'', 33, 21.) In Greece, the labourers in the founderies made use of a sieve for washing the comminuted ore, and it is mentioned among the implements of the miners by the appropriate name σάλαξ. (''Poll.'', 7, 97.) This method of treating ore was not only in use in ancient times, but it was the only one employed either during the middle ages or in more recent times, until the discovery of stamp works. (''Beckman’s History of Inventions'', vol. 1, pt. 5, num. 3.—''Reitemeier'', p. 121, ''seqq.'') Of the art of smelting in the founderies of Laurium, nothing definite is known. That the Athenians made use of the bellows and charcoal is not improbable; the latter, indeed, may be fairly inferred, from the account of the charcoal-sellers, or, rather,",
+   "c2s3": "charcoal-burners, from which business a large portion of the Acharnians in particular derived their livelihood. The art of smelting among the ancients was so imperfect, that even in the time of Strabo, when it had received considerable improvements, there was still no profit to be gained by extracting silver from lead ore, in which it was present in small proportions; and the early Athenians had, in comparison with their successors (who were themselves not the most perfect masters of chymistry), so slight a knowledge of the management of ore, that, according to the same writer, not only was that which had been thrown away as stone subsequently used, but the old scoriæ were again employed for the purpose of extracting silver. (''Strab.'', 399.) According to Pliny (33, 31), the ancients could not smelt any silver without some mixture of lead (''plumbum nigrum'') or gray lead (''galena'', ''molybdæna''); he appears, however, only to mean ores in which the silver was combined with some",
+   "c2s4": "metal to which it has a less powerful affinity than to lead. At Laurium it was not necessary, at least in many places, to add any lead, it being already present in the ores. Pliny states in general terms the manner in which argentiferous lead ores were treated (34, 47), and there can be no doubt that this was the method",
+   "c2s5": "adopted in Attica. According to his account, the ore was first melted down to stannum, a composition of pure silver and lead; then this material was brought to the refining oven, where the silver was separated, and the lead appeared half glazed in the form of litharge, which, as well as gray lead, the ancients call galena and molybdena: this last substance was afterward cooled, and the lead (''plumbum nigrum'', μόλυβδος, to distinguish it from tin, ''plumbum album'', or ''candidum'', κασσίτερος) was produced. (''Boeckh’s Dissertation on the Mines of Laurium'', ''Comment. Acad. Berol.'', ''an.'' 1814 ''et'' 1815, p. 89.—''Boeckh’s Public Economy of Athens'', vol. 2, p. 415, ''seqq.'')\n\n{{sc|Lauron}}, a town of Spain, towards the eastern limits of Bætica, and not far from the sea, probably among the Bastitani. It has been supposed by some to be"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15376,
+    "output_tokens": 3644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LAURION.||LAU}}</noinclude>house (''Travels'', vol. 1, p. 417, ''Lond. ed.'') describes Laurium as a high and abrupt hill, covered with pine-trees and abounding with marble. Stewart also recognised in ''Legrina'' and ''Lagriona'', near Sunium, the name Laurion, which has also evidently been preserved in the names Lauronoris, Mauronoris, Mauronorise (Λαύριον ὄρος). According to his statement, it is an uneven range of hills full of exhausted mines and scoriæ. (''Antiq. of Attica'', vol. 3, p. 13.) Mr. Hawkins, in his survey of this part of the Attic coast, discovered many veins of the argentiferous lead ore, with which the country seems to abound; he observed traces of the silver-mines not far beyond ''Keratia.'' The site of the smelting furnaces may be traced to the southward of ''Thorico'' for some miles, immense quantities of scoriæ occurring there. These were probably placed near the seacoast for the convenience of fuel, which it soon became necessary to import. (''Walpole’s Memoirs'', vol. 1, p. 430.—''Gell’s Itinerary'', p. 79.—''Dodwell’s Tour'', vol. 1, p. 358.)—The mines at Laurium were worked either by shafts (φρέατα, ''putei'') or adits (ὑπόνομοι, ''cunei''); and by neither of these two modes of working did they, in the time of Xenophon, arrive at the termination of the ore (''Xen.'', ''de Vectig.'', 24, 6). For the chambering of the mines timber was probably imported by sea (''Demosth. in Mid.'', p. 568, 17), which, according to Pliny (33, 21), was the case also in Spain. Hobhouse mentions (''l. c.'') that one or two shafts have been discovered in a small shrubby plain not far from the sea, on the eastern coast; and he states also that a specimen of ore, lately found, was shown to him at Athens. If the hole which Chandler (''Travels'', c. 30) saw upon Mount Hymettus was really, as he conjectures, a shaft, it follows that some, at least, had a considerable width, for the circular opening was of more than forty feet in diameter; at the bottom of the hole two narrow passages led into the hill in opposite directions. It was also the practice, according to Vitruvius, to make large hollows in the silver mines (7, 7). The pillars which were left standing for the support of the overlying mountain were called ὅρμοι, and more commonly μεσοκρινεῖς (''Plut.'', ''Vit. X.'', ''Orat.''—''Op.'', vol. 6, p. 256, ''ed. Hutt.''—''Pollux'', 3, 87.—''Id.'', 7, 98), as they, at the same time, served for the divisions between the different compartments, or, as they were called, workshops. As these pillars contained ore, the proprietors were tempted by their avarice to remove them, although by law they were strictly prohibited from doing so; in the time of the orator Lycurgus, the wealthy Diphilus was condemned to death for this offence. (''Vit. X.'', ''Orat.'', ''l. c.'') The opening of new mines was called καινοτομία, and on account of the great risk and expense, no one would willingly undertake it. If the speculator was successful, he was amply remunerated for his undertaking; if unsuccessful, he lost all his trouble and expense; on which account Xenophon proposed to form companies for this purpose. The ancients speak in general terms of the unwholesome evaporations from silver-mines (''Casaub.'', ''ad Strab.'', 101), and the noxious atmosphere of those in Attica is particularly mentioned (''Xen.'', ''Mem.'', 3, 6, 12.—''Plut.'', ''Comp. Nic. et Crass. init.''), although the Greeks as well as the Romans were acquainted with the use of shafts for ventilation, which the former called ψυχαγώγια. (''Lex. Seg.'', p. 317.) In what manner the water was withdrawn from the mines we are not informed; it is, however, probable that the Greeks made use of the same artificial means as the Romans. (Consult ''Reitemeier'', ''Art of Mining'', &c., ''among the Ancients'', p. 114, of the German work.) The removal of the one appears to have been performed partly by machinery and partly by men, as was the case in Egypt and Spain, in which latter country the younger slaves brought the ore through the adits to the surface of the soil; whether, however, the miners in Attica used leather bags for this purpose, and were on that account called ''bag-carriers'' (θυλακοφόροι), is, to say the least, uncertain; for, according to the grammarians, these bags contained their food. (''Pollux'', 7, 100.—''Id.'', 10, 149.—''Hesych.'', ''s. v.'') The stamping of the ore at the founderies, in order to facilitate its separation from the useless parts of the stone, was generally performed in stone mortars with iron pestles. In this manner the Egyptians reduced the gold ore to the size of a vetch, then ground it in handmills and washed it on separate planks, after water had been poured over it; which is the account given by a Hippocratean writer of the treatment of gold ore. (''Diod. Sic.'', 13, 12.—''Agatharch.'', ''ap. Phot.'', p. 1342.—''Hippocrates'', ''de victus rat.'', 1, 4.) In Spain it was bruised in the same manner, and then, if Pliny does not invert the proper order, first washed, and afterward calcined and pounded. Even the quicksilver ore, from which cinnabar was prepared, was similarly treated; that is, first burned off, in which operation a part of the quicksilver flowed off, and then pounded with iron pestles, ground, and washed. (''Plin.'', 33, 21.) In Greece, the labourers in the founderies made use of a sieve for washing the comminuted ore, and it is mentioned among the implements of the miners by the appropriate name σάλαξ. (''Poll.'', 7, 97.) This method of treating ore was not only in use in ancient times, but it was the only one employed either during the middle ages or in more recent times, until the discovery of stamp works. (''Beckman’s History of Inventions'', vol. 1, pt. 5, num. 3.—''Reitemeier'', p. 121, ''seqq.'') Of the art of smelting in the founderies of Laurium, nothing definite is known. That the Athenians made use of the bellows and charcoal is not improbable; the latter, indeed, may be fairly inferred, from the account of the charcoal-sellers, or, rather, charcoal-burners, from which business a large portion of the Acharnians in particular derived their livelihood. The art of smelting among the ancients was so imperfect, that even in the time of Strabo, when it had received considerable improvements, there was still no profit to be gained by extracting silver from lead ore, in which it was present in small proportions; and the early Athenians had, in comparison with their successors (who were themselves not the most perfect masters of chymistry), so slight a knowledge of the management of ore, that, according to the same writer, not only was that which had been thrown away as stone subsequently used, but the old scoriæ were again employed for the purpose of extracting silver. (''Strab.'', 399.) According to Pliny (33, 31), the ancients could not smelt any silver without some mixture of lead (''plumbum nigrum'') or gray lead (''galena'', ''molybdæna''); he appears, however, only to mean ores in which the silver was combined with some metal to which it has a less powerful affinity than to lead. At Laurium it was not necessary, at least in many places, to add any lead, it being already present in the ores. Pliny states in general terms the manner in which argentiferous lead ores were treated (34, 47), and there can be no doubt that this was the method adopted in Attica. According to his account, the ore was first melted down to stannum, a composition of pure silver and lead; then this material was brought to the refining oven, where the silver was separated, and the lead appeared half glazed in the form of litharge, which, as well as gray lead, the ancients call galena and molybdena: this last substance was afterward cooled, and the lead (''plumbum nigrum'', μόλυβδος, to distinguish it from tin, ''plumbum album'', or ''candidum'', κασσίτερος) was produced. (''Boeckh’s Dissertation on the Mines of Laurium'', ''Comment. Acad. Berol.'', ''an.'' 1814 ''et'' 1815, p. 89.—''Boeckh’s Public Economy of Athens'', vol. 2, p. 415, ''seqq.'')\n\n{{sc|Lauron}}, a town of Spain, towards the eastern limits of Bætica, and not far from the sea, probably among the Bastitani. It has been supposed by some to be<noinclude><references/></noinclude>"
+}

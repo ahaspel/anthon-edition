@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 794,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n793",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n793",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1368,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     148,
+     1,
+     2716,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     148,
+     161,
+     1362,
+     792
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     148,
+     792,
+     1362,
+     1881
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     148,
+     1881,
+     1362,
+     2968
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     148,
+     2968,
+     1362,
+     4044
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     148,
+     4044,
+     1362,
+     4357
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     172,
+     2716,
+     1233
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1233,
+     2716,
+     2203
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     2203,
+     2716,
+     3285
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3285,
+     2716,
+     4357
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LYS||LYS}}",
+   "c1s1": "Phrygia, where a bloody battle was fought, in which Antigonus was slain and his army totally defeated. The dominions of Antigonus were divided among the conquerors, and Lysimachus obtained the northwestern part of Asia Minor. He shortly after married Arsinoë, the sister of Ptolemy, king of Egypt, although his eldest son Agathocles had already married Lysandra, the half sister of Arsinoë. In B.C. 286 he obtained possession of the throne of Macedon, and obliged Pyrrhus, king of Epirus, who had laid claims to that country, to retire to his native dominions. Hitherto the ca-",
+   "c1s2": "reer of Lysimachus appears to have been a fortunate one, but the latter part of his life was imbittered by family dissensions and intestine commotions. Arsinoë, fearful lest her children should be exposed, after the death of her husband, to the violence of Agathocles, persuaded Lysimachus to put him to death. Agathocles had been an able and successful general; he was also a great favourite with the people, who deeply resented his death; and Lysimachus found himself involved in almost open war with his own subjects. Lysandra, the widow of Agathocles, fled to Babylon, and entreated Seleucus to make war against Lysimachus. The Syrian king was willing enough to take advantage of the troubled state of his rival’s kingdom; but Lysimachus, anticipating his intentions, marched into Asia, and fell in a battle with the forces of Seleucus, in the seventieth year of his age according to Appian (''Bell. Syr.'', c. 64), or in his seventy-fourth according to Justin (17, 1.—Compare ''Plut.'', ''Vit. Demetr.''—''Justin.''—''Pausan.'', 1, 9, ''seq.''). The town of Lysimachia was found-",
+   "c1s3": "ed by this monarch. (''Vid.'' Lysimachia.—''Encycl. Us. Knowl.'', vol. 14, p. 228.)\n\n{{sc|Lysippus}}, I. a celebrated sculptor and statuary, born at Sicyon, and placed by Pliny in the 114th Olympiad, B.C. 324. He was contemporary, therefore, with Alexander the Great. Lysippus was at first a worker in brass, and then applied himself to the art of painting, until his talent and inclinations led him to fix upon the profession of a sculptor. He was particularly distinguished for his statues in bronze, which are said to have been superior to all other works of a similar kind. He introduced great improvements into his art, by making the head smaller, and giving the body a more easy and natural position, than was usual in the works of his predecessors. Pliny informs us, that his statues were admired, among other things, for the beautiful manner in which the hair was always executed. (''Plin.'', 34, 8.) Lysippus is said to have been self-taught, and to have attained his excellence by studying nature alone. His talents were appreciated by his contem-",
+   "c1s4": "poraries; the different cities of Greece were anxious to obtain his works; and Alexander is reported to have said, that no one should paint him but Apelles, and no one represent him in bronze except Lysippus. (''Plin.'', 7, 37.—''Cic.'', ''Ep. ad Fam.'', 5, 12.) His reputation survived his death; many of his most valuable works were brought to Rome, in which city they were held in so much esteem, that Tiberius is said to have almost excited an insurrection by removing a statue of Lysippus, called Apoxyomenos, from the warm baths of Agrippa to his own palace.—Lysippus is said to have executed 610 statues, all of the greatest merit (''Plin.'', 34, 7), many of which were colossal figures. Pliny, Pausanias, Strabo, and Vitruvius have preserved long lists of his works; of which the most celebrated appear to have been, various statues of Alexander, executed at different periods of his life; a group of equestrian statues of those Greeks who fell at the battle of the Granicus; the Sun drawn in a chariot by four horses, at Rhodes; a colossal statue at Tarentum; a",
+   "c1s5": "statue of Hercules, at Alyzia in Acarnania, which was afterward removed to Rome; and a statue of Opportunity (καιρός), represented as a youth, with wings on his ankles, on the point of flying from the earth.—Among the numerous pupils of Lysippus, the most",
+   "c2s1": "celebrated was Chares, who executed the Colossus at Rhodes. (''Junius'', ''de Pict. Vet. Catal.'', p. 109, ''seqq.''—''Sillig'', ''Dict. Art.'', ''s. v.''—''Encycl. Us. Knowl.'', vol. 14, p. 228, ''seq.'')—II. A painter, whose country is uncertain, but who appears to have been acquainted with the art of enamelling; for on one of his pictures kept at Ægina, there was inscribed the word ἐνέκαεν. (''Plin.'', 35, 11.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Lysis}}, a native of Tarentum, and member of the Pythagorean sect. He and Philolaus were the only two disciples of Pythagoras who escaped the destruction of the school of Crotona. Lysis upon this retired to Thebes, where he ended his days, and where he is said to have had the illustrious Epaminondas for a pupil. It is difficult, however, to reconcile this fact with the established chronology, although it is vouched for by the best writers. Epaminondas was born 412 B.C.; and, supposing that Lysis was only 20 years old at the death of Pythagoras, he must have been 120",
+   "c2s2": "years of age when Epaminondas was first old enough to profit by his instruction. In making this calculation we suppose that Pythagoras died B.C. 496. The anachronism, however, becomes still more glaring, if, with Nauze and Freret, we fix the birth of Pythagoras at B.C. 460. Supposing, on the other hand, that this philosopher was born B.C. 576, which is the other extreme, Lysis must still have been 105 years old when Epaminondas was 16. It is better, therefore, to suppose that there were two Pythagoreans named Lysis, who have been confounded by the ancient writers.—To Lysis are ascribed by some the “Golden Verses” of Pythagoras. (''Burette'', ''Mem. de l’Acad. des Inscr.'', &c., vol. 13, p. 226.) He wrote a commentary on the doctrine of his master, and also a letter to Hipparchus of Tarentum, reproaching him for his indiscretion in having divulged the secrets of their common master. This latter production has come down to us, and",
+   "c2s3": "may be found among the Greek epistles collected by Aldus, and also among the Pythagorean fragments in Casaubon’s edition of Diogenes Laertius. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 304.) Many of the MSS. and early editions of Nepos (''Vit. Epam.'', c. 2), give the reading ''Lysiam'' instead of ''Lysim'', on which variation consult the notes of Bos and Fischer.\n\n{{sc|Lysistrătus}}, a statuary of Sicyon, who flourished in the 114th Olympiad. He was the brother of the celebrated Lysippus. (''Plin.'', 35, 12, 44.) He is said to have been the first artist that made use of gypsum moulds for wax casts. (''Plin.'', ''l. c.'')\n\n{{sc|Lystra}}, a city of Asia Minor, placed by Ptolemy in Isauria; but, according to Pliny, Hierocles, and the Acts of the Apostles, it belonged to Lycaonia. It was in the vicinity of Derbe. Leake has the following remarks relative to its site, which go to confirm the opinion of Ptolemy: “Lystra appears to have been nearer than Derbe to Iconium; for St. Paul, leaving that city, proceeds first to Lystra and thence to Derbe,",
+   "c2s4": "and in like manner returns to Lystra, to Iconium, and to Antiochia of Pisidia. And this seems to agree with the arrangement of Ptolemy, who places Lystra in Isauria, and near Isaura, which seems evidently to have occupied some part of the valley of ''Sidy Shehr'' or ''Bey-Shehr''. Under the Greek empire, Homonada, Isaura, and Lystra, as well as Derbe and Laranda, were all included in the consular province of Lycaonia, and were bishoprics of the metropolitan see of Iconium. The similarity of names induced me first to believe that Lystra was situated at the modern ''Illisera''; but we find, as well in the civil arrangement of the cities in Hierocles, as in two ecclesiastical lists in the ''Notitia Episcopatuum'', that Lystra and Ilistra were distinct places. I am inclined to think that the vestiges of Lystra may be sought for, with the greatest probability of success, at or near ''Wiran Khatoun'' or ''Khatoun Serai'', about 30 miles to the southward of Iconium.” (''Journal'', p. 102.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14986,
+    "output_tokens": 3227,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LYS||LYS}}</noinclude>Phrygia, where a bloody battle was fought, in which Antigonus was slain and his army totally defeated. The dominions of Antigonus were divided among the conquerors, and Lysimachus obtained the northwestern part of Asia Minor. He shortly after married Arsinoë, the sister of Ptolemy, king of Egypt, although his eldest son Agathocles had already married Lysandra, the half sister of Arsinoë. In B.C. 286 he obtained possession of the throne of Macedon, and obliged Pyrrhus, king of Epirus, who had laid claims to that country, to retire to his native dominions. Hitherto the career of Lysimachus appears to have been a fortunate one, but the latter part of his life was imbittered by family dissensions and intestine commotions. Arsinoë, fearful lest her children should be exposed, after the death of her husband, to the violence of Agathocles, persuaded Lysimachus to put him to death. Agathocles had been an able and successful general; he was also a great favourite with the people, who deeply resented his death; and Lysimachus found himself involved in almost open war with his own subjects. Lysandra, the widow of Agathocles, fled to Babylon, and entreated Seleucus to make war against Lysimachus. The Syrian king was willing enough to take advantage of the troubled state of his rival’s kingdom; but Lysimachus, anticipating his intentions, marched into Asia, and fell in a battle with the forces of Seleucus, in the seventieth year of his age according to Appian (''Bell. Syr.'', c. 64), or in his seventy-fourth according to Justin (17, 1.—Compare ''Plut.'', ''Vit. Demetr.''—''Justin.''—''Pausan.'', 1, 9, ''seq.''). The town of Lysimachia was founded by this monarch. (''Vid.'' Lysimachia.—''Encycl. Us. Knowl.'', vol. 14, p. 228.)\n\n{{sc|Lysippus}}, I. a celebrated sculptor and statuary, born at Sicyon, and placed by Pliny in the 114th Olympiad, B.C. 324. He was contemporary, therefore, with Alexander the Great. Lysippus was at first a worker in brass, and then applied himself to the art of painting, until his talent and inclinations led him to fix upon the profession of a sculptor. He was particularly distinguished for his statues in bronze, which are said to have been superior to all other works of a similar kind. He introduced great improvements into his art, by making the head smaller, and giving the body a more easy and natural position, than was usual in the works of his predecessors. Pliny informs us, that his statues were admired, among other things, for the beautiful manner in which the hair was always executed. (''Plin.'', 34, 8.) Lysippus is said to have been self-taught, and to have attained his excellence by studying nature alone. His talents were appreciated by his contemporaries; the different cities of Greece were anxious to obtain his works; and Alexander is reported to have said, that no one should paint him but Apelles, and no one represent him in bronze except Lysippus. (''Plin.'', 7, 37.—''Cic.'', ''Ep. ad Fam.'', 5, 12.) His reputation survived his death; many of his most valuable works were brought to Rome, in which city they were held in so much esteem, that Tiberius is said to have almost excited an insurrection by removing a statue of Lysippus, called Apoxyomenos, from the warm baths of Agrippa to his own palace.—Lysippus is said to have executed 610 statues, all of the greatest merit (''Plin.'', 34, 7), many of which were colossal figures. Pliny, Pausanias, Strabo, and Vitruvius have preserved long lists of his works; of which the most celebrated appear to have been, various statues of Alexander, executed at different periods of his life; a group of equestrian statues of those Greeks who fell at the battle of the Granicus; the Sun drawn in a chariot by four horses, at Rhodes; a colossal statue at Tarentum; a statue of Hercules, at Alyzia in Acarnania, which was afterward removed to Rome; and a statue of Opportunity (καιρός), represented as a youth, with wings on his ankles, on the point of flying from the earth.—Among the numerous pupils of Lysippus, the most celebrated was Chares, who executed the Colossus at Rhodes. (''Junius'', ''de Pict. Vet. Catal.'', p. 109, ''seqq.''—''Sillig'', ''Dict. Art.'', ''s. v.''—''Encycl. Us. Knowl.'', vol. 14, p. 228, ''seq.'')—II. A painter, whose country is uncertain, but who appears to have been acquainted with the art of enamelling; for on one of his pictures kept at Ægina, there was inscribed the word ἐνέκαεν. (''Plin.'', 35, 11.—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Lysis}}, a native of Tarentum, and member of the Pythagorean sect. He and Philolaus were the only two disciples of Pythagoras who escaped the destruction of the school of Crotona. Lysis upon this retired to Thebes, where he ended his days, and where he is said to have had the illustrious Epaminondas for a pupil. It is difficult, however, to reconcile this fact with the established chronology, although it is vouched for by the best writers. Epaminondas was born 412 B.C.; and, supposing that Lysis was only 20 years old at the death of Pythagoras, he must have been 120 years of age when Epaminondas was first old enough to profit by his instruction. In making this calculation we suppose that Pythagoras died B.C. 496. The anachronism, however, becomes still more glaring, if, with Nauze and Freret, we fix the birth of Pythagoras at B.C. 460. Supposing, on the other hand, that this philosopher was born B.C. 576, which is the other extreme, Lysis must still have been 105 years old when Epaminondas was 16. It is better, therefore, to suppose that there were two Pythagoreans named Lysis, who have been confounded by the ancient writers.—To Lysis are ascribed by some the “Golden Verses” of Pythagoras. (''Burette'', ''Mem. de l’Acad. des Inscr.'', &c., vol. 13, p. 226.) He wrote a commentary on the doctrine of his master, and also a letter to Hipparchus of Tarentum, reproaching him for his indiscretion in having divulged the secrets of their common master. This latter production has come down to us, and may be found among the Greek epistles collected by Aldus, and also among the Pythagorean fragments in Casaubon’s edition of Diogenes Laertius. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 304.) Many of the MSS. and early editions of Nepos (''Vit. Epam.'', c. 2), give the reading ''Lysiam'' instead of ''Lysim'', on which variation consult the notes of Bos and Fischer.\n\n{{sc|Lysistrătus}}, a statuary of Sicyon, who flourished in the 114th Olympiad. He was the brother of the celebrated Lysippus. (''Plin.'', 35, 12, 44.) He is said to have been the first artist that made use of gypsum moulds for wax casts. (''Plin.'', ''l. c.'')\n\n{{sc|Lystra}}, a city of Asia Minor, placed by Ptolemy in Isauria; but, according to Pliny, Hierocles, and the Acts of the Apostles, it belonged to Lycaonia. It was in the vicinity of Derbe. Leake has the following remarks relative to its site, which go to confirm the opinion of Ptolemy: “Lystra appears to have been nearer than Derbe to Iconium; for St. Paul, leaving that city, proceeds first to Lystra and thence to Derbe, and in like manner returns to Lystra, to Iconium, and to Antiochia of Pisidia. And this seems to agree with the arrangement of Ptolemy, who places Lystra in Isauria, and near Isaura, which seems evidently to have occupied some part of the valley of ''Sidy Shehr'' or ''Bey-Shehr''. Under the Greek empire, Homonada, Isaura, and Lystra, as well as Derbe and Laranda, were all included in the consular province of Lycaonia, and were bishoprics of the metropolitan see of Iconium. The similarity of names induced me first to believe that Lystra was situated at the modern ''Illisera''; but we find, as well in the civil arrangement of the cities in Hierocles, as in two ecclesiastical lists in the ''Notitia Episcopatuum'', that Lystra and Ilistra were distinct places. I am inclined to think that the vestiges of Lystra may be sought for, with the greatest probability of success, at or near ''Wiran Khatoun'' or ''Khatoun Serai'', about 30 miles to the southward of Iconium.” (''Journal'', p. 102.)<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 280,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n279",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n279",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1387,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     86,
+     1,
+     2716,
+     224
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     224,
+     1345,
+     1118
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     1118,
+     1345,
+     1605
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     1605,
+     1345,
+     2251
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     2251,
+     1345,
+     3116
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     3116,
+     1345,
+     4027
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     86,
+     4027,
+     1345,
+     4399
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     219,
+     2716,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     1279,
+     2716,
+     2360
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     2360,
+     2716,
+     3438
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     3438,
+     2716,
+     4399
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|BŒO||BŒT}}",
+   "c1s1": "appellation given to the festival is derived ἀπὸ τοῦ βοηδρομεῖν, from ''coming to help.'' (''Etymol. Mag.'', ''s. v.''—''Suid.'', ''s. v.''—''Callim.'', ''H. in Apoll.'', v. 69.—''Plut.'', ''Thes.'', c. 27.—''Wachsmuth'', ''Hellen. Alt.'', vol. 4, p. 143.)\n\n{{sc|Boedromĭon}}, the name of one of the Attic months. It was the third in the order of the Attic year, and corresponded nearly to our September. It derived its name from the festival called Boedromia being celebrated during it. (''Vid.'' Boedromia.)\n\n{{sc|Bœotarchæ}}, the chief magistrates in Bœotia. They presided in the national councils, and commanded the forces. They were, in later times at least, elected annually, and rigidly restricted to their term of office. Their number is supposed to have been originally fourteen, the primitive number of the confederate Bœotian states. It was afterward reduced, and underwent",
+   "c1s2": "many variations. Thebes appears to have had the privilege of appointing two, one of whom was superior in authority to the rest, and probably acted as president of the board. (''Thucyd.'', 2, 2.—''Id.'', 4, 91.—''Arnold'', ''ad Thucyd.'', ''l. c.''—''Thirlwall’s Hist. Gr.'', vol. 1, p. 434.—''Liv.'', 42, 43.)\n\n{{sc|Bœotĭa}}, a country of Greece Proper, lying to the northwest of Attica, and shut in by the chains of Helicon, Cithæron, Parnassus, and, towards the sea,",
+   "c1s3": "Ptous; which mountains enclosed a large plain, constituting the chief part of the country. Numerous rivers, of which the Cephissus was the most important, descending from the heights, had probably stagnated for a long time, and formed lakes, of which the Copaïs was the largest. These same rivers appear to have formed the soil of Bœotia, which is among the most fruitful in Greece. Bœotia was also perhaps the most thickly settled part of Greece; for no other could show an equal number of important cities. This country, as we learn from the concurrent testimony of Strabo, Pausanias, and other ancient writers, was first",
+   "c1s4": "occupied by several barbarous clans, under the various names of Aones, Ectenes, Temmices, and Hyantes. (''Strabo'', 401.—''Pausan.'', 9, 5.) To these succeeded, according to the common account, Cadmus and his followers, who, after expelling some of the indigenous tribes above mentioned, and conciliating others, founded a city, which became afterward so celebrated under the name of Thebes, and to which he gave the name of Cadmea. The descendants of Cadmus were compelled, subsequently, to evacuate Bœotia, after the capture of Thebes by the Epigoni, and to seek refuge in the country of the Illyrian Enchelees. (''Herodotus'', 5, 61.—''Pausanias'', 9, 5.) They regained, however, possession of their former territory, but were once more expelled, as we learn from Strabo, by a numerous horde of Thracians and others. On this occasion,",
+   "c1s5": "having withdrawn into Thessaly, they united themselves with the people of Arne, a district of that province, and for the first time assumed the name of Bœotians. (''Strabo'', 401.) After a lapse of some years, they were compelled to abandon Thessaly, when they once more succeeded in re-establishing themselves in their original abode, to which they now communicated the name of Bœotia. This event, according to Thucydides, occurred about sixty years after the capture of Troy; but, in order to reconcile this account with the statement of Homer, who distinctly names the Bœotians among the Grecian forces assembled at that memorable siege, the historian admits that a Bœotian division (ἀποδασμός) had already settled in this province prior to the migration of the great body of the nation (1, 12). The government of Bœotia remained under the monarchical form till the death of Xanthus,",
+   "c1s6": "who fell in single combat with Melanthus the Messenian, when it was determined to adopt a republican constitution. This, though imperfectly known to us, appears to have been a compound of aristocratic and democratic principles; the former being apparent in the appointment of eleven annual magistrates named",
+   "c2s1": "Bœotarchs, who presided over the military as well as civil departments (''Thucyd.'', 2, 2—''Id.'', 4, 92.—''Id.'', 5, 37); the latter in the establishment of four councils, which were possessed, in fact, of the sovereign authority, since all measures of importance were to be submitted to their deliberation. The general assembly of the Bœotian republic was held in the temple of the Itonian Minerva. (''Pausan.'', 9, 34.) From the extent and population of their territory, the Bœotians might have played the first part in Greece, if they had not been prevented by the bad government of the cities, by the jealousy of Thebes, and the consequent want of union. And yet the example of Epaminondas and Pelopidas afterward showed that the genius of two men could outweigh all these defects.—The Bœotians were regarded by their neighbours, the Athenians, as naturally a stupid race. Much of this, however, was wilful exaggeration, and must be ascribed to the national enmity, which seems to have existed from the earliest times",
+   "c2s2": "between these two nations. Besides, this country produced, in fact, many illustrious men, such as Hesiod, Pindar, Plutarch, Epaminondas, Pelopidas, &c. In Bœotia, too, Mount Helicon was sacred to the Muses, to whom also many of the fountains and rivers of the country were consecrated.—The modern name of Bœotia is ''Stramulipa'', in ''Livadia'', which last comprehends within its limits the ancient Bœotia, as one of its component parts.—In Bœotia are several celebrated ancient battle-fields, the former glory of which has been increased by late events; namely, Platæa (now the village ''Kokla''), where Pausanias and Aristides established the liberty of Greece by their victory over Mardonius; Leuctra (now the village ''Parapogia''), where Epaminondas triumphed over the Spartans; Coronea, where the Spartan Agesilaus defeated the Thebans; and Chæronea, where Philip founded the Macedonian greatness on the ruins of Grecian freedom.—Near Tanagra, the birthplace of Corinna, the best wine was produced: here also cocks",
+   "c2s3": "were bred, of remarkable size, beauty, and courage, with which the Grecian cities, passionately fond of cock-fighting, were supplied.—The Bœotians were particularly fond of music, and excelled in it. (''Cramer’s Ancient Greece'', vol. 2, p. 189, ''seqq.''—''Heeren’s Politics of Anc. Greece'', p. 32, ''Bancroft’s transl.''—''Encyclop. Americ.'', vol. 2, p. 151, ''seqq.'')\n\n{{sc|Boethĭus}}, Anicius Manlius Torquatus Severinus, a man celebrated for his virtues, services, honours, and tragical end. He was born about A.D. 470, in Rome or Milan, of a rich, ancient, and respectable family; was educated in Rome, in a manner well calculated to develop his extraordinary abilities; afterward went to Athens, which was still the centre of taste and science, and studied philosophy under Proclus and others. Returning to Rome, he was graciously received by Theodoric, king of the Ostrogoths, then master of Italy, loaded with marks of favour and esteem, and soon raised to the first offices of the empire. He exerted the best influence on the administration of this mon-",
+   "c2s4": "arch, so that the dominion of the Goths promoted the welfare and happiness of the people who were subject to them. He was long the oracle of his sovereign and the idol of the people. The highest honours were thought inadequate to reward his virtue and his services. But Theodoric, as he grew old, became irritable, jealous, and distrustful of those around him. The Goths now indulged in all sorts of oppression and extortion, while Boëthius exerted himself in vain to restrain them. He had already made many enemies by his strict integrity and vigilant justice. These at last succeeded in prejudicing the king against him, and rendering him suspicious of Boëthius. The opposition of Boëthius to their unjust measures was construed into a rebellious temper, and he was even accused of a treasonable correspondence with the court of Constantinople. He was arrested, imprisoned, and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15255,
+    "output_tokens": 3565,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|BŒO||BŒT}}</noinclude>appellation given to the festival is derived ἀπὸ τοῦ βοηδρομεῖν, from ''coming to help.'' (''Etymol. Mag.'', ''s. v.''—''Suid.'', ''s. v.''—''Callim.'', ''H. in Apoll.'', v. 69.—''Plut.'', ''Thes.'', c. 27.—''Wachsmuth'', ''Hellen. Alt.'', vol. 4, p. 143.)\n\n{{sc|Boedromĭon}}, the name of one of the Attic months. It was the third in the order of the Attic year, and corresponded nearly to our September. It derived its name from the festival called Boedromia being celebrated during it. (''Vid.'' Boedromia.)\n\n{{sc|Bœotarchæ}}, the chief magistrates in Bœotia. They presided in the national councils, and commanded the forces. They were, in later times at least, elected annually, and rigidly restricted to their term of office. Their number is supposed to have been originally fourteen, the primitive number of the confederate Bœotian states. It was afterward reduced, and underwent many variations. Thebes appears to have had the privilege of appointing two, one of whom was superior in authority to the rest, and probably acted as president of the board. (''Thucyd.'', 2, 2.—''Id.'', 4, 91.—''Arnold'', ''ad Thucyd.'', ''l. c.''—''Thirlwall’s Hist. Gr.'', vol. 1, p. 434.—''Liv.'', 42, 43.)\n\n{{sc|Bœotĭa}}, a country of Greece Proper, lying to the northwest of Attica, and shut in by the chains of Helicon, Cithæron, Parnassus, and, towards the sea, Ptous; which mountains enclosed a large plain, constituting the chief part of the country. Numerous rivers, of which the Cephissus was the most important, descending from the heights, had probably stagnated for a long time, and formed lakes, of which the Copaïs was the largest. These same rivers appear to have formed the soil of Bœotia, which is among the most fruitful in Greece. Bœotia was also perhaps the most thickly settled part of Greece; for no other could show an equal number of important cities. This country, as we learn from the concurrent testimony of Strabo, Pausanias, and other ancient writers, was first occupied by several barbarous clans, under the various names of Aones, Ectenes, Temmices, and Hyantes. (''Strabo'', 401.—''Pausan.'', 9, 5.) To these succeeded, according to the common account, Cadmus and his followers, who, after expelling some of the indigenous tribes above mentioned, and conciliating others, founded a city, which became afterward so celebrated under the name of Thebes, and to which he gave the name of Cadmea. The descendants of Cadmus were compelled, subsequently, to evacuate Bœotia, after the capture of Thebes by the Epigoni, and to seek refuge in the country of the Illyrian Enchelees. (''Herodotus'', 5, 61.—''Pausanias'', 9, 5.) They regained, however, possession of their former territory, but were once more expelled, as we learn from Strabo, by a numerous horde of Thracians and others. On this occasion, having withdrawn into Thessaly, they united themselves with the people of Arne, a district of that province, and for the first time assumed the name of Bœotians. (''Strabo'', 401.) After a lapse of some years, they were compelled to abandon Thessaly, when they once more succeeded in re-establishing themselves in their original abode, to which they now communicated the name of Bœotia. This event, according to Thucydides, occurred about sixty years after the capture of Troy; but, in order to reconcile this account with the statement of Homer, who distinctly names the Bœotians among the Grecian forces assembled at that memorable siege, the historian admits that a Bœotian division (ἀποδασμός) had already settled in this province prior to the migration of the great body of the nation (1, 12). The government of Bœotia remained under the monarchical form till the death of Xanthus, who fell in single combat with Melanthus the Messenian, when it was determined to adopt a republican constitution. This, though imperfectly known to us, appears to have been a compound of aristocratic and democratic principles; the former being apparent in the appointment of eleven annual magistrates named Bœotarchs, who presided over the military as well as civil departments (''Thucyd.'', 2, 2—''Id.'', 4, 92.—''Id.'', 5, 37); the latter in the establishment of four councils, which were possessed, in fact, of the sovereign authority, since all measures of importance were to be submitted to their deliberation. The general assembly of the Bœotian republic was held in the temple of the Itonian Minerva. (''Pausan.'', 9, 34.) From the extent and population of their territory, the Bœotians might have played the first part in Greece, if they had not been prevented by the bad government of the cities, by the jealousy of Thebes, and the consequent want of union. And yet the example of Epaminondas and Pelopidas afterward showed that the genius of two men could outweigh all these defects.—The Bœotians were regarded by their neighbours, the Athenians, as naturally a stupid race. Much of this, however, was wilful exaggeration, and must be ascribed to the national enmity, which seems to have existed from the earliest times between these two nations. Besides, this country produced, in fact, many illustrious men, such as Hesiod, Pindar, Plutarch, Epaminondas, Pelopidas, &c. In Bœotia, too, Mount Helicon was sacred to the Muses, to whom also many of the fountains and rivers of the country were consecrated.—The modern name of Bœotia is ''Stramulipa'', in ''Livadia'', which last comprehends within its limits the ancient Bœotia, as one of its component parts.—In Bœotia are several celebrated ancient battle-fields, the former glory of which has been increased by late events; namely, Platæa (now the village ''Kokla''), where Pausanias and Aristides established the liberty of Greece by their victory over Mardonius; Leuctra (now the village ''Parapogia''), where Epaminondas triumphed over the Spartans; Coronea, where the Spartan Agesilaus defeated the Thebans; and Chæronea, where Philip founded the Macedonian greatness on the ruins of Grecian freedom.—Near Tanagra, the birthplace of Corinna, the best wine was produced: here also cocks were bred, of remarkable size, beauty, and courage, with which the Grecian cities, passionately fond of cock-fighting, were supplied.—The Bœotians were particularly fond of music, and excelled in it. (''Cramer’s Ancient Greece'', vol. 2, p. 189, ''seqq.''—''Heeren’s Politics of Anc. Greece'', p. 32, ''Bancroft’s transl.''—''Encyclop. Americ.'', vol. 2, p. 151, ''seqq.'')\n\n{{sc|Boethĭus}}, Anicius Manlius Torquatus Severinus, a man celebrated for his virtues, services, honours, and tragical end. He was born about A.D. 470, in Rome or Milan, of a rich, ancient, and respectable family; was educated in Rome, in a manner well calculated to develop his extraordinary abilities; afterward went to Athens, which was still the centre of taste and science, and studied philosophy under Proclus and others. Returning to Rome, he was graciously received by Theodoric, king of the Ostrogoths, then master of Italy, loaded with marks of favour and esteem, and soon raised to the first offices of the empire. He exerted the best influence on the administration of this monarch, so that the dominion of the Goths promoted the welfare and happiness of the people who were subject to them. He was long the oracle of his sovereign and the idol of the people. The highest honours were thought inadequate to reward his virtue and his services. But Theodoric, as he grew old, became irritable, jealous, and distrustful of those around him. The Goths now indulged in all sorts of oppression and extortion, while Boëthius exerted himself in vain to restrain them. He had already made many enemies by his strict integrity and vigilant justice. These at last succeeded in prejudicing the king against him, and rendering him suspicious of Boëthius. The opposition of Boëthius to their unjust measures was construed into a rebellious temper, and he was even accused of a treasonable correspondence with the court of Constantinople. He was arrested, imprisoned, and<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 779,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n778",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n778",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1439,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2656,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     181,
+     1452,
+     1235
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1235,
+     1452,
+     2308
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2308,
+     1452,
+     3382
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3382,
+     1452,
+     4329
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     183,
+     2656,
+     1234
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     1234,
+     2656,
+     2308
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     2308,
+     2656,
+     3380
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     3380,
+     2656,
+     4329
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LUC||LUC}}",
+   "c1s1": "names of not less than sixteen individuals who are attacked by name in the course even of these fragments, among whom are Quintus Opimius, the conqueror of Liguria, Cæcilius Metellus, whose victories acquired for him the surname of Macedonicus, and Cornelius Lupus, at that time ''Princeps Senatus''. Lucilius was equally severe on contemporary and preceding authors: Ennius, Pacuvius, and Accius having been alternately satirized by him. (''Aul. Gell.'', 17, 21.) In all this he indulged with impunity (''Horat.'', ''Sat.'', 2, 1); but he did not escape so well from a player whom he had ventured to censure, and who took his revenge by exposing Lucilius on the stage. The poet prosecuted the actor, and the cause was carried on with much warmth on both sides before the prætor, who finally acquitted the player (''Rhet.'', ''ad Herren.'', 2, 13).—Lucilius, however, did not confine himself to attacking vicious mortals. In the first book of his satires he appears to have declared war on the false gods of Olympus, whose plurality",
+   "c1s2": "he denied, and ridiculed the simplicity of the people, who bestowed on an infinity of gods the venerable name of father, which should be reserved for one.—Of many books of the Satires such small fragments remain, that it is impossible to conjecture their subjects. Even in those books of which there are a greater number of fragments extant, they are so disjointed that it is as difficult to put them legibly together as the scattered leaves of the Sibyl; and the labour of Douza, who has been the most successful in arranging the broken lines, is by many considered as but a conjectural and philological sport. Those few passages, however, which are in any degree entire, show great force of satire.—Besides satirizing the wicked, under which category he probably classed all his enemies, Lucilius also employed his pen in praise of the brave and virtuous. He wrote, as we learn from Horace, a panegyric on Scipio Africanus; but whether the elder or younger, is not certain. Lucilius was also author of a comedy entitled ''Nummularia'', of which only one line remains;",
+   "c1s3": "but we are informed by Porphyrion, the scholiast on Horace, that the plot turned on Pythias, a female slave, tricking her master Simo out of a sum of money, with which to portion his daughter. (''Dunlop’s Roman Literature'', vol. 1, p. 393, ''seqq.'') Douza’s edition of the fragments of Lucilius was published in 1593, ''Lugd. Bat.'', 4to: a later but inferior edition, ''cura fratrum Vulpiorum'', appeared in 1713, ''Patav.'' Lemaire has subjoined a reprint of Douza’s Lucilius to the third volume of his edition of Juvenal and Persius, ''Paris'', 1830.—II. An epigrammatic poet in the age of Nero. We have more than one hundred of his epigrams remaining. Wernsdorff assigns to him the poem entitled ''Ætna'', commonly supposed to have been written by Cornelius Severus. (''Poet. Lat. Min.'', vol. 4, pt. 2, p. 3, ''seqq.'')\n\n{{sc|Lucilla}}, daughter of the Emperor Marcus Aurelius and of Faustina, was born A.D. 146. At the age of seventeen she was given in marriage to Lucius Verus, at that time commanding the Roman armies in Syria.",
+   "c1s4": "Verus came as far as Ephesus to meet her, and the union was celebrated in this city; but, habituated to debauchery, Verus soon relapsed into his former mode of life; and Lucilla, finding herself neglected, took a woman’s revenge, and entered on a career of similar profligacy. Returning subsequently with her husband to Rome, she caused him to be poisoned there; and afterward, in accordance with her father’s directions, contracted a second union with Claudius Pompeianus, an aged senator, of great merit and probity. Her licentious conduct, however, underwent no change, and she was banished to the island of Capreæ by her brother Commodus, against whom she had formed a conspiracy. Not long after, Commodus sent a centurion to her place of exile, who put her to death, in the 38th year of her age, A.D. 184. She had by her marriage with her second husband a son named Lætus",
+   "c2s1": "Pompeianus, put to death by order of Caracalla, and a daughter. (''Dio Cass.'', 71, 1.—''Id.'', 72, 4.—''Jul. Capitol.'', ''Vit. Aurel.'', 7.—''Id.'', ''Vit. Ver.'')\n\n{{sc|Lucīna}}, a surname of Juno, as the goddess who presided over the delivery of females. She was probably so called from bringing children into the ''light''. (''Lucina'', from ''lux'', ''lucis'', “''light''.”—''Vid.'' Juno.)\n\n{{sc|Lucretĭa}}, a celebrated Roman female, daughter of Lucretius, and wife of Collatinus. Her name is connected in the old legend with the overthrow of kingly power at Rome, and the story is related as follows: Tarquinius Superbus waged war against Ardea, the capital of the Rutuli, a people on the coast of Latium. The city was very strong by both nature and art, and made a protracted resistance. The Roman army lay encamped around the walls, in order to reduce it by hunger, since they could not by direct force. While lying half idle here, the princes of the Tarquin family, and their kinsmen Brutus and Collatinus, hap-",
+   "c2s2": "pening to feast together, began, in their gayety, to boast each of the beauty and virtue of his wife. Collatinus extolled his spouse Lucretia as beyond all rivalry. On a sudden they resolved to ride to Rome, and decide the dispute by ascertaining which of the respective ladies was spending her time in the most becoming and laudable manner. They found the wives of the king’s sons entertaining other ladies with a costly banquet. They then rode on to Collatia; and, though it was near midnight, they found Lucretia, with her handmaids around her, working at the loom. It was admitted that Lucretia was the most worthy lady; and they returned to the camp at Ardea. But the beauty and virtue of Lucretia had excited in the base heart of Sextus Tarquinius the fire of lawless passion. After a few days he returned to Collatia, where he was hospitably entertained by Lucretia as a kinsman of her husband. At midnight, however, he secretly entered her chamber; and, when persuasion was ineffectual, he threatened to kill her and one of her male slaves, and,",
+   "c2s3": "laying the body by her side, to declare to Collatinus that he had slain her in the act of adultery. The dread of a disgrace to her memory, from which there could be no possible mode of effacing the stain, produced a result which the fear of death could not have done; a result not unnatural in a heathen, who might dread the disgrace of a crime more than its commission, but which shows the conventional morality and virtue of the times, how ill-founded and almost weakly sentimental in even that boasted instance of female virtue.—Having accomplished his wicked purpose, Sextus returned to the camp. Immediately after his departure, Lucretia sent for her husband and father. Collatinus came from the camp accompanied by Brutus, and her father Lucretius from the city, along with Publius Valerius. They found Lucretia sitting on her bed, weeping and inconsolable. In brief terms she told what had befallen her, required of them the pledge of their right hands, that they would avenge her injuries, and then, drawing a knife from under her robe, stabbed herself to the",
+   "c2s4": "heart and died. Her husband and father burst into a loud cry of agony; but Brutus, snatching the weapon from the wound, held it up, and swore, by the chaste and noble blood which stained it, that he would pursue to the uttermost Tarquinius and all his accursed race, and thenceforward suffer no man to be king at Rome. He then gave the bloody knife to her husband, her father, and Valerius, and called on them to take the same oath. Brutus thus became at once the leader of the enterprise. They bore the body of Lucretia to the market-place. There Brutus addressed the people and aroused them to vengeance. Part remained to guard the town, and part proceeded with Brutus to Rome. Their coming raised a tumult, and drew together great numbers of the citizens. Brutus, availing himself of his rank and authority as tribune of the Celeres or captain of the knights, summoned the people"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15124,
+    "output_tokens": 3004,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LUC||LUC}}</noinclude>names of not less than sixteen individuals who are attacked by name in the course even of these fragments, among whom are Quintus Opimius, the conqueror of Liguria, Cæcilius Metellus, whose victories acquired for him the surname of Macedonicus, and Cornelius Lupus, at that time ''Princeps Senatus''. Lucilius was equally severe on contemporary and preceding authors: Ennius, Pacuvius, and Accius having been alternately satirized by him. (''Aul. Gell.'', 17, 21.) In all this he indulged with impunity (''Horat.'', ''Sat.'', 2, 1); but he did not escape so well from a player whom he had ventured to censure, and who took his revenge by exposing Lucilius on the stage. The poet prosecuted the actor, and the cause was carried on with much warmth on both sides before the prætor, who finally acquitted the player (''Rhet.'', ''ad Herren.'', 2, 13).—Lucilius, however, did not confine himself to attacking vicious mortals. In the first book of his satires he appears to have declared war on the false gods of Olympus, whose plurality he denied, and ridiculed the simplicity of the people, who bestowed on an infinity of gods the venerable name of father, which should be reserved for one.—Of many books of the Satires such small fragments remain, that it is impossible to conjecture their subjects. Even in those books of which there are a greater number of fragments extant, they are so disjointed that it is as difficult to put them legibly together as the scattered leaves of the Sibyl; and the labour of Douza, who has been the most successful in arranging the broken lines, is by many considered as but a conjectural and philological sport. Those few passages, however, which are in any degree entire, show great force of satire.—Besides satirizing the wicked, under which category he probably classed all his enemies, Lucilius also employed his pen in praise of the brave and virtuous. He wrote, as we learn from Horace, a panegyric on Scipio Africanus; but whether the elder or younger, is not certain. Lucilius was also author of a comedy entitled ''Nummularia'', of which only one line remains; but we are informed by Porphyrion, the scholiast on Horace, that the plot turned on Pythias, a female slave, tricking her master Simo out of a sum of money, with which to portion his daughter. (''Dunlop’s Roman Literature'', vol. 1, p. 393, ''seqq.'') Douza’s edition of the fragments of Lucilius was published in 1593, ''Lugd. Bat.'', 4to: a later but inferior edition, ''cura fratrum Vulpiorum'', appeared in 1713, ''Patav.'' Lemaire has subjoined a reprint of Douza’s Lucilius to the third volume of his edition of Juvenal and Persius, ''Paris'', 1830.—II. An epigrammatic poet in the age of Nero. We have more than one hundred of his epigrams remaining. Wernsdorff assigns to him the poem entitled ''Ætna'', commonly supposed to have been written by Cornelius Severus. (''Poet. Lat. Min.'', vol. 4, pt. 2, p. 3, ''seqq.'')\n\n{{sc|Lucilla}}, daughter of the Emperor Marcus Aurelius and of Faustina, was born A.D. 146. At the age of seventeen she was given in marriage to Lucius Verus, at that time commanding the Roman armies in Syria. Verus came as far as Ephesus to meet her, and the union was celebrated in this city; but, habituated to debauchery, Verus soon relapsed into his former mode of life; and Lucilla, finding herself neglected, took a woman’s revenge, and entered on a career of similar profligacy. Returning subsequently with her husband to Rome, she caused him to be poisoned there; and afterward, in accordance with her father’s directions, contracted a second union with Claudius Pompeianus, an aged senator, of great merit and probity. Her licentious conduct, however, underwent no change, and she was banished to the island of Capreæ by her brother Commodus, against whom she had formed a conspiracy. Not long after, Commodus sent a centurion to her place of exile, who put her to death, in the 38th year of her age, A.D. 184. She had by her marriage with her second husband a son named Lætus Pompeianus, put to death by order of Caracalla, and a daughter. (''Dio Cass.'', 71, 1.—''Id.'', 72, 4.—''Jul. Capitol.'', ''Vit. Aurel.'', 7.—''Id.'', ''Vit. Ver.'')\n\n{{sc|Lucīna}}, a surname of Juno, as the goddess who presided over the delivery of females. She was probably so called from bringing children into the ''light''. (''Lucina'', from ''lux'', ''lucis'', “''light''.”—''Vid.'' Juno.)\n\n{{sc|Lucretĭa}}, a celebrated Roman female, daughter of Lucretius, and wife of Collatinus. Her name is connected in the old legend with the overthrow of kingly power at Rome, and the story is related as follows: Tarquinius Superbus waged war against Ardea, the capital of the Rutuli, a people on the coast of Latium. The city was very strong by both nature and art, and made a protracted resistance. The Roman army lay encamped around the walls, in order to reduce it by hunger, since they could not by direct force. While lying half idle here, the princes of the Tarquin family, and their kinsmen Brutus and Collatinus, happening to feast together, began, in their gayety, to boast each of the beauty and virtue of his wife. Collatinus extolled his spouse Lucretia as beyond all rivalry. On a sudden they resolved to ride to Rome, and decide the dispute by ascertaining which of the respective ladies was spending her time in the most becoming and laudable manner. They found the wives of the king’s sons entertaining other ladies with a costly banquet. They then rode on to Collatia; and, though it was near midnight, they found Lucretia, with her handmaids around her, working at the loom. It was admitted that Lucretia was the most worthy lady; and they returned to the camp at Ardea. But the beauty and virtue of Lucretia had excited in the base heart of Sextus Tarquinius the fire of lawless passion. After a few days he returned to Collatia, where he was hospitably entertained by Lucretia as a kinsman of her husband. At midnight, however, he secretly entered her chamber; and, when persuasion was ineffectual, he threatened to kill her and one of her male slaves, and, laying the body by her side, to declare to Collatinus that he had slain her in the act of adultery. The dread of a disgrace to her memory, from which there could be no possible mode of effacing the stain, produced a result which the fear of death could not have done; a result not unnatural in a heathen, who might dread the disgrace of a crime more than its commission, but which shows the conventional morality and virtue of the times, how ill-founded and almost weakly sentimental in even that boasted instance of female virtue.—Having accomplished his wicked purpose, Sextus returned to the camp. Immediately after his departure, Lucretia sent for her husband and father. Collatinus came from the camp accompanied by Brutus, and her father Lucretius from the city, along with Publius Valerius. They found Lucretia sitting on her bed, weeping and inconsolable. In brief terms she told what had befallen her, required of them the pledge of their right hands, that they would avenge her injuries, and then, drawing a knife from under her robe, stabbed herself to the heart and died. Her husband and father burst into a loud cry of agony; but Brutus, snatching the weapon from the wound, held it up, and swore, by the chaste and noble blood which stained it, that he would pursue to the uttermost Tarquinius and all his accursed race, and thenceforward suffer no man to be king at Rome. He then gave the bloody knife to her husband, her father, and Valerius, and called on them to take the same oath. Brutus thus became at once the leader of the enterprise. They bore the body of Lucretia to the market-place. There Brutus addressed the people and aroused them to vengeance. Part remained to guard the town, and part proceeded with Brutus to Rome. Their coming raised a tumult, and drew together great numbers of the citizens. Brutus, availing himself of his rank and authority as tribune of the Celeres or captain of the knights, summoned the people<noinclude><references/></noinclude>"
+}

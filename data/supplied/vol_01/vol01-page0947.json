@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 947,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n946",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n946",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2586,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     200,
+     1378,
+     1257
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1257,
+     1378,
+     2332
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2332,
+     1378,
+     2707
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2707,
+     1378,
+     3613
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3613,
+     1378,
+     4351
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     199,
+     2586,
+     1256
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     1256,
+     2586,
+     2332
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     2332,
+     2586,
+     3406
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     3406,
+     2586,
+     4351
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ORA||ORACULUM.}}",
+   "c1s1": "edition in his ''Analecta Critica'', ''Francof.'', 1777, 8vo, ''Fascic.'', 1, p. 31, ''seqq.''—(''Encycl. Us. Knowl.'', vol. 16, p. 459, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 67.)\n\n{{sc|Ops}}, called also ''Tellus'', the goddess of the Earth, and the same with the ''Rhea'' of the Greeks. (''Vid.'' Rhea.) Another form of her name was ''Opis''. The appellation ''Ops'' or ''Opis'' is plainly connected with ''opes'', “wealth,” of which the earth is the bestower; and her festival, the Opalia, was on the same day with the original Saturnalia. (''Macrob.'', ''Sat.'', 1, 10.—''Varro'', ''L. L.'', 5, p. 57.—''Keightley’s Mythology'', p. 525.)\n\n{{sc|Opus}} (gen. ''Opuntis''), one of the most ancient cities of Greece, the capital of the Locri Opuntii, whose territory lay to the north of Bœotia. According to Strabo, it was fifteen stadia from the sea, and the distance between it and Cynus, its emporium, was sixty stadia. (''Strabo'', 425.) Livy places Opus, however, only one mile from the sea (28, 6).—This place is celebrated by Pindar as the domain of Deucalion and Pyrrha (''Ol.'',",
+   "c1s2": "9, 62), and by Homer as the birthplace of Patroclus. (''Iliad'', 18, 325.) The form of government adopted by the Opuntians was peculiar, since, as we learn from Aristotle, they intrusted the sole administration to one magistrate. (''Polit.'', 3, 16.) Plutarch commends their piety and observance of religious rites. Herodotus informs us that they furnished seven ships to the Greek fleet at Artemisium (8, 1). They were subsequently conquered by Myronides, the Athenian general. In the war between Antigonus and Cassander, Opus, having favoured the latter, was besieged by Ptolemy, a general in the service of Antigonus. It was occupied several years after by Attalus, king of Pergamus, in the Macedonian war; but, on the advance of Philip, son of Demetrius, he was forced to make a precipitate retreat to his ships, and narrowly escaped being taken. (''Livy'', 28, 6.)—The position of this town has not been precisely determined by the researches of modern travellers. (''Wheler’s Travels'', p. 575.—''Melet.'', ''Geogr.'', 2, p. 323.—''Dodwell'', vol. 2, p.",
+   "c1s3": "58.—''Gell’s Itinerary'', p. 229.) Its ruins are laid down, in Lapie’s map, a little to the southwest of ''Alachi'', and east of ''Talanta''. (''Cramer’s Anc. Greece'', vol. 2, p. 117, ''seqq''.)\n\n{{sc|Oracŭlum}}, an oracle. The primary and proper signification of the term is that of a response from an oracle, and Cicero says that “''oracula''” were so called",
+   "c1s4": "“quod inest in his ''Deorum oratio.''” (''Top.'', 20.) The word, however, is frequently employed to denote the place whence the answers of divinities, as regarded the events of the future, were supposed to be obtained. Oracular responses were called by the Greeks χρησμοί or μαντεῖα; the name μαντεῖον was also often given to the oracular place, or seat of the oracle.—Curiosity regarding the future, and the desire to penetrate its mysteries, are dispositions which excite a powerful control over the minds of men in every stage of society. Among nations that have made little advancement in civilization and intelligence, they operate with peculiar force; and in these dispositions, combined with the belief that the gods had both the ability and the inclination to afford the knowledge so eagerly sought after, the oracles of the pagan world had their origin. Of these oracles the most famous were those of Greece,",
+   "c1s5": "and among them the three most noted were those of Dodona, Delphi, and Trophonius. In the number of other noted oracles of antiquity may be mentioned that of Jupiter Ammon in the deserts of Libya, of the Branchidæ in Ionia, of Pella in Macedonia, of the head of Orpheus at Lesbos, &c. There were also current in Greece numerous so-called prophecies, the production of individuals who were probably supposed to speak under a divine influence. Such were those of Bacis and Musæus, in which the battle of Salamis was predicted; and that of Lysistratus, an Athenian. (''Herod.'', 8, 96.)—Though the Romans had various modes of ascertaining the will of the deities, it does not ap-",
+   "c2s1": "pear that oracles, like those of Dodona or Delphi, were ever established among them; and we find that the oracles of Greece, and particularly the far-famed one of Delphi, were consulted by them on many important occasions. (''Livy'', 5, 15.—''Id.'', 22, 57, &c.)—The importance attached by the Greeks and Romans to oracular responses is a striking feature in the history of that people. Hardly any enterprise, whether public or private, of any moment, was undertaken without recourse being had to them, and their sanction being obtained. In later times, indeed, their influence was greatly diminished, and thus gradually fell into disrepute. Cicero affirms, that, long before his age, even the Delphic oracle was regarded by many with contempt; and there is little doubt that oracles were considered by philosophers as nothing different from what they really were, and by politicians as instruments which could be used for their purposes.—The modes in which oracular responses were delivered were various.",
+   "c2s2": "At Dodona they issued from the sacred oaks, or were obtained from the sounds produced by the lashing of a brazen caldron. At Delphi they were delivered by the Pythia after she had inhaled the vapour that proceeded from the sacred fissure. At Memphis, a favourable or unfavourable answer was supposed to be returned, according as Apis received or rejected what was offered him. (''Vid.'' Apis.) Sometimes the reply was given by letter: and sometimes the required information could be obtained only by casting lots, the lots being dice with certain characters engraven on them, the meaning of which was ascertained by referring to an explanatory table. Dreams, visions, and preternatural voices also announced the will of the divinities.—Bishop Sherlock, in his discourses concerning the use and intent of prophecy, expresses his opinion that it is impious to disbelieve the heathen oracles, and to deny them to have been given out by the Evil Spirit. Dr. Middleton, however, in his ''Examination'', &c., confesses that he, for his own part, is guilty of",
+   "c2s3": "this very impiety, and that he thinks himself warranted to pronounce, from the authority of the best and wisest heathens, and the evidence of these oracles, as well as from the nature of the thing itself, that they were all a mere imposture, wholly invented and supported by human craft, without any supernatural aid or interposition whatever. He adds that Eusebius declares that there were 600 authors among the heathens themselves who had publicly written against the reality of them. Although the primitive fathers constantly affirmed them to be the real effects of a supernatural power, and given out by the devil, yet M. de Fontenelle maintains, that while they preferred this way of combating the authority of the oracles, as most commodious to themselves and the state of the controversy between them and the heathens, yet they believed them at the same time to be nothing else but the effects of human fraud and contrivance, which he has illustrated by the examples of Clemens of Alexandrea, Origen, and Eusebius.—Another circumstance respecting the",
+   "c2s4": "ancient oracles, which has given birth to much controversy, is the time when they ceased altogether to give responses. Eusebius was the first who propounded the opinion that they became silent ever after the birth of Christ; and many writers, willing thus to do honour to the author of Christianity, have given it their support. Milton makes allusion to this theory also in the most magnificent of all his minor poems, “''The Hymn of the Nativity.''” But the circumstance that may be made available for the purpose of poetical ornament happens unfortunately to be contrary to the fact. It appears from the edicts of the emperors Theodosius, Gratian, and Valentinian, that oracles existed, and were occasionally, at least, consulted as late as A.D. 358. About that period they entirely ceased, though for several centuries previous they had sunk very low in public esteem. So few resorted to them,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15141,
+    "output_tokens": 3953,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ORA||ORACULUM.}}</noinclude>edition in his ''Analecta Critica'', ''Francof.'', 1777, 8vo, ''Fascic.'', 1, p. 31, ''seqq.''—(''Encycl. Us. Knowl.'', vol. 16, p. 459, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 67.)\n\n{{sc|Ops}}, called also ''Tellus'', the goddess of the Earth, and the same with the ''Rhea'' of the Greeks. (''Vid.'' Rhea.) Another form of her name was ''Opis''. The appellation ''Ops'' or ''Opis'' is plainly connected with ''opes'', “wealth,” of which the earth is the bestower; and her festival, the Opalia, was on the same day with the original Saturnalia. (''Macrob.'', ''Sat.'', 1, 10.—''Varro'', ''L. L.'', 5, p. 57.—''Keightley’s Mythology'', p. 525.)\n\n{{sc|Opus}} (gen. ''Opuntis''), one of the most ancient cities of Greece, the capital of the Locri Opuntii, whose territory lay to the north of Bœotia. According to Strabo, it was fifteen stadia from the sea, and the distance between it and Cynus, its emporium, was sixty stadia. (''Strabo'', 425.) Livy places Opus, however, only one mile from the sea (28, 6).—This place is celebrated by Pindar as the domain of Deucalion and Pyrrha (''Ol.'', 9, 62), and by Homer as the birthplace of Patroclus. (''Iliad'', 18, 325.) The form of government adopted by the Opuntians was peculiar, since, as we learn from Aristotle, they intrusted the sole administration to one magistrate. (''Polit.'', 3, 16.) Plutarch commends their piety and observance of religious rites. Herodotus informs us that they furnished seven ships to the Greek fleet at Artemisium (8, 1). They were subsequently conquered by Myronides, the Athenian general. In the war between Antigonus and Cassander, Opus, having favoured the latter, was besieged by Ptolemy, a general in the service of Antigonus. It was occupied several years after by Attalus, king of Pergamus, in the Macedonian war; but, on the advance of Philip, son of Demetrius, he was forced to make a precipitate retreat to his ships, and narrowly escaped being taken. (''Livy'', 28, 6.)—The position of this town has not been precisely determined by the researches of modern travellers. (''Wheler’s Travels'', p. 575.—''Melet.'', ''Geogr.'', 2, p. 323.—''Dodwell'', vol. 2, p. 58.—''Gell’s Itinerary'', p. 229.) Its ruins are laid down, in Lapie’s map, a little to the southwest of ''Alachi'', and east of ''Talanta''. (''Cramer’s Anc. Greece'', vol. 2, p. 117, ''seqq''.)\n\n{{sc|Oracŭlum}}, an oracle. The primary and proper signification of the term is that of a response from an oracle, and Cicero says that “''oracula''” were so called “quod inest in his ''Deorum oratio.''” (''Top.'', 20.) The word, however, is frequently employed to denote the place whence the answers of divinities, as regarded the events of the future, were supposed to be obtained. Oracular responses were called by the Greeks χρησμοί or μαντεῖα; the name μαντεῖον was also often given to the oracular place, or seat of the oracle.—Curiosity regarding the future, and the desire to penetrate its mysteries, are dispositions which excite a powerful control over the minds of men in every stage of society. Among nations that have made little advancement in civilization and intelligence, they operate with peculiar force; and in these dispositions, combined with the belief that the gods had both the ability and the inclination to afford the knowledge so eagerly sought after, the oracles of the pagan world had their origin. Of these oracles the most famous were those of Greece, and among them the three most noted were those of Dodona, Delphi, and Trophonius. In the number of other noted oracles of antiquity may be mentioned that of Jupiter Ammon in the deserts of Libya, of the Branchidæ in Ionia, of Pella in Macedonia, of the head of Orpheus at Lesbos, &c. There were also current in Greece numerous so-called prophecies, the production of individuals who were probably supposed to speak under a divine influence. Such were those of Bacis and Musæus, in which the battle of Salamis was predicted; and that of Lysistratus, an Athenian. (''Herod.'', 8, 96.)—Though the Romans had various modes of ascertaining the will of the deities, it does not appear that oracles, like those of Dodona or Delphi, were ever established among them; and we find that the oracles of Greece, and particularly the far-famed one of Delphi, were consulted by them on many important occasions. (''Livy'', 5, 15.—''Id.'', 22, 57, &c.)—The importance attached by the Greeks and Romans to oracular responses is a striking feature in the history of that people. Hardly any enterprise, whether public or private, of any moment, was undertaken without recourse being had to them, and their sanction being obtained. In later times, indeed, their influence was greatly diminished, and thus gradually fell into disrepute. Cicero affirms, that, long before his age, even the Delphic oracle was regarded by many with contempt; and there is little doubt that oracles were considered by philosophers as nothing different from what they really were, and by politicians as instruments which could be used for their purposes.—The modes in which oracular responses were delivered were various. At Dodona they issued from the sacred oaks, or were obtained from the sounds produced by the lashing of a brazen caldron. At Delphi they were delivered by the Pythia after she had inhaled the vapour that proceeded from the sacred fissure. At Memphis, a favourable or unfavourable answer was supposed to be returned, according as Apis received or rejected what was offered him. (''Vid.'' Apis.) Sometimes the reply was given by letter: and sometimes the required information could be obtained only by casting lots, the lots being dice with certain characters engraven on them, the meaning of which was ascertained by referring to an explanatory table. Dreams, visions, and preternatural voices also announced the will of the divinities.—Bishop Sherlock, in his discourses concerning the use and intent of prophecy, expresses his opinion that it is impious to disbelieve the heathen oracles, and to deny them to have been given out by the Evil Spirit. Dr. Middleton, however, in his ''Examination'', &c., confesses that he, for his own part, is guilty of this very impiety, and that he thinks himself warranted to pronounce, from the authority of the best and wisest heathens, and the evidence of these oracles, as well as from the nature of the thing itself, that they were all a mere imposture, wholly invented and supported by human craft, without any supernatural aid or interposition whatever. He adds that Eusebius declares that there were 600 authors among the heathens themselves who had publicly written against the reality of them. Although the primitive fathers constantly affirmed them to be the real effects of a supernatural power, and given out by the devil, yet M. de Fontenelle maintains, that while they preferred this way of combating the authority of the oracles, as most commodious to themselves and the state of the controversy between them and the heathens, yet they believed them at the same time to be nothing else but the effects of human fraud and contrivance, which he has illustrated by the examples of Clemens of Alexandrea, Origen, and Eusebius.—Another circumstance respecting the ancient oracles, which has given birth to much controversy, is the time when they ceased altogether to give responses. Eusebius was the first who propounded the opinion that they became silent ever after the birth of Christ; and many writers, willing thus to do honour to the author of Christianity, have given it their support. Milton makes allusion to this theory also in the most magnificent of all his minor poems, “''The Hymn of the Nativity.''” But the circumstance that may be made available for the purpose of poetical ornament happens unfortunately to be contrary to the fact. It appears from the edicts of the emperors Theodosius, Gratian, and Valentinian, that oracles existed, and were occasionally, at least, consulted as late as A.D. 358. About that period they entirely ceased, though for several centuries previous they had sunk very low in public esteem. So few resorted to them,<noinclude><references/></noinclude>"
+}

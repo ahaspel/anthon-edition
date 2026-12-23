@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 991,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n990",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n990",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1365,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2554,
+     211
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     210,
+     1353,
+     1047
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1047,
+     1353,
+     2122
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2122,
+     1353,
+     3192
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3192,
+     1353,
+     3832
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3832,
+     1353,
+     4348
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     211,
+     2554,
+     1102
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     1102,
+     2554,
+     2175
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     2175,
+     2554,
+     3192
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3192,
+     2554,
+     3561
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3561,
+     2554,
+     4348
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAP||PAP}}",
+   "c1s1": "fragments found in the collection of the works of Theocritus, but which others attribute to Pisander. Both parties, however, agree in regarding them as worthy of a writer of the first merit, and above the strength of Theocritus. Hermann, however, does not adopt this opinion. He recognises, it is true, in these pieces an imitation of Homer; but he discovers in the prosody certain licenses which were unknown to the epic poets, and only introduced by the bucolic ones. (''Orphica'', ''ed. Hermann'', p. 691.) Besides, these pieces are written in Doric, whereas Panyasis made use of the Ionic dialect. According to Suidas, he also composed Elegies entitled Ἰωνικά. There exist, likewise, some other fragments of Panyasis. They are all found in the collections of Winterton, Gaisford, and Boissonade.",
+   "c1s2": "(''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 121.—''Müller'', ''Die Dorier'', vol. 2, p. 471, German work.)\n\n{{sc|Paphĭa}}, I. a surname of Venus, because worshipped at Paphos.—II. An ancient name of the island of Cyprus.\n\n{{sc|Paphlagonĭa}} (Παφλαγονία), a province of Asia Minor, also called Pylæmenia, according to Pliny (6, 2). It was bounded on the north by the Euxine, on the south by the part of Phrygia afterward called Galatia, on the east by Pontus, and on the west by Bithynia. It was separated from Bithynia by the river Parthenius, and from Pontus by the Halys, which was also its eastern boundary in the time of Herodotus (1, 6). Paphlagonia is described by Xenophon (''Anab.'', 5, 6, 6) as a country having very beautiful plains and very high mountains. It is traversed by two chains of mountains running parallel to one another from west to east. The higher and more southerly of these chains, called Olgassys by Ptolemy, is a continuation of the great mountain chain which extends from the Hel-",
+   "c1s3": "lespont to Armenia, and was known to the ancients under the names of Ida and Temnon in Mysia, and Olympus in the neighbourhood of Prusias. Strabo, however, appears to give the name of Olgassys to the chain of mountains in the northern part of Paphlagonia, on which the Paphlagonians had built many temples. The country between these two chains is drained by the Amnias, which flows into the Halys. The only river of importance, besides the Amnias and the Halys, was the Parthenius, which is said by Xenophon to be impassable (''Anab.'', 5, 6, 9). In the neighbourhood of Pompeiopolis, in the central part of the province, was a mountain called Sandaracurgium, where, according to Strabo (562), sandaraca was obtained in mines, which were worked by criminals, who died in great numbers on account of the unhealthiness of the labour. The sandaraca spoken of by Strabo was probably the same as sinopis, which was a kind of red ochre, obtained by the Greeks from Sinope, from which place it derived its name.—The Paphlagonians",
+   "c1s4": "are said by Homer (''Il.'', 2, 851, ''seq.'') to have come to the assistance of the Trojans under the command of Pylæmenes, from the country of the Heneti. This mention of the Heneti in connexion with the Paphlagonians seems to have puzzled some of the ancient writers. Several explanations of the passage were given; but the one which appeared most probable to Strabo (544) was, that the Heneti were a Paphlagonian people, who followed Pylæmenes to Troy, and after the death of their leader emigrated to Thrace, and at length wandered to Italy, where they settled under the name of Veneti. Pliny (6, 2) also connects",
+   "c1s5": "the Heneti of Homer with the Veneti of Italy, upon the authority of Cornelius Nepos. Few modern critics, however, will be disposed to attach much credit to a rambling story of this kind, which seems to have arisen merely from the similarity of the two names. (''Vid.'' Veneti.)—The Paphlagonians were subdued by Crœsus. (''Herod.'', 1, 28.) They afterward formed a part of the Persian empire, and were governed by a satrap in the reign of Darius Hystaspis (''Herod.'', 7, 72);",
+   "c2s1": "but they appear in later times, like several other nations in the remote parts of the Persian empire, to have been only nominally subjects. On the return of the Ten Thousand we find that they were governed by Corylas, who does not appear to have been a satrap (Xenophon calls him ἄρχων, ''Anab.'', 6, 1, 2), and who did not hesitate to afford assistance to the Greeks. After the death of Alexander, Paphlagonia, together with Cappadocia, fell to the share of Eumenes. (''Diod. Sic.'', 18, 3.) It subsequently formed part of the kingdom of Pontus; but, after the conquest of Pontus by the Romans, it appears to have been allowed to have kings of its own, the last of whom was Deiotarus, the son of Castor. (''Strabo'', 564.) Under the early Roman emperors it did not form a separate province, but was united to Galatia till the time of Con-",
+   "c2s2": "stantine, who first erected it into a separate province. (''Encycl. Us. Knowl.'', vol. 17, p. 216.)—The chain of mountains in the southern part of Paphlagonia was covered with forests, which yielded abundance of excellent timber for ship-building, and various kinds of wood for tables and other ornamental works. They contained also salt-mines. Eudoxus reports that fossil fish were likewise to be found in some parts of the country. (''Strabo'', 561, 563.) The plains afforded rich pastures for horses and cattle, and the mules of the Paphlagonian Heneti were celebrated as early as the days of Homer (''Il.'', 2, 852). The sheep of the country adjoining the Halys furnished wool much esteemed for the fineness of its quality (''Strabo'', 546); and the Euxine, along the whole extent of coast, supplied great quantities of excellent fish; especially the kind of tunny called pelamys. (''Strabo'', 545.—''Athenæus'', 7, p. 307.)—Cramer thinks that the Paphlagonians were of the same race with the Bithyni, Mysi, and Phryges; that is, that they were a Thracian peo-",
+   "c2s3": "ple, and that they came in from the West, driving the Leuco-Syri from the country, and finally compelling them to retire beyond the Halys. (''Cramer’s Asia Minor'', vol. 1, p. 217, ''seqq''.)\n\n{{sc|Paphos}}, I. Palæpaphos (Old Paphos), a very ancient city of Cyprus, on the southwestern side of the island, situate on a rising ground near the little river Bocarus. (''Hesych.'', ''s. v.'' Βώκαρος.) Strabo places it ten stadia from the coast. It was peculiarly famed for the worship of Venus, who was fabled to have been wafted hither after her birth amid the waves. (''Mela'', 2, 7.—''Tacitus'', ''Hist.'', 2, 3.) The Grecian writers give, as the founder of the place, Cinyras the son of Apollo, or Paphos the son of Cinyras, about the time of the Trojan war. Apollodorus also makes Cinyras to have been a Syrian monarch (3, 14.—Compare ''Heyne'', ''ad loc. Obs.'', p. 325). Tacitus makes it to have been founded by Aërias; at least he names him as the founder of the temple; he adds,",
+   "c2s4": "however, that a later tradition assigns the origin of the temple to Cinyras. (''Hist.'', 2, 3.—''Ann.'', 3, 62.) Eusebius carries back the founding of the city to the time of the Hebrew Gideon. (''Chron.'', n. 590.)—The Phœnician or Syrian origin of the place was clearly shown by the worship established here; for Venus Urania was here adored under the same attributes and",
+   "c2s5": "with the same licentiousness as the Syrian goddess at Ascalon, Emesa, and elsewhere in that country. The effigy of the goddess was not of human shape. She was represented under the form of a white, round, conical stone. (''Tyrius Max. Diss.'', 38.—''Tacit.'', ''Hist.'', 2, 3.—''Clem. Alex.'', ''protrept'', 29, ''seqq.'') The office of high-priest was next in rank to the regal dignity. The worship of the goddess continued long after the ancient city was completely sunk in importance, and had been supplanted by the Paphos of later origin. Annual processions were still made to the earlier temple, which was regarded as the most sacred of any, and acquired great fame by an oracle connected with it.——Pococke found many ruins on this ancient site."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14859,
+    "output_tokens": 3519,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAP||PAP}}</noinclude>fragments found in the collection of the works of Theocritus, but which others attribute to Pisander. Both parties, however, agree in regarding them as worthy of a writer of the first merit, and above the strength of Theocritus. Hermann, however, does not adopt this opinion. He recognises, it is true, in these pieces an imitation of Homer; but he discovers in the prosody certain licenses which were unknown to the epic poets, and only introduced by the bucolic ones. (''Orphica'', ''ed. Hermann'', p. 691.) Besides, these pieces are written in Doric, whereas Panyasis made use of the Ionic dialect. According to Suidas, he also composed Elegies entitled Ἰωνικά. There exist, likewise, some other fragments of Panyasis. They are all found in the collections of Winterton, Gaisford, and Boissonade. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 121.—''Müller'', ''Die Dorier'', vol. 2, p. 471, German work.)\n\n{{sc|Paphĭa}}, I. a surname of Venus, because worshipped at Paphos.—II. An ancient name of the island of Cyprus.\n\n{{sc|Paphlagonĭa}} (Παφλαγονία), a province of Asia Minor, also called Pylæmenia, according to Pliny (6, 2). It was bounded on the north by the Euxine, on the south by the part of Phrygia afterward called Galatia, on the east by Pontus, and on the west by Bithynia. It was separated from Bithynia by the river Parthenius, and from Pontus by the Halys, which was also its eastern boundary in the time of Herodotus (1, 6). Paphlagonia is described by Xenophon (''Anab.'', 5, 6, 6) as a country having very beautiful plains and very high mountains. It is traversed by two chains of mountains running parallel to one another from west to east. The higher and more southerly of these chains, called Olgassys by Ptolemy, is a continuation of the great mountain chain which extends from the Hellespont to Armenia, and was known to the ancients under the names of Ida and Temnon in Mysia, and Olympus in the neighbourhood of Prusias. Strabo, however, appears to give the name of Olgassys to the chain of mountains in the northern part of Paphlagonia, on which the Paphlagonians had built many temples. The country between these two chains is drained by the Amnias, which flows into the Halys. The only river of importance, besides the Amnias and the Halys, was the Parthenius, which is said by Xenophon to be impassable (''Anab.'', 5, 6, 9). In the neighbourhood of Pompeiopolis, in the central part of the province, was a mountain called Sandaracurgium, where, according to Strabo (562), sandaraca was obtained in mines, which were worked by criminals, who died in great numbers on account of the unhealthiness of the labour. The sandaraca spoken of by Strabo was probably the same as sinopis, which was a kind of red ochre, obtained by the Greeks from Sinope, from which place it derived its name.—The Paphlagonians are said by Homer (''Il.'', 2, 851, ''seq.'') to have come to the assistance of the Trojans under the command of Pylæmenes, from the country of the Heneti. This mention of the Heneti in connexion with the Paphlagonians seems to have puzzled some of the ancient writers. Several explanations of the passage were given; but the one which appeared most probable to Strabo (544) was, that the Heneti were a Paphlagonian people, who followed Pylæmenes to Troy, and after the death of their leader emigrated to Thrace, and at length wandered to Italy, where they settled under the name of Veneti. Pliny (6, 2) also connects the Heneti of Homer with the Veneti of Italy, upon the authority of Cornelius Nepos. Few modern critics, however, will be disposed to attach much credit to a rambling story of this kind, which seems to have arisen merely from the similarity of the two names. (''Vid.'' Veneti.)—The Paphlagonians were subdued by Crœsus. (''Herod.'', 1, 28.) They afterward formed a part of the Persian empire, and were governed by a satrap in the reign of Darius Hystaspis (''Herod.'', 7, 72); but they appear in later times, like several other nations in the remote parts of the Persian empire, to have been only nominally subjects. On the return of the Ten Thousand we find that they were governed by Corylas, who does not appear to have been a satrap (Xenophon calls him ἄρχων, ''Anab.'', 6, 1, 2), and who did not hesitate to afford assistance to the Greeks. After the death of Alexander, Paphlagonia, together with Cappadocia, fell to the share of Eumenes. (''Diod. Sic.'', 18, 3.) It subsequently formed part of the kingdom of Pontus; but, after the conquest of Pontus by the Romans, it appears to have been allowed to have kings of its own, the last of whom was Deiotarus, the son of Castor. (''Strabo'', 564.) Under the early Roman emperors it did not form a separate province, but was united to Galatia till the time of Constantine, who first erected it into a separate province. (''Encycl. Us. Knowl.'', vol. 17, p. 216.)—The chain of mountains in the southern part of Paphlagonia was covered with forests, which yielded abundance of excellent timber for ship-building, and various kinds of wood for tables and other ornamental works. They contained also salt-mines. Eudoxus reports that fossil fish were likewise to be found in some parts of the country. (''Strabo'', 561, 563.) The plains afforded rich pastures for horses and cattle, and the mules of the Paphlagonian Heneti were celebrated as early as the days of Homer (''Il.'', 2, 852). The sheep of the country adjoining the Halys furnished wool much esteemed for the fineness of its quality (''Strabo'', 546); and the Euxine, along the whole extent of coast, supplied great quantities of excellent fish; especially the kind of tunny called pelamys. (''Strabo'', 545.—''Athenæus'', 7, p. 307.)—Cramer thinks that the Paphlagonians were of the same race with the Bithyni, Mysi, and Phryges; that is, that they were a Thracian people, and that they came in from the West, driving the Leuco-Syri from the country, and finally compelling them to retire beyond the Halys. (''Cramer’s Asia Minor'', vol. 1, p. 217, ''seqq''.)\n\n{{sc|Paphos}}, I. Palæpaphos (Old Paphos), a very ancient city of Cyprus, on the southwestern side of the island, situate on a rising ground near the little river Bocarus. (''Hesych.'', ''s. v.'' Βώκαρος.) Strabo places it ten stadia from the coast. It was peculiarly famed for the worship of Venus, who was fabled to have been wafted hither after her birth amid the waves. (''Mela'', 2, 7.—''Tacitus'', ''Hist.'', 2, 3.) The Grecian writers give, as the founder of the place, Cinyras the son of Apollo, or Paphos the son of Cinyras, about the time of the Trojan war. Apollodorus also makes Cinyras to have been a Syrian monarch (3, 14.—Compare ''Heyne'', ''ad loc. Obs.'', p. 325). Tacitus makes it to have been founded by Aërias; at least he names him as the founder of the temple; he adds, however, that a later tradition assigns the origin of the temple to Cinyras. (''Hist.'', 2, 3.—''Ann.'', 3, 62.) Eusebius carries back the founding of the city to the time of the Hebrew Gideon. (''Chron.'', n. 590.)—The Phœnician or Syrian origin of the place was clearly shown by the worship established here; for Venus Urania was here adored under the same attributes and with the same licentiousness as the Syrian goddess at Ascalon, Emesa, and elsewhere in that country. The effigy of the goddess was not of human shape. She was represented under the form of a white, round, conical stone. (''Tyrius Max. Diss.'', 38.—''Tacit.'', ''Hist.'', 2, 3.—''Clem. Alex.'', ''protrept'', 29, ''seqq.'') The office of high-priest was next in rank to the regal dignity. The worship of the goddess continued long after the ancient city was completely sunk in importance, and had been supplanted by the Paphos of later origin. Annual processions were still made to the earlier temple, which was regarded as the most sacred of any, and acquired great fame by an oracle connected with it.——Pococke found many ruins on this ancient site.<noinclude><references/></noinclude>"
+}

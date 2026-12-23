@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 687,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n686",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n686",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2714,
+     187
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     207,
+     1356,
+     2196
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2196,
+     1356,
+     3109
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3109,
+     1356,
+     4065
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4065,
+     1356,
+     4334
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     181,
+     2714,
+     1012
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1012,
+     2714,
+     1660
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1660,
+     2714,
+     2148
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2148,
+     2714,
+     2896
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2896,
+     2714,
+     3436
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3436,
+     2714,
+     4334
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ILIAS.|ILI|}}",
+   "c1s1": "tempt the poet, assured of his hearer’s profound sympathy, to prolong the strain. The last book, unnecessary as it seems to the development of the wrath of Achilles, yet has always appeared to us still more remarkably conducive to the real though remote design of the Iliad. We have before observed, that the premature and preadvanced mind of the poet seems to have delighted in relieving the savage conflict with traits of milder manners; and the generous conduct of Achilles, and his touching respect for the aged Priam, might almost seem as a prophetic apology to a gentler age for the barbarity with which the poet might think it necessary to satisfy the implacable spirit of vengeance which prevailed among his own warlike compeers. Hector dragged at the car of his insulting conqueror was for the fierce and martial vulgar, for the carousing chieftain, scarcely less savage than the Northman, delighted only by his dark Sagas; Hector’s body, preserved by the care of the gods, restored with honour to Priam, lamented by the desolate women, for the heart of the poet himself, and for the few congenial spirits which could enter into his own more chastened tone of feeling.—Still, in all this there is nothing of the elaborate art of a later age; it is not a skilful compiler, arranging his materials so as to produce the most striking effect: the design and the filling up appear to us to be evidently of the same hand; there is the most perfect harmony in the plan, the expression, the versification; and we cannot, by any effort, bring ourselves to suppose that the separate passages, which form the main interest of the poem, the splendid bursts, or more pathetic episodes, were originally composed without any view to their general effect; in short, that a whole race of Homers struck out, as it were by accident, all these glorious living fragments, which lay in a kind of unformed chaos, till a later and almost mightier Homer commanded them to take form, and combine themselves",
+   "c1s2": "into a connected and harmonious whole.—There is another very curious fact, on which we do not think, though it was perceived by both Wolf and Heyne, that sufficient stress has been laid—the perfect consistency of the characters in the separate parts of the poem. It is quite conceivable that there should have been a sort of conventional character assigned to different heroes by the minstrels of elder Greece. To take Mr. Coleridge’s illustration of the ballads on Robin Hood; in all of these bold Robin is still the same frank, careless, daring, generous, half-comic adventurer: so Achilles may have been by prescription,\n<poem>''Impiger, iracundus, inexorabilis, acer;''</poem>\nAjax heavy and obstinate, Ulysses light and subtle; but can we thus account for the finer and more delicate touches of character, the sort of natural consist-",
+   "c1s3": "encies which perpetually identify the hero, or even the female of one book, with the same person in another?—Take, for instance, that of Helen, perhaps the most difficult to draw, certainly drawn with the most admirable success. She is, observes Mr. Coleridge, ‘a genuine lady, graceful in motion and speech, noble in her associations, full of remorse for a fault, for which higher powers seem responsible, yet graceful and affectionate towards those with whom that fault had connected her.’ Helen first appears in the third book, in which it is difficult to admire too much the admiration of her beauty extorted from the old men, who are sitting τεττίγεσσιν ἐοικότες\n<poem>\nΟὐ νέμεσις, Τρῶας καὶ ἐϋκνήμιδας Ἀχαιούς\nΤοιῇδ' ἀμφὶ γυναικὶ πολὺν χρόνον ἄλγεα πάσχειν·\nΑἰνῶς ἀθανάτῃσι ϑεῇς εἰς ὦπα ἔοικεν.\n</poem>\n{{right|(''Il.'', 3, 156, ''seqq.'')}}",
+   "c1s4": "<poem>''No wonder such celestial charms''\n''For nine long years have set the world in arms.''\n''What winning graces! what majestic mien!''\n''She moves a goddess, and she looks a queen.''</poem>",
+   "c2s1": "Nothing can equal this, except the modesty with which she alludes to her own shame; the courteous respect with which she is treated by Priam and Antenor; the touching remembrance of her home and of her brothers; and the tender emotions excited by the reminiscences which flow from the history of almost each successive warrior as she describes them to Priam.—In the same book, we find her soon after reproaching the recreant Paris; yet, under the irresistible influence of the goddess, yielding to his embraces in that well-known passage, over which Pope has thrown a voluptuous colouring foreign to the chaster simplicity of the original.—The companion to the first lovely picture is the interview between Hector and Helen, in book vi., l. 343, when she addresses her brother.—We turn to",
+   "c2s2": "the close of the poem, and find the lamentation of Helen over the body of Hector, which we concur with Mr. Coleridge in considering almost the sweetest passage of the poem. But beautiful as it is in itself as an insulated fragment, how much does it gain in pathetic tenderness, when we detect its manifest allusions to the two earlier scenes to which we have referred above! —Compare all these, and then consider whether it is possible to suppose that the Helen of the Iliad sprung from different minds, or even from the same mind, not full of the preconcerted design of one great poem. Could even Simonides, if Simonides assisted in the",
+   "c2s3": "work of compilation, have imagined, or so dexterously inserted, these natural allusions ?”—For some very able remarks on this same subject, consult ''Müller'', ''History of Grecian Literature'', p. 48, ''seqq.''\n\n{{sc|Ilienses}}, a people of Sardinia, fabled to have been descended from some Trojans who came to that island after the fall of Troy. They were driven into the mountains by Libyan colonies, and here, according to Pausanias (10, 17), the name Ἰλιεῖς existed even in his",
+   "c2s4": "time. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 475.)\n\n{{sc|Iliŏne}}, the eldest daughter of Priam, who married Polymnestor, king of Thrace. (''Virg.'', ''Æn.'', 1, 657.—Consult ''Heyne'', ''Excurs.'', ''ad loc.'')\n\n{{sc|Ilissus}}, a small stream rising to the northeast of Athens, and from which that city was principally supplied with water. It loses itself, after a course of a few miles, in the marshes to the south of the place. From the beautiful passage in which Plato alludes to it (''Phædrus'', p. 229), it appears to have been at that period a perennial stream, whereas now it is almost always dry, its waters being either drawn off to irrigate the neighbouring gardens, or to supply the artificial fountains of Athens. The modern name is ''Ilisse''",
+   "c2s5": "(''Leake’s Topogr.'', p. 49.)\n\n{{sc|Ilithyīa}}, a goddess who presided over childbirth, and who was the same in the Greek mythology with the Juno Lucina of the Romans. In the Iliad (11, 270) mention is made of Ilithyiæ in the plural, and they are called the daughters of Juno. In two other parts, however, of the same poem (16, 187, and 19, 103), the term Ilithyia occurs in the singular. In the Odyssey (19, 188) and in Hesiod (''Theog.'', 922) the number is reduced to one. We also meet with but",
+   "c2s6": "one Ilithyia in Pindar (''Ol.'', 6, 72.—''Nem.'', 7, 1), and the subsequent poets in general.—It is not by any means an improbable supposition, that Ilithyia was originally a moon-goddess, and that the name signifies “''light wanderer'',” from ἕλη, “''light'',” and ϑύω, “''to move rapidly''.” (''Welcker'', ''Kret. Kol.'', p. 11, 19.) The moon was believed by the ancients to have great influence over growth in general; and as, moreover, a woman’s time was reckoned by moons, it was natural to conceive that the moon-goddess presided over the birth of children. (''Keightley’s Mythology'', p. 193, ''seq.'')\n\n{{sc|Ilĭum}} or {{sc|Iliŏn}}, I. another name for the city of Troy, or, more properly, the true one, since Troja, the appellation given to the place by the Roman writers, was, strictly speaking, the name of the district. (''Vid.''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15722,
+    "output_tokens": 4300,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ILIAS.|ILI|}}</noinclude>tempt the poet, assured of his hearer’s profound sympathy, to prolong the strain. The last book, unnecessary as it seems to the development of the wrath of Achilles, yet has always appeared to us still more remarkably conducive to the real though remote design of the Iliad. We have before observed, that the premature and preadvanced mind of the poet seems to have delighted in relieving the savage conflict with traits of milder manners; and the generous conduct of Achilles, and his touching respect for the aged Priam, might almost seem as a prophetic apology to a gentler age for the barbarity with which the poet might think it necessary to satisfy the implacable spirit of vengeance which prevailed among his own warlike compeers. Hector dragged at the car of his insulting conqueror was for the fierce and martial vulgar, for the carousing chieftain, scarcely less savage than the Northman, delighted only by his dark Sagas; Hector’s body, preserved by the care of the gods, restored with honour to Priam, lamented by the desolate women, for the heart of the poet himself, and for the few congenial spirits which could enter into his own more chastened tone of feeling.—Still, in all this there is nothing of the elaborate art of a later age; it is not a skilful compiler, arranging his materials so as to produce the most striking effect: the design and the filling up appear to us to be evidently of the same hand; there is the most perfect harmony in the plan, the expression, the versification; and we cannot, by any effort, bring ourselves to suppose that the separate passages, which form the main interest of the poem, the splendid bursts, or more pathetic episodes, were originally composed without any view to their general effect; in short, that a whole race of Homers struck out, as it were by accident, all these glorious living fragments, which lay in a kind of unformed chaos, till a later and almost mightier Homer commanded them to take form, and combine themselves into a connected and harmonious whole.—There is another very curious fact, on which we do not think, though it was perceived by both Wolf and Heyne, that sufficient stress has been laid—the perfect consistency of the characters in the separate parts of the poem. It is quite conceivable that there should have been a sort of conventional character assigned to different heroes by the minstrels of elder Greece. To take Mr. Coleridge’s illustration of the ballads on Robin Hood; in all of these bold Robin is still the same frank, careless, daring, generous, half-comic adventurer: so Achilles may have been by prescription,\n<poem>''Impiger, iracundus, inexorabilis, acer;''</poem>\nAjax heavy and obstinate, Ulysses light and subtle; but can we thus account for the finer and more delicate touches of character, the sort of natural consistencies which perpetually identify the hero, or even the female of one book, with the same person in another?—Take, for instance, that of Helen, perhaps the most difficult to draw, certainly drawn with the most admirable success. She is, observes Mr. Coleridge, ‘a genuine lady, graceful in motion and speech, noble in her associations, full of remorse for a fault, for which higher powers seem responsible, yet graceful and affectionate towards those with whom that fault had connected her.’ Helen first appears in the third book, in which it is difficult to admire too much the admiration of her beauty extorted from the old men, who are sitting τεττίγεσσιν ἐοικότες\n<poem>\nΟὐ νέμεσις, Τρῶας καὶ ἐϋκνήμιδας Ἀχαιούς\nΤοιῇδ' ἀμφὶ γυναικὶ πολὺν χρόνον ἄλγεα πάσχειν·\nΑἰνῶς ἀθανάτῃσι ϑεῇς εἰς ὦπα ἔοικεν.\n</poem>\n{{right|(''Il.'', 3, 156, ''seqq.'')}}\n<poem>''No wonder such celestial charms''\n''For nine long years have set the world in arms.''\n''What winning graces! what majestic mien!''\n''She moves a goddess, and she looks a queen.''</poem>\nNothing can equal this, except the modesty with which she alludes to her own shame; the courteous respect with which she is treated by Priam and Antenor; the touching remembrance of her home and of her brothers; and the tender emotions excited by the reminiscences which flow from the history of almost each successive warrior as she describes them to Priam.—In the same book, we find her soon after reproaching the recreant Paris; yet, under the irresistible influence of the goddess, yielding to his embraces in that well-known passage, over which Pope has thrown a voluptuous colouring foreign to the chaster simplicity of the original.—The companion to the first lovely picture is the interview between Hector and Helen, in book vi., l. 343, when she addresses her brother.—We turn to the close of the poem, and find the lamentation of Helen over the body of Hector, which we concur with Mr. Coleridge in considering almost the sweetest passage of the poem. But beautiful as it is in itself as an insulated fragment, how much does it gain in pathetic tenderness, when we detect its manifest allusions to the two earlier scenes to which we have referred above! —Compare all these, and then consider whether it is possible to suppose that the Helen of the Iliad sprung from different minds, or even from the same mind, not full of the preconcerted design of one great poem. Could even Simonides, if Simonides assisted in the work of compilation, have imagined, or so dexterously inserted, these natural allusions ?”—For some very able remarks on this same subject, consult ''Müller'', ''History of Grecian Literature'', p. 48, ''seqq.''\n\n{{sc|Ilienses}}, a people of Sardinia, fabled to have been descended from some Trojans who came to that island after the fall of Troy. They were driven into the mountains by Libyan colonies, and here, according to Pausanias (10, 17), the name Ἰλιεῖς existed even in his time. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 475.)\n\n{{sc|Iliŏne}}, the eldest daughter of Priam, who married Polymnestor, king of Thrace. (''Virg.'', ''Æn.'', 1, 657.—Consult ''Heyne'', ''Excurs.'', ''ad loc.'')\n\n{{sc|Ilissus}}, a small stream rising to the northeast of Athens, and from which that city was principally supplied with water. It loses itself, after a course of a few miles, in the marshes to the south of the place. From the beautiful passage in which Plato alludes to it (''Phædrus'', p. 229), it appears to have been at that period a perennial stream, whereas now it is almost always dry, its waters being either drawn off to irrigate the neighbouring gardens, or to supply the artificial fountains of Athens. The modern name is ''Ilisse'' (''Leake’s Topogr.'', p. 49.)\n\n{{sc|Ilithyīa}}, a goddess who presided over childbirth, and who was the same in the Greek mythology with the Juno Lucina of the Romans. In the Iliad (11, 270) mention is made of Ilithyiæ in the plural, and they are called the daughters of Juno. In two other parts, however, of the same poem (16, 187, and 19, 103), the term Ilithyia occurs in the singular. In the Odyssey (19, 188) and in Hesiod (''Theog.'', 922) the number is reduced to one. We also meet with but one Ilithyia in Pindar (''Ol.'', 6, 72.—''Nem.'', 7, 1), and the subsequent poets in general.—It is not by any means an improbable supposition, that Ilithyia was originally a moon-goddess, and that the name signifies “''light wanderer'',” from ἕλη, “''light'',” and ϑύω, “''to move rapidly''.” (''Welcker'', ''Kret. Kol.'', p. 11, 19.) The moon was believed by the ancients to have great influence over growth in general; and as, moreover, a woman’s time was reckoned by moons, it was natural to conceive that the moon-goddess presided over the birth of children. (''Keightley’s Mythology'', p. 193, ''seq.'')\n\n{{sc|Ilĭum}} or {{sc|Iliŏn}}, I. another name for the city of Troy, or, more properly, the true one, since Troja, the appellation given to the place by the Roman writers, was, strictly speaking, the name of the district. (''Vid.''<noinclude><references/></noinclude>"
+}

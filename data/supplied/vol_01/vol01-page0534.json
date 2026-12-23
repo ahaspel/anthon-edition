@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 534,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n533",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n533",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1329,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     129,
+     0,
+     2714,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     186,
+     1400,
+     384
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     384,
+     1400,
+     1353
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     1353,
+     1400,
+     2004
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     2004,
+     1400,
+     2869
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     2869,
+     1400,
+     3940
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     3940,
+     1400,
+     4367
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     185,
+     2714,
+     1141
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     1141,
+     2714,
+     2223
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     2223,
+     2714,
+     3136
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     3136,
+     2714,
+     3940
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     3940,
+     2714,
+     4367
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|FAU||FAU}}",
+   "c1s1": "were usually mixed with certain quantities of pitch, aromatic herbs, sea-water, &c., which must have communicated to them a taste that we, at least, should",
+   "c1s2": "consider very unpalatable. Among the ancient, and especially the Greek wines, it was no uncommon thing for an age of more than 20 years to leave nothing in the vessel but a thick and bitter mixture, arising, no doubt, from the substances with which the wine had been medicated. We have an exception, however, to this, in the wine made in Italy during the consulship of Opimius, A.U.C. 633, which was to be met with in the time of Pliny, nearly 200 years after. This may have been owing to the peculiar qualities of that vintage, since we are informed that, in consequence of the great warmth of the summer in that year, all the productions of the earth attained an extraordinary degree of perfection. ''Vid.'' Cæcubus Ager. (''Henderson’s History of ancient and modern Wines'', p. 81, ''seqq.'')\n\n{{sc|Fălisci}}, a people of Etruria. (''Vid.'' Falerii.)\n\n{{sc|Faliscus Gratius}}. ''Vid.'' Gratius.",
+   "c1s3": "¶\n{{sc|Fannĭa Lex}}, ''de Sumptibus'', enacted A.U.C. 588. It limited the expenses of one day, at festivals, to 100 ''asses'', whence the law is called by Lucilius ''Centussis;'' on ten other days every month to 30, and on all other days to 10 asses: also, that no other fowl should be served up except one hen, and that not fattened for the purpose. (''Aul. Gell.'', 2, 24.—''Macrob.'', ''Sat.'', 2, 13.)\n\n{{sc|Fannius}}, an inferior poet, ridiculed by Horace (''Sat.'', 1, 4, 21). It seems the legacy-hunters of the day carried his writings and bust to the library of the Palatine Apollo, a compliment only paid to productions of merit. The satirist remarks, that this was",
+   "c1s4": "''unasked for'' on the part of Fannius (''ultro delatis capsis et imagine''); an expression of double import, since ''ultro'' may also contain a sly allusion to the absence of all mental exertion on the part of the poet. (''Schol. et Heindorf'', ''ad Horat.'', ''l. c.'')\n\n{{sc|Fanum Vacūnæ}}, a temple of Vacuna, in the vicinity of Horace’s Sabine villa. (''Hor.'', ''Ep.'', 1, 10, 49.) It is supposed to have stood on the summit of ''Rocca Giovane''.\n\n{{sc|Farfăris}}. ''Vid.'' Fabaris.\n\n{{sc|Fauna}}, a goddess of the Latins. According to the old Roman legends, by which all the Italian deities were originally mortals, she was the daughter of Picus, and the sister and wife of Faunus. One account makes her to have never left her bower, or let herself be seen of men; and to have been deified for this reason, be-",
+   "c1s5": "coming identical with the Bona Dea, and no man being allowed to enter her temple. (''Macrob.'', 1, 12.) According to another tradition, she was not only remarkable for her modesty, but also for her extensive and varied knowledge. Having, however, on one occasion, made free with the contents of a jar of wine, she was beaten to death by her husband with myrtle-twigs! Repenting, however, soon after of the deed, he bestowed on her divine honours. Hence, in the celebration of her sacred rites, myrtle boughs were carefully excluded; nor was any wine allowed to be brought, under that name, into her temple; but it was called “honey,” and the vessel containing it also was termed ''mellarium'' (scil. ''vas''), i. e., “a honey-jar.” (Consult ''Macrob.'', ''Sat.'', 1, 12, and ''Spangenberg'', ''de Vet. Lat. Relig. Domest.'', p. 64, where other versions of the story are given.) Fauna is said to have given oracles from her temple after death, which circumstance, according to some, affords an etymology for the name ''Fatua'' or ''Fatuella'', which was often borne",
+   "c1s6": "by her (from ''fari'', “to declare”). A different explanation, however, is given in Macrobius (''Labeo'', ''ap. Macrob.'', ''Sat.'', 1, 12).—There can be little doubt but that Fauna is identical not only with the Bona Dea, but with Terra, Tellus, and Ops; in other words, with the Earth personified. (''Macrob.'', ''l. c.'') The name appears to come from φάω, φαύω, connected with which",
+   "c2s1": "are φαύσκω and φαίνω, “''to bring forth into the light'',” “''to cause to appear''.” (''Creuzer'', ''Symbolik'', vol. 1, p. 51, ''not''.—''Spangenberg'', ''l. c.'')\n\n{{sc|Faunalĭa}}, festivals at Rome in honour of Faunus. They were celebrated on the 13th of February, or the ides of the month. On this same day occurred the slaughter of the Fabii. (''Ovid'', ''Fast.'', 2, 193, ''seqq.'') There was another festival of the same name, which was celebrated on the nones (5th) of December. (''Horat.'', ''Od.'', 3, 18.)\n\n{{sc|Fauni}}, certain deities of the country, represented as having the legs, feet, and ears of goats, and the rest of the body human. The peasants offered them a lamb or a kid with great solemnity. When the spring brought back new life to the fields, the vivid imagination of the ancient poets saw them animated by the presence of these frolic divinities, and hence, no doubt,",
+   "c2s2": "the origin of their name, from the Greek φάω or φαύω (“''to show forth'',” “''to display to the view''”), the Fauns being, if the expression be allowed, the rays of the genial spring-light personified. (''Creuzer'', ''Symbolik'', vol. 2, p. 921.)—The Fauns of the Latin mythology are somewhat analogous to the Satyrs of the Greeks. There are points, however, in which the ancient artists made them differ as to appearance. The Fauns are generally represented as young and frolic of mien; their faces are round, expressive of merriment, and not without an occasional mixture of mischief. The Satyrs, on the contrary, bear strong resemblance to different quadrupeds; their faces and figures partake of the ape, the ram, or the goat; they have sometimes goats' legs, but always either goats' or horses' tails. (''Flaxman'', ''Lectures on Sculpture'', p. 152.) According to Lanzi, there is, in general, in the lower limbs of the Faun, more of the goat, in those of the Satyr more of the horse. (''Vasi'', p. 98, ''seqq.''—Compare ''Visconti'', ''Mus. Pio-Clement.'', vol. 3, p. 54, ''seq.''—",
+   "c2s3": "''Virg.'', ''G.'', 1, 10.—''Ovid'', ''Met.'', 6, 392.)\n\n{{sc|Faunus}}, a rural deity of the ancient Latins, resembling the Grecian Pan, to whom he is not very dissimilar in name, and with whom he was often identified. (''Ovid'', ''Fast.'', 2, 424.—''Id. ib.'', 4, 650.—''Horat.'', ''Od.'', 1, 17, 1.) Indeed, some writers think that his worship was originally Pelasgic, and was brought by this race from Arcadia, the well-known centre of the worship of Pan. (Compare ''Creuzer'', ''Symbolik'', vol. 3, p. 203.) Faunus was held to have the power of telling the future. (''Ovid'', ''l. c.''—''Virg.'', ''Æn.'', 7, 81, ''seq.'') In later times he was mortalized, like all the other Italian gods, and was said to have been a just and brave king, greatly devoted to agriculture, the son of Picus and father of Latinus. (''Virg.'', ''Æn.'', 7, 47.—''Probus'', ''Geor.'', 1, 10.) Like Pan, too, he was multiplied; and as there were Pans, so we also meet abun-",
+   "c2s4": "dant mention of Fauns. (''Vid.'' Fauni.) The poets gave to Faunus the same personal attributes as they did to the Fauns, making his shape half human, half that of a goat. As Fauna was nothing more than the Earth (''Vid.'' Fauna), so Faunus appears to be the same with Tellumo. (''Spangenberg'', ''de Vet. Lat. Rel. Dom.'', p. 63.—''Heyne'', ''Excurs.'', 5, ''ad Æn.'', 7.—''Ruperti'', ''ad Juv.'', 8, 131.—''Antias'', ''ap. Arnob. adv. gent.'', 5, 1, p. 483.—''Creuzer’s Symbolik'', vol. 3, p. 203.)\n\n{{sc|Favorīnus}}. ''Vid.'' Phavorinus.\n\n{{sc|Fausta}}, I. daughter of Sylla, married Milo the friend of Cicero. She disgraced herself by a criminal affair with the historian Sallust. (''Horat.'', ''Sat.'', 1, 2, 41.—''Schol. Cruq. et Acr.'', ''ad loc.'')—II. Daughter of Maximian, and wife of Constantine the Great. When",
+   "c2s5": "her father wished her to join him in a plot for assassinating her husband, she discovered the whole affair to the latter. After exercising the most complete ascendancy over the mind of her husband, she was eventually put to death by him, on his discovering the falsity of a charge which she had made against Crispus, the son of Constantine by a previous marriage. (''Amm. Mar-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15131,
+    "output_tokens": 4388,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|FAU||FAU}}</noinclude>were usually mixed with certain quantities of pitch, aromatic herbs, sea-water, &c., which must have communicated to them a taste that we, at least, should consider very unpalatable. Among the ancient, and especially the Greek wines, it was no uncommon thing for an age of more than 20 years to leave nothing in the vessel but a thick and bitter mixture, arising, no doubt, from the substances with which the wine had been medicated. We have an exception, however, to this, in the wine made in Italy during the consulship of Opimius, A.U.C. 633, which was to be met with in the time of Pliny, nearly 200 years after. This may have been owing to the peculiar qualities of that vintage, since we are informed that, in consequence of the great warmth of the summer in that year, all the productions of the earth attained an extraordinary degree of perfection. ''Vid.'' Cæcubus Ager. (''Henderson’s History of ancient and modern Wines'', p. 81, ''seqq.'')\n\n{{sc|Fălisci}}, a people of Etruria. (''Vid.'' Falerii.)\n\n{{sc|Faliscus Gratius}}. ''Vid.'' Gratius.\n\n{{sc|Fannĭa Lex}}, ''de Sumptibus'', enacted A.U.C. 588. It limited the expenses of one day, at festivals, to 100 ''asses'', whence the law is called by Lucilius ''Centussis;'' on ten other days every month to 30, and on all other days to 10 asses: also, that no other fowl should be served up except one hen, and that not fattened for the purpose. (''Aul. Gell.'', 2, 24.—''Macrob.'', ''Sat.'', 2, 13.)\n\n{{sc|Fannius}}, an inferior poet, ridiculed by Horace (''Sat.'', 1, 4, 21). It seems the legacy-hunters of the day carried his writings and bust to the library of the Palatine Apollo, a compliment only paid to productions of merit. The satirist remarks, that this was ''unasked for'' on the part of Fannius (''ultro delatis capsis et imagine''); an expression of double import, since ''ultro'' may also contain a sly allusion to the absence of all mental exertion on the part of the poet. (''Schol. et Heindorf'', ''ad Horat.'', ''l. c.'')\n\n{{sc|Fanum Vacūnæ}}, a temple of Vacuna, in the vicinity of Horace’s Sabine villa. (''Hor.'', ''Ep.'', 1, 10, 49.) It is supposed to have stood on the summit of ''Rocca Giovane''.\n\n{{sc|Farfăris}}. ''Vid.'' Fabaris.\n\n{{sc|Fauna}}, a goddess of the Latins. According to the old Roman legends, by which all the Italian deities were originally mortals, she was the daughter of Picus, and the sister and wife of Faunus. One account makes her to have never left her bower, or let herself be seen of men; and to have been deified for this reason, becoming identical with the Bona Dea, and no man being allowed to enter her temple. (''Macrob.'', 1, 12.) According to another tradition, she was not only remarkable for her modesty, but also for her extensive and varied knowledge. Having, however, on one occasion, made free with the contents of a jar of wine, she was beaten to death by her husband with myrtle-twigs! Repenting, however, soon after of the deed, he bestowed on her divine honours. Hence, in the celebration of her sacred rites, myrtle boughs were carefully excluded; nor was any wine allowed to be brought, under that name, into her temple; but it was called “honey,” and the vessel containing it also was termed ''mellarium'' (scil. ''vas''), i. e., “a honey-jar.” (Consult ''Macrob.'', ''Sat.'', 1, 12, and ''Spangenberg'', ''de Vet. Lat. Relig. Domest.'', p. 64, where other versions of the story are given.) Fauna is said to have given oracles from her temple after death, which circumstance, according to some, affords an etymology for the name ''Fatua'' or ''Fatuella'', which was often borne by her (from ''fari'', “to declare”). A different explanation, however, is given in Macrobius (''Labeo'', ''ap. Macrob.'', ''Sat.'', 1, 12).—There can be little doubt but that Fauna is identical not only with the Bona Dea, but with Terra, Tellus, and Ops; in other words, with the Earth personified. (''Macrob.'', ''l. c.'') The name appears to come from φάω, φαύω, connected with which are φαύσκω and φαίνω, “''to bring forth into the light'',” “''to cause to appear''.” (''Creuzer'', ''Symbolik'', vol. 1, p. 51, ''not''.—''Spangenberg'', ''l. c.'')\n\n{{sc|Faunalĭa}}, festivals at Rome in honour of Faunus. They were celebrated on the 13th of February, or the ides of the month. On this same day occurred the slaughter of the Fabii. (''Ovid'', ''Fast.'', 2, 193, ''seqq.'') There was another festival of the same name, which was celebrated on the nones (5th) of December. (''Horat.'', ''Od.'', 3, 18.)\n\n{{sc|Fauni}}, certain deities of the country, represented as having the legs, feet, and ears of goats, and the rest of the body human. The peasants offered them a lamb or a kid with great solemnity. When the spring brought back new life to the fields, the vivid imagination of the ancient poets saw them animated by the presence of these frolic divinities, and hence, no doubt, the origin of their name, from the Greek φάω or φαύω (“''to show forth'',” “''to display to the view''”), the Fauns being, if the expression be allowed, the rays of the genial spring-light personified. (''Creuzer'', ''Symbolik'', vol. 2, p. 921.)—The Fauns of the Latin mythology are somewhat analogous to the Satyrs of the Greeks. There are points, however, in which the ancient artists made them differ as to appearance. The Fauns are generally represented as young and frolic of mien; their faces are round, expressive of merriment, and not without an occasional mixture of mischief. The Satyrs, on the contrary, bear strong resemblance to different quadrupeds; their faces and figures partake of the ape, the ram, or the goat; they have sometimes goats' legs, but always either goats' or horses' tails. (''Flaxman'', ''Lectures on Sculpture'', p. 152.) According to Lanzi, there is, in general, in the lower limbs of the Faun, more of the goat, in those of the Satyr more of the horse. (''Vasi'', p. 98, ''seqq.''—Compare ''Visconti'', ''Mus. Pio-Clement.'', vol. 3, p. 54, ''seq.''— ''Virg.'', ''G.'', 1, 10.—''Ovid'', ''Met.'', 6, 392.)\n\n{{sc|Faunus}}, a rural deity of the ancient Latins, resembling the Grecian Pan, to whom he is not very dissimilar in name, and with whom he was often identified. (''Ovid'', ''Fast.'', 2, 424.—''Id. ib.'', 4, 650.—''Horat.'', ''Od.'', 1, 17, 1.) Indeed, some writers think that his worship was originally Pelasgic, and was brought by this race from Arcadia, the well-known centre of the worship of Pan. (Compare ''Creuzer'', ''Symbolik'', vol. 3, p. 203.) Faunus was held to have the power of telling the future. (''Ovid'', ''l. c.''—''Virg.'', ''Æn.'', 7, 81, ''seq.'') In later times he was mortalized, like all the other Italian gods, and was said to have been a just and brave king, greatly devoted to agriculture, the son of Picus and father of Latinus. (''Virg.'', ''Æn.'', 7, 47.—''Probus'', ''Geor.'', 1, 10.) Like Pan, too, he was multiplied; and as there were Pans, so we also meet abundant mention of Fauns. (''Vid.'' Fauni.) The poets gave to Faunus the same personal attributes as they did to the Fauns, making his shape half human, half that of a goat. As Fauna was nothing more than the Earth (''Vid.'' Fauna), so Faunus appears to be the same with Tellumo. (''Spangenberg'', ''de Vet. Lat. Rel. Dom.'', p. 63.—''Heyne'', ''Excurs.'', 5, ''ad Æn.'', 7.—''Ruperti'', ''ad Juv.'', 8, 131.—''Antias'', ''ap. Arnob. adv. gent.'', 5, 1, p. 483.—''Creuzer’s Symbolik'', vol. 3, p. 203.)\n\n{{sc|Favorīnus}}. ''Vid.'' Phavorinus.\n\n{{sc|Fausta}}, I. daughter of Sylla, married Milo the friend of Cicero. She disgraced herself by a criminal affair with the historian Sallust. (''Horat.'', ''Sat.'', 1, 2, 41.—''Schol. Cruq. et Acr.'', ''ad loc.'')—II. Daughter of Maximian, and wife of Constantine the Great. When her father wished her to join him in a plot for assassinating her husband, she discovered the whole affair to the latter. After exercising the most complete ascendancy over the mind of her husband, she was eventually put to death by him, on his discovering the falsity of a charge which she had made against Crispus, the son of Constantine by a previous marriage. (''Amm. Mar-<noinclude><references/></noinclude>"
+}

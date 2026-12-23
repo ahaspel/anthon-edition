@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 365,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n364",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n364",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 2644,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2644,
+     208
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     200,
+     1323,
+     1030
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1030,
+     1323,
+     2104
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2104,
+     1323,
+     2913
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2913,
+     1323,
+     3881
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3881,
+     1323,
+     4346
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     208,
+     2644,
+     1300
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     1300,
+     2644,
+     2103
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     2103,
+     2644,
+     2858
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     2858,
+     2644,
+     3452
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     3452,
+     2644,
+     4346
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CICERO.||CICERO.}}",
+   "c1s1": "cratean schools into one finished system, selecting what was best in each, and, as occasion might offer, adding remarks and precepts of his own. The subject is considered in three distinct lights, with reference to the ''case'', the ''speaker'', and the ''speech''. The case, as respects its nature, is definite or indefinite; with reference to the hearer, it is judicial, deliberative, or descriptive; as regards the opponent, the division is fourfold; according as the fact, its nature, its quality, or its propriety is called in question. The art of the speaker is directed to five points; the discovery of persuasives (whether ethical, pathetic, or argumentative), arrangement, diction, memory, delivery. And the ''speech'' itself consists of six parts; introduction (or exordium), statement of the case, division of the sub-",
+   "c1s2": "ject, proof, refutation, and conclusion or peroration. Cicero’s laudatory orations are among his happiest efforts. Nothing can exceed the taste and beauty of those for the Manilian Law, for Marcellus, for Ligarius, for Archias, and the ninth Philippic, which is principally in praise of Servius Sulpicius. But it is in judicial eloquence, particularly on subjects of a lively cast, as in his speeches for Cælius and Muræna, and against Cæcilius, that his talents are displayed to the best advantage. To both kinds his amiable and pleasant turn of mind imparts inexpressible grace and delicacy; historical allusions, philosophical sentiments, descriptions full of life and nature, and polite raillery, succeed each other in the most agreeable manner, without appearance of artifice or effort. Of this nature are his pictures of the confusion of the Catilinarian conspirators on detection (''Or. in Cat.'', 3, 3); of the death of Metellus (''Or. pro Cæl.'', 10); of Sulpicius undertaking the embassy to Antony (''Philipp.'', 9, 3); the character he draws of Catiline (''Or. pro Cæl.'', 6);",
+   "c1s3": "and his fine sketch of old Appius frowning on his degenerate descendant Clodia (''ib.'', 6). But, by the invention of a style which adapts itself with singular felicity to every class of subjects, whether lofty or familiar, philosophical or forensic, Cicero answers more exactly to his own definition of a perfect orator (''Orat.'', 29), than by his plausibility, pathos, and vivacity. Among many excellences possessed by Cicero’s oratorical diction, the greatest is its suitableness to the genius of the Latin tongue; though the diffuseness thence necessarily resulting has exposed it both in his own days, and since his time, to the criticisms of those, who have affected to condemn its Asiatic character, in comparison with the simplicity of Attic writers, and the strength of Demosthenes. Greek, how-",
+   "c1s4": "ever, is celebrated for copiousness in its vocabulary and perspicuity in its phrases, and the consequent facility of expressing the most novel or abstruse ideas with precision and elegance. Hence the Attic style of eloquence was plain and simple, because simplicity and plainness were not incompatible with clearness, energy, and harmony. But it was a singular want of judgment, an ignorance of the very principles of composition, which induced Brutus, Calvus, Sallust, and others, to imitate this terse and severe beauty in their own defective language, and even to pronounce the opposite kind of diction deficient in taste and purity. In Greek, indeed, the words fall, as it were, naturally into a distinct and harmonious order; and, from the exuberant richness of the materials, less is left to the ingenuity of the artist. But the Latin language is comparatively weak, scanty, and unmusical, and requires considerable skill and management to render it",
+   "c1s5": "expressive and graceful. Simplicity in Latin is scarcely separable from baldness; and justly as Terence is celebrated for chaste and unadorned diction, yet even he, compared with Attic writers, is flat and heavy. (''Quintil.'', 10, 1.) Again, the perfection of strength is clearness united to brevity, but to this combination Latin is utterly unequal. From the vagueness and uncertainty of meaning which characterize",
+   "c2s1": "its separate words, to be perspicuous it must be full. What Livy, and much more Tacitus, have gained in energy, they have lost in perspicuity and elegance. Latin, in short, is not a philosophical language; not a language in which a deep thinker is likely to express himself with purity or neatness. Now Cicero rather made a ''language'' than a style, yet not so much by the invention as by the combination of words. Some terms, indeed, his philosophical subjects compelled him to coin; but his great art lies in the application of existing materials, in converting the very disadvantages of the language into beauties, in enriching it with circumlocutions and metaphors, in pruning it of harsh and uncouth expressions, in systematizing the structure of a sentence. This is that ''copia dicendi'' which gained Cicero the high testimony of Cæsar to his inventive powers (''De Clar.'', ''Or.'', 72), and which, we may add, constitutes him the greatest master of composition the world has ever seen. If the comparison be not thought fanciful, he may be assimilated to",
+   "c2s2": "a skilful landscape-gardener, who gives depth and richness to narrow and confined premises, by taste and variety in the disposition of his trees and walks.—We come next to Cicero’s philosophical writings, after a brief enumeration of which we will offer a few remarks on the character of his philosophy itself. The treatise ''De Legibus'' has reached us in an imperfect state, only three books remaining, and these disfigured by numerous chasms that cannot be supplied. It traces the philosophic principles of jurisprudence to their remotest sources, sets forth a body of laws conformable to Cicero’s idea of a well-regulated state, and is supposed to have treated in the books that are lost of the executive power of the magistrates and the rights of Roman citizens. The treatise ''De Finibus Bonorum et''",
+   "c2s3": "''Malorum'' is written after the manner of Aristotle, and discusses the chief ''good'' and ''ill'' of man; in it Cicero explains the several opinions entertained on this subject by the sages of antiquity. The ''Academicæ Quæstiones'' relate to the Academic Philosophy, whose tenets Cicero himself had embraced. It is an account and defence of the doctrines of the Academy. In the ''Tusculanæ Disputationes'', five books are devoted to as many different questions of philosophy, bearing the most strongly on the practice of life, and involving topics the most essential to human happiness. The ''Paradoxa'' contain a defence of six paradoxes of the Stoics. The work ''De Natura Deorum'' embraces a full examination of the various theories of heathen an-",
+   "c2s4": "tiquity on the nature of the gods, to which the treatise ''De Divinatione'' may be regarded as a supplement. The essay ''De Officiis'', on moral duties, has not unaptly been styled the heathen ''Whole Duty of Man''; nor have the dialogues ''De Senectute'' and ''De Amicitia'' been incorrectly regarded as among the most highly finished and pleasing performances of which any language can boast. We have to lament the loss of the treatises ''De Consolatione'' (that which we have under this title being a patched-up imposture of Sigonius), ''De Gloria'', and the one entitled ''Hortensius'', in which last",
+   "c2s5": "Cicero undertook the defence of learning and philosophy, and left to his illustrious competitor the task of arraigning them. It was this book which first led St. Augustin to the study of Christian philosophy and the doctrines of Christianity. The treatise ''De Republica'' has been in part rescued from the destroying hand of time by the labours of Maio. Except the works on Invention and De Oratore, this was the earliest of Cicero’s literary productions. It was given to the world A.U.C. 700, just before its author set out for his proconsular government in Cilicia. He was then in his fifty-third year. The object and spirit of the work were highly patriotic. He wished to bring the constitution back to its first principles by an impression expositive of its theory ; to inflame his contemporaries with the love of virtue, by portraying the character"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15368,
+    "output_tokens": 3006,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CICERO.||CICERO.}}</noinclude>cratean schools into one finished system, selecting what was best in each, and, as occasion might offer, adding remarks and precepts of his own. The subject is considered in three distinct lights, with reference to the ''case'', the ''speaker'', and the ''speech''. The case, as respects its nature, is definite or indefinite; with reference to the hearer, it is judicial, deliberative, or descriptive; as regards the opponent, the division is fourfold; according as the fact, its nature, its quality, or its propriety is called in question. The art of the speaker is directed to five points; the discovery of persuasives (whether ethical, pathetic, or argumentative), arrangement, diction, memory, delivery. And the ''speech'' itself consists of six parts; introduction (or exordium), statement of the case, division of the subject, proof, refutation, and conclusion or peroration. Cicero’s laudatory orations are among his happiest efforts. Nothing can exceed the taste and beauty of those for the Manilian Law, for Marcellus, for Ligarius, for Archias, and the ninth Philippic, which is principally in praise of Servius Sulpicius. But it is in judicial eloquence, particularly on subjects of a lively cast, as in his speeches for Cælius and Muræna, and against Cæcilius, that his talents are displayed to the best advantage. To both kinds his amiable and pleasant turn of mind imparts inexpressible grace and delicacy; historical allusions, philosophical sentiments, descriptions full of life and nature, and polite raillery, succeed each other in the most agreeable manner, without appearance of artifice or effort. Of this nature are his pictures of the confusion of the Catilinarian conspirators on detection (''Or. in Cat.'', 3, 3); of the death of Metellus (''Or. pro Cæl.'', 10); of Sulpicius undertaking the embassy to Antony (''Philipp.'', 9, 3); the character he draws of Catiline (''Or. pro Cæl.'', 6); and his fine sketch of old Appius frowning on his degenerate descendant Clodia (''ib.'', 6). But, by the invention of a style which adapts itself with singular felicity to every class of subjects, whether lofty or familiar, philosophical or forensic, Cicero answers more exactly to his own definition of a perfect orator (''Orat.'', 29), than by his plausibility, pathos, and vivacity. Among many excellences possessed by Cicero’s oratorical diction, the greatest is its suitableness to the genius of the Latin tongue; though the diffuseness thence necessarily resulting has exposed it both in his own days, and since his time, to the criticisms of those, who have affected to condemn its Asiatic character, in comparison with the simplicity of Attic writers, and the strength of Demosthenes. Greek, however, is celebrated for copiousness in its vocabulary and perspicuity in its phrases, and the consequent facility of expressing the most novel or abstruse ideas with precision and elegance. Hence the Attic style of eloquence was plain and simple, because simplicity and plainness were not incompatible with clearness, energy, and harmony. But it was a singular want of judgment, an ignorance of the very principles of composition, which induced Brutus, Calvus, Sallust, and others, to imitate this terse and severe beauty in their own defective language, and even to pronounce the opposite kind of diction deficient in taste and purity. In Greek, indeed, the words fall, as it were, naturally into a distinct and harmonious order; and, from the exuberant richness of the materials, less is left to the ingenuity of the artist. But the Latin language is comparatively weak, scanty, and unmusical, and requires considerable skill and management to render it expressive and graceful. Simplicity in Latin is scarcely separable from baldness; and justly as Terence is celebrated for chaste and unadorned diction, yet even he, compared with Attic writers, is flat and heavy. (''Quintil.'', 10, 1.) Again, the perfection of strength is clearness united to brevity, but to this combination Latin is utterly unequal. From the vagueness and uncertainty of meaning which characterize its separate words, to be perspicuous it must be full. What Livy, and much more Tacitus, have gained in energy, they have lost in perspicuity and elegance. Latin, in short, is not a philosophical language; not a language in which a deep thinker is likely to express himself with purity or neatness. Now Cicero rather made a ''language'' than a style, yet not so much by the invention as by the combination of words. Some terms, indeed, his philosophical subjects compelled him to coin; but his great art lies in the application of existing materials, in converting the very disadvantages of the language into beauties, in enriching it with circumlocutions and metaphors, in pruning it of harsh and uncouth expressions, in systematizing the structure of a sentence. This is that ''copia dicendi'' which gained Cicero the high testimony of Cæsar to his inventive powers (''De Clar.'', ''Or.'', 72), and which, we may add, constitutes him the greatest master of composition the world has ever seen. If the comparison be not thought fanciful, he may be assimilated to a skilful landscape-gardener, who gives depth and richness to narrow and confined premises, by taste and variety in the disposition of his trees and walks.—We come next to Cicero’s philosophical writings, after a brief enumeration of which we will offer a few remarks on the character of his philosophy itself. The treatise ''De Legibus'' has reached us in an imperfect state, only three books remaining, and these disfigured by numerous chasms that cannot be supplied. It traces the philosophic principles of jurisprudence to their remotest sources, sets forth a body of laws conformable to Cicero’s idea of a well-regulated state, and is supposed to have treated in the books that are lost of the executive power of the magistrates and the rights of Roman citizens. The treatise ''De Finibus Bonorum et Malorum'' is written after the manner of Aristotle, and discusses the chief ''good'' and ''ill'' of man; in it Cicero explains the several opinions entertained on this subject by the sages of antiquity. The ''Academicæ Quæstiones'' relate to the Academic Philosophy, whose tenets Cicero himself had embraced. It is an account and defence of the doctrines of the Academy. In the ''Tusculanæ Disputationes'', five books are devoted to as many different questions of philosophy, bearing the most strongly on the practice of life, and involving topics the most essential to human happiness. The ''Paradoxa'' contain a defence of six paradoxes of the Stoics. The work ''De Natura Deorum'' embraces a full examination of the various theories of heathen antiquity on the nature of the gods, to which the treatise ''De Divinatione'' may be regarded as a supplement. The essay ''De Officiis'', on moral duties, has not unaptly been styled the heathen ''Whole Duty of Man''; nor have the dialogues ''De Senectute'' and ''De Amicitia'' been incorrectly regarded as among the most highly finished and pleasing performances of which any language can boast. We have to lament the loss of the treatises ''De Consolatione'' (that which we have under this title being a patched-up imposture of Sigonius), ''De Gloria'', and the one entitled ''Hortensius'', in which last Cicero undertook the defence of learning and philosophy, and left to his illustrious competitor the task of arraigning them. It was this book which first led St. Augustin to the study of Christian philosophy and the doctrines of Christianity. The treatise ''De Republica'' has been in part rescued from the destroying hand of time by the labours of Maio. Except the works on Invention and De Oratore, this was the earliest of Cicero’s literary productions. It was given to the world A.U.C. 700, just before its author set out for his proconsular government in Cilicia. He was then in his fifty-third year. The object and spirit of the work were highly patriotic. He wished to bring the constitution back to its first principles by an impression expositive of its theory ; to inflame his contemporaries with the love of virtue, by portraying the character<noinclude><references/></noinclude>"
+}

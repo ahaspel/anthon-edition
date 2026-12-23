@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 1021,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1020",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1020",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 2554,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2554,
+     237
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     237,
+     1316,
+     260
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     260,
+     1316,
+     1552
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1552,
+     1316,
+     2199
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2199,
+     1316,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     234,
+     2554,
+     1177
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     1177,
+     2554,
+     2249
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     2249,
+     2554,
+     3163
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     3163,
+     2554,
+     3806
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     3806,
+     2554,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PERICLES.||PERICLES.}}",
+   "c1s1": "",
+   "c1s2": "Zeno the Eleatic; and, most especially, of the subtle and profound Anaxagoras. Plutarch’s account shows that he acquired from Anaxagoras moral as well as physical truths; and that, while he learned enough of astronomy to raise him above vulgar errors, the same teachers supplied him with those notions of the orderly arrangement of society which were afterward so much the object of his public life. But all these studies had a political end; and the same activity and acuteness which led him into physical inquiries, gave him the will and the power to become ruler of Athens. In his youth, old men traced a likeness to Pisistratus, which, joined to the obvious advantages with which he would have entered public life, excited distrust, and actually seems to have retarded his appearance on the stage of politics. However, about the year 469, two years after the ostracism of Themistocles, and about the time when Aristides died, Pericles came forward in a public capacity, and before long became head of a party opposed to that of Cimon the son of Miltiades. Plutarch accuses Pericles of taking the democratic side because Cimon headed that of the nobles. A popular era usually strengthens the hands of the executive, and is therefore unfavourable",
+   "c1s3": "to public liberty; and the Persian war seems to have been emphatically so to Athens, as at its termination she found herself under the guidance of a statesman who partook more of the character of a general than of the prime minister. (''Heeren’s Polit. Antiq. of Greece.'') Cimon’s character was in itself a guarantee against aggrandizement, either on his own part or others; but we may perhaps give Pericles credit for seeing the danger of so much power in less scrupulous hands than Cimon’s. Be this as it may, Pericles took the popular side, and, as such, became the opponent of Cimon. About the time when Cimon was prose-",
+   "c1s4": "cuted and fined (B.C. 461), Pericles began his first attack on the aristocracy through the side of the Areopagus; and in spite of Cimon, and of an advocate yet more powerful (the poet Æschylus), succeeded in depriving the Areopagus of its judicial powers, except in certain inconsiderable cases. This triumph preceded, if it did not produce, the ostracism of Cimon (B.C. 461). From this time until Cimon’s recall, which Mr. Thirlwall places, though doubtfully, in the year 453, we find Pericles acting as a military commander, and by his valour at Tanagra preventing the regret which Cimon’s absence would otherwise undoubtedly have created. What caused him to bring about the recall of Cimon is doubtful; perhaps, as Mr. Thirlwall suggests, to strengthen himself against his most virulent opponents by conciliating the more moderate of them, such as their great leader himself. After the death of Cimon, Thucydides took his place, and for some time stood at the head of the stationary party. He was a better rhetorician than Cimon; in fact, more statesman than warrior; but the influence of Pericles was irresistible; and in 444 Thucydides was ostracized, which period we may consider as the turning point of Pericles' power, and after which it was wellnigh absolute. We are unable to trace the exact steps by which Athens rose from the situation of chief among allies to that of mistress over tributaries; but it seems pretty clear that Pericles aided in the change, and increased their contributions nearly one third. His finishing blow to the independence of the allies was the conquest of Samos and Byzantium, a transaction belonging rather to history than biography; he secured his success by planting colonies in various places, so as to accustom the allies to look on Athens as the capital of a great empire, of which they themselves were component parts, but still possessed no independent existence. From this time till the beginning of the Peloponnesian war, Pericles appears engaged in peaceful pursuits. He constructed a third wall from Athens to the harbour of",
+   "c2s1": "the Piræus. He covered the Acropolis with magnificent buildings, and encouraged public taste by the surest of all methods, the accustoming the eye to statuesque and architectural beauty. At Athens, as is usually the case, poetry had the start of the kindred arts; but, during the age of Pericles, it attained to a greater height than had ever before been reached. The drama was then at perfection in the hands of Sophocles; and, by enabling the poor to attend theatrical representations, Pericles nurtured their taste, and increased his own popularity by thus throwing open the theatre to all. This precedent, whether made by Pericles or not, ultimately proved more ruinous to the state than any defeat. It made the people a set of pleasure-takers, with all that restlessness in the pursuit of pleasure which usually belongs to the privileged few. Another innovation, of which Pericles is sup-",
+   "c2s2": "posed to have been the author, was equally injurious in its consequences, that, namely, of paying the dicasts in the courts. At first the pay was only moderate; but it operated as a premium on the attendance at lawsuits, the causes became a mode of excitement for a people whose intellectual activity made them particularly eager for anything of the kind, and thence resulted that litigious spirit which is so admirably ridiculed in the “Wasps” of Aristophanes. But we may well excuse mistakes of this kind, grounded probably on a false view of civil rights and duties, such as an Athenian, with the highest possible sense of the dignity of Athens, would be the most likely to fall into. Pericles, no doubt, had an honest and serious wish to establish such an empire for Athens as should enable her citizens to subsist entirely on the contributions of their dependant allies, and, like a class of rulers, to direct and govern the whole of that empire, of which the mere brute force and physical labour were to be supplied by a less noble race. Pericles was descended, as",
+   "c2s3": "we have seen, by the mother’s side from the family of Clisthenes, and he was thus implicated, according to the religious notions of those times, in the guilt of the murder of Cylon’s partisans, which was committed at the very altars of the Acropolis. (''Thucyd.'', 1, 126.—''Herod.'', 5, 70, &c.) The Lacedæmonians, before the actual commencement of the Peloponnesian war, urged on the Athenians the necessity of banishing the members of the family who had committed this offence against religion, which was only an indirect way of attacking Pericles and driving him into exile. The Athenians retorted by urging the Lacedæmonians to cleanse themselves from the guilt incurred by the death of Pausanias. (''Vid.'' Pausanias.) Pericles lived to direct the Peloponnesian war for two years. His policy was that of uncompromising though cautious resistance, and his great effort was to induce the Athe-",
+   "c2s4": "nians to consider Attica in the light merely of a post, to be held or resigned as occasion required, not of hallowed ground, to lose which was to be equivalent to the loss of all. In the speech which he made before war was declared, as it is recorded by Thucydides, ho impressed the Athenians with these opinions, representing the superiority of their navy and the importance of avoiding conflicts in the field, which, if successful, could only bring temporary advantage; if the contrary, would be irretrievable. At the end of the first campaign, Pericles delivered an oration upon those who had fallen in the war, as he had done before at the",
+   "c2s5": "close of the Samian war. From that speech (at least if Thucydides reported well) we learn what Pericles considered to be the character of a good citizen, and we see in what strong contrast he placed the Spartan to the Athenian method of bringing up members of the state. This speech, the most remarkable of all the compositions of antiquity—the full transfusion of which into a modern language is an impossibility—exhibits a more complete view of the intellectual power and moral character of Pericles than all that the histo"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14930,
+    "output_tokens": 2789,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PERICLES.||PERICLES.}}</noinclude>Zeno the Eleatic; and, most especially, of the subtle and profound Anaxagoras. Plutarch’s account shows that he acquired from Anaxagoras moral as well as physical truths; and that, while he learned enough of astronomy to raise him above vulgar errors, the same teachers supplied him with those notions of the orderly arrangement of society which were afterward so much the object of his public life. But all these studies had a political end; and the same activity and acuteness which led him into physical inquiries, gave him the will and the power to become ruler of Athens. In his youth, old men traced a likeness to Pisistratus, which, joined to the obvious advantages with which he would have entered public life, excited distrust, and actually seems to have retarded his appearance on the stage of politics. However, about the year 469, two years after the ostracism of Themistocles, and about the time when Aristides died, Pericles came forward in a public capacity, and before long became head of a party opposed to that of Cimon the son of Miltiades. Plutarch accuses Pericles of taking the democratic side because Cimon headed that of the nobles. A popular era usually strengthens the hands of the executive, and is therefore unfavourable to public liberty; and the Persian war seems to have been emphatically so to Athens, as at its termination she found herself under the guidance of a statesman who partook more of the character of a general than of the prime minister. (''Heeren’s Polit. Antiq. of Greece.'') Cimon’s character was in itself a guarantee against aggrandizement, either on his own part or others; but we may perhaps give Pericles credit for seeing the danger of so much power in less scrupulous hands than Cimon’s. Be this as it may, Pericles took the popular side, and, as such, became the opponent of Cimon. About the time when Cimon was prosecuted and fined (B.C. 461), Pericles began his first attack on the aristocracy through the side of the Areopagus; and in spite of Cimon, and of an advocate yet more powerful (the poet Æschylus), succeeded in depriving the Areopagus of its judicial powers, except in certain inconsiderable cases. This triumph preceded, if it did not produce, the ostracism of Cimon (B.C. 461). From this time until Cimon’s recall, which Mr. Thirlwall places, though doubtfully, in the year 453, we find Pericles acting as a military commander, and by his valour at Tanagra preventing the regret which Cimon’s absence would otherwise undoubtedly have created. What caused him to bring about the recall of Cimon is doubtful; perhaps, as Mr. Thirlwall suggests, to strengthen himself against his most virulent opponents by conciliating the more moderate of them, such as their great leader himself. After the death of Cimon, Thucydides took his place, and for some time stood at the head of the stationary party. He was a better rhetorician than Cimon; in fact, more statesman than warrior; but the influence of Pericles was irresistible; and in 444 Thucydides was ostracized, which period we may consider as the turning point of Pericles' power, and after which it was wellnigh absolute. We are unable to trace the exact steps by which Athens rose from the situation of chief among allies to that of mistress over tributaries; but it seems pretty clear that Pericles aided in the change, and increased their contributions nearly one third. His finishing blow to the independence of the allies was the conquest of Samos and Byzantium, a transaction belonging rather to history than biography; he secured his success by planting colonies in various places, so as to accustom the allies to look on Athens as the capital of a great empire, of which they themselves were component parts, but still possessed no independent existence. From this time till the beginning of the Peloponnesian war, Pericles appears engaged in peaceful pursuits. He constructed a third wall from Athens to the harbour of the Piræus. He covered the Acropolis with magnificent buildings, and encouraged public taste by the surest of all methods, the accustoming the eye to statuesque and architectural beauty. At Athens, as is usually the case, poetry had the start of the kindred arts; but, during the age of Pericles, it attained to a greater height than had ever before been reached. The drama was then at perfection in the hands of Sophocles; and, by enabling the poor to attend theatrical representations, Pericles nurtured their taste, and increased his own popularity by thus throwing open the theatre to all. This precedent, whether made by Pericles or not, ultimately proved more ruinous to the state than any defeat. It made the people a set of pleasure-takers, with all that restlessness in the pursuit of pleasure which usually belongs to the privileged few. Another innovation, of which Pericles is supposed to have been the author, was equally injurious in its consequences, that, namely, of paying the dicasts in the courts. At first the pay was only moderate; but it operated as a premium on the attendance at lawsuits, the causes became a mode of excitement for a people whose intellectual activity made them particularly eager for anything of the kind, and thence resulted that litigious spirit which is so admirably ridiculed in the “Wasps” of Aristophanes. But we may well excuse mistakes of this kind, grounded probably on a false view of civil rights and duties, such as an Athenian, with the highest possible sense of the dignity of Athens, would be the most likely to fall into. Pericles, no doubt, had an honest and serious wish to establish such an empire for Athens as should enable her citizens to subsist entirely on the contributions of their dependant allies, and, like a class of rulers, to direct and govern the whole of that empire, of which the mere brute force and physical labour were to be supplied by a less noble race. Pericles was descended, as we have seen, by the mother’s side from the family of Clisthenes, and he was thus implicated, according to the religious notions of those times, in the guilt of the murder of Cylon’s partisans, which was committed at the very altars of the Acropolis. (''Thucyd.'', 1, 126.—''Herod.'', 5, 70, &c.) The Lacedæmonians, before the actual commencement of the Peloponnesian war, urged on the Athenians the necessity of banishing the members of the family who had committed this offence against religion, which was only an indirect way of attacking Pericles and driving him into exile. The Athenians retorted by urging the Lacedæmonians to cleanse themselves from the guilt incurred by the death of Pausanias. (''Vid.'' Pausanias.) Pericles lived to direct the Peloponnesian war for two years. His policy was that of uncompromising though cautious resistance, and his great effort was to induce the Athenians to consider Attica in the light merely of a post, to be held or resigned as occasion required, not of hallowed ground, to lose which was to be equivalent to the loss of all. In the speech which he made before war was declared, as it is recorded by Thucydides, ho impressed the Athenians with these opinions, representing the superiority of their navy and the importance of avoiding conflicts in the field, which, if successful, could only bring temporary advantage; if the contrary, would be irretrievable. At the end of the first campaign, Pericles delivered an oration upon those who had fallen in the war, as he had done before at the close of the Samian war. From that speech (at least if Thucydides reported well) we learn what Pericles considered to be the character of a good citizen, and we see in what strong contrast he placed the Spartan to the Athenian method of bringing up members of the state. This speech, the most remarkable of all the compositions of antiquity—the full transfusion of which into a modern language is an impossibility—exhibits a more complete view of the intellectual power and moral character of Pericles than all that the histo<noinclude><references/></noinclude>"
+}

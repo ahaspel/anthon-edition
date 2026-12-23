@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 377,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n376",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n376",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 2640,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2640,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     220,
+     1430,
+     1266
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1266,
+     1430,
+     2345
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2345,
+     1430,
+     3423
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3423,
+     1430,
+     4376
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     221,
+     2640,
+     1317
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     1317,
+     2640,
+     2396
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     2396,
+     2640,
+     3426
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     3426,
+     2640,
+     4376
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CLE||CLE}}",
+   "c1s1": "tained to the age of seventy years, and died about the 55th Olympiad. By some he is ranked among the wise men of Greece. His favourite maxim was Ἄριστον μετρον, “''moderation is best'',” i. e., preserve a due mean in all things. (''Diog. Laert. in Vit.'')\n\n{{sc|Cleombrŏtus}}, I. a king of Sparta, who succeeded his brother Agesipolis I. He was defeated by Epaminondas in the battle of Leuctra, and lost his life on that occasion. (''Xen.'', ''Hist. Gr.'', 6, 4, 13.)—II. A son-in-law of Leonidas II., king of Sparta, who usurped the kingdom after the expulsion of that monarch, but was soon after expelled in turn and sent into banishment. (''Plut.'', ''Vit. Ag. et Cleom.'')\n\n{{sc|Cleomēdes}}, a Greek writer, supposed to have been the author of the work which has reached us, entitled “Cyclic Theory of Meteors,” i. e., Circular Theory of the Stars. He is thought to have lived some years before the Christian era. (''Delambre, in Biogr. Univ.'', vol. 9, p. 54.)",
+   "c1s2": "¶\n{{sc|Cleomĕnes}} I., king of Sparta, ascended the throne B.C. 519. At the beginning of his reign he undertook an expedition against the Argives, defeated them, and destroyed a large number who had taken refuge in a sacred grove. He afterward drove out the Pisistratidæ from Athens. This is the same Cleomenes whom Aristagoras endeavoured, but in vain, to involve in a war with the Persians. He afterward managed, by undue influence, to procure an oracular response from Delphi, pronouncing his colleague Demaratus illegitimate, and thus obtained his deposition. Becoming alarmed, subsequently, lest the fraud should be discovered, Cleomenes fled secretly to Thessaly, and from thence passing into Arcadia, he began to stir up the people of this latter country against Sparta. The Lacedæmonians, fearing his intrigues, recalled him, but he died soon after his return, in a fit of insanity, by his own hand. (''Herod.'', 5, 64.—''Id.'', 5, 49, ''seqq.''—''Id.'', 5, 65, &c.)—II. Cleomenes II., succeeded his brother Agesipolis II. on the throne of",
+   "c1s3": "Sparta, B C. 371. The power of his country was then on the decline, and he possessed not the requisite talents to restore it to its former state. He reigned sixty years and ten months without having done anything worthy the notice of posterity. (''Paus.'', 3, 6.)—III. Cleomenes III., son of Leonidas II., ascended the Spartan throne B.C. 230. Dissatisfied at the prevailing manners of Sparta, he resolved to bring about a reform, and to restore the institutions of Lycurgus, after the example of Agis, who had lost his life in a similar attempt. Thinking that war would furnish the best opportunity for the execution of his design, he led his forces against the Achæans, who were commanded by Aratus, and greatly distinguished himself. Returning after this to Sparta, with a portion of his army, he put to death the Ephori, made a new division of the lands, and introduced again the old Spartan system of education. He also took his brother Euclidas as his colleague on the throne, and thus for the first and only time the Spartans had two kings of the",
+   "c1s4": "same family. After a long, and in many respects successful. series of operations against the Achæans and Macedonians, the latter of whom had been called in by Aratus as allies, Cleomenes was defeated by Antigonus in the battle of Sellasia, and immediately after fled to Ptolemy Euergetes in Egypt. This monarch treated him with some degree of generosity, but his successor Ptolemy Philopator, a weak and suspicious prince, soon began to look upon him with an evil eye, and at last kept him in confinement. The Spartan monarch, in a fit of despair, and taking advantage of the temporary absence of Ptolemy from his capital, broke forth from the place where he had been kept in custody, along with thirteen of his friends, and endeavoured to arouse the inhabitants in the cause of freedom. But, finding their efforts fruitless, they fell by their own hands. Cleomenes had been sixteen",
+   "c2s1": "years king of Laconia. With him ended the race of the Heraclidæ, which had so long sat on the throne of that country. Ptolemy ordered his body to be flayed and nailed to a cross, and his children to be put to death. (''Plut.'', ''Vit. Cleom.'')\n\n{{sc|Cleon}}, an Athenian, bred among the lowest of the people, the son of a tanner, and said himself to have exercised that trade. Of extraordinary impudence and little courage, slow in the field, but forward and noisy in the assembly, corrupt in practice as in principle, but boastful of integrity, and supported by a coarse but ready eloquence, he gained such consideration by flattering the lower orders and railing at the higher, that he stood in the situation of head of a party. By an extraordinary train of circumstances he came off victorious in the affair of Sphacteria, the Athenian populace having chosen him one of their generals. Elated upon this with the idea that he possessed military talents, he caused himself to be appointed commander of an expedition into Thrace. He was slain in a battle at",
+   "c2s2": "Amphipolis against Brasidas, the Spartan general, 422 B.C. (Consult the remarks of Mitchell, in his edition of the Acharnenses of Aristophanes, ''Appendix'', ''note'' A, and compare ''Thucyd.'', 4, 28, ''seqq.''—''Id.'', 5, 2.—''Id.'', 5, 8, ''seqq.'')\n\n{{sc|Cleōnæ}}, I. a town of Argolis, northeast of Nemea. According to Strabo, it was 120 stadia from Argos and eighty from Corinth; he adds, that it was situated on a rock, and surrounded by walls, which justified the epithet applied to it by Homer (''Il.'', 2, 570). Hercules was said to have defeated and slain the Elean chief called Moliones, near Cleonæ. (''Pindar'', ''Olymp.'', 10, 36.—Compare ''Apollodorus'', 2, 5, 1.) We learn from Pindar that games were there solemnized. (''Nem.'', 4, 26.—''Ibid.'', 10, 78.) Dodwell states, that the ruins of Cleonæ are to be seen on the site now called ''Courtese.'' They occupy a circular hill, which seems to have been completely covered with buildings. On the side of the hill are six ancient terrace-walls, rising one above another, on which the houses and streets",
+   "c2s3": "were situated. (''Tour'', vol. 2, p. 206.—''Chandler'', vol. 2, p. 288.—''Gell’s Itin. of the Morea'', p. 157.)—II. A town of Macedonia, in the peninsula of Athos, said to have been founded by a colony from Chalcis. (''Herod.'', 7, 22.—''Thucyd.'', 4, 109.—''Cramer’s Anc. Greece'', vol. 1, p. 260.)\n\n{{sc|Cleopatra}}, I. a daughter of Idas and Marpessa, and the wife of Meleager. (''Hom.'', ''Il.'', 9, 557.)—II. The wife of Philip of Macedon, whom that monarch married after he had repudiated Olympias. (''Justin'', 9, 5.) After the death of Philip, Olympias compelled her to destroy herself. (''Justin'', 9, 7.)—III. A daughter of Philip and Olympias, and sister to Alexander the Great. She married Alexander of Epirus, who fell in Italy. (''Justin'', 9, 6, 1.) After the death of Alexander of Macedon, her hand was sought by Perdiccas and others of his generals, but she was put to death by Antigonus. (''Diod. Sic.'', 20, 37.—Compare ''Diod. Sic.'', 18, 23, and ''Wesseling'', ''ad loc.'')—IV. A",
+   "c2s4": "daughter of Mithradates, and the wife of Tigranes. (''Justin'', 38, 3.)—V. A daughter of Antiochus III. of Syria. She married Ptolemy V., king of Egypt, and was left guardian of her infant son Ptolemy VI., but she died soon after her husband, to the great regret of her subjects.—VI. A daughter of Ptolemy Philometor, was the wife of three kings of Syria, and the mother of four; namely, of Antiochus Dionysius, by her first husband Alexander Balas; of Seleucus V. and Antiochus VIII., by Demetrius Nicator; and, lastly, of Antiochus IX., surnamed Cyzicenus, by Antiochus Euergetes or Sidetes. She was compelled by her son, Antiochus VIII., to drink the poison which she had prepared for him, B.C. 120.—VII. The most famous of the name was the daughter of Ptolemy Auletes, and remarkable for her beauty and personal accomplishments. According to the usage of the Alexandrean court, she"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15418,
+    "output_tokens": 4201,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CLE||CLE}}</noinclude>tained to the age of seventy years, and died about the 55th Olympiad. By some he is ranked among the wise men of Greece. His favourite maxim was Ἄριστον μετρον, “''moderation is best'',” i. e., preserve a due mean in all things. (''Diog. Laert. in Vit.'')\n\n{{sc|Cleombrŏtus}}, I. a king of Sparta, who succeeded his brother Agesipolis I. He was defeated by Epaminondas in the battle of Leuctra, and lost his life on that occasion. (''Xen.'', ''Hist. Gr.'', 6, 4, 13.)—II. A son-in-law of Leonidas II., king of Sparta, who usurped the kingdom after the expulsion of that monarch, but was soon after expelled in turn and sent into banishment. (''Plut.'', ''Vit. Ag. et Cleom.'')\n\n{{sc|Cleomēdes}}, a Greek writer, supposed to have been the author of the work which has reached us, entitled “Cyclic Theory of Meteors,” i. e., Circular Theory of the Stars. He is thought to have lived some years before the Christian era. (''Delambre, in Biogr. Univ.'', vol. 9, p. 54.)\n\n{{sc|Cleomĕnes}} I., king of Sparta, ascended the throne B.C. 519. At the beginning of his reign he undertook an expedition against the Argives, defeated them, and destroyed a large number who had taken refuge in a sacred grove. He afterward drove out the Pisistratidæ from Athens. This is the same Cleomenes whom Aristagoras endeavoured, but in vain, to involve in a war with the Persians. He afterward managed, by undue influence, to procure an oracular response from Delphi, pronouncing his colleague Demaratus illegitimate, and thus obtained his deposition. Becoming alarmed, subsequently, lest the fraud should be discovered, Cleomenes fled secretly to Thessaly, and from thence passing into Arcadia, he began to stir up the people of this latter country against Sparta. The Lacedæmonians, fearing his intrigues, recalled him, but he died soon after his return, in a fit of insanity, by his own hand. (''Herod.'', 5, 64.—''Id.'', 5, 49, ''seqq.''—''Id.'', 5, 65, &c.)—II. Cleomenes II., succeeded his brother Agesipolis II. on the throne of Sparta, B C. 371. The power of his country was then on the decline, and he possessed not the requisite talents to restore it to its former state. He reigned sixty years and ten months without having done anything worthy the notice of posterity. (''Paus.'', 3, 6.)—III. Cleomenes III., son of Leonidas II., ascended the Spartan throne B.C. 230. Dissatisfied at the prevailing manners of Sparta, he resolved to bring about a reform, and to restore the institutions of Lycurgus, after the example of Agis, who had lost his life in a similar attempt. Thinking that war would furnish the best opportunity for the execution of his design, he led his forces against the Achæans, who were commanded by Aratus, and greatly distinguished himself. Returning after this to Sparta, with a portion of his army, he put to death the Ephori, made a new division of the lands, and introduced again the old Spartan system of education. He also took his brother Euclidas as his colleague on the throne, and thus for the first and only time the Spartans had two kings of the same family. After a long, and in many respects successful. series of operations against the Achæans and Macedonians, the latter of whom had been called in by Aratus as allies, Cleomenes was defeated by Antigonus in the battle of Sellasia, and immediately after fled to Ptolemy Euergetes in Egypt. This monarch treated him with some degree of generosity, but his successor Ptolemy Philopator, a weak and suspicious prince, soon began to look upon him with an evil eye, and at last kept him in confinement. The Spartan monarch, in a fit of despair, and taking advantage of the temporary absence of Ptolemy from his capital, broke forth from the place where he had been kept in custody, along with thirteen of his friends, and endeavoured to arouse the inhabitants in the cause of freedom. But, finding their efforts fruitless, they fell by their own hands. Cleomenes had been sixteen years king of Laconia. With him ended the race of the Heraclidæ, which had so long sat on the throne of that country. Ptolemy ordered his body to be flayed and nailed to a cross, and his children to be put to death. (''Plut.'', ''Vit. Cleom.'')\n\n{{sc|Cleon}}, an Athenian, bred among the lowest of the people, the son of a tanner, and said himself to have exercised that trade. Of extraordinary impudence and little courage, slow in the field, but forward and noisy in the assembly, corrupt in practice as in principle, but boastful of integrity, and supported by a coarse but ready eloquence, he gained such consideration by flattering the lower orders and railing at the higher, that he stood in the situation of head of a party. By an extraordinary train of circumstances he came off victorious in the affair of Sphacteria, the Athenian populace having chosen him one of their generals. Elated upon this with the idea that he possessed military talents, he caused himself to be appointed commander of an expedition into Thrace. He was slain in a battle at Amphipolis against Brasidas, the Spartan general, 422 B.C. (Consult the remarks of Mitchell, in his edition of the Acharnenses of Aristophanes, ''Appendix'', ''note'' A, and compare ''Thucyd.'', 4, 28, ''seqq.''—''Id.'', 5, 2.—''Id.'', 5, 8, ''seqq.'')\n\n{{sc|Cleōnæ}}, I. a town of Argolis, northeast of Nemea. According to Strabo, it was 120 stadia from Argos and eighty from Corinth; he adds, that it was situated on a rock, and surrounded by walls, which justified the epithet applied to it by Homer (''Il.'', 2, 570). Hercules was said to have defeated and slain the Elean chief called Moliones, near Cleonæ. (''Pindar'', ''Olymp.'', 10, 36.—Compare ''Apollodorus'', 2, 5, 1.) We learn from Pindar that games were there solemnized. (''Nem.'', 4, 26.—''Ibid.'', 10, 78.) Dodwell states, that the ruins of Cleonæ are to be seen on the site now called ''Courtese.'' They occupy a circular hill, which seems to have been completely covered with buildings. On the side of the hill are six ancient terrace-walls, rising one above another, on which the houses and streets were situated. (''Tour'', vol. 2, p. 206.—''Chandler'', vol. 2, p. 288.—''Gell’s Itin. of the Morea'', p. 157.)—II. A town of Macedonia, in the peninsula of Athos, said to have been founded by a colony from Chalcis. (''Herod.'', 7, 22.—''Thucyd.'', 4, 109.—''Cramer’s Anc. Greece'', vol. 1, p. 260.)\n\n{{sc|Cleopatra}}, I. a daughter of Idas and Marpessa, and the wife of Meleager. (''Hom.'', ''Il.'', 9, 557.)—II. The wife of Philip of Macedon, whom that monarch married after he had repudiated Olympias. (''Justin'', 9, 5.) After the death of Philip, Olympias compelled her to destroy herself. (''Justin'', 9, 7.)—III. A daughter of Philip and Olympias, and sister to Alexander the Great. She married Alexander of Epirus, who fell in Italy. (''Justin'', 9, 6, 1.) After the death of Alexander of Macedon, her hand was sought by Perdiccas and others of his generals, but she was put to death by Antigonus. (''Diod. Sic.'', 20, 37.—Compare ''Diod. Sic.'', 18, 23, and ''Wesseling'', ''ad loc.'')—IV. A daughter of Mithradates, and the wife of Tigranes. (''Justin'', 38, 3.)—V. A daughter of Antiochus III. of Syria. She married Ptolemy V., king of Egypt, and was left guardian of her infant son Ptolemy VI., but she died soon after her husband, to the great regret of her subjects.—VI. A daughter of Ptolemy Philometor, was the wife of three kings of Syria, and the mother of four; namely, of Antiochus Dionysius, by her first husband Alexander Balas; of Seleucus V. and Antiochus VIII., by Demetrius Nicator; and, lastly, of Antiochus IX., surnamed Cyzicenus, by Antiochus Euergetes or Sidetes. She was compelled by her son, Antiochus VIII., to drink the poison which she had prepared for him, B.C. 120.—VII. The most famous of the name was the daughter of Ptolemy Auletes, and remarkable for her beauty and personal accomplishments. According to the usage of the Alexandrean court, she<noinclude><references/></noinclude>"
+}

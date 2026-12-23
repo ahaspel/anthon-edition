@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 977,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n976",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n976",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1351,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2698,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     193,
+     1362,
+     1191
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1191,
+     1362,
+     1837
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1837,
+     1362,
+     2641
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2641,
+     1362,
+     3715
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3715,
+     1362,
+     4338
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     195,
+     2698,
+     1085
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     1085,
+     2698,
+     2002
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     2002,
+     2698,
+     2538
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     2538,
+     2698,
+     3396
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1362,
+     3396,
+     2698,
+     4338
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PAL||PAL}}",
+   "c1s1": "432.) Strabo (162) assigns it to the Averaci, but other authorities to the Vaccæi. (''Plin.'', 3, 4.—''Appian'', ''Bell. Hisp.'', c. 55, c. 80.—''Liv.'', 48, 25.—''Id.'', 56, 8.)\n\n{{sc|Palatīnus Mons}}, one of the seven hills on which Rome was built, and the first of the number that was inhabited. It formed, consequently, the most ancient part of the city. Although of comparatively little extent, it was remarkable as the favourite residence of the Cæsars, from the time of Augustus to the decline of the empire. It contained also several spots, venerable from their antiquity, and to which the Romans attached a feeling of superstition, from their being connected with the earliest traditions of the infant city. Among these were the Lupercal, a cave supposed to have been consecrated to Pan by Evander (''Dion. Hal.'', 1, 32.—''Æn.'', 8, 342); the Germalus, deriving its name from the Latin word ''Germani'', because the ''twin-brothers'' Romulus and Remus were said to have been found",
+   "c1s2": "under the “ficus Ruminalis,” which grew in its vicinity (''Varro'', ''L. L.'', 4, 18), while at the foot of the hill was the temple of Jupiter Stator, said to have been founded by Romulus. (''Liv.'', 1, 12.—''Dion. Hal.'', 2, 50.) Here also were the cottage of Romulus, near the steps called “''Gradus pulchri littoris''” (''Plut.'', ''Vit. Rom.''), and the sacristy of the Salii, in which were kept the ''ancilia'', and other sacred relics. (''Dion. Hal.'', 2, 70.—''Val. Max.'', 1, 8, 11.)—Sixty years before the destruction of Troy (B.C. 1244), Evander, at the head of a colony of Arcadians, is said to have left the city of Pallantium, and to have fixed his settlement on this",
+   "c1s3": "hill, to which he gave the name of Pallatium, from his native city in Arcadia. Dionysius (2, 2), Livy (1, 5), Solinus (''de cons. Urb.'', lib. 2), Virgil (''Æn.'', 8, 51), and other ancient writers, agree in giving this as a received tradition, of the value of which, however, the investigations of modern philologists have taught us to entertain no very exalted opinion. In one thing, however, all writers, both ancient and modern, agree, namely, that the original site of Rome was on the Palatine, whether we ascribe its foundation to Evander or to Romulus. The steepness of the sides of the hill would be its natural defence, and on one quarter it was still farther strengthened by a swamp, which lay between the hill and the Tiber, and which was afterward drained and called the Velabrum. In the course of time, dwell-",
+   "c1s4": "ings sprung up around the foot of the hill, but the Palatine must still have remained the citadel of the growing town, just as at Athens, that which was the πόλις became eventually the ἀκρόπολις. These suburbs were enclosed by a line, probably a rude fortification, which the learning of Tacitus enabled him to trace, and which he calls the ''pomœrium'' of Romulus. (''Ann.'', 12, 24.) It ran under three sides of the hill; the fourth was occupied by the swamp before mentioned, where it was neither needful nor possible to carry a wall. The ancient city was comprised within this outline, or possibly only the citadel on the summit of the hill was called by Roman antiquaries the “Square Rome” (''Roma Quadrata''). (''Ennius'', ''ap. Fest.'', ''s. v.'' Quadrata Roma.—''Plut.'', ''Vit. Rom.'')—Varro, in the true spirit of an etymologist, gives us our choice of several derivations for the name of Palatium: “It might be called,” he says, “''Palatium'', because the companions of Evander were ''palantes''” or “wanderers;” or “because the inhabitants of ''Palanteum'', which is the Reatine terri-",
+   "c1s5": "tory, who were also the aborigines, settled there; or because ''Palatia'' was the name of the wife of Latinus; or, finally, because the bleating sheep (''balantes'') were accustomed to stray upon it.” (''Varro'', ''L. L'',. 4, p. 161.) It is hardly necessary to state, that no one of these etymologies is of the least value. The name in question is most probably connected with that of the goddess ''Pales'', whose festival, termed ''Palilia'', was regarded as the natal day of Rome. (''Vid.'' Pales.)—The Palatine Mount at the present day is about a mile and a half in circuit, and is nearly square. The ruins",
+   "c2s1": "of the successive edifices which have stood upon it have raised the soil around its base considerably above the ancient level. About one half of the surface of it is called the ''Villa Farnese'', which is let and cultivated as a kitchen-garden. Adjoining on the south is the ''Villa Spada.''—“With all my respect for this venerable mount,” observes a modern tourist, “I must say, that it is very little of its size. I had previously been disappointed in the lowly height of the Capitol; but I stood yet more amazed at the square, flat-topped, and dwarfish elevation of the Palatine. It must certainly have been materially degraded by the fall of the successive generations of buildings which have stood on it, from the straw-roofed cottages of Romulus and his ''Roma quadrata'' to the crumbling erections of popes and cardinals. The ruins of these multifarious edi-",
+   "c2s2": "fices, heaped up round its base, have raised the surface at least twenty feet above the ancient level: still, with all the allowances one can make, it must originally have been very little of a hill indeed.” (''Rome in the Nineteenth Century'', vol. 1, p. 152, ''Am. ed.''—Compare ''Burgess'', ''Antiquities of Rome'', vol. 2, p. 159.—''Malden’s History of Rome'', p 123.)—On this same hill stood the famous Palatine Library, an account of which will be given under the article ''Palatium.''\n\n{{sc|Palatium}}, I. an appellation sometimes given to the Palatine Hill. The plural form (''Palatia'') is more frequently used, and contains a particular reference to the Cæsars.—II. The residence of Augustus, on the Palatine Hill, afterward, when enlarged and beautified, the palace of the Cæsars. Augustus appears to have had two houses on the Palatine; the one in which he was born, and which after his decease was held sacred,",
+   "c2s3": "was situated in the street called ''Capita Bubula'' (''Suet.'', ''Vit. Aug.'', 5): the other, where he is said to have resided for forty years, formerly belonged to Hortensius. After the battle of Actium, he decreed that this last should be considered as public property. (''Suet.'', ''Vit. Aug.'', 72.—''Serv. ad Virg.'', ''Æn.'', 4, 410.) Tiberius made considerable additions to the house of Augustus, which neither in size nor appearance was worthy of an emperor of Rome, and from that time it exchanged the name of ''Domus Augusti'' for ''Domus Tiberiana.''",
+   "c2s4": "(''Tacit.'', ''Hist.'', 1, 77.—''Suet.'', ''Vit. Vitell.'', 15.) Caligula augmented still farther the imperial abode, and brought it down to the verge of the Forum, connecting it with the temple of Castor and Pollux, which he converted into a vestibule for this now overgrown pile. He also formed and executed the gigantic project of uniting the Palatine and Capitol by a bridge; and concluded by erecting a temple to himself. (''Suet.'', ''Vit. Calig.'', 22.) But even his folly was far surpassed by the extravagance of Nero, whose golden house extended from the Palatine to the Cœlian Hill, and even reached as far as the Esquiline. (''Suet.'', ''Vit. Ner.'', 31.—''Tacit.'', ''Ann.'', 15, 42.) It was not, however, destined to be of long duration; that portion of the building which interfered with the projects of Vespasian and Titus, on the Cœlian, was soon destroyed,",
+   "c2s5": "and little remained of this huge and glittering palace, except the part which stood on the Palatine Hill. (''Vid.'' Nero, where an account of the “Golden House” is given.) Domitian again, however, renewed and even enlarged the favourite abode of the Cæsars; and such appears to have been the lavish magnificence which he displayed in these works, that Plutarch, quoting a sentence of Epicharmus, compares him to Midas, who converted everything into gold. (''Vit. Publ.'') Stripped by Trajan of its gaudy decorations, which were destined to adorn the temple of Jupiter Capitolinus (''Mart.'', 12, 75), it was afterward destroyed or much injured by fire under Commodus, but was once more restored by that emperor, and further enriched by Heliogabalus, Alexander Severus (''Lampridius'', ''Heliogab.'', 8.—''Id.'', ''Alex. Sev.'', 24), and almost every succeeding emperor until the reign of Theodoric."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15523,
+    "output_tokens": 3529,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PAL||PAL}}</noinclude>432.) Strabo (162) assigns it to the Averaci, but other authorities to the Vaccæi. (''Plin.'', 3, 4.—''Appian'', ''Bell. Hisp.'', c. 55, c. 80.—''Liv.'', 48, 25.—''Id.'', 56, 8.)\n\n{{sc|Palatīnus Mons}}, one of the seven hills on which Rome was built, and the first of the number that was inhabited. It formed, consequently, the most ancient part of the city. Although of comparatively little extent, it was remarkable as the favourite residence of the Cæsars, from the time of Augustus to the decline of the empire. It contained also several spots, venerable from their antiquity, and to which the Romans attached a feeling of superstition, from their being connected with the earliest traditions of the infant city. Among these were the Lupercal, a cave supposed to have been consecrated to Pan by Evander (''Dion. Hal.'', 1, 32.—''Æn.'', 8, 342); the Germalus, deriving its name from the Latin word ''Germani'', because the ''twin-brothers'' Romulus and Remus were said to have been found under the “ficus Ruminalis,” which grew in its vicinity (''Varro'', ''L. L.'', 4, 18), while at the foot of the hill was the temple of Jupiter Stator, said to have been founded by Romulus. (''Liv.'', 1, 12.—''Dion. Hal.'', 2, 50.) Here also were the cottage of Romulus, near the steps called “''Gradus pulchri littoris''” (''Plut.'', ''Vit. Rom.''), and the sacristy of the Salii, in which were kept the ''ancilia'', and other sacred relics. (''Dion. Hal.'', 2, 70.—''Val. Max.'', 1, 8, 11.)—Sixty years before the destruction of Troy (B.C. 1244), Evander, at the head of a colony of Arcadians, is said to have left the city of Pallantium, and to have fixed his settlement on this hill, to which he gave the name of Pallatium, from his native city in Arcadia. Dionysius (2, 2), Livy (1, 5), Solinus (''de cons. Urb.'', lib. 2), Virgil (''Æn.'', 8, 51), and other ancient writers, agree in giving this as a received tradition, of the value of which, however, the investigations of modern philologists have taught us to entertain no very exalted opinion. In one thing, however, all writers, both ancient and modern, agree, namely, that the original site of Rome was on the Palatine, whether we ascribe its foundation to Evander or to Romulus. The steepness of the sides of the hill would be its natural defence, and on one quarter it was still farther strengthened by a swamp, which lay between the hill and the Tiber, and which was afterward drained and called the Velabrum. In the course of time, dwellings sprung up around the foot of the hill, but the Palatine must still have remained the citadel of the growing town, just as at Athens, that which was the πόλις became eventually the ἀκρόπολις. These suburbs were enclosed by a line, probably a rude fortification, which the learning of Tacitus enabled him to trace, and which he calls the ''pomœrium'' of Romulus. (''Ann.'', 12, 24.) It ran under three sides of the hill; the fourth was occupied by the swamp before mentioned, where it was neither needful nor possible to carry a wall. The ancient city was comprised within this outline, or possibly only the citadel on the summit of the hill was called by Roman antiquaries the “Square Rome” (''Roma Quadrata''). (''Ennius'', ''ap. Fest.'', ''s. v.'' Quadrata Roma.—''Plut.'', ''Vit. Rom.'')—Varro, in the true spirit of an etymologist, gives us our choice of several derivations for the name of Palatium: “It might be called,” he says, “''Palatium'', because the companions of Evander were ''palantes''” or “wanderers;” or “because the inhabitants of ''Palanteum'', which is the Reatine territory, who were also the aborigines, settled there; or because ''Palatia'' was the name of the wife of Latinus; or, finally, because the bleating sheep (''balantes'') were accustomed to stray upon it.” (''Varro'', ''L. L'',. 4, p. 161.) It is hardly necessary to state, that no one of these etymologies is of the least value. The name in question is most probably connected with that of the goddess ''Pales'', whose festival, termed ''Palilia'', was regarded as the natal day of Rome. (''Vid.'' Pales.)—The Palatine Mount at the present day is about a mile and a half in circuit, and is nearly square. The ruins of the successive edifices which have stood upon it have raised the soil around its base considerably above the ancient level. About one half of the surface of it is called the ''Villa Farnese'', which is let and cultivated as a kitchen-garden. Adjoining on the south is the ''Villa Spada.''—“With all my respect for this venerable mount,” observes a modern tourist, “I must say, that it is very little of its size. I had previously been disappointed in the lowly height of the Capitol; but I stood yet more amazed at the square, flat-topped, and dwarfish elevation of the Palatine. It must certainly have been materially degraded by the fall of the successive generations of buildings which have stood on it, from the straw-roofed cottages of Romulus and his ''Roma quadrata'' to the crumbling erections of popes and cardinals. The ruins of these multifarious edifices, heaped up round its base, have raised the surface at least twenty feet above the ancient level: still, with all the allowances one can make, it must originally have been very little of a hill indeed.” (''Rome in the Nineteenth Century'', vol. 1, p. 152, ''Am. ed.''—Compare ''Burgess'', ''Antiquities of Rome'', vol. 2, p. 159.—''Malden’s History of Rome'', p 123.)—On this same hill stood the famous Palatine Library, an account of which will be given under the article ''Palatium.''\n\n{{sc|Palatium}}, I. an appellation sometimes given to the Palatine Hill. The plural form (''Palatia'') is more frequently used, and contains a particular reference to the Cæsars.—II. The residence of Augustus, on the Palatine Hill, afterward, when enlarged and beautified, the palace of the Cæsars. Augustus appears to have had two houses on the Palatine; the one in which he was born, and which after his decease was held sacred, was situated in the street called ''Capita Bubula'' (''Suet.'', ''Vit. Aug.'', 5): the other, where he is said to have resided for forty years, formerly belonged to Hortensius. After the battle of Actium, he decreed that this last should be considered as public property. (''Suet.'', ''Vit. Aug.'', 72.—''Serv. ad Virg.'', ''Æn.'', 4, 410.) Tiberius made considerable additions to the house of Augustus, which neither in size nor appearance was worthy of an emperor of Rome, and from that time it exchanged the name of ''Domus Augusti'' for ''Domus Tiberiana.'' (''Tacit.'', ''Hist.'', 1, 77.—''Suet.'', ''Vit. Vitell.'', 15.) Caligula augmented still farther the imperial abode, and brought it down to the verge of the Forum, connecting it with the temple of Castor and Pollux, which he converted into a vestibule for this now overgrown pile. He also formed and executed the gigantic project of uniting the Palatine and Capitol by a bridge; and concluded by erecting a temple to himself. (''Suet.'', ''Vit. Calig.'', 22.) But even his folly was far surpassed by the extravagance of Nero, whose golden house extended from the Palatine to the Cœlian Hill, and even reached as far as the Esquiline. (''Suet.'', ''Vit. Ner.'', 31.—''Tacit.'', ''Ann.'', 15, 42.) It was not, however, destined to be of long duration; that portion of the building which interfered with the projects of Vespasian and Titus, on the Cœlian, was soon destroyed, and little remained of this huge and glittering palace, except the part which stood on the Palatine Hill. (''Vid.'' Nero, where an account of the “Golden House” is given.) Domitian again, however, renewed and even enlarged the favourite abode of the Cæsars; and such appears to have been the lavish magnificence which he displayed in these works, that Plutarch, quoting a sentence of Epicharmus, compares him to Midas, who converted everything into gold. (''Vit. Publ.'') Stripped by Trajan of its gaudy decorations, which were destined to adorn the temple of Jupiter Capitolinus (''Mart.'', 12, 75), it was afterward destroyed or much injured by fire under Commodus, but was once more restored by that emperor, and further enriched by Heliogabalus, Alexander Severus (''Lampridius'', ''Heliogab.'', 8.—''Id.'', ''Alex. Sev.'', 24), and almost every succeeding emperor until the reign of Theodoric.<noinclude><references/></noinclude>"
+}

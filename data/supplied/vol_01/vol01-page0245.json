@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 245,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n244",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n244",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1388,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2637,
+     286
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     276,
+     1373,
+     1279
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1279,
+     1373,
+     2349
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2349,
+     1373,
+     3376
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3376,
+     1373,
+     3539
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3539,
+     1373,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     286,
+     2637,
+     1175
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     1175,
+     2637,
+     2143
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2143,
+     2637,
+     3160
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     3160,
+     2637,
+     3750
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     3750,
+     2637,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ATLANTIS.||ATLANTIS.}}",
+   "c1s1": "ileges of a senator, and the right of sitting in the senate. (''Aul. Gel.'', 14, 8.)\n\n{{sc|Atlantes}}, a people of Africa, the more correct name of whom was Atarantes. (''Vid.'' Atarantes.)\n\n{{sc|Atlantiădes}}, a patronymic of Mercury, as grandson of Atlas. (''Ovid'', ''Met.'', 1, 639.)\n\n{{sc|Atlantĭdes}}, a name given to the daughters of Atlas. They were divided into the Hyades and Pleiades. (''Vid.'' Atlas, Hyades, and Pleiades.)\n\n{{sc|Atlantis}}, a celebrated island, supposed to have existed at a very early period in the Atlantic Ocean, and to have been eventually sunk beneath its waves. Plato is the first that gives an account of it, and he obtained his information from the priests of Egypt. (''Plat.'', ''Timæus'', p. 24, ''seqq.'', ''ed. Bip.'', vol. 9, p. 296, ''seqq.''—''Id.'', ''Critias'', p. 108, ''seqq.'', ''ed. Bip.'', vol. 10, p. 39, 43.) The statement which he furnishes is as follows: In the Atlantic Ocean, over against the Pillars",
+   "c1s2": "of Hercules, lay an island larger than Asia and Africa taken together, and in its vicinity were other islands, from which there was a passage to a large continent lying beyond. The Mediterranean, compared with the ocean in which these lands were situated, resembled a mere harbour with a narrow entrance. Nine thousand years before the time of Plato, this island of Atlantis was both thickly settled and very powerful. Its sway extended over Africa as far as Egypt, and over Europe as far as the Tyrrhenian Sea. The farther progress of its conquests, however, was checked by the Athenians, who, partly with the other Greeks, partly by themselves, succeeded in defeating these powerful invaders, the natives of Atlantis. After this a violent earthquake, which lasted for the space of a day and night, and was accompanied with inundations of the sea, caused the islands to sink, and, for a long period subsequent to this, the sea in this quarter was impassable, by reason of the slime and shoals.—Thus much for the narrative of Plato. A dispute arose",
+   "c1s3": "among the ancient philosophers and naturalists, whether this statement was based upon reality, or was a mere creation of fancy. Posidonius thought it worthy of belief. (''Strabo'', 102.—''Epit.'', 1, p. 11, ''ed. Huds.'') Pliny remains undecided (2, 92. — Compare ''Ammian. Marcell.'', 17, 7.—''Tertull.'', ''de Pallio'', ''ed. Op.'', ''Antverp'', 1584, p. 6.—''Id.'', ''Apolog.'', ''adv. gentes'', p. 82, c. 40.—''Philo'', ''quod mund. sit. incorrupt.'', p. 963). From other writers we have short notices, which merely show how many various interpretations were given to the passage in Plato. (''Proclus'', ''ad Plat.'', ''Tim.'', p. 24.) A certain Marcellus related a similar tradition with that of Plato (ἐν τοῖς Αἰθιοπικοῖς ''ap. Procl.'', lib. 1, p. 155). According to this writer there were seven islands in the Atlantic Ocean sacred to Proserpina; of these, three were of a very large size, and the inhabitants had a tradition among them that these were originally one large island, which had ruled over all the rest.—Nor have modern theo-",
+   "c1s4": "rists been inactive on this captivating subject. Rudbeck, with great learning, labours to prove that the Atlantis of the ancients was Sweden, and that the Ro-",
+   "c1s5": "mans, Greeks, English, Danes, and Germans originated from Sweden. His work, entitled ''Atlantica'' (''Atland eller Manheim''), is in Latin and Swedish, and is a typographic rarity. The first edition appeared in 1675–79, at Upsal. Several editions of it followed. The last Latin edition is of 1699, and bears a high price. Written copies of it are in several European libraries.—Bailly, well known by his history of Astronomy, places Atlantis and the cradle of the human race in the farthest regions of the north, and seeks to connect the Atlantides with the far-famed Hyperboreans. (''Lettres sur l’Atlantide de Platon'', &c., p. 384, ''seqq.''—Compare ''Lettres sur l’Origine des Sciences'', by the same.)—Carli and others find ''America'' in the Atlantis of Plato, and adduce many arguments in support of their assertion. (''Carli'', ''Lettres''",
+   "c2s1": "''Américaines'', ''French transl.'', vol. 2, p. 180, ''seqq.'') The advocates of this theory might easily connect with the legend of the lost Atlantis the remains of a very remote civilization that are found at the present day in Spanish America. We have there the ruins of cities, the style of whose architecture carries us back to Pelasgic times, and the religious symbols and ornaments connected with which remind us strongly of the phallic mysteries of antiquity. Even the lotus flower, the sacred emblem of India, may be seen in the sculptures. (Compare the plates given by Del Rio, ''Description of the Ruins of an Ancient City discovered near Palenque, in Guatemala'', ''&c.'', ''Lond.'', 1822, 4to.) These curious remains of former days are long anterior to Mexican times, nor have they anything whatever to do with Phœnician settlements, such settle-",
+   "c2s2": "ments on the shores of America being purely imaginary. In connexion with the view just taken, we may point to the peculiar conformation of our continent, along the shores of the Gulf of Mexico, where everything indicates the sinking, at a remote period, of a large tract of land, the place of which is now occupied by the waters of the gulf; a sinking occasioned, in all probability, by the sudden rush of a large body of water down the present valley of the Mississippi. The mountain tops of this sunken land still appear to view as the islands of the West Indian group: and thus the large continent lying beyond Atlantis and the adjacent islands, and to which Plato refers, may have been none other than that of America.—We proceed a step farther. Admitting that Atlantis was situate in the ocean which at present bears its name, it would require no great stretch of fancy to suppose that the Canaries, Madeira Isles, and Azores once",
+   "c2s3": "formed portions of it, and that it even extended as far as Newfoundland. The Cape de Verd Islands, though so much to the south, may also be included. It is curious to observe what quantities of seaweed (''fucus natans'') are found floating on the surface of the sea, not only near the Cape de Verd Islands, but also more to the northeast, almost under the meridian of the isles Cuervo and Flores, among the Azores, between the parallels of 23° and 35° north latitude. (''Humboldt'', ''Tableaux de la Nature'', vol. 1, p. 99, ''French transl.'') The ancients were acquainted with these collections of seaweed, resembling somewhat a vast inundated meadow. “Some Phœnician vessels,” observes Aristotle, “impelled by the east winds, reached, after a navigation of thirty days, a part of the sea where the surface of the water was covered with rushes and seaweed (θρύον καὶ φῦκος).” The passage occurs in the treatise ''de Mirabilibus'', p. 1157, ''ed. Duval.'' Many ascribed this abundance of seaweed to some cause",
+   "c2s4": "connected with the submerged Atlantis. (Compare ''Irving’s Columbus'', vol. 1, p. 133.) The quantities of seaweed in the neighbourhood of the Cape de Verd Islands are also alluded to by Scylax (''ed. Gronov.'', p. 126), if we suppose the conjecture of Ideler to be correct, that the Cerne of Scylax is the modern Arguin. (''Humboldt'', ''Tableaux'', &c., vol. 1, p. 101.) The existence of a large island, at a remote period, where the waves of the Atlantic now roll, has been regarded by modern science as visionary in the extreme. But even science herself can be made to contribute data to-",
+   "c2s5": "wards this captivating theory. Immediately below the chalk and green sand of England, a fluviatile formation, called the wealden, occurs, which has been ascertained to extend from west to east about 200 English miles, and from northwest to southeast about 220 miles, the depth or total thickness of the beds, where greatest, being about 2000 feet. (''Fitton’s Geology of Hastings'', p. 58.) These phenomena clearly indicate, that there was a constant supply in that region, for a long period, of a considerable body of fresh water, such as might be supposed to have drained a continent or a large island, containing within it a lofty chain"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15838,
+    "output_tokens": 3937,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ATLANTIS.||ATLANTIS.}}</noinclude>ileges of a senator, and the right of sitting in the senate. (''Aul. Gel.'', 14, 8.)\n\n{{sc|Atlantes}}, a people of Africa, the more correct name of whom was Atarantes. (''Vid.'' Atarantes.)\n\n{{sc|Atlantiădes}}, a patronymic of Mercury, as grandson of Atlas. (''Ovid'', ''Met.'', 1, 639.)\n\n{{sc|Atlantĭdes}}, a name given to the daughters of Atlas. They were divided into the Hyades and Pleiades. (''Vid.'' Atlas, Hyades, and Pleiades.)\n\n{{sc|Atlantis}}, a celebrated island, supposed to have existed at a very early period in the Atlantic Ocean, and to have been eventually sunk beneath its waves. Plato is the first that gives an account of it, and he obtained his information from the priests of Egypt. (''Plat.'', ''Timæus'', p. 24, ''seqq.'', ''ed. Bip.'', vol. 9, p. 296, ''seqq.''—''Id.'', ''Critias'', p. 108, ''seqq.'', ''ed. Bip.'', vol. 10, p. 39, 43.) The statement which he furnishes is as follows: In the Atlantic Ocean, over against the Pillars of Hercules, lay an island larger than Asia and Africa taken together, and in its vicinity were other islands, from which there was a passage to a large continent lying beyond. The Mediterranean, compared with the ocean in which these lands were situated, resembled a mere harbour with a narrow entrance. Nine thousand years before the time of Plato, this island of Atlantis was both thickly settled and very powerful. Its sway extended over Africa as far as Egypt, and over Europe as far as the Tyrrhenian Sea. The farther progress of its conquests, however, was checked by the Athenians, who, partly with the other Greeks, partly by themselves, succeeded in defeating these powerful invaders, the natives of Atlantis. After this a violent earthquake, which lasted for the space of a day and night, and was accompanied with inundations of the sea, caused the islands to sink, and, for a long period subsequent to this, the sea in this quarter was impassable, by reason of the slime and shoals.—Thus much for the narrative of Plato. A dispute arose among the ancient philosophers and naturalists, whether this statement was based upon reality, or was a mere creation of fancy. Posidonius thought it worthy of belief. (''Strabo'', 102.—''Epit.'', 1, p. 11, ''ed. Huds.'') Pliny remains undecided (2, 92. — Compare ''Ammian. Marcell.'', 17, 7.—''Tertull.'', ''de Pallio'', ''ed. Op.'', ''Antverp'', 1584, p. 6.—''Id.'', ''Apolog.'', ''adv. gentes'', p. 82, c. 40.—''Philo'', ''quod mund. sit. incorrupt.'', p. 963). From other writers we have short notices, which merely show how many various interpretations were given to the passage in Plato. (''Proclus'', ''ad Plat.'', ''Tim.'', p. 24.) A certain Marcellus related a similar tradition with that of Plato (ἐν τοῖς Αἰθιοπικοῖς ''ap. Procl.'', lib. 1, p. 155). According to this writer there were seven islands in the Atlantic Ocean sacred to Proserpina; of these, three were of a very large size, and the inhabitants had a tradition among them that these were originally one large island, which had ruled over all the rest.—Nor have modern theorists been inactive on this captivating subject. Rudbeck, with great learning, labours to prove that the Atlantis of the ancients was Sweden, and that the Romans, Greeks, English, Danes, and Germans originated from Sweden. His work, entitled ''Atlantica'' (''Atland eller Manheim''), is in Latin and Swedish, and is a typographic rarity. The first edition appeared in 1675–79, at Upsal. Several editions of it followed. The last Latin edition is of 1699, and bears a high price. Written copies of it are in several European libraries.—Bailly, well known by his history of Astronomy, places Atlantis and the cradle of the human race in the farthest regions of the north, and seeks to connect the Atlantides with the far-famed Hyperboreans. (''Lettres sur l’Atlantide de Platon'', &c., p. 384, ''seqq.''—Compare ''Lettres sur l’Origine des Sciences'', by the same.)—Carli and others find ''America'' in the Atlantis of Plato, and adduce many arguments in support of their assertion. (''Carli'', ''Lettres Américaines'', ''French transl.'', vol. 2, p. 180, ''seqq.'') The advocates of this theory might easily connect with the legend of the lost Atlantis the remains of a very remote civilization that are found at the present day in Spanish America. We have there the ruins of cities, the style of whose architecture carries us back to Pelasgic times, and the religious symbols and ornaments connected with which remind us strongly of the phallic mysteries of antiquity. Even the lotus flower, the sacred emblem of India, may be seen in the sculptures. (Compare the plates given by Del Rio, ''Description of the Ruins of an Ancient City discovered near Palenque, in Guatemala'', ''&c.'', ''Lond.'', 1822, 4to.) These curious remains of former days are long anterior to Mexican times, nor have they anything whatever to do with Phœnician settlements, such settlements on the shores of America being purely imaginary. In connexion with the view just taken, we may point to the peculiar conformation of our continent, along the shores of the Gulf of Mexico, where everything indicates the sinking, at a remote period, of a large tract of land, the place of which is now occupied by the waters of the gulf; a sinking occasioned, in all probability, by the sudden rush of a large body of water down the present valley of the Mississippi. The mountain tops of this sunken land still appear to view as the islands of the West Indian group: and thus the large continent lying beyond Atlantis and the adjacent islands, and to which Plato refers, may have been none other than that of America.—We proceed a step farther. Admitting that Atlantis was situate in the ocean which at present bears its name, it would require no great stretch of fancy to suppose that the Canaries, Madeira Isles, and Azores once formed portions of it, and that it even extended as far as Newfoundland. The Cape de Verd Islands, though so much to the south, may also be included. It is curious to observe what quantities of seaweed (''fucus natans'') are found floating on the surface of the sea, not only near the Cape de Verd Islands, but also more to the northeast, almost under the meridian of the isles Cuervo and Flores, among the Azores, between the parallels of 23° and 35° north latitude. (''Humboldt'', ''Tableaux de la Nature'', vol. 1, p. 99, ''French transl.'') The ancients were acquainted with these collections of seaweed, resembling somewhat a vast inundated meadow. “Some Phœnician vessels,” observes Aristotle, “impelled by the east winds, reached, after a navigation of thirty days, a part of the sea where the surface of the water was covered with rushes and seaweed (θρύον καὶ φῦκος).” The passage occurs in the treatise ''de Mirabilibus'', p. 1157, ''ed. Duval.'' Many ascribed this abundance of seaweed to some cause connected with the submerged Atlantis. (Compare ''Irving’s Columbus'', vol. 1, p. 133.) The quantities of seaweed in the neighbourhood of the Cape de Verd Islands are also alluded to by Scylax (''ed. Gronov.'', p. 126), if we suppose the conjecture of Ideler to be correct, that the Cerne of Scylax is the modern Arguin. (''Humboldt'', ''Tableaux'', &c., vol. 1, p. 101.) The existence of a large island, at a remote period, where the waves of the Atlantic now roll, has been regarded by modern science as visionary in the extreme. But even science herself can be made to contribute data towards this captivating theory. Immediately below the chalk and green sand of England, a fluviatile formation, called the wealden, occurs, which has been ascertained to extend from west to east about 200 English miles, and from northwest to southeast about 220 miles, the depth or total thickness of the beds, where greatest, being about 2000 feet. (''Fitton’s Geology of Hastings'', p. 58.) These phenomena clearly indicate, that there was a constant supply in that region, for a long period, of a considerable body of fresh water, such as might be supposed to have drained a continent or a large island, containing within it a lofty chain<noinclude><references/></noinclude>"
+}

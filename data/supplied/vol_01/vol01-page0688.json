@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 688,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n687",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n687",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     114,
+     0,
+     2716,
+     196
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     194,
+     1397,
+     984
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     984,
+     1397,
+     1847
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     1847,
+     1397,
+     2929
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     2929,
+     1397,
+     3840
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     114,
+     3840,
+     1397,
+     4368
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     196,
+     2716,
+     1195
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     1195,
+     2716,
+     2215
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2215,
+     2716,
+     2494
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2494,
+     2716,
+     3466
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     3466,
+     2716,
+     4368
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ILIUM.||ILL}}",
+   "c1s1": "Troja.—II. Novum, a city of the Troad, the site of which is not to be confounded with that of Troy. Whatever traces might remain of the ruins of the city of Priam, after it had been sacked and burned by the Greeks, these soon disappeared, as Strabo assures us, by their being employed in the construction of Sigæum, and other towns founded by the Æolians, who came from Lesbos, and occupied nearly the whole of Troas. The first attempt made to restore the town of Troy was by some Astypalæans, who, having first settled at Rhœteum, built, near the Simoïs, a town which they called Polium, but which subsisted only a short time; the spot, however, still retained the name of Polisma when Strabo wrote. Some time after,",
+   "c1s2": "a more advantageous site was selected in the neighbourhood, and a town, consisting at first of a few habitations and a temple, was built under the protection of the kings of Lydia, the then sovereigns of the country. This became a rising place; and, in order to ensure the prosperity of the colony, and to enhance its celebrity, the inhabitants boldly affirmed that their town actually stood on the site of ancient Troy, that city having never been actually destroyed by the Greeks. There were not wanting writers who propagated this falsehood, in order to flatter the vanity of the citizens (''Strabo'', 601); and when Xerxes passed through Troas on his way to the Hellespont, the pretensions of New Ilium were so firmly established, that the Persian monarch, when he visited their acropolis, and offered there an immense sacrifice to Minerva, ac-",
+   "c1s3": "tually thought that he had seen and honoured the far-famed city of Priam. (''Herod.'', 7, 42.) In the treaty made with the successor of Xerxes, Ilium was recognised as a Greek city, and its independence was secured; but the peace of Antalcidas restored it again to Persia. On the arrival of Alexander in Asia Minor (''Arrian'', ''Exp. Al.'', 1, 11, 12), or, as some say, after the battle of the Granicus (''Strab.'', 593), that prince visited Ilium, and, after offering a sacrifice to Minerva in the citadel, deposited his arms there, and received others, said to have been preserved in the temple from the time of the siege of Troy. He farther granted several rights and privileges to the Ilienses, and promised to erect a more splendid edifice, and to institute games in honour of Minerva; but his death prevented the execution of these designs. (''Arrian'', ''l. c.''—''Strab.'', ''l. c.'') Lysimachus, however, to whose share Troas fell on the division of Alexander’s empire, undertook to execute what had been planned by the deceased monarch. He enclosed the city within a wall, which",
+   "c1s4": "was forty stadia in circumference; he also increased the population by removing thither the inhabitants of several neighbouring towns. (''Strabo'', 593.) At a subsequent period Ilium farther experienced the favour and protection of the kings of Pergamus; and the Romans, on achieving the conquest of Asia Minor, sought to extend their popularity, by securing the independence of a city from which they pretended to derive their origin, and added to its territory the towns of Rhœteum and Gergitha. (''Livy'', 37, 37.—''Id.'', 38, 29.) And yet it would appear, that at that time Ilium was far from being a flourishing city, since Demetrius of Scepsis, who visited it about the same period, affirmed that it was in a ruinous state, many of the houses having fallen into decay for want of tiling (''ap. Strab.'', ''l. c.''). During the civil wars between Sylla and Cinna, Ilium was besieged and taken by assault",
+   "c1s5": "by Fimbria, a partisan of the latter. This general gave it up to plunder, butchered the inhabitants, and finally destroyed it by fire. Not long after, however, Sylla arrived in Asia, defeated Fimbria, who fell by his own hand, restored Ilium to the surviving inhabitants, reinstated them in their possessions, and restored the walls and public edifices. (''Appian'', ''Bell. Mithr.'', c. 53.—''Plut.'', ''Vit. Syll.''—''Strab.'', 594.) After the battle of Pharsalia, Ilium was visited by Julius",
+   "c2s1": "Cæsar, who explored, if we may believe Lucan, all the monuments and localities which claimed any interest from their connexion with the poem of Homer. (''Phars.'', 9, 961.) Cæsar, in consequence of his visit, and his pretended descent from Iulus, conceded fresh grants to the Ilienses; he also instituted those games to which Virgil has alluded in the Æneid, and which the Romans called “''Ludi Trojani.''” (''Æn.'', 5, 602.—''Suet.'', ''Vit. Cæs.'', c. 39.—''Dio Cass.'', 43, 23.) We trace the history of this place also during the times of the emperors. It preserved its privileges and freedom under Trajan, as we learn from Pliny, who styles it, “''Ilium immune, unde omnis claritas''” (5, 30). It subsisted under Dioclesian, and it is even said that Constantine had entertained, at one time, serious thoughts of transferring thither the seat of empire. (''Sozom.'', ''Hist. Eccles.'', 2, 3.—''Zosim.'', 2, 34.) The last records we have of its existence are derived from Hiero-",
+   "c2s2": "cles (''Synecd.'', p. 663), the Itineraries, and the notices of Greek bishops under the Byzantine empire. It became afterward exposed to the ravages of the Saracens and other barbarians, who depopulated the Hellespont and Troad; it sunk beneath their repeated attacks, and became a heap of ruins. The surrounding villages are yet filled with inscriptions, and fragments of buildings and monuments, which attest its former splendour and magnificence. According to the account of a modern traveller, who has minutely explored the whole of Troas, New Ilium occupied a gently rising hill about seventy feet high, above the adjacent plain, in which the waters of the ''Tumbrek-tchai'' and ''Kamar-sou'' form some marshes. The Turks call the site of New Ilium ''Hissardjick'', or ''Eski Kalafatli''. (''Choiseul Gouffier'', vol. 2, pt. 3, p. 381.—''Barker Webb'', ''Osservazioni intorno l’Argo Trojano'', ''Bibl. Ital.'', ''No.'' 67, ''Luglio'', 1821.) New Ilium was twenty-one miles form Abydus, and about eleven miles",
+   "c2s3": "from Dardanus. (''Strab.'', 591.—''Itin.'', ''Anton.'', p. 334.)—We must be careful, as has already been remarked, not to confound the site of New Ilium with that of the city of Priam, an error into which many careless travellers have fallen. (''Cramer’s Asia Minor'',",
+   "c2s4": "vol. 1, p. 104, ''seqq''.)\n\n{{sc|Illibĕris}} or {{sc|Elibĕri}}, a city of Gallia Narbonensis, south of Ruscino, and in the territory of the Sardones, the same probably with the Volcæ Tectosages. It was a flourishing place when Hannibal passed through on his march into Italy, and here he established a garrison. It sunk in importance afterward, until Constantine almost rebuilt it, and called it, in memory of his mother Helena, ''Helenensis civitas.'' In this place Magnentius slew Constans, and here Constantine died in a castle built by himself. It is now ''Elne.'' (''Mela'', 2, 5.)\n\n{{sc|Illīcis}}, a city of the Contestani in Spain, northeast of Carthago Nova. Now ''Elche.'' (''Mela'', 2, 6.—''Plin.'', 3, 3.)\n\n{{sc|Illicitānus Sinus}}, a bay on the southeast coast of Spain, extending from Carthago Nova to the Dianium Promontorium. It is now the bay of ''Alicante.'' (''Mela'',",
+   "c2s5": "2, 6.)\n\n{{sc|Illiturgis}}, {{sc|Ilitŭrgis}}, or {{sc|Iliturgi}}, a city of Spain, not far from Castulo and Mentesa, and five days' march from Carthago Nova. It was situate near the Bætis, on a steep and rugged rock, and was called in Roman times Forum Iulium. Appian calls it Ilurgia (''Bell. Hisp.'', c. 32), and it is the same also, no doubt, with the Ilurgis of Ptolemy (2, 4), and the Ilurgea of Stephanus of Byzantium. The place was destroyed by Scipio B.C. 210 (''Liv.'', 28, 19), but was soon afterward repeopled. The site of the ancient place is near the modern ''Andujar'', where the church of ''St Potenciana'' stands. (''Ukert'', ''Geogr.'', vol. 2, p. 380.)\n\n{{sc|Illyrĭcum}}, {{sc|Illy̆ris}}, and {{sc|Illyrĭa}}, a country bordering on the Adriatic Sea, opposite Italy. The name of Illyrians, however, appears to have been common"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15118,
+    "output_tokens": 4438,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ILIUM.||ILL}}</noinclude>Troja.—II. Novum, a city of the Troad, the site of which is not to be confounded with that of Troy. Whatever traces might remain of the ruins of the city of Priam, after it had been sacked and burned by the Greeks, these soon disappeared, as Strabo assures us, by their being employed in the construction of Sigæum, and other towns founded by the Æolians, who came from Lesbos, and occupied nearly the whole of Troas. The first attempt made to restore the town of Troy was by some Astypalæans, who, having first settled at Rhœteum, built, near the Simoïs, a town which they called Polium, but which subsisted only a short time; the spot, however, still retained the name of Polisma when Strabo wrote. Some time after, a more advantageous site was selected in the neighbourhood, and a town, consisting at first of a few habitations and a temple, was built under the protection of the kings of Lydia, the then sovereigns of the country. This became a rising place; and, in order to ensure the prosperity of the colony, and to enhance its celebrity, the inhabitants boldly affirmed that their town actually stood on the site of ancient Troy, that city having never been actually destroyed by the Greeks. There were not wanting writers who propagated this falsehood, in order to flatter the vanity of the citizens (''Strabo'', 601); and when Xerxes passed through Troas on his way to the Hellespont, the pretensions of New Ilium were so firmly established, that the Persian monarch, when he visited their acropolis, and offered there an immense sacrifice to Minerva, actually thought that he had seen and honoured the far-famed city of Priam. (''Herod.'', 7, 42.) In the treaty made with the successor of Xerxes, Ilium was recognised as a Greek city, and its independence was secured; but the peace of Antalcidas restored it again to Persia. On the arrival of Alexander in Asia Minor (''Arrian'', ''Exp. Al.'', 1, 11, 12), or, as some say, after the battle of the Granicus (''Strab.'', 593), that prince visited Ilium, and, after offering a sacrifice to Minerva in the citadel, deposited his arms there, and received others, said to have been preserved in the temple from the time of the siege of Troy. He farther granted several rights and privileges to the Ilienses, and promised to erect a more splendid edifice, and to institute games in honour of Minerva; but his death prevented the execution of these designs. (''Arrian'', ''l. c.''—''Strab.'', ''l. c.'') Lysimachus, however, to whose share Troas fell on the division of Alexander’s empire, undertook to execute what had been planned by the deceased monarch. He enclosed the city within a wall, which was forty stadia in circumference; he also increased the population by removing thither the inhabitants of several neighbouring towns. (''Strabo'', 593.) At a subsequent period Ilium farther experienced the favour and protection of the kings of Pergamus; and the Romans, on achieving the conquest of Asia Minor, sought to extend their popularity, by securing the independence of a city from which they pretended to derive their origin, and added to its territory the towns of Rhœteum and Gergitha. (''Livy'', 37, 37.—''Id.'', 38, 29.) And yet it would appear, that at that time Ilium was far from being a flourishing city, since Demetrius of Scepsis, who visited it about the same period, affirmed that it was in a ruinous state, many of the houses having fallen into decay for want of tiling (''ap. Strab.'', ''l. c.''). During the civil wars between Sylla and Cinna, Ilium was besieged and taken by assault by Fimbria, a partisan of the latter. This general gave it up to plunder, butchered the inhabitants, and finally destroyed it by fire. Not long after, however, Sylla arrived in Asia, defeated Fimbria, who fell by his own hand, restored Ilium to the surviving inhabitants, reinstated them in their possessions, and restored the walls and public edifices. (''Appian'', ''Bell. Mithr.'', c. 53.—''Plut.'', ''Vit. Syll.''—''Strab.'', 594.) After the battle of Pharsalia, Ilium was visited by Julius Cæsar, who explored, if we may believe Lucan, all the monuments and localities which claimed any interest from their connexion with the poem of Homer. (''Phars.'', 9, 961.) Cæsar, in consequence of his visit, and his pretended descent from Iulus, conceded fresh grants to the Ilienses; he also instituted those games to which Virgil has alluded in the Æneid, and which the Romans called “''Ludi Trojani.''” (''Æn.'', 5, 602.—''Suet.'', ''Vit. Cæs.'', c. 39.—''Dio Cass.'', 43, 23.) We trace the history of this place also during the times of the emperors. It preserved its privileges and freedom under Trajan, as we learn from Pliny, who styles it, “''Ilium immune, unde omnis claritas''” (5, 30). It subsisted under Dioclesian, and it is even said that Constantine had entertained, at one time, serious thoughts of transferring thither the seat of empire. (''Sozom.'', ''Hist. Eccles.'', 2, 3.—''Zosim.'', 2, 34.) The last records we have of its existence are derived from Hierocles (''Synecd.'', p. 663), the Itineraries, and the notices of Greek bishops under the Byzantine empire. It became afterward exposed to the ravages of the Saracens and other barbarians, who depopulated the Hellespont and Troad; it sunk beneath their repeated attacks, and became a heap of ruins. The surrounding villages are yet filled with inscriptions, and fragments of buildings and monuments, which attest its former splendour and magnificence. According to the account of a modern traveller, who has minutely explored the whole of Troas, New Ilium occupied a gently rising hill about seventy feet high, above the adjacent plain, in which the waters of the ''Tumbrek-tchai'' and ''Kamar-sou'' form some marshes. The Turks call the site of New Ilium ''Hissardjick'', or ''Eski Kalafatli''. (''Choiseul Gouffier'', vol. 2, pt. 3, p. 381.—''Barker Webb'', ''Osservazioni intorno l’Argo Trojano'', ''Bibl. Ital.'', ''No.'' 67, ''Luglio'', 1821.) New Ilium was twenty-one miles form Abydus, and about eleven miles from Dardanus. (''Strab.'', 591.—''Itin.'', ''Anton.'', p. 334.)—We must be careful, as has already been remarked, not to confound the site of New Ilium with that of the city of Priam, an error into which many careless travellers have fallen. (''Cramer’s Asia Minor'', vol. 1, p. 104, ''seqq''.)\n\n{{sc|Illibĕris}} or {{sc|Elibĕri}}, a city of Gallia Narbonensis, south of Ruscino, and in the territory of the Sardones, the same probably with the Volcæ Tectosages. It was a flourishing place when Hannibal passed through on his march into Italy, and here he established a garrison. It sunk in importance afterward, until Constantine almost rebuilt it, and called it, in memory of his mother Helena, ''Helenensis civitas.'' In this place Magnentius slew Constans, and here Constantine died in a castle built by himself. It is now ''Elne.'' (''Mela'', 2, 5.)\n\n{{sc|Illīcis}}, a city of the Contestani in Spain, northeast of Carthago Nova. Now ''Elche.'' (''Mela'', 2, 6.—''Plin.'', 3, 3.)\n\n{{sc|Illicitānus Sinus}}, a bay on the southeast coast of Spain, extending from Carthago Nova to the Dianium Promontorium. It is now the bay of ''Alicante.'' (''Mela'', 2, 6.)\n\n{{sc|Illiturgis}}, {{sc|Ilitŭrgis}}, or {{sc|Iliturgi}}, a city of Spain, not far from Castulo and Mentesa, and five days' march from Carthago Nova. It was situate near the Bætis, on a steep and rugged rock, and was called in Roman times Forum Iulium. Appian calls it Ilurgia (''Bell. Hisp.'', c. 32), and it is the same also, no doubt, with the Ilurgis of Ptolemy (2, 4), and the Ilurgea of Stephanus of Byzantium. The place was destroyed by Scipio B.C. 210 (''Liv.'', 28, 19), but was soon afterward repeopled. The site of the ancient place is near the modern ''Andujar'', where the church of ''St Potenciana'' stands. (''Ukert'', ''Geogr.'', vol. 2, p. 380.)\n\n{{sc|Illyrĭcum}}, {{sc|Illy̆ris}}, and {{sc|Illyrĭa}}, a country bordering on the Adriatic Sea, opposite Italy. The name of Illyrians, however, appears to have been common<noinclude><references/></noinclude>"
+}

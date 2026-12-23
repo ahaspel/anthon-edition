@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 675,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n674",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n674",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1358,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2613,
+     193
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     193,
+     1370,
+     1235
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1235,
+     1370,
+     2316
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2316,
+     1370,
+     3388
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3388,
+     1370,
+     4338
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     188,
+     2613,
+     1133
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1133,
+     2613,
+     2156
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     2156,
+     2613,
+     3174
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     3174,
+     2613,
+     4240
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     4240,
+     2613,
+     4338
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|JANUS.||IAP}}",
+   "c1s1": "his peculiar care. (''Lutat.'', ''ap. Lyd.'', p. 57. Identifying Janus with the Sun, we ought not to be surprised at finding the Moon called ''Jana'' in Varro. (''R. R.'', 1, 37, 3, ''ed. Schneid.''—Compare ''Scaliger'', ''de vet. ann. Rom. in Græv. Thes.'', 8, p. 311.) In like manner, as the lunar goddess is styled ''Deiva Jana'' (''Deina'', ''Diana''), so the Salian hymns invoke the solar god under the name of ''Deivos Janos'', contracted into ''Dianus'' or ''Djanus''. Nigidius (''ap. Macrob.'', ''Sat.'', 1, 9) says expressly, “''Apollinem Janum esse, Dianamque Janam, apposita d litera.''” Buttmann, regarding ''Janus'' and ''Jana'' as the solar and lunar deities respectively, discovers in these ancient Italian appellations the Ζάν and Ζανώ of the Greeks, or, rather, the ancient and originally Oriental name of the Divinity, ''Jah'', ''Jao'', ''Jova'', ''Jovis'', whence ''Jom'' or ''Yum'', “the day.” (''Mythologus'', vol. 2, p. 73.)—Janus also assimilates himself to the Persian Mithras, and becomes the mediator between mortals and immortals. He",
+   "c1s2": "bears the prayers of men to the feet of the great deities. (''Caius Bassus'', ''ap. Lyd.'', p. 57, 146.) It is in reference to this that some explain his double visage, turned at one and the same time towards both heaven and earth. Others, however, give to the representation of Janus with two faces an explanation purely historical, and consider it as alluding either to the emigration of Saturn or Janus, come by sea from Greece into Italy; or to the settling of the latter among the barbarous nations of Italy, and the establishment of agriculture. (''Plut.'', ''Quæst. Rom.'', 22, p. 269, vol. 2, p. 100, ''ed. Wytt.''—''Serv.'', ''ad Virg.'', ''Æn.'', 1, 294; 7, 607; 8, 357.—''Ov.'', ''Fast.'', 1, 299.) The national tradition of the Romans referred it to the alliance between Romulus and Tatius and the blending of the two nations. (Compare ''Lanzi'', ''Saggio'', vol. 2, p. 94.—''Eckhel'', ''Doctr. Vet. Num.'', vol. 5, p. 14, ''seqq.'')—Similar figures with a double face are found on medals of Etruria, Syracuse, and Athens: Cecrops, for example, was so represented. It is certainly most",
+   "c1s3": "rational to suppose, that this mode of representing was purely allegorical in every case. It recalls to mind the figures, not less strange and significant, of the Hindoo divinities: Janus, with four faces (''Quadrifrons''.—''Serv.'', ''ad Virg.'', ''Æn.'', 8, 607—''Augustin. de Civ. Dei'', 7, 4), is identical in appearance with the Brahma of India.—As the gods who preside over nature and the year, in the Oriental systems, raise themselves to the higher office of gods of time, eternity, and infinity, so also it seems to have happened with the western Janus. He is called the inspector of time, and then ''Time'' itself; in a cosmogonical sense he passes for ''Chaos''. (''Lyd.'', ''de Mens.'', p. 57.) Under these two points of view he is distinct from Jupiter, the supreme ruler and the universal regulator of things, in that Janus had specially under his control the beginning and the end. (''Cic.'', ''de N. D.'', 2, 27.) In the higher doctrine, however, all distinction between the two disappears. As ''Clusius'' or bearer of the key, Janus was the monarch of the universe, and Greece",
+   "c1s4": "had no divinity that could be at all compared with him. (''Ov.'', ''Fast.'', 1, 90.) In the solemn ceremonies and religious songs of the old Romans, he figured as inaugurator, and even bore the name. (''Initiator.''—''Augustin. de Civ. Dei'', 4, 11.) At the festivals of the great gods he had the first sacrifice offered to him. (''Cic.'', ''de N. D.'', 2, 27.) He was called the ''Father'' (''Brisson, de Formul.'', 1, p. 45.—''Marini'', ''Atti'', 2, p. 365), and the Salii invoked him in their hymns as the ''god of gods.'' (“''Deorum Deus.''”—''Macrob.'', ''Sat.'', 1, 9.—Compare ''Gutberleth, de Saliis'', c. 20.) This god of gods they named also ''Janes'' or ''Eanus'', while they themselves assumed the name of ''Janes'' or ''Eani'', in accordance with the ancient usage which so often assimilated the priests to their divinities. (''Vossius'', ''Inst. Orat.'', 4, 1, 7.) These appellations, ''Janes'' and ''Eanus'', remind us of Cicero’s derivation from ''eundo'', i.",
+   "c2s1": "e., from the old Greek and Latin verb ''io.'' (''N. D.'', 2, 27.) The Romans also invoked Janus when they made a lustration or consecration of their fields. (''Cato'', ''R. R.'', p. 92, ''ed. Schneider''.)—But why multiply proofs to show that the Etrurian priesthood conceived and taught its dogmas in the true spirit, and under the very forms of Oriental mythology? In Etruria, as in the East, a series of gods spring from a supreme being, and are reflected in their turn in a dynasty of kings or chiefs, their children, their heirs, and the imitators of their actions. Janus, the first monarch, founds cities, rears ramparts, erects gates; become a hero, he consecrates sanctuaries, institutes religious worship, fixes the sacred year, and arranges all civil ordinances. This son of the gods is no less the Sun moving through his annual career, opening with his powerful key the reservoirs of the empire of",
+   "c2s2": "waters, giving drink to men and animals, drying up the earth, and ripening the fruit by his vivifying rays, presiding at once over the rising and setting, and guarding the two gates of heaven as the chief of the army of the stars.—He was invoked also in war; and when the gate of his temple on earth was opened, it was the signal for battles; when closed, it became the pledge of peace. For Janus is the god that opens the new year in the spring, the period when warlike movements and campaigns begin: it is he that opens at this season the career of combats, to which he summons warriors, and to whom he becomes a guide and an example. Hence his names of ''Patulcius'' and ''Clusius''. He is the defender, the combatant by way of excellence, the great ''Quirinus'' (a name derived from the Sabine word ''curis'', “a spear”), and the senate could find no appellation more glorious to bestow on the valiant Romulus after he had disappeared from the earth. (''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol.",
+   "c2s3": "3, p. 430, ''seqq.'')—II. In the Roman forum, by the side of the temple of Janus, there were three arches or arcades dedicated to Janus, standing at some distance apart, and forming by their line of direction a kind of street (for, strictly speaking, there were no streets in the forum). The central one of these arches was the usual rendezvous of brokers and money-lenders, and was termed ''medius Janus'', while the other two were denominated, from their respective positions, ''summus Janus'', and ''infimus'' or ''imus Janus''. (''Horat.'', ''Serm.'', 2, 3, 18.)\n\n{{sc|Iapĕtus}}, a son of Cœlus and Terra, and one of the Titans. According to the Theogony (v. 507, ''seq.''), he married Clymene, a daughter of Oceanus, by whom he became the father of four sons, Atlas, Menœtius, Prometheus, and Epimetheus. Some authorities made him to have espoused Æthra (''Timæus, ap. Schol. ad Il.'', 18, 486), others Asia, others again Libya: these last two refer to the abodes of Prometheus and Atlas.",
+   "c2s4": "—We find Iapetus frequently joined with Kronus, apart, as it were, from the other Titans; and it is worthy of notice, that, in the Theogony, the account of Iapetus and his progeny immediately succeeds that of Saturn and the gods sprung from him. These circumstances, combined with the plain meaning of the names of his children, lead to the conclusion of Iapetus being intended to represent the origin of the human race. Buttmann, however, sees in Iapetus and Japhet, not a son of Noah, but the Supreme Being himself (''Ja'', ''Jao'', and ''pet'', ''petos'', ''petor'', the Sanscrit ''piter'', i. e., ''pater'', “father”), and identical with the Ζεὺς πατήρ, or ''Jupiter'', of the western nations. (''Mythologus'', vol. 1, p. 224.)\n\n¶\n{{sc|Iapy̆des}} or {{sc|Iapŏdes}}, a people of Illyricum, to the south of Istria, whose territory would appear, from Virgil (''Georg.'', 3, 474), to have reached at one time to the banks of the river Timavus. They occupied an extent of coast of more than one thousand stadia, from the river Arsia, which separated them from the Istri,",
+   "c2s5": "to the neighbourhood of ''Zara'', a district which forms"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15044,
+    "output_tokens": 4049,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|JANUS.||IAP}}</noinclude>his peculiar care. (''Lutat.'', ''ap. Lyd.'', p. 57. Identifying Janus with the Sun, we ought not to be surprised at finding the Moon called ''Jana'' in Varro. (''R. R.'', 1, 37, 3, ''ed. Schneid.''—Compare ''Scaliger'', ''de vet. ann. Rom. in Græv. Thes.'', 8, p. 311.) In like manner, as the lunar goddess is styled ''Deiva Jana'' (''Deina'', ''Diana''), so the Salian hymns invoke the solar god under the name of ''Deivos Janos'', contracted into ''Dianus'' or ''Djanus''. Nigidius (''ap. Macrob.'', ''Sat.'', 1, 9) says expressly, “''Apollinem Janum esse, Dianamque Janam, apposita d litera.''” Buttmann, regarding ''Janus'' and ''Jana'' as the solar and lunar deities respectively, discovers in these ancient Italian appellations the Ζάν and Ζανώ of the Greeks, or, rather, the ancient and originally Oriental name of the Divinity, ''Jah'', ''Jao'', ''Jova'', ''Jovis'', whence ''Jom'' or ''Yum'', “the day.” (''Mythologus'', vol. 2, p. 73.)—Janus also assimilates himself to the Persian Mithras, and becomes the mediator between mortals and immortals. He bears the prayers of men to the feet of the great deities. (''Caius Bassus'', ''ap. Lyd.'', p. 57, 146.) It is in reference to this that some explain his double visage, turned at one and the same time towards both heaven and earth. Others, however, give to the representation of Janus with two faces an explanation purely historical, and consider it as alluding either to the emigration of Saturn or Janus, come by sea from Greece into Italy; or to the settling of the latter among the barbarous nations of Italy, and the establishment of agriculture. (''Plut.'', ''Quæst. Rom.'', 22, p. 269, vol. 2, p. 100, ''ed. Wytt.''—''Serv.'', ''ad Virg.'', ''Æn.'', 1, 294; 7, 607; 8, 357.—''Ov.'', ''Fast.'', 1, 299.) The national tradition of the Romans referred it to the alliance between Romulus and Tatius and the blending of the two nations. (Compare ''Lanzi'', ''Saggio'', vol. 2, p. 94.—''Eckhel'', ''Doctr. Vet. Num.'', vol. 5, p. 14, ''seqq.'')—Similar figures with a double face are found on medals of Etruria, Syracuse, and Athens: Cecrops, for example, was so represented. It is certainly most rational to suppose, that this mode of representing was purely allegorical in every case. It recalls to mind the figures, not less strange and significant, of the Hindoo divinities: Janus, with four faces (''Quadrifrons''.—''Serv.'', ''ad Virg.'', ''Æn.'', 8, 607—''Augustin. de Civ. Dei'', 7, 4), is identical in appearance with the Brahma of India.—As the gods who preside over nature and the year, in the Oriental systems, raise themselves to the higher office of gods of time, eternity, and infinity, so also it seems to have happened with the western Janus. He is called the inspector of time, and then ''Time'' itself; in a cosmogonical sense he passes for ''Chaos''. (''Lyd.'', ''de Mens.'', p. 57.) Under these two points of view he is distinct from Jupiter, the supreme ruler and the universal regulator of things, in that Janus had specially under his control the beginning and the end. (''Cic.'', ''de N. D.'', 2, 27.) In the higher doctrine, however, all distinction between the two disappears. As ''Clusius'' or bearer of the key, Janus was the monarch of the universe, and Greece had no divinity that could be at all compared with him. (''Ov.'', ''Fast.'', 1, 90.) In the solemn ceremonies and religious songs of the old Romans, he figured as inaugurator, and even bore the name. (''Initiator.''—''Augustin. de Civ. Dei'', 4, 11.) At the festivals of the great gods he had the first sacrifice offered to him. (''Cic.'', ''de N. D.'', 2, 27.) He was called the ''Father'' (''Brisson, de Formul.'', 1, p. 45.—''Marini'', ''Atti'', 2, p. 365), and the Salii invoked him in their hymns as the ''god of gods.'' (“''Deorum Deus.''”—''Macrob.'', ''Sat.'', 1, 9.—Compare ''Gutberleth, de Saliis'', c. 20.) This god of gods they named also ''Janes'' or ''Eanus'', while they themselves assumed the name of ''Janes'' or ''Eani'', in accordance with the ancient usage which so often assimilated the priests to their divinities. (''Vossius'', ''Inst. Orat.'', 4, 1, 7.) These appellations, ''Janes'' and ''Eanus'', remind us of Cicero’s derivation from ''eundo'', i. e., from the old Greek and Latin verb ''io.'' (''N. D.'', 2, 27.) The Romans also invoked Janus when they made a lustration or consecration of their fields. (''Cato'', ''R. R.'', p. 92, ''ed. Schneider''.)—But why multiply proofs to show that the Etrurian priesthood conceived and taught its dogmas in the true spirit, and under the very forms of Oriental mythology? In Etruria, as in the East, a series of gods spring from a supreme being, and are reflected in their turn in a dynasty of kings or chiefs, their children, their heirs, and the imitators of their actions. Janus, the first monarch, founds cities, rears ramparts, erects gates; become a hero, he consecrates sanctuaries, institutes religious worship, fixes the sacred year, and arranges all civil ordinances. This son of the gods is no less the Sun moving through his annual career, opening with his powerful key the reservoirs of the empire of waters, giving drink to men and animals, drying up the earth, and ripening the fruit by his vivifying rays, presiding at once over the rising and setting, and guarding the two gates of heaven as the chief of the army of the stars.—He was invoked also in war; and when the gate of his temple on earth was opened, it was the signal for battles; when closed, it became the pledge of peace. For Janus is the god that opens the new year in the spring, the period when warlike movements and campaigns begin: it is he that opens at this season the career of combats, to which he summons warriors, and to whom he becomes a guide and an example. Hence his names of ''Patulcius'' and ''Clusius''. He is the defender, the combatant by way of excellence, the great ''Quirinus'' (a name derived from the Sabine word ''curis'', “a spear”), and the senate could find no appellation more glorious to bestow on the valiant Romulus after he had disappeared from the earth. (''Creuzer'', ''Symbolik'', ''par Guigniaut'', vol. 3, p. 430, ''seqq.'')—II. In the Roman forum, by the side of the temple of Janus, there were three arches or arcades dedicated to Janus, standing at some distance apart, and forming by their line of direction a kind of street (for, strictly speaking, there were no streets in the forum). The central one of these arches was the usual rendezvous of brokers and money-lenders, and was termed ''medius Janus'', while the other two were denominated, from their respective positions, ''summus Janus'', and ''infimus'' or ''imus Janus''. (''Horat.'', ''Serm.'', 2, 3, 18.)\n\n{{sc|Iapĕtus}}, a son of Cœlus and Terra, and one of the Titans. According to the Theogony (v. 507, ''seq.''), he married Clymene, a daughter of Oceanus, by whom he became the father of four sons, Atlas, Menœtius, Prometheus, and Epimetheus. Some authorities made him to have espoused Æthra (''Timæus, ap. Schol. ad Il.'', 18, 486), others Asia, others again Libya: these last two refer to the abodes of Prometheus and Atlas. —We find Iapetus frequently joined with Kronus, apart, as it were, from the other Titans; and it is worthy of notice, that, in the Theogony, the account of Iapetus and his progeny immediately succeeds that of Saturn and the gods sprung from him. These circumstances, combined with the plain meaning of the names of his children, lead to the conclusion of Iapetus being intended to represent the origin of the human race. Buttmann, however, sees in Iapetus and Japhet, not a son of Noah, but the Supreme Being himself (''Ja'', ''Jao'', and ''pet'', ''petos'', ''petor'', the Sanscrit ''piter'', i. e., ''pater'', “father”), and identical with the Ζεὺς πατήρ, or ''Jupiter'', of the western nations. (''Mythologus'', vol. 1, p. 224.)\n\n{{sc|Iapy̆des}} or {{sc|Iapŏdes}}, a people of Illyricum, to the south of Istria, whose territory would appear, from Virgil (''Georg.'', 3, 474), to have reached at one time to the banks of the river Timavus. They occupied an extent of coast of more than one thousand stadia, from the river Arsia, which separated them from the Istri, to the neighbourhood of ''Zara'', a district which forms<noinclude><references/></noinclude>"
+}

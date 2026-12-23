@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 720,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n719",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n719",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     153,
+     0,
+     2714,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     153,
+     195,
+     1366,
+     1199
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     153,
+     1199,
+     1366,
+     2282
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     153,
+     2282,
+     1366,
+     3307
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     153,
+     3307,
+     1366,
+     4373
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     187,
+     2714,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     1249,
+     2714,
+     1946
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     1946,
+     2714,
+     2708
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     2708,
+     2714,
+     3737
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     3737,
+     2714,
+     4373
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|JULIANUS.||JULIANUS.}}",
+   "c1s1": "those of judgment, probably influenced by the impressions of early youth, an ardent and somewhat mystic imagination, and the flattery of those around him. Of all the writers of antiquity who have depicted the character of Julian, Ammianus Marcellinus appears to be the one who has done it with the most truth. This historian renders justice to the eminent qualities of Julian, without, at the same time, concealing his defects. The perfect impartiality, the candour and frankness of this soldier, merit equal confidence both when he praises and condemns. As a writer, Julian deserves praise for the purity and eloquence of his style. It is apparent from his works that he had read all the classical authors, for they are filled with allusions to passages of these authors, to their opinions, and to images and expressions employed by them. These allusions give sometimes to the writings of Julian a certain obscurity, because many of the productions to which he",
+   "c1s2": "refers no longer exist. To most extensive reading he united much talent and much vigour of imagination. Morals, metaphysics, and theology, the last of which is with him nothing more than a species of allegorical metaphysics, were the subjects of which he treated in preference.—The works left by Julian are of three classes. 1. ''Harangues.'' 2. ''Satires.'' 3. ''Letters.''—With the exception merely of the fragments preserved by St. Cyrill and Socrates, we have lost the work ''Against the Christians and against their creed.'' The Emperor Julian adopted every means by which, without openly persecuting Christianity, he might degrade it, and cause its followers to fall into contempt. A philosopher himself, he believed that there existed no surer mode of restoring paganism, at the expense of the new religion, than by attacking the latter through the means of a work full of strong arguments, and in which satire also should not be spared. A man of letters, he wanted not a large portion of self-complacency and conceit; and it appeared to him, that no one was",
+   "c1s3": "more proper to be the author of such a work, than he who had studied the spirit of the two contending systems of religion, and who had publicly declared himself the patron of a form of worship fast sinking into oblivion, and the enemy of a religion, to the triumph of which he should have reflected that the safety of his own family was intimately attached. Such, no doubt, were the reasons which induced Julian to enter the lists against Christianity. He wrote his work during the winter evenings which he spent at Antioch, in the last year of his life. Surrounded by pagan philosophers, who expected from this prince the complete re-establishment of the religion of their fathers, with which, in their blindness, they connected the renovation of the splendour and power of the Roman empire, the imperial author was encouraged by their suffrages, and no doubt aided by their abilities. Apollinarius of Laodicea repelled the attack of Julian by the arms of reason alone; exposing, in a treatise which he wrote",
+   "c1s4": "“on Truth,” the dogmas of the heathen philosophers respecting Deity, and that, too, without at all calling in the Holy Scriptures to the aid of his argument. This work of Apollinarius must have been composed in a very short time after the appearance of the emperor’s treatise, since Julian appears to have read it before he quitted Antioch, March 5th, A.D. 363. Julian pretended to contemn his opponent, and wrote to certain bishops of the church this paltry ''jeu de mots:'' Ἀνέγνων, ἔγνων, κατέγνων, “I have read, comprehended, condemned it.” To this one of them, probably St. Basil, replied, Ἀνέγνως, ἀλλ' οὐκ ἔγνως· εἰ γὰρ ἔγνως, οὐκ ἂν κατέγνως, “Thou hast read, but not comprehended it; for if thou hadst comprehended it thou wouldst not have condemned it.” Fifty years, however, elapsed before the work of Julian was completely refuted by productions carefully composed, and which entered into a detail of the sophisms which had been advanced against Christianity and the character of its",
+   "c2s1": "Divine founder. Either the subject was considered, in the interval, as completely exhausted, or else the dreadful catastrophe which terminated the life of Julian, and which was viewed as a punishment inflicted by Divine vengeance, had caused his writings to fall into neglect. After the period of time above alluded to, Philip of Side, St. Cyrill of Alexandrea, and Theodoret, undertook the task of completely prostrating the arguments of the “apostate emperor,” and it is to the work of St. Cyrill that we owe our knowledge of a part of that of Julian. From this refutation, which bears the following title, Ὑπὲρ τῆς τῶν Χριστιανῶν ἐναγοῦς θρησκείας, πρὸς τὰ τοῦ ἐν ἀθέοις Ἰουλιανοῦ, “''Of the holy religion of the Christians, in reply to the writings of the impious Julian'',” we learn that it was divided into seven books, each of small extent; and that the first three bore this title; Ἀναστροφὴ τῶν Εὐαγγελίων, “''The Overthrow of the Gospels.''” These are the only ones which St. Cyrill has taken the trouble to",
+   "c2s2": "refute. It is not difficult to perceive that an adroit sophist, such as Julian was, could easily give to his work a specious appearance, calculated to impose on weak and shallow minds, especially when the author himself was surrounded by all the adventitious circumstances of rank and power. The mode adopted by Julian, of appearing to draw his arguments against Christianity from the Scriptures themselves, gives an air of candour and credibility to a work; but it requires no great acumen to show, that Julian either did not understand, or else affected to misunderstand, the doctrines which he combated; and that he has perverted facts and denied indubitable truths. The success",
+   "c2s3": "which his work would no doubt have had if his life had been prolonged, would only have been due to the talent which he possessed in wielding the arms of ridicule; arms the more dangerous, because the wounds which they inflict never cicatrize, and because malevolence, taking pleasure in believing what is false, closes its eyes against the truth when the latter undertakes to destroy that falsity. It was by the aid of the refutation of St Cyrill, mentioned above, that the Marquis d’Argens undertook in the 18th century to restore the lost work of Julian. It was published in Greek and French, at ''Berlin'', 1764, in 8vo, and reprinted in the same city in 1767. Had the object of this individual been to manifest to the world the errors of the Ro-",
+   "c2s4": "man infidel, and to teach the pretended philosophers of the day how little philosophy has to advance that is worthy of reliance when religion is the theme, his undertaking would have been a laudable one. But such was not the end which the Marquis d’Argens had in view. If he did not dare to declare openly for Julian, he yet could find a thousand reasons for excusing his conduct. The consequence has been, that the production of D’Argens has been attacked by two German scholars, and the latter of the two has combated with so much success the sophisms and falsities in question, that, after having read the two works, every unprejudiced mind will acknowledge that the production of the French philosopher has been completely refuted. The first of the German writers just alluded to, ''G. F. Meier'', published his work in 1764, at Halle, in 8vo, under the following title: “''Beurtheilung der Betrachtungen des herrn Marquis v. Argens, über den Kaiser Julian'';” the other, ''W. Crichton'', who was subse-",
+   "c2s5": "quently a clergyman at Königsberg, entitled his production, “''Betrachtungen über des Kaiser Julian Abfall von der Christlichen Religion, und Vertheidigung des Heidenthums'',” ''Halle'', 1765, 8vo.—We will now pass to an enumeration of the works of Julian that have come down to our own times. 1. Ἐγκώμιον πρὸς τὸν Αὐτοκράτορα Κωνστάντιον, “''Eloge on the Emperor Constantius.''” 2. Περὶ τῶν αὐτοκράτορος πράξεων, ἢ περὶ βασιλείας, “''Of the actions of an emperor, or of government.''” 3. Ἐγκώμιον Εὐσεβίας τῆς Βασιλίδος, “''Eloge on the Empress Eusebia.''”"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    377,
+    4330,
+    467,
+    4384
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14942,
+    "output_tokens": 4276,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|JULIANUS.||JULIANUS.}}</noinclude>those of judgment, probably influenced by the impressions of early youth, an ardent and somewhat mystic imagination, and the flattery of those around him. Of all the writers of antiquity who have depicted the character of Julian, Ammianus Marcellinus appears to be the one who has done it with the most truth. This historian renders justice to the eminent qualities of Julian, without, at the same time, concealing his defects. The perfect impartiality, the candour and frankness of this soldier, merit equal confidence both when he praises and condemns. As a writer, Julian deserves praise for the purity and eloquence of his style. It is apparent from his works that he had read all the classical authors, for they are filled with allusions to passages of these authors, to their opinions, and to images and expressions employed by them. These allusions give sometimes to the writings of Julian a certain obscurity, because many of the productions to which he refers no longer exist. To most extensive reading he united much talent and much vigour of imagination. Morals, metaphysics, and theology, the last of which is with him nothing more than a species of allegorical metaphysics, were the subjects of which he treated in preference.—The works left by Julian are of three classes. 1. ''Harangues.'' 2. ''Satires.'' 3. ''Letters.''—With the exception merely of the fragments preserved by St. Cyrill and Socrates, we have lost the work ''Against the Christians and against their creed.'' The Emperor Julian adopted every means by which, without openly persecuting Christianity, he might degrade it, and cause its followers to fall into contempt. A philosopher himself, he believed that there existed no surer mode of restoring paganism, at the expense of the new religion, than by attacking the latter through the means of a work full of strong arguments, and in which satire also should not be spared. A man of letters, he wanted not a large portion of self-complacency and conceit; and it appeared to him, that no one was more proper to be the author of such a work, than he who had studied the spirit of the two contending systems of religion, and who had publicly declared himself the patron of a form of worship fast sinking into oblivion, and the enemy of a religion, to the triumph of which he should have reflected that the safety of his own family was intimately attached. Such, no doubt, were the reasons which induced Julian to enter the lists against Christianity. He wrote his work during the winter evenings which he spent at Antioch, in the last year of his life. Surrounded by pagan philosophers, who expected from this prince the complete re-establishment of the religion of their fathers, with which, in their blindness, they connected the renovation of the splendour and power of the Roman empire, the imperial author was encouraged by their suffrages, and no doubt aided by their abilities. Apollinarius of Laodicea repelled the attack of Julian by the arms of reason alone; exposing, in a treatise which he wrote “on Truth,” the dogmas of the heathen philosophers respecting Deity, and that, too, without at all calling in the Holy Scriptures to the aid of his argument. This work of Apollinarius must have been composed in a very short time after the appearance of the emperor’s treatise, since Julian appears to have read it before he quitted Antioch, March 5th, A.D. 363. Julian pretended to contemn his opponent, and wrote to certain bishops of the church this paltry ''jeu de mots:'' Ἀνέγνων, ἔγνων, κατέγνων, “I have read, comprehended, condemned it.” To this one of them, probably St. Basil, replied, Ἀνέγνως, ἀλλ' οὐκ ἔγνως· εἰ γὰρ ἔγνως, οὐκ ἂν κατέγνως, “Thou hast read, but not comprehended it; for if thou hadst comprehended it thou wouldst not have condemned it.” Fifty years, however, elapsed before the work of Julian was completely refuted by productions carefully composed, and which entered into a detail of the sophisms which had been advanced against Christianity and the character of its Divine founder. Either the subject was considered, in the interval, as completely exhausted, or else the dreadful catastrophe which terminated the life of Julian, and which was viewed as a punishment inflicted by Divine vengeance, had caused his writings to fall into neglect. After the period of time above alluded to, Philip of Side, St. Cyrill of Alexandrea, and Theodoret, undertook the task of completely prostrating the arguments of the “apostate emperor,” and it is to the work of St. Cyrill that we owe our knowledge of a part of that of Julian. From this refutation, which bears the following title, Ὑπὲρ τῆς τῶν Χριστιανῶν ἐναγοῦς θρησκείας, πρὸς τὰ τοῦ ἐν ἀθέοις Ἰουλιανοῦ, “''Of the holy religion of the Christians, in reply to the writings of the impious Julian'',” we learn that it was divided into seven books, each of small extent; and that the first three bore this title; Ἀναστροφὴ τῶν Εὐαγγελίων, “''The Overthrow of the Gospels.''” These are the only ones which St. Cyrill has taken the trouble to refute. It is not difficult to perceive that an adroit sophist, such as Julian was, could easily give to his work a specious appearance, calculated to impose on weak and shallow minds, especially when the author himself was surrounded by all the adventitious circumstances of rank and power. The mode adopted by Julian, of appearing to draw his arguments against Christianity from the Scriptures themselves, gives an air of candour and credibility to a work; but it requires no great acumen to show, that Julian either did not understand, or else affected to misunderstand, the doctrines which he combated; and that he has perverted facts and denied indubitable truths. The success which his work would no doubt have had if his life had been prolonged, would only have been due to the talent which he possessed in wielding the arms of ridicule; arms the more dangerous, because the wounds which they inflict never cicatrize, and because malevolence, taking pleasure in believing what is false, closes its eyes against the truth when the latter undertakes to destroy that falsity. It was by the aid of the refutation of St Cyrill, mentioned above, that the Marquis d’Argens undertook in the 18th century to restore the lost work of Julian. It was published in Greek and French, at ''Berlin'', 1764, in 8vo, and reprinted in the same city in 1767. Had the object of this individual been to manifest to the world the errors of the Roman infidel, and to teach the pretended philosophers of the day how little philosophy has to advance that is worthy of reliance when religion is the theme, his undertaking would have been a laudable one. But such was not the end which the Marquis d’Argens had in view. If he did not dare to declare openly for Julian, he yet could find a thousand reasons for excusing his conduct. The consequence has been, that the production of D’Argens has been attacked by two German scholars, and the latter of the two has combated with so much success the sophisms and falsities in question, that, after having read the two works, every unprejudiced mind will acknowledge that the production of the French philosopher has been completely refuted. The first of the German writers just alluded to, ''G. F. Meier'', published his work in 1764, at Halle, in 8vo, under the following title: “''Beurtheilung der Betrachtungen des herrn Marquis v. Argens, über den Kaiser Julian'';” the other, ''W. Crichton'', who was subsequently a clergyman at Königsberg, entitled his production, “''Betrachtungen über des Kaiser Julian Abfall von der Christlichen Religion, und Vertheidigung des Heidenthums'',” ''Halle'', 1765, 8vo.—We will now pass to an enumeration of the works of Julian that have come down to our own times. 1. Ἐγκώμιον πρὸς τὸν Αὐτοκράτορα Κωνστάντιον, “''Eloge on the Emperor Constantius.''” 2. Περὶ τῶν αὐτοκράτορος πράξεων, ἢ περὶ βασιλείας, “''Of the actions of an emperor, or of government.''” 3. Ἐγκώμιον Εὐσεβίας τῆς Βασιλίδος, “''Eloge on the Empress Eusebia.''”<noinclude><references/></noinclude>"
+}

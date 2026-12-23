@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 82,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n81",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n81",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     21,
+     1,
+     2716,
+     233
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     217,
+     1357,
+     1179
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     1179,
+     1357,
+     1821
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     1821,
+     1357,
+     2739
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     2739,
+     1357,
+     3330
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     3330,
+     1357,
+     4415
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     233,
+     2716,
+     1290
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     1290,
+     2716,
+     2357
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     2357,
+     2716,
+     3117
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     3117,
+     2716,
+     3544
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     3544,
+     2716,
+     4415
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ÆTHIOPIA.||ÆTHIOPIA.}}",
+   "c1s1": "(2, 29), the Æthiopian races begin. As far as the town and island of Tachompso, seventy or eighty miles above Syene, these are mixed with Egyptians, and higher up dwell Æthiopians alone. The Æthiopians he distinguishes into the inhabitants of Meroë and the Macrobii. In Strabo (800) and Pliny (6, 29) we find other tribes and towns referred to, but the most careful division is that by Agatharchides, whose work on the Red Sea is unfortunately lost, with the exception of some fragments. Agatharchides divides them according to their way of life. Some carried on agriculture, cultivating the millet; others were herdsmen; while some lived by the chase and on vegetables, and others, again, along the sea-shore, on fish and marine animals. The rude tribes who lived on the coast and fed on fish are called by Agatharchides the ''Ichthyophăgi.'' Along both banks of the Astaboras dwelt another nation, who lived on the",
+   "c1s2": "roots of reeds growing in the neighbouring swamps: these roots they cut to pieces with stones, formed them into a tenacious mass, and dried them in the sun. Close to these dwelt the ''Hylophăgi'', who lived on the fruits of trees, vegetables growing in the valleys, &c. To the west of these were the hunting nations, who fed on wild beasts, which they killed with the arrow. There were also other tribes, who lived on the flesh of the elephant and the ostrich, the ''Elephantophăgi'' and ''Struthophăgi.'' Besides these, he mentions another and less populous tribe, who fed on locusts, which came in swarms from the southern and unknown districts.",
+   "c1s3": "(''Agatharch.'', ''de Rubr. Mar.''—''Geograph. Gr. Min.'', ''ed. Hudson'', vol. 1, p. 37, ''seqq.'') The accuracy with which Agatharchides has pointed out the situation of these tribes, does not occasion much difficulty in assimilating them to the modern inhabitants of Æthiopia. According to him, they dwelt along the banks of the Astaboras, which separated them from Meroë; this river is the ''Atbar'', or, as it is also called, the ''Tacazze''; they must, consequently, have dwelt in the present ''Shangalla.'' The mode of life with these people has not in the least varied for 2000 years; although cultivated nations are situate around them, they have made no progress in improvement themselves. Their land being unfavourable both to agriculture and the rearing of cattle, they are compelled to remain mere hunters. Most of the different tribes mentioned by Agatharchides subsist in a similar manner. The ''Dobenahs'', the",
+   "c1s4": "most powerful tribe among the ''Shangallas'', still live on the elephant and the rhinoceros. The ''Baasa'', in the plains of ''Sire'', yet eat the flesh of the lion, the wild hog, and even serpents: and farther to the west dwells a tribe, who subsist in the summer on the locust, and at other seasons on the crocodile, hippopotamus, and fish. Diodorus Siculus (3, 28) remarks, that almost all these people die of verminous diseases produced by this food; and Bruce (''Travels'', 3''d ed.'', vol. 5, p. 83) makes the same observation with respect to the ''Waito'', on the Lake ''Dambea'', who live on crocodiles and other Nile",
+   "c1s5": "animals. Besides these inhabitants of the plains, Æthiopia was peopled by a more powerful, and somewhat more civilized, shepherd-nation, who dwelt in the caves of the neighbouring mountains, namely, the ''Troglodytæ''. A chain of high mountains runs along the African shore of the Arabian Gulf, which in Egypt are composed of granite, marble, and alabaster, but farther south of a softer kind of stone. At the foot of the gulf these mountains turn inward, and bound the southern portion of Abyssinia. This chain was, in the most ancient times, inhabited by these ''Troglodytæ'', in the holes and grottoes formed by nature but enlarged by human labour. These people were not hunters; they were herdsmen, and had their chiefs or princes of the race. Remains of the ''Troglodytæ'' still exist in the ''Shipo'', ''Hazorta'', &c., mentioned by Bruce (vol. 4, p. 266). A still more celebrated Æthiopian nation, and one which has been particularly described to us by Herodotus (3, 17, ''seqq.''), was the ''Macrobii'', for an account of",
+   "c2s1": "whom, and of the state and city of Meroë, the student is referred to these articles respectively. Under the latter of these heads some remarks will also be offered respecting the trade of Æthiopia.—The early and curious belief respecting the Æthiopian race, that they stood highest in the favour of the gods, and that the deities of Olympus, at stated seasons, enjoyed among them the festive hospitality of the banquet, would seem to have arisen from the peculiar relation in which Meroë stood to the adjacent countries as the parent city of civilization and religion. Piety and rectitude were the first virtues with a nation whose dominion was founded on religion and commerce, not on oppression. The active imagination, however, of the early Greeks, gave a different turn to this feature in the Æthiopian character, and, losing sight of the true cause, or, perhaps, never having been acquainted with it, they supposed that a race of men, who could endure such intense heat as they were thought to encounter, must be a",
+   "c2s2": "nobler order of beings than the human family in general; and that they who dwelt so near the rising and setting of the orb of day, could not but be in closer union than the rest of their species with the inhabitants of the skies. (Compare ''Mannert'', 10, 103.)—The Æthiopians were intimately connected with the Egyptians in the early ages of their monarchy, and Æthiopian princes, and whole dynasties, occupied the throne of the Pharaohs at various times, even to a late period before the Persian conquest. The Æthiopians had the same religion, the same sacerdotal order, the same hieroglyphic writing, the same rites of sepulture and ceremonies as the Egyptians. Religious pomps and processions were celebrated in common between the two nations. The images of the gods were at certain times conveyed up the Nile, from their Egyptian temples to others in Æthiopia; and, after the conclusion of a festival, were brought back again into Egypt. (''Diod. Sic.'', 1, 33.—''Eustath.'', ''ad Il.'', 1, 423.) The ruins of temples found of late in the countries",
+   "c2s3": "above Egypt (''vid.'' Meroë), and which are quite in the Egyptian style, confirm these accounts; they were, doubtless, the temples of the ancient Æthiopians. It is nowhere asserted that the Æthiopians and Egyptians used the same language, but this seems to be implied, and is extremely probable. We learn from Diodorus, that the Æthiopians claimed the first invention of the arts and philosophy of Egypt, and even pretended to have planted the first colonies in Egypt, soon after that country had emerged from the waters of the Nile, or rather of the Mediterranean, by which it was traditionally reported to have been covered. The Æthiopians, in later times, had political relations with the Ptolemies, and Diodorus saw ambassadors of this nation",
+   "c2s4": "in Egypt in the time of Cæsar, or Augustus. An Æthiopian queen, named Candace, made a treaty with Augustus, and a princess of the same name is mentioned by St. Luke in the Acts of the Apostles. How far the dominion of the Æthiopian princes extended is unknown, but they probably had at one period possessions on the coast of the Red Sea, and relations with Arabia. After this we find no farther mention of",
+   "c2s5": "the ancient Æthiopian empire. Other names occur in the countries intervening between Egypt and Abyssinia; and when the term Æthiopian is again met with in a later age, it is found to have been transferred to the princes and people of Habesh. Such is the history of Æthiopia among the profane writers. By the Hebrews the same people are mentioned frequently under the name of Cush, which by the Septuagint translators is always rendered Αἰθίοπες, or Æthiopians. The Hebrew term is, however, applied sometimes to nations dwelling on the eastern shore of the Red Sea, and hence a degree of ambiguity respecting its meaning in some instances. This subject has been amply discussed by Bochart and Michaëlis. Among the Hebrews of later times, the term Cush clearly belongs to"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15809,
+    "output_tokens": 3181,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ÆTHIOPIA.||ÆTHIOPIA.}}</noinclude>(2, 29), the Æthiopian races begin. As far as the town and island of Tachompso, seventy or eighty miles above Syene, these are mixed with Egyptians, and higher up dwell Æthiopians alone. The Æthiopians he distinguishes into the inhabitants of Meroë and the Macrobii. In Strabo (800) and Pliny (6, 29) we find other tribes and towns referred to, but the most careful division is that by Agatharchides, whose work on the Red Sea is unfortunately lost, with the exception of some fragments. Agatharchides divides them according to their way of life. Some carried on agriculture, cultivating the millet; others were herdsmen; while some lived by the chase and on vegetables, and others, again, along the sea-shore, on fish and marine animals. The rude tribes who lived on the coast and fed on fish are called by Agatharchides the ''Ichthyophăgi.'' Along both banks of the Astaboras dwelt another nation, who lived on the roots of reeds growing in the neighbouring swamps: these roots they cut to pieces with stones, formed them into a tenacious mass, and dried them in the sun. Close to these dwelt the ''Hylophăgi'', who lived on the fruits of trees, vegetables growing in the valleys, &c. To the west of these were the hunting nations, who fed on wild beasts, which they killed with the arrow. There were also other tribes, who lived on the flesh of the elephant and the ostrich, the ''Elephantophăgi'' and ''Struthophăgi.'' Besides these, he mentions another and less populous tribe, who fed on locusts, which came in swarms from the southern and unknown districts. (''Agatharch.'', ''de Rubr. Mar.''—''Geograph. Gr. Min.'', ''ed. Hudson'', vol. 1, p. 37, ''seqq.'') The accuracy with which Agatharchides has pointed out the situation of these tribes, does not occasion much difficulty in assimilating them to the modern inhabitants of Æthiopia. According to him, they dwelt along the banks of the Astaboras, which separated them from Meroë; this river is the ''Atbar'', or, as it is also called, the ''Tacazze''; they must, consequently, have dwelt in the present ''Shangalla.'' The mode of life with these people has not in the least varied for 2000 years; although cultivated nations are situate around them, they have made no progress in improvement themselves. Their land being unfavourable both to agriculture and the rearing of cattle, they are compelled to remain mere hunters. Most of the different tribes mentioned by Agatharchides subsist in a similar manner. The ''Dobenahs'', the most powerful tribe among the ''Shangallas'', still live on the elephant and the rhinoceros. The ''Baasa'', in the plains of ''Sire'', yet eat the flesh of the lion, the wild hog, and even serpents: and farther to the west dwells a tribe, who subsist in the summer on the locust, and at other seasons on the crocodile, hippopotamus, and fish. Diodorus Siculus (3, 28) remarks, that almost all these people die of verminous diseases produced by this food; and Bruce (''Travels'', 3''d ed.'', vol. 5, p. 83) makes the same observation with respect to the ''Waito'', on the Lake ''Dambea'', who live on crocodiles and other Nile animals. Besides these inhabitants of the plains, Æthiopia was peopled by a more powerful, and somewhat more civilized, shepherd-nation, who dwelt in the caves of the neighbouring mountains, namely, the ''Troglodytæ''. A chain of high mountains runs along the African shore of the Arabian Gulf, which in Egypt are composed of granite, marble, and alabaster, but farther south of a softer kind of stone. At the foot of the gulf these mountains turn inward, and bound the southern portion of Abyssinia. This chain was, in the most ancient times, inhabited by these ''Troglodytæ'', in the holes and grottoes formed by nature but enlarged by human labour. These people were not hunters; they were herdsmen, and had their chiefs or princes of the race. Remains of the ''Troglodytæ'' still exist in the ''Shipo'', ''Hazorta'', &c., mentioned by Bruce (vol. 4, p. 266). A still more celebrated Æthiopian nation, and one which has been particularly described to us by Herodotus (3, 17, ''seqq.''), was the ''Macrobii'', for an account of whom, and of the state and city of Meroë, the student is referred to these articles respectively. Under the latter of these heads some remarks will also be offered respecting the trade of Æthiopia.—The early and curious belief respecting the Æthiopian race, that they stood highest in the favour of the gods, and that the deities of Olympus, at stated seasons, enjoyed among them the festive hospitality of the banquet, would seem to have arisen from the peculiar relation in which Meroë stood to the adjacent countries as the parent city of civilization and religion. Piety and rectitude were the first virtues with a nation whose dominion was founded on religion and commerce, not on oppression. The active imagination, however, of the early Greeks, gave a different turn to this feature in the Æthiopian character, and, losing sight of the true cause, or, perhaps, never having been acquainted with it, they supposed that a race of men, who could endure such intense heat as they were thought to encounter, must be a nobler order of beings than the human family in general; and that they who dwelt so near the rising and setting of the orb of day, could not but be in closer union than the rest of their species with the inhabitants of the skies. (Compare ''Mannert'', 10, 103.)—The Æthiopians were intimately connected with the Egyptians in the early ages of their monarchy, and Æthiopian princes, and whole dynasties, occupied the throne of the Pharaohs at various times, even to a late period before the Persian conquest. The Æthiopians had the same religion, the same sacerdotal order, the same hieroglyphic writing, the same rites of sepulture and ceremonies as the Egyptians. Religious pomps and processions were celebrated in common between the two nations. The images of the gods were at certain times conveyed up the Nile, from their Egyptian temples to others in Æthiopia; and, after the conclusion of a festival, were brought back again into Egypt. (''Diod. Sic.'', 1, 33.—''Eustath.'', ''ad Il.'', 1, 423.) The ruins of temples found of late in the countries above Egypt (''vid.'' Meroë), and which are quite in the Egyptian style, confirm these accounts; they were, doubtless, the temples of the ancient Æthiopians. It is nowhere asserted that the Æthiopians and Egyptians used the same language, but this seems to be implied, and is extremely probable. We learn from Diodorus, that the Æthiopians claimed the first invention of the arts and philosophy of Egypt, and even pretended to have planted the first colonies in Egypt, soon after that country had emerged from the waters of the Nile, or rather of the Mediterranean, by which it was traditionally reported to have been covered. The Æthiopians, in later times, had political relations with the Ptolemies, and Diodorus saw ambassadors of this nation in Egypt in the time of Cæsar, or Augustus. An Æthiopian queen, named Candace, made a treaty with Augustus, and a princess of the same name is mentioned by St. Luke in the Acts of the Apostles. How far the dominion of the Æthiopian princes extended is unknown, but they probably had at one period possessions on the coast of the Red Sea, and relations with Arabia. After this we find no farther mention of the ancient Æthiopian empire. Other names occur in the countries intervening between Egypt and Abyssinia; and when the term Æthiopian is again met with in a later age, it is found to have been transferred to the princes and people of Habesh. Such is the history of Æthiopia among the profane writers. By the Hebrews the same people are mentioned frequently under the name of Cush, which by the Septuagint translators is always rendered Αἰθίοπες, or Æthiopians. The Hebrew term is, however, applied sometimes to nations dwelling on the eastern shore of the Red Sea, and hence a degree of ambiguity respecting its meaning in some instances. This subject has been amply discussed by Bochart and Michaëlis. Among the Hebrews of later times, the term Cush clearly belongs to<noinclude><references/></noinclude>"
+}

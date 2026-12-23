@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 257,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n256",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n256",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2630,
+     223
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     223,
+     1350,
+     1320
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1320,
+     1350,
+     2398
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2398,
+     1350,
+     3479
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3479,
+     1350,
+     4383
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     220,
+     2630,
+     1050
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     1050,
+     2630,
+     2020
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     2020,
+     2630,
+     2995
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     2995,
+     2630,
+     4075
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     4075,
+     2630,
+     4383
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AUGUSTUS.||AUGUSTUS.}}",
+   "c1s1": "had been carried on between the chiefs of the two armies before they were advanced very near to one another; and it was determined that all differences should finally be settled, and the future measures which they were to take in common should be arranged at a personal interview. This interview resulted in the formation of a Triumvirate, or High Commission of three, for settling the affairs of the Commonwealth during five years. (''Liv.'', ''Epit.'', lib. 120.—''Appian'', ''Bell. Civ.'', 4, 3.) They divided among themselves those provinces of the empire which were subject to their power, and the triumvirate was cemented by the most dreadful scenes of proscription and murder, during which fell the celebrated Cicero, a victim to the vengeance of Antony, and basely left to his fate by the heartless Octavius. After the hopes of the republican party had been crushed at Philippi, Antony, in an evil hour for himself, turned his back upon Italy, and left the immediate government of the capital in the hands of his associate. On returning to",
+   "c1s2": "Rome, Octavius satisfied the cupidity of his soldiers by the division of the finest lands in the Italian peninsula. This division gave rise to the most violent disturbance. In the midst of the stormy scenes that now convulsed Italy, Octavius was obliged to contend with Fulvia, whose daughter Clodia he had rejected, and with Lucius, the brother-in-law of Antony. After several battles, Lucius threw himself into the city of Perusia, where he was soon after obliged to surrender. The city was given up to be plundered, and 300 senators were condemned to death, as a propitiatory sacrifice to the manes of the deified Cæsar. After the return of Antony an end was put to the proscriptions, and such of the proscribed persons as had escaped death by flight, and whom Octavius no longer feared, were allowed to return. There were still some disturbances in Gaul, and the naval war with Sextus Pompeius continued for several years. After his return from Gaul, Octavius married the famous Livia, the wife of Claudius Nero, whom he compelled to",
+   "c1s3": "resign her, after he himself had divorced his third wife Scribonia. Lepidus, who had hitherto retained an appearance of power, was now deprived of his authority, and died as a private man B.C. 13. Antony and Octavius then divided the empire. But while the former, in the East, gave himself up to a life of luxury, the young Octavius pursued his plan of making himself sole master of the Roman world. He especially strove to obtain the affections of the people. A firm government was established; the system of audacious robbery, which the distresses of the times had long fostered at Rome and throughout Italy, was speedily and effectually suppressed. He showed mildness and a degree of magnanimity, if it could be so called, without the appearance of striving after the highest power, and even declared himself ready to lay down his power when Antony should return from his war against the Parthians. He appeared rather to permit than to wish himself to be appointed perpetual tribune, an office which virtually invested him with",
+   "c1s4": "sovereign authority. The more he advanced in the affections of the people, the more openly did he declare himself against Antony. Meanwhile the latter had excited a strong feeling of disgust not only among the Romans at home, but even among his own officers, by his shameful abandonment to the celebrated Cleopatra, the queen of Egypt. His divorcing himself from Octavia, the sister of his colleague in the triumvirate, seemed like dishonouring a noble Roman lady in order to gratify the jealousy of a barbarian paramour; and an act of baseness on the part of Octavius himself completed the blow. Having got possession of Antony’s will, he broke open the seals, and read the contents of it publicly, first to the senate, and afterward to the assembly of the people. The clause in it which especially induced Octavius to commit",
+   "c2s1": "this act, was one in which Antony desired that his body might, after death, be carried to Alexandrea, and there buried by the side of Cleopatra. This proof of his romantic attachment for a foreigner seemed, in the eyes of the Romans, to attest his utter degeneracy, and induced the populace, at least, to credit the inventions of his enemies, who asserted that it was his intention, if victorious in the contest that now appeared inevitable, to give up Rome to the dominion of Cleopatra, and transfer the seat of empire from the banks of the Tiber to those of the Nile. It is clear, from the language of those poets who wrote under the patronage of Augustus, that this was the light in which the war was industriously represented; that every effort was made to give it the character of a contest with a for-",
+   "c2s2": "eign enemy; and to array on the side of Octavius the national pride and jealousy of the people of Rome. (''Hor.'', ''Od.'', 1, 37, 5, ''seqq.''—''Virg.'', ''Æn.'', 8, 678, 685, 698.) Availing himself of this feeling, Octavius declared war against the Queen of Egypt, and led a considerable force by both sea and land to the Ambracian Gulf, where Agrippa gained the naval victory of Actium, which made Octavius master of the Roman world. He pursued his rival to Egypt, and ended the war after he had rejected the proposal of Antony to decide their differences by a personal combat. Cleopatra and Antony killed themselves. Octavius caused them to be splendidly buried. A son of Antony and Cleopatra was sacrificed to ensure the safety of the conqueror; and Cæsarion, a son of Cæsar and Cleopatra, shared the same fate. All the other relations of Antony remained uninjured, and Octavius, on the whole, used his power with moderation. After hav-",
+   "c2s3": "ing spent two years in the East, in order to arrange the affairs of Egypt, Greece, Syria, Asia Minor, and the islands, he celebrated, on his return to Rome, a triumph for three days in succession. Freed from his rivals and enemies, and master of the world, he was undecided concerning the way in which he should exercise his power for the future. Agrippa, whose victory had given him universal dominion, counselled him to renounce his authority. Mæcenas opposed this; and Octavius followed his advice, or, rather, his own inclinations. In order to make the people willing to look upon him as an unlimited monarch, he abolished the laws of the triumvirate, beautified the city, and exerted himself in correcting the abuses which had prevailed during the civil war. At the end of his seventh consulship, he entered the senate-house, and declared his resolution to lay down his power. The senate besought him to retain it; and the farce ended",
+   "c2s4": "by his yielding to their pressing entreaties, and consenting to continue to govern through them. He now obtained the surname of ''Augustus'', which marked the dignity of his person and rank, and by degrees he united in himself the offices of imperator, or commander-in-chief by sea and land, with power to make war and peace; of proconsul over all the provinces; of perpetual tribune of the people, which rendered his person inviolable, and gave him the power of interrupting public proceedings; and, in fine, of censor (''magister morum'') and pontifex maximus, or controller of all things appertaining to public morals and religion. The laws themselves were subject to him, and the observance of them depended on his will. To these dignities we must add the title of “Father of his Country” (''Pater Patriæ''). Great as was the power thus given him, he nevertheless exercised it with moderation. It was the spirit of his policy to retain old names and forms, and he steadfastly refused to assume the title of ''Dictator'', which Sylla and Cæsar had ren-",
+   "c2s5": "dered odious.—Augustus carried on many wars in Africa, Asia, and particularly in Spain, where he triumphed over the Cantabri after a severe struggle. His arms subjected Aquitania, Pannonia, Dalmatia, and Illyria, and held the Dacians, Numidians, and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15290,
+    "output_tokens": 2851,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AUGUSTUS.||AUGUSTUS.}}</noinclude>had been carried on between the chiefs of the two armies before they were advanced very near to one another; and it was determined that all differences should finally be settled, and the future measures which they were to take in common should be arranged at a personal interview. This interview resulted in the formation of a Triumvirate, or High Commission of three, for settling the affairs of the Commonwealth during five years. (''Liv.'', ''Epit.'', lib. 120.—''Appian'', ''Bell. Civ.'', 4, 3.) They divided among themselves those provinces of the empire which were subject to their power, and the triumvirate was cemented by the most dreadful scenes of proscription and murder, during which fell the celebrated Cicero, a victim to the vengeance of Antony, and basely left to his fate by the heartless Octavius. After the hopes of the republican party had been crushed at Philippi, Antony, in an evil hour for himself, turned his back upon Italy, and left the immediate government of the capital in the hands of his associate. On returning to Rome, Octavius satisfied the cupidity of his soldiers by the division of the finest lands in the Italian peninsula. This division gave rise to the most violent disturbance. In the midst of the stormy scenes that now convulsed Italy, Octavius was obliged to contend with Fulvia, whose daughter Clodia he had rejected, and with Lucius, the brother-in-law of Antony. After several battles, Lucius threw himself into the city of Perusia, where he was soon after obliged to surrender. The city was given up to be plundered, and 300 senators were condemned to death, as a propitiatory sacrifice to the manes of the deified Cæsar. After the return of Antony an end was put to the proscriptions, and such of the proscribed persons as had escaped death by flight, and whom Octavius no longer feared, were allowed to return. There were still some disturbances in Gaul, and the naval war with Sextus Pompeius continued for several years. After his return from Gaul, Octavius married the famous Livia, the wife of Claudius Nero, whom he compelled to resign her, after he himself had divorced his third wife Scribonia. Lepidus, who had hitherto retained an appearance of power, was now deprived of his authority, and died as a private man B.C. 13. Antony and Octavius then divided the empire. But while the former, in the East, gave himself up to a life of luxury, the young Octavius pursued his plan of making himself sole master of the Roman world. He especially strove to obtain the affections of the people. A firm government was established; the system of audacious robbery, which the distresses of the times had long fostered at Rome and throughout Italy, was speedily and effectually suppressed. He showed mildness and a degree of magnanimity, if it could be so called, without the appearance of striving after the highest power, and even declared himself ready to lay down his power when Antony should return from his war against the Parthians. He appeared rather to permit than to wish himself to be appointed perpetual tribune, an office which virtually invested him with sovereign authority. The more he advanced in the affections of the people, the more openly did he declare himself against Antony. Meanwhile the latter had excited a strong feeling of disgust not only among the Romans at home, but even among his own officers, by his shameful abandonment to the celebrated Cleopatra, the queen of Egypt. His divorcing himself from Octavia, the sister of his colleague in the triumvirate, seemed like dishonouring a noble Roman lady in order to gratify the jealousy of a barbarian paramour; and an act of baseness on the part of Octavius himself completed the blow. Having got possession of Antony’s will, he broke open the seals, and read the contents of it publicly, first to the senate, and afterward to the assembly of the people. The clause in it which especially induced Octavius to commit this act, was one in which Antony desired that his body might, after death, be carried to Alexandrea, and there buried by the side of Cleopatra. This proof of his romantic attachment for a foreigner seemed, in the eyes of the Romans, to attest his utter degeneracy, and induced the populace, at least, to credit the inventions of his enemies, who asserted that it was his intention, if victorious in the contest that now appeared inevitable, to give up Rome to the dominion of Cleopatra, and transfer the seat of empire from the banks of the Tiber to those of the Nile. It is clear, from the language of those poets who wrote under the patronage of Augustus, that this was the light in which the war was industriously represented; that every effort was made to give it the character of a contest with a foreign enemy; and to array on the side of Octavius the national pride and jealousy of the people of Rome. (''Hor.'', ''Od.'', 1, 37, 5, ''seqq.''—''Virg.'', ''Æn.'', 8, 678, 685, 698.) Availing himself of this feeling, Octavius declared war against the Queen of Egypt, and led a considerable force by both sea and land to the Ambracian Gulf, where Agrippa gained the naval victory of Actium, which made Octavius master of the Roman world. He pursued his rival to Egypt, and ended the war after he had rejected the proposal of Antony to decide their differences by a personal combat. Cleopatra and Antony killed themselves. Octavius caused them to be splendidly buried. A son of Antony and Cleopatra was sacrificed to ensure the safety of the conqueror; and Cæsarion, a son of Cæsar and Cleopatra, shared the same fate. All the other relations of Antony remained uninjured, and Octavius, on the whole, used his power with moderation. After having spent two years in the East, in order to arrange the affairs of Egypt, Greece, Syria, Asia Minor, and the islands, he celebrated, on his return to Rome, a triumph for three days in succession. Freed from his rivals and enemies, and master of the world, he was undecided concerning the way in which he should exercise his power for the future. Agrippa, whose victory had given him universal dominion, counselled him to renounce his authority. Mæcenas opposed this; and Octavius followed his advice, or, rather, his own inclinations. In order to make the people willing to look upon him as an unlimited monarch, he abolished the laws of the triumvirate, beautified the city, and exerted himself in correcting the abuses which had prevailed during the civil war. At the end of his seventh consulship, he entered the senate-house, and declared his resolution to lay down his power. The senate besought him to retain it; and the farce ended by his yielding to their pressing entreaties, and consenting to continue to govern through them. He now obtained the surname of ''Augustus'', which marked the dignity of his person and rank, and by degrees he united in himself the offices of imperator, or commander-in-chief by sea and land, with power to make war and peace; of proconsul over all the provinces; of perpetual tribune of the people, which rendered his person inviolable, and gave him the power of interrupting public proceedings; and, in fine, of censor (''magister morum'') and pontifex maximus, or controller of all things appertaining to public morals and religion. The laws themselves were subject to him, and the observance of them depended on his will. To these dignities we must add the title of “Father of his Country” (''Pater Patriæ''). Great as was the power thus given him, he nevertheless exercised it with moderation. It was the spirit of his policy to retain old names and forms, and he steadfastly refused to assume the title of ''Dictator'', which Sylla and Cæsar had rendered odious.—Augustus carried on many wars in Africa, Asia, and particularly in Spain, where he triumphed over the Cantabri after a severe struggle. His arms subjected Aquitania, Pannonia, Dalmatia, and Illyria, and held the Dacians, Numidians, and<noinclude><references/></noinclude>"
+}

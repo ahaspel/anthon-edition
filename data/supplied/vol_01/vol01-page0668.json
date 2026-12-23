@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 668,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n667",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n667",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1376,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     129,
+     1,
+     2716,
+     178
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     178,
+     1356,
+     1239
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     1239,
+     1356,
+     2317
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     2317,
+     1356,
+     3394
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     129,
+     3394,
+     1356,
+     4360
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     177,
+     2716,
+     1127
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1127,
+     2716,
+     1992
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1992,
+     2716,
+     3017
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3017,
+     2716,
+     3663
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3663,
+     2716,
+     4360
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HYL||HYP}}",
+   "c1s1": "tend to recognise Q. Fabius Quintilianus. This work also is written in a careless and inferior manner, and yet is very important for obtaining a knowledge of ancient astronomy, and for a correct understanding of the poets. The principal source, whence the writer obtained his materials, was, according to Salmasius (''de Ann. Climact.'', p. 594), the Greek Sphæra (Σφαῖρα) of Nigidius; but, according to Scaliger (''Jos. Scal. ad Manil.'', 1, p. 33.—''Id.'', ''ad Euseb.'', p. 10), he drew them from Eratosthenes and others.—An examination of the style and character of these two works will leave no doubt on our mind that the author of them was not the celebrated grammarian of the Augustan age; but that these were written at a later period. Many regard the Fables as a selection made from several earlier works, by a grammarian of a later day, probably Avianus, whose name Barth thought he had discovered in one of the MSS. (''Barth'', ''Advers.'', 10, 12.—''Id.'', 10, 20.) Scheffer places the writer, about whose name, Hyginus,",
+   "c1s2": "there cannot well be any doubt, in the age of the Antonines. (''De Hygini Script. fabul. ætate atque stylo.'') Muncker thinks that many parts are taken from the earlier Hyginus, and that the rest is the production of a very inferior writer. (''Munck.'', ''Præf. ad Hygin.'', ††††, ''seqq.'') N. Heinsius makes the compiler of the work to have lived under Theodosius the younger; and Van Staveren regards the collection as having been made at a late period, with the name of an ancient grammarian prefixed to it. (''Præf. ad Auct. Mythogr.'', ''sub fin.'') Niebuhr, finally, thinks that a mythological fragment found by him (''Fragmentum de rebus Thebanis mythologicis'') formed part of the work out of which, by the aid of numerous additions, the two productions that now go by the name of Hyginus appear to have originated. (''Cic.'', ''Orat. pro Rabir.'', &c., ''Fragm.'', p. 105, ''seqq.'', ''Rom.'', 1820, 8vo.) The best editions of Hyginus are: that of Muncker, ''Amst.'', 1681, 2 vols. 8vo, and that of Van Staveren, ''Lugd. Bat.'', ''et Amst.'', 1742, 4to. (''Bähr'', ''Gesch. Rom. Lit.'',",
+   "c1s3": "vol. 1, p. 712, ''seqq.'')\n\n{{sc|Hylactor}}, one of Actæon’s dogs, named from his barking (ὑλακτῶ, “''to bark''”).\n\n{{sc|Hylas}}, I. a son of Theodamas, king of Mysia, and of Menodice, who accompanied Hercules in the Argo. On the coast of Mysia the Argonauts stopped to obtain a supply of water, and Hylas having gone for some, was seized and kept by the nymphs of the stream into which he dipped his urn. Hercules went in quest of him, and in the midst of his unavailing search was left behind by the Argo. (''Apollod.'', 1, 9, 19.—''Apoll. Rh.'', 1, 1207, ''seq.''—''Munck.'', ''ad Anton. Lib.'', 26.—''Sturz'', ''ad Hellanic. fragm.'', p. 111.)—It was an ancient custom of the Bithynians to lament in the burning days of midsummer, and call out of the well, into which they fabled he had fallen, a god named Hylas. The Maryandinians lamented and sought Bormos, and the Phrygians Lityorses, with dirges, in a similar manner. This usage of the Bithynians was adopted into their mythology by the Greek inhabitants",
+   "c1s4": "of Cius, near which the scene of the fable was laid, and it was connected in the manner just narrated with the Argonautic expeditions, and the history of Hercules. (''Müller'', ''Orchom.'', p. 293.—''Id.'', ''Dorians'', vol. 1, p. 367, 457.)—II. A river of Bithynia, flowing into the Sinus Cianus, near the town of Cius, and to the southwest of the lake Ascanius and the city of Nicæa. The inhabitants of Cius celebrated yearly a festival in honour of Hylas, who was carried off by the nymphs, as is above mentioned, in the neighbourhood of this river. The river was named after him. At this celebration it was usual to call with loud cries upon Hylas. (''Plin.'', 5, 32.) Consult remarks under the article Hylas, I.\n\n{{sc|Hyllus}}, I. a son of Hercules and Dejanira, who, after his father’s death, married Iole. According to the common legend, he was persecuted, as his father had been, by Eurystheus, and obliged to fly from the",
+   "c2s1": "Peloponnesus. The Athenians gave a kind reception to Hyllus and the rest of the Heraclidæ, and marched against Eurystheus. Hyllus obtained a victory over his enemies, killed with his own hand Eurystheus, and sent his head to Alcmena, his grandmother. Some time after he attempted to recover the Peloponnesus with the other Heraclidæ, but was killed in single combat by Echemus, king of Arcadia. (''Vid.'' Heraclidæ, Hercules.—''Herodot.'', 7, 204, &c.—''Ovid'', ''Met.'', 9, 279.—II. A river of Lydia, which falls into the Hermus. It is mentioned by Homer (''Il.'', 20, 392). Strabo states that it was named in his time the Phrygius. Pliny, however, distinguishes between the Hyllus and the Phryx or Phrygius (5, 29); and, if he is correct, it is probable that, in his opinion, the Hyllus was the river of Thyatira; but the Phrygius, the larger branch, which comes from the northeast, and rises in the hills",
+   "c2s2": "of the ancient Phrygia Epictetus. (''Cramer’s Asia Minor'', vol. 1, p. 428.)\n\n{{sc|Hymenæus}} and {{sc|Hymen}}, the god of marriage, was said to be the offspring of the muse Urania, but the name of his sire was unknown. (''Catullus'', 61, 2.—''Nonnus'', 33, 67.) Those who take a less sublime view of the sanctity of marriage, give him Bacchus and Venus for parents. (''Servius'', ''ad Æn.'', 4, 127.) He was invoked at marriage festivals. (''Eurip.'', ''Troad.'', 310.—''Catull.'', ''l. c.'') By the Latin poets he is presented to us arrayed in a yellow robe, his temples wreathed with the fragrant plant amaracus, his locks dropping perfume, and the nuptial torch in his hand. (''Catull.'', ''l. c.''—''Ovid'', ''Her.'', 20, 157, ''seqq.''—''Id.'', ''Met.'', 10, 1, ''seq.'')\n\n{{sc|Hymettus}}, a mountain of Attica, southeast of",
+   "c2s3": "Athens, and celebrated for its excellent honey. According to Hobhouse, Hymettus approaches to within three miles of Athens, and is divided into two ranges; the first running from east-northeast to southwest, and the second forming an obtuse angle with the first, and having a direction from west-northwest to east-southeast. One of these summits was named Hymettus, the other Anydros, or the dry Hymettus. (''Theophr.'', ''de Sign. Pl.'', p. 419, ''Heins.'') The first is now called ''Trelo Vouni'', the second ''Lambra Vouni''. The modern name of Hymettus (''Trelo Vouni'') means “the Mad Mountain.” This singular appellation is accounted for, from the circumstance of its having been translated from the Italian ''Monte Matto'', which is nothing else than an unmeaning corruption of Mons Hymettus. The same writer states, that Hymettus is neither a high nor a picturesque mountain, but a flat ridge of bare rocks. The sides about half way up are covered with brown shrubs and heath, whose flowers",
+   "c2s4": "scent the air with delicious perfume. The honey of Hymettus is still held in high repute at Athens, being distinguished by a superior flavour and a peculiar aromatic odour, which plants in this vicinity also possess. (''Hobhouse’s Journey'', vol. 1, p. 320.) Herodotus affirms that the Pelasgi, who, in the course of their wanderings, had settled in Attica, occupied a district situated under Mount Hymettus: from this, however, they were expelled in consequence, as Hecatæus affirmed, of the jealousy entertained by the Athenians of the superior skill exhibited by these strangers in the culture of land (6, 137). Some ruins, indicative",
+   "c2s5": "of the site of an ancient town near the monastery of ''Syriani'', at the foot of ''Trelo Vouni'', have been thought to correspond with this old settlement of the Pelasgi, apparently called Larissa. (''Strabo'', p. 440.—''Gell’s Itinerary'', p. 94.—''Kruse'', ''Hellas'', vol. 1, p. 294.—''Cramer’s Anc. Greece'', vol. 2, p. 391.)\n\n{{sc|Hypănis}}, I. a river of European Scythia, now called ''Bog'', which falls into the Borysthenes, after a south-east course of about 400 miles, and with it into the Euxine. (''Herod.'', 4, 52.)—II. A river of Asia, rising in Mount Caucasus, and falling into the Palus Mæotis. (''Vid.'' Vardanus.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14942,
+    "output_tokens": 4025,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HYL||HYP}}</noinclude>tend to recognise Q. Fabius Quintilianus. This work also is written in a careless and inferior manner, and yet is very important for obtaining a knowledge of ancient astronomy, and for a correct understanding of the poets. The principal source, whence the writer obtained his materials, was, according to Salmasius (''de Ann. Climact.'', p. 594), the Greek Sphæra (Σφαῖρα) of Nigidius; but, according to Scaliger (''Jos. Scal. ad Manil.'', 1, p. 33.—''Id.'', ''ad Euseb.'', p. 10), he drew them from Eratosthenes and others.—An examination of the style and character of these two works will leave no doubt on our mind that the author of them was not the celebrated grammarian of the Augustan age; but that these were written at a later period. Many regard the Fables as a selection made from several earlier works, by a grammarian of a later day, probably Avianus, whose name Barth thought he had discovered in one of the MSS. (''Barth'', ''Advers.'', 10, 12.—''Id.'', 10, 20.) Scheffer places the writer, about whose name, Hyginus, there cannot well be any doubt, in the age of the Antonines. (''De Hygini Script. fabul. ætate atque stylo.'') Muncker thinks that many parts are taken from the earlier Hyginus, and that the rest is the production of a very inferior writer. (''Munck.'', ''Præf. ad Hygin.'', ††††, ''seqq.'') N. Heinsius makes the compiler of the work to have lived under Theodosius the younger; and Van Staveren regards the collection as having been made at a late period, with the name of an ancient grammarian prefixed to it. (''Præf. ad Auct. Mythogr.'', ''sub fin.'') Niebuhr, finally, thinks that a mythological fragment found by him (''Fragmentum de rebus Thebanis mythologicis'') formed part of the work out of which, by the aid of numerous additions, the two productions that now go by the name of Hyginus appear to have originated. (''Cic.'', ''Orat. pro Rabir.'', &c., ''Fragm.'', p. 105, ''seqq.'', ''Rom.'', 1820, 8vo.) The best editions of Hyginus are: that of Muncker, ''Amst.'', 1681, 2 vols. 8vo, and that of Van Staveren, ''Lugd. Bat.'', ''et Amst.'', 1742, 4to. (''Bähr'', ''Gesch. Rom. Lit.'', vol. 1, p. 712, ''seqq.'')\n\n{{sc|Hylactor}}, one of Actæon’s dogs, named from his barking (ὑλακτῶ, “''to bark''”).\n\n{{sc|Hylas}}, I. a son of Theodamas, king of Mysia, and of Menodice, who accompanied Hercules in the Argo. On the coast of Mysia the Argonauts stopped to obtain a supply of water, and Hylas having gone for some, was seized and kept by the nymphs of the stream into which he dipped his urn. Hercules went in quest of him, and in the midst of his unavailing search was left behind by the Argo. (''Apollod.'', 1, 9, 19.—''Apoll. Rh.'', 1, 1207, ''seq.''—''Munck.'', ''ad Anton. Lib.'', 26.—''Sturz'', ''ad Hellanic. fragm.'', p. 111.)—It was an ancient custom of the Bithynians to lament in the burning days of midsummer, and call out of the well, into which they fabled he had fallen, a god named Hylas. The Maryandinians lamented and sought Bormos, and the Phrygians Lityorses, with dirges, in a similar manner. This usage of the Bithynians was adopted into their mythology by the Greek inhabitants of Cius, near which the scene of the fable was laid, and it was connected in the manner just narrated with the Argonautic expeditions, and the history of Hercules. (''Müller'', ''Orchom.'', p. 293.—''Id.'', ''Dorians'', vol. 1, p. 367, 457.)—II. A river of Bithynia, flowing into the Sinus Cianus, near the town of Cius, and to the southwest of the lake Ascanius and the city of Nicæa. The inhabitants of Cius celebrated yearly a festival in honour of Hylas, who was carried off by the nymphs, as is above mentioned, in the neighbourhood of this river. The river was named after him. At this celebration it was usual to call with loud cries upon Hylas. (''Plin.'', 5, 32.) Consult remarks under the article Hylas, I.\n\n{{sc|Hyllus}}, I. a son of Hercules and Dejanira, who, after his father’s death, married Iole. According to the common legend, he was persecuted, as his father had been, by Eurystheus, and obliged to fly from the Peloponnesus. The Athenians gave a kind reception to Hyllus and the rest of the Heraclidæ, and marched against Eurystheus. Hyllus obtained a victory over his enemies, killed with his own hand Eurystheus, and sent his head to Alcmena, his grandmother. Some time after he attempted to recover the Peloponnesus with the other Heraclidæ, but was killed in single combat by Echemus, king of Arcadia. (''Vid.'' Heraclidæ, Hercules.—''Herodot.'', 7, 204, &c.—''Ovid'', ''Met.'', 9, 279.—II. A river of Lydia, which falls into the Hermus. It is mentioned by Homer (''Il.'', 20, 392). Strabo states that it was named in his time the Phrygius. Pliny, however, distinguishes between the Hyllus and the Phryx or Phrygius (5, 29); and, if he is correct, it is probable that, in his opinion, the Hyllus was the river of Thyatira; but the Phrygius, the larger branch, which comes from the northeast, and rises in the hills of the ancient Phrygia Epictetus. (''Cramer’s Asia Minor'', vol. 1, p. 428.)\n\n{{sc|Hymenæus}} and {{sc|Hymen}}, the god of marriage, was said to be the offspring of the muse Urania, but the name of his sire was unknown. (''Catullus'', 61, 2.—''Nonnus'', 33, 67.) Those who take a less sublime view of the sanctity of marriage, give him Bacchus and Venus for parents. (''Servius'', ''ad Æn.'', 4, 127.) He was invoked at marriage festivals. (''Eurip.'', ''Troad.'', 310.—''Catull.'', ''l. c.'') By the Latin poets he is presented to us arrayed in a yellow robe, his temples wreathed with the fragrant plant amaracus, his locks dropping perfume, and the nuptial torch in his hand. (''Catull.'', ''l. c.''—''Ovid'', ''Her.'', 20, 157, ''seqq.''—''Id.'', ''Met.'', 10, 1, ''seq.'')\n\n{{sc|Hymettus}}, a mountain of Attica, southeast of Athens, and celebrated for its excellent honey. According to Hobhouse, Hymettus approaches to within three miles of Athens, and is divided into two ranges; the first running from east-northeast to southwest, and the second forming an obtuse angle with the first, and having a direction from west-northwest to east-southeast. One of these summits was named Hymettus, the other Anydros, or the dry Hymettus. (''Theophr.'', ''de Sign. Pl.'', p. 419, ''Heins.'') The first is now called ''Trelo Vouni'', the second ''Lambra Vouni''. The modern name of Hymettus (''Trelo Vouni'') means “the Mad Mountain.” This singular appellation is accounted for, from the circumstance of its having been translated from the Italian ''Monte Matto'', which is nothing else than an unmeaning corruption of Mons Hymettus. The same writer states, that Hymettus is neither a high nor a picturesque mountain, but a flat ridge of bare rocks. The sides about half way up are covered with brown shrubs and heath, whose flowers scent the air with delicious perfume. The honey of Hymettus is still held in high repute at Athens, being distinguished by a superior flavour and a peculiar aromatic odour, which plants in this vicinity also possess. (''Hobhouse’s Journey'', vol. 1, p. 320.) Herodotus affirms that the Pelasgi, who, in the course of their wanderings, had settled in Attica, occupied a district situated under Mount Hymettus: from this, however, they were expelled in consequence, as Hecatæus affirmed, of the jealousy entertained by the Athenians of the superior skill exhibited by these strangers in the culture of land (6, 137). Some ruins, indicative of the site of an ancient town near the monastery of ''Syriani'', at the foot of ''Trelo Vouni'', have been thought to correspond with this old settlement of the Pelasgi, apparently called Larissa. (''Strabo'', p. 440.—''Gell’s Itinerary'', p. 94.—''Kruse'', ''Hellas'', vol. 1, p. 294.—''Cramer’s Anc. Greece'', vol. 2, p. 391.)\n\n{{sc|Hypănis}}, I. a river of European Scythia, now called ''Bog'', which falls into the Borysthenes, after a south-east course of about 400 miles, and with it into the Euxine. (''Herod.'', 4, 52.)—II. A river of Asia, rising in Mount Caucasus, and falling into the Palus Mæotis. (''Vid.'' Vardanus.)<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 956,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n955",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n955",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1305,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     72,
+     37,
+     2639,
+     231
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     228,
+     1390,
+     1293
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     1293,
+     1390,
+     2047
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     2047,
+     1390,
+     2748
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     2748,
+     1390,
+     3339
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     3339,
+     1390,
+     4403
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     231,
+     2639,
+     1293
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     1293,
+     2639,
+     2371
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     2371,
+     2639,
+     3446
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1390,
+     3446,
+     2639,
+     4403
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ORM||ORO}}",
+   "c1s1": "the sea. The archer-goddess discharged a shaft: the waves rolled the dead body of Orion to the land; and, bewailing her fatal error with many tears, Diana placed him among the stars.—The hero Orion is not mentioned in the Iliad; but in the Odyssey (5, 121) we are told by Calypso, that rosy-fingered Aurora took him, and that Diana slew him with her gentle darts in Ortygia. In another place his size and beauty are praised. (''Od.'', 11, 309.—''Keightley’s Mythology'', p. 461, ''seqq.'') —The constellation of Orion, which represents a man of gigantic stature wielding a sword, is mentioned as early as the time of Homer and Hesiod (''Il.'', 17, 486.—''Op. et D.'', 589, 615, 619.) Both poets, in alluding to it, use the expression σθένος Ὠρίωνος, “''the strength of Orion''” (i. e., the strong or powerful Orion), analogous to the βίη Ἡρακλείη. We must connect, therefore, with the idea of Orion, as represented on the celestial planisphere, that of a powerful warrior, armed with his “golden sword,” or, as Aratus expresses it,",
+   "c1s2": "ξίφεος . . . ἶφι πεποιθώς (v. 588). So, too, the Arabic name for this constellation, namely, ''El-dschebbâr'', means the “''Giant'',” the “''Hero''.” According to Buttmann, the form ''Oarion'' (Ὠαρίων, ''Pind.'', ''Isth.'', 3, 67) is earlier than ''Orion'', and the letter ''o'' itself has arisen from a peculiar mode of pronouncing the digamma, which is known to have had a sound resembling our ''wh'' or ''w''. The name Ϝαρίων, therefore, will be derived from Ϝάρης or Ἄρης, and signify “''a warrior''.” Indeed, the English term ''Warrior'' is almost identical in form with the Greek Ὀαρίων, and the word ''War'' connects itself as plainly with the root of Ϝαρ-ης or Mars. It is worthy of remark, too, that the constellation Orion was called by the Bœotians Κανδάων, a de-",
+   "c1s3": "rivative in all likelihood of Κανδάος, a name given to the god Mars. (''Lycophr.'', 328.—''Tzetz.'', ''ad loc.''—''Lycophr.'', 938.)—That part of the legend, also, which relates to the ox’s hide, is explained by the same eminent scholar, on the supposition of some resemblance having been discovered, between the position of the stars in this constellation and the hide of an ox. Thus the four stars, α, β, γ, κ, will indicate the four extremities or corners, and the feebler stars, which now form the head, will represent the neck. In the same way, the three brilliant stars in the middle may have suggested the idea of the three deities, Jupiter, Neptune, and Mercury. (''Buttmann'', ''Anmerk.''—''Ideler'', ''Sternnamen'',",
+   "c1s4": "p. 331.)—The cosmical setting of Orion, which took place towards the end of autumn, was always accompanied with rain and wind. Hence the south wind is called by Horace “the rapid companion of the setting Orion” (''Od.'', 1, 28, 21), and Orion himself as “fraught with harm to mariners.” (''Epod.'', 15, 7.—Compare ''Od.'', 3, 27, 18.—''Virg.'', ''Æn.'', 1, 535.—''Id. ib.'', 4, 52.)—From the view which has here been taken of the origin of the name ''Orion'', it will be seen at once how erroneous is the etymology assigned by Isidorus, when he says, “Orion ''dictus ab'' urina, ''id est''",
+   "c1s5": "''ab inundatione aquarum. Tempore enim hiemis obortus, mare et terras aquis et tempestatibus turbat.''” (''Orig.'', 3, 70.) There is also another error here. It was not the rising, but the cosmical setting, of the constellation which brought stormy weather. (''Ideler'', ''Sternnamen'', p. 219.)\n\n{{sc|Orithyia}} (four syllables), a daughter of Erechtheus, king of Athens, by Praxithea. She was carried off by Boreas, the god of the northern wind. (''Vid.'' Boreas.)\n\n{{sc|Ormenĭum}}, a city of Thessaly, in the district of Magnesia, near the shores of the Sinus Pelasgicus, and southeast of Demetrias. It is noticed by Homer, in the catalogue of the ships, as belonging to Eurypylus. (''Il.'', 2, 734.) According to Demetrius of Scepsis, it was the birthplace of Phœnix, the preceptor of Achilles. (''Strabo'', 438.—''Eustath.'', ''ad Il.'', p. 762.) Strabo affirms, that in his time it was called Orminium; and that it contributed, with many of the neighbouring towns, to the rise and prosperity of the city of",
+   "c2s1": "Demetrias, from which it was distant only twenty-seven stadia. In Diodorus Siculus it is said that Cassandra had wished to remove the inhabitants of Orchomenus and Dium to Thebes of Phthia, but was prevented by the arrival of Demetrius Poliorcetes. As there was no Thessalian city named Orchomenus, it is very likely that we ought to read Ormenium in the passage here referred to (''Diod. Sic.'', 4, 37.—Consult ''Wesseling'', ''ad loc.''). The modern ''Goritza'' appears to occupy the site of the ancient city. (''Cramer’s Anc. Greece'', vol. 1, p. 427.)\n\n{{sc|Ornĕæ}}, a city of Argolis, northwest of Nemea, and near the confines of the country. It was situate on or near a river of the same name. Pausanias reports, that this place was founded by Orneus, son of Erechtheus (2, 25). The Orneatæ were originally independent of Argos; but, in process of time, having been conquered by their more powerful neighbours, from Ionians they became Dorians, as Herodotus in-",
+   "c2s2": "forms us (8, 73). But we may observe that, according to Homer (''Iliad'', 2, 569, ''seqq.''), this place was held in subjection by the sovereigns of Mycenæ as early as the time of the Trojan war. Thucydides writes, that Orneæ was destroyed by the Argives in the sixteenth year of the Peloponnesian war, after it had been abandoned by its inhabitants (6, 7). Strabo seems to acknowledge two towns of this name, assigning one to Argolis, and the other to Corinthia or Sicyonia; but in regard to this fact he was probably mistaken. In his time Orneæ was deserted. No modern traveller appears to have discovered the ruins of this ancient city; Fourmont, however, whose authority is very dubious, affirmed that the site was in his time still known by the name of ''Ornica.'' (''Voyage manuscript'', cited by ''Pouqueville'', vol. 5, p. 297.—''Cramer’s Anc. Greece'', vol. 3, p. 283, ''seqq.'')\n\n{{sc|Orōdes}}, king of Parthia. He was on the throne when Crassus undertook his ill-starred expedition against that country. (''Vid.'' Parthia.)",
+   "c2s3": "¶\n{{sc|Orœtes}}, a Persian governor of Sardis, notorious for his cruel murder of Polycrates. He was put to death, B.C. 521, by order of Darius Hystaspis, on account of various offences committed by him, more particularly for having destroyed Mitrobates, governor of Daschylium, and his son Cranapes, and for having put to death a royal messenger. Historians are not quite agreed about the name of this man. He is called by some Orontes. (''Herod.'', 3, 120, ''seqq.'')\n\n{{sc|Orontes}}, a river of Syria, rising on the eastern side of the range of Libanus, and, after pursuing a northerly course, falling into the Mediterranean about six leagues below Antiochia. It was called Orontes, according to Strabo, from the person who first built a bridge over it, its previous name having been Typhon. (''Strab.'', 758, ''seqq.'') This name it received from a dragon, which, having been struck with a thunderbolt, sought in its flight a place of concealment by breaking through the surface of the earth, from which aperture the river broke forth, so that, according to this state-",
+   "c2s4": "ment, it pursued a part of its course at first under ground. This, however, is a mere fable. Typhon was probably a fanciful appellation given to it by the Greeks, since it is altogether different from the Syriac term which the natives now apply to it, namely, ''El Aasi'', or, “the Obstinate,” in reference to its only irrigating the neighbouring fields through compulsion, as it were, and by the agency of machines (''Abulfeda'', ''Tab. Syr.'', ''ed. Köhler'', p. 150). This name, no doubt, was also given to it by the Syrians of former days, since from it the Greeks appeared to have formed their other name for this river, viz., the Axius. Scylax calls the stream Thapsacus. The Orontes is a large river in winter, on account of the accession to its waters from the rain and melted snows, but it is a very small stream in summer. (''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 446, ''seqq.'')"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14990,
+    "output_tokens": 4160,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ORM||ORO}}</noinclude>the sea. The archer-goddess discharged a shaft: the waves rolled the dead body of Orion to the land; and, bewailing her fatal error with many tears, Diana placed him among the stars.—The hero Orion is not mentioned in the Iliad; but in the Odyssey (5, 121) we are told by Calypso, that rosy-fingered Aurora took him, and that Diana slew him with her gentle darts in Ortygia. In another place his size and beauty are praised. (''Od.'', 11, 309.—''Keightley’s Mythology'', p. 461, ''seqq.'') —The constellation of Orion, which represents a man of gigantic stature wielding a sword, is mentioned as early as the time of Homer and Hesiod (''Il.'', 17, 486.—''Op. et D.'', 589, 615, 619.) Both poets, in alluding to it, use the expression σθένος Ὠρίωνος, “''the strength of Orion''” (i. e., the strong or powerful Orion), analogous to the βίη Ἡρακλείη. We must connect, therefore, with the idea of Orion, as represented on the celestial planisphere, that of a powerful warrior, armed with his “golden sword,” or, as Aratus expresses it, ξίφεος . . . ἶφι πεποιθώς (v. 588). So, too, the Arabic name for this constellation, namely, ''El-dschebbâr'', means the “''Giant'',” the “''Hero''.” According to Buttmann, the form ''Oarion'' (Ὠαρίων, ''Pind.'', ''Isth.'', 3, 67) is earlier than ''Orion'', and the letter ''o'' itself has arisen from a peculiar mode of pronouncing the digamma, which is known to have had a sound resembling our ''wh'' or ''w''. The name Ϝαρίων, therefore, will be derived from Ϝάρης or Ἄρης, and signify “''a warrior''.” Indeed, the English term ''Warrior'' is almost identical in form with the Greek Ὀαρίων, and the word ''War'' connects itself as plainly with the root of Ϝαρ-ης or Mars. It is worthy of remark, too, that the constellation Orion was called by the Bœotians Κανδάων, a derivative in all likelihood of Κανδάος, a name given to the god Mars. (''Lycophr.'', 328.—''Tzetz.'', ''ad loc.''—''Lycophr.'', 938.)—That part of the legend, also, which relates to the ox’s hide, is explained by the same eminent scholar, on the supposition of some resemblance having been discovered, between the position of the stars in this constellation and the hide of an ox. Thus the four stars, α, β, γ, κ, will indicate the four extremities or corners, and the feebler stars, which now form the head, will represent the neck. In the same way, the three brilliant stars in the middle may have suggested the idea of the three deities, Jupiter, Neptune, and Mercury. (''Buttmann'', ''Anmerk.''—''Ideler'', ''Sternnamen'', p. 331.)—The cosmical setting of Orion, which took place towards the end of autumn, was always accompanied with rain and wind. Hence the south wind is called by Horace “the rapid companion of the setting Orion” (''Od.'', 1, 28, 21), and Orion himself as “fraught with harm to mariners.” (''Epod.'', 15, 7.—Compare ''Od.'', 3, 27, 18.—''Virg.'', ''Æn.'', 1, 535.—''Id. ib.'', 4, 52.)—From the view which has here been taken of the origin of the name ''Orion'', it will be seen at once how erroneous is the etymology assigned by Isidorus, when he says, “Orion ''dictus ab'' urina, ''id est ab inundatione aquarum. Tempore enim hiemis obortus, mare et terras aquis et tempestatibus turbat.''” (''Orig.'', 3, 70.) There is also another error here. It was not the rising, but the cosmical setting, of the constellation which brought stormy weather. (''Ideler'', ''Sternnamen'', p. 219.)\n\n{{sc|Orithyia}} (four syllables), a daughter of Erechtheus, king of Athens, by Praxithea. She was carried off by Boreas, the god of the northern wind. (''Vid.'' Boreas.)\n\n{{sc|Ormenĭum}}, a city of Thessaly, in the district of Magnesia, near the shores of the Sinus Pelasgicus, and southeast of Demetrias. It is noticed by Homer, in the catalogue of the ships, as belonging to Eurypylus. (''Il.'', 2, 734.) According to Demetrius of Scepsis, it was the birthplace of Phœnix, the preceptor of Achilles. (''Strabo'', 438.—''Eustath.'', ''ad Il.'', p. 762.) Strabo affirms, that in his time it was called Orminium; and that it contributed, with many of the neighbouring towns, to the rise and prosperity of the city of Demetrias, from which it was distant only twenty-seven stadia. In Diodorus Siculus it is said that Cassandra had wished to remove the inhabitants of Orchomenus and Dium to Thebes of Phthia, but was prevented by the arrival of Demetrius Poliorcetes. As there was no Thessalian city named Orchomenus, it is very likely that we ought to read Ormenium in the passage here referred to (''Diod. Sic.'', 4, 37.—Consult ''Wesseling'', ''ad loc.''). The modern ''Goritza'' appears to occupy the site of the ancient city. (''Cramer’s Anc. Greece'', vol. 1, p. 427.)\n\n{{sc|Ornĕæ}}, a city of Argolis, northwest of Nemea, and near the confines of the country. It was situate on or near a river of the same name. Pausanias reports, that this place was founded by Orneus, son of Erechtheus (2, 25). The Orneatæ were originally independent of Argos; but, in process of time, having been conquered by their more powerful neighbours, from Ionians they became Dorians, as Herodotus informs us (8, 73). But we may observe that, according to Homer (''Iliad'', 2, 569, ''seqq.''), this place was held in subjection by the sovereigns of Mycenæ as early as the time of the Trojan war. Thucydides writes, that Orneæ was destroyed by the Argives in the sixteenth year of the Peloponnesian war, after it had been abandoned by its inhabitants (6, 7). Strabo seems to acknowledge two towns of this name, assigning one to Argolis, and the other to Corinthia or Sicyonia; but in regard to this fact he was probably mistaken. In his time Orneæ was deserted. No modern traveller appears to have discovered the ruins of this ancient city; Fourmont, however, whose authority is very dubious, affirmed that the site was in his time still known by the name of ''Ornica.'' (''Voyage manuscript'', cited by ''Pouqueville'', vol. 5, p. 297.—''Cramer’s Anc. Greece'', vol. 3, p. 283, ''seqq.'')\n\n{{sc|Orōdes}}, king of Parthia. He was on the throne when Crassus undertook his ill-starred expedition against that country. (''Vid.'' Parthia.)\n\n{{sc|Orœtes}}, a Persian governor of Sardis, notorious for his cruel murder of Polycrates. He was put to death, B.C. 521, by order of Darius Hystaspis, on account of various offences committed by him, more particularly for having destroyed Mitrobates, governor of Daschylium, and his son Cranapes, and for having put to death a royal messenger. Historians are not quite agreed about the name of this man. He is called by some Orontes. (''Herod.'', 3, 120, ''seqq.'')\n\n{{sc|Orontes}}, a river of Syria, rising on the eastern side of the range of Libanus, and, after pursuing a northerly course, falling into the Mediterranean about six leagues below Antiochia. It was called Orontes, according to Strabo, from the person who first built a bridge over it, its previous name having been Typhon. (''Strab.'', 758, ''seqq.'') This name it received from a dragon, which, having been struck with a thunderbolt, sought in its flight a place of concealment by breaking through the surface of the earth, from which aperture the river broke forth, so that, according to this statement, it pursued a part of its course at first under ground. This, however, is a mere fable. Typhon was probably a fanciful appellation given to it by the Greeks, since it is altogether different from the Syriac term which the natives now apply to it, namely, ''El Aasi'', or, “the Obstinate,” in reference to its only irrigating the neighbouring fields through compulsion, as it were, and by the agency of machines (''Abulfeda'', ''Tab. Syr.'', ''ed. Köhler'', p. 150). This name, no doubt, was also given to it by the Syrians of former days, since from it the Greeks appeared to have formed their other name for this river, viz., the Axius. Scylax calls the stream Thapsacus. The Orontes is a large river in winter, on account of the accession to its waters from the rain and melted snows, but it is a very small stream in summer. (''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 446, ''seqq.'')<noinclude><references/></noinclude>"
+}

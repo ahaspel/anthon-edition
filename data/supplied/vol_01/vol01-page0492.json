@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 492,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n491",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n491",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1376,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     134,
+     0,
+     2716,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     204,
+     1355,
+     1271
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     1271,
+     1355,
+     2238
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     2238,
+     1355,
+     2725
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     2725,
+     1355,
+     3698
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     3698,
+     1355,
+     4392
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     210,
+     2716,
+     1269
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     1269,
+     2716,
+     2293
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     2293,
+     2716,
+     2728
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     2728,
+     2716,
+     3804
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     3804,
+     2716,
+     4392
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EPAMINONDAS.||EPH}}",
+   "c1s1": "remarkable concurrence of ancient writers. Nepos observes that, before Epaminondas was born, and after his death, Thebes was always in subjection to some other power: on the contrary, while he directed her councils, she was at the head of Greece. His public life extends from the restoration of democracy by Pelopidas and the other exiles, B.C. 379, to the battle of Mantinea, B.C. 362. In the conspiracy by which that revolution was effected he took no part, refusing to stain his hands with the blood of his countrymen; but thenceforward he became the prime mover of the Theban state. His policy was first directed to assert the right, and to secure the power to Thebes of controlling the other cities of Bœotia, several of which claimed to be independent. In this cause he ventured to engage his country, single handed, in war with the Spartans, who marched into Bœotia, B.C. 371, with a force superior to any which could be brought against them. The Theban generals were di-",
+   "c1s2": "vided in opinion whether a battle should be risked; for to encounter the Lacedæmonians with inferior numbers was universally esteemed hopeless. Epaminondas prevailed with his colleagues to venture it; and devised on this occasion a new method of attack. Instead of joining battle along the whole line, he concentrated an overwhelming force on one point, directing the weaker part of his line to keep back. The Spartan right being broken and their king slain, the rest of the army found it necessary to abandon the field. This memorable battle was fought at Leuctra. The moral effect of it was much more important than the mere loss inflicted upon Sparta, for it overthrew the prescriptive superiority in arms claimed by that state ever since its reformation by Lycurgus. This brilliant success led Epaminondas to the second object of his policy, the overthrow of the supremacy of Sparta, and the substitution of Thebes as the leader of Greece in the",
+   "c1s3": "democratic interest. In this hope a Theban army, under his command, marched into the Peloponnesus early in the winter, B.C. 369, and, in conjunction with the Eleans, Arcadians, and Argives, invaded and laid waste a large part of Laconia. Numbers of the Helots took that opportunity to shake off a most oppressive slavery ; and Epaminondas struck a deadly blow at the power of Sparta, by establishing these descendants of the old Messenians on Mount Ithome in Mes-",
+   "c1s4": "senia, as an independent state, and inviting their countrymen, scattered through Italy and Sicily, to return to their ancient patrimony. Numbers obeyed the call. This memorable event is known in history as the return of the Messenians, and two hundred years had elapsed since their expulsion. In 368 B.C., Epaminondas again led an army into the Peloponnesus; but, not fulfilling the expectations of the people, he was disgraced, and, according to Diodorus (15, 71), was ordered to serve in the ranks. In that capacity he is said to have saved the army in Thessaly, when entangled in dangers which threatened it with destruction; being required by the general voice to assume the command. He is not again heard of in a public capacity till B.C. 366, when he was sent to support the democratic interest in Achaia, and by his moderation and judgment brought that whole confederation over to the Theban alliance, without bloodshed or banishment. It",
+   "c1s5": "soon became plain, however, that a mere change of masters, Thebes instead of Sparta, would be of no service to the Grecian states. Achaia first, then Elis, then Mantinea and great part of Arcadia, returned to the Lacedæmonian alliance. To check this defection, Epaminondas led an army into the Peloponnesus for the fourth time, B.C. 362. Joined by the Argives, Messenians, and part of the Arcadians, he entered Laconia, and endeavoured to take Sparta by surprise; but the vigilance of Agesilaus just frustrated his scheme. Epaminondas then marched against Mantinea, near which was fought the celebrated battle in which he fell.",
+   "c2s1": "The disposition of his troops on this occasion was an improvement on that by which he had gained the battle of Leuctra, and would have had the same decisive success, but that, in the critical moment, when the Lacedæmonian line was just broken, he received a mortal wound. The Theban army was paralyzed by this misfortune; nothing was done to improve a victory which might have been made certain; and this battle, on which the expectation of all Greece waited, led to no important result. “Each party,” says Xenophon, “claimed the victory, and neither gained any advantage: indecision, trouble, and confusion, more than ever before that battle, pervaded Greece.”—Whether Epaminondas could much longer have upheld Thebes in the rank to which he had raised her, is very doubtful: without him she fell at once to her former obscurity. His character is certainly one of the fairest recorded in Greek history. His private life was moral and refined; his public conduct uninfluenced by per-",
+   "c2s2": "sonal ambition or by personal hatred. He was a sincere lover of his country; and if, in his schemes for her advancement, he was indifferent to the injury done to other members of the Grecian family, this is a fault from which, perhaps, no Greek statesman except Aristides was free. (''Xen.'', ''Hist. Gr.''—''Plut.'', ''Vit. Pelop.''—''Encycl. Us. Knowl.'', vol. 9, p. 466.)\n\n{{sc|Epăphus}}, a son of Jupiter and Io. This mythological personage is the instrument by which Grecian vanity derived the rulers of more ancient countries from its own gods and princes. Epaphus, according to the legend, was born in Egypt, and married Memphis, the daughter of the Nile, by whom he had a daughter named Libya. The same fable made him the founder of Memphis. (''Æsch.'', ''Prom. Vinct.'', 850, ''seqq.''—''Herod.'', 2, 153.—''Ovid'', ''Met.'', 1, 699, ''seqq.'') Libya bore to Neptune Agenor, the father of Cadmus and Europa, and also Belus, who had by another daughter of the Nile, named Auchinoë, two sons, Danaus",
+   "c2s3": "and Ægyptus. (''Apollod.'', 2, 1, 4.) For some remarks on the name Epaphus, and on the whole legend, ''vid.'' Io.\n\n{{sc|Epēi}}, a people of Elis. (''Vid.'' Elis I.)\n\n{{sc|Epēus}}, son of Panopeus, was the fabricator of the famous wooden horse which proved the ruin of Troy. (''Virg.'', ''Æn.'', 2, 264.—''Justin'', 20, 2.—''Pausan.'', 10, 26.)",
+   "c2s4": "¶\n{{sc|Ephĕsus}}, a celebrated city of Ionia, near the mouth of the river Caÿster, called by Pliny (5, 29), “''Alterum lumen Asiæ.''” Mythology assigns, as its founders, Ephesus the son of the river Caÿster, and Cresus (Κρῆσος) a native of the soil. (''Pausan.'', 7, 2.) Another account makes it to have been settled by Ephesus, one of the Amazons. (''Steph. Byz.'', ''s. v.''—''Etymol. Mag.'', ''s. v.''—''Berkel, ad Steph. Byz.'', ''l. c.'') According to a third tradition, the place owed its origin to the Amazons, who were ''permitted'' to settle here by Hercules their conqueror. Hence the name of the city, Ἔφεσος, from ἔφεσις, ''permission.'' A fourth legend makes the Amazons, when pursued by Hercules and Theseus, to have fled for refuge to an altar of Diana, and supplicated the protection of the goddess, which she accordingly granted: (καταφευγούσας ἐπὶ τινα βωμὸν Ἀρτέμιδος, δεῖσθαι σωτηρίας τυχεῖν, τὴν δὲ ἐφεῖναι αὐταῖς τὴν σωτηρίαν· ὅθεν Ἔφεσον κληθῆναι τὸ χωρίον, καὶ τὴν Ἄρτεμιν Ἐφεσίαν. ''Etym. Mag.'') It is curious to observe how the name of the Amazons",
+   "c2s5": "mingles in with some of these traditions. (Consult remarks under that article.) If we follow the graver authority of Strabo (640), we will find a settlement to have been first made in this quarter by the Carians and Leleges. Androclus, the son of Codrus, came subsequently with a body of Ionian colonists. (''Pausan.'', 7, 2.) He protected the natives who had settled from devotion about the temple of Diana, and incorporated them with his followers; but expelled those who inhabited the town above, which the Carians and Lele-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    353,
+    4348,
+    449,
+    4396
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 204,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15103,
+    "output_tokens": 3875,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EPAMINONDAS.||EPH}}</noinclude>remarkable concurrence of ancient writers. Nepos observes that, before Epaminondas was born, and after his death, Thebes was always in subjection to some other power: on the contrary, while he directed her councils, she was at the head of Greece. His public life extends from the restoration of democracy by Pelopidas and the other exiles, B.C. 379, to the battle of Mantinea, B.C. 362. In the conspiracy by which that revolution was effected he took no part, refusing to stain his hands with the blood of his countrymen; but thenceforward he became the prime mover of the Theban state. His policy was first directed to assert the right, and to secure the power to Thebes of controlling the other cities of Bœotia, several of which claimed to be independent. In this cause he ventured to engage his country, single handed, in war with the Spartans, who marched into Bœotia, B.C. 371, with a force superior to any which could be brought against them. The Theban generals were divided in opinion whether a battle should be risked; for to encounter the Lacedæmonians with inferior numbers was universally esteemed hopeless. Epaminondas prevailed with his colleagues to venture it; and devised on this occasion a new method of attack. Instead of joining battle along the whole line, he concentrated an overwhelming force on one point, directing the weaker part of his line to keep back. The Spartan right being broken and their king slain, the rest of the army found it necessary to abandon the field. This memorable battle was fought at Leuctra. The moral effect of it was much more important than the mere loss inflicted upon Sparta, for it overthrew the prescriptive superiority in arms claimed by that state ever since its reformation by Lycurgus. This brilliant success led Epaminondas to the second object of his policy, the overthrow of the supremacy of Sparta, and the substitution of Thebes as the leader of Greece in the democratic interest. In this hope a Theban army, under his command, marched into the Peloponnesus early in the winter, B.C. 369, and, in conjunction with the Eleans, Arcadians, and Argives, invaded and laid waste a large part of Laconia. Numbers of the Helots took that opportunity to shake off a most oppressive slavery ; and Epaminondas struck a deadly blow at the power of Sparta, by establishing these descendants of the old Messenians on Mount Ithome in Messenia, as an independent state, and inviting their countrymen, scattered through Italy and Sicily, to return to their ancient patrimony. Numbers obeyed the call. This memorable event is known in history as the return of the Messenians, and two hundred years had elapsed since their expulsion. In 368 B.C., Epaminondas again led an army into the Peloponnesus; but, not fulfilling the expectations of the people, he was disgraced, and, according to Diodorus (15, 71), was ordered to serve in the ranks. In that capacity he is said to have saved the army in Thessaly, when entangled in dangers which threatened it with destruction; being required by the general voice to assume the command. He is not again heard of in a public capacity till B.C. 366, when he was sent to support the democratic interest in Achaia, and by his moderation and judgment brought that whole confederation over to the Theban alliance, without bloodshed or banishment. It soon became plain, however, that a mere change of masters, Thebes instead of Sparta, would be of no service to the Grecian states. Achaia first, then Elis, then Mantinea and great part of Arcadia, returned to the Lacedæmonian alliance. To check this defection, Epaminondas led an army into the Peloponnesus for the fourth time, B.C. 362. Joined by the Argives, Messenians, and part of the Arcadians, he entered Laconia, and endeavoured to take Sparta by surprise; but the vigilance of Agesilaus just frustrated his scheme. Epaminondas then marched against Mantinea, near which was fought the celebrated battle in which he fell. The disposition of his troops on this occasion was an improvement on that by which he had gained the battle of Leuctra, and would have had the same decisive success, but that, in the critical moment, when the Lacedæmonian line was just broken, he received a mortal wound. The Theban army was paralyzed by this misfortune; nothing was done to improve a victory which might have been made certain; and this battle, on which the expectation of all Greece waited, led to no important result. “Each party,” says Xenophon, “claimed the victory, and neither gained any advantage: indecision, trouble, and confusion, more than ever before that battle, pervaded Greece.”—Whether Epaminondas could much longer have upheld Thebes in the rank to which he had raised her, is very doubtful: without him she fell at once to her former obscurity. His character is certainly one of the fairest recorded in Greek history. His private life was moral and refined; his public conduct uninfluenced by personal ambition or by personal hatred. He was a sincere lover of his country; and if, in his schemes for her advancement, he was indifferent to the injury done to other members of the Grecian family, this is a fault from which, perhaps, no Greek statesman except Aristides was free. (''Xen.'', ''Hist. Gr.''—''Plut.'', ''Vit. Pelop.''—''Encycl. Us. Knowl.'', vol. 9, p. 466.)\n\n{{sc|Epăphus}}, a son of Jupiter and Io. This mythological personage is the instrument by which Grecian vanity derived the rulers of more ancient countries from its own gods and princes. Epaphus, according to the legend, was born in Egypt, and married Memphis, the daughter of the Nile, by whom he had a daughter named Libya. The same fable made him the founder of Memphis. (''Æsch.'', ''Prom. Vinct.'', 850, ''seqq.''—''Herod.'', 2, 153.—''Ovid'', ''Met.'', 1, 699, ''seqq.'') Libya bore to Neptune Agenor, the father of Cadmus and Europa, and also Belus, who had by another daughter of the Nile, named Auchinoë, two sons, Danaus and Ægyptus. (''Apollod.'', 2, 1, 4.) For some remarks on the name Epaphus, and on the whole legend, ''vid.'' Io.\n\n{{sc|Epēi}}, a people of Elis. (''Vid.'' Elis I.)\n\n{{sc|Epēus}}, son of Panopeus, was the fabricator of the famous wooden horse which proved the ruin of Troy. (''Virg.'', ''Æn.'', 2, 264.—''Justin'', 20, 2.—''Pausan.'', 10, 26.)\n\n{{sc|Ephĕsus}}, a celebrated city of Ionia, near the mouth of the river Caÿster, called by Pliny (5, 29), “''Alterum lumen Asiæ.''” Mythology assigns, as its founders, Ephesus the son of the river Caÿster, and Cresus (Κρῆσος) a native of the soil. (''Pausan.'', 7, 2.) Another account makes it to have been settled by Ephesus, one of the Amazons. (''Steph. Byz.'', ''s. v.''—''Etymol. Mag.'', ''s. v.''—''Berkel, ad Steph. Byz.'', ''l. c.'') According to a third tradition, the place owed its origin to the Amazons, who were ''permitted'' to settle here by Hercules their conqueror. Hence the name of the city, Ἔφεσος, from ἔφεσις, ''permission.'' A fourth legend makes the Amazons, when pursued by Hercules and Theseus, to have fled for refuge to an altar of Diana, and supplicated the protection of the goddess, which she accordingly granted: (καταφευγούσας ἐπὶ τινα βωμὸν Ἀρτέμιδος, δεῖσθαι σωτηρίας τυχεῖν, τὴν δὲ ἐφεῖναι αὐταῖς τὴν σωτηρίαν· ὅθεν Ἔφεσον κληθῆναι τὸ χωρίον, καὶ τὴν Ἄρτεμιν Ἐφεσίαν. ''Etym. Mag.'') It is curious to observe how the name of the Amazons mingles in with some of these traditions. (Consult remarks under that article.) If we follow the graver authority of Strabo (640), we will find a settlement to have been first made in this quarter by the Carians and Leleges. Androclus, the son of Codrus, came subsequently with a body of Ionian colonists. (''Pausan.'', 7, 2.) He protected the natives who had settled from devotion about the temple of Diana, and incorporated them with his followers; but expelled those who inhabited the town above, which the Carians and Lele-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 654,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n653",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n653",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     182,
+     0,
+     2714,
+     180
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     180,
+     1394,
+     909
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     909,
+     1394,
+     1994
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     1994,
+     1394,
+     3068
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     3068,
+     1394,
+     3823
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     182,
+     3823,
+     1394,
+     4352
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     176,
+     2714,
+     1130
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1130,
+     2714,
+     2154
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     2154,
+     2714,
+     2906
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     2906,
+     2714,
+     3928
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3928,
+     2714,
+     4352
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HIS||HOM}}",
+   "c1s1": "Strabo enters into some details concerning the dress of the ancient Spaniards. The Lusitani covered themselves with black mantles, because their sheep were mostly of that colour. The Celtiberian women wore iron collars, with rods of the same metal rising behind, and bent in front; to these rods was attached the veil, their usual ornament. Others wore a sort of broad turban, and some twisted their hair round a small ring about a foot above the head, and from the ring was appended a black veil. Lastly, a shining forehead was considered a great beauty; on that account they pulled out their hair and rubbed their brows with oil.—The different tribes were confounded while the Ro-",
+   "c1s2": "mans oppressed the country; but, in the beginning of the fifth century, the Suevi, Vandals, and Visigoths invaded the Peninsula, and, mixing with the Celts and Iberians, produced the different races which the physiologist still observes in Spain. The first-mentioned people, or Suevi, descended the Durius or ''Duero'' under the conduct of Ermeric, and chose Braga for the capital of their kingdom. Genseric led his Vandals to the centre of the peninsula, and fixed his residence at Toletum or Toledo; but fifteen years had not elapsed after the settlement of the barbarous horde, when Theodoric, conquered by Clovis, abandoned Tolosa or Toulouse, penetrated into Spain, and compelled the Vandals to fly into Africa. During the short period that the Vandals remained in the country, the ancient province of Bætica was called Vandalousia, and all the country, from the Ebro to the Straits of Gibraltar, submitted to them. The ancient Celtiberians, who had so long resisted the Romans, made then no struggle for liberty or independence; they yielded without re-",
+   "c1s3": "sistance to their new masters. Powers and privileges were the portion of the Gothic race, and the title of ''hijo del Goda'', or the son of the Goth, which the Spaniards changed into ''hidalgo'', became the title of a noble or a free and powerful man among a people of slaves. A number of petty and almost independent states were formed by the chiefs of the conquering tribes; but the barons or freemen acknowledged a liege lord. Spain and Portugal were thus divided, and the feudal system was thus established. Among the Visigoths, however, the crown was not hereditary, or, at least, the law of regular succession was often set at defiance by usurpers. The sovereign authority was limited by the assemblies of the great vassals, some of whom were very powerful; indeed, the Count Julian, to avenge himself on King Roderic for an outrage committed on his daughter, delivered Spain to the Mohammedan yoke. (''Malte-Brun'', ''Geog''., vol. 8, p. 18, ''seqq''., ''Am. ed''.)\n\n¶\n{{sc|Histiæa}}. ''Vid.'' Oreus.",
+   "c1s4": "¶\n{{sc|Histiæotis}}. ''Vid.'' Estiæotis.\n\n{{sc|Histiæus}}, a tyrant of Miletus, who, when the Scythians had almost persuaded the Ionian princes to destroy the bridge over the Ister, in order that the Persian army might perish, opposed the plan, and induced them to abandon the design. His argument was, that if the Persian army were destroyed, and the power of Darius brought to an end, a popular government would be established in every Ionian city, and the tyrants expelled. He was held in high estimation on this account by Darius, and rewarded with a grant of land in Thrace. But Megabyzus having convinced the king that it was bad policy to permit a Grecian settlement in Thrace, Darius induced Histiæus, who",
+   "c1s5": "was already founding a city there, to come to Susa, having allured him by magnificent promises. Here he was detained under various pretences, the king being afraid of his influence and turbulent spirit at home. Histiæus, tired of this restraint, urged, by means of secret messengers, his nephew Aristagoras to effect a revolt of the Ionians. This was done, and Histiæus was sent by Darius to stop the revolt. Availing himself of the earliest opportunity of escape, he passed",
+   "c2s1": "over to the side of the Greeks, and eventually obtained the command of a small squadron of eight triremes, with which he sailed to Byzantium. But the subjugation of Ionia by the arms of Persia was soon effected, and Histiæus himself did not long survive the misery he had brought upon his countrymen. Having made a descent on the Persian territory, for the purpose of reaping the harvest in the vale of the Caïcus, he was surprised and routed by Harpagus, a Persian commander, who happened to be at hand with a considerable force; and, being taken prisener, was led to Artaphernes, the king’s satrap in that quarter, who ordered him to be crucified, and sent his head to Susa. (''Herodot.'', 4, 137.—''Id.'', 5, 11, ''seqq.''—''Thirlwall’s Greece'', vol. 2, p. 222, ''seq.'')\n\n{{sc|Homērus}}, a celebrated Greek poet, whose life is involved in great obscurity. The only accounts which",
+   "c2s2": "have been preserved on this subject are a few popular traditions, together with conjectures of the grammarians founded on inferences from different passages of his poems; yet even these, if examined with patience and candour, furnish some materials for arriving at probable results. With regard to the native country of Homer, the traditions do not differ so much as might at first view appear to be the case. Although seven cities contended for the honour of having given birth to the great poet, the claims of many of them were only ''indirect.'' Thus the Athenians only laid claim to Homer from their having been the founders of Smyrna, as is clearly expressed in the epigram on Pisistratus contained in Bekker’s Anecdota (vol. 2, p. 768), and the opinion of Aristarchus, the Alexandrean critic, which admitted their claim, was probably qualified with the same explanation. This opinion is briefly stated by the pseudo-Plutarch (''Vit. Hom.'', 2, 2). Even Chios cannot establish its right to be considered",
+   "c2s3": "as the original source of the Homeric poetry, although the claims of this Ionic island are supported by the high authority of the lyric poet Simonides (''ap. Pseudo-Plutarch'', 2, 2.) It is true that in Chios lived the race of the Homeridæ, who, from the analogy of other γένη, or races, are to be considered not as a family, but as a society of persons, who followed the same art, and therefore worshipped the same gods, and placed at their head a hero, from whom they derived their name. (''Niebuhr'', ''Rom. Hist.'', vol. 1, note 747.) A member of this house of Homeridæ was probably “the blind poet,” who, in the Homeric hymn to Apollo, relates of himself, that he dwelt on the rocky Chios, whence he crossed to Delos for the festival of the Io-",
+   "c2s4": "nians and the contests of the poets, and whom Thucydides (3, 104) took for Homer himself; a supposition which at least shows that this great historian considered Chios as the dwelling-place of Homer. But, notwithstanding the ascertained existence of this clan of Homeridæ at Chios; nay, if we even, with Thucydides, take the blind man of the hymn for Homer himself, it would not follow that Chios was the ''birthplace'' of Homer; indeed, the ancient writers have reconciled these accounts by representing Homer as having, in his wanderings, touched at Chios, and afterwerd fixed his residence there. A notion of this kind is evidently implied in Pindar’s statements, who in one place called Homer a Smyrnean by origin, in another a Chian and Smyrnean. (''Böckh'', ''Pind.'', ''Fragm. inc.'', 86.) The same idea is also indicated in the passage of an orator incidentally cited by Aristotle; which says, that the Chians greatly honoured Homer, although he was not a citizen. (''Aristot.'', ''Rhet.'', 2, 23.) On the",
+   "c2s5": "other hand, the opinion that Homer was a Smyrnean not only appears to have been the prevalent belief in the flourishing times of Greece, but is supported by the two following considerations: first, the important fact that it appears in the form of a popular legend, a ''mythus'', the divine poet being called a son of a nymph, Critheïs, and the Smyrnean river Meles; secondly,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14857,
+    "output_tokens": 3015,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HIS||HOM}}</noinclude>Strabo enters into some details concerning the dress of the ancient Spaniards. The Lusitani covered themselves with black mantles, because their sheep were mostly of that colour. The Celtiberian women wore iron collars, with rods of the same metal rising behind, and bent in front; to these rods was attached the veil, their usual ornament. Others wore a sort of broad turban, and some twisted their hair round a small ring about a foot above the head, and from the ring was appended a black veil. Lastly, a shining forehead was considered a great beauty; on that account they pulled out their hair and rubbed their brows with oil.—The different tribes were confounded while the Romans oppressed the country; but, in the beginning of the fifth century, the Suevi, Vandals, and Visigoths invaded the Peninsula, and, mixing with the Celts and Iberians, produced the different races which the physiologist still observes in Spain. The first-mentioned people, or Suevi, descended the Durius or ''Duero'' under the conduct of Ermeric, and chose Braga for the capital of their kingdom. Genseric led his Vandals to the centre of the peninsula, and fixed his residence at Toletum or Toledo; but fifteen years had not elapsed after the settlement of the barbarous horde, when Theodoric, conquered by Clovis, abandoned Tolosa or Toulouse, penetrated into Spain, and compelled the Vandals to fly into Africa. During the short period that the Vandals remained in the country, the ancient province of Bætica was called Vandalousia, and all the country, from the Ebro to the Straits of Gibraltar, submitted to them. The ancient Celtiberians, who had so long resisted the Romans, made then no struggle for liberty or independence; they yielded without resistance to their new masters. Powers and privileges were the portion of the Gothic race, and the title of ''hijo del Goda'', or the son of the Goth, which the Spaniards changed into ''hidalgo'', became the title of a noble or a free and powerful man among a people of slaves. A number of petty and almost independent states were formed by the chiefs of the conquering tribes; but the barons or freemen acknowledged a liege lord. Spain and Portugal were thus divided, and the feudal system was thus established. Among the Visigoths, however, the crown was not hereditary, or, at least, the law of regular succession was often set at defiance by usurpers. The sovereign authority was limited by the assemblies of the great vassals, some of whom were very powerful; indeed, the Count Julian, to avenge himself on King Roderic for an outrage committed on his daughter, delivered Spain to the Mohammedan yoke. (''Malte-Brun'', ''Geog''., vol. 8, p. 18, ''seqq''., ''Am. ed''.)\n\n{{sc|Histiæa}}. ''Vid.'' Oreus.\n\n{{sc|Histiæotis}}. ''Vid.'' Estiæotis.\n\n{{sc|Histiæus}}, a tyrant of Miletus, who, when the Scythians had almost persuaded the Ionian princes to destroy the bridge over the Ister, in order that the Persian army might perish, opposed the plan, and induced them to abandon the design. His argument was, that if the Persian army were destroyed, and the power of Darius brought to an end, a popular government would be established in every Ionian city, and the tyrants expelled. He was held in high estimation on this account by Darius, and rewarded with a grant of land in Thrace. But Megabyzus having convinced the king that it was bad policy to permit a Grecian settlement in Thrace, Darius induced Histiæus, who was already founding a city there, to come to Susa, having allured him by magnificent promises. Here he was detained under various pretences, the king being afraid of his influence and turbulent spirit at home. Histiæus, tired of this restraint, urged, by means of secret messengers, his nephew Aristagoras to effect a revolt of the Ionians. This was done, and Histiæus was sent by Darius to stop the revolt. Availing himself of the earliest opportunity of escape, he passed over to the side of the Greeks, and eventually obtained the command of a small squadron of eight triremes, with which he sailed to Byzantium. But the subjugation of Ionia by the arms of Persia was soon effected, and Histiæus himself did not long survive the misery he had brought upon his countrymen. Having made a descent on the Persian territory, for the purpose of reaping the harvest in the vale of the Caïcus, he was surprised and routed by Harpagus, a Persian commander, who happened to be at hand with a considerable force; and, being taken prisener, was led to Artaphernes, the king’s satrap in that quarter, who ordered him to be crucified, and sent his head to Susa. (''Herodot.'', 4, 137.—''Id.'', 5, 11, ''seqq.''—''Thirlwall’s Greece'', vol. 2, p. 222, ''seq.'')\n\n{{sc|Homērus}}, a celebrated Greek poet, whose life is involved in great obscurity. The only accounts which have been preserved on this subject are a few popular traditions, together with conjectures of the grammarians founded on inferences from different passages of his poems; yet even these, if examined with patience and candour, furnish some materials for arriving at probable results. With regard to the native country of Homer, the traditions do not differ so much as might at first view appear to be the case. Although seven cities contended for the honour of having given birth to the great poet, the claims of many of them were only ''indirect.'' Thus the Athenians only laid claim to Homer from their having been the founders of Smyrna, as is clearly expressed in the epigram on Pisistratus contained in Bekker’s Anecdota (vol. 2, p. 768), and the opinion of Aristarchus, the Alexandrean critic, which admitted their claim, was probably qualified with the same explanation. This opinion is briefly stated by the pseudo-Plutarch (''Vit. Hom.'', 2, 2). Even Chios cannot establish its right to be considered as the original source of the Homeric poetry, although the claims of this Ionic island are supported by the high authority of the lyric poet Simonides (''ap. Pseudo-Plutarch'', 2, 2.) It is true that in Chios lived the race of the Homeridæ, who, from the analogy of other γένη, or races, are to be considered not as a family, but as a society of persons, who followed the same art, and therefore worshipped the same gods, and placed at their head a hero, from whom they derived their name. (''Niebuhr'', ''Rom. Hist.'', vol. 1, note 747.) A member of this house of Homeridæ was probably “the blind poet,” who, in the Homeric hymn to Apollo, relates of himself, that he dwelt on the rocky Chios, whence he crossed to Delos for the festival of the Ionians and the contests of the poets, and whom Thucydides (3, 104) took for Homer himself; a supposition which at least shows that this great historian considered Chios as the dwelling-place of Homer. But, notwithstanding the ascertained existence of this clan of Homeridæ at Chios; nay, if we even, with Thucydides, take the blind man of the hymn for Homer himself, it would not follow that Chios was the ''birthplace'' of Homer; indeed, the ancient writers have reconciled these accounts by representing Homer as having, in his wanderings, touched at Chios, and afterwerd fixed his residence there. A notion of this kind is evidently implied in Pindar’s statements, who in one place called Homer a Smyrnean by origin, in another a Chian and Smyrnean. (''Böckh'', ''Pind.'', ''Fragm. inc.'', 86.) The same idea is also indicated in the passage of an orator incidentally cited by Aristotle; which says, that the Chians greatly honoured Homer, although he was not a citizen. (''Aristot.'', ''Rhet.'', 2, 23.) On the other hand, the opinion that Homer was a Smyrnean not only appears to have been the prevalent belief in the flourishing times of Greece, but is supported by the two following considerations: first, the important fact that it appears in the form of a popular legend, a ''mythus'', the divine poet being called a son of a nymph, Critheïs, and the Smyrnean river Meles; secondly,<noinclude><references/></noinclude>"
+}

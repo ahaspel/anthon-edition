@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 928,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n927",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n927",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2537,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     179,
+     1,
+     2716,
+     187
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     185,
+     1388,
+     1254
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     1254,
+     1388,
+     1900
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     1900,
+     1388,
+     2870
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     2870,
+     1388,
+     3531
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     3531,
+     1388,
+     4371
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     187,
+     2716,
+     1254
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     1254,
+     2716,
+     2278
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2278,
+     2716,
+     3359
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3359,
+     2716,
+     4371
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|OCE||OCH}}",
+   "c1s1": "''ap. Athen.'', 11, p. 470.—''Keightley’s Mythology'', p. 51, ''seq.'')—II. Besides being the name of a deity, the term Oceanus (Ὠκεανός) occurs in Homer in another sense also. It is made to signify an immense stream, which, according to the rude ideas of that early age, circulated around the terraqueous plain, and from which the different seas ran out in the manner of bays. This opinion, which is also that of Eratosthenes, was prevalent even in the time of Herodotus (4, 36). Homer terms the ocean ἀψόῤῥοος, because it thus flowed back into itself. (''Mus. Crit.'', vol. 1, p. 254.) This same river Oceanus was supposed to ebb and flow thrice in the course of a single day, and the heavenly bodies were believed to descend into it at their setting, and emerge from it at their rising. Hence the term ὠκεανός is sometimes put for the horizon (''Damm. Lex.'', ''s. v.'' ὁ ὁρίζων καὶ ἀποτέμνων τὸ ὑπὲρ γῆς καὶ ὑπὸ γῆν ἡμισφαίριον.) In Homer, therefore, ὠκεανός and θάλασσα always mean different things, the latter merely",
+   "c1s2": "denoting the sea in the more modern acceptation of the term. On the shield of Achilles the poet represents the ''Oceanus'' as encircling the rim or extreme border of the shield, in full accordance with the popular belief of the day; whereas in Virgil’s time, when this primitive meaning of the term was obsolete, and more correct geographical views had come in, we find the sea (the idea being borrowed, probably, from the position of the Mediterranean) occupying in the poet’s description the ''centre'' of the shield of Æneas. If it be asked whether any traces of this peculiar meaning of the term ὠκεανός occurs in other writers besides",
+   "c1s3": "Homer, the following authorities, in favour of the affirmative, may be cited in reply. ''Hesiod'', ''Theog.'', 242.—''Id.'', ''Herc. Clyp.'', 314.—''Eurip.'', ''Orest.'', 1369.—''Orph.'', ''Hymn.'', 10, 14.—''Id.'', ''H.'', 82.—''Id.'', ''fragm.'', 44.—(''Maltby'', ''ad Morell.'', ''Thes.'', ''s. v.'' Ὠκεανός.—Compare ''Völcker'', ''Homerische Geographie'', p. 86, ''seq.'') As regards the etymology of the term ὠκεανός, we are left in complete uncertainty. The form ὠγῆνος occurs in Pherecydes (''Clem. Alex.'', ''Strom.'', 6, p. 621.—''Sturz'', ''ad Pherecyd.''), from which it appears to some that the root was connected with the Greek γέα, γῆ (ὠ-γέα-νος, ὠ-γῆ-νος). On the other hand, Munter (''Rel. der Karthager'', p. 63) finds the root of ὠγῆνος in the Hebrew ''hug'', “''in orbem ire'',” as referring to the circular course of the fabled Oceanus. Creuzer is inclined to consider ὠγένιος as equivalent to παλαιός, “''antiquus.''” (''Creuzer und Hermann'', ''Briefe'', p. 160.) It is remarkable that one of the oldest names of the",
+   "c1s4": "Nile among the Greeks was ὠκεανός (''Tzetz. ad Lycophron.'', 119), or, more correctly, perhaps, ὠκεαμή. (''Diod. Sic.'', 1, 19.—Compare ''Ritter’s Erdkunde'', vol. 1, p. 570, 2d ed.) Now in the Coptic, according to Champollion, ''oukamé'' means “black,” “dark;” and according to Marcel, ''ochemau'', in the same language, denotes “a great collection of water.” Will either of these give ὠκεανός as a derivative? The one or the other of them seems connected in some way with the Arabic ''Kâmus'', “ocean.” (''Ritter'', ''loc. cit.'') Perhaps, however, the most satisfactory derivation for the term ''Oceanus'' is that alluded to in the article Ogy-",
+   "c1s5": "ges.\n\n{{sc|Ocellus}}, surnamed Lucanus, from his having been a native of Lucania, a Pythagorean philosopher, who flourished about 480 B.C. He wrote many works on philosophical subjects, the titles of which are given in a letter written by Archytas to Plato, which has been preserved by Diogenes Laertius (8, 80). But the only production of his which has come down to us, is “''On the Nature of the Universe''” (Περὶ τῆς τοῦ παντὸς φύσεως). Its chief philosophical topic is to maintain the eternity of the universe. Ocellus also attempts to prove the eternity of the human race (c. 3, s. 3). These works were, without doubt, written in the Doric dialect, which prevailed in the native country of Ocellus; and hence much surprise",
+   "c2s1": "has been occasioned by the circumstance of the last of these productions, which we still possess, being in Ionic Greek. In consequence of this discrepance, Barth (''Advers.'', l. 42, c. 1, p. 1867), Parker (''Disp. de Deo et Provid.'', 1678.—''Disp.'', 4, p. 355,) Thomas Burnet (''Archæol. Philos.'', p. 152), and Meiners (''Philolog. Biblioth.'', vol. 1, pt. 3, p. 100 ''et'' 204.—''Hist. Doctr. de vero Deo'', p. 312.—''Gesch. der Wissensch.'', p. 584), have attacked the authenticity of the work in question: while, on the other hand, Bentley (''Phalaris'', p. 307, ed. 1816), Lipsius (''Manud. ad Stoic. Phil.'', l. 1, diss. 6), Adelung (''Gesch. der Philosophie für Liebhaber''), Tiedemann (''Griechenl. erste Philosophen'', p. 198 ''et'' 209), and Bardili (''Epochen der vorzögl. philos. Begriffe'', vol. 1, p. 165), declare in favour of the work. These conflicting opinions have been carefully examined and weighed by Rudolphi, in a Dissertation appended to his edition of the work, and he comes to the conclusion that the treatise",
+   "c2s2": "in question was written by Ocellus. It would appear that some grammarians of subsequent ages, in copying the text of Ocellus, caused the Doric forms to disappear, and translated the work, so to speak, into the more common dialect. This idea was first started by Bardili, and what tends to clothe it with almost absolute certainty is, that the fragments of the same work which we meet with in the selections of Stobæus have preserved their original Doric form. And yet it must at the same time be acknowledged, that this production of Ocellus is only cited for the first time by the writers of the second century of our era, and at a period when the New-Pythagoreans began to forge works under the guise of celebrated names.—The best edition is that of Rudolphi, ''Lips.'', 1801, 8vo. The edition of Batteux, ''Paris'', 1768, 3 vols. 12mo, is also a very good one. Batteux corrected the text after two Paris MSS., and Rudolphi availed himself of Siebenkee’s collation of a Vatican MS.",
+   "c2s3": "Gale has placed the work of Ocellus in his ''Opuscula Mythologica'', &c., ''Cantabr.'', 1671. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 311, ''seqq.'')\n\n{{sc|Ocēlum}}, I. a city in Hispania Tarraconensis, in the territory of the Vettones, now ''Formoselle.''—II. A city in Hispania Tarraconensis, in the territory of the Gallaïci.—III. A city of Gallia Cisalpina, among the Cottian Alps, on the eastern borders of the kingdom of Cottius. According to Mannert, it is now ''Avigliana'', a small town with a castle, in Piedmont, not far from Turin. (''Cæs.'', ''B. G.'', 1, 10.)\n\n{{sc|Ochus}}, a surname or epithet applied to Artaxerxes III., and also to Darius II., kings of Persia. It is generally thought to indicate illegitimate birth, and to be equivalent to the Greek Νόθος (''Nothus''). This explanation is opposed, however, by some Oriental scholars, who deduce the term ''Ochus'' from the Persian ''Ochi'' or ''Achi'', which they make equivalent to the Latin ''dignus'' or ''majestate dignus.'' (Consult ''Gesenius'', ''Lex. Hebr.'', ''s. v. Achas.''—''Bähr'', ''ad Ctes'' , p. 186.) The",
+   "c2s4": "reign of Artaxerxes Ochus has been noticed elsewhere (''vid.'' Artaxerxes III.), that of Darius Ochus, or Darius II., will now be given. This prince was the illegitimate son of Artaxerxes Longimanus. Soon after the murder of Xerxes II., Darius succeeded in deposing Sogdianus, and ascended the throne himself, B.C. 423. By his wife Parysatis he had Artaxerxes Mnemon and Cyrus the Younger. Nothing very remarkable occurred during his reign, but some successful wars were carried on under Cyrus and other generals. He died B.C. 404, after a reign of nineteen years, and was succeeded by his son Artaxerxes, who is said to have asked him, on his death-bed, by what rule he had acted in his administration, that he might adopt the same, and find the same success. The king’s answer is said to have been, that he had always kept, to the best of his knowledge, the strict path of justice and religion. (''Xen.'', ''Anab.'', 1, 1.—''Diod. Sic'',"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14876,
+    "output_tokens": 4965,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|OCE||OCH}}</noinclude>''ap. Athen.'', 11, p. 470.—''Keightley’s Mythology'', p. 51, ''seq.'')—II. Besides being the name of a deity, the term Oceanus (Ὠκεανός) occurs in Homer in another sense also. It is made to signify an immense stream, which, according to the rude ideas of that early age, circulated around the terraqueous plain, and from which the different seas ran out in the manner of bays. This opinion, which is also that of Eratosthenes, was prevalent even in the time of Herodotus (4, 36). Homer terms the ocean ἀψόῤῥοος, because it thus flowed back into itself. (''Mus. Crit.'', vol. 1, p. 254.) This same river Oceanus was supposed to ebb and flow thrice in the course of a single day, and the heavenly bodies were believed to descend into it at their setting, and emerge from it at their rising. Hence the term ὠκεανός is sometimes put for the horizon (''Damm. Lex.'', ''s. v.'' ὁ ὁρίζων καὶ ἀποτέμνων τὸ ὑπὲρ γῆς καὶ ὑπὸ γῆν ἡμισφαίριον.) In Homer, therefore, ὠκεανός and θάλασσα always mean different things, the latter merely denoting the sea in the more modern acceptation of the term. On the shield of Achilles the poet represents the ''Oceanus'' as encircling the rim or extreme border of the shield, in full accordance with the popular belief of the day; whereas in Virgil’s time, when this primitive meaning of the term was obsolete, and more correct geographical views had come in, we find the sea (the idea being borrowed, probably, from the position of the Mediterranean) occupying in the poet’s description the ''centre'' of the shield of Æneas. If it be asked whether any traces of this peculiar meaning of the term ὠκεανός occurs in other writers besides Homer, the following authorities, in favour of the affirmative, may be cited in reply. ''Hesiod'', ''Theog.'', 242.—''Id.'', ''Herc. Clyp.'', 314.—''Eurip.'', ''Orest.'', 1369.—''Orph.'', ''Hymn.'', 10, 14.—''Id.'', ''H.'', 82.—''Id.'', ''fragm.'', 44.—(''Maltby'', ''ad Morell.'', ''Thes.'', ''s. v.'' Ὠκεανός.—Compare ''Völcker'', ''Homerische Geographie'', p. 86, ''seq.'') As regards the etymology of the term ὠκεανός, we are left in complete uncertainty. The form ὠγῆνος occurs in Pherecydes (''Clem. Alex.'', ''Strom.'', 6, p. 621.—''Sturz'', ''ad Pherecyd.''), from which it appears to some that the root was connected with the Greek γέα, γῆ (ὠ-γέα-νος, ὠ-γῆ-νος). On the other hand, Munter (''Rel. der Karthager'', p. 63) finds the root of ὠγῆνος in the Hebrew ''hug'', “''in orbem ire'',” as referring to the circular course of the fabled Oceanus. Creuzer is inclined to consider ὠγένιος as equivalent to παλαιός, “''antiquus.''” (''Creuzer und Hermann'', ''Briefe'', p. 160.) It is remarkable that one of the oldest names of the Nile among the Greeks was ὠκεανός (''Tzetz. ad Lycophron.'', 119), or, more correctly, perhaps, ὠκεαμή. (''Diod. Sic.'', 1, 19.—Compare ''Ritter’s Erdkunde'', vol. 1, p. 570, 2d ed.) Now in the Coptic, according to Champollion, ''oukamé'' means “black,” “dark;” and according to Marcel, ''ochemau'', in the same language, denotes “a great collection of water.” Will either of these give ὠκεανός as a derivative? The one or the other of them seems connected in some way with the Arabic ''Kâmus'', “ocean.” (''Ritter'', ''loc. cit.'') Perhaps, however, the most satisfactory derivation for the term ''Oceanus'' is that alluded to in the article Ogyges.\n\n{{sc|Ocellus}}, surnamed Lucanus, from his having been a native of Lucania, a Pythagorean philosopher, who flourished about 480 B.C. He wrote many works on philosophical subjects, the titles of which are given in a letter written by Archytas to Plato, which has been preserved by Diogenes Laertius (8, 80). But the only production of his which has come down to us, is “''On the Nature of the Universe''” (Περὶ τῆς τοῦ παντὸς φύσεως). Its chief philosophical topic is to maintain the eternity of the universe. Ocellus also attempts to prove the eternity of the human race (c. 3, s. 3). These works were, without doubt, written in the Doric dialect, which prevailed in the native country of Ocellus; and hence much surprise has been occasioned by the circumstance of the last of these productions, which we still possess, being in Ionic Greek. In consequence of this discrepance, Barth (''Advers.'', l. 42, c. 1, p. 1867), Parker (''Disp. de Deo et Provid.'', 1678.—''Disp.'', 4, p. 355,) Thomas Burnet (''Archæol. Philos.'', p. 152), and Meiners (''Philolog. Biblioth.'', vol. 1, pt. 3, p. 100 ''et'' 204.—''Hist. Doctr. de vero Deo'', p. 312.—''Gesch. der Wissensch.'', p. 584), have attacked the authenticity of the work in question: while, on the other hand, Bentley (''Phalaris'', p. 307, ed. 1816), Lipsius (''Manud. ad Stoic. Phil.'', l. 1, diss. 6), Adelung (''Gesch. der Philosophie für Liebhaber''), Tiedemann (''Griechenl. erste Philosophen'', p. 198 ''et'' 209), and Bardili (''Epochen der vorzögl. philos. Begriffe'', vol. 1, p. 165), declare in favour of the work. These conflicting opinions have been carefully examined and weighed by Rudolphi, in a Dissertation appended to his edition of the work, and he comes to the conclusion that the treatise in question was written by Ocellus. It would appear that some grammarians of subsequent ages, in copying the text of Ocellus, caused the Doric forms to disappear, and translated the work, so to speak, into the more common dialect. This idea was first started by Bardili, and what tends to clothe it with almost absolute certainty is, that the fragments of the same work which we meet with in the selections of Stobæus have preserved their original Doric form. And yet it must at the same time be acknowledged, that this production of Ocellus is only cited for the first time by the writers of the second century of our era, and at a period when the New-Pythagoreans began to forge works under the guise of celebrated names.—The best edition is that of Rudolphi, ''Lips.'', 1801, 8vo. The edition of Batteux, ''Paris'', 1768, 3 vols. 12mo, is also a very good one. Batteux corrected the text after two Paris MSS., and Rudolphi availed himself of Siebenkee’s collation of a Vatican MS. Gale has placed the work of Ocellus in his ''Opuscula Mythologica'', &c., ''Cantabr.'', 1671. (''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 311, ''seqq.'')\n\n{{sc|Ocēlum}}, I. a city in Hispania Tarraconensis, in the territory of the Vettones, now ''Formoselle.''—II. A city in Hispania Tarraconensis, in the territory of the Gallaïci.—III. A city of Gallia Cisalpina, among the Cottian Alps, on the eastern borders of the kingdom of Cottius. According to Mannert, it is now ''Avigliana'', a small town with a castle, in Piedmont, not far from Turin. (''Cæs.'', ''B. G.'', 1, 10.)\n\n{{sc|Ochus}}, a surname or epithet applied to Artaxerxes III., and also to Darius II., kings of Persia. It is generally thought to indicate illegitimate birth, and to be equivalent to the Greek Νόθος (''Nothus''). This explanation is opposed, however, by some Oriental scholars, who deduce the term ''Ochus'' from the Persian ''Ochi'' or ''Achi'', which they make equivalent to the Latin ''dignus'' or ''majestate dignus.'' (Consult ''Gesenius'', ''Lex. Hebr.'', ''s. v. Achas.''—''Bähr'', ''ad Ctes'' , p. 186.) The reign of Artaxerxes Ochus has been noticed elsewhere (''vid.'' Artaxerxes III.), that of Darius Ochus, or Darius II., will now be given. This prince was the illegitimate son of Artaxerxes Longimanus. Soon after the murder of Xerxes II., Darius succeeded in deposing Sogdianus, and ascended the throne himself, B.C. 423. By his wife Parysatis he had Artaxerxes Mnemon and Cyrus the Younger. Nothing very remarkable occurred during his reign, but some successful wars were carried on under Cyrus and other generals. He died B.C. 404, after a reign of nineteen years, and was succeeded by his son Artaxerxes, who is said to have asked him, on his death-bed, by what rule he had acted in his administration, that he might adopt the same, and find the same success. The king’s answer is said to have been, that he had always kept, to the best of his knowledge, the strict path of justice and religion. (''Xen.'', ''Anab.'', 1, 1.—''Diod. Sic'',<noinclude><references/></noinclude>"
+}

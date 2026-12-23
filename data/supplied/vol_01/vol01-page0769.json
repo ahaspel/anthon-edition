@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 769,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n768",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n768",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.2,
+  "column_width": 1400,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     4,
+     2648,
+     178
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     168,
+     1415,
+     1121
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1121,
+     1415,
+     1869
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1869,
+     1415,
+     2352
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2352,
+     1415,
+     3424
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3424,
+     1415,
+     4481
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     178,
+     2648,
+     1227
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1227,
+     2648,
+     2083
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2083,
+     2648,
+     2731
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2731,
+     2648,
+     3744
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3744,
+     2648,
+     4481
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LIVIUS.||LOC}}",
+   "c1s1": "in perpetual wars with the surrounding states, the Romans were never defeated in the open field (9, 19); that when they were distressed, it was always by pestilence, or famine, or sedition; and that, at such seasons, their enemies abstained from attacking them; that they gained victory after victory without subduing their opponents; that taken cities reappear in the power of their original possessors; that consuls and dictators triumph in succession over nations that are still able to supply subjects for new triumphs to new consuls and new dictators; that slaughters, which must have exhausted any state of ancient Italy, diminished not the number of their perpetually-renovated adversaries. To this passion for extolling the military reputation of Rome we owe the comparative neglect of the less popular and less ostentatious subjects of domestic history. Every war and triumph of which",
+   "c1s2": "any memorial, true or false, existed, is scrupulously registered; but the original constitution of the state, the division of its citizens, the several rights, the contests between the orders, the constitution of the general or partial assemblies of the people, the powers of the magistrates; the laws, the jurisprudence, their progressive melioration; these are subjects on which our information is vague, scanty, and ill-connected. It is evident, that to the mind of Livy they possessed comparatively little interest; and that on these matters, to say the least, he did not exert himself to correct the errors or supply the defects of the writers who preceded him. He was satisfied if from a popular commotion he could extract the materials of an elo-",
+   "c1s3": "quent speech. It is a sufficient proof that on this most important portion of Roman history he was really ignorant, that, with all his powers of language, he does not convey clear and vivid ideas to the minds of his readers. Who has risen from the perusal of the early books of Livy with the distinct notion of a client or of an agrarian law? (''Malden'', ''History of Rome'', p. 39, ''seqq.'')—Inexperienced, too, in military affairs, numerous blunders have been attributed to him in re-",
+   "c1s4": "lation to encampments, circumvallations, sieges, and warlike operations of all kinds. (''Casaubon'', ''Præf. ad Polyb.''—''Folard'', ''Comment.''—''Niebuhr'', ''Röm. Gesch.'', vol. 2, p. 499, 514.) He did not, like Polybius, visit the regions which had been the theatre of the great events which he commemorates, and hence arise many mistakes in geography, and much confusion with regard to the situation of cities and the boundaries of districts. (''Lachmann'', ''de Fontibus Hist. Liv.'', p. 106.) “Considered in this point of view,” says Gibbon, “Livy appears merely as a man of letters, little acquainted with the art of war, and careless in point of geography.” (''Misc. Works'', vol. 5, p. 371.)—We have already spoken of the style of Livy. One point, however, connected with this part of the subject remains to be noticed. That fastidious critic and envious detractor of his literary contemporaries, Asinius Pollio, had said that there was a certain ''Patavinity'' in the style of Livy; by which he meant to convey an idea that there was something in his expressions which",
+   "c1s5": "bespoke a citizen of Patavium, and which would not have appeared in the style of a native of Rome. (''Quint.'', ''Inst. Or.'', 8, 1.) It is evident, from the passage of Quintilian just referred to, where this criticism of Pollio’s is recorded, that it applied entirely to provincial words or phrases, not altogether consonant to the refined urbanity of Rome, which could not so easily be communicated to strangers as the freedom of the city. The opinion of Beni, who supposed that, because the Patavians were all staunch republicans, the Patavinity of Livy must have consisted in his political partiality to the faction of Pompey, appears to be entirely erroneous; for such principles would not have been blamed by Pollio, who rather affected old republican sentiments, and extolled the Pompeians. (''Tacit.'', ''Annal.'', 4, 34.) The notion adopted by Bu-",
+   "c2s1": "dæus (''De Philosophia'', fol. 22), who thinks that Livy’s Patavinity lay in his enmity to the Gauls, who were the natural foes of the Patavians, and often ravaged their territories, is equally without foundation. Nor is the conjecture of Barthius and Le Vayer, that it consisted in an undue partiality for his native district, much more successful. Morhof, which was no difficult task, has refuted all these theories (''De Patavinitate Liviana liber''); and, justly believing that the Patavinity of which Livy was accused was solely exhibited in style, he has entered into an elaborate discussion concerning what defect or blemish was implied in the word Patavinity. Some, as he informs us, have thought, with Laurentius Pignorius (''Origine Paduane'', c. 17), that it appeared in a certain orthography peculiar to the Patavians, as ''sibe'' for ''sibi'', ''quase'' for ''quasi''. Ptolemæus Flavius thinks that it lay in the diffuseness of style to which, this author says, the Patavians, both ancient and modern, have been addicted in all their",
+   "c2s2": "compositions. (''Centuria Conjectaneorum'', c. 45.) This is the opinion which seems, on the whole, to be adopted by Morhof himself, and by Funccius; and it is founded on Pollio’s having affected an admiration of that succinct and jejune mode of composition, which was erroneously considered as approaching the Attic taste, and which Brutus and Calvus employed in oratory, in opposition to the more copious style of eloquence exercised by Cicero and Hortensius. Pollio himself would probably have been puzzled to define his precise notion of Patavinity: but it is most probable that it applied to some peculiarities of expression which were the remains of the ancient dialect of Italy. It appears, though this is a subject of controversy, that there was a refined and vulgar idiom at Rome, and the difference would be still wider between the urban and",
+   "c2s3": "provincial tongues. The boast of the former was to be free from everything rustic or foreign, and to possess a certain undefinable purity, simplicity, and grace. It was either in a want of this charm, or in some provincial expressions, that Patavinity must have consisted, if, indeed, its existence in the work of Livy was not altogether imaginary on the part of Pollio. But neither Erasmus, who has repeated the censure, nor any other writer, has pointed out an example of Patavinity. Few of the great Latin authors were Romans by birth. The only names of which the capital can boast are those of Lucretius, Cæsar, and Varro. Were",
+   "c2s4": "all the other poets, orators, and historians free from provincial idioms; and did Livy alone retain Patavinity? He was older, indeed, when he first visited the capital, than Horace or Ovid, but he was not so far advanced in life as Virgil or Catullus when they first found their way to Rome from Mantua and Verona. (''Dunlop’s Roman Literature'', vol. 3, p. 469, ''seqq.'')—The best editions of Livy are, that of Crevier, ''Paris'', 1735–41, 4to, 6 vols.; Drakenborch, ''Amst.'', 1738–46, 4to, 7 vols.; Ruddimann, ''Edin.'', 1751, 12mo, 4 vols.; Ernesti, ''Lips.'', 1769–1804, 8vo, 4 vols.; Stroth, improved by Doering, ''Gothæ'', 1796–1813, 12mo, 7 vols.; Ruperti, ''Götting.'', 1807–1809, 6 vols. 8vo; and that of Lemaire, ''Paris'', 1822–1825, 12 vols. 8vo.\n\n{{sc|Locri}}, I. a people of Greece. The Greeks comprehended under the name of Locri three tribes of the same people, which, though distinct from each other in territory as well as in nominal designation, were doubtless derived from a common stock. These were the",
+   "c2s5": "Locri Ozolæ, the Epicnemidii, and Opuntii. A colony of the last named tribe, who at an early period had settled on the shores of Magna Græcia, were distinguished by the name of Epizephyrii, or Western Locri. The Epicnemidian and Opuntian Locri alone appear to have been known to Homer, as he makes no mention of the Ozolæ; whence we might conclude that they were not so ancient as the rest of the nation. The earliest and most authentic accounts concur in ascribing the origin of this people to the Leleges. (''Aristot.'', ''ap.''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15996,
+    "output_tokens": 3166,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LIVIUS.||LOC}}</noinclude>in perpetual wars with the surrounding states, the Romans were never defeated in the open field (9, 19); that when they were distressed, it was always by pestilence, or famine, or sedition; and that, at such seasons, their enemies abstained from attacking them; that they gained victory after victory without subduing their opponents; that taken cities reappear in the power of their original possessors; that consuls and dictators triumph in succession over nations that are still able to supply subjects for new triumphs to new consuls and new dictators; that slaughters, which must have exhausted any state of ancient Italy, diminished not the number of their perpetually-renovated adversaries. To this passion for extolling the military reputation of Rome we owe the comparative neglect of the less popular and less ostentatious subjects of domestic history. Every war and triumph of which any memorial, true or false, existed, is scrupulously registered; but the original constitution of the state, the division of its citizens, the several rights, the contests between the orders, the constitution of the general or partial assemblies of the people, the powers of the magistrates; the laws, the jurisprudence, their progressive melioration; these are subjects on which our information is vague, scanty, and ill-connected. It is evident, that to the mind of Livy they possessed comparatively little interest; and that on these matters, to say the least, he did not exert himself to correct the errors or supply the defects of the writers who preceded him. He was satisfied if from a popular commotion he could extract the materials of an eloquent speech. It is a sufficient proof that on this most important portion of Roman history he was really ignorant, that, with all his powers of language, he does not convey clear and vivid ideas to the minds of his readers. Who has risen from the perusal of the early books of Livy with the distinct notion of a client or of an agrarian law? (''Malden'', ''History of Rome'', p. 39, ''seqq.'')—Inexperienced, too, in military affairs, numerous blunders have been attributed to him in relation to encampments, circumvallations, sieges, and warlike operations of all kinds. (''Casaubon'', ''Præf. ad Polyb.''—''Folard'', ''Comment.''—''Niebuhr'', ''Röm. Gesch.'', vol. 2, p. 499, 514.) He did not, like Polybius, visit the regions which had been the theatre of the great events which he commemorates, and hence arise many mistakes in geography, and much confusion with regard to the situation of cities and the boundaries of districts. (''Lachmann'', ''de Fontibus Hist. Liv.'', p. 106.) “Considered in this point of view,” says Gibbon, “Livy appears merely as a man of letters, little acquainted with the art of war, and careless in point of geography.” (''Misc. Works'', vol. 5, p. 371.)—We have already spoken of the style of Livy. One point, however, connected with this part of the subject remains to be noticed. That fastidious critic and envious detractor of his literary contemporaries, Asinius Pollio, had said that there was a certain ''Patavinity'' in the style of Livy; by which he meant to convey an idea that there was something in his expressions which bespoke a citizen of Patavium, and which would not have appeared in the style of a native of Rome. (''Quint.'', ''Inst. Or.'', 8, 1.) It is evident, from the passage of Quintilian just referred to, where this criticism of Pollio’s is recorded, that it applied entirely to provincial words or phrases, not altogether consonant to the refined urbanity of Rome, which could not so easily be communicated to strangers as the freedom of the city. The opinion of Beni, who supposed that, because the Patavians were all staunch republicans, the Patavinity of Livy must have consisted in his political partiality to the faction of Pompey, appears to be entirely erroneous; for such principles would not have been blamed by Pollio, who rather affected old republican sentiments, and extolled the Pompeians. (''Tacit.'', ''Annal.'', 4, 34.) The notion adopted by Budæus (''De Philosophia'', fol. 22), who thinks that Livy’s Patavinity lay in his enmity to the Gauls, who were the natural foes of the Patavians, and often ravaged their territories, is equally without foundation. Nor is the conjecture of Barthius and Le Vayer, that it consisted in an undue partiality for his native district, much more successful. Morhof, which was no difficult task, has refuted all these theories (''De Patavinitate Liviana liber''); and, justly believing that the Patavinity of which Livy was accused was solely exhibited in style, he has entered into an elaborate discussion concerning what defect or blemish was implied in the word Patavinity. Some, as he informs us, have thought, with Laurentius Pignorius (''Origine Paduane'', c. 17), that it appeared in a certain orthography peculiar to the Patavians, as ''sibe'' for ''sibi'', ''quase'' for ''quasi''. Ptolemæus Flavius thinks that it lay in the diffuseness of style to which, this author says, the Patavians, both ancient and modern, have been addicted in all their compositions. (''Centuria Conjectaneorum'', c. 45.) This is the opinion which seems, on the whole, to be adopted by Morhof himself, and by Funccius; and it is founded on Pollio’s having affected an admiration of that succinct and jejune mode of composition, which was erroneously considered as approaching the Attic taste, and which Brutus and Calvus employed in oratory, in opposition to the more copious style of eloquence exercised by Cicero and Hortensius. Pollio himself would probably have been puzzled to define his precise notion of Patavinity: but it is most probable that it applied to some peculiarities of expression which were the remains of the ancient dialect of Italy. It appears, though this is a subject of controversy, that there was a refined and vulgar idiom at Rome, and the difference would be still wider between the urban and provincial tongues. The boast of the former was to be free from everything rustic or foreign, and to possess a certain undefinable purity, simplicity, and grace. It was either in a want of this charm, or in some provincial expressions, that Patavinity must have consisted, if, indeed, its existence in the work of Livy was not altogether imaginary on the part of Pollio. But neither Erasmus, who has repeated the censure, nor any other writer, has pointed out an example of Patavinity. Few of the great Latin authors were Romans by birth. The only names of which the capital can boast are those of Lucretius, Cæsar, and Varro. Were all the other poets, orators, and historians free from provincial idioms; and did Livy alone retain Patavinity? He was older, indeed, when he first visited the capital, than Horace or Ovid, but he was not so far advanced in life as Virgil or Catullus when they first found their way to Rome from Mantua and Verona. (''Dunlop’s Roman Literature'', vol. 3, p. 469, ''seqq.'')—The best editions of Livy are, that of Crevier, ''Paris'', 1735–41, 4to, 6 vols.; Drakenborch, ''Amst.'', 1738–46, 4to, 7 vols.; Ruddimann, ''Edin.'', 1751, 12mo, 4 vols.; Ernesti, ''Lips.'', 1769–1804, 8vo, 4 vols.; Stroth, improved by Doering, ''Gothæ'', 1796–1813, 12mo, 7 vols.; Ruperti, ''Götting.'', 1807–1809, 6 vols. 8vo; and that of Lemaire, ''Paris'', 1822–1825, 12 vols. 8vo.\n\n{{sc|Locri}}, I. a people of Greece. The Greeks comprehended under the name of Locri three tribes of the same people, which, though distinct from each other in territory as well as in nominal designation, were doubtless derived from a common stock. These were the Locri Ozolæ, the Epicnemidii, and Opuntii. A colony of the last named tribe, who at an early period had settled on the shores of Magna Græcia, were distinguished by the name of Epizephyrii, or Western Locri. The Epicnemidian and Opuntian Locri alone appear to have been known to Homer, as he makes no mention of the Ozolæ; whence we might conclude that they were not so ancient as the rest of the nation. The earliest and most authentic accounts concur in ascribing the origin of this people to the Leleges. (''Aristot.'', ''ap.''<noinclude><references/></noinclude>"
+}

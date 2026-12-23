@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 791,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n790",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n790",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1399,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2636,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     180,
+     1415,
+     1173
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1173,
+     1415,
+     2202
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2202,
+     1415,
+     3221
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3221,
+     1415,
+     4317
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     182,
+     2636,
+     1230
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     1230,
+     2636,
+     2309
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     2309,
+     2636,
+     3277
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3277,
+     2636,
+     4329
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LYDIA.||LYD}}",
+   "c1s1": "name which he bears doubtless attaches great respectability to his testimony; but as we have no opportunity of weighing his authenticity on this particular subject, from being unacquainted with the sources whence he drew his information, and also from having no parallel historian with whom to compare his account, it is evident we cannot place such dependance on his Lydian history as on that of Egypt, Babylon, and Persia. Our suspicions, of course, will be increased, if we find that the circumstances he relates are incredible in themselves, and at variance also with other authorities. Time has unfortunately deprived us of the Lydian annals of Xanthus, a native of the country, somewhat anterior to Herodotus, and whose accounts were held in great estimation for accuracy and fidelity by sound judges (''Dion. Hal.'', ''Rom. Ant.'', 1, 30.—''Strab.'', 579, 628, 680, &c.); but from incidental fragments preserved by later writers we are led to infer, that he",
+   "c1s2": "had frequently adopted traditions materially differing from those which Herodotus followed, and that his history also, as might be expected, contained several important facts unknown to the latter, or which it did not enter into the plan of his work to insert.—The general account which we gather from Herodotus respecting the origin of the Lydian nation, is this: he states that the country known in his time, by the name of Lydia, was previously called Mæonia, and the people Mæones. (''Herodotus'', 1, 7.—''Id.'', 7, 74.) This seems confirmed by Homer, who nowhere mentions the Lydians, but numbers the Mæonian forces among the allies of Priam, and assigns to them a country which is plainly the Lydia of subsequent writers. (''Il.'', 2, 864, ''seqq.'') Herodotus further states, that the name of the Lydians was derived from Lydus, a son of Atys, one of the earliest sovereigns of the country, and in this particular he closely agrees with Dionysius of Halicarnassus, however he may differ from him in other",
+   "c1s3": "considerable points. But the period to be assigned to this Lydus is a subject likely to baffle for ever the researches of the ablest chronologist. Herodotus informs us, that, after a number of generations, which he does not pretend to reckon, the crown passed from the line of Lydus, son of Atys, to that of Hercules. This hero, it is said, had a son by a slave of Iardanus, who was then apparently sovereign of Lydia; and this son, succeeding to the throne by the command of an oracle, became the author of a new dynasty, which reigned through two-and-twenty generations, and during the space of 505 years. (''Herod.'', 1, 7.) The introduction of the name of Hercules indicates at once that we have shifted our ground from history to mythology and fiction. The doubts and suspicions which now arise are rather increased than lessened on inspecting the list of the lineal descendants of Hercules who reigned at Sardis. Well might Scaliger exclaim with astonishment when he saw the names of Ninus",
+   "c1s4": "and Belus following almost immediately after that of Hercules their ancestor. (''Scal.'', ''Can. Isagog.'', lib. 3, p. 327.) It has been supposed that these names imply some distant connexion between the Lydian dynasty of the Heraclidæ and the Assyrian empire; and there are some curious traditions preserved, apparently by Xanthus, in his history of Lydia, which go some wav towards supporting this hypothesis. It is probable that the original population of Lydia came from Syria and Palestine, and the Scriptural name of Lud or Ludim may have some connexion with this. In such a case we shall be no longer surprised to find Ninus and Belus among the sovereigns of the country. But whatever connexion may have existed between the Lydians and the nations to the east of the Euphrates, and from whatever quarter the original population may have come, it is evident that the Lydians in the time of Herodotus were no longer the earlier inhabitants of the ancient Mæonia. They had come from Thrace and Macedon with the Phrygi-",
+   "c2s1": "ans, Carians, and Mysians, and were much intermingled with the Pelasgi, Leleges, Caucones, and other primitive tribes.—We now come to a period when the records of Lydia are more sure and faithful. Candaules, whom the Greeks named Myrsilus, was the last sovereign of the Heraclid dynasty. He was assassinated, as Herodotus relates, by his queen and Gyges. The latter succeeded to the vacant throne, and became the founder of a new line of kings. Under his reign it is probable that the mines of Tmolus and other parts of Lydia were first brought into activity. This would account for the fabulous stories which are related respecting him and his extraordinary wealth. (''Cic.'', ''Off.'', 3, 9.) Under this sovereign, the Lydian empire had already made considerable progress in several districts of Asia Minor. Its sway extended over a great part of Mysia, Troas, and the shores of the Hellespont (''Strabo'', 590), and before his death Gyges had succeeded in annexing to his dominions",
+   "c2s2": "the cities of Colophon and Magnesia. (''Herod.'', 1, 14.—''Nic. Damasc.'', ''Excerpt.'') After Gyges came, in succession, Ardys, Sadyattes, Alyattes, and Crœsus. With Crœsus ended the line of the Mermnadæ, and Lydia became, on his dethronement, annexed by Cyrus to the Persian empire. (''Vid.'' Crœsus.) The Lydians had previously been a warlike people, but from this time they degenerated totally, and became the most voluptuous and effeminate of men. (''Herod.'', 1, 79.—''Id.'', 1, 155, ''seqq.''—''Athenæus'', 2, p. 515, ''seq.'') They were celebrated for their skill in music and other arts, and are said to have invented games, and to have been the first to coin money. (''Athenæus'', 14, p. 617, 634.—''Id.'', 10, p. 432.—''Herod.'', 1, 94.) The conquest of Lydia, so far from really increasing the power of the Persians, tended rather to weaken it, by softening their manners, and rendering them as effeminate as the subjects of Crœsus; a contagion from which the Ionians had already suffered. The great wealth and fertility of the country have always caused it to be",
+   "c2s3": "considered the most valuable portion of Asia Minor, and its government was probably the highest mark of distinction and trust which the King of Persia could bestow upon a subject. In the division of the empire made by Darius, the Lydians and some small tribes, apparently of Mæonian origin, together with the Mysians, formed the second satrapy, and paid into the royal treasury the yearly sum of 500 talents. (''Herod.'', 3, 90.) Sardis was the residence of the satrap, who appears rather to have been the king’s lieutenant in lower Asia, and superior to the other governors. Lydia, somewhat later, became the principal seat of the power usurped by the younger Cyrus, and, after his overthrow, was committed to the government of his enemy Tissaphernes. (''Xen.'', ''Anab.'', 1, 1.—''Id.'', ''Hist. Gr.'', 1, 5.—''Id. ib.'', 3, 1.) After the death of Alexander we find it subject for a time to Antigonus; then to Achæus, who caused himself to be declared king at",
+   "c2s4": "Sardis, but was subsequently conquered and put to death by Antiochus. (''Polyb.'', 5, 57, 4.) Lydia, after the defeat of the latter sovereign by the Romans at Magnesia, was annexed by them to the dominions of Eumenes. (''Liv.'', 38, 39.) At a later period it formed a principal part of the pro-consular province of Asia (''Plin.'', 5, 29), and still retained its name through all the vicissitudes of the Byzantine empire, when it finally passed under the dominion of the Turks, who now call its northern portion ''Saroukhan'', and the southern ''Aidin''. (''Cramer’s Asia Minor'', vol. 1, p. 413, ''seqq.'')—As regards the question respecting the Lydian origin of the Etrurian civilization, consult the article Hetruria.\n\n{{sc|Lydus}}, I. a son of Atys, from whom Lydia is said by Herodotus to have derived its name. (''Vid.'' Lydia.)—II. Johannes Laurentius, a native of Philadelphia in Lydia (whence his name Lydus), was born A.D. 490. He filled various civil offices in the palace of the Greek"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15124,
+    "output_tokens": 3541,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LYDIA.||LYD}}</noinclude>name which he bears doubtless attaches great respectability to his testimony; but as we have no opportunity of weighing his authenticity on this particular subject, from being unacquainted with the sources whence he drew his information, and also from having no parallel historian with whom to compare his account, it is evident we cannot place such dependance on his Lydian history as on that of Egypt, Babylon, and Persia. Our suspicions, of course, will be increased, if we find that the circumstances he relates are incredible in themselves, and at variance also with other authorities. Time has unfortunately deprived us of the Lydian annals of Xanthus, a native of the country, somewhat anterior to Herodotus, and whose accounts were held in great estimation for accuracy and fidelity by sound judges (''Dion. Hal.'', ''Rom. Ant.'', 1, 30.—''Strab.'', 579, 628, 680, &c.); but from incidental fragments preserved by later writers we are led to infer, that he had frequently adopted traditions materially differing from those which Herodotus followed, and that his history also, as might be expected, contained several important facts unknown to the latter, or which it did not enter into the plan of his work to insert.—The general account which we gather from Herodotus respecting the origin of the Lydian nation, is this: he states that the country known in his time, by the name of Lydia, was previously called Mæonia, and the people Mæones. (''Herodotus'', 1, 7.—''Id.'', 7, 74.) This seems confirmed by Homer, who nowhere mentions the Lydians, but numbers the Mæonian forces among the allies of Priam, and assigns to them a country which is plainly the Lydia of subsequent writers. (''Il.'', 2, 864, ''seqq.'') Herodotus further states, that the name of the Lydians was derived from Lydus, a son of Atys, one of the earliest sovereigns of the country, and in this particular he closely agrees with Dionysius of Halicarnassus, however he may differ from him in other considerable points. But the period to be assigned to this Lydus is a subject likely to baffle for ever the researches of the ablest chronologist. Herodotus informs us, that, after a number of generations, which he does not pretend to reckon, the crown passed from the line of Lydus, son of Atys, to that of Hercules. This hero, it is said, had a son by a slave of Iardanus, who was then apparently sovereign of Lydia; and this son, succeeding to the throne by the command of an oracle, became the author of a new dynasty, which reigned through two-and-twenty generations, and during the space of 505 years. (''Herod.'', 1, 7.) The introduction of the name of Hercules indicates at once that we have shifted our ground from history to mythology and fiction. The doubts and suspicions which now arise are rather increased than lessened on inspecting the list of the lineal descendants of Hercules who reigned at Sardis. Well might Scaliger exclaim with astonishment when he saw the names of Ninus and Belus following almost immediately after that of Hercules their ancestor. (''Scal.'', ''Can. Isagog.'', lib. 3, p. 327.) It has been supposed that these names imply some distant connexion between the Lydian dynasty of the Heraclidæ and the Assyrian empire; and there are some curious traditions preserved, apparently by Xanthus, in his history of Lydia, which go some wav towards supporting this hypothesis. It is probable that the original population of Lydia came from Syria and Palestine, and the Scriptural name of Lud or Ludim may have some connexion with this. In such a case we shall be no longer surprised to find Ninus and Belus among the sovereigns of the country. But whatever connexion may have existed between the Lydians and the nations to the east of the Euphrates, and from whatever quarter the original population may have come, it is evident that the Lydians in the time of Herodotus were no longer the earlier inhabitants of the ancient Mæonia. They had come from Thrace and Macedon with the Phrygians, Carians, and Mysians, and were much intermingled with the Pelasgi, Leleges, Caucones, and other primitive tribes.—We now come to a period when the records of Lydia are more sure and faithful. Candaules, whom the Greeks named Myrsilus, was the last sovereign of the Heraclid dynasty. He was assassinated, as Herodotus relates, by his queen and Gyges. The latter succeeded to the vacant throne, and became the founder of a new line of kings. Under his reign it is probable that the mines of Tmolus and other parts of Lydia were first brought into activity. This would account for the fabulous stories which are related respecting him and his extraordinary wealth. (''Cic.'', ''Off.'', 3, 9.) Under this sovereign, the Lydian empire had already made considerable progress in several districts of Asia Minor. Its sway extended over a great part of Mysia, Troas, and the shores of the Hellespont (''Strabo'', 590), and before his death Gyges had succeeded in annexing to his dominions the cities of Colophon and Magnesia. (''Herod.'', 1, 14.—''Nic. Damasc.'', ''Excerpt.'') After Gyges came, in succession, Ardys, Sadyattes, Alyattes, and Crœsus. With Crœsus ended the line of the Mermnadæ, and Lydia became, on his dethronement, annexed by Cyrus to the Persian empire. (''Vid.'' Crœsus.) The Lydians had previously been a warlike people, but from this time they degenerated totally, and became the most voluptuous and effeminate of men. (''Herod.'', 1, 79.—''Id.'', 1, 155, ''seqq.''—''Athenæus'', 2, p. 515, ''seq.'') They were celebrated for their skill in music and other arts, and are said to have invented games, and to have been the first to coin money. (''Athenæus'', 14, p. 617, 634.—''Id.'', 10, p. 432.—''Herod.'', 1, 94.) The conquest of Lydia, so far from really increasing the power of the Persians, tended rather to weaken it, by softening their manners, and rendering them as effeminate as the subjects of Crœsus; a contagion from which the Ionians had already suffered. The great wealth and fertility of the country have always caused it to be considered the most valuable portion of Asia Minor, and its government was probably the highest mark of distinction and trust which the King of Persia could bestow upon a subject. In the division of the empire made by Darius, the Lydians and some small tribes, apparently of Mæonian origin, together with the Mysians, formed the second satrapy, and paid into the royal treasury the yearly sum of 500 talents. (''Herod.'', 3, 90.) Sardis was the residence of the satrap, who appears rather to have been the king’s lieutenant in lower Asia, and superior to the other governors. Lydia, somewhat later, became the principal seat of the power usurped by the younger Cyrus, and, after his overthrow, was committed to the government of his enemy Tissaphernes. (''Xen.'', ''Anab.'', 1, 1.—''Id.'', ''Hist. Gr.'', 1, 5.—''Id. ib.'', 3, 1.) After the death of Alexander we find it subject for a time to Antigonus; then to Achæus, who caused himself to be declared king at Sardis, but was subsequently conquered and put to death by Antiochus. (''Polyb.'', 5, 57, 4.) Lydia, after the defeat of the latter sovereign by the Romans at Magnesia, was annexed by them to the dominions of Eumenes. (''Liv.'', 38, 39.) At a later period it formed a principal part of the pro-consular province of Asia (''Plin.'', 5, 29), and still retained its name through all the vicissitudes of the Byzantine empire, when it finally passed under the dominion of the Turks, who now call its northern portion ''Saroukhan'', and the southern ''Aidin''. (''Cramer’s Asia Minor'', vol. 1, p. 413, ''seqq.'')—As regards the question respecting the Lydian origin of the Etrurian civilization, consult the article Hetruria.\n\n{{sc|Lydus}}, I. a son of Atys, from whom Lydia is said by Herodotus to have derived its name. (''Vid.'' Lydia.)—II. Johannes Laurentius, a native of Philadelphia in Lydia (whence his name Lydus), was born A.D. 490. He filled various civil offices in the palace of the Greek<noinclude><references/></noinclude>"
+}

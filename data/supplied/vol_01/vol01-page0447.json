@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 447,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n446",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n446",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1443,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2697,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     184,
+     1428,
+     1257
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1257,
+     1428,
+     2335
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2335,
+     1428,
+     3409
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3409,
+     1428,
+     4459
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     204,
+     2697,
+     1258
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     1258,
+     2697,
+     2329
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     2329,
+     2697,
+     3415
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     3415,
+     2697,
+     4459
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DEMOSTHENES.||DEMOSTHENES.}}",
+   "c1s1": "fatigable labour in the acquisition of his art. His enemies, at a subsequent period of his career, attempted to ridicule this extraordinary industry, by remarking that all his arguments “smelt of the lamp,” and they eagerly embraced the opportunity of denying him the possession of natural talents. A malicious opinion like this would easily find credit; and, in fact, a similar mistake is very frequently made; for, since it is acknowledged on all hands, that all successful men who are naturally dull must be industrious, the converse of the proposition grows into repute, and it is inferred that all men who are industrious must necessarily be dull. The accusation against Demosthenes seems to have rested chiefly on his known reluctance to speak without preparation. The fact is, that, though he could exert the talent of extemporaneous speaking, he avoided rather than sought such occasions, partly from deference to his audience, and partly from apprehending the possibility of a failure. Plutarch, who mentions",
+   "c1s2": "this reluctance of the orator, speaks at the same time of the great merit of his extemporaneous effusions.—Demosthenes reappeared in public, after the rigorous discipline of private study, at the age of 25 years, and pronounced two orations against Leptines, the author of a law which imposed on every citizen of Athens, except the descendants of Harmodius and Aristogiton, the exercise of certain burdensome functions. The second of these discourses, entitled “''Of Immunities'',” is regarded as one of his happiest efforts. After this he became much engaged with the business of the bar, and these professional labours, added to the scanty portion of his patrimony which he had recovered from his guardians, appear to have formed his only means of support. But, whatever may have been the distinction and the advantages which Demosthenes acquired by his practice at the bar, his principal glory is derived from his political discourses. At the period when he engaged in public affairs, the state was a mere wreck. Public spirit was at the lowest ebb; the",
+   "c1s3": "laws had lost their authority, the austerity of early manners had yielded to the inroads of luxury, activity to indolence, probity to venality, and the people were far advanced upon the route which conducts a nation to irremediable servitude. Of the virtues of their forefathers there remained to the Athenians naught save an attachment, carried almost to enthusiasm, for their native soil, for that country the possession of which had been contested even by the gods. On the slightest occasion this feeling of patriotism was sure to display itself; thanks to this sentiment, the people of Athens were still capable of making the most strenuous efforts for the preservation of their freedom. No one knew better than Demosthenes the art of exciting and keeping alive this enthusiasm. His penetration enabled him easily to divine the ambitious plans of Philip of Macedon, from the very outset of that monarch’s operations, and he resolved to counteract them. His whole public career, indeed, had but one object in view, and that was, war with Philip. For the space of fourteen",
+   "c1s4": "years did this monarch find the Athenian orator continually in his path, and every attempt proved unavailing to corrupt so formidable an adversary. These fourteen years, which immediately preceded the fall of Grecian freedom, constitute the brightest period in the history of Demosthenes. And yet his courage was political rather than military. At Chæronea he fled from the field of battle, though in the Athenian assembly no private apprehensions could check his eloquence or influence his conduct. But, though overpowered in the contest with the enemy of Athenian independence, he received after his defeat the most glorious recompense, which, in accordance with Grecian customs, a grateful country could bestow upon a virtuous son. Athens decreed him a crown of gold. The reward was opposed by Æschines. The combat of eloquence which arose between the two orators, attracted to Athens an",
+   "c2s1": "immense concourse of spectators. Demosthenes triumphed, and his antagonist, not having received the fifth part of the votes, was, in conformity with the existing law, compelled to retire into exile. A short time after this splendid victory, Demosthenes was condemned for having suffered himself to be bribed by Harpalus, a Macedonian governor, who, dreading the anger of Alexander, had come to Athens to hide there the fruit of his extortion and rapine, and had bargained with the popular leaders of the day for the protection of the republic. Demosthenes, having escaped from imprisonment, fled to Ægina, whence he could behold the shores of his beloved country, and earnestly and constantly protested his innocence. After the death of Alexander he was restored, and his entry into Athens was marked by every demonstration of joy. A new league was formed among the Grecian cities against the Macedonians, and Demosthenes was the soul of it. But the confederacy was broken up by",
+   "c2s2": "Antipater, and the death of the orator was decreed. He retired thereupon from Athens to the island of Calauria, off the coast of Argolis, and, being still pursued by the satellites of Antipater, terminated his life there by poison, in the temple of Neptune, at the age of above sixty years.—Before the time of Demosthenes there existed three distinct styles of eloquence: that of Lysias, mild and persuasive, quietly engaged the attention, and won the assent of an audience; that of Thucydides, bold and animated, awakened the feelings and powerfully forced conviction on the mind; while that of Isocrates was, as it were, a combination of the two former. Demosthenes can scarcely be said to have proposed any individual as a model, although he bestowed so much untiring labour on the historian of the Peloponnesian war. He rather culled all that was valuable from the various styles of his great predecessors, working them up, and blending them into one harmonious whole: not, however, that there is such a uniformity or mannerism in his works as prevents",
+   "c2s3": "him from applying himself with versatility to a variety of subjects; on the contrary, he seems to have had the power of carrying each individual style to perfection, and of adapting himself with equal excellence to each successive topic. In the general structure of many of his sentences, he resembles Thucydides; but he is more simple and perspicuous, and better calculated to be quickly comprehended by an audience. On the other hand, his clearness in narration, his elegance and purity of diction, and (to borrow a metaphor from a sister art) his correct keeping, remind the reader of Lysias. But the argumentative parts of the speeches of Lysias are often deficient in vigour; whereas earnestness, power, zeal, rapidity, and passion, all exemplified in plain, unornamented language, and a strain of close, business-like reasoning, are the distinctive characteristics of Demosthenes. The general tone of his oratory, indeed, was admirably adapted to an Athenian audience, constituted as it was of those whose habits of life were mechanical, and of those whom ambition or taste had",
+   "c2s4": "led to the cultivation of literature. The former were captivated by sheer sense, urged with masculine force and inextinguishable spirit, and by the forcible application of plain truths; and yet there was enough of grace and variety to please more learned and fastidious auditors. “His style,” as Hume well observes, “is rapid harmony, exactly adjusted to the sense: it is vehement reasoning, without any appearance of art: it is disdain, anger, boldness, freedom, involved in a continued stream of argument; and, of all human productions, the orations of Demosthenes present to us the models which approach the nearest to perfection.” Another very remarkable excellence of Demosthenes is the collocation of his words. The arrangement of sentences in such a manner that their cadences should be harmonious, and, to a certain degree, rhythmical, was a study much in use among the great masters of Gre-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15863,
+    "output_tokens": 2663,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DEMOSTHENES.||DEMOSTHENES.}}</noinclude>fatigable labour in the acquisition of his art. His enemies, at a subsequent period of his career, attempted to ridicule this extraordinary industry, by remarking that all his arguments “smelt of the lamp,” and they eagerly embraced the opportunity of denying him the possession of natural talents. A malicious opinion like this would easily find credit; and, in fact, a similar mistake is very frequently made; for, since it is acknowledged on all hands, that all successful men who are naturally dull must be industrious, the converse of the proposition grows into repute, and it is inferred that all men who are industrious must necessarily be dull. The accusation against Demosthenes seems to have rested chiefly on his known reluctance to speak without preparation. The fact is, that, though he could exert the talent of extemporaneous speaking, he avoided rather than sought such occasions, partly from deference to his audience, and partly from apprehending the possibility of a failure. Plutarch, who mentions this reluctance of the orator, speaks at the same time of the great merit of his extemporaneous effusions.—Demosthenes reappeared in public, after the rigorous discipline of private study, at the age of 25 years, and pronounced two orations against Leptines, the author of a law which imposed on every citizen of Athens, except the descendants of Harmodius and Aristogiton, the exercise of certain burdensome functions. The second of these discourses, entitled “''Of Immunities'',” is regarded as one of his happiest efforts. After this he became much engaged with the business of the bar, and these professional labours, added to the scanty portion of his patrimony which he had recovered from his guardians, appear to have formed his only means of support. But, whatever may have been the distinction and the advantages which Demosthenes acquired by his practice at the bar, his principal glory is derived from his political discourses. At the period when he engaged in public affairs, the state was a mere wreck. Public spirit was at the lowest ebb; the laws had lost their authority, the austerity of early manners had yielded to the inroads of luxury, activity to indolence, probity to venality, and the people were far advanced upon the route which conducts a nation to irremediable servitude. Of the virtues of their forefathers there remained to the Athenians naught save an attachment, carried almost to enthusiasm, for their native soil, for that country the possession of which had been contested even by the gods. On the slightest occasion this feeling of patriotism was sure to display itself; thanks to this sentiment, the people of Athens were still capable of making the most strenuous efforts for the preservation of their freedom. No one knew better than Demosthenes the art of exciting and keeping alive this enthusiasm. His penetration enabled him easily to divine the ambitious plans of Philip of Macedon, from the very outset of that monarch’s operations, and he resolved to counteract them. His whole public career, indeed, had but one object in view, and that was, war with Philip. For the space of fourteen years did this monarch find the Athenian orator continually in his path, and every attempt proved unavailing to corrupt so formidable an adversary. These fourteen years, which immediately preceded the fall of Grecian freedom, constitute the brightest period in the history of Demosthenes. And yet his courage was political rather than military. At Chæronea he fled from the field of battle, though in the Athenian assembly no private apprehensions could check his eloquence or influence his conduct. But, though overpowered in the contest with the enemy of Athenian independence, he received after his defeat the most glorious recompense, which, in accordance with Grecian customs, a grateful country could bestow upon a virtuous son. Athens decreed him a crown of gold. The reward was opposed by Æschines. The combat of eloquence which arose between the two orators, attracted to Athens an immense concourse of spectators. Demosthenes triumphed, and his antagonist, not having received the fifth part of the votes, was, in conformity with the existing law, compelled to retire into exile. A short time after this splendid victory, Demosthenes was condemned for having suffered himself to be bribed by Harpalus, a Macedonian governor, who, dreading the anger of Alexander, had come to Athens to hide there the fruit of his extortion and rapine, and had bargained with the popular leaders of the day for the protection of the republic. Demosthenes, having escaped from imprisonment, fled to Ægina, whence he could behold the shores of his beloved country, and earnestly and constantly protested his innocence. After the death of Alexander he was restored, and his entry into Athens was marked by every demonstration of joy. A new league was formed among the Grecian cities against the Macedonians, and Demosthenes was the soul of it. But the confederacy was broken up by Antipater, and the death of the orator was decreed. He retired thereupon from Athens to the island of Calauria, off the coast of Argolis, and, being still pursued by the satellites of Antipater, terminated his life there by poison, in the temple of Neptune, at the age of above sixty years.—Before the time of Demosthenes there existed three distinct styles of eloquence: that of Lysias, mild and persuasive, quietly engaged the attention, and won the assent of an audience; that of Thucydides, bold and animated, awakened the feelings and powerfully forced conviction on the mind; while that of Isocrates was, as it were, a combination of the two former. Demosthenes can scarcely be said to have proposed any individual as a model, although he bestowed so much untiring labour on the historian of the Peloponnesian war. He rather culled all that was valuable from the various styles of his great predecessors, working them up, and blending them into one harmonious whole: not, however, that there is such a uniformity or mannerism in his works as prevents him from applying himself with versatility to a variety of subjects; on the contrary, he seems to have had the power of carrying each individual style to perfection, and of adapting himself with equal excellence to each successive topic. In the general structure of many of his sentences, he resembles Thucydides; but he is more simple and perspicuous, and better calculated to be quickly comprehended by an audience. On the other hand, his clearness in narration, his elegance and purity of diction, and (to borrow a metaphor from a sister art) his correct keeping, remind the reader of Lysias. But the argumentative parts of the speeches of Lysias are often deficient in vigour; whereas earnestness, power, zeal, rapidity, and passion, all exemplified in plain, unornamented language, and a strain of close, business-like reasoning, are the distinctive characteristics of Demosthenes. The general tone of his oratory, indeed, was admirably adapted to an Athenian audience, constituted as it was of those whose habits of life were mechanical, and of those whom ambition or taste had led to the cultivation of literature. The former were captivated by sheer sense, urged with masculine force and inextinguishable spirit, and by the forcible application of plain truths; and yet there was enough of grace and variety to please more learned and fastidious auditors. “His style,” as Hume well observes, “is rapid harmony, exactly adjusted to the sense: it is vehement reasoning, without any appearance of art: it is disdain, anger, boldness, freedom, involved in a continued stream of argument; and, of all human productions, the orations of Demosthenes present to us the models which approach the nearest to perfection.” Another very remarkable excellence of Demosthenes is the collocation of his words. The arrangement of sentences in such a manner that their cadences should be harmonious, and, to a certain degree, rhythmical, was a study much in use among the great masters of Gre-<noinclude><references/></noinclude>"
+}

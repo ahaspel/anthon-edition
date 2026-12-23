@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 445,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n444",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n444",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1398,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2621,
+     193
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     178,
+     1411,
+     977
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     977,
+     1411,
+     1837
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1837,
+     1411,
+     2918
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2918,
+     1411,
+     3944
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3944,
+     1411,
+     4356
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     193,
+     2621,
+     1291
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     1291,
+     2621,
+     1839
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     1839,
+     2621,
+     2922
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     2922,
+     2621,
+     3519
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     3519,
+     2621,
+     4356
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DEM||DEMOCRITUS.}}",
+   "c1s1": "appears to have contained also “''a Life of Aristides.''” We have said that the works of Demetrius are lost: there exists, it is true, under his name “''A Treatise on Elocution''” (περὶ Ἑρμηνείας), a work full of ingenious observations; but critics agree in making it of later origin. It appears that the copyists have confounded Demetrius Phalereus with Demetrius of Alexandrea, who flourished under Marcus Aurelius, and was, perhaps, the author of the work in question. Besides the treatise on Elocution, there exists a small work ''On the Apophthegms of the Seven Sages'', which Stobæus has inserted in his third discourse, as being the production of Demetrius Phalereus.—The best editions of the treatise on Elocution are, that of Gale, ''Oxon.'', 1676,",
+   "c1s2": "8vo, re-edited by Fischer, ''Lips.'', 1773, 8vo, and that of J. G. Schneider, ''Alten.'', 1779, 8vo. This last is printed with but little care; yet it is critical, and supplied with an excellent commentary. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 241, ''seqq.'')—IX. A Cynic philosopher, who flourished at Corinth in the first century. During the reign of Caligula, he taught philosophy at Rome, where he obtained the highest reputation for wisdom and virtue. He was banished from Rome in the time of Nero, for his free censure of public manners. After the death of this emperor he returned to Rome; but the boldness of his language soon offended Vespasian, and again subjected him to the punishment of exile. Apollonius, with whom he had contracted a friendship, prevailed on Titus to recall him; but under Domitian he shared the common fate of",
+   "c1s3": "philosophers, and withdrew to Puteoli. Seneca, who was intimately acquainted with him, speaks in the highest terms of his masculine eloquence, sound judgment, intrepid fortitude, and inflexible integrity. (''Seneca'', ''de Vit. Beat.'', 25.)\n\n{{sc|Democēdes}}, a celebrated physician of Crotona, son of Calliphon, and intimate with Polycrates. He was carried as a prisoner from Samos to Darius, king of Persia, where he acquired great riches and much reputation by two cures which he performed, one on the king, and the other on Atossa. Always desirous of returning to his native country, he pretended to enter into the views and interests of the Persians, and procured himself to be sent with some nobles to explore the coast of Greece, and to ascertain in what parts it might be attacked with the greatest probability of success. Stopping at Tarentum, the Persians were seized as spies, and Democedes escaped to Crotona, whither the Persians followed him, and demanded, but in vain, that he should be restored. He settled there, and",
+   "c1s4": "married the daughter of Milo. (''Ælian'', ''V. H.'', 8, 18.—''Herodot.'', 3, 124, &c.)\n\n{{sc|Democrĭtus}}, a celebrated philosopher, born at Abdera, about 490 or 494 B.C., but according to some, 460 or 470 B.C. His father was a man of noble family and of great wealth, and contributed largely towards the entertainment of the army of Xerxes, on his return to Asia. As a reward for this service, the Persian monarch made him and the other Abderites rich presents, and left among them several Chaldæan Magi. Democritus, according to Diogenes Laertius, was instructed by these Eastern sages in astronomy and theology. After the death of his father, he determined to travel in search of wisdom; and devoted to this purpose the portion which fell to him, amounting to one hundred talents. He is said to have visited Egypt and Ethiopia, the Persian Magi, and, according to some, even the Gymnosophists of India. Whether, in the course of his travels, he visited Athens or attended",
+   "c1s5": "upon Anaxagoras, is uncertain. There can be little doubt, however, that, during some part of his life, he was instructed in the Pythagorean school, and particularly that he was a disciple of Leucippus. After a long course of years thus spent in travelling, Democritus returned to Abdera, richly stored with the treasures of philosophy, but destitute even of the necessary",
+   "c2s1": "means of subsistence. His brother Damosis, however, received him kindly, and liberally supplied all his wants. It was a law in Abdera, that whoever should waste his patrimony, should be deprived of the rites of sepulture. Democritus, desiring to avoid this disgrace, gave public lectures to the people, chiefly from his larger ''Diacosmus'', the most valuable of his writings; in return, he received from his hearers many valuable presents, and other testimonies of respect, which relieved him from all apprehension of suffering public censure as a spendthrift. Democritus, by his learning and wisdom, and especially by his acquaintance with natural phenomena, acquired great fame, and excited much admiration among the ignorant Abderites. By giving previous notices of unexpected changes in the weather, and by other artifices, he had the address to make them believe that he possessed a power of predicting future events, and they not only looked upon him as something more than mortal, but even proposed to invest him with the direction of their public affairs.",
+   "c2s2": "From inclination and habit, however, he preferred a contemplative to an active life, and therefore declined these public honours, and passed the remainder of his days in solitude. It is said that from this time he spent his days and nights in caverns and sepulchres; and some even relate, that, in order to be more perfectly master of his intellectual faculties, he deprived himself, by means of a burning-glass, of the organs of sight. The story, however, is utterly incredible, since the writers who mention it affirm that Democritus",
+   "c2s3": "employed his leisure in writing books, and in dissecting the bodies of animals, neither of which could well have been effected without eyes. Nor is greater credit due to the tale that Democritus spent his leisure hours in chemical researches after the philosopher’s stone, the dream of a later age; or to the story of his conversation with Hippocrates, grounded upon letters which are said to have passed between the father of medicine and the people of Abdera, on the supposed madness of Democritus, but which are so evidently spurious that it would require the credulity of the Abderites themselves to suppose them genuine. The only reasonable conclusion that can be drawn from these and other marvellous tales, is, that Democritus was, what he is commonly represented to have been, a man of lofty genius and penetrating judgment, who, by a long course of study and observation, became an eminent master of speculative and physical science; the natural consequence of which was, that, like Roger Bacon in a later period, he astonished and imposed",
+   "c2s4": "upon his ignorant and credulous countrymen. Petronius relates, that he was perfectly acquainted with the virtues of herbs, plants, and stones, and that he spent his life in making experiments upon natural bodies.—Democritus has been commonly known under the appellation of “''The Laughing Philosopher'';” and it is gravely related by Seneca (''De Ira'', 2, 10.—''De Tranq.'', 15), that he never appeared in public without expressing his contempt of the follies of mankind by laughter. But this account is wholly inconsistent with what has been related concerning his fondness for a",
+   "c2s5": "life of gloomy solitude and profound contemplation; and with the strength and elevation of mind which his philosophical researches must have required, and which are ascribed to him by the general voice of antiquity. Thus much, however, may be easily admitted on the credit of Ælian (''V. H.'', 4, 20) and Lucian (''Vit. Auct.'', vol. 3, p. 112, ''ed. Bip.''), that a man so superior to the generality of his contemporaries, and whose lot it was to live among a race of men who were stupid to a proverb, might frequently treat their follies with ridicule and contempt. Accordingly, we find that, among his fellow-citizens, he obtained the appellation of γελασῖνος, or the “''Derider''.” Democritus appears to have been in his morals chaste and temperate; and his sobriety was repaid by a healthy old age. He lived and en-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15269,
+    "output_tokens": 3405,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DEM||DEMOCRITUS.}}</noinclude>appears to have contained also “''a Life of Aristides.''” We have said that the works of Demetrius are lost: there exists, it is true, under his name “''A Treatise on Elocution''” (περὶ Ἑρμηνείας), a work full of ingenious observations; but critics agree in making it of later origin. It appears that the copyists have confounded Demetrius Phalereus with Demetrius of Alexandrea, who flourished under Marcus Aurelius, and was, perhaps, the author of the work in question. Besides the treatise on Elocution, there exists a small work ''On the Apophthegms of the Seven Sages'', which Stobæus has inserted in his third discourse, as being the production of Demetrius Phalereus.—The best editions of the treatise on Elocution are, that of Gale, ''Oxon.'', 1676, 8vo, re-edited by Fischer, ''Lips.'', 1773, 8vo, and that of J. G. Schneider, ''Alten.'', 1779, 8vo. This last is printed with but little care; yet it is critical, and supplied with an excellent commentary. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 241, ''seqq.'')—IX. A Cynic philosopher, who flourished at Corinth in the first century. During the reign of Caligula, he taught philosophy at Rome, where he obtained the highest reputation for wisdom and virtue. He was banished from Rome in the time of Nero, for his free censure of public manners. After the death of this emperor he returned to Rome; but the boldness of his language soon offended Vespasian, and again subjected him to the punishment of exile. Apollonius, with whom he had contracted a friendship, prevailed on Titus to recall him; but under Domitian he shared the common fate of philosophers, and withdrew to Puteoli. Seneca, who was intimately acquainted with him, speaks in the highest terms of his masculine eloquence, sound judgment, intrepid fortitude, and inflexible integrity. (''Seneca'', ''de Vit. Beat.'', 25.)\n\n{{sc|Democēdes}}, a celebrated physician of Crotona, son of Calliphon, and intimate with Polycrates. He was carried as a prisoner from Samos to Darius, king of Persia, where he acquired great riches and much reputation by two cures which he performed, one on the king, and the other on Atossa. Always desirous of returning to his native country, he pretended to enter into the views and interests of the Persians, and procured himself to be sent with some nobles to explore the coast of Greece, and to ascertain in what parts it might be attacked with the greatest probability of success. Stopping at Tarentum, the Persians were seized as spies, and Democedes escaped to Crotona, whither the Persians followed him, and demanded, but in vain, that he should be restored. He settled there, and married the daughter of Milo. (''Ælian'', ''V. H.'', 8, 18.—''Herodot.'', 3, 124, &c.)\n\n{{sc|Democrĭtus}}, a celebrated philosopher, born at Abdera, about 490 or 494 B.C., but according to some, 460 or 470 B.C. His father was a man of noble family and of great wealth, and contributed largely towards the entertainment of the army of Xerxes, on his return to Asia. As a reward for this service, the Persian monarch made him and the other Abderites rich presents, and left among them several Chaldæan Magi. Democritus, according to Diogenes Laertius, was instructed by these Eastern sages in astronomy and theology. After the death of his father, he determined to travel in search of wisdom; and devoted to this purpose the portion which fell to him, amounting to one hundred talents. He is said to have visited Egypt and Ethiopia, the Persian Magi, and, according to some, even the Gymnosophists of India. Whether, in the course of his travels, he visited Athens or attended upon Anaxagoras, is uncertain. There can be little doubt, however, that, during some part of his life, he was instructed in the Pythagorean school, and particularly that he was a disciple of Leucippus. After a long course of years thus spent in travelling, Democritus returned to Abdera, richly stored with the treasures of philosophy, but destitute even of the necessary means of subsistence. His brother Damosis, however, received him kindly, and liberally supplied all his wants. It was a law in Abdera, that whoever should waste his patrimony, should be deprived of the rites of sepulture. Democritus, desiring to avoid this disgrace, gave public lectures to the people, chiefly from his larger ''Diacosmus'', the most valuable of his writings; in return, he received from his hearers many valuable presents, and other testimonies of respect, which relieved him from all apprehension of suffering public censure as a spendthrift. Democritus, by his learning and wisdom, and especially by his acquaintance with natural phenomena, acquired great fame, and excited much admiration among the ignorant Abderites. By giving previous notices of unexpected changes in the weather, and by other artifices, he had the address to make them believe that he possessed a power of predicting future events, and they not only looked upon him as something more than mortal, but even proposed to invest him with the direction of their public affairs. From inclination and habit, however, he preferred a contemplative to an active life, and therefore declined these public honours, and passed the remainder of his days in solitude. It is said that from this time he spent his days and nights in caverns and sepulchres; and some even relate, that, in order to be more perfectly master of his intellectual faculties, he deprived himself, by means of a burning-glass, of the organs of sight. The story, however, is utterly incredible, since the writers who mention it affirm that Democritus employed his leisure in writing books, and in dissecting the bodies of animals, neither of which could well have been effected without eyes. Nor is greater credit due to the tale that Democritus spent his leisure hours in chemical researches after the philosopher’s stone, the dream of a later age; or to the story of his conversation with Hippocrates, grounded upon letters which are said to have passed between the father of medicine and the people of Abdera, on the supposed madness of Democritus, but which are so evidently spurious that it would require the credulity of the Abderites themselves to suppose them genuine. The only reasonable conclusion that can be drawn from these and other marvellous tales, is, that Democritus was, what he is commonly represented to have been, a man of lofty genius and penetrating judgment, who, by a long course of study and observation, became an eminent master of speculative and physical science; the natural consequence of which was, that, like Roger Bacon in a later period, he astonished and imposed upon his ignorant and credulous countrymen. Petronius relates, that he was perfectly acquainted with the virtues of herbs, plants, and stones, and that he spent his life in making experiments upon natural bodies.—Democritus has been commonly known under the appellation of “''The Laughing Philosopher'';” and it is gravely related by Seneca (''De Ira'', 2, 10.—''De Tranq.'', 15), that he never appeared in public without expressing his contempt of the follies of mankind by laughter. But this account is wholly inconsistent with what has been related concerning his fondness for a life of gloomy solitude and profound contemplation; and with the strength and elevation of mind which his philosophical researches must have required, and which are ascribed to him by the general voice of antiquity. Thus much, however, may be easily admitted on the credit of Ælian (''V. H.'', 4, 20) and Lucian (''Vit. Auct.'', vol. 3, p. 112, ''ed. Bip.''), that a man so superior to the generality of his contemporaries, and whose lot it was to live among a race of men who were stupid to a proverb, might frequently treat their follies with ridicule and contempt. Accordingly, we find that, among his fellow-citizens, he obtained the appellation of γελασῖνος, or the “''Derider''.” Democritus appears to have been in his morals chaste and temperate; and his sobriety was repaid by a healthy old age. He lived and en-<noinclude><references/></noinclude>"
+}

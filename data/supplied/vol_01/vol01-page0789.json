@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 789,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n788",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n788",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 2630,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2630,
+     197
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     177,
+     1423,
+     1244
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1244,
+     1423,
+     2267
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2267,
+     1423,
+     3234
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3234,
+     1423,
+     4320
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     197,
+     2630,
+     1248
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     1248,
+     2630,
+     2324
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     2324,
+     2630,
+     3394
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     3394,
+     2630,
+     4340
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LYC||LYCURGUS.}}",
+   "c1s1": "pitably received. According to Polybius, they afterward recovered their city, with the aid of the Gortynians, who gave them a place named Diatonium, which they had taken from the Cnosians (23, 15; 24, 53). Strabo also speaks of Lyctus as existing in his time (''Strab.'', 479), and elsewhere he states that it was eighty stadia from the Libyan Sea. (''Strab.'', 476.) The ruins of Lyctus were placed by D’Anville at ''Lassiti;'' but the exact site, according to the latest maps, lies to the northwest of that place, and is called ''Panagia Cardiotissa.'' (''Cramer’s Anc. Greece'', vol. 3, p. 388, ''seqq.'')\n\n{{sc|Lycurgus}}, I. a king of Thrace, who, when Bacchus was passing through his country, assailed him so furiously that the god was obliged to take refuge with Thetis. Bacchus avenged himself by driving Lycurgus mad, and the latter thereupon killed his own son Dryas with a blow of an axe, taking him for a vine-branch. The land became, in consequence, steril;",
+   "c1s2": "and his subjects, having been informed by an oracle that it would not regain its fertility until the monarch was put to death, bound Lycurgus, and left him on Mount Pangæus, where he was destroyed by wild horses. (''Apollod.'', 3, 5, 1.)—II. An Athenian orator, was one of the warmest supporters of the democratical party in the contest with Philip of Macedon. The time of his birth is uncertain, but he was older than Demosthenes (''Liban.'', ''Arg. Aristogit.''); and if his father was put to death by order of the thirty tyrants (''Vit. X. Orat.'', p. 841, ''B''), he must have been born previous to B.C. 404. But the words of the biographer are, as Clinton has justly remarked, ambiguous (''Fast. Hell.'', vol. 2, p. 151), and may imply that it was his grandfather who was put to death by the thirty. Lycurgus is said to have derived instruction from Plato and Isocrates. He took an active part in the management of public affairs, and was one of the Athenian ambassadors who succeeded (B.C. 343) in",
+   "c1s3": "counteracting the designs of Philip against Ambracia and the Peloponnesus. (''Demosth.'', ''Phil.'', 3, p. 129, ''ed. Reiske.'') He filled the office of treasurer of the public revenue for three periods of five years, that is, according to the ancient idiom, twelve years (''Diod. Sic.'', 16, 88); and was noted for the integrity and ability with which he discharged the duties of his office. Böckh (''Public Econ. of Athens'', vol. 2, p. 183, ''Eng. trans.'') considers that Lycurgus was the only statesman of antiquity who had a real knowledge of the management of finance. He raised the revenue to twelve hundred talents, and also erected, during his administration, many public buildings, and completed the docks, the armory, the theatre of Bacchus, and the Panathenaic course. So great confidence was placed in the honesty of Lycurgus, that many citizens confided to his custody large sums; and, shortly before his death, he had the accounts of his public ad-",
+   "c1s4": "ministration engraved on stone, and set up in a part of the wrestling-school. An inscription, preserved to the present day, containing some accounts of a manager of the public revenue, is supposed by Böckh to be a part of the accounts of Lycurgus. (''Publ. Econ. of Ath.'', vol. 1, p. 264.—''Corp. Inscript. Græc.'', vol. 1, p. 250, No. 157.) After the battle of Chæronea (B.C. 388), Lycurgus conducted the accusation against the Athenian general Lysicles. He was one of the orators demanded by Alexander after the destruction of Thebes (B.C. 335). He died about B.C. 323, and was buried in the Academia. (''Pausan.'', 1, 29, 15.) Fifteen years after his death, upon the ascendancy of the democratical party, a decree was passed by the Athenian people that public honours should be paid to Lycurgus; a brazen statue of him was erected in the Ceramicus, which was seen by Pausanias (1, 8, 3), and the representative of his family was allowed the privilege of dining in the Prytaneum. This decree, which was proposed by Stratocles, has come down to us at the end of the “Lives",
+   "c2s1": "of the Ten Orators.” Lycurgus is said to have published fifteen orations (''Vit. X. Orat.'', p. 843, ''C.''—''Phot.'', ''Cod.'', 268), of which only one has come down to us. This oration, which was delivered B.C. 330, is an accusation of Leocrates (Κατὰ Λεωκράτους), an Athenian citizen, for abandoning Athens after the battle of Chæronea, and settling in another Grecian state. The eloquence of Lycurgus is greatly praised by Diodorus Siculus (16, 88), but is justly characterized by Dionysius of Halicarnassus as deficient in ease and elegance (vol. 5, p. 433, ''ed. Reiske''). The best editions of Lycurgus are, by Taylor, who published it with the oration of Demosthenes against Midias, ''Cantab.'', 1743, 8vo; Osann, ''Jen.'', 1821, 8vo; Pinzger, ''Lips.'', 1824, 8vo; and Blume, ''Sund.'', 1828, 8vo.—The best text, however, is that of Bekker, in his “Oratores Attici.” The oration of Lycurgus is also found in the collections of Reiske and Dobson. (''Encycl. Us. Knowl.'', vol. 14, p. 212.—''Hoffmann'', ''Lex. Biblio-''",
+   "c2s2": "''græph.'', vol. 3, p. 68, ''seq.'')—III. A celebrated Spartan lawgiver, generally supposed to have been the son of King Eunomus. The poet Simonides, however, following a different genealogy, called him the son of Prytanis, who is commonly believed to have been the father of Eunomus. The chronological discrepances in the accounts of Lycurgus, which struck Plutarch as singularly great, do not, on closer inspection, appear very considerable. Xenophon, indeed, in a passage where it is his object to magnify the antiquity of the laws of Sparta, mentions a tradition or opinion, that Lycurgus was a contemporary of the Heraclidæ. (''Rep. Lac.'', 10, 8.) This, however, ought not, perhaps, to be interpreted more literally than the language of Aristotle in one of his extant works, where he might seem to suppose that the lawgiver lived after the close of the Messenian wars. (''Polit.'', 2, 9.) The great mass of evidence, including that of Aristotle and Thucydides, fixes his legislation in the ninth century before our era; and the variations within this period, if",
+   "c2s3": "not merely apparent, are unimportant.—But to return to the immediate history of Lycurgus. Eunomus, his father, is said to have been killed in a fray which he was endeavouring to quell, and was succeeded by his eldest son Polydectes, who, shortly after, dying childless, left his brother Lycurgus apparently entitled to the crown. But, as his brother’s widow was soon discovered to be pregnant, he declared his purpose of resigning his dignity if she should give birth to an heir. The ambitious queen, however, if we may believe a piece of court-scandal reported by Plutarch, put his virtue to a severe test. She secretly sent proposals to him, of securing him on the throne, on condition of sharing it with him, by destroying the embryo hopes of Sparta. Stifling his indignation, he affected to embrace her offer; but, as if tender of her health, bade her do no violence to the course of nature: “The infant, when born, might be easily despatched.” As the time drew near, he placed trusty attendants around her person, with orders, if she should be delivered of a son, to",
+   "c2s4": "bring the child immediately to him. He happened to be sitting at table with the magistrates when his servants came in with the newborn prince. Taking the infant from their arms, he placed it on the royal seat, and, in the presence of the company, proclaimed it King of Sparta, and named it Charilaus, to express the joy which the event diffused among the people. Though proof against so strong a temptation as that which has just been described, Lycurgus nevertheless had the weakness, it seems, to shrink from a vile suspicion. Alarmed lest the calumnies propagated by the incensed queen-mother and her kinsmen, who charged him with a design against the life of his nephew, might chance to be seemingly confirmed by the untimely death of Charilaus, he determined, instead of staying to exercise his authority for the benefit of the young king and of the state, to withdraw beyond the reach of slander"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15124,
+    "output_tokens": 3578,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LYC||LYCURGUS.}}</noinclude>pitably received. According to Polybius, they afterward recovered their city, with the aid of the Gortynians, who gave them a place named Diatonium, which they had taken from the Cnosians (23, 15; 24, 53). Strabo also speaks of Lyctus as existing in his time (''Strab.'', 479), and elsewhere he states that it was eighty stadia from the Libyan Sea. (''Strab.'', 476.) The ruins of Lyctus were placed by D’Anville at ''Lassiti;'' but the exact site, according to the latest maps, lies to the northwest of that place, and is called ''Panagia Cardiotissa.'' (''Cramer’s Anc. Greece'', vol. 3, p. 388, ''seqq.'')\n\n{{sc|Lycurgus}}, I. a king of Thrace, who, when Bacchus was passing through his country, assailed him so furiously that the god was obliged to take refuge with Thetis. Bacchus avenged himself by driving Lycurgus mad, and the latter thereupon killed his own son Dryas with a blow of an axe, taking him for a vine-branch. The land became, in consequence, steril; and his subjects, having been informed by an oracle that it would not regain its fertility until the monarch was put to death, bound Lycurgus, and left him on Mount Pangæus, where he was destroyed by wild horses. (''Apollod.'', 3, 5, 1.)—II. An Athenian orator, was one of the warmest supporters of the democratical party in the contest with Philip of Macedon. The time of his birth is uncertain, but he was older than Demosthenes (''Liban.'', ''Arg. Aristogit.''); and if his father was put to death by order of the thirty tyrants (''Vit. X. Orat.'', p. 841, ''B''), he must have been born previous to B.C. 404. But the words of the biographer are, as Clinton has justly remarked, ambiguous (''Fast. Hell.'', vol. 2, p. 151), and may imply that it was his grandfather who was put to death by the thirty. Lycurgus is said to have derived instruction from Plato and Isocrates. He took an active part in the management of public affairs, and was one of the Athenian ambassadors who succeeded (B.C. 343) in counteracting the designs of Philip against Ambracia and the Peloponnesus. (''Demosth.'', ''Phil.'', 3, p. 129, ''ed. Reiske.'') He filled the office of treasurer of the public revenue for three periods of five years, that is, according to the ancient idiom, twelve years (''Diod. Sic.'', 16, 88); and was noted for the integrity and ability with which he discharged the duties of his office. Böckh (''Public Econ. of Athens'', vol. 2, p. 183, ''Eng. trans.'') considers that Lycurgus was the only statesman of antiquity who had a real knowledge of the management of finance. He raised the revenue to twelve hundred talents, and also erected, during his administration, many public buildings, and completed the docks, the armory, the theatre of Bacchus, and the Panathenaic course. So great confidence was placed in the honesty of Lycurgus, that many citizens confided to his custody large sums; and, shortly before his death, he had the accounts of his public administration engraved on stone, and set up in a part of the wrestling-school. An inscription, preserved to the present day, containing some accounts of a manager of the public revenue, is supposed by Böckh to be a part of the accounts of Lycurgus. (''Publ. Econ. of Ath.'', vol. 1, p. 264.—''Corp. Inscript. Græc.'', vol. 1, p. 250, No. 157.) After the battle of Chæronea (B.C. 388), Lycurgus conducted the accusation against the Athenian general Lysicles. He was one of the orators demanded by Alexander after the destruction of Thebes (B.C. 335). He died about B.C. 323, and was buried in the Academia. (''Pausan.'', 1, 29, 15.) Fifteen years after his death, upon the ascendancy of the democratical party, a decree was passed by the Athenian people that public honours should be paid to Lycurgus; a brazen statue of him was erected in the Ceramicus, which was seen by Pausanias (1, 8, 3), and the representative of his family was allowed the privilege of dining in the Prytaneum. This decree, which was proposed by Stratocles, has come down to us at the end of the “Lives of the Ten Orators.” Lycurgus is said to have published fifteen orations (''Vit. X. Orat.'', p. 843, ''C.''—''Phot.'', ''Cod.'', 268), of which only one has come down to us. This oration, which was delivered B.C. 330, is an accusation of Leocrates (Κατὰ Λεωκράτους), an Athenian citizen, for abandoning Athens after the battle of Chæronea, and settling in another Grecian state. The eloquence of Lycurgus is greatly praised by Diodorus Siculus (16, 88), but is justly characterized by Dionysius of Halicarnassus as deficient in ease and elegance (vol. 5, p. 433, ''ed. Reiske''). The best editions of Lycurgus are, by Taylor, who published it with the oration of Demosthenes against Midias, ''Cantab.'', 1743, 8vo; Osann, ''Jen.'', 1821, 8vo; Pinzger, ''Lips.'', 1824, 8vo; and Blume, ''Sund.'', 1828, 8vo.—The best text, however, is that of Bekker, in his “Oratores Attici.” The oration of Lycurgus is also found in the collections of Reiske and Dobson. (''Encycl. Us. Knowl.'', vol. 14, p. 212.—''Hoffmann'', ''Lex. Bibliogræph.'', vol. 3, p. 68, ''seq.'')—III. A celebrated Spartan lawgiver, generally supposed to have been the son of King Eunomus. The poet Simonides, however, following a different genealogy, called him the son of Prytanis, who is commonly believed to have been the father of Eunomus. The chronological discrepances in the accounts of Lycurgus, which struck Plutarch as singularly great, do not, on closer inspection, appear very considerable. Xenophon, indeed, in a passage where it is his object to magnify the antiquity of the laws of Sparta, mentions a tradition or opinion, that Lycurgus was a contemporary of the Heraclidæ. (''Rep. Lac.'', 10, 8.) This, however, ought not, perhaps, to be interpreted more literally than the language of Aristotle in one of his extant works, where he might seem to suppose that the lawgiver lived after the close of the Messenian wars. (''Polit.'', 2, 9.) The great mass of evidence, including that of Aristotle and Thucydides, fixes his legislation in the ninth century before our era; and the variations within this period, if not merely apparent, are unimportant.—But to return to the immediate history of Lycurgus. Eunomus, his father, is said to have been killed in a fray which he was endeavouring to quell, and was succeeded by his eldest son Polydectes, who, shortly after, dying childless, left his brother Lycurgus apparently entitled to the crown. But, as his brother’s widow was soon discovered to be pregnant, he declared his purpose of resigning his dignity if she should give birth to an heir. The ambitious queen, however, if we may believe a piece of court-scandal reported by Plutarch, put his virtue to a severe test. She secretly sent proposals to him, of securing him on the throne, on condition of sharing it with him, by destroying the embryo hopes of Sparta. Stifling his indignation, he affected to embrace her offer; but, as if tender of her health, bade her do no violence to the course of nature: “The infant, when born, might be easily despatched.” As the time drew near, he placed trusty attendants around her person, with orders, if she should be delivered of a son, to bring the child immediately to him. He happened to be sitting at table with the magistrates when his servants came in with the newborn prince. Taking the infant from their arms, he placed it on the royal seat, and, in the presence of the company, proclaimed it King of Sparta, and named it Charilaus, to express the joy which the event diffused among the people. Though proof against so strong a temptation as that which has just been described, Lycurgus nevertheless had the weakness, it seems, to shrink from a vile suspicion. Alarmed lest the calumnies propagated by the incensed queen-mother and her kinsmen, who charged him with a design against the life of his nephew, might chance to be seemingly confirmed by the untimely death of Charilaus, he determined, instead of staying to exercise his authority for the benefit of the young king and of the state, to withdraw beyond the reach of slander<noinclude><references/></noinclude>"
+}

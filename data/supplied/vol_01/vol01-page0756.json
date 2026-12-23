@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 756,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n755",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n755",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1351,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     134,
+     0,
+     2712,
+     150
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     149,
+     1345,
+     1205
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     1205,
+     1345,
+     2231
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     2231,
+     1345,
+     2986
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     2986,
+     1345,
+     3686
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     134,
+     3686,
+     1345,
+     4324
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     150,
+     2712,
+     986
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     986,
+     2712,
+     1797
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     1797,
+     2712,
+     2768
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     2768,
+     2712,
+     3845
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     3845,
+     2712,
+     4324
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LEU||LEU}}",
+   "c1s1": "on the ''Geography and Antiquities of Ithaca.'' On the summit of the promontory was a temple of Apollo. Strabo states a curious custom which prevailed, of casting down a criminal from this precipice every year, on the festival of the god; and adds, that, in order to break his fall, they attached to him birds of all kinds. If he reached the water alive, he was picked up by boats stationed there, and allowed to depart from the territories of Leucadia. (''Strab.'', 452.—''Cic.'', ''Tusc. Q.'', 4, 18.—''Cramer’s Anc. Greece'', vol. 2, p. 13, ''seqq.'')\n\n{{sc|Leucāte}}, a promontory at the southwestern extremity of Leucas. (''Vid.'' Leucas.)\n\n{{sc|Leuce}}, an island in the Euxine Sea, near the mouth of the Borysthenes. It is probable that it was the same with the westernmost extremity of the Dromos Achillis, which was formed into an island by a small arm of the sea, and lay facing the mouth of the Borysthenes; now named ''Tentra.'' It derived its name",
+   "c1s2": "from its white sandy shores. (''Mannert'', ''Geogr.'', vol. 4, p. 235.) According to the poets, the souls of the ancient heroes were placed here as in the Elysian fields, and enjoyed perpetual felicity. Here, too, the shade of Achilles is fabled to have been united to that of Helen. (''Vid.'' Helena I.)\n\n{{sc|Leuci}}, I. a people in the southeastern quarter of Gallia Belgica, and to the south of the Mediomatrici. Lucan speaks of them, in conjunction with the Remi, as very expert with the sling (1, 424). Their territory extended from the Matrona to the Mosella, and corresponds to the northeastern part of the department of the Upper ''Marne'', and to the southern part of the department of the ''Meuse'' and ''Meurthe'', or, in other words, to the country around ''Toul''. (''Cæs.'', ''B. G.'', 2, 14.—''Tacit.'', ''Hist.'', 1, 64.—''Plin.'', 4, 17.)—II. Montes (Λευκὰ ὄρη), mountains in the western part of the island of Crete, to the south of Cydonia; now ''Alprovoana''. (''Strabo'', 475.)",
+   "c1s3": "¶\n{{sc|Leucippus}}, I. a celebrated philosopher, of whose native country and preceptor little is known with certainty. Diogenes Laertius (9, 30) makes him to have been a native of Elea, and a disciple of Zeno, the Eleatic philosopher: he refers, however, at the same time, to other opinions, which assigned, respectively, Abdera and Miletus as his birthplace. (Compare ''Tennemann'', ''Gesch. der Phil.'', vol. 1, p. 257.) He wrote a treatise concerning nature, now lost (''Pseud. Orig. Phil.'', c. 12, p. 88.—''Fabr.'', ''Bibl. Gr.'', vol. 1, p. 778), from which the ancients probably collected what they relate concerning his tenets. Dissatisfied with the metaphysical subtleties by which the former philosophers of the Eleatic school had confounded all evidence from",
+   "c1s4": "the senses, Leucippus and his follower Democritus determined, if possible, to discover a system more consonant to nature and reason. Leaving behind them the whole train of fanciful conceptions, numbers, ideas, proportions, qualities, and elementary forms, in which philosophers had hitherto taken refuge, as the asylum of ignorance, they resolved to examine the real constitutions of the material world, and to inquire into the mechanical properties of bodies, that from these they might, if possible, deduce some certain knowledge of natural causes, and hence be able to account for natural appearances. Their great object was, to restore the alliance between reason and the senses, which",
+   "c1s5": "metaphysical subtleties had dissolved. For this purpose they introduced the doctrine of indivisible atoms, possessing within themselves a principle of motion. Several other philosophers before this time had indeed considered matter as divisible into indefinitely small particles, particularly Anaxagoras, Empedocles, and Heraclitus; but Leucippus and Democritus were the first who taught, that these particles were originally destitute of all qualities except figure and motion, and therefore may justly be reckoned the authors of the atomic philosophy. The following summary of the doc-",
+   "c2s1": "trine of Leucippus will exhibit the infant state of this system, and, at the same time, sufficiently expose its absurdities. The universe, which is infinite, is in part a ''plenum'' and in part a ''vacuum.'' The ''plenum'' contains innumerable corpuscles or atoms, of various figures, which, falling into the vacuum, struck against each other; and hence arose a variety of curvilinear motions, which continued till at length atoms of similar forms met together, and bodies were produced. The primary atoms being specifically of equal weight, and not being able, on account of their multitude, to move in circles, the smaller rose to the exterior parts of the vacuum, while the larger, entangling themselves, formed a spherical shell, which revolved about its centre, and which included within itself all kinds of bodies.",
+   "c2s2": "This central mass was gradually increased by a perpetual accession of particles from the surrounding shell, till at last the earth was formed. (''Diog. Laert.'', ''l. c.''—''Theodoret'', ''Serm.'', 4.—''Cic.'', ''N. D.'', 1, 42.—''Plut'', ''de Plac. Phil.'', 2, 7.—''Id. ibid.'', 3, 12.) In the mean time, the spherical shell was continually supplied with new bodies, which, in its revolution, it gathered up from without. Of the particles thus collected in the spherical shell, some in their combination formed humid masses, which, by their circular motion, gradually became dry, and were at length ignited and became stars. The sun was formed in the same manner, in the exterior surface of the shell; and the moon in its interior surface. In this manner the world was formed, and, by an inversion of the process, it will at",
+   "c2s3": "length be dissolved. (''Diog. Laert.'', ''l. c.''—''Pseud. Orig. Phil.'', ''l c.''—''Enfield’s History of Philosophy'', vol. 1, p. 421, ''seqq.''—''Tennemann'', ''Gesch. der Phil.'', vol. 1, p. 258, ''seqq.'')—II. A brother of Tyndarus, king of Sparta, who married Philodice, daughter of Inachus, by whom he had two daughters, Hilaira and Phœbe, known by the patronymic of Leucippides. They were carried away by their cousins, Castor and Pollux, as they were going to celebrate their nuptials with Lynceus and Idas. (''Ovid'', ''Fast.'', 5, 701.—''Apollod.'', 3, 10, &c.—''Pausan.'', 3, 17.)\n\n{{sc|Leucopĕtra}}, a cape of Italy, in the territory of the Brutii, and regarded by all ancient writers on the geography of that country as the termination of the Apennines. Strabo (259) asserts that it was distant fifty stadia from Rhegium; but this computation ill accords with that of Pliny (3, 10), who removes it twelve miles thence. (Compare ''Cic.'', ''Phil.'', 1, 3.—''Mela'', 2, 4.)",
+   "c2s4": "The error probably lies in the text of the Greek geographer, as there is no cape which corresponds with the distance he specifies. Topographers are not agreed as to the modern point of land which answers to Leucopetra; some fixing it at ''Capo Pittaro'' (''D’Anville'', ''Anal. Geogr. de l’Ital.'', p. 261), others at the ''Punta della Saetta'' (''Grimaldi'', ''Annal. del. Regn. di Nap.'', vol. 1, ''Introd.'', c. 28.—''Romanelli'', vol. 1, p. 97), and others at the ''Capo dell' Armi''. The latter opinion seems more compatible with the statement of Pliny, and is also the most generally credited. (''Cluverius'', ''Ital. Antiq.'', vol. 2, p. 1299.—''Holsten.'', ''ad Steph. Byz.'', p. 302.—''Cellar.'', ''Geogr. Ant.'', l. 2, c. 9.—''Notes to the French Strabo'', ''l. c.''—''Cramer’s Ancient Italy'', vol. 2, p. 433.)\n\n{{sc|Leucŏphrys}}, an ancient name of Tenedos, given to it probably from the appearance made by the summits of its chalk-hills. (''Pausan.'', 10, 14.—''Mannert'', ''Geogr.'', vol. 6, pl. 3, p. 510.)\n\n{{sc|Leucosĭa}}, a small island in the Sinus Pæstanus.",
+   "c2s5": "It was said to have derived its name from one of the Sirens. (''Lycophron'', v. 722, ''seqq.''—''Strabo'', 252.) Dionysius (1, 53) calls it Leucasia. It is now known by the name of ''Licosa'' (''Cluv.'', ''Ital. Antiq.'', vol. 2, p. 1259), and sometimes by that of ''Isola piana.'' (''Vid. Zannoni’s Map of the Kingdom of Naples.'') It was once probably inhabited, as several vestiges of buildings were discovered there in 1696. (''Antonin.'', ''della''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14831,
+    "output_tokens": 3817,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LEU||LEU}}</noinclude>on the ''Geography and Antiquities of Ithaca.'' On the summit of the promontory was a temple of Apollo. Strabo states a curious custom which prevailed, of casting down a criminal from this precipice every year, on the festival of the god; and adds, that, in order to break his fall, they attached to him birds of all kinds. If he reached the water alive, he was picked up by boats stationed there, and allowed to depart from the territories of Leucadia. (''Strab.'', 452.—''Cic.'', ''Tusc. Q.'', 4, 18.—''Cramer’s Anc. Greece'', vol. 2, p. 13, ''seqq.'')\n\n{{sc|Leucāte}}, a promontory at the southwestern extremity of Leucas. (''Vid.'' Leucas.)\n\n{{sc|Leuce}}, an island in the Euxine Sea, near the mouth of the Borysthenes. It is probable that it was the same with the westernmost extremity of the Dromos Achillis, which was formed into an island by a small arm of the sea, and lay facing the mouth of the Borysthenes; now named ''Tentra.'' It derived its name from its white sandy shores. (''Mannert'', ''Geogr.'', vol. 4, p. 235.) According to the poets, the souls of the ancient heroes were placed here as in the Elysian fields, and enjoyed perpetual felicity. Here, too, the shade of Achilles is fabled to have been united to that of Helen. (''Vid.'' Helena I.)\n\n{{sc|Leuci}}, I. a people in the southeastern quarter of Gallia Belgica, and to the south of the Mediomatrici. Lucan speaks of them, in conjunction with the Remi, as very expert with the sling (1, 424). Their territory extended from the Matrona to the Mosella, and corresponds to the northeastern part of the department of the Upper ''Marne'', and to the southern part of the department of the ''Meuse'' and ''Meurthe'', or, in other words, to the country around ''Toul''. (''Cæs.'', ''B. G.'', 2, 14.—''Tacit.'', ''Hist.'', 1, 64.—''Plin.'', 4, 17.)—II. Montes (Λευκὰ ὄρη), mountains in the western part of the island of Crete, to the south of Cydonia; now ''Alprovoana''. (''Strabo'', 475.)\n\n{{sc|Leucippus}}, I. a celebrated philosopher, of whose native country and preceptor little is known with certainty. Diogenes Laertius (9, 30) makes him to have been a native of Elea, and a disciple of Zeno, the Eleatic philosopher: he refers, however, at the same time, to other opinions, which assigned, respectively, Abdera and Miletus as his birthplace. (Compare ''Tennemann'', ''Gesch. der Phil.'', vol. 1, p. 257.) He wrote a treatise concerning nature, now lost (''Pseud. Orig. Phil.'', c. 12, p. 88.—''Fabr.'', ''Bibl. Gr.'', vol. 1, p. 778), from which the ancients probably collected what they relate concerning his tenets. Dissatisfied with the metaphysical subtleties by which the former philosophers of the Eleatic school had confounded all evidence from the senses, Leucippus and his follower Democritus determined, if possible, to discover a system more consonant to nature and reason. Leaving behind them the whole train of fanciful conceptions, numbers, ideas, proportions, qualities, and elementary forms, in which philosophers had hitherto taken refuge, as the asylum of ignorance, they resolved to examine the real constitutions of the material world, and to inquire into the mechanical properties of bodies, that from these they might, if possible, deduce some certain knowledge of natural causes, and hence be able to account for natural appearances. Their great object was, to restore the alliance between reason and the senses, which metaphysical subtleties had dissolved. For this purpose they introduced the doctrine of indivisible atoms, possessing within themselves a principle of motion. Several other philosophers before this time had indeed considered matter as divisible into indefinitely small particles, particularly Anaxagoras, Empedocles, and Heraclitus; but Leucippus and Democritus were the first who taught, that these particles were originally destitute of all qualities except figure and motion, and therefore may justly be reckoned the authors of the atomic philosophy. The following summary of the doctrine of Leucippus will exhibit the infant state of this system, and, at the same time, sufficiently expose its absurdities. The universe, which is infinite, is in part a ''plenum'' and in part a ''vacuum.'' The ''plenum'' contains innumerable corpuscles or atoms, of various figures, which, falling into the vacuum, struck against each other; and hence arose a variety of curvilinear motions, which continued till at length atoms of similar forms met together, and bodies were produced. The primary atoms being specifically of equal weight, and not being able, on account of their multitude, to move in circles, the smaller rose to the exterior parts of the vacuum, while the larger, entangling themselves, formed a spherical shell, which revolved about its centre, and which included within itself all kinds of bodies. This central mass was gradually increased by a perpetual accession of particles from the surrounding shell, till at last the earth was formed. (''Diog. Laert.'', ''l. c.''—''Theodoret'', ''Serm.'', 4.—''Cic.'', ''N. D.'', 1, 42.—''Plut'', ''de Plac. Phil.'', 2, 7.—''Id. ibid.'', 3, 12.) In the mean time, the spherical shell was continually supplied with new bodies, which, in its revolution, it gathered up from without. Of the particles thus collected in the spherical shell, some in their combination formed humid masses, which, by their circular motion, gradually became dry, and were at length ignited and became stars. The sun was formed in the same manner, in the exterior surface of the shell; and the moon in its interior surface. In this manner the world was formed, and, by an inversion of the process, it will at length be dissolved. (''Diog. Laert.'', ''l. c.''—''Pseud. Orig. Phil.'', ''l c.''—''Enfield’s History of Philosophy'', vol. 1, p. 421, ''seqq.''—''Tennemann'', ''Gesch. der Phil.'', vol. 1, p. 258, ''seqq.'')—II. A brother of Tyndarus, king of Sparta, who married Philodice, daughter of Inachus, by whom he had two daughters, Hilaira and Phœbe, known by the patronymic of Leucippides. They were carried away by their cousins, Castor and Pollux, as they were going to celebrate their nuptials with Lynceus and Idas. (''Ovid'', ''Fast.'', 5, 701.—''Apollod.'', 3, 10, &c.—''Pausan.'', 3, 17.)\n\n{{sc|Leucopĕtra}}, a cape of Italy, in the territory of the Brutii, and regarded by all ancient writers on the geography of that country as the termination of the Apennines. Strabo (259) asserts that it was distant fifty stadia from Rhegium; but this computation ill accords with that of Pliny (3, 10), who removes it twelve miles thence. (Compare ''Cic.'', ''Phil.'', 1, 3.—''Mela'', 2, 4.) The error probably lies in the text of the Greek geographer, as there is no cape which corresponds with the distance he specifies. Topographers are not agreed as to the modern point of land which answers to Leucopetra; some fixing it at ''Capo Pittaro'' (''D’Anville'', ''Anal. Geogr. de l’Ital.'', p. 261), others at the ''Punta della Saetta'' (''Grimaldi'', ''Annal. del. Regn. di Nap.'', vol. 1, ''Introd.'', c. 28.—''Romanelli'', vol. 1, p. 97), and others at the ''Capo dell' Armi''. The latter opinion seems more compatible with the statement of Pliny, and is also the most generally credited. (''Cluverius'', ''Ital. Antiq.'', vol. 2, p. 1299.—''Holsten.'', ''ad Steph. Byz.'', p. 302.—''Cellar.'', ''Geogr. Ant.'', l. 2, c. 9.—''Notes to the French Strabo'', ''l. c.''—''Cramer’s Ancient Italy'', vol. 2, p. 433.)\n\n{{sc|Leucŏphrys}}, an ancient name of Tenedos, given to it probably from the appearance made by the summits of its chalk-hills. (''Pausan.'', 10, 14.—''Mannert'', ''Geogr.'', vol. 6, pl. 3, p. 510.)\n\n{{sc|Leucosĭa}}, a small island in the Sinus Pæstanus. It was said to have derived its name from one of the Sirens. (''Lycophron'', v. 722, ''seqq.''—''Strabo'', 252.) Dionysius (1, 53) calls it Leucasia. It is now known by the name of ''Licosa'' (''Cluv.'', ''Ital. Antiq.'', vol. 2, p. 1259), and sometimes by that of ''Isola piana.'' (''Vid. Zannoni’s Map of the Kingdom of Naples.'') It was once probably inhabited, as several vestiges of buildings were discovered there in 1696. (''Antonin.'', ''della''<noinclude><references/></noinclude>"
+}

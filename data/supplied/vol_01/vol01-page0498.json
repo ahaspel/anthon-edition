@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 498,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n497",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n497",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1351,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     50,
+     0,
+     2716,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     202,
+     1380,
+     1270
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     1270,
+     1380,
+     2300
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     2300,
+     1380,
+     3381
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     50,
+     3381,
+     1380,
+     4398
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     206,
+     2716,
+     1214
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     1214,
+     2716,
+     2242
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     2242,
+     2716,
+     2619
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     2619,
+     2716,
+     3701
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     3701,
+     2716,
+     4398
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|EPICURUS.||EPI}}",
+   "c1s1": "the utmost his pains; choosing that which tends to pleasure rather than that which tends to pain, and that which tends to a greater pleasure or to a lesser pain rather than that which tends respectively to a lesser pleasure or a greater pain. He used the terms pleasure and pain in the most comprehensive way, as including pleasure and pain of both mind and body; and he esteemed the pleasures and pains of the mind as incomparably greater than those of the body. Making, then, good and evil, or virtue and vice, depend on a tendency to increase pleasure and diminish pain, or the opposite, he arrived, as he easily might do, at the several virtues to be inculcated and vices to be denounced. And when he got thus far, even his adversaries had nothing to say against him. It is strange that they should have continued to revile the principle, no matter by what name it might be called, when they saw that it was a principle which led to truth.—The period in which Epicurus opened his school was pecu-",
+   "c1s2": "liarly favourable. In the room of the simplicity of the Socratic doctrine, nothing now remained but the subtlety and affectation of Stoicism, the unnatural severity of the Cynics, or the debasing doctrine of indulgence taught and practised by the followers of Aristippus. The luxurious refinement which now prevailed in Athens, while it rendered every rigid scheme of philosophy, as well as all grossness of manners, unpopular, inclined the younger citizens to listen to a preceptor who smoothed the stern and wrinkled brow of philosophy, and, under the notion of conducting his followers to enjoyment in the bower of tranquillity, led them unawares into the path of moderation and virtue. Hence the popularity of his school. It cannot be denied, however, that, from the time when this philosopher appeared to the present day, an uninterrupted course of censure has fallen upon his memory; so that the name of his sect has almost become a proverbial expression for everything corrupt in principle and infa-",
+   "c1s3": "mous in character. The charges brought against Epicurus are, that he superseded all religious principles by dismissing the gods from the care of the world; that if he acknowledged their existence, it was only in conformity to popular prejudice, since, according to his system, nothing exists in nature but material atoms; that he discovered great insolence and vanity in the disrespect with which he treated the memory of former philosophers, and the characters and persons of his contemporaries; and that both he and his disciples were addicted to the grossest sensuality. These accusations, too, have been not only the voice of common rumour, but more or less confirmed by men distinguished for their wisdom and virtue—Zeno, Cicero, Plutarch, Galen, and a long train of Christian fathers. With respect to the first charge, it certainly admits of no refutation. The doctrine of Epicurus concerning nature militated directly against the agency of a Supreme Being in the formation and government of the world; and his misconceptions with respect to mechanical motion,",
+   "c1s4": "and the nature of divine happiness, led him to divest the Deity of some of his primary attributes. It does not, however, appear that he entirely denied the existence of superior powers. Cicero charges him with inconsistency in having written books concerning piety and the reverence due to the gods, and in maintaining that the gods ought to be worshipped, while he asserted that they had no concern in human affairs. That there was an inconsistency in this is obvious. But Epicurus professed, that the universal prevalence of the ideas of gods was sufficient to prove that they existed; and, thinking it necessary to derive these ideas, like all other ideas, from sensations, he imagined that the gods were beings of human form, hovering about in the air, and made known to men by the customary emanations. He believed that these gods were eternal, and supremely happy, living in a state of quiet, and meddling not with the affairs of the world. He con-",
+   "c2s1": "tended that they were to be worshipped on account of the excellence of their nature, not because they could do men either good or harm. (''Cic.'', ''N. D.'', 1, 41.—''Senec.'', ''de Benef.'', 4, 19.)—Our chief sources of information respecting the doctrines of Epicurus are, the 10th book of Diogenes Laertius, and the poem of Lucretius “''De Rerum Natura.''” Information is also furnished by the writings of Cicero, especially the “''De Finibus''” and the “''De Natura Deorum;''” by those of Seneca, and by the treatise of Plutarch entitled “Against Colotes.” Epicurus, according to Diogenes Laertius, was a more voluminous writer than any other philosopher, having written as many as 300 volumes, in all of which he is said to have studiously avoided making quotations. All that now remains of his works are the Letters contained in the 10th book of Diogenes Laertius, and parts of two books of his treatise on Nature (περὶ φύσεως), which were discovered at Herculane-",
+   "c2s2": "um. The last were published at Leipzig in 1818, being edited by Orelli. A critical edition of the first two letters was given by Schneider, at Leipzig, 1813.—The Epicurean school was carried on, after Hermachus, by Polystratus and many others, concerning whom nothing is known; and the doctrines which Epicurus had taught underwent few modifications. When introduced among the Romans, these doctrines, though very much opposed at first, were yet adopted by many distinguished men, as Lucretius, Atticus, Horace. Under the emperors, Pliny the Younger, and Lucian of Samosata, were Epicureans. (''Enfield'', ''Hist. Phil.'', vol. 1, p. 445, ''seqq.''—''Encycl. Us. Knowl.'', vol. 9, p. 472.—''Good’s Lucretius'', ''Prolegom.''—''Id.'', ''Book of Nature'', vol. 1, p. 48, ''seqq.'', &c.)\n\n{{sc|Epidamnus}}, a city of Illyricum, on the coast, north of Apollonia. Its foundation is universally ascribed to the Corcyreans, who, in compliment to Corinth, their metropolis, invited a citizen of that town to head",
+   "c2s3": "their new colony. (''Thucyd.'', 1, 24.) But we are not informed what circumstances led to the change in its name from Epidamnus to that of Dyrrachium, by which it is more commonly known to the Latin writers. Some have thought that Epidamnus and Dyrrachium were two different towns, the latter of which was the emporium of the former. Others affirmed, that the",
+   "c2s4": "Romans, considering the word Epidamnus to be of evil omen, called it Dyrrachium from the ruggedness of its situation. (''Appian'', ''B. C.'', 2, 39.—''Pomp. Mel.'', 2, 3.—''Plin.'', ''H. N.'', 3, 23.) It is pretty evident, however, that the word Δυῤῥάχιον is of Greek, and not of Latin origin, for we find it used by the poet Euphorion of Chalcis in a verse preserved by Stephanus of Byzantium, ''s. v.'' Δυῤῥάχιον. The fact seems to be, that the founders of Epidamnus gave the name of Dyrrachium or Dyrrhachium to the high and craggy peninsula on which they built their town. Strabo (316) certainly applies this appellation to the Chersonese, as does the poet Alexander cited by Stephanus, ''s. v.'' Δυῤῥάχιον, and this, in time, may have usurped the place of the former name. It is probable, also, that the town called Dyrrachium did not exactly occupy the site of the ancient Epidamnus; indeed, this is plainly asserted by Pausanias (5, 10). Eusebius refers the foundation of Epidamnus to the second year of the 38th Olympiad, or about 625 B.C. Periander was then tyrant of Corinth,",
+   "c2s5": "and nearly at the same period Cyrene was founded by Battus. Placed at the entrance of the Hadriatic, in a situation most advantageous for commerce, which was also favoured by its relations with Corcyra and Corinth, Epidamnus early attained to a considerable degree of opulence and power. It possessed a treasury at Olympia (''Pausan.'', 6, 19), and its citizens vied with those of the most celebrated states of Greece in wealth and accomplishments. (''Herodot.'', 6, 127.) And though the jealousy of the neighbouring barbarians had often prompted them to disturb the peace of the rising colony, it successfully withstood all their attacks until"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    386,
+    4348,
+    479,
+    4408
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 206,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15535,
+    "output_tokens": 3227,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|EPICURUS.||EPI}}</noinclude>the utmost his pains; choosing that which tends to pleasure rather than that which tends to pain, and that which tends to a greater pleasure or to a lesser pain rather than that which tends respectively to a lesser pleasure or a greater pain. He used the terms pleasure and pain in the most comprehensive way, as including pleasure and pain of both mind and body; and he esteemed the pleasures and pains of the mind as incomparably greater than those of the body. Making, then, good and evil, or virtue and vice, depend on a tendency to increase pleasure and diminish pain, or the opposite, he arrived, as he easily might do, at the several virtues to be inculcated and vices to be denounced. And when he got thus far, even his adversaries had nothing to say against him. It is strange that they should have continued to revile the principle, no matter by what name it might be called, when they saw that it was a principle which led to truth.—The period in which Epicurus opened his school was peculiarly favourable. In the room of the simplicity of the Socratic doctrine, nothing now remained but the subtlety and affectation of Stoicism, the unnatural severity of the Cynics, or the debasing doctrine of indulgence taught and practised by the followers of Aristippus. The luxurious refinement which now prevailed in Athens, while it rendered every rigid scheme of philosophy, as well as all grossness of manners, unpopular, inclined the younger citizens to listen to a preceptor who smoothed the stern and wrinkled brow of philosophy, and, under the notion of conducting his followers to enjoyment in the bower of tranquillity, led them unawares into the path of moderation and virtue. Hence the popularity of his school. It cannot be denied, however, that, from the time when this philosopher appeared to the present day, an uninterrupted course of censure has fallen upon his memory; so that the name of his sect has almost become a proverbial expression for everything corrupt in principle and infamous in character. The charges brought against Epicurus are, that he superseded all religious principles by dismissing the gods from the care of the world; that if he acknowledged their existence, it was only in conformity to popular prejudice, since, according to his system, nothing exists in nature but material atoms; that he discovered great insolence and vanity in the disrespect with which he treated the memory of former philosophers, and the characters and persons of his contemporaries; and that both he and his disciples were addicted to the grossest sensuality. These accusations, too, have been not only the voice of common rumour, but more or less confirmed by men distinguished for their wisdom and virtue—Zeno, Cicero, Plutarch, Galen, and a long train of Christian fathers. With respect to the first charge, it certainly admits of no refutation. The doctrine of Epicurus concerning nature militated directly against the agency of a Supreme Being in the formation and government of the world; and his misconceptions with respect to mechanical motion, and the nature of divine happiness, led him to divest the Deity of some of his primary attributes. It does not, however, appear that he entirely denied the existence of superior powers. Cicero charges him with inconsistency in having written books concerning piety and the reverence due to the gods, and in maintaining that the gods ought to be worshipped, while he asserted that they had no concern in human affairs. That there was an inconsistency in this is obvious. But Epicurus professed, that the universal prevalence of the ideas of gods was sufficient to prove that they existed; and, thinking it necessary to derive these ideas, like all other ideas, from sensations, he imagined that the gods were beings of human form, hovering about in the air, and made known to men by the customary emanations. He believed that these gods were eternal, and supremely happy, living in a state of quiet, and meddling not with the affairs of the world. He contended that they were to be worshipped on account of the excellence of their nature, not because they could do men either good or harm. (''Cic.'', ''N. D.'', 1, 41.—''Senec.'', ''de Benef.'', 4, 19.)—Our chief sources of information respecting the doctrines of Epicurus are, the 10th book of Diogenes Laertius, and the poem of Lucretius “''De Rerum Natura.''” Information is also furnished by the writings of Cicero, especially the “''De Finibus''” and the “''De Natura Deorum;''” by those of Seneca, and by the treatise of Plutarch entitled “Against Colotes.” Epicurus, according to Diogenes Laertius, was a more voluminous writer than any other philosopher, having written as many as 300 volumes, in all of which he is said to have studiously avoided making quotations. All that now remains of his works are the Letters contained in the 10th book of Diogenes Laertius, and parts of two books of his treatise on Nature (περὶ φύσεως), which were discovered at Herculaneum. The last were published at Leipzig in 1818, being edited by Orelli. A critical edition of the first two letters was given by Schneider, at Leipzig, 1813.—The Epicurean school was carried on, after Hermachus, by Polystratus and many others, concerning whom nothing is known; and the doctrines which Epicurus had taught underwent few modifications. When introduced among the Romans, these doctrines, though very much opposed at first, were yet adopted by many distinguished men, as Lucretius, Atticus, Horace. Under the emperors, Pliny the Younger, and Lucian of Samosata, were Epicureans. (''Enfield'', ''Hist. Phil.'', vol. 1, p. 445, ''seqq.''—''Encycl. Us. Knowl.'', vol. 9, p. 472.—''Good’s Lucretius'', ''Prolegom.''—''Id.'', ''Book of Nature'', vol. 1, p. 48, ''seqq.'', &c.)\n\n{{sc|Epidamnus}}, a city of Illyricum, on the coast, north of Apollonia. Its foundation is universally ascribed to the Corcyreans, who, in compliment to Corinth, their metropolis, invited a citizen of that town to head their new colony. (''Thucyd.'', 1, 24.) But we are not informed what circumstances led to the change in its name from Epidamnus to that of Dyrrachium, by which it is more commonly known to the Latin writers. Some have thought that Epidamnus and Dyrrachium were two different towns, the latter of which was the emporium of the former. Others affirmed, that the Romans, considering the word Epidamnus to be of evil omen, called it Dyrrachium from the ruggedness of its situation. (''Appian'', ''B. C.'', 2, 39.—''Pomp. Mel.'', 2, 3.—''Plin.'', ''H. N.'', 3, 23.) It is pretty evident, however, that the word Δυῤῥάχιον is of Greek, and not of Latin origin, for we find it used by the poet Euphorion of Chalcis in a verse preserved by Stephanus of Byzantium, ''s. v.'' Δυῤῥάχιον. The fact seems to be, that the founders of Epidamnus gave the name of Dyrrachium or Dyrrhachium to the high and craggy peninsula on which they built their town. Strabo (316) certainly applies this appellation to the Chersonese, as does the poet Alexander cited by Stephanus, ''s. v.'' Δυῤῥάχιον, and this, in time, may have usurped the place of the former name. It is probable, also, that the town called Dyrrachium did not exactly occupy the site of the ancient Epidamnus; indeed, this is plainly asserted by Pausanias (5, 10). Eusebius refers the foundation of Epidamnus to the second year of the 38th Olympiad, or about 625 B.C. Periander was then tyrant of Corinth, and nearly at the same period Cyrene was founded by Battus. Placed at the entrance of the Hadriatic, in a situation most advantageous for commerce, which was also favoured by its relations with Corcyra and Corinth, Epidamnus early attained to a considerable degree of opulence and power. It possessed a treasury at Olympia (''Pausan.'', 6, 19), and its citizens vied with those of the most celebrated states of Greece in wealth and accomplishments. (''Herodot.'', 6, 127.) And though the jealousy of the neighbouring barbarians had often prompted them to disturb the peace of the rising colony, it successfully withstood all their attacks until<noinclude><references/></noinclude>"
+}

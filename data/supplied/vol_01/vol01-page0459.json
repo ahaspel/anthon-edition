@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 459,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n458",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n458",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1365,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2589,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     206,
+     1379,
+     1249
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1249,
+     1379,
+     2278
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2278,
+     1379,
+     3299
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3299,
+     1379,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     203,
+     2589,
+     1301
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     1301,
+     2589,
+     2065
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     2065,
+     2589,
+     3143
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     3143,
+     2589,
+     4157
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     4157,
+     2589,
+     4359
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DIODORUS.||DIO}}",
+   "c1s1": "Rome, and at a period when the dominion of this city extended over the greatest part of the civilized world, arranges his narrative in accordance with the Roman calendar and consular fasti: he frequently adds the names of the Athenian archons that were contemporaneous. Now, at the time when he wrote, the consuls entered on their office on the first of January, whereas, after the adoption of the cycle of Meton, B.C. 402, the Athenian archons commenced their terms about the middle of the year. Diodorus, however, limits himself to the mention of those archons that entered upon their duties in the course of the consular year, which forms the basis of his chronology: thus, the events which took place during the first six months of a year, ought to be referred to the archon mentioned by him in the preceding year. Nor is this all; the duration of the consulship was that of the Roman year, which, from a very early period, was made to consist of 365 days; while the duration of the ar-",
+   "c1s2": "chonship remained for a long time subject to the irregularity of the Athenian calendar and years, the latter being sometimes 354 days, at other times 384. Thus, to cite only a single instance, Diodorus places the death of Alexander the Great in the 4th year of the 113th Olympiad, a period with which the names of the consuls also indicated by him fully agree; whereas, by the name of the archon, he makes it to be the following year, the 1st of the 114th Olympiad. (Compare ''Diod. Sic.'', 17, 113.—''Annales des Lagides, par M. Champollion Figeac'', vol. 1, p. 264.) We must carefully attend to this point in remodelling the chronology of Diodorus.—With regard to the historical value of the work itself, and the merits of the author, the most discrepant opinions have been entertained by modern writers. The Spanish scholar Vives called him a mere trifler; and Jean Bodin accused him, in no sparing terms, of ignorance and carelessness; while, on the other hand, he has been defended and extolled",
+   "c1s3": "by many eminent critics as an accurate and able writer. The principal fault of Diodorus seems to have been the too great extent of his work. It was not possible for any man living in the time of Augustus to write an unexceptionable universal history. It is not, then, a matter of surprise, that Diodorus, who does not appear to have been a man of superior abilities, should have fallen into a number of particular errors, and should have placed too much reliance on authorities sometimes far from trustworthy. Wherever he speaks from his own observations, he may, perhaps, generally be relied upon; but when he is compiling from the writings of others, he has shown little judgment in the selection, and has, in many cases, proved himself incapable of discriminating between the fabulous and the true. We must not blame him for having given a Greek colouring to the manners of other nations which he describes, for it was the common practice of Greek writers to do so, and he has not erred so much",
+   "c1s4": "in this respect as Dionysius of Halicarnassus. We are indebted to him, moreover, for many particulars which, but for him, we should never have known; and we must regret that we have lost the last, and probably the most valuable, portion of his works, as even by the fragments of them which remain we are enabled, in many places, to correct the errors of Livy. The style of Diodorus, though not very pure or elegant, is sufficiently perspicuous, and presents but few difficulties, except where the MSS. are defective, as is frequently the case. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 77, ''seqq.''—''Niebuhr'', ''Röm. Gesch.'', vol. 3, p. 190, ''note'' 297.) The best edition of Diodorus is that of Wesseling, ''Amst.'', 2 vols. folio, 1746; reprinted at the Bipont press in 11 vols. 8vo, 1793, with dissertations by Heyne, and notes and disputations by Eyring.—II. A native of Caria, and disciple of the Megaric school. He was a great adept in that species of verbal combat which prevailed among the philosophers of his sect.",
+   "c2s1": "It is said that a question was proposed to him in the presence of Ptolemy Soter, by Stilpo, one of his fraternity, which he required ''time'' to answer, and on this account he was ridiculed by Ptolemy, and denominated ''Chronus'' (Χρόνος). Mortified at this defeat, he wrote a book on the question, but nevertheless died of vexation. He is the reputed author of the famous sophism against motion. “If any body be moved, it is moved either in the place where it is, or in a place where it is not, for nothing can act or suffer where it is not, and therefore there is no such thing as motion.” Diodorus was suitably rewarded for this brilliant discovery; having dislocated his shoulder, the surgeon who was sent for kept him for some time in torture, while he proved from the philosopher’s own mode of reasoning that the bone could not have ''moved'' out of its place. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 253.)—III. A peripatetic philosopher, with whom the uninterrupted succession of the peripatetic school terminated. He was a native of Tyre, and a pupil",
+   "c2s2": "of Critolaus. Mention is often made of him in the selections of Stobæus, and also in the works of Cicero. The sovereign good, according to Diodorus, was to live in a becoming manner, free from toil and care, τὸ ἀμοχθήτως καὶ καλῶς ζῆν, or, ''vacare omni molestia cum honestate'', as Cicero expresses it. (''Acad.'', 2, 42.)—IV. An orator and epigrammatic poet, a native of Sardis. He was surnamed Zonas (Ζωνᾶς). He fought in Asia, and was contemporaneous with Mithradates the Great, against whom he was charged with conspiring. He defended himself successfully. Nine of his epigrams remain. (''Jacobs'', ''Catal. Poet. Epigram. in Anthol.'', vol. 3, p. 883.—''Strab.'', 627.)—V. Another native of Sardis, who wrote historical works, odes, and",
+   "c2s3": "epigrams. Strabo speaks of him as subsequent to the former, and a contemporary and friend of his own. (''Strab.'', 627.) We have one of his epigrams remaining. (''Jacobs'', ''l. c.'')\n\n{{sc|Diogĕnes}}, I. a celebrated Cynic philosopher of Sinope. His father, who was a banker, was convicted of debasing the public coin, and was obliged to leave the country, or, according to another account, his father and himself were charged with this offence, and the former was thrown into prison, while the son escaped from the city and came to Athens. Here he attached himself, as a disciple, to Antisthenes, who was at the head of the Cynics. Antisthenes at first refused to admit him into his house, and even struck him with a stick. Diogenes calmly bore the rebuke, and said, Strike me, Antisthenes, but never shall you find a stick sufficiently hard to remove me from your presence, while you speak anything worth hearing. The philosopher was so much pleased with this reply, that he at once admitted him among his scholars.",
+   "c2s4": "Diogenes perfectly adopted the principles and character of his master. Renouncing every other object of ambition, he determined to distinguish himself by his contempt of riches and honours, and by his indignation against luxury. He wore a coarse cloak; carried a wallet and a staff; made the porticoes and other public places his habitation; and depended upon casual contributions for his daily bread. A friend, whom he had desired to procure him a cell, not executing his order so soon as was expected, he took up his abode in a tub or large vessel in the Metroum. It is probable, however, that this was only a temporary expression of indignation and contempt, and that he did not make a tub the settled place of his residence. This famous tub is indeed celebrated by Juvenal; it is also ridiculed by Lucian, and mentioned by Seneca. But no notice is taken of so singular a circumstance by other ancient writers who have mentioned this philosopher; not even by Epictetus, who discourses at large concerning",
+   "c2s5": "Diogenes, and relates many particulars respecting his manner of life. It may therefore be questioned whether this whole story is not to be ranked among the nu"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15179,
+    "output_tokens": 3430,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DIODORUS.||DIO}}</noinclude>Rome, and at a period when the dominion of this city extended over the greatest part of the civilized world, arranges his narrative in accordance with the Roman calendar and consular fasti: he frequently adds the names of the Athenian archons that were contemporaneous. Now, at the time when he wrote, the consuls entered on their office on the first of January, whereas, after the adoption of the cycle of Meton, B.C. 402, the Athenian archons commenced their terms about the middle of the year. Diodorus, however, limits himself to the mention of those archons that entered upon their duties in the course of the consular year, which forms the basis of his chronology: thus, the events which took place during the first six months of a year, ought to be referred to the archon mentioned by him in the preceding year. Nor is this all; the duration of the consulship was that of the Roman year, which, from a very early period, was made to consist of 365 days; while the duration of the archonship remained for a long time subject to the irregularity of the Athenian calendar and years, the latter being sometimes 354 days, at other times 384. Thus, to cite only a single instance, Diodorus places the death of Alexander the Great in the 4th year of the 113th Olympiad, a period with which the names of the consuls also indicated by him fully agree; whereas, by the name of the archon, he makes it to be the following year, the 1st of the 114th Olympiad. (Compare ''Diod. Sic.'', 17, 113.—''Annales des Lagides, par M. Champollion Figeac'', vol. 1, p. 264.) We must carefully attend to this point in remodelling the chronology of Diodorus.—With regard to the historical value of the work itself, and the merits of the author, the most discrepant opinions have been entertained by modern writers. The Spanish scholar Vives called him a mere trifler; and Jean Bodin accused him, in no sparing terms, of ignorance and carelessness; while, on the other hand, he has been defended and extolled by many eminent critics as an accurate and able writer. The principal fault of Diodorus seems to have been the too great extent of his work. It was not possible for any man living in the time of Augustus to write an unexceptionable universal history. It is not, then, a matter of surprise, that Diodorus, who does not appear to have been a man of superior abilities, should have fallen into a number of particular errors, and should have placed too much reliance on authorities sometimes far from trustworthy. Wherever he speaks from his own observations, he may, perhaps, generally be relied upon; but when he is compiling from the writings of others, he has shown little judgment in the selection, and has, in many cases, proved himself incapable of discriminating between the fabulous and the true. We must not blame him for having given a Greek colouring to the manners of other nations which he describes, for it was the common practice of Greek writers to do so, and he has not erred so much in this respect as Dionysius of Halicarnassus. We are indebted to him, moreover, for many particulars which, but for him, we should never have known; and we must regret that we have lost the last, and probably the most valuable, portion of his works, as even by the fragments of them which remain we are enabled, in many places, to correct the errors of Livy. The style of Diodorus, though not very pure or elegant, is sufficiently perspicuous, and presents but few difficulties, except where the MSS. are defective, as is frequently the case. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 77, ''seqq.''—''Niebuhr'', ''Röm. Gesch.'', vol. 3, p. 190, ''note'' 297.) The best edition of Diodorus is that of Wesseling, ''Amst.'', 2 vols. folio, 1746; reprinted at the Bipont press in 11 vols. 8vo, 1793, with dissertations by Heyne, and notes and disputations by Eyring.—II. A native of Caria, and disciple of the Megaric school. He was a great adept in that species of verbal combat which prevailed among the philosophers of his sect. It is said that a question was proposed to him in the presence of Ptolemy Soter, by Stilpo, one of his fraternity, which he required ''time'' to answer, and on this account he was ridiculed by Ptolemy, and denominated ''Chronus'' (Χρόνος). Mortified at this defeat, he wrote a book on the question, but nevertheless died of vexation. He is the reputed author of the famous sophism against motion. “If any body be moved, it is moved either in the place where it is, or in a place where it is not, for nothing can act or suffer where it is not, and therefore there is no such thing as motion.” Diodorus was suitably rewarded for this brilliant discovery; having dislocated his shoulder, the surgeon who was sent for kept him for some time in torture, while he proved from the philosopher’s own mode of reasoning that the bone could not have ''moved'' out of its place. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 253.)—III. A peripatetic philosopher, with whom the uninterrupted succession of the peripatetic school terminated. He was a native of Tyre, and a pupil of Critolaus. Mention is often made of him in the selections of Stobæus, and also in the works of Cicero. The sovereign good, according to Diodorus, was to live in a becoming manner, free from toil and care, τὸ ἀμοχθήτως καὶ καλῶς ζῆν, or, ''vacare omni molestia cum honestate'', as Cicero expresses it. (''Acad.'', 2, 42.)—IV. An orator and epigrammatic poet, a native of Sardis. He was surnamed Zonas (Ζωνᾶς). He fought in Asia, and was contemporaneous with Mithradates the Great, against whom he was charged with conspiring. He defended himself successfully. Nine of his epigrams remain. (''Jacobs'', ''Catal. Poet. Epigram. in Anthol.'', vol. 3, p. 883.—''Strab.'', 627.)—V. Another native of Sardis, who wrote historical works, odes, and epigrams. Strabo speaks of him as subsequent to the former, and a contemporary and friend of his own. (''Strab.'', 627.) We have one of his epigrams remaining. (''Jacobs'', ''l. c.'')\n\n{{sc|Diogĕnes}}, I. a celebrated Cynic philosopher of Sinope. His father, who was a banker, was convicted of debasing the public coin, and was obliged to leave the country, or, according to another account, his father and himself were charged with this offence, and the former was thrown into prison, while the son escaped from the city and came to Athens. Here he attached himself, as a disciple, to Antisthenes, who was at the head of the Cynics. Antisthenes at first refused to admit him into his house, and even struck him with a stick. Diogenes calmly bore the rebuke, and said, Strike me, Antisthenes, but never shall you find a stick sufficiently hard to remove me from your presence, while you speak anything worth hearing. The philosopher was so much pleased with this reply, that he at once admitted him among his scholars. Diogenes perfectly adopted the principles and character of his master. Renouncing every other object of ambition, he determined to distinguish himself by his contempt of riches and honours, and by his indignation against luxury. He wore a coarse cloak; carried a wallet and a staff; made the porticoes and other public places his habitation; and depended upon casual contributions for his daily bread. A friend, whom he had desired to procure him a cell, not executing his order so soon as was expected, he took up his abode in a tub or large vessel in the Metroum. It is probable, however, that this was only a temporary expression of indignation and contempt, and that he did not make a tub the settled place of his residence. This famous tub is indeed celebrated by Juvenal; it is also ridiculed by Lucian, and mentioned by Seneca. But no notice is taken of so singular a circumstance by other ancient writers who have mentioned this philosopher; not even by Epictetus, who discourses at large concerning Diogenes, and relates many particulars respecting his manner of life. It may therefore be questioned whether this whole story is not to be ranked among the nu<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 237,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n236",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n236",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 2653,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2653,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     219,
+     1383,
+     1265
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1265,
+     1383,
+     2337
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2337,
+     1383,
+     3411
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3411,
+     1383,
+     4459
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     221,
+     2653,
+     1266
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     1266,
+     2653,
+     2342
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     2342,
+     2653,
+     3417
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     3417,
+     2653,
+     4459
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AST||AST}}",
+   "c1s1": "¶\n{{sc|Astræa}}, the goddess of Justice. Her origin is differently given. She is either a Titan or a descendant of the Titans; being in the former case the daughter of Jove and Themis (''Hesiod'', ''Theog.'', 135, 191, ''seqq.''), or of Astræus and Hemera, or Astræus and Aurora (Eos). When the Titans took up arms against Jupiter, she left her father Astræus, who, as the son of a Titan, fought on their side, and descended to earth, and mingled with the human race. This intercourse with mortals continued during the golden age, but was interrupted when that of silver ensued, for, during this latter age, she came down from the mountains only amid the shades of evening, unseen by, and refraining from all communion with, men. When the brazen age commenced she fled to the skies, having left the earth the last of the immortals. Jove thereupon made her the constellation ''Virgo'', among the signs of the zodiac. (''Arat.'', ''Phæn.'', 102, ''seqq.''—''Schol. Theon.'', ''ad loc.''—''Hesiod'', ''Op. et D.'', 254.—''Pind.'', ''Ol.'',",
+   "c1s2": "13, 6.—''Orph.'', ''H.'', 61.—''Hygin.'', ''Astron.'', 2, 25.—''Eratosth.'', ''Cat.'', 9.) As the constellation Virgo, she is identical with Erigone, having a place in the zodiac between the Scorpion and the Lion. On the old star-tables, or celestial planispheres, the Scorpion extended over two signs, filling with its claws the space between itself and Virgo. (''Voss. ad Virg.'', ''Georg.'', 1, 33.—''Erastosth.'', ''Cat.'', 7.—''Ovid, Met.'', 2, 197.) Later astronomers, as we are told by Theon (''ad Arat.'', 89), named the sign occupied by the claws of Scorpio the Balance (Libra), and this balance Astræa (Virgo) held in her hand as a symbol of justice. Others, however, as in the case of the Farnese marble, made it the mark of the equality of the day and night at the æquinox. It is very probable that this latter explanation was the earlier one of the two, especially as Astræa ranked among the Horæ, and that the moral idea succeeded the physical. (''Vollmer'', ''Wörterb. der Mythol.'', p. 354.—''Gruber'', ''Wörterb. der Altclass. Mythol.'', vol. 1, p. 666.—''Ideler'', ''Sternnamen'', p. 169.)",
+   "c1s3": "¶\n{{sc|Astræus}}, I. a son of the Titan Crius and Eurybia the daughter of Pontus. Hyginus, however, makes him the offspring of Terra and Tartarus, and brother of the giants Enceladus, Pallas, &c. (''Hyg.'', ''Præf.'', p. 3, ''ed. Munk.'') He was the father of Astræa, mentioned in the preceding article, and begat also by Eos (Aurora) the winds Boreas, Notus, Zephyrus, and the stars of heaven. (''Hes.'', ''Theog.'', 378.) Some assign him also a son named Argestes, but this is merely an epithet of Zephyrus, meaning “the swift.” Astræus united with the Titans against Jupiter, and was hurled along with them to Tartarus. (''Serv. ad Æn.'', 1, 136 )—II. A river of Macedonia, running by Berœa, and falling into the Erigonus, a tributary of the Axius. (''Ælian'', ''Hist. An.'', 15. 1.) It is now thought to be the ''Vostritza.'' (Consult. however, as to the course of this river, the remarks of Cramer, ''Anc. Greece'', vol. 1, p. 222, who makes it fall into the lake Ludias.—Compare also ''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 123 )",
+   "c1s4": "¶\n{{sc|Astūra}}, a small river and village of Latium, near the coast, below Antium. In the neighbourhood was a villa of Cicero, to which he retired to vent his grief for the loss of his beloved daughter, and where he thought of raising a monument to her memory. (''Ep. ad Att.'', 12, 19.) When proscribed by Antony, he withdrew to this same place from Tusculum, and sought escape from thence, intending to join Brutus in Macedonia. (''Plut.'', ''Vit. Cic.'') Astura seems to have been also the residence of Augustus, during an illness, with which he was seized towards the close of his life (''Suet.'', ''Aug.'', 98), and also of Tiberius (''Suet.'', ''Tib.'', 72). A decisive battle took place on the banks of the river Astura, between the Romans and some of the Latin states, which led to the complete subjugation of the latter. (''Liv.'', 8, 13.—''Cramer’s Anc. Italy'', vol. 2, p. 89.)",
+   "c2s1": "¶\n{{sc|Astūres}}, a people of Hispania Tarraconensis, lying west and southwest of the Cantabri. They occupied the eastern half of modern ''Asturias'', the greater part of the kingdom of ''Leon'', and the northern half of ''Palencia.'' Their capital was Asturica Augusta, now ''Astorga.'' (''Mannert'', ''Geogr.'', vol. 1, p. 363.)\n\n{{sc|Asty̆ăges}}, son of Cyaxares, was the last king of Media. His reign continued from 595 to 560 B.C. He married Aryenis, daughter of Alyattes, and sister of Crœsus, by whom he had Mandane. Fearing, from a dream which he had, that he would be dethroned by a grandson, he married his daughter to Cambyses, a Persian, of a good family, but peaceful disposition, and one whom he himself thought inferior to a Mede even of moderate condition. A second dream, equally alarming with the first, induced him to send to Persia for his daughter, who was near her delivery, and, when she brought forth a son, he gave the infant into the hands of an individual named Harpagus, with strict orders",
+   "c2s2": "to put it to death. The latter, however, disobeying these injunctions, gave the child to one of the king’s herdsmen to expose, and the wife of this man, having just been delivered of a dead infant, took the son of Mandane in its place, and caused her husband to expose their own inanimate offspring. When Harpagus therefore sent some trusty persons to see whether the herdsman had executed his orders, the dead child of the latter was seen by them lying exposed, and was mistaken, of course, for the offspring of Mandane. The child thus preserved grew up, and became Cyrus the Great, dethroning Astyages according to the import of the two dreams. Astyages was in this way deprived of his crown after a reign of about 35 years. (''Vid.'' Cyrus.) He appears to have been of a cruel and vindictive disposition. (''Vid.'' Harpagus.)—According to the account of Xenophon, in his historical romance of the Cyropædia, Astyages and his grandson lived on terms of the closest friendship and intimacy, and the former left, besides a daughter, a son named Cyaxares,",
+   "c2s3": "who succeeded the father, and, dying without issue, left the crown to Cyrus. (''Herod.'', 1, 46, 73, &c.—''Xen.'', ''Cyrop.'') Nothing is said in Herodotus of the end of Astyages. Ctesias, however, informs us, that, after having been treated kindly by Cyrus, he was sent for by the latter to come to Persia, but that the eunuch charged with this commission led him astray in a desert place, where he perished from hunger and thirst. (''Ctes.'', ''Pers.'', 5.) It is probable this was done by the secret orders of Cyrus, although Ctesias states that the eunuch was cruelly punished. (''Bähr'', ''ad Ctes.'', ''l. c.'')—There is great discrepance in the form of this name, as given by the ancient writers; Herodotus, and most of the Greeks, following his authority, write Ἀστυάγης. Ctesias, on the other hand, gives Ἀστυῖγᾶς, while Diodorus, citing Ctesias himself, has Ἀσπάδας (2, 34). Compare the remarks of Wesseling (''ad Diod.'', ''l. c.''), Marsham (''Can. Chron.'' p. 528), Bähr, (''ad Ctes.'', ''Assyr.'', 19), and Beck (''Weltgesch.'', vol. 1, p. 638).\n\n{{sc|Astyănax}}, a son of Hector and Andromache. Hec-",
+   "c2s4": "tor had called him Scamandrius, after the river Scamander, but the Trojans bestowed on him, out of compliment to his father, their great defender, the name of Astyanax, or “Prince of the city.” (''Hom.'', ''Il.'', 22, 651.) He was very young when the Greeks besieged Troy; and when the city was taken, his mother saved him in her arms from the flames. After the capture of the city, the young prince excited great uneasiness among the Greeks, in consequence of a prediction by Calchas, that Astyanax, if permitted to live, would avenge the death of Hector, and raise Troy in fresh splendour from its ruins. Andromache, dreading the fury of the victorious Greeks, concealed Astyanax in the recesses of Hector’s tomb; but his retreat was soon discovered by Ulysses, who, according to some, precipitated the unhappy boy from the battlements of Ilium. This cruelty is by Euripides ascribed to Menelaus, and by Pausanias"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15750,
+    "output_tokens": 4005,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AST||AST}}</noinclude>{{nop}}{{sc|Astræa}}, the goddess of Justice. Her origin is differently given. She is either a Titan or a descendant of the Titans; being in the former case the daughter of Jove and Themis (''Hesiod'', ''Theog.'', 135, 191, ''seqq.''), or of Astræus and Hemera, or Astræus and Aurora (Eos). When the Titans took up arms against Jupiter, she left her father Astræus, who, as the son of a Titan, fought on their side, and descended to earth, and mingled with the human race. This intercourse with mortals continued during the golden age, but was interrupted when that of silver ensued, for, during this latter age, she came down from the mountains only amid the shades of evening, unseen by, and refraining from all communion with, men. When the brazen age commenced she fled to the skies, having left the earth the last of the immortals. Jove thereupon made her the constellation ''Virgo'', among the signs of the zodiac. (''Arat.'', ''Phæn.'', 102, ''seqq.''—''Schol. Theon.'', ''ad loc.''—''Hesiod'', ''Op. et D.'', 254.—''Pind.'', ''Ol.'', 13, 6.—''Orph.'', ''H.'', 61.—''Hygin.'', ''Astron.'', 2, 25.—''Eratosth.'', ''Cat.'', 9.) As the constellation Virgo, she is identical with Erigone, having a place in the zodiac between the Scorpion and the Lion. On the old star-tables, or celestial planispheres, the Scorpion extended over two signs, filling with its claws the space between itself and Virgo. (''Voss. ad Virg.'', ''Georg.'', 1, 33.—''Erastosth.'', ''Cat.'', 7.—''Ovid, Met.'', 2, 197.) Later astronomers, as we are told by Theon (''ad Arat.'', 89), named the sign occupied by the claws of Scorpio the Balance (Libra), and this balance Astræa (Virgo) held in her hand as a symbol of justice. Others, however, as in the case of the Farnese marble, made it the mark of the equality of the day and night at the æquinox. It is very probable that this latter explanation was the earlier one of the two, especially as Astræa ranked among the Horæ, and that the moral idea succeeded the physical. (''Vollmer'', ''Wörterb. der Mythol.'', p. 354.—''Gruber'', ''Wörterb. der Altclass. Mythol.'', vol. 1, p. 666.—''Ideler'', ''Sternnamen'', p. 169.)\n\n{{sc|Astræus}}, I. a son of the Titan Crius and Eurybia the daughter of Pontus. Hyginus, however, makes him the offspring of Terra and Tartarus, and brother of the giants Enceladus, Pallas, &c. (''Hyg.'', ''Præf.'', p. 3, ''ed. Munk.'') He was the father of Astræa, mentioned in the preceding article, and begat also by Eos (Aurora) the winds Boreas, Notus, Zephyrus, and the stars of heaven. (''Hes.'', ''Theog.'', 378.) Some assign him also a son named Argestes, but this is merely an epithet of Zephyrus, meaning “the swift.” Astræus united with the Titans against Jupiter, and was hurled along with them to Tartarus. (''Serv. ad Æn.'', 1, 136 )—II. A river of Macedonia, running by Berœa, and falling into the Erigonus, a tributary of the Axius. (''Ælian'', ''Hist. An.'', 15. 1.) It is now thought to be the ''Vostritza.'' (Consult. however, as to the course of this river, the remarks of Cramer, ''Anc. Greece'', vol. 1, p. 222, who makes it fall into the lake Ludias.—Compare also ''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 123 )\n\n{{sc|Astūra}}, a small river and village of Latium, near the coast, below Antium. In the neighbourhood was a villa of Cicero, to which he retired to vent his grief for the loss of his beloved daughter, and where he thought of raising a monument to her memory. (''Ep. ad Att.'', 12, 19.) When proscribed by Antony, he withdrew to this same place from Tusculum, and sought escape from thence, intending to join Brutus in Macedonia. (''Plut.'', ''Vit. Cic.'') Astura seems to have been also the residence of Augustus, during an illness, with which he was seized towards the close of his life (''Suet.'', ''Aug.'', 98), and also of Tiberius (''Suet.'', ''Tib.'', 72). A decisive battle took place on the banks of the river Astura, between the Romans and some of the Latin states, which led to the complete subjugation of the latter. (''Liv.'', 8, 13.—''Cramer’s Anc. Italy'', vol. 2, p. 89.)\n\n{{sc|Astūres}}, a people of Hispania Tarraconensis, lying west and southwest of the Cantabri. They occupied the eastern half of modern ''Asturias'', the greater part of the kingdom of ''Leon'', and the northern half of ''Palencia.'' Their capital was Asturica Augusta, now ''Astorga.'' (''Mannert'', ''Geogr.'', vol. 1, p. 363.)\n\n{{sc|Asty̆ăges}}, son of Cyaxares, was the last king of Media. His reign continued from 595 to 560 B.C. He married Aryenis, daughter of Alyattes, and sister of Crœsus, by whom he had Mandane. Fearing, from a dream which he had, that he would be dethroned by a grandson, he married his daughter to Cambyses, a Persian, of a good family, but peaceful disposition, and one whom he himself thought inferior to a Mede even of moderate condition. A second dream, equally alarming with the first, induced him to send to Persia for his daughter, who was near her delivery, and, when she brought forth a son, he gave the infant into the hands of an individual named Harpagus, with strict orders to put it to death. The latter, however, disobeying these injunctions, gave the child to one of the king’s herdsmen to expose, and the wife of this man, having just been delivered of a dead infant, took the son of Mandane in its place, and caused her husband to expose their own inanimate offspring. When Harpagus therefore sent some trusty persons to see whether the herdsman had executed his orders, the dead child of the latter was seen by them lying exposed, and was mistaken, of course, for the offspring of Mandane. The child thus preserved grew up, and became Cyrus the Great, dethroning Astyages according to the import of the two dreams. Astyages was in this way deprived of his crown after a reign of about 35 years. (''Vid.'' Cyrus.) He appears to have been of a cruel and vindictive disposition. (''Vid.'' Harpagus.)—According to the account of Xenophon, in his historical romance of the Cyropædia, Astyages and his grandson lived on terms of the closest friendship and intimacy, and the former left, besides a daughter, a son named Cyaxares, who succeeded the father, and, dying without issue, left the crown to Cyrus. (''Herod.'', 1, 46, 73, &c.—''Xen.'', ''Cyrop.'') Nothing is said in Herodotus of the end of Astyages. Ctesias, however, informs us, that, after having been treated kindly by Cyrus, he was sent for by the latter to come to Persia, but that the eunuch charged with this commission led him astray in a desert place, where he perished from hunger and thirst. (''Ctes.'', ''Pers.'', 5.) It is probable this was done by the secret orders of Cyrus, although Ctesias states that the eunuch was cruelly punished. (''Bähr'', ''ad Ctes.'', ''l. c.'')—There is great discrepance in the form of this name, as given by the ancient writers; Herodotus, and most of the Greeks, following his authority, write Ἀστυάγης. Ctesias, on the other hand, gives Ἀστυῖγᾶς, while Diodorus, citing Ctesias himself, has Ἀσπάδας (2, 34). Compare the remarks of Wesseling (''ad Diod.'', ''l. c.''), Marsham (''Can. Chron.'' p. 528), Bähr, (''ad Ctes.'', ''Assyr.'', 19), and Beck (''Weltgesch.'', vol. 1, p. 638).\n\n{{sc|Astyănax}}, a son of Hector and Andromache. Hector had called him Scamandrius, after the river Scamander, but the Trojans bestowed on him, out of compliment to his father, their great defender, the name of Astyanax, or “Prince of the city.” (''Hom.'', ''Il.'', 22, 651.) He was very young when the Greeks besieged Troy; and when the city was taken, his mother saved him in her arms from the flames. After the capture of the city, the young prince excited great uneasiness among the Greeks, in consequence of a prediction by Calchas, that Astyanax, if permitted to live, would avenge the death of Hector, and raise Troy in fresh splendour from its ruins. Andromache, dreading the fury of the victorious Greeks, concealed Astyanax in the recesses of Hector’s tomb; but his retreat was soon discovered by Ulysses, who, according to some, precipitated the unhappy boy from the battlements of Ilium. This cruelty is by Euripides ascribed to Menelaus, and by Pausanias<noinclude><references/></noinclude>"
+}

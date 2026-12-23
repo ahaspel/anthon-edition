@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 911,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n910",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n910",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1390,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2614,
+     178
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     171,
+     1404,
+     1226
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1226,
+     1404,
+     2139
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2139,
+     1404,
+     2893
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2893,
+     1404,
+     3596
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3596,
+     1404,
+     4329
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     178,
+     2614,
+     1117
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     1117,
+     2614,
+     2146
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     2146,
+     2614,
+     3220
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3220,
+     2614,
+     3806
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3806,
+     2614,
+     4329
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|NIGER.||NIG}}",
+   "c1s1": "cient times) with the actual direction of the course of the ''Joliba'' and that of the river of ''Sakkatoo'', supposing that river to form a communication with Lake ''Tschadd'', as Ptolemy says that the Nigeir has a divergent to the lake Libye, which he places in 16° 30′ N. lat. and 35° E. long., and the words of the text seem to express that the water ran into the lake; so that the course of the Nigeir, according to Ptolemy, as well as his predecessors, was easterly, as the ''Joliba'' or ''Quorra'' actually runs for a great part of its course. “The lake Libye,” observes a distinguished geographer, “to which there was an easterly divergent, I strongly suspect to have been the lake ''Tschadd'', notwithstanding that the position of Libye falls 300 geographical miles northwestward of this lake; for the name of Libye favours the presumption that it was the principal lake in the interior of Libya; it was very natural that Ptolemy, like many of the moderns, should have been misinformed as to the communication of the river with",
+   "c1s2": "that lake, and that he should have mistaken two rivers flowing from the same ridge in opposite directions, one to the ''Quorra'' and the other to the ''Tschadd'' (I allude to the ''Sakkatoo'' and the ''Yeu'' rivers), for a single communication from the ''Quorra'' to the lake.” (Leake’s paper “''On the Quorra and Niger'',” in the second volume of the ''Journal of the Royal Geographical Society of London'', 1832.)—But Ptolemy, after all, may not have been so much misinformed with respect to a communication existing between the lake and his Nigeir, if, as is now strongly suspected, the communication really exists, though in an inverse direction from that which Ptolemy appears to have understood. It is surmised that the river ''Tschadda'', which, at its junction with the ''Quorra'', just above the beginning of the delta, is larger than the ''Quorra'' itself, receives an outlet from the lake somewhere about the",
+   "c1s3": "town of ''Jacobah.'' (Captain W. Allen, R. N., ''On a new construction of a Map of a Portion of Western Africa'', &c.—''Journal of the Royal Geogr. Soc. of London'', vol. 8, 1838.) If this surmise prove true, it would explain the statement of the Arabian geographers of the middle ages, Edrisi, Abulfeda, and Leo Africanus, who state that the ''Nil-el-Abid'', or river of the negroes, flowed from east to west. The ''Tschadda'' then would be the river of the Arabian, and the ''Joliba'' or Upper ''Quorra'' that of the Greek and Roman, geographers. Both were ignorant of the real termination of their respective streams. “It is nevertheless remarkable, that the distance laid by Ptolemy between his source of the river and the western coast",
+   "c1s4": "is the same as that given by modern observations; that Thamondocana, one of the towns on the Nigeir, is exactly coincident with ''Tombuctoo'', as recently laid down by M. Jomard from the itinerary of M. Caillié; that the length of the course resulting from Ptolemy’s positions is nearly equal to that of the ''Quorra'', as far as the mountains of ''Kong'', with the addition of the ''Tschadda'' or ''Shary'' of ''Funda''; and that his position of Mount Thala, at the southeastern extremity of the Nigeir, is very near that in which we may suppose the ''Tschadda'' to have its origin; so that it would seem as if Ptolemy, like Sultan Bello and other modern Africans, had considered the ''Tschadda'' as a con-",
+   "c1s5": "tinuation of the main river, though he knew the Egyptian Nile too well to fall into the modern error of supposing the Nigeir to be a branch of the Nile. The mountains of ''Kong'', and the passage of the river through them at right angles to their direction, formed a natural termination to the extent of the geographer’s knowledge; in like manner, as among ourselves, the presumed, and at length the ascertained, existence of those mountains, has been the chief obstacle to a belief that the river terminated in the Atlantic.” (''Leake’s Paper'' “''On the Quorra and Niger'',” already quoted.)—The opinions established by the Arabian geographers of the middle ages, that the Niger flow-",
+   "c2s1": "ed westward, led Europeans to look for its estuary in the ''Senegal'', ''Gambia'', and ''Rio Grande;'' but, upon examination of those rivers, the mistake was ascertained; and D’Anville and other geographers separated the course of the ''Senegal'' from that of the Niger, and of the latter from that of the Nile. Mungo Park was the first European who saw the great internal river of ''Soudan'' flowing towards the east, and called ''Joliba.'' He traced it in two different journeys, from ''Bammakoo'', about ten days from its source, to ''Boussa'', where he was unfortunately killed in 1806. Clapperton crossed the river at ''Boussa'' on his second journey to ''Sakkatoo'', in 1826; and, after his death, his faithful servant, Richard Lander, undertook to navigate the river from ''Boussa'' to its mouth. In 1827 he proceeded from ''Badagry'', on the coast, to ''Boussa'', and there embarked on the river. He found that it",
+   "c2s2": "flowed in a southern direction, receiving several large rivers from the east; among others, the noble ''Tschadda'', after which the united stream passed through an opening in the ''Kong'' chain, and that, after issuing from the mountains, it sent off several branches both east and west towards the coast, while he himself reached the sea by the branch known till then by the name of ''Rio Nun.''—From all, then, that has been stated, it will satisfactorily appear, that the great river of the Libya of Herodotus, the Nigris of Pliny, the Nigeir of Ptolemy, and the Niger of modern geography, are one and the same river with the ''Quorra.'' M. Walckenaer (''Recherches Geographiques sur l’Interieur de l’Afrique Septentrionale'') has maintained the negative side of the question, asserting that the ancients had no knowledge of ''Soudan'', and that the Nigeir of Ptolemy was one of the rivers flowing from the Atlas; but Col. Leake has ably answered him, and supported the affirmative in the paper already",
+   "c2s3": "quoted. (''Encycl. Us. Knowl.'', vol. 16, p. 221, ''seqq.'')—The singular theory of Sir Rufane Donkin, that the Niger once flowed into the Mediterranean where the Syrtes now are, but that it has been choked up and obliterated, in this part of its course, by the sands of the desert, is very ably refuted in the ''Quarterly Review'' (vol. 41, p. 226, ''seqq.'').\n\n{{sc|Nigidĭus Figŭlus}}, P., a celebrated astrologer, and yet a man of excellent judgment. He was the friend of Cicero, and consulted by him on all important occasions. Nigidius was a senator at the time of Catiline’s conspiracy, and lent his best endeavours in aid of Cicero. Five years after this he attained to the prætorship, and displayed great firmness in discharging the duties of that office. He was, at a subsequent period, allowed a free legation for visiting Asia; and, returning from this country, met Cicero at Mytilene, when the latter was going to take charge of his government of Cilicia. The peripatetic Cratippus assisted at the conference which the two friends held here,",
+   "c2s4": "and in which Nigidius, without doubt, maintained the tenets of Pythagoras, to whose school he belonged. In the civil wars Nigidius followed the party of Pompey. Cæsar, who pardoned so easily, would not, however, become reconciled to him: he drove him into exile, notwithstanding all the efforts of Cicero in his behalf. Nigidius died in exile a year before the assassination of the dictator.—We have said that he was a celebrated astrologer. He was strongly attached, indeed, to this pretended science, and devoted much of his time to it. The ancient writers have recorded",
+   "c2s5": "several of his predictions, and, in particular, a very remarkable one relative to Octavius (Augustus), and his becoming the master of the world. (''Sueton.'', ''Aug.'', c. 94.—''Dio Cass.'', 45, 1.) Cicero speaks on many occasions of his great erudition, and he was regarded as the most learned of the Romans after Varro. He wrote a great number of works: one on grammar, under the title of ''Commentarii Grammatici'', in thirty books; a ''Treatise on Animals'', in four"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15225,
+    "output_tokens": 3304,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|NIGER.||NIG}}</noinclude>cient times) with the actual direction of the course of the ''Joliba'' and that of the river of ''Sakkatoo'', supposing that river to form a communication with Lake ''Tschadd'', as Ptolemy says that the Nigeir has a divergent to the lake Libye, which he places in 16° 30′ N. lat. and 35° E. long., and the words of the text seem to express that the water ran into the lake; so that the course of the Nigeir, according to Ptolemy, as well as his predecessors, was easterly, as the ''Joliba'' or ''Quorra'' actually runs for a great part of its course. “The lake Libye,” observes a distinguished geographer, “to which there was an easterly divergent, I strongly suspect to have been the lake ''Tschadd'', notwithstanding that the position of Libye falls 300 geographical miles northwestward of this lake; for the name of Libye favours the presumption that it was the principal lake in the interior of Libya; it was very natural that Ptolemy, like many of the moderns, should have been misinformed as to the communication of the river with that lake, and that he should have mistaken two rivers flowing from the same ridge in opposite directions, one to the ''Quorra'' and the other to the ''Tschadd'' (I allude to the ''Sakkatoo'' and the ''Yeu'' rivers), for a single communication from the ''Quorra'' to the lake.” (Leake’s paper “''On the Quorra and Niger'',” in the second volume of the ''Journal of the Royal Geographical Society of London'', 1832.)—But Ptolemy, after all, may not have been so much misinformed with respect to a communication existing between the lake and his Nigeir, if, as is now strongly suspected, the communication really exists, though in an inverse direction from that which Ptolemy appears to have understood. It is surmised that the river ''Tschadda'', which, at its junction with the ''Quorra'', just above the beginning of the delta, is larger than the ''Quorra'' itself, receives an outlet from the lake somewhere about the town of ''Jacobah.'' (Captain W. Allen, R. N., ''On a new construction of a Map of a Portion of Western Africa'', &c.—''Journal of the Royal Geogr. Soc. of London'', vol. 8, 1838.) If this surmise prove true, it would explain the statement of the Arabian geographers of the middle ages, Edrisi, Abulfeda, and Leo Africanus, who state that the ''Nil-el-Abid'', or river of the negroes, flowed from east to west. The ''Tschadda'' then would be the river of the Arabian, and the ''Joliba'' or Upper ''Quorra'' that of the Greek and Roman, geographers. Both were ignorant of the real termination of their respective streams. “It is nevertheless remarkable, that the distance laid by Ptolemy between his source of the river and the western coast is the same as that given by modern observations; that Thamondocana, one of the towns on the Nigeir, is exactly coincident with ''Tombuctoo'', as recently laid down by M. Jomard from the itinerary of M. Caillié; that the length of the course resulting from Ptolemy’s positions is nearly equal to that of the ''Quorra'', as far as the mountains of ''Kong'', with the addition of the ''Tschadda'' or ''Shary'' of ''Funda''; and that his position of Mount Thala, at the southeastern extremity of the Nigeir, is very near that in which we may suppose the ''Tschadda'' to have its origin; so that it would seem as if Ptolemy, like Sultan Bello and other modern Africans, had considered the ''Tschadda'' as a continuation of the main river, though he knew the Egyptian Nile too well to fall into the modern error of supposing the Nigeir to be a branch of the Nile. The mountains of ''Kong'', and the passage of the river through them at right angles to their direction, formed a natural termination to the extent of the geographer’s knowledge; in like manner, as among ourselves, the presumed, and at length the ascertained, existence of those mountains, has been the chief obstacle to a belief that the river terminated in the Atlantic.” (''Leake’s Paper'' “''On the Quorra and Niger'',” already quoted.)—The opinions established by the Arabian geographers of the middle ages, that the Niger flowed westward, led Europeans to look for its estuary in the ''Senegal'', ''Gambia'', and ''Rio Grande;'' but, upon examination of those rivers, the mistake was ascertained; and D’Anville and other geographers separated the course of the ''Senegal'' from that of the Niger, and of the latter from that of the Nile. Mungo Park was the first European who saw the great internal river of ''Soudan'' flowing towards the east, and called ''Joliba.'' He traced it in two different journeys, from ''Bammakoo'', about ten days from its source, to ''Boussa'', where he was unfortunately killed in 1806. Clapperton crossed the river at ''Boussa'' on his second journey to ''Sakkatoo'', in 1826; and, after his death, his faithful servant, Richard Lander, undertook to navigate the river from ''Boussa'' to its mouth. In 1827 he proceeded from ''Badagry'', on the coast, to ''Boussa'', and there embarked on the river. He found that it flowed in a southern direction, receiving several large rivers from the east; among others, the noble ''Tschadda'', after which the united stream passed through an opening in the ''Kong'' chain, and that, after issuing from the mountains, it sent off several branches both east and west towards the coast, while he himself reached the sea by the branch known till then by the name of ''Rio Nun.''—From all, then, that has been stated, it will satisfactorily appear, that the great river of the Libya of Herodotus, the Nigris of Pliny, the Nigeir of Ptolemy, and the Niger of modern geography, are one and the same river with the ''Quorra.'' M. Walckenaer (''Recherches Geographiques sur l’Interieur de l’Afrique Septentrionale'') has maintained the negative side of the question, asserting that the ancients had no knowledge of ''Soudan'', and that the Nigeir of Ptolemy was one of the rivers flowing from the Atlas; but Col. Leake has ably answered him, and supported the affirmative in the paper already quoted. (''Encycl. Us. Knowl.'', vol. 16, p. 221, ''seqq.'')—The singular theory of Sir Rufane Donkin, that the Niger once flowed into the Mediterranean where the Syrtes now are, but that it has been choked up and obliterated, in this part of its course, by the sands of the desert, is very ably refuted in the ''Quarterly Review'' (vol. 41, p. 226, ''seqq.'').\n\n{{sc|Nigidĭus Figŭlus}}, P., a celebrated astrologer, and yet a man of excellent judgment. He was the friend of Cicero, and consulted by him on all important occasions. Nigidius was a senator at the time of Catiline’s conspiracy, and lent his best endeavours in aid of Cicero. Five years after this he attained to the prætorship, and displayed great firmness in discharging the duties of that office. He was, at a subsequent period, allowed a free legation for visiting Asia; and, returning from this country, met Cicero at Mytilene, when the latter was going to take charge of his government of Cilicia. The peripatetic Cratippus assisted at the conference which the two friends held here, and in which Nigidius, without doubt, maintained the tenets of Pythagoras, to whose school he belonged. In the civil wars Nigidius followed the party of Pompey. Cæsar, who pardoned so easily, would not, however, become reconciled to him: he drove him into exile, notwithstanding all the efforts of Cicero in his behalf. Nigidius died in exile a year before the assassination of the dictator.—We have said that he was a celebrated astrologer. He was strongly attached, indeed, to this pretended science, and devoted much of his time to it. The ancient writers have recorded several of his predictions, and, in particular, a very remarkable one relative to Octavius (Augustus), and his becoming the master of the world. (''Sueton.'', ''Aug.'', c. 94.—''Dio Cass.'', 45, 1.) Cicero speaks on many occasions of his great erudition, and he was regarded as the most learned of the Romans after Varro. He wrote a great number of works: one on grammar, under the title of ''Commentarii Grammatici'', in thirty books; a ''Treatise on Animals'', in four<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 795,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n794",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n794",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 2659,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2659,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     170,
+     1441,
+     1231
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1231,
+     1441,
+     2306
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2306,
+     1441,
+     3386
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3386,
+     1441,
+     4338
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     172,
+     2659,
+     904
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     904,
+     2659,
+     1438
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     1438,
+     2659,
+     2085
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     2085,
+     2659,
+     3168
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     3168,
+     2659,
+     3330
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     3330,
+     2659,
+     4338
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|MAC||MACEDONIA.}}",
+   "c1s1": "¶\n{{c|'''M.'''}}\n\n{{sc|Macæ}}, I. a people of Africa who occupied the coast to the northwest of and near the Greater Syrtis. They are thought to have been the same with those named Syrtites by Pliny. Herodotus states that they had a curious custom of leaving only a tuft of hair in the centre of their head, carefully shaving the rest, and that, when they went to war, they used the skins of ostriches instead of shields (4, 175). The river Cinyps flowed through their territory. (Compare ''Diod. Sic.'', 3, 48.)—II. A people of Arabia Deserta, on a projection of land where the Sinus Persicus is narrowest. Ptolemy calls the promontory Assabo: its modern name, however, Cape ''Mussendon'', bears some faint resemblance to that of the Macæ. (''Bischoff und Möller'', ''Wörterb. der Geogr.'', ''s. v.'')",
+   "c1s2": "¶\n{{sc|Macăris}}, an ancient name of Crete.\n\n{{sc|Macedonĭa}}, a country of Europe, lying to the west of Thrace, and north and northeast of Thessaly. The boundaries of this country varied at different times. When Strabo wrote, Macedonia included a considerable part of Illyria and Thrace; but Macedonia Proper may be considered as separated from Thessaly, on the south, by the Cambunian Mountains; from Illyria, on the west, by the great mountain chain called Scardus and Bernus, and which, under the name of Pindus, also separates Thessaly from Epirus; from Mœsia, on the north, by the mountains called Orbelus and Scomius, which run at right angles to Scardus; and from Thrace, on the east, by the river Strymon. The Macedonia of Herodotus, however, was still more limited, as is afterward mentioned. Macedonia Proper, as defined above, is watered by three rivers of considerable size, the Axius, Lydias, and Haliacmon, all which flow into the Sinus Thermaïcus, the modern Gulf of ''Saloniki''. The whole of the district on the seacoast,",
+   "c1s3": "and to a considerable distance into the interior, between the Axius and the Haliacmon, is very low and marshy.—The origin and early history of the Macedonians are involved in much obscurity. Some moderns have attempted, against all probability, to derive the name from the Kittim mentioned in the old Testament (''Gen.'' 10, 4.—''Numb.'' 24, 24.—''Jer.'' 2, 10.—''Ezek.'' 27, 6.—''Dan.'' 11, 30). This opinion appears to have arisen, in part, from the description of the country inhabited by the Kittim, which is supposed to answer to Macedonia; but still more from the fact, that, in the book of Maccabees, Alexander the Great is said to have come from the land of Cheittieim (ἐκ τῆς γῆς Χειττιείμ, 1 ''Macc.'' 1, 1), and Perses is called king of the Kittians (Κιττιέων, 1 ''Macc.'' 8, 5).—In inquiring into the early history of the Macedonians, two questions, which are frequently confounded, ought to be carefully kept distinct, namely, the origin of the Macedonian people, and that of the Macedonian monarchy under the Temenidæ; for, while there is abun-",
+   "c1s4": "dant reason for believing that the Macedonian princes were descended from an Hellenic race, it appears probable that the Macedonians themselves were an Illyrian people, though the country must also have been inhabited in very early times by many Hellenic tribes. The Greeks themselves always regarded the Macedonians as barbarians, that is, as a people not of Hellenic origin; and the similarity of the manners and customs, as well as the languages, as far as they are known, of the early Macedonians and Illyrians, appear to establish the identity of the two nations. In the time of Herodotus, the name of ''Macedonis'' comprehended only the country to the south and west of the Lydias, for he observes that Macedonis was separated from Bottiæis by the united mouth of the Lydias and Haliacmon (''Herod.'', 7, 127). How far inland Herodotus conceived that Macedonia extended, does not appear",
+   "c2s1": "from his narrative.—According to many ancient writers, Macedonia was anciently called Emathia (''Plin.'', 4, 17.—''Justin'', 7, 1.—''Aul. Gell.'', 14, 6); but we also find traces of the name Macedonians, from the earliest times, under the ancient forms of Macetæ (Μακέται), and Macedni (Μακεδνοί). They appear to have dwelt originally in the southwestern part of Macedonia, near Mount Pindus. Herodotus says that the Dorians dwelling under Pindus were called Macedonians (1, 56.—Compare 8, 43); and, although it may for many reasons be doubted whether the Macedonians had any particular connexion with the Dorians, it may be inferred, from the statement of Herodotus, that the",
+   "c2s2": "Macedonians once dwelt at the foot of Pindus, whence they emigrated in a northeasterly direction.—The origin of the Macedonian dynasty is a subject of some intricacy and dispute. There is one point, however, on which all the ancient authorities agree; namely, that the royal family of that country was of the race of the Temenidæ of Argos. The difference of opinion principally regards the individual of that family to whom the honour of founding this monarchy is to be ascribed. The account of Herodotus seems most",
+   "c2s3": "worthy of being received. According to this writer, three brothers named Gavanes, Aëropus, and Perdiccas, descended from Temenus, left Argos, their native place, in quest of fortune, and, arriving in Illyria, passed thence into Upper Macedonia, where, after experiencing some singular adventures, which Herodotus details, they at length succeeded in acquiring possession of a principality, which devolved on Perdiccas, the youngest of the brothers, who is therefore considered, both by Herodotus (8, 137) and Thucydides (2, 99), as the founder of the Macedonian dynasty. These writers have also recorded the names of the succes-",
+   "c2s4": "sors of this prince, though there is little to interest the reader in their history.—Before the time of Philip, father of Alexander, all the country beyond the river Strymon, and even the Macedonian peninsula from Amphipolis to Thessalonica, belonged to Thrace, and Pæonia likewise on the north. Philip conquered this peninsula, and all the country to the river Nessus and Mount Rhodope; as also Pæonia and Illyria beyond Lake Lychnitis. Thus the widest limits of Macedonia were from the Ægean Sea to the Ionian, where the Drino formed its boundary. The provinces of Macedonia in the time of Philip amounted to nineteen. Macedonia first became powerful under this monarch, who, taking advantage of the strength of the country and the warlike disposition of the inhabitants, reduced Greece, which was distracted by intestine broils, in the battle of Chæronea. His son Alexander subdued Asia, and by an uninterrupted series of victories for ten successive years, made Macedonia, in a short time, the mistress of half the world. After his death,",
+   "c2s5": "this immense empire was divided. Macedonia received anew its ancient limits, and, after several battles, lost its dominion over Greece. The alliance of",
+   "c2s6": "Philip II. with Carthage, during the second Punic war, gave occasion to this catastrophe. The Romans delayed their revenge for a season; but, Philip having laid siege to Athens, the Athenians called the Romans to their aid; the latter declared war against Macedonia; Philip was compelled to sue for peace, to surrender his vessels, to reduce his army to 500 men, and defray the expenses of the war. Perseus, the successor of Philip, having taken up arms against Rome, was totally defeated at Pydna by Paulus Æmilius, and the Romans took possession of the country. Indignant at their oppression, the Macedonian nobility and the whole nation rebelled under Andriscus; but, after a long struggle, they were overcome by Quintus Cæcilius, surnamed, from his conquest, Macedonicus; the nobility were exiled, and the country became a Roman province B.C. 148. It is very difficult, however, to determine the boundaries of this Roman province of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15320,
+    "output_tokens": 3383,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|MAC||MACEDONIA.}}</noinclude>{{nop}}{{c|'''M.'''}}\n\n{{sc|Macæ}}, I. a people of Africa who occupied the coast to the northwest of and near the Greater Syrtis. They are thought to have been the same with those named Syrtites by Pliny. Herodotus states that they had a curious custom of leaving only a tuft of hair in the centre of their head, carefully shaving the rest, and that, when they went to war, they used the skins of ostriches instead of shields (4, 175). The river Cinyps flowed through their territory. (Compare ''Diod. Sic.'', 3, 48.)—II. A people of Arabia Deserta, on a projection of land where the Sinus Persicus is narrowest. Ptolemy calls the promontory Assabo: its modern name, however, Cape ''Mussendon'', bears some faint resemblance to that of the Macæ. (''Bischoff und Möller'', ''Wörterb. der Geogr.'', ''s. v.'')\n\n{{sc|Macăris}}, an ancient name of Crete.\n\n{{sc|Macedonĭa}}, a country of Europe, lying to the west of Thrace, and north and northeast of Thessaly. The boundaries of this country varied at different times. When Strabo wrote, Macedonia included a considerable part of Illyria and Thrace; but Macedonia Proper may be considered as separated from Thessaly, on the south, by the Cambunian Mountains; from Illyria, on the west, by the great mountain chain called Scardus and Bernus, and which, under the name of Pindus, also separates Thessaly from Epirus; from Mœsia, on the north, by the mountains called Orbelus and Scomius, which run at right angles to Scardus; and from Thrace, on the east, by the river Strymon. The Macedonia of Herodotus, however, was still more limited, as is afterward mentioned. Macedonia Proper, as defined above, is watered by three rivers of considerable size, the Axius, Lydias, and Haliacmon, all which flow into the Sinus Thermaïcus, the modern Gulf of ''Saloniki''. The whole of the district on the seacoast, and to a considerable distance into the interior, between the Axius and the Haliacmon, is very low and marshy.—The origin and early history of the Macedonians are involved in much obscurity. Some moderns have attempted, against all probability, to derive the name from the Kittim mentioned in the old Testament (''Gen.'' 10, 4.—''Numb.'' 24, 24.—''Jer.'' 2, 10.—''Ezek.'' 27, 6.—''Dan.'' 11, 30). This opinion appears to have arisen, in part, from the description of the country inhabited by the Kittim, which is supposed to answer to Macedonia; but still more from the fact, that, in the book of Maccabees, Alexander the Great is said to have come from the land of Cheittieim (ἐκ τῆς γῆς Χειττιείμ, 1 ''Macc.'' 1, 1), and Perses is called king of the Kittians (Κιττιέων, 1 ''Macc.'' 8, 5).—In inquiring into the early history of the Macedonians, two questions, which are frequently confounded, ought to be carefully kept distinct, namely, the origin of the Macedonian people, and that of the Macedonian monarchy under the Temenidæ; for, while there is abundant reason for believing that the Macedonian princes were descended from an Hellenic race, it appears probable that the Macedonians themselves were an Illyrian people, though the country must also have been inhabited in very early times by many Hellenic tribes. The Greeks themselves always regarded the Macedonians as barbarians, that is, as a people not of Hellenic origin; and the similarity of the manners and customs, as well as the languages, as far as they are known, of the early Macedonians and Illyrians, appear to establish the identity of the two nations. In the time of Herodotus, the name of ''Macedonis'' comprehended only the country to the south and west of the Lydias, for he observes that Macedonis was separated from Bottiæis by the united mouth of the Lydias and Haliacmon (''Herod.'', 7, 127). How far inland Herodotus conceived that Macedonia extended, does not appear from his narrative.—According to many ancient writers, Macedonia was anciently called Emathia (''Plin.'', 4, 17.—''Justin'', 7, 1.—''Aul. Gell.'', 14, 6); but we also find traces of the name Macedonians, from the earliest times, under the ancient forms of Macetæ (Μακέται), and Macedni (Μακεδνοί). They appear to have dwelt originally in the southwestern part of Macedonia, near Mount Pindus. Herodotus says that the Dorians dwelling under Pindus were called Macedonians (1, 56.—Compare 8, 43); and, although it may for many reasons be doubted whether the Macedonians had any particular connexion with the Dorians, it may be inferred, from the statement of Herodotus, that the Macedonians once dwelt at the foot of Pindus, whence they emigrated in a northeasterly direction.—The origin of the Macedonian dynasty is a subject of some intricacy and dispute. There is one point, however, on which all the ancient authorities agree; namely, that the royal family of that country was of the race of the Temenidæ of Argos. The difference of opinion principally regards the individual of that family to whom the honour of founding this monarchy is to be ascribed. The account of Herodotus seems most worthy of being received. According to this writer, three brothers named Gavanes, Aëropus, and Perdiccas, descended from Temenus, left Argos, their native place, in quest of fortune, and, arriving in Illyria, passed thence into Upper Macedonia, where, after experiencing some singular adventures, which Herodotus details, they at length succeeded in acquiring possession of a principality, which devolved on Perdiccas, the youngest of the brothers, who is therefore considered, both by Herodotus (8, 137) and Thucydides (2, 99), as the founder of the Macedonian dynasty. These writers have also recorded the names of the successors of this prince, though there is little to interest the reader in their history.—Before the time of Philip, father of Alexander, all the country beyond the river Strymon, and even the Macedonian peninsula from Amphipolis to Thessalonica, belonged to Thrace, and Pæonia likewise on the north. Philip conquered this peninsula, and all the country to the river Nessus and Mount Rhodope; as also Pæonia and Illyria beyond Lake Lychnitis. Thus the widest limits of Macedonia were from the Ægean Sea to the Ionian, where the Drino formed its boundary. The provinces of Macedonia in the time of Philip amounted to nineteen. Macedonia first became powerful under this monarch, who, taking advantage of the strength of the country and the warlike disposition of the inhabitants, reduced Greece, which was distracted by intestine broils, in the battle of Chæronea. His son Alexander subdued Asia, and by an uninterrupted series of victories for ten successive years, made Macedonia, in a short time, the mistress of half the world. After his death, this immense empire was divided. Macedonia received anew its ancient limits, and, after several battles, lost its dominion over Greece. The alliance of Philip II. with Carthage, during the second Punic war, gave occasion to this catastrophe. The Romans delayed their revenge for a season; but, Philip having laid siege to Athens, the Athenians called the Romans to their aid; the latter declared war against Macedonia; Philip was compelled to sue for peace, to surrender his vessels, to reduce his army to 500 men, and defray the expenses of the war. Perseus, the successor of Philip, having taken up arms against Rome, was totally defeated at Pydna by Paulus Æmilius, and the Romans took possession of the country. Indignant at their oppression, the Macedonian nobility and the whole nation rebelled under Andriscus; but, after a long struggle, they were overcome by Quintus Cæcilius, surnamed, from his conquest, Macedonicus; the nobility were exiled, and the country became a Roman province B.C. 148. It is very difficult, however, to determine the boundaries of this Roman province of<noinclude><references/></noinclude>"
+}

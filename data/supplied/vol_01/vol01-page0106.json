@@ -1,0 +1,186 @@
+{
+ "volume": 1,
+ "page_number": 106,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n105",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n105",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1311,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     92,
+     21,
+     2671,
+     241
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     241,
+     1417,
+     1296
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     1296,
+     1417,
+     2385
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     2385,
+     1417,
+     3413
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     3413,
+     1417,
+     4430
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     241,
+     2671,
+     1194
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     1194,
+     2671,
+     2218
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     2218,
+     2671,
+     2868
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     2868,
+     2671,
+     3832
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     3832,
+     2671,
+     4430
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|AGR||AGRIPPA.}}",
+   "c1s1": "gagement with the Caledonians under their most able leader Galgacus. The latter made a noble stand, but was at last obliged to yield to Roman valour and discipline; and, having taken hostages, Agricola gradually withdrew his forces into the Roman limits. In the mean time, Domitian had succeeded to the empire, to whose mean and jealous nature the brilliant character and successes of Agricola gave secret uneasiness. Artfully spreading a rumour that he intended to make the latter governor of Syria, he recalled him, received him coldly, and allowed him to descend into private life. The jealousy of the tyrant still pursued him; and as, after he had been induced to resign his pretension to the proconsulship of Asia or Africa, he was soon seized with an illness of which he died, Domitian, possibly without reason, has been suspected of a recourse to poison. Agricola died A.D. 93, in his fifty-fourth year, leaving a widow, and one daughter, the wife of Tacitus. It is this historian who has so",
+   "c1s2": "admirably written his life, and preserved his high character for the respect of posterity. (''Tac.'', ''Vit. Agric.'')\n\n{{sc|Agrigentum}}, a celebrated city of Sicily, about three miles from the southern coast, in what is now called the valley of ''Mazara.'' The Greek form of the name was ''Acragas'' (Ἄκραγας), derived from that of a small stream in the neighbourhood. The primitive name was Camicus, or, to speak more correctly, this was the appellation of an old city of the Sicani, situate on the summit of a mountain, which afterward was regarded merely as the citadel of Agrigentum. The founding of Camicus is ascribed to Dædalus, who is said to have built it, after his flight from Crete, for the Sicanian prince, Cocalus. In the first year of the 56th Olympiad, 556 B.C., a colony was sent from Gela to this quarter, which founded Agrigentum, on a neighbouring height, to the southeast. Its situation was, indeed, peculiarly strong and imposing, standing as it did on a bare and precipitous rock, 1100 feet above the level of the sea. To this advantage the city added others of",
+   "c1s3": "a commercial nature, being near to the sea, which afforded the means of an easy intercourse with the ports of Africa and the south of Europe. The adjacent country, moreover, was very fertile. From the combined operation of all these causes, Agrigentum soon became a wealthy and powerful city, and was considered inferior to Syracuse alone. According to Diodorus Siculus (13, 81, ''seqq.''), it drew on itself the enmity of the Carthaginians (406 B.C.), by refusing to embrace their alliance, or even to remain neutral. It was accordingly besieged by their generals Hannibal and Hamilcar. The former, with many of his troops, died of a pestilential disorder, derived from the putrid effluvia of the tombs, which were opened and destroyed for the sake of the stone. But, from want of timely assistance and scarcity of provisions, the Agrigentines were obliged to abandon their city, and fly for protection to Gela, whence they were transferred to the city of the Leontines, which was allotted to them by the republic of",
+   "c1s4": "Syracuse. The conqueror Hamilcar despoiled Agrigentum of all its riches, valuable pictures, and statues. Among the trophies sent to Carthage was the celebrated bull of Phalaris, which, two hundred and sixty years afterward, on the destruction of Carthage, was restored to the Agrigentines by Scipio. At a subsequent period, when a general peace had taken place ''Ol.'' 96, 1. (''Diod. Sic.'', 14, 78), we find the Agrigentines returning to their native city; though, from a passage in Diodorus (13, 113), it would seem that the place had not been entirely destroyed by the foe, and that many of its previous inhabitants might have come back at an earlier date. (''Ol'' 93, 4.) Agrigentum soon recovered its importance, but the tyranny of Phintias having induced the inhabitants to call in the aid of Carthage, the city once more fell under that power. Not long after, it revolted to Pyrrhus (''Diod. Sic.'', 22, ''exc.'', 14), but, on his departure from the island, was compelled to",
+   "c2s1": "return to its former masters. On the commencement of the Punic wars, Agrigentum was one of the most important strongholds which the Carthaginians possessed in the island. It suffered severely during these conflicts, being alternately in the hands of either party (''Diod. Sic.'', 23, 7.—''Polyb.'', 1, 17, ''seqq.''—''Diod. Sic.'', 23, 9.—''Id.'', 23, 14), but it eventually fell under the Roman power, and, notwithstanding its losses, continued for a long period a flourishing place, though it is supposed to have been confined, after it came permanently under the Romans, to the limits of the ancient Camicus, with which the modern ''Girgenti'' nearly corresponds. Diodorus states the population, in its best days, to have been not less than 120,000 persons. (''Mannert'', 9, pt. 2, p. 353, ''seqq.''—''Hoare’s Classical Tour'', vol. 2, p. 90, ''seqq.'')\n\n{{sc|Agrionia}}, annual festivals in honour of Bacchus,",
+   "c2s2": "generally celebrated in the night. They were instituted, as some suppose, because the god was attended with wild beasts. The appellation, however, should rather be viewed as referring back to an early period, when human sacrifices were offered to Bacchus. Hence the terms Ὠμηστής and Ἀγριώνιος applied to this deity. (''Creuzer’s Symbolik'', vol. 3, p. 334.) Plutarch even speaks of a human sacrifice to this god as late as the days of Themistocles (''Vit.'', 13), when three Persian prisoners were offered up by him to Bacchus, at the instigation of the diviner Eurantides. The same writer elsewhere (''Vit. Ant.'', 24) uses both Ὠμηστής and Ἀγριώνιος, in speaking of Bacchus; where Reiske, without any necessity, proposes Ἀγριώλιος (from ὄλλυμι) as an emendation.—In celebrating this festival, the Grecian women, being assembled, sought eagerly for Bacchus, who, they pretended, had fled from them; but, finding their labour ineffectual, they said that he had retired to the Muses and concealed",
+   "c2s3": "himself among them. The ceremony being thus ended, they regaled themselves with an entertainment. (''Plut.'', ''Sympos.'', 8, 1.) Has this a figurative reference to the suspension of human sacrifices, and the consequent introduction of a milder form of worship? Castellanus, however (''Syntagm. de Festis Græcor.'', ''s. v. Agrionia''), makes the festival in question to have been a general symbol of the progress of civilization and refinement. (Compare ''Rolle'', ''Recherches sur le Culte de Bacchus'', vol. 3, p. 251.)\n\n{{sc|Agrippa}} (Ἀγρίππας), I. a skeptical philosopher, only known to have lived later than Ænesidemus, the con-",
+   "c2s4": "temporary of Cicero, from whom he is said to have been the fifth in descent. He is quoted by Diogenes Laertius, who probably wrote about the time of M. Antoninus. The “five grounds of doubt” (οἱ πέντε τρόποι), which are given by Sextus Empiricus as a summary of the later skepticism, are ascribed by Diogenes Laertius (9, 88) to Agrippa.\n\n1. The first of these argues from the uncertainty of the rules of common life, and of the opinions of philosophers. 2. The second from the “rejectio ad infinitum:” all proof requires some farther proof, and so on to infinity. 3. All things are changed as their relations become changed, or as we look upon them in different points of view. 4. The truth asserted is merely an hypothesis; or, 5. Involves a vicious circle. (''Sextus Empiricus'', ''Pyrrhon. Hypot.'', 1, 15.)\n\nWith reference to these πέντε τρόποι, it need only be remarked, that the first and third are a short summa-",
+   "c2s5": "ry of the ten original grounds of doubt which were the basis of the earlier skepticism. The three additional ones show a progress in the skeptical system, and a transition from the common objections derived from the fallibility of sense and opinion, to more abstract and metaphysical grounds of doubt. They seem to mark a new attempt to systematize the skeptical philosophy, and adapt it to the spirit of a later age. (''Ritter'', ''Geschichte der Philosophie'', 12, 4.)—II. M. Asinius, consul A.D. 25, died A.D. 26, was descended from a family more"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    440,
+    4384,
+    509,
+    4435
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 274,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15124,
+    "output_tokens": 4022,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|AGR||AGRIPPA.}}</noinclude>gagement with the Caledonians under their most able leader Galgacus. The latter made a noble stand, but was at last obliged to yield to Roman valour and discipline; and, having taken hostages, Agricola gradually withdrew his forces into the Roman limits. In the mean time, Domitian had succeeded to the empire, to whose mean and jealous nature the brilliant character and successes of Agricola gave secret uneasiness. Artfully spreading a rumour that he intended to make the latter governor of Syria, he recalled him, received him coldly, and allowed him to descend into private life. The jealousy of the tyrant still pursued him; and as, after he had been induced to resign his pretension to the proconsulship of Asia or Africa, he was soon seized with an illness of which he died, Domitian, possibly without reason, has been suspected of a recourse to poison. Agricola died A.D. 93, in his fifty-fourth year, leaving a widow, and one daughter, the wife of Tacitus. It is this historian who has so admirably written his life, and preserved his high character for the respect of posterity. (''Tac.'', ''Vit. Agric.'')\n\n{{sc|Agrigentum}}, a celebrated city of Sicily, about three miles from the southern coast, in what is now called the valley of ''Mazara.'' The Greek form of the name was ''Acragas'' (Ἄκραγας), derived from that of a small stream in the neighbourhood. The primitive name was Camicus, or, to speak more correctly, this was the appellation of an old city of the Sicani, situate on the summit of a mountain, which afterward was regarded merely as the citadel of Agrigentum. The founding of Camicus is ascribed to Dædalus, who is said to have built it, after his flight from Crete, for the Sicanian prince, Cocalus. In the first year of the 56th Olympiad, 556 B.C., a colony was sent from Gela to this quarter, which founded Agrigentum, on a neighbouring height, to the southeast. Its situation was, indeed, peculiarly strong and imposing, standing as it did on a bare and precipitous rock, 1100 feet above the level of the sea. To this advantage the city added others of a commercial nature, being near to the sea, which afforded the means of an easy intercourse with the ports of Africa and the south of Europe. The adjacent country, moreover, was very fertile. From the combined operation of all these causes, Agrigentum soon became a wealthy and powerful city, and was considered inferior to Syracuse alone. According to Diodorus Siculus (13, 81, ''seqq.''), it drew on itself the enmity of the Carthaginians (406 B.C.), by refusing to embrace their alliance, or even to remain neutral. It was accordingly besieged by their generals Hannibal and Hamilcar. The former, with many of his troops, died of a pestilential disorder, derived from the putrid effluvia of the tombs, which were opened and destroyed for the sake of the stone. But, from want of timely assistance and scarcity of provisions, the Agrigentines were obliged to abandon their city, and fly for protection to Gela, whence they were transferred to the city of the Leontines, which was allotted to them by the republic of Syracuse. The conqueror Hamilcar despoiled Agrigentum of all its riches, valuable pictures, and statues. Among the trophies sent to Carthage was the celebrated bull of Phalaris, which, two hundred and sixty years afterward, on the destruction of Carthage, was restored to the Agrigentines by Scipio. At a subsequent period, when a general peace had taken place ''Ol.'' 96, 1. (''Diod. Sic.'', 14, 78), we find the Agrigentines returning to their native city; though, from a passage in Diodorus (13, 113), it would seem that the place had not been entirely destroyed by the foe, and that many of its previous inhabitants might have come back at an earlier date. (''Ol'' 93, 4.) Agrigentum soon recovered its importance, but the tyranny of Phintias having induced the inhabitants to call in the aid of Carthage, the city once more fell under that power. Not long after, it revolted to Pyrrhus (''Diod. Sic.'', 22, ''exc.'', 14), but, on his departure from the island, was compelled to return to its former masters. On the commencement of the Punic wars, Agrigentum was one of the most important strongholds which the Carthaginians possessed in the island. It suffered severely during these conflicts, being alternately in the hands of either party (''Diod. Sic.'', 23, 7.—''Polyb.'', 1, 17, ''seqq.''—''Diod. Sic.'', 23, 9.—''Id.'', 23, 14), but it eventually fell under the Roman power, and, notwithstanding its losses, continued for a long period a flourishing place, though it is supposed to have been confined, after it came permanently under the Romans, to the limits of the ancient Camicus, with which the modern ''Girgenti'' nearly corresponds. Diodorus states the population, in its best days, to have been not less than 120,000 persons. (''Mannert'', 9, pt. 2, p. 353, ''seqq.''—''Hoare’s Classical Tour'', vol. 2, p. 90, ''seqq.'')\n\n{{sc|Agrionia}}, annual festivals in honour of Bacchus, generally celebrated in the night. They were instituted, as some suppose, because the god was attended with wild beasts. The appellation, however, should rather be viewed as referring back to an early period, when human sacrifices were offered to Bacchus. Hence the terms Ὠμηστής and Ἀγριώνιος applied to this deity. (''Creuzer’s Symbolik'', vol. 3, p. 334.) Plutarch even speaks of a human sacrifice to this god as late as the days of Themistocles (''Vit.'', 13), when three Persian prisoners were offered up by him to Bacchus, at the instigation of the diviner Eurantides. The same writer elsewhere (''Vit. Ant.'', 24) uses both Ὠμηστής and Ἀγριώνιος, in speaking of Bacchus; where Reiske, without any necessity, proposes Ἀγριώλιος (from ὄλλυμι) as an emendation.—In celebrating this festival, the Grecian women, being assembled, sought eagerly for Bacchus, who, they pretended, had fled from them; but, finding their labour ineffectual, they said that he had retired to the Muses and concealed himself among them. The ceremony being thus ended, they regaled themselves with an entertainment. (''Plut.'', ''Sympos.'', 8, 1.) Has this a figurative reference to the suspension of human sacrifices, and the consequent introduction of a milder form of worship? Castellanus, however (''Syntagm. de Festis Græcor.'', ''s. v. Agrionia''), makes the festival in question to have been a general symbol of the progress of civilization and refinement. (Compare ''Rolle'', ''Recherches sur le Culte de Bacchus'', vol. 3, p. 251.)\n\n{{sc|Agrippa}} (Ἀγρίππας), I. a skeptical philosopher, only known to have lived later than Ænesidemus, the contemporary of Cicero, from whom he is said to have been the fifth in descent. He is quoted by Diogenes Laertius, who probably wrote about the time of M. Antoninus. The “five grounds of doubt” (οἱ πέντε τρόποι), which are given by Sextus Empiricus as a summary of the later skepticism, are ascribed by Diogenes Laertius (9, 88) to Agrippa.\n\n1. The first of these argues from the uncertainty of the rules of common life, and of the opinions of philosophers. 2. The second from the “rejectio ad infinitum:” all proof requires some farther proof, and so on to infinity. 3. All things are changed as their relations become changed, or as we look upon them in different points of view. 4. The truth asserted is merely an hypothesis; or, 5. Involves a vicious circle. (''Sextus Empiricus'', ''Pyrrhon. Hypot.'', 1, 15.)\n\nWith reference to these πέντε τρόποι, it need only be remarked, that the first and third are a short summary of the ten original grounds of doubt which were the basis of the earlier skepticism. The three additional ones show a progress in the skeptical system, and a transition from the common objections derived from the fallibility of sense and opinion, to more abstract and metaphysical grounds of doubt. They seem to mark a new attempt to systematize the skeptical philosophy, and adapt it to the spirit of a later age. (''Ritter'', ''Geschichte der Philosophie'', 12, 4.)—II. M. Asinius, consul A.D. 25, died A.D. 26, was descended from a family more<noinclude><references/></noinclude>"
+}

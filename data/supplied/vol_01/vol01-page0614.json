@@ -1,0 +1,195 @@
+{
+ "volume": 1,
+ "page_number": 614,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n613",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n613",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     110,
+     1,
+     2716,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     110,
+     201,
+     1367,
+     1267
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     110,
+     1267,
+     1367,
+     1807
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     110,
+     1807,
+     1367,
+     2891
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     110,
+     2891,
+     1367,
+     3591
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     110,
+     3591,
+     1367,
+     4394
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     206,
+     2716,
+     456
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     456,
+     2716,
+     1539
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     1539,
+     2716,
+     2130
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     2130,
+     2716,
+     3108
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     3108,
+     2716,
+     3645
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     3645,
+     2716,
+     4394
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HER||HERCULANEUM.}}",
+   "c1s1": "bæus, Clemens of Alexandrea, and Sextus Empiricus, and explained by Schleiermacher, in Wolf and Buttmann’s ''Museum der Alterthumswissenschaft'', vol. 1, p. 313-533.—Consult also ''Brandis'', ''Handbuch der Geschichte der Griechisch. und Röm. Philos.'', ''Berlin'', 1835.—''Ritter’s History of Ancient Philosophy'', vol. 1, p. 230, ''seqq.'', ''Eng. transl.''—''Encycl. Us. Knowl.'', vol. 12, p. 137.)\n\n{{sc|Heræa}}, I. a city of Arcadia, on the slope of a hill rising gently above the right bank of the Alpheus, and near the frontiers of Elis, which frequently disputed its possession with Arcadia. (''Xen.'', ''Hist. Gr.'', 6, 5, 22.) Before the Cleomenic war, this town had joined the Achæan league, but was then taken by the Ætolians, and recaptured by Antigonus Doson, who restored it to the Achæans. (''Polyb.'', 2, 54.—''Id.'', 4, 77.—''Liv.'', 28, 7.) In Strabo’s time Heræa was greatly reduced; but when Pausanias visited Arcadia it appears to have recovered from this state of decay.",
+   "c1s2": "(''Pausan.'', 8, 26.—Compare ''Thucyd.'', 5, 67.) Stephanus remarks, that this place was also known by the name of Sologorgus (''s. v.'' Ἡραία). Its site is now occupied by the village of ''Agiani''. (''Gell'', ''Itin.'', p. 113.)—II. A festival at Argos in honour of Juno, who was the patroness of that city. It was also observed by the colonies of the Argives, which had been planted at Samos and Ægina. There were always two processions to the temple of the goddess without the city walls. The first was of the men in armour, the sec-",
+   "c1s3": "ond of the women, among whom the priestess, a woman of the first rank, was drawn in a chariot by white oxen. The Argives always reckoned their year from her priesthood, as the Athenians from their archons, or the Romans from their consuls. When they came to the temple of the goddess, they offered a hecatomb of oxen. Hence the sacrifice is often called ἑκατόμβοια, and sometimes λέχερνα, from λέχος, ''a bed'', because Juno presided over marriage, births, &c. There was a festival of the same name in Elis, celebrated every fifth year, at which sixteen matrons wove a garment for the goddess.\n\n{{sc|Heræum}}, I. a temple and grove of Juno, situate about forty stadia from Argos, and ten from Mycenæ. The structure was embellished with a lofty statue of Juno, made of ivory and gold; a golden peacock, enriched with precious stones, and other equally splendid ornaments.—II. A large and magnificent temple of Juno in the island of Samos, built by the architect Rhœcus, who is said to have invented the art of cast-",
+   "c1s4": "ing in brass. (''Pausan.'', 8, 14.—''Herod.'', 3, 60.—''Plin.'', 35, 12.)\n\n{{sc|Herculanĕum}}, a city of Campania, on the coast, and not far from Neapolis. Cicero writes the name Herculanum (''ad Att.'', 7, 3). The situation of this place is no longer doubtful since the discovery of its ruins. Cluverius was right in his correction of the Tabula Theodosiana, which reckoned twelve miles between this place and Neapolis instead of six, though he removed it too far from ''Portici'' when he assigned to it the position of ''Torre del Greco.'' Nothing is known respecting the origin of Herculaneum, except that fabulous accounts ascribed its foundation to Her-",
+   "c1s5": "cules on his return from Spain. (''Dion. Hal.'', 1, 44.) It may be inferred, however, from a passage in Strabo, that this town was of great antiquity. It may be reasonably conjectured, too, that Herculaneum was a Greek city, but that its name was altered to suit the Latin or Oscan pronunciation. At first it was only a fortress, which was successively occupied by the Osci, Tyrrheni, Pelasgi, Samnites, and lastly by the Romans. Being situated close to the sea, on elevated ground, it was exposed to the southwest wind, and from that circumstance was reckoned particularly healthy. (''Strabo'', 247.) We learn from Velleius Paterculus, that Herculaneum suffered considerably during the civil wars. (Compare ''Florus'', 1, 16.) This",
+   "c2s1": "place is mentioned also by Mela (2, 4), and by Sisenna, a more ancient writer than any of the former; he is quoted by Nonius Marcellus (''De Indiscr. Gen.'', ''v. Fluvius''). Ovid likewise notices it under the name",
+   "c2s2": "of “''Urbem Herculeam.''” (''Met.'', 15, 711.) Herculaneum, according to the common account, was overwhelmed by an eruption of Vesuvius in the first year of the reign of Titus, A.D. 79. Pompeii, which stood near, shared the same fate. It is probable, however, that the subversion of Herculaneum was not sudden, but progressive, since Seneca mentions a partial demolition which it sustained from an earthquake. (''Nat. Quæst.'', 6, 1.) After being buried for more than sixteen hundred years, these cities were accidentally discovered: Herculaneum in 1713, by labourers digging for a well; and Pompeii forty years after. It appears that Herculaneum is in no part less than seventy feet, and in some parts one hundred and twelve feet below the surface of the ground, while Pompeii is buried ten or twelve feet deep, more or less. Sir W. Hamilton thinks, that the matter which covers the city of Herculaneum is not the produce of a single eruption, but that the matter of six eruptions has taken its course over that with which the town is covered, and",
+   "c2s3": "which was the cause of its destruction. Many valuable remains of antiquity, such as busts, manuscripts, &c., have been recovered from the ruins of this ancient city, and form the most curious museum in the world. They are all preserved at ''Portici'', and the engravings taken from them have been munificently presented to the different learned bodies of Europe. The plan also of many of the public buildings has been laid out, and especially that of the theatre. Sir W. Hamilton thinks, that the matter which first issued from Vesuvius and covered Herculaneum was in the state",
+   "c2s4": "of liquid mud, and that this has been the means of preserving the pictures, busts, and other relics, which otherwise must have been either entirely destroyed by the red-hot lava, or else have become one solid body along with it when cooled. In illustration of this remark, we may cite the following from a periodical work. (''Edinburgh Review'', vol. 45, p. 304.) “An enormous quantity of aqueous vapour is exhaled in every volcanic eruption, which, being condensed by the cold in the regions of the atmosphere beyond the reach of the volcano’s heat, falls down again in the form of rain, and, when it mixes with the clouds of ashes, it forms that compound which has been sometimes mistaken for an actual eruption of mud from the crater. It was such a compound as this that overwhelmed Herculaneum, and it is found to consolidate very speedily into a hard, compact substance.” Among the excavations at Herculaneum, in the remains of a house",
+   "c2s5": "supposed to have belonged to L. Piso, was found a great number of volumes of burned ''papyrus.'' Many of these papyri, as they have since been generally termed, were destroyed by the workmen; but as soon as it was known that they were the remnants of ancient manuscripts, their development became an object of no common interest to the learned world. Father Piaggi invented a machine for unrolling them, which has been described by several writers. When we reflect on the number of valuable works which have",
+   "c2s6": "been lost since the period when Herculaneum was destroyed, we ought not to be surprised at the sanguine expectations which, upon the first discovery of the MSS., were entertained, of adding some important acquisitions to the treasures of ancient literature which we already possess. The lost books of Livy, and the comedies of Menander, presented themselves to the imagination of almost every scholar. Each, indeed, anticipated, according to his taste, the mental pleasures and the literary labours which awaited him. These enthusiastic hopes were perhaps too suddenly repressed, as they had been too easily excited. The first papyrus which was opened contained a treatise"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15329,
+    "output_tokens": 4196,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HER||HERCULANEUM.}}</noinclude>bæus, Clemens of Alexandrea, and Sextus Empiricus, and explained by Schleiermacher, in Wolf and Buttmann’s ''Museum der Alterthumswissenschaft'', vol. 1, p. 313-533.—Consult also ''Brandis'', ''Handbuch der Geschichte der Griechisch. und Röm. Philos.'', ''Berlin'', 1835.—''Ritter’s History of Ancient Philosophy'', vol. 1, p. 230, ''seqq.'', ''Eng. transl.''—''Encycl. Us. Knowl.'', vol. 12, p. 137.)\n\n{{sc|Heræa}}, I. a city of Arcadia, on the slope of a hill rising gently above the right bank of the Alpheus, and near the frontiers of Elis, which frequently disputed its possession with Arcadia. (''Xen.'', ''Hist. Gr.'', 6, 5, 22.) Before the Cleomenic war, this town had joined the Achæan league, but was then taken by the Ætolians, and recaptured by Antigonus Doson, who restored it to the Achæans. (''Polyb.'', 2, 54.—''Id.'', 4, 77.—''Liv.'', 28, 7.) In Strabo’s time Heræa was greatly reduced; but when Pausanias visited Arcadia it appears to have recovered from this state of decay. (''Pausan.'', 8, 26.—Compare ''Thucyd.'', 5, 67.) Stephanus remarks, that this place was also known by the name of Sologorgus (''s. v.'' Ἡραία). Its site is now occupied by the village of ''Agiani''. (''Gell'', ''Itin.'', p. 113.)—II. A festival at Argos in honour of Juno, who was the patroness of that city. It was also observed by the colonies of the Argives, which had been planted at Samos and Ægina. There were always two processions to the temple of the goddess without the city walls. The first was of the men in armour, the second of the women, among whom the priestess, a woman of the first rank, was drawn in a chariot by white oxen. The Argives always reckoned their year from her priesthood, as the Athenians from their archons, or the Romans from their consuls. When they came to the temple of the goddess, they offered a hecatomb of oxen. Hence the sacrifice is often called ἑκατόμβοια, and sometimes λέχερνα, from λέχος, ''a bed'', because Juno presided over marriage, births, &c. There was a festival of the same name in Elis, celebrated every fifth year, at which sixteen matrons wove a garment for the goddess.\n\n{{sc|Heræum}}, I. a temple and grove of Juno, situate about forty stadia from Argos, and ten from Mycenæ. The structure was embellished with a lofty statue of Juno, made of ivory and gold; a golden peacock, enriched with precious stones, and other equally splendid ornaments.—II. A large and magnificent temple of Juno in the island of Samos, built by the architect Rhœcus, who is said to have invented the art of casting in brass. (''Pausan.'', 8, 14.—''Herod.'', 3, 60.—''Plin.'', 35, 12.)\n\n{{sc|Herculanĕum}}, a city of Campania, on the coast, and not far from Neapolis. Cicero writes the name Herculanum (''ad Att.'', 7, 3). The situation of this place is no longer doubtful since the discovery of its ruins. Cluverius was right in his correction of the Tabula Theodosiana, which reckoned twelve miles between this place and Neapolis instead of six, though he removed it too far from ''Portici'' when he assigned to it the position of ''Torre del Greco.'' Nothing is known respecting the origin of Herculaneum, except that fabulous accounts ascribed its foundation to Hercules on his return from Spain. (''Dion. Hal.'', 1, 44.) It may be inferred, however, from a passage in Strabo, that this town was of great antiquity. It may be reasonably conjectured, too, that Herculaneum was a Greek city, but that its name was altered to suit the Latin or Oscan pronunciation. At first it was only a fortress, which was successively occupied by the Osci, Tyrrheni, Pelasgi, Samnites, and lastly by the Romans. Being situated close to the sea, on elevated ground, it was exposed to the southwest wind, and from that circumstance was reckoned particularly healthy. (''Strabo'', 247.) We learn from Velleius Paterculus, that Herculaneum suffered considerably during the civil wars. (Compare ''Florus'', 1, 16.) This place is mentioned also by Mela (2, 4), and by Sisenna, a more ancient writer than any of the former; he is quoted by Nonius Marcellus (''De Indiscr. Gen.'', ''v. Fluvius''). Ovid likewise notices it under the name of “''Urbem Herculeam.''” (''Met.'', 15, 711.) Herculaneum, according to the common account, was overwhelmed by an eruption of Vesuvius in the first year of the reign of Titus, A.D. 79. Pompeii, which stood near, shared the same fate. It is probable, however, that the subversion of Herculaneum was not sudden, but progressive, since Seneca mentions a partial demolition which it sustained from an earthquake. (''Nat. Quæst.'', 6, 1.) After being buried for more than sixteen hundred years, these cities were accidentally discovered: Herculaneum in 1713, by labourers digging for a well; and Pompeii forty years after. It appears that Herculaneum is in no part less than seventy feet, and in some parts one hundred and twelve feet below the surface of the ground, while Pompeii is buried ten or twelve feet deep, more or less. Sir W. Hamilton thinks, that the matter which covers the city of Herculaneum is not the produce of a single eruption, but that the matter of six eruptions has taken its course over that with which the town is covered, and which was the cause of its destruction. Many valuable remains of antiquity, such as busts, manuscripts, &c., have been recovered from the ruins of this ancient city, and form the most curious museum in the world. They are all preserved at ''Portici'', and the engravings taken from them have been munificently presented to the different learned bodies of Europe. The plan also of many of the public buildings has been laid out, and especially that of the theatre. Sir W. Hamilton thinks, that the matter which first issued from Vesuvius and covered Herculaneum was in the state of liquid mud, and that this has been the means of preserving the pictures, busts, and other relics, which otherwise must have been either entirely destroyed by the red-hot lava, or else have become one solid body along with it when cooled. In illustration of this remark, we may cite the following from a periodical work. (''Edinburgh Review'', vol. 45, p. 304.) “An enormous quantity of aqueous vapour is exhaled in every volcanic eruption, which, being condensed by the cold in the regions of the atmosphere beyond the reach of the volcano’s heat, falls down again in the form of rain, and, when it mixes with the clouds of ashes, it forms that compound which has been sometimes mistaken for an actual eruption of mud from the crater. It was such a compound as this that overwhelmed Herculaneum, and it is found to consolidate very speedily into a hard, compact substance.” Among the excavations at Herculaneum, in the remains of a house supposed to have belonged to L. Piso, was found a great number of volumes of burned ''papyrus.'' Many of these papyri, as they have since been generally termed, were destroyed by the workmen; but as soon as it was known that they were the remnants of ancient manuscripts, their development became an object of no common interest to the learned world. Father Piaggi invented a machine for unrolling them, which has been described by several writers. When we reflect on the number of valuable works which have been lost since the period when Herculaneum was destroyed, we ought not to be surprised at the sanguine expectations which, upon the first discovery of the MSS., were entertained, of adding some important acquisitions to the treasures of ancient literature which we already possess. The lost books of Livy, and the comedies of Menander, presented themselves to the imagination of almost every scholar. Each, indeed, anticipated, according to his taste, the mental pleasures and the literary labours which awaited him. These enthusiastic hopes were perhaps too suddenly repressed, as they had been too easily excited. The first papyrus which was opened contained a treatise<noinclude><references/></noinclude>"
+}

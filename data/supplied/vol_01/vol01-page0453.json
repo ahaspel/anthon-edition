@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 453,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n452",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n452",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1390,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2698,
+     234
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     213,
+     1372,
+     1294
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1294,
+     1372,
+     2319
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2319,
+     1372,
+     3232
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3232,
+     1372,
+     3989
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3989,
+     1372,
+     4404
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     234,
+     2698,
+     1282
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     1282,
+     2698,
+     2205
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     2205,
+     2698,
+     3290
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     3290,
+     2698,
+     3611
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     3611,
+     2698,
+     4404
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|DIA||DIC}}",
+   "c1s1": "sented as a healthy, strong, active maiden; handsome, but with no gentleness of expression. She wears the Cretan hunting-shoes (ἐνδρομίδες), and has her garment tucked up for speed. On her back she bears a quiver, and in her hand a bow or a hunting-spear. She is usually attended by a hound. Walker considers the mode in which this goddess is represented as an illustration of what he terms the locomotive system. (''Analysis of Beauty'', p. 220.)—The name ''Artemis'' seems identical with ἀρτεμής, ''whole'', ''uninjured'', and, therefore, ''sound'' and ''pure'', probably with reference to the virginity of the goddess. Welcker, however, regards it as an epithet of the same nature with Opis and Nemesis, and says that it is ἄρι-Θέμις. (''Schwenk'', p. 263.) The name ''Diana'' comes from ''Dia'' or ''Deiva Jana'', which became ''Diajana'' or ''Deivjana'', and ultimately ''Diana''. She was invoked as ''Deiva Iana'' in the Salian hymns. Varro makes ''Iana'' the same as ''Luna''. (''R. R.'', 1, 37, 3.) Nigidius, however (''ap.''",
+   "c1s2": "''Macrob.'', ''Sat.'', 1, 9), makes ''Diana'' come from ''Iana'' with D prefixed; while Lanzi deduces the name from the early Greek form TH ANA (i. e., ἡ ἀνάσσα, “''the queen''”), just as Apollo is called ἄναξ. (''Saggio di Lingua Etrusca'', vol. 1, p. 48, ''not.'')—Mythologists are divided respecting the original nature of Apollo and Diana. The question is, whether they are to be regarded as physical or moral beings. Both classes of disputants agree that the latter is their character in the Homeric and Hesiodic poetry, where Apollo appears only as the god of prophecy, music, and archery, and Diana as his counterpart in this last office. Voss, therefore (with whom agree Wolf, Lobeck, Hermann, Völcker, Nitzsch, and Müller), maintains such to have been the original conception of these deities; while Heyne, Buttmann, Welcker, Creuzer, Guigniaut, and others, think that Apollo and Diana were, in their primitive character, the same with the sun and moon. This latter hypothesis is undoubtedly the more correct",
+   "c1s3": "one of the two. (''Keightley’s Mythology'', p. 128, ''seqq.'') The references, in the discussion just alluded to, are as follows: ''Voss'', ''Mythol. Briefe'', vol. 2, p. 385.—''Id. ib.'', vol. 3, p. 53.—''Wolf'', ''ad Il.'', 1, 43.—''Lobeck'', ''Aglaoph.'', p. 79.—''Hermann'', ''über das Wesen'', &c., p. 106, ''seqq.''—''Völcker'', ''Myth. der Iap.'', p. 309.—''Heyne'', ''ad Il.'', 1, 50.—''Buttmann'', ''Mytholog.'', vol. 1, p. 1, ''seqq.''—''Welcker'', ''Tril.'', p. 41, 65, 222.\n\n{{sc|Dianĭum Promontorium}}, a promontory and town of Hispania Tarraconensis, on the Mediterranean coast, opposite the Pityusæ Insulæ. The modern name of the town is ''Denia'', and of the promontory, cape ''St. Martin''. It was one of the three towns on this coast whose foundation was ascribed to the Massilians. It was called by them Artemisium, from the Greek name of Diana, who had a temple here which was much venerated. Sertorius made this the chief station for",
+   "c1s4": "his fleet, in consequence of its favourable position for intercepting the vessels of the foe. Mela names the promontory Ferraria, without doubt from iron-works in its vicinity. (''Strab.'', 159.—''Mannert'', ''Geogr.'', vol. 1, p. 423.—''Mela'', 2, 6.)\n\n{{sc|Diasĭa}}, a festival in honour of Jupiter at Athens. In ancient Attica, the four tribes under the government of Erichthonius derived their names from four divinities, Jupiter, Minerva, Neptune, and Vulcan. They were termed, accordingly, Διάς, Ἀθηναΐς, Ποσειδωνιάς, and Ἡφαιστιάς. The deities in question were the four great possessors of the Attic soil, and Jove was the first among them. At the outgoing of the month Anthesterion, all the citizens celebrated his",
+   "c1s5": "festival under the name of Diasia; many, after the old fashion, offered him the fruits of their fields, while others sacrificed cattle. It was a state family-feast; the old idea of house and court not being forgotten in it. (''Creuzer'', ''Symbolik'', vol. 2, p. 510.—''Wachsmuth'', ''Alterthumsk.'', vol. 4, p. 25, ''et'' 139.—''Mitchell'', ''ad Aristoph.'', ''Nub.'', 397.)",
+   "c2s1": "¶\n{{sc|Dibio}}, a city of Gaul, in the territory of the Lingones, and now ''Dijon.'' It was founded, according to some authorities, by the Emperor Aurelian, while others make him merely to have fortified it anew. (''Greg. Turon.'', 3, 19.)\n\n{{sc|Dicæa}}, a town of Thrace in the territory of the Bistones, and to the southeast of the Bistonian marsh. (''Herod.'', 7, 109.—''Scylax'', p. 27.—''Strabo'', ''Epit.'', 7, p. 331.) Dr. Clarke, in his travels, mentions the Bistonis Palus, and some ruins near it, which probably are to be identified with those of Dicæa. (''Clarke’s Travels'', vol. 8, p. 65.)\n\n{{sc|Dicæarchia}}. ''Vid.'' Puteoli.\n\n{{sc|Dicæarchus}}, I. a native of Messana in Sicily. He was a scholar of Aristotle’s, and is called a peripatetic philosopher by Cicero (''Off.'', 2, 5); but, though he wrote some works on philosophical subjects, he seems to have devoted his attention principally to geography and statistics. His chief philosophical work was two",
+   "c2s2": "dialogues “on the Soul,” each divided into three books, the one dialogue being supposed to have been held at Corinth, the other at Mytilene. In these he argued against the Platonic doctrines of the soul, and, indeed, altogether denied its existence. The greatest performance, however, of Dicæarchus was a treatise on the geography, politics, and manners of Greece, which he called Βίος Ἑλλάδος, “The Life of Greece” (a title imitated by Varro in his ''Vita Populi Romani'').—All the philosophical writings of Dicæarchus are lost. His geographical works have shared the same fate, except a few fragments. We have remaining one hundred and fifty verses of his Ἀναγραφὴ τῆς Ἑλλάδος, or “''Description of Greece'',” written in iambic trimeters; and also two fragments of the Βίος Ἑλλάδος, one containing a description of Bœotia and Attica, and another an account of Mount Pelion. It has been con-",
+   "c2s3": "jectured, with great appearance of truth, that the citations from Dicæarchus, in which his treatises on “Musical Contests,” “on the Dionysian Contests,” &c., are referred to, are drawn from his “Life of Greece,” and that the grammarians have named them by the title of the subdivision to which these subjects belonged, instead of the leading title of the book. (''Näke'', ''Rhein. Mus. for'' 1833, p. 47.) Dicæarchus’s maps were extant in the time of Cicero (''Ep. ad Att.'', 6, 2), but his geography was not much to be depended upon. (''Strab.'', 104.) Cicero was very fond of the writings of Dicæarchus, and speaks of him in terms of warm admiration. (''Ep. ad Att.'', 2, 2.) In one of the extant fragments Dicæarchus quotes Posidippus, and must therefore have been alive in 289 B.C.—The remains of this writer are given in the ''Geographi Græci Minores'' of Hudson, Gail, and Bernhardy. They were printed also (with the exception of the one respecting Pelion) in the collection of Stephens, ''Paris'', 1590, and in the second volume of Gronovius’s ''Thesaurus An-''",
+   "c2s4": "''tiq.'' ''Græc.'' Marx has given a new edition of them in Creuzer’s ''Meletemata'', vol. 3, p. 174, ''seqq.''—II. A grammarian, a pupil of Aristarchus. (''Suid.'')\n\n{{sc|Dictæus Mons}}. ''Vid.'' Dicte.\n\n{{sc|Dictamnum Promontorium}}. ''Vid.'' Dictynnæum Promontorium.",
+   "c2s5": "¶\n{{sc|Dictātor}}, the highest extraordinary magistrate in the Roman republic. Though the name obviously contains the element ''dic'' (from ''dico''), it was doubted by the Roman writers, whether the title had reference to the mode of his nomination or his power. He was also called ''Prætor Maximus'', and ''Magister Populi'', and in Greek δισύπατος, or “double consul.” After the expulsion of the kings, the consulship was established. The two consuls possessed the same power as the kings in the administration of the state and the command of the army, yet their authority was subject to some restrictions, and principally to the appeal that could be made from their decisions. The two consuls, possessing equal authority, often differed in their"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15712,
+    "output_tokens": 4366,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|DIA||DIC}}</noinclude>sented as a healthy, strong, active maiden; handsome, but with no gentleness of expression. She wears the Cretan hunting-shoes (ἐνδρομίδες), and has her garment tucked up for speed. On her back she bears a quiver, and in her hand a bow or a hunting-spear. She is usually attended by a hound. Walker considers the mode in which this goddess is represented as an illustration of what he terms the locomotive system. (''Analysis of Beauty'', p. 220.)—The name ''Artemis'' seems identical with ἀρτεμής, ''whole'', ''uninjured'', and, therefore, ''sound'' and ''pure'', probably with reference to the virginity of the goddess. Welcker, however, regards it as an epithet of the same nature with Opis and Nemesis, and says that it is ἄρι-Θέμις. (''Schwenk'', p. 263.) The name ''Diana'' comes from ''Dia'' or ''Deiva Jana'', which became ''Diajana'' or ''Deivjana'', and ultimately ''Diana''. She was invoked as ''Deiva Iana'' in the Salian hymns. Varro makes ''Iana'' the same as ''Luna''. (''R. R.'', 1, 37, 3.) Nigidius, however (''ap. Macrob.'', ''Sat.'', 1, 9), makes ''Diana'' come from ''Iana'' with D prefixed; while Lanzi deduces the name from the early Greek form TH ANA (i. e., ἡ ἀνάσσα, “''the queen''”), just as Apollo is called ἄναξ. (''Saggio di Lingua Etrusca'', vol. 1, p. 48, ''not.'')—Mythologists are divided respecting the original nature of Apollo and Diana. The question is, whether they are to be regarded as physical or moral beings. Both classes of disputants agree that the latter is their character in the Homeric and Hesiodic poetry, where Apollo appears only as the god of prophecy, music, and archery, and Diana as his counterpart in this last office. Voss, therefore (with whom agree Wolf, Lobeck, Hermann, Völcker, Nitzsch, and Müller), maintains such to have been the original conception of these deities; while Heyne, Buttmann, Welcker, Creuzer, Guigniaut, and others, think that Apollo and Diana were, in their primitive character, the same with the sun and moon. This latter hypothesis is undoubtedly the more correct one of the two. (''Keightley’s Mythology'', p. 128, ''seqq.'') The references, in the discussion just alluded to, are as follows: ''Voss'', ''Mythol. Briefe'', vol. 2, p. 385.—''Id. ib.'', vol. 3, p. 53.—''Wolf'', ''ad Il.'', 1, 43.—''Lobeck'', ''Aglaoph.'', p. 79.—''Hermann'', ''über das Wesen'', &c., p. 106, ''seqq.''—''Völcker'', ''Myth. der Iap.'', p. 309.—''Heyne'', ''ad Il.'', 1, 50.—''Buttmann'', ''Mytholog.'', vol. 1, p. 1, ''seqq.''—''Welcker'', ''Tril.'', p. 41, 65, 222.\n\n{{sc|Dianĭum Promontorium}}, a promontory and town of Hispania Tarraconensis, on the Mediterranean coast, opposite the Pityusæ Insulæ. The modern name of the town is ''Denia'', and of the promontory, cape ''St. Martin''. It was one of the three towns on this coast whose foundation was ascribed to the Massilians. It was called by them Artemisium, from the Greek name of Diana, who had a temple here which was much venerated. Sertorius made this the chief station for his fleet, in consequence of its favourable position for intercepting the vessels of the foe. Mela names the promontory Ferraria, without doubt from iron-works in its vicinity. (''Strab.'', 159.—''Mannert'', ''Geogr.'', vol. 1, p. 423.—''Mela'', 2, 6.)\n\n{{sc|Diasĭa}}, a festival in honour of Jupiter at Athens. In ancient Attica, the four tribes under the government of Erichthonius derived their names from four divinities, Jupiter, Minerva, Neptune, and Vulcan. They were termed, accordingly, Διάς, Ἀθηναΐς, Ποσειδωνιάς, and Ἡφαιστιάς. The deities in question were the four great possessors of the Attic soil, and Jove was the first among them. At the outgoing of the month Anthesterion, all the citizens celebrated his festival under the name of Diasia; many, after the old fashion, offered him the fruits of their fields, while others sacrificed cattle. It was a state family-feast; the old idea of house and court not being forgotten in it. (''Creuzer'', ''Symbolik'', vol. 2, p. 510.—''Wachsmuth'', ''Alterthumsk.'', vol. 4, p. 25, ''et'' 139.—''Mitchell'', ''ad Aristoph.'', ''Nub.'', 397.)\n\n{{sc|Dibio}}, a city of Gaul, in the territory of the Lingones, and now ''Dijon.'' It was founded, according to some authorities, by the Emperor Aurelian, while others make him merely to have fortified it anew. (''Greg. Turon.'', 3, 19.)\n\n{{sc|Dicæa}}, a town of Thrace in the territory of the Bistones, and to the southeast of the Bistonian marsh. (''Herod.'', 7, 109.—''Scylax'', p. 27.—''Strabo'', ''Epit.'', 7, p. 331.) Dr. Clarke, in his travels, mentions the Bistonis Palus, and some ruins near it, which probably are to be identified with those of Dicæa. (''Clarke’s Travels'', vol. 8, p. 65.)\n\n{{sc|Dicæarchia}}. ''Vid.'' Puteoli.\n\n{{sc|Dicæarchus}}, I. a native of Messana in Sicily. He was a scholar of Aristotle’s, and is called a peripatetic philosopher by Cicero (''Off.'', 2, 5); but, though he wrote some works on philosophical subjects, he seems to have devoted his attention principally to geography and statistics. His chief philosophical work was two dialogues “on the Soul,” each divided into three books, the one dialogue being supposed to have been held at Corinth, the other at Mytilene. In these he argued against the Platonic doctrines of the soul, and, indeed, altogether denied its existence. The greatest performance, however, of Dicæarchus was a treatise on the geography, politics, and manners of Greece, which he called Βίος Ἑλλάδος, “The Life of Greece” (a title imitated by Varro in his ''Vita Populi Romani'').—All the philosophical writings of Dicæarchus are lost. His geographical works have shared the same fate, except a few fragments. We have remaining one hundred and fifty verses of his Ἀναγραφὴ τῆς Ἑλλάδος, or “''Description of Greece'',” written in iambic trimeters; and also two fragments of the Βίος Ἑλλάδος, one containing a description of Bœotia and Attica, and another an account of Mount Pelion. It has been conjectured, with great appearance of truth, that the citations from Dicæarchus, in which his treatises on “Musical Contests,” “on the Dionysian Contests,” &c., are referred to, are drawn from his “Life of Greece,” and that the grammarians have named them by the title of the subdivision to which these subjects belonged, instead of the leading title of the book. (''Näke'', ''Rhein. Mus. for'' 1833, p. 47.) Dicæarchus’s maps were extant in the time of Cicero (''Ep. ad Att.'', 6, 2), but his geography was not much to be depended upon. (''Strab.'', 104.) Cicero was very fond of the writings of Dicæarchus, and speaks of him in terms of warm admiration. (''Ep. ad Att.'', 2, 2.) In one of the extant fragments Dicæarchus quotes Posidippus, and must therefore have been alive in 289 B.C.—The remains of this writer are given in the ''Geographi Græci Minores'' of Hudson, Gail, and Bernhardy. They were printed also (with the exception of the one respecting Pelion) in the collection of Stephens, ''Paris'', 1590, and in the second volume of Gronovius’s ''Thesaurus Antiq.'' ''Græc.'' Marx has given a new edition of them in Creuzer’s ''Meletemata'', vol. 3, p. 174, ''seqq.''—II. A grammarian, a pupil of Aristarchus. (''Suid.'')\n\n{{sc|Dictæus Mons}}. ''Vid.'' Dicte.\n\n{{sc|Dictamnum Promontorium}}. ''Vid.'' Dictynnæum Promontorium.\n\n{{sc|Dictātor}}, the highest extraordinary magistrate in the Roman republic. Though the name obviously contains the element ''dic'' (from ''dico''), it was doubted by the Roman writers, whether the title had reference to the mode of his nomination or his power. He was also called ''Prætor Maximus'', and ''Magister Populi'', and in Greek δισύπατος, or “double consul.” After the expulsion of the kings, the consulship was established. The two consuls possessed the same power as the kings in the administration of the state and the command of the army, yet their authority was subject to some restrictions, and principally to the appeal that could be made from their decisions. The two consuls, possessing equal authority, often differed in their<noinclude><references/></noinclude>"
+}

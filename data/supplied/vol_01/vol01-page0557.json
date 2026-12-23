@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 557,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n556",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n556",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.3,
+  "column_width": 1358,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2577,
+     178
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     178,
+     1373,
+     1269
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1269,
+     1373,
+     1758
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1758,
+     1373,
+     2779
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2779,
+     1373,
+     3533
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3533,
+     1373,
+     4328
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     165,
+     2577,
+     1157
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     1157,
+     2577,
+     2247
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2247,
+     2577,
+     3331
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     3331,
+     2577,
+     4328
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|GALLIA.||GALLIA.}}",
+   "c1s1": "it (''Orig.'', 9, 2); as did also Solinus and Servius. The Greek writers also followed in the same train, with few exceptions, notwithstanding an etymology very popular in Greece, which made the word Umbrian (Ombrian) to be derived from Ὄμβρος, “a shower,” “rain,” because the nation in question had, according to some, escaped from a deluge. The Umbrians were regarded as one of the most ancient nations of Italy. (''Plin.'', 2, 14.—''Florus'', 1, 17.) After long and bloody conflicts, they drove the Siculi from the country around the Po. Now, as the Siculi passed into Sicily about 1364 B.C., the Umbrian invasion may have taken place in the course of the 15th century. They became a very powerful race, and their sway extended from the upper to the lower sea, as far south as the mouths of the Tiber and Trento. The Etrurian power eventually put an end to their wide-spread dominion. The words ''Umbri'', ''Ombri''. and ''Ombrici'', by which the Romans and the Greeks designated this people, would seem to have been nothing else but the Gaelic ''Ambra''",
+   "c1s2": "or ''Amhra'', which signifies “valiant,” “noble;” and to have been appropriated to itself as a military title by some invading horde.—The geographical division established by the Umbrians is not only in conformity with the customs of the Gallic race, but belongs to their very language. Umbria was divided into three provinces: ''Oll-Ombria'', or “High Umbria,” which comprised the mountainous country between the Apennines and the Ionian Sea: ''Is-Ombria'', or “Low Um-",
+   "c1s3": "bria,” which embraced the country around the Po: and ''Vil-Ombria'', or “Umbria along the shore,” which last, at a later period, became Etruria. Although the Etrurian influence produced a rapid change in the language, religion, and social order of the Umbrians, there still were preserved among the mountaineers of Oll-Ombria some remarkable traces of the character and customs of the Gauls: for example, the gæsum or ''gaïs'', a weapon both in its invention and name pointing to a Gallic origin, was always the national javelin of the Umbrian peasant. (''Liv.'', 9, 36.) The Umbrians, who had been dispersed by the Etrurian conquerors, were received as brothers on the banks of the Saône and among the Helvetian tribes, where they perpetuated their name of Insubres (Isombres). “''Insubres'',” observes Livy, “''pagus Æduorum''” (5, 23). Others found a hospitable reception among the Ligurians of the Maritime Alps (''Plin.'', 3, 17, ''seqq.''), and carried thither their name of Ambrones. This alone can ex-",
+   "c1s4": "plain a point which has occasioned much perplexity to historians, and has given rise to numerous contradictory theories; how, namely, a tribe of Alpine Ligurians, and another of Helvetii, warring against each other under the respective banners of the Romans and the Cimbri, found, to their great astonishment, that they had each the same name and the same war-cry. (''Plut.'', ''Vit. Mar.'')—From what has been said, it would seem to result, that upper Italy was conquered in the 15th century before our era by a confederation of Gallic tribes bearing the name of Ambra or Ambrones.—''Second conquest.'' The first invasion had been made ''en masse'', with something of order, and by a single confederation; the second was successive and tumultuous.",
+   "c1s5": "During the space of sixty-six years, Gaul poured her population upon Italy by the Maritime, the Graian, and the Pennine Alps. If we bear in mind that, about the same epoch (B.C. 587), an emigration not less considerable took place from Gaul to Illyria, under the conduct of Sigovesus, we cannot but believe that these great movements were the result of causes far more serious than those mentioned by Livy (5, 34). Gaul, in fact, presents at this period the aspect of a country deeply agitated by some violent commotion.—But of what elements were these bands composed, which descended from the Alps to seize upon upper Italy? Livy makes them to have come from Celtica, that is, from the domains of the Gauls, the forces conducted by Bel-",
+   "c2s1": "lovesus and Elitovius; and the enumeration of the tribes which formed this expedition, such as they are given by Polybius, proves, in fact, that the first wave belonged to the Gallic population.—Every one has heard of the famous combat between T. Manlius Torquatus and a Gaul of gigantic stature. True or false, the incident was very popular at Rome: it became a subject for the painter’s skill; and the head of the Gaul, making horrible grimaces, figured as a sign for a banker’s shop in the Roman forum. This sign, rounded into the form of a buckler, bore the name of ''Scutum Cimbricum.'' It existed at Rome in the year of the city 586, and 168 before our era. (Compare ''Reinesius'', p. 342.) The word ''Cimbricum'' is here employed as synonymous with ''Gallicum.''—At a later period, when the invasion of the Cimbri from the north renewed in Italy the terror of this name, the victorious commander of Rome caused a buckler to be adorned with this ancient",
+   "c2s2": "device. The shield of Marius, according to Cicero (''de Or.'', 2, 66), had depicted on it a Gaul, with cheeks hanging down, and projecting tongue.—The term ''Cimbri'', then, designated one of the branches of the Gallic population, and this branch had colonies in Gallia Cispadana: we have ascertained, however, the previous existence of Gallic colonies in Gallia Transpadana: the Gallic population, then, of Italy was divided into two distinct branches, the ''Galli'' and the ''Cimbri'' or ''Kimbri''.\n\n{{c|3. ''Gauls beyond the Rhine.''}}\n\n{{c|''First branch.''}}\n\nWe have spoken of a double series of emigrations, commenced B.C. 587, under the conduct of Bellovesus and Sigovesus. Livy informs us, that the expedition of Sigovesus set out from Celtica, and that its leader was a nephew of the Biturigan Ambigatus, who reigned over the whole country; which means that Sigovesus and his followers were Gauls. The same historian",
+   "c2s3": "adds, that they directed their course towards the Hercynian forest (5, 34). This designation is a very vague one; but we know from Trogus Pompeius, who, being born in Gaul, drew his information from more exact and precise traditions, that these Gauls established themselves in Pannonia and Illyria. (''Justin'', 24, 4.) Ancient historians and geographers show us, in fact, a multitude of Gallic or Gallo-Illyrian communities spread between the Danube, the Adriatic, and the frontiers of Epirus, Macedonia, and Thrace. Among the number of these are the ''Carni'', inhabiting the ''Alpes Carnicæ'', to the east of the great Alpine chain (compare the Celtic ''Carn'', “a rock”); the ''Taurisci'', a purely Gallic race (compare the Celtic ''Taur'' or ''Tor'', “elevated,” “a mountain.”—''Strabo'', 293); the ''Iapodes'' (''Strabo'', 313), a Gallo-Illyrian race occupying the valleys of Carinthia and Stiria; the ''Scordisci'', dwelling around Mount Scordus, whose power was feared even by the Romans. The frequent recurrence of terminations in ''dunn'', ''mag'', ''dur'', &c., the names of mount-",
+   "c2s4": "aint, such as ''Alpius'' and ''Albius''; the country called ''Albania''; in fine, a great number of Gallic words, found even at the present day in the Albanian tongue, are so many proofs of the Gauls having at one time or other taken up their residence in this country.\n\n{{c|''Second branch.''}}\n\nHistorical testimonies, remounting to the time of Alexander the Great, attest the existence of a people called ''Cimmerii'' or ''Cimbri'', on the borders of the Northern Ocean, in the present peninsula of Jutland. In the first place, critics acknowledge the identity of the names ''Cimmerii'' and ''Cimbri'', conformed as they are, the one to the genius of the Greek, the other to that of the Latin tongue. (''Strabo'', 203.) The most ancient writer that makes mention of the Cimbri is Philemon: according to him, they called their ocean ''Mori-Marusa'', i. e., “Dead Sea,” as far as the promontory"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14849,
+    "output_tokens": 3526,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|GALLIA.||GALLIA.}}</noinclude>it (''Orig.'', 9, 2); as did also Solinus and Servius. The Greek writers also followed in the same train, with few exceptions, notwithstanding an etymology very popular in Greece, which made the word Umbrian (Ombrian) to be derived from Ὄμβρος, “a shower,” “rain,” because the nation in question had, according to some, escaped from a deluge. The Umbrians were regarded as one of the most ancient nations of Italy. (''Plin.'', 2, 14.—''Florus'', 1, 17.) After long and bloody conflicts, they drove the Siculi from the country around the Po. Now, as the Siculi passed into Sicily about 1364 B.C., the Umbrian invasion may have taken place in the course of the 15th century. They became a very powerful race, and their sway extended from the upper to the lower sea, as far south as the mouths of the Tiber and Trento. The Etrurian power eventually put an end to their wide-spread dominion. The words ''Umbri'', ''Ombri''. and ''Ombrici'', by which the Romans and the Greeks designated this people, would seem to have been nothing else but the Gaelic ''Ambra'' or ''Amhra'', which signifies “valiant,” “noble;” and to have been appropriated to itself as a military title by some invading horde.—The geographical division established by the Umbrians is not only in conformity with the customs of the Gallic race, but belongs to their very language. Umbria was divided into three provinces: ''Oll-Ombria'', or “High Umbria,” which comprised the mountainous country between the Apennines and the Ionian Sea: ''Is-Ombria'', or “Low Umbria,” which embraced the country around the Po: and ''Vil-Ombria'', or “Umbria along the shore,” which last, at a later period, became Etruria. Although the Etrurian influence produced a rapid change in the language, religion, and social order of the Umbrians, there still were preserved among the mountaineers of Oll-Ombria some remarkable traces of the character and customs of the Gauls: for example, the gæsum or ''gaïs'', a weapon both in its invention and name pointing to a Gallic origin, was always the national javelin of the Umbrian peasant. (''Liv.'', 9, 36.) The Umbrians, who had been dispersed by the Etrurian conquerors, were received as brothers on the banks of the Saône and among the Helvetian tribes, where they perpetuated their name of Insubres (Isombres). “''Insubres'',” observes Livy, “''pagus Æduorum''” (5, 23). Others found a hospitable reception among the Ligurians of the Maritime Alps (''Plin.'', 3, 17, ''seqq.''), and carried thither their name of Ambrones. This alone can explain a point which has occasioned much perplexity to historians, and has given rise to numerous contradictory theories; how, namely, a tribe of Alpine Ligurians, and another of Helvetii, warring against each other under the respective banners of the Romans and the Cimbri, found, to their great astonishment, that they had each the same name and the same war-cry. (''Plut.'', ''Vit. Mar.'')—From what has been said, it would seem to result, that upper Italy was conquered in the 15th century before our era by a confederation of Gallic tribes bearing the name of Ambra or Ambrones.—''Second conquest.'' The first invasion had been made ''en masse'', with something of order, and by a single confederation; the second was successive and tumultuous. During the space of sixty-six years, Gaul poured her population upon Italy by the Maritime, the Graian, and the Pennine Alps. If we bear in mind that, about the same epoch (B.C. 587), an emigration not less considerable took place from Gaul to Illyria, under the conduct of Sigovesus, we cannot but believe that these great movements were the result of causes far more serious than those mentioned by Livy (5, 34). Gaul, in fact, presents at this period the aspect of a country deeply agitated by some violent commotion.—But of what elements were these bands composed, which descended from the Alps to seize upon upper Italy? Livy makes them to have come from Celtica, that is, from the domains of the Gauls, the forces conducted by Bellovesus and Elitovius; and the enumeration of the tribes which formed this expedition, such as they are given by Polybius, proves, in fact, that the first wave belonged to the Gallic population.—Every one has heard of the famous combat between T. Manlius Torquatus and a Gaul of gigantic stature. True or false, the incident was very popular at Rome: it became a subject for the painter’s skill; and the head of the Gaul, making horrible grimaces, figured as a sign for a banker’s shop in the Roman forum. This sign, rounded into the form of a buckler, bore the name of ''Scutum Cimbricum.'' It existed at Rome in the year of the city 586, and 168 before our era. (Compare ''Reinesius'', p. 342.) The word ''Cimbricum'' is here employed as synonymous with ''Gallicum.''—At a later period, when the invasion of the Cimbri from the north renewed in Italy the terror of this name, the victorious commander of Rome caused a buckler to be adorned with this ancient device. The shield of Marius, according to Cicero (''de Or.'', 2, 66), had depicted on it a Gaul, with cheeks hanging down, and projecting tongue.—The term ''Cimbri'', then, designated one of the branches of the Gallic population, and this branch had colonies in Gallia Cispadana: we have ascertained, however, the previous existence of Gallic colonies in Gallia Transpadana: the Gallic population, then, of Italy was divided into two distinct branches, the ''Galli'' and the ''Cimbri'' or ''Kimbri''.\n\n{{c|3. ''Gauls beyond the Rhine.''}}\n\n{{c|''First branch.''}}\n\nWe have spoken of a double series of emigrations, commenced B.C. 587, under the conduct of Bellovesus and Sigovesus. Livy informs us, that the expedition of Sigovesus set out from Celtica, and that its leader was a nephew of the Biturigan Ambigatus, who reigned over the whole country; which means that Sigovesus and his followers were Gauls. The same historian adds, that they directed their course towards the Hercynian forest (5, 34). This designation is a very vague one; but we know from Trogus Pompeius, who, being born in Gaul, drew his information from more exact and precise traditions, that these Gauls established themselves in Pannonia and Illyria. (''Justin'', 24, 4.) Ancient historians and geographers show us, in fact, a multitude of Gallic or Gallo-Illyrian communities spread between the Danube, the Adriatic, and the frontiers of Epirus, Macedonia, and Thrace. Among the number of these are the ''Carni'', inhabiting the ''Alpes Carnicæ'', to the east of the great Alpine chain (compare the Celtic ''Carn'', “a rock”); the ''Taurisci'', a purely Gallic race (compare the Celtic ''Taur'' or ''Tor'', “elevated,” “a mountain.”—''Strabo'', 293); the ''Iapodes'' (''Strabo'', 313), a Gallo-Illyrian race occupying the valleys of Carinthia and Stiria; the ''Scordisci'', dwelling around Mount Scordus, whose power was feared even by the Romans. The frequent recurrence of terminations in ''dunn'', ''mag'', ''dur'', &c., the names of mountaint, such as ''Alpius'' and ''Albius''; the country called ''Albania''; in fine, a great number of Gallic words, found even at the present day in the Albanian tongue, are so many proofs of the Gauls having at one time or other taken up their residence in this country.\n\n{{c|''Second branch.''}}\n\nHistorical testimonies, remounting to the time of Alexander the Great, attest the existence of a people called ''Cimmerii'' or ''Cimbri'', on the borders of the Northern Ocean, in the present peninsula of Jutland. In the first place, critics acknowledge the identity of the names ''Cimmerii'' and ''Cimbri'', conformed as they are, the one to the genius of the Greek, the other to that of the Latin tongue. (''Strabo'', 203.) The most ancient writer that makes mention of the Cimbri is Philemon: according to him, they called their ocean ''Mori-Marusa'', i. e., “Dead Sea,” as far as the promontory<noinclude><references/></noinclude>"
+}

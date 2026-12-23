@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 659,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n658",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n658",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1366,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2595,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     182,
+     1381,
+     1235
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1235,
+     1381,
+     2316
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2316,
+     1381,
+     2853
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2853,
+     1381,
+     3608
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3608,
+     1381,
+     4347
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     179,
+     2595,
+     1278
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     1278,
+     2595,
+     2259
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     2259,
+     2595,
+     3341
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     3341,
+     2595,
+     4347
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|HOMERUS.||HOMERUS.}}",
+   "c1s1": "compelled the rhapsodists to follow one another, according to the order of the poem, and for having thus restored these great works, which were falling into fragments, to their pristine integrity. It is indeed true, that some arbitrary additions may have been made to them at this period; which, however, we can only hope to be able to distinguish from the rest of the poem, by first coming to some general agreement as to the original form and subsequent destiny of the Homeric compositions. (''Müller'', ''Hist. Gr. Lit.'', p. 62, ''seq.'')\n\n{{c|''Introduction of the Homeric Poems into Greece.''}}\n\nTwo different accounts are given on this head. 1. First, it is said that Lycurgus, the Spartan legislator, met with the poems of Homer during his travels in Asia, and, being charmed with them, carried them with him by some means, and in some shape or other, back to his native city. The authority for this is a",
+   "c1s2": "passage of a fragment of Heraclides Ponticus, in which he says that Lycurgus, “having procured the poetry of Homer from the descendants of Creophylus, first introduced it into the Peloponnesus.” Ælian (''V. H.'', 13, 14) repeats this with advantage: “Lycurgus the Spartan first carried the poetry of Homer ''in a mass'' into Greece.” Plutarch (''Vit. Lycurg.'') finishes off the story in his usual manner. “There (in Asia) Lycurgus first fell in with the poems of Homer, probably in the keeping of the descendants of Cleophylus; he ''wrote'' them out eagerly, and collected them together for the purpose of bringing them hither into Greece; for there was already at that time an obscure rumour of these verses among the Greeks, but some few only possessed some scattered fragments of this poetry, which were circulated in a chance manner. Lycurgus had the principal hand in making it known.” This Creophylus or Cleophylus, a Samian, is said to have been Homer’s host in Samos, and a poet himself. The nucleus of fact in this story may probably consist",
+   "c1s3": "in this; that Lycurgus became more acquainted with the Homeric verses among the Ionian rhapsodists, and succeeded in introducing, by means of his own or others' memory, some connected portions of them into Western Greece. That he ''wrote'' them all out is, as we may see, so far as the original authority goes, due to the ingenious biographer alone. But the better founded account of the introduction, or, at least, of the formal collection of the Homeric verses, though not inconsistent with the other, is, that, after Solon had",
+   "c1s4": "directed that the rhapsodists should, upon public occasions, recite in a certain order of poetical narration, and not confusedly, the end before the beginning, as had been the previous practice, Pisistratus, with the help of a large body of the most celebrated poets of his age, made a regular collection of the different rhapsodies which passed under Homer’s name, committed them all to writing, and arranged them very much in the ''series'' in which we now possess them. The division of the rhapsodies into books corresponding with the letters of the Greek alphabet, was probably the work of the Alexandrean critics many centuries afterward. Now the authorities for attributing this primary reduction into form to Pisistratus, are numerous and",
+   "c1s5": "express, and a few quotations from them will be the most satisfactory way of putting the student in possession of the opinions of the ancients upon this subject.—“Who,” says Cicero, “was more learned in that age, or whose eloquence is reported to have been more refined by literature than that of Pisistratus, who is said first to have disposed the books of Homer, which were before confused, in the order in which we now have them?” (''Cic.'', ''de Orat.'', 3, 34.)—“Pisistratus,” observes Pausanias, “collected the verses of Homer, which were dispersed, and retained in different places by memory.” (''Pausanias'', 7, 26.)—“Afterward,” remarks Ælian, “Pisistratus, having collected",
+   "c2s1": "the verses, set out the Iliad and Odyssey.” (''Ælian'', ''V. H.'', 13, 14.)—“We praise Pisistratus,” observes Libanius, “for his collection of the verses made by Homer.” (''Liban.'', ''Pan. in Iul.'', vol. 1, p. 170, ''ed. Reiske''.)—“The poetry of the Iliad,” says Eustathius, “is one continuous body throughout, and well fitted together; but they who put it together, under the direction, as is said, of Pisistratus,” &c. (''Wolf'', ''Prolegom.'', p. cxliii., ''in not.'')—That this collection was made with the assistance, and probably by the principal operation of the contemporary poets, rests also upon good authority. Pausanias, in speaking of v. 573, in the second book of the Iliad, says that Pisistratus, or some one of his associates, had changed the name through ignorance. “Afterward,” remarks Suidas, “this poetry was put together and set in order by many persons, and in particular by Pisistratus.” (''Suid.'', ''s. v.'' Ὅμηρος.) The great poets with whom Pisistratus lived in friendship, and of whose aid he is supposed to have availed himself on this occasion,",
+   "c2s2": "were Orpheus of Crotona, said to be the author of the Argonautics, Onomacritus the Athenian, Simonides, and Anacreon. In the dialogue called Hipparchus, attributed to Plato, it is said, indeed, of the younger son of Pisistratus of that name, “that he executed many other excellent works, and particularly he brought the verses of Homer into this country, and compelled the rhapsodists at the Panathenaic festival to go through them all in order, one taking up the other, in the same manner that they do now.” There seems, however, no great inconsistency in these statements. They may very reasonably be reconciled, by supposing that this great work of collecting and arranging the scattered verses of the Homeric rhapsodists was begun in an imperfect manner by Solon, principally executed by Pisistratus and his friends, and finished under Hipparchus. This will embrace about eighty years from the date of Solon’s law, B.C. 594, to the death",
+   "c2s3": "of Hipparchus, B.C. 513. It must be remembered, however, that, although the Homeric rhapsodies were undoubtedly committed to writing, and reduced into a certain form and order of composition, in the age of the Pisistratidæ, the ancient and national practice of recitation still continued in honour, and for a considerable time afterward was, perhaps, the only mode by which those poems were popularly known. But it may readily be believed, that, in proportion as written copies became multiplied, a power of, and taste for, reading generated, and a literature, in the narrow sense of the word, created, this practice of publicly reciting national poetry, which was as congenial as it was indispensable to a primitive and unlettered people, would gradually sink in estimation, become degraded in character, and finally fall into complete disuse. This we find to have been precisely the case from about the year B.C. 430, till the age of the Alexandrean critics, under the polite and civilized government of the Ptolemies. The old manner of reciting was no",
+   "c2s4": "doubt very histrionic; but after the formation of a regular theatre, and the composition of formal dramas in the time of Æschylus, the heroic verses of the Homeric age must have seemed very unfit vehicles of, or accompaniments to, scenic effect of any kind. In this interval, therefore, are to be placed a third and last race of rhapsodists, now no longer the fellow-poets and congenial interpreters of their originals, but, in general, a low and ignorant sort of men, who were acceptable only to the meanest of the people. Xenophon (''Sympos.'', 3) and Plato (''Ion'', ''passim'') bear abundant testimony to the contempt with which they were regarded, though the object of the latter in the Ion or Ionian was probably to sketch a true and exalted picture of the duty and the character of a genuine rhapsodist. There were many editions, or Διορθώσεις, as they were called, of the Iliad, after this primary one by the Pisistratidæ. We read of one by Antimachus,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15093,
+    "output_tokens": 2901,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|HOMERUS.||HOMERUS.}}</noinclude>compelled the rhapsodists to follow one another, according to the order of the poem, and for having thus restored these great works, which were falling into fragments, to their pristine integrity. It is indeed true, that some arbitrary additions may have been made to them at this period; which, however, we can only hope to be able to distinguish from the rest of the poem, by first coming to some general agreement as to the original form and subsequent destiny of the Homeric compositions. (''Müller'', ''Hist. Gr. Lit.'', p. 62, ''seq.'')\n\n{{c|''Introduction of the Homeric Poems into Greece.''}}\n\nTwo different accounts are given on this head. 1. First, it is said that Lycurgus, the Spartan legislator, met with the poems of Homer during his travels in Asia, and, being charmed with them, carried them with him by some means, and in some shape or other, back to his native city. The authority for this is a passage of a fragment of Heraclides Ponticus, in which he says that Lycurgus, “having procured the poetry of Homer from the descendants of Creophylus, first introduced it into the Peloponnesus.” Ælian (''V. H.'', 13, 14) repeats this with advantage: “Lycurgus the Spartan first carried the poetry of Homer ''in a mass'' into Greece.” Plutarch (''Vit. Lycurg.'') finishes off the story in his usual manner. “There (in Asia) Lycurgus first fell in with the poems of Homer, probably in the keeping of the descendants of Cleophylus; he ''wrote'' them out eagerly, and collected them together for the purpose of bringing them hither into Greece; for there was already at that time an obscure rumour of these verses among the Greeks, but some few only possessed some scattered fragments of this poetry, which were circulated in a chance manner. Lycurgus had the principal hand in making it known.” This Creophylus or Cleophylus, a Samian, is said to have been Homer’s host in Samos, and a poet himself. The nucleus of fact in this story may probably consist in this; that Lycurgus became more acquainted with the Homeric verses among the Ionian rhapsodists, and succeeded in introducing, by means of his own or others' memory, some connected portions of them into Western Greece. That he ''wrote'' them all out is, as we may see, so far as the original authority goes, due to the ingenious biographer alone. But the better founded account of the introduction, or, at least, of the formal collection of the Homeric verses, though not inconsistent with the other, is, that, after Solon had directed that the rhapsodists should, upon public occasions, recite in a certain order of poetical narration, and not confusedly, the end before the beginning, as had been the previous practice, Pisistratus, with the help of a large body of the most celebrated poets of his age, made a regular collection of the different rhapsodies which passed under Homer’s name, committed them all to writing, and arranged them very much in the ''series'' in which we now possess them. The division of the rhapsodies into books corresponding with the letters of the Greek alphabet, was probably the work of the Alexandrean critics many centuries afterward. Now the authorities for attributing this primary reduction into form to Pisistratus, are numerous and express, and a few quotations from them will be the most satisfactory way of putting the student in possession of the opinions of the ancients upon this subject.—“Who,” says Cicero, “was more learned in that age, or whose eloquence is reported to have been more refined by literature than that of Pisistratus, who is said first to have disposed the books of Homer, which were before confused, in the order in which we now have them?” (''Cic.'', ''de Orat.'', 3, 34.)—“Pisistratus,” observes Pausanias, “collected the verses of Homer, which were dispersed, and retained in different places by memory.” (''Pausanias'', 7, 26.)—“Afterward,” remarks Ælian, “Pisistratus, having collected the verses, set out the Iliad and Odyssey.” (''Ælian'', ''V. H.'', 13, 14.)—“We praise Pisistratus,” observes Libanius, “for his collection of the verses made by Homer.” (''Liban.'', ''Pan. in Iul.'', vol. 1, p. 170, ''ed. Reiske''.)—“The poetry of the Iliad,” says Eustathius, “is one continuous body throughout, and well fitted together; but they who put it together, under the direction, as is said, of Pisistratus,” &c. (''Wolf'', ''Prolegom.'', p. cxliii., ''in not.'')—That this collection was made with the assistance, and probably by the principal operation of the contemporary poets, rests also upon good authority. Pausanias, in speaking of v. 573, in the second book of the Iliad, says that Pisistratus, or some one of his associates, had changed the name through ignorance. “Afterward,” remarks Suidas, “this poetry was put together and set in order by many persons, and in particular by Pisistratus.” (''Suid.'', ''s. v.'' Ὅμηρος.) The great poets with whom Pisistratus lived in friendship, and of whose aid he is supposed to have availed himself on this occasion, were Orpheus of Crotona, said to be the author of the Argonautics, Onomacritus the Athenian, Simonides, and Anacreon. In the dialogue called Hipparchus, attributed to Plato, it is said, indeed, of the younger son of Pisistratus of that name, “that he executed many other excellent works, and particularly he brought the verses of Homer into this country, and compelled the rhapsodists at the Panathenaic festival to go through them all in order, one taking up the other, in the same manner that they do now.” There seems, however, no great inconsistency in these statements. They may very reasonably be reconciled, by supposing that this great work of collecting and arranging the scattered verses of the Homeric rhapsodists was begun in an imperfect manner by Solon, principally executed by Pisistratus and his friends, and finished under Hipparchus. This will embrace about eighty years from the date of Solon’s law, B.C. 594, to the death of Hipparchus, B.C. 513. It must be remembered, however, that, although the Homeric rhapsodies were undoubtedly committed to writing, and reduced into a certain form and order of composition, in the age of the Pisistratidæ, the ancient and national practice of recitation still continued in honour, and for a considerable time afterward was, perhaps, the only mode by which those poems were popularly known. But it may readily be believed, that, in proportion as written copies became multiplied, a power of, and taste for, reading generated, and a literature, in the narrow sense of the word, created, this practice of publicly reciting national poetry, which was as congenial as it was indispensable to a primitive and unlettered people, would gradually sink in estimation, become degraded in character, and finally fall into complete disuse. This we find to have been precisely the case from about the year B.C. 430, till the age of the Alexandrean critics, under the polite and civilized government of the Ptolemies. The old manner of reciting was no doubt very histrionic; but after the formation of a regular theatre, and the composition of formal dramas in the time of Æschylus, the heroic verses of the Homeric age must have seemed very unfit vehicles of, or accompaniments to, scenic effect of any kind. In this interval, therefore, are to be placed a third and last race of rhapsodists, now no longer the fellow-poets and congenial interpreters of their originals, but, in general, a low and ignorant sort of men, who were acceptable only to the meanest of the people. Xenophon (''Sympos.'', 3) and Plato (''Ion'', ''passim'') bear abundant testimony to the contempt with which they were regarded, though the object of the latter in the Ion or Ionian was probably to sketch a true and exalted picture of the duty and the character of a genuine rhapsodist. There were many editions, or Διορθώσεις, as they were called, of the Iliad, after this primary one by the Pisistratidæ. We read of one by Antimachus,<noinclude><references/></noinclude>"
+}

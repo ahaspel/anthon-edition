@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 423,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n422",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n422",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1323,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2644,
+     211
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     205,
+     1337,
+     1257
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1257,
+     1337,
+     2168
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2168,
+     1337,
+     3187
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3187,
+     1337,
+     4098
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4098,
+     1337,
+     4368
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     211,
+     2644,
+     1249
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     1249,
+     2644,
+     2327
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     2327,
+     2644,
+     3404
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     3404,
+     2644,
+     4368
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|CYRUS.||CYRUS.}}",
+   "c1s1": "by one of his vassals, Amorges, king of the Sacæ, who gains a decisive victory over the Derbices, and annexes their land to the Persian empire. This account is so far confirmed by Herodotus, that we do not hear from him of any consequences that followed the success of the Massagetæ, or that the attention of Cambyses, the son and heir of Cyrus, was called away towards the North. The first recorded measure of his reign, on the contrary, was the invasion of Egypt. (''Thirlwall’s Greece'', vol. 2, p. 172, ''seq.'')—Thus much for the history of Cyrus, according to the generally received account. It is more than probable, however, that many and conflicting statements respecting his birth, parentage, early life, attainment to sovereign power, and subsequent career, were circulated throughout the East, since we find discrepances between the narratives of Herodotus, Ctesias, and Xenophon in these several particulars, that can in no other way be accounted for. It has been customary with most schol-",
+   "c1s2": "ars to decry the testimony of Ctesias, and to regard him as a writer of but slender pretensions to the character of veracity. As far, however, as the history of Cyrus was concerned, to say nothing of other parts of his narrative, this opinion is evidently unjust, and its injustice will be placed in the clearest light if we compare together the two rival statements of Ctesias and Herodotus. The account of the latter teems with fables, from which that of the former appears to be entirely free. It is far more consistent with reason, to believe with Ctesias that there was no affinity whatever between Cyrus and Astyages, than with Herodotus, that the latter was his maternal grandfather. Neither does Ctesias make any mention of that most palpable fable, the exposure of the infant; nor of the equally fabulous story respecting the cruel punishment of Harpagus. (Compare ''Bähr'', ''ad Ctes.'', ''Pers.'', c. 2, and the words",
+   "c1s3": "of ''Reineccius'', ''Famil. Reg. Med. et Bactr.'', ''Lips.'', 1572, p. 35, “''ab Astyage usurpatæ in Cyrum et Harpagi filium crudelitatis decantatam ab Herodoto fabulam plane rejicimus.''”) Nor need this dissimilarity between the statements of Ctesias and Herodotus occasion any surprise. The latter historian confesses, very ingenuously, that there were three different traditions in his time relative to the origin of Cyrus, and that he selected the one which appeared to him most probable (1, 96). How unfortunate this selection was we need hardly say. Ctesias, then, chose another tradition for his guide, and Xenophon, perhaps, may have partially mingled a third with his narrative. Æschylus (''Persæ'', v. 767) appears to have followed a fourth. (Compare ''Stanley'', ''ad Æschyl.'', ''l. c.'', and ''Larcher'', ''ad Ctes.'', ''Pers.'', c. 2.) With these several accounts, again, what the Armenian writers tell us respecting Cyrus is directly at variance. (Compare ''Recherches Curieuses sur l’Histoire Ancienne de l’Asie'', ''par Cirbied''",
+   "c1s4": "''et Martin'', p. 64, ''seqq.'') Among the modern scholars who have espoused the cause of Ctesias, his recent editor, Bähr, stands most conspicuous. This writer regards the narrative of Herodotus as savouring of the Greek love for the marvellous, and thinks it to have been in some degree adumbrated from the story of the Theban Œdipus and his exposure on Cithæron; while, on the other hand, Xenophon presents Cyrus to our view as a young man, imbued with the precepts of the Socratic school, and exhibiting in his life and conduct a model for the imitation of others. The same scholar gives the following as what appears to him a near approximation to the true history of Cyrus. He supposes Cyrus not to have been of royal lineage, but to have been by birth in the rank of a subject, and gifted with rare endowments of mind. He makes him to have first seen the light at the time when the Medes",
+   "c1s5": "possessed the empire of Asia. The provinces or divisions of this empire he supposes to have been held by satraps or viceroys, whose power, though derived from the monarch, was hereditary among themselves.",
+   "c2s1": "He makes Cambyses, the father, to have been one of these satraps; and Cyrus, the son, to have succeeded him. Their sway was over the Persians, whom they ruled with almost regal power. Cyrus at length revolted from the king of the Medes, and, by the aid of his immediate followers, obtained possession of the empire. In order, however, the better to keep in subjection the other nations composing the empire of Astyages, he wished to pass himself off as the son and lawful successor of the dethroned monarch. Hence arose the nuptials of Cyrus and Amytis the wife of Astyages. (Compare, as regards the ''Persian'' custom of intermarriage, ''Creuzer'', ''Fragm. Hist.'', p. 223.—''Freinshem.'', ''ad Curt.'', 3, 11, 24, and 8, 2, 19.—''Theodoret'', ''Serm.'', 9, p. 614.—''Bähr'', ''ad Ctes.'', p. 91.) Hence, too, we may account for the circumstance of Astyages' not having been put to death, but being treated with great honour, and made the companion of Cyrus in his marches against those nations who would not acknowl-",
+   "c2s2": "edge his sway. (Consult ''Bähr'', ''ad Ctes.'', p. 86, ''seqq.'')—Ctesias makes Cyrus to have reigned thirty years, and Herodotus twenty-nine. According to some authorities he died at a very advanced age. (Compare ''Xenophon'', ''Cyrop.'', 8, 7, 1.) Scaliger, guided by Dinon and Ctesias, makes Cyrus to have reached the 218th year of the era of Nabonassar, i. e., B.C. 528. (''De Emend. Temp.'', p. 402.)—The name Cyrus (Κῦρος) is generally thought to have been deduced from a Persian word, meaning the Sun. (''Plut.'', ''Vit. Artax.'', 1.) Coray (''ad Plut.'', ''l. c.'') informs us, that the Sun is still called ''Kour'' by the Persians. (Compare ''Hesychius'', ''s. v.'' Κῦρος . . . . ἀπὸ τοῦ ἡλίου· τὸν γὰρ ἥλιον οἱ Πέρσαι Κῦρον λέγουσιν· and ''Plethon.'', ''Schol. in Orac. Mag. Zoroastr.'', p. 68, ''lin.'' 3, ''a fine.'') Ritter also adduces various authorities to show, that, among the ancient Persians, as well as other early Oriental nations, ''Kor'' and ''Koros'' denoted the Sun. (''Vorhalle'', p. 86, ''seqq.'') Wahl had proved the same before him. (''Vorder und Mittel-asien'', vol. 1, p. 599.) The He-",
+   "c2s3": "brew ''Khoresh'' (Cyrus) is traced by Gesenius also to the Persian. (''Heb. Lex.'', ''s. v.'') The previous name of Cyrus appears to have been Agradates (''Strabo'', 729), which Rosenmüller explains by the Persian ''Agah-dar-dad'', i. e., “''juris cognitionem habens'',” “''jus tenens ac servans.''” (''Rosenm.'', ''Handbuch'', vol. 1, p. 367.—''Bähr'', ''ad Ctes.'', p. 458.)—II. Commonly called “the Younger,” to distinguish him from the preceding, was the second of the four sons of Darius Nothus and Parysatis. According to the customs of the monarchy, his elder brother Artaxerxes was the legitimate heir apparent; but Cyrus was the first son born to Darius after his accession to the throne; and he was also his mother’s favourite. She had encouraged him to hope, that, as Xerxes, through the influence of Atossa, had been preferred to his elder brother, who was born while their father was yet in a private station, so she should be able to persuade Darius to set aside Artaxerxes, and declare Cyrus his successor. In the mean while he was invested with the government of",
+   "c2s4": "the western provinces. This appointment he seems from the first to have considered as a step to the throne. He had, however, sagacity and courage enough to perceive, that, should he be disappointed in his first expectations, the co-operation of the Greeks might still enable him to force his way to the throne. It was with this view that he zealously embraced the side of Sparta in her struggle with Athens, both as the power which he found in the most prosperous condition, and as that which was most capable of furthering his designs. According to Plutarch (''Vit. Artax.'', 2), Cyrus went to attend his father’s sickbed with sanguine hopes that his mother had accomplished her purpose, and that he was sent for to receive the crown. On his arrival at court, however, he saw himself disappointed in his expectations, and found that he had only come to witness his father’s death, and his brother’s acces-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15336,
+    "output_tokens": 3929,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|CYRUS.||CYRUS.}}</noinclude>by one of his vassals, Amorges, king of the Sacæ, who gains a decisive victory over the Derbices, and annexes their land to the Persian empire. This account is so far confirmed by Herodotus, that we do not hear from him of any consequences that followed the success of the Massagetæ, or that the attention of Cambyses, the son and heir of Cyrus, was called away towards the North. The first recorded measure of his reign, on the contrary, was the invasion of Egypt. (''Thirlwall’s Greece'', vol. 2, p. 172, ''seq.'')—Thus much for the history of Cyrus, according to the generally received account. It is more than probable, however, that many and conflicting statements respecting his birth, parentage, early life, attainment to sovereign power, and subsequent career, were circulated throughout the East, since we find discrepances between the narratives of Herodotus, Ctesias, and Xenophon in these several particulars, that can in no other way be accounted for. It has been customary with most scholars to decry the testimony of Ctesias, and to regard him as a writer of but slender pretensions to the character of veracity. As far, however, as the history of Cyrus was concerned, to say nothing of other parts of his narrative, this opinion is evidently unjust, and its injustice will be placed in the clearest light if we compare together the two rival statements of Ctesias and Herodotus. The account of the latter teems with fables, from which that of the former appears to be entirely free. It is far more consistent with reason, to believe with Ctesias that there was no affinity whatever between Cyrus and Astyages, than with Herodotus, that the latter was his maternal grandfather. Neither does Ctesias make any mention of that most palpable fable, the exposure of the infant; nor of the equally fabulous story respecting the cruel punishment of Harpagus. (Compare ''Bähr'', ''ad Ctes.'', ''Pers.'', c. 2, and the words of ''Reineccius'', ''Famil. Reg. Med. et Bactr.'', ''Lips.'', 1572, p. 35, “''ab Astyage usurpatæ in Cyrum et Harpagi filium crudelitatis decantatam ab Herodoto fabulam plane rejicimus.''”) Nor need this dissimilarity between the statements of Ctesias and Herodotus occasion any surprise. The latter historian confesses, very ingenuously, that there were three different traditions in his time relative to the origin of Cyrus, and that he selected the one which appeared to him most probable (1, 96). How unfortunate this selection was we need hardly say. Ctesias, then, chose another tradition for his guide, and Xenophon, perhaps, may have partially mingled a third with his narrative. Æschylus (''Persæ'', v. 767) appears to have followed a fourth. (Compare ''Stanley'', ''ad Æschyl.'', ''l. c.'', and ''Larcher'', ''ad Ctes.'', ''Pers.'', c. 2.) With these several accounts, again, what the Armenian writers tell us respecting Cyrus is directly at variance. (Compare ''Recherches Curieuses sur l’Histoire Ancienne de l’Asie'', ''par Cirbied et Martin'', p. 64, ''seqq.'') Among the modern scholars who have espoused the cause of Ctesias, his recent editor, Bähr, stands most conspicuous. This writer regards the narrative of Herodotus as savouring of the Greek love for the marvellous, and thinks it to have been in some degree adumbrated from the story of the Theban Œdipus and his exposure on Cithæron; while, on the other hand, Xenophon presents Cyrus to our view as a young man, imbued with the precepts of the Socratic school, and exhibiting in his life and conduct a model for the imitation of others. The same scholar gives the following as what appears to him a near approximation to the true history of Cyrus. He supposes Cyrus not to have been of royal lineage, but to have been by birth in the rank of a subject, and gifted with rare endowments of mind. He makes him to have first seen the light at the time when the Medes possessed the empire of Asia. The provinces or divisions of this empire he supposes to have been held by satraps or viceroys, whose power, though derived from the monarch, was hereditary among themselves. He makes Cambyses, the father, to have been one of these satraps; and Cyrus, the son, to have succeeded him. Their sway was over the Persians, whom they ruled with almost regal power. Cyrus at length revolted from the king of the Medes, and, by the aid of his immediate followers, obtained possession of the empire. In order, however, the better to keep in subjection the other nations composing the empire of Astyages, he wished to pass himself off as the son and lawful successor of the dethroned monarch. Hence arose the nuptials of Cyrus and Amytis the wife of Astyages. (Compare, as regards the ''Persian'' custom of intermarriage, ''Creuzer'', ''Fragm. Hist.'', p. 223.—''Freinshem.'', ''ad Curt.'', 3, 11, 24, and 8, 2, 19.—''Theodoret'', ''Serm.'', 9, p. 614.—''Bähr'', ''ad Ctes.'', p. 91.) Hence, too, we may account for the circumstance of Astyages' not having been put to death, but being treated with great honour, and made the companion of Cyrus in his marches against those nations who would not acknowledge his sway. (Consult ''Bähr'', ''ad Ctes.'', p. 86, ''seqq.'')—Ctesias makes Cyrus to have reigned thirty years, and Herodotus twenty-nine. According to some authorities he died at a very advanced age. (Compare ''Xenophon'', ''Cyrop.'', 8, 7, 1.) Scaliger, guided by Dinon and Ctesias, makes Cyrus to have reached the 218th year of the era of Nabonassar, i. e., B.C. 528. (''De Emend. Temp.'', p. 402.)—The name Cyrus (Κῦρος) is generally thought to have been deduced from a Persian word, meaning the Sun. (''Plut.'', ''Vit. Artax.'', 1.) Coray (''ad Plut.'', ''l. c.'') informs us, that the Sun is still called ''Kour'' by the Persians. (Compare ''Hesychius'', ''s. v.'' Κῦρος . . . . ἀπὸ τοῦ ἡλίου· τὸν γὰρ ἥλιον οἱ Πέρσαι Κῦρον λέγουσιν· and ''Plethon.'', ''Schol. in Orac. Mag. Zoroastr.'', p. 68, ''lin.'' 3, ''a fine.'') Ritter also adduces various authorities to show, that, among the ancient Persians, as well as other early Oriental nations, ''Kor'' and ''Koros'' denoted the Sun. (''Vorhalle'', p. 86, ''seqq.'') Wahl had proved the same before him. (''Vorder und Mittel-asien'', vol. 1, p. 599.) The Hebrew ''Khoresh'' (Cyrus) is traced by Gesenius also to the Persian. (''Heb. Lex.'', ''s. v.'') The previous name of Cyrus appears to have been Agradates (''Strabo'', 729), which Rosenmüller explains by the Persian ''Agah-dar-dad'', i. e., “''juris cognitionem habens'',” “''jus tenens ac servans.''” (''Rosenm.'', ''Handbuch'', vol. 1, p. 367.—''Bähr'', ''ad Ctes.'', p. 458.)—II. Commonly called “the Younger,” to distinguish him from the preceding, was the second of the four sons of Darius Nothus and Parysatis. According to the customs of the monarchy, his elder brother Artaxerxes was the legitimate heir apparent; but Cyrus was the first son born to Darius after his accession to the throne; and he was also his mother’s favourite. She had encouraged him to hope, that, as Xerxes, through the influence of Atossa, had been preferred to his elder brother, who was born while their father was yet in a private station, so she should be able to persuade Darius to set aside Artaxerxes, and declare Cyrus his successor. In the mean while he was invested with the government of the western provinces. This appointment he seems from the first to have considered as a step to the throne. He had, however, sagacity and courage enough to perceive, that, should he be disappointed in his first expectations, the co-operation of the Greeks might still enable him to force his way to the throne. It was with this view that he zealously embraced the side of Sparta in her struggle with Athens, both as the power which he found in the most prosperous condition, and as that which was most capable of furthering his designs. According to Plutarch (''Vit. Artax.'', 2), Cyrus went to attend his father’s sickbed with sanguine hopes that his mother had accomplished her purpose, and that he was sent for to receive the crown. On his arrival at court, however, he saw himself disappointed in his expectations, and found that he had only come to witness his father’s death, and his brother’s acces-<noinclude><references/></noinclude>"
+}

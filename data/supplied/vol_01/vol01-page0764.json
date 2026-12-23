@@ -1,0 +1,159 @@
+{
+ "volume": 1,
+ "page_number": 764,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n763",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n763",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-23",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2594,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     122,
+     1,
+     2716,
+     176
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     174,
+     1335,
+     1181
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     1181,
+     1335,
+     2261
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     2261,
+     1335,
+     3329
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     122,
+     3329,
+     1335,
+     4347
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     176,
+     2716,
+     1235
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     1235,
+     2716,
+     2317
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     2317,
+     2716,
+     3386
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     3386,
+     2716,
+     4347
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|LIS||LIV}}",
+   "c1s1": "¶\n{{sc|Lipăra}}, the largest and most important island in the group of the ''Æoliæ Insulæ'', or ''Lipari Islands.'' Its original name was Meligunis (Μελιγουνίς.—''Callim.'', ''H. in Dian.'', 49), and it was uninhabited until Liparus, son of King Auson, having been driven out by his brethren, came hither with a body of followers, colonized the island, and founded a city. Both the island and city then took the name of Lipara. He colonized also some other islands of the group. (''Strabo'', 275.—''Diod. Sic.'', 5, 7.) The original inhabitants, therefore, according to this tradition, were natives of Italy. The Greeks, however, contributed their part also to the ancient legend, and made Æolus come to this same quarter with a body of companions, and receive in marriage Cyane, the daughter of Liparus. Æolus now assumed the government, and established his aged father-in-law once more on the soil of Italy, in the territory of Surrentum, where the latter contin-",
+   "c1s2": "ued to reign until his death.—Leaving mythic, we now come to real, history. In the 50th Olympiad (B.C. 577–574), a colony of Cnidians, along with many Rhodians and Carians, settled in Lipara. They had previously established themselves on the western coast of Sicily, but had been driven out by the Elymæi and Phœnicians. From this period Lipara was regarded as a Doric colony (''Scymn.'', ''Ch.'', 261.) The inhabitants began to be powerful at sea, having been compelled to defend their commerce against the Tyrrhenian pirates, whom they worsted in several encounters. Eventually, however, they followed the bad example set them by their maritime neighbours, and became pirates themselves. (''Liv.'', 5, 28.) When the Carthaginians were striving for the possession of Sicily, they perceived the importance of Lipara as a naval station, and accordingly made it their own. During the first Punic war it fell into the hands of the Romans.—The ''Lipari'' isles obtain their modern name from the ancient Lipara. They were anciently",
+   "c1s3": "called ''Æoliæ Insulæ'', from having been fabled to be ruled over by Æolus, god of the winds; and they were also styled ''Vulcaniæ Insulæ'', from their volcanic nature, on which was based the fable of Vulcan’s having forges in Strongyle, one of the group, besides his smithy in Ætna. The ancients knew them to be volcanic, but did not narrowly examine them; this has been reserved for modern philosophers. The Lipari isles are commonly reckoned seven in number, and Lipari is the largest of these, being 19½ Italian miles in circuit. This island is peculiarly valuable to the naturalist, from the number and beauty of its volcanic products. According to Diodorus, all the Æolian isles were subject to great irruptions of fire, and their craters were visible in his time. (''Vid.'' Strongyle.—''Plin.'', 3, 9.—''Mela'', 2, 7.—''Jornand.'', ''de Regn. Succ.'', p. 29.—''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 459, ''seqq.'')\n\n{{sc|Liris}}, now ''Garigliano'', a river of Campania, which it separated from Latium, after the southern boundary of the latter had been removed from the Circæan prom-",
+   "c1s4": "ontory. (''Vid.'' Latium.) It falls into the sea near Minturnæ. According to Strabo, its more ancient name was Κλάνις: according to Pliny, Glanis. (''Strabo'', 233.—''Pliny'', 3, 5.) Its source is in the country of the Marsi, west of the Lacus Fucinus. This river is particularly noticed by the poets for the sluggishness of its stream. (''Horat.'', ''Od.'', 1, 31.—''Sil. Ital.'', 4, 348.) In the vicinity of Minturnæ the Pontine marshes ended, in which Marius hid himself, and whence he was dragged with a rope round his neck to the prison of Minturnæ. (''Vid.'' Marius.)\n\n{{sc|Lissus}}, a city of Illyria, near the mouth of the Drilo. According to Diodorus Siculus (15, 13), it was colonized by some Syracusans in the time of Dionysius the Elder. It fell subsequently, however, into the hands of the Illyrians, who retained it with the consent of the Romans, after they had concluded a peace with Teuta. (''Polyb.'', 2, 12.) Not many years",
+   "c2s1": "intervened before Philip of Macedon, having surprised the Acrolissus, its citadel, compelled the town to surrender. An interesting account of this expedition is to be found in the Fragments of Polybius (8, 15). We are not informed by what means the Illyrians recovered possession of Lissus, but Livy speaks of it as belonging to Gentius (44, 30). Cæsar, who has frequent occasion to mention this city during the progress of the civil war carried on by him in Illyria, informs us, that he had previously stationed there a considerable body of Roman citizens, who readily delivered up the town on the appearance of his forces. (''B. Civ.'', 3, 29.) The situation of the ancient Lissus can hardly be identified with the modern ''Alessio'', which is more inland, and may rather answer to Acrolissus. (''Cramer’s Anc. Greece'', vol. 1, p. 43.)\n\n{{sc|Lista}}, the old capital of the Aborigines, in the country afterward settled by the Sabines. It was 24 stadia from Tiora, that is, three miles lower down in",
+   "c2s2": "the valley of the ''Salto''. The town was surprised by the Sabines in an expedition by night, and the inhabitants were driven out. (''Dion. Hal.'', 1, 14.)\n\n{{sc|Liternum}}, a town of Italy, in Campania, west of Atella, and north of Cumæ. Its situation has been disputed; but antiquaries seem now agreed in fixing the site of the town at a place called ''Torre di Patria.'' The difficulty arose chiefly from the mention of a river of the same name by some of the ancient writers. (''Strabo.'' 243.—''Liv.'', 32, 29.) This river can be no other than that which rises in the Apennines above Nola, and, flowing at no great distance from Acerræ, discharges its waters into the sea near Liternum. This stream is apt to stagnate near its entrance into the sea, and to form marshes anciently known as the Palus Literna, now ''Lago di Patria''. Liternum became a Roman colony in the same year with Vulturnum. (''Liv.'', 34, 45.) It was recolonized by Augustus, and ranked among the præfecturæ. (''Front.'', ''de Col.''—''Festus.'') That Scipio Africanus retired here",
+   "c2s3": "in disgust at the injustice of his countrymen, seems a fact too well attested to be called into question; but whether he really closed his existence here, as far as we can collect from Livy’s account, may be deemed uncertain: his tomb and statue were to be seen both at Liternum, and in the family vault of the Scipios, which was discovered some years ago outside the Porta Capena. (''Liv.'', 38, 51.) Strabo (243) certainly seems to imply that he spent the remainder of his life at Liternum, and also makes mention of his tomb there. According to Valerius Maximus (5, 3, 2), Scipio himself had caused to be engraved on it this inscription,\n{{c|INGRATA. PATRIA. NE. OSSA. QVIDEM. MEA. HABES.,}}\nwhich would be decisive of the question. It is not improbable that the little hamlet of ''Patria'', which is supposed to stand on the site of Scipio’s villa, is indebted for its name to this circumstance. Seneca",
+   "c2s4": "gives an interesting description of a visit he made to the remains of the villa, and of the reflections to which it gave rise, in a letter to one of his friends. (''Ep.'', 86.) Pliny asserts that there were to be seen in his day, near Liternum, some olive-trees and myrtles said to have been planted by the illustrious exile. (''Plin.'', 16, 44.—''Cramer’s Anc. Italy.'', vol. 2, p. 145, ''seqq.'')\n\n{{sc|Livĭa}}, I. Drusilla (Livia Drusilla Augusta, or Livia Augusta), a celebrated Roman female of the Claudian line, and daughter of Livius Drusillus Claudianus, was born B.C. 59. She married Tiberius Claudius Nero, and when her husband was compelled to flee from Italy in consequence of the troubles connected with the civil war (''vid.'' Claudius II.), she accompanied him, first to Sicily, and afterward to Greece. In this latter country they were kindly received by the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15068,
+    "output_tokens": 3644,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|LIS||LIV}}</noinclude>{{nop}}{{sc|Lipăra}}, the largest and most important island in the group of the ''Æoliæ Insulæ'', or ''Lipari Islands.'' Its original name was Meligunis (Μελιγουνίς.—''Callim.'', ''H. in Dian.'', 49), and it was uninhabited until Liparus, son of King Auson, having been driven out by his brethren, came hither with a body of followers, colonized the island, and founded a city. Both the island and city then took the name of Lipara. He colonized also some other islands of the group. (''Strabo'', 275.—''Diod. Sic.'', 5, 7.) The original inhabitants, therefore, according to this tradition, were natives of Italy. The Greeks, however, contributed their part also to the ancient legend, and made Æolus come to this same quarter with a body of companions, and receive in marriage Cyane, the daughter of Liparus. Æolus now assumed the government, and established his aged father-in-law once more on the soil of Italy, in the territory of Surrentum, where the latter continued to reign until his death.—Leaving mythic, we now come to real, history. In the 50th Olympiad (B.C. 577–574), a colony of Cnidians, along with many Rhodians and Carians, settled in Lipara. They had previously established themselves on the western coast of Sicily, but had been driven out by the Elymæi and Phœnicians. From this period Lipara was regarded as a Doric colony (''Scymn.'', ''Ch.'', 261.) The inhabitants began to be powerful at sea, having been compelled to defend their commerce against the Tyrrhenian pirates, whom they worsted in several encounters. Eventually, however, they followed the bad example set them by their maritime neighbours, and became pirates themselves. (''Liv.'', 5, 28.) When the Carthaginians were striving for the possession of Sicily, they perceived the importance of Lipara as a naval station, and accordingly made it their own. During the first Punic war it fell into the hands of the Romans.—The ''Lipari'' isles obtain their modern name from the ancient Lipara. They were anciently called ''Æoliæ Insulæ'', from having been fabled to be ruled over by Æolus, god of the winds; and they were also styled ''Vulcaniæ Insulæ'', from their volcanic nature, on which was based the fable of Vulcan’s having forges in Strongyle, one of the group, besides his smithy in Ætna. The ancients knew them to be volcanic, but did not narrowly examine them; this has been reserved for modern philosophers. The Lipari isles are commonly reckoned seven in number, and Lipari is the largest of these, being 19½ Italian miles in circuit. This island is peculiarly valuable to the naturalist, from the number and beauty of its volcanic products. According to Diodorus, all the Æolian isles were subject to great irruptions of fire, and their craters were visible in his time. (''Vid.'' Strongyle.—''Plin.'', 3, 9.—''Mela'', 2, 7.—''Jornand.'', ''de Regn. Succ.'', p. 29.—''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 459, ''seqq.'')\n\n{{sc|Liris}}, now ''Garigliano'', a river of Campania, which it separated from Latium, after the southern boundary of the latter had been removed from the Circæan promontory. (''Vid.'' Latium.) It falls into the sea near Minturnæ. According to Strabo, its more ancient name was Κλάνις: according to Pliny, Glanis. (''Strabo'', 233.—''Pliny'', 3, 5.) Its source is in the country of the Marsi, west of the Lacus Fucinus. This river is particularly noticed by the poets for the sluggishness of its stream. (''Horat.'', ''Od.'', 1, 31.—''Sil. Ital.'', 4, 348.) In the vicinity of Minturnæ the Pontine marshes ended, in which Marius hid himself, and whence he was dragged with a rope round his neck to the prison of Minturnæ. (''Vid.'' Marius.)\n\n{{sc|Lissus}}, a city of Illyria, near the mouth of the Drilo. According to Diodorus Siculus (15, 13), it was colonized by some Syracusans in the time of Dionysius the Elder. It fell subsequently, however, into the hands of the Illyrians, who retained it with the consent of the Romans, after they had concluded a peace with Teuta. (''Polyb.'', 2, 12.) Not many years intervened before Philip of Macedon, having surprised the Acrolissus, its citadel, compelled the town to surrender. An interesting account of this expedition is to be found in the Fragments of Polybius (8, 15). We are not informed by what means the Illyrians recovered possession of Lissus, but Livy speaks of it as belonging to Gentius (44, 30). Cæsar, who has frequent occasion to mention this city during the progress of the civil war carried on by him in Illyria, informs us, that he had previously stationed there a considerable body of Roman citizens, who readily delivered up the town on the appearance of his forces. (''B. Civ.'', 3, 29.) The situation of the ancient Lissus can hardly be identified with the modern ''Alessio'', which is more inland, and may rather answer to Acrolissus. (''Cramer’s Anc. Greece'', vol. 1, p. 43.)\n\n{{sc|Lista}}, the old capital of the Aborigines, in the country afterward settled by the Sabines. It was 24 stadia from Tiora, that is, three miles lower down in the valley of the ''Salto''. The town was surprised by the Sabines in an expedition by night, and the inhabitants were driven out. (''Dion. Hal.'', 1, 14.)\n\n{{sc|Liternum}}, a town of Italy, in Campania, west of Atella, and north of Cumæ. Its situation has been disputed; but antiquaries seem now agreed in fixing the site of the town at a place called ''Torre di Patria.'' The difficulty arose chiefly from the mention of a river of the same name by some of the ancient writers. (''Strabo.'' 243.—''Liv.'', 32, 29.) This river can be no other than that which rises in the Apennines above Nola, and, flowing at no great distance from Acerræ, discharges its waters into the sea near Liternum. This stream is apt to stagnate near its entrance into the sea, and to form marshes anciently known as the Palus Literna, now ''Lago di Patria''. Liternum became a Roman colony in the same year with Vulturnum. (''Liv.'', 34, 45.) It was recolonized by Augustus, and ranked among the præfecturæ. (''Front.'', ''de Col.''—''Festus.'') That Scipio Africanus retired here in disgust at the injustice of his countrymen, seems a fact too well attested to be called into question; but whether he really closed his existence here, as far as we can collect from Livy’s account, may be deemed uncertain: his tomb and statue were to be seen both at Liternum, and in the family vault of the Scipios, which was discovered some years ago outside the Porta Capena. (''Liv.'', 38, 51.) Strabo (243) certainly seems to imply that he spent the remainder of his life at Liternum, and also makes mention of his tomb there. According to Valerius Maximus (5, 3, 2), Scipio himself had caused to be engraved on it this inscription,\n{{c|INGRATA. PATRIA. NE. OSSA. QVIDEM. MEA. HABES.,}}\nwhich would be decisive of the question. It is not improbable that the little hamlet of ''Patria'', which is supposed to stand on the site of Scipio’s villa, is indebted for its name to this circumstance. Seneca gives an interesting description of a visit he made to the remains of the villa, and of the reflections to which it gave rise, in a letter to one of his friends. (''Ep.'', 86.) Pliny asserts that there were to be seen in his day, near Liternum, some olive-trees and myrtles said to have been planted by the illustrious exile. (''Plin.'', 16, 44.—''Cramer’s Anc. Italy.'', vol. 2, p. 145, ''seqq.'')\n\n{{sc|Livĭa}}, I. Drusilla (Livia Drusilla Augusta, or Livia Augusta), a celebrated Roman female of the Claudian line, and daughter of Livius Drusillus Claudianus, was born B.C. 59. She married Tiberius Claudius Nero, and when her husband was compelled to flee from Italy in consequence of the troubles connected with the civil war (''vid.'' Claudius II.), she accompanied him, first to Sicily, and afterward to Greece. In this latter country they were kindly received by the<noinclude><references/></noinclude>"
+}
