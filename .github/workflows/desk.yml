@@ -1,0 +1,25 @@
+# The Anthon's proofreading desk, on GitHub Pages: what it does and why is in
+# the workflow it calls, wikikit's .github/workflows/desk.yml.  Run it by hand
+# (Actions -> Proofreading desk -> Run workflow) to rebuild the desks.
+name: Proofreading desk
+
+on:
+  push:
+    paths: ["desk/send.json"]
+  workflow_dispatch:
+
+# one at a time: two sends never write the same branch at once
+concurrency:
+  group: desk
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    permissions:
+      contents: write
+      actions: write
+      pages: write
+      id-token: write
+    uses: ahaspel/wikikit/.github/workflows/desk.yml@master
+    with:
+      book: Anthon

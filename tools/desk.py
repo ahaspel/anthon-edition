@@ -1,38 +1,24 @@
-"""The proofreading desk's data for the Anthon, through wikikit.scan.desk.
+"""The proofreading desk for the Anthon: the engine's (wikikit.scan.desk_site,
+which says how it works and what its commands do), with what is the book's own.
 
-The desk proofreads a page at a time: the whole scan beside the page's text,
-as one text to correct, and one check for the page.  Each page is proofread by
-whoever read it on their own key, until it is given to someone else at the
-desk (`supplied.owner`); the desk shows each person their own.
-
-    uv run python tools/desk.py bundle [--each N] [LEAF[-LEAF] ...]
-        -> data/derived/desk/: each person's next N pages not yet proofread
-           (default 20), in the book's order, and any leaves named besides
-           (19-25): desk.json, page scans, figure copies, desk_render.js, the
-           desk (tools/desk.html, as index.html), and seed/<page id>.json, one
-           document per page for the desk's store: the folder that is
-           published.  Apply the desk's saved pages FIRST: a page given away
-           at the desk is the new owner's only once applied.
-    uv run python tools/desk.py apply DIR
-        DIR holds the desk's saved pages, one <page id>.json each (as
-        exported from its store): each page takes its text as the
-        proofreader left it, proofread once they checked it
+    uv run python tools/desk.py site OUT PERSON BRANCH [--each N] [--send-id ID]
+    uv run python tools/desk.py index OUT
+    uv run python tools/desk.py apply SRC [1:LEAF[-LEAF] ...]
+    uv run python tools/desk.py give PERSON 1:LEAF[-LEAF] ...
 """
 from __future__ import annotations
 
-import json
 import re
-import shutil
 import sys
 from pathlib import Path
 
 from anthon.scans import scan
-from wikikit.scan import desk, supplied
+from wikikit.scan import supplied
+from wikikit.scan.desk_site import DeskBook, main
 
-sys.stdout.reconfigure(encoding="utf-8")
-OUT = Path("data/derived/desk")
-#: The desk itself, as published: the folder OUT is, with this as its page.
-PAGE = Path(__file__).with_name("desk.html")
+#: The dictionary's first leaf: the front matter before it waits until the
+#: text is done.
+TEXT_STARTS = {1: 19}
 
 _HEAD = re.compile(r"^\{\{RunningHeader\|([^|{}]*)\|([^|{}]*)\|([^|{}]*)\}\}$")
 
@@ -64,75 +50,35 @@ def label(volume: int, leaf: int) -> str:
     return f"{where} ({words})" if words else where
 
 
-def _pages() -> list[tuple[int, int]]:
-    return sorted((int(f.parent.name[4:]), int(f.stem[-4:]))
-                  for f in Path(supplied.path_for(1, 1)).parent.parent.glob("vol_*/*.json"))
+def _keys(name: str, symbols: str, meaning: str = "") -> dict:
+    return {"label": name, "symbols": [{"symbol": s, "meaning": meaning} for s in symbols.split()]}
 
 
-def people() -> list[str]:
-    """Everyone a page may be given to: whoever has read or been given one."""
-    return sorted({o for k in _pages() if (o := supplied.owner(supplied.read(*k)))})
+#: Letters a keyboard lacks, in the palette: those the book's own pages use
+#: (counted over the 967 read by 2026-12-23), the Greek ones ten times or more.
+KEYS = (
+    _keys("Letters", "æ œ Æ Œ §"),
+    _keys("Short", "ă ĕ ĭ ŏ ŭ y̆ Ă Ĕ Ĭ Ŏ Ŭ", "a short vowel, as printed"),
+    _keys("Long", "ā ē ī ō ū ȳ Ā Ē Ī Ō Ū", "a long vowel, as printed"),
+    _keys("Greek", "α β γ δ ε ζ η θ ι κ λ μ ν ξ ο π ρ σ ς τ υ φ χ ψ ω"),
+    _keys("Greek accents", "ά έ ή ί ό ύ ώ ὰ ὲ ὴ ὶ ὸ ὺ ᾶ ῆ ῖ ῦ ῶ ϊ ΐ ῃ ῇ ῳ ῷ"),
+    _keys("Greek breathings", "ἀ ἄ ἐ ἔ ἰ ἴ ἶ ὀ ὄ ὐ ὔ ὠ ἅ ἑ ἕ ἡ ἱ ἵ ὁ ὅ ὑ ὕ ῥ ῤ ἢ"),
+    _keys("Greek capitals", "Ἀ Ἄ Ἐ Ἔ Ἰ Ἴ Ὀ Ὄ Ὠ Ἁ Ἑ Ἕ Ἡ Ἥ Ἱ Ὁ Ὑ Ὕ Ῥ"),
+)
 
+HELP = """\
+      <p><b>Title-words</b> are in small capitals, in mixed case: {{sc|Cratĕrus}}. Their vowels carry the marks the
+      book prints, ˘ over a short one and ¯ over a long one: the <b>Short</b> and <b>Long</b> keys. Never add one that
+      is not printed.</p>
+      <p><b>Greek</b> is in Greek letters, with every accent and breathing as printed, and never in italic. If you do
+      not read Greek, compare it letter by letter; zoom the scan in for the marks.</p>
+      <p><b>The page number</b> printed at the foot goes in the middle of the running head: {{RunningHeader|CRA|152|CRA}}.
+      A single capital printed at the foot (B, C, D) is the binder's: leave it out.</p>
+"""
 
-def next_pages(each: int) -> list[tuple[int, int]]:
-    """Each person's next `each` pages not yet proofread, in the book's order."""
-    taken: dict[str, list] = {}
-    for k in _pages():
-        payload = supplied.read(*k)
-        who = supplied.owner(payload)
-        if who and supplied.level(payload) < 3 and len(taken.setdefault(who, [])) < each:
-            taken[who].append(k)
-    return sorted(k for ks in taken.values() for k in ks)
-
-
-def bundle(keys: list[tuple[int, int]]) -> None:
-    for sub in ("pages", "figures", "seed", "strips"):
-        shutil.rmtree(OUT / sub, ignore_errors=True)
-    path = desk.bundle(keys, {k: scan(*k) for k in keys}, OUT, label=label, people=people())
-    shutil.copyfile(desk.DESK_RENDER_JS, OUT / "desk_render.js")
-    shutil.copyfile(PAGE, OUT / "index.html")
-    seed = OUT / "seed"
-    seed.mkdir()
-    data = json.loads(path.read_text(encoding="utf-8"))
-    for pg in data["pages"]:
-        (seed / f"{pg['id']}.json").write_text(json.dumps({
-            "head": pg["head"], "text": pg["text"],
-            "model_head": pg["head"], "model_text": pg["text"],
-            "status": "checked" if pg["checked"] else "unchecked", "owner": pg["owner"]},
-            ensure_ascii=False), encoding="utf-8")
-    files = [f for f in OUT.rglob("*") if f.is_file() and f.parts[len(OUT.parts)] in ("pages", "figures")]
-    print(f"{path}: {len(data['pages'])} pages, {len(files)} images, "
-          f"{sum(f.stat().st_size for f in files) / 1e6:.1f} MB")
-    for who in data["people"]:
-        mine = [pg["label"] for pg in data["pages"] if pg["owner"] == who]
-        print(f"  {who}: {len(mine)} page(s)" + (f", {mine[0]} to {mine[-1]}" if mine else ""))
-
-
-def apply(src: Path) -> None:
-    rows = {}
-    for f in sorted(src.glob("*.json")):
-        doc = json.loads(f.read_text(encoding="utf-8"))
-        rows[f.stem] = doc.get("data", doc)
-    for line in desk.apply_pages(rows) or ["no page changed"]:
-        print(line)
-
-
-def main() -> int:
-    if sys.argv[1:2] == ["bundle"]:
-        args, each, named = sys.argv[2:], 20, set()
-        if args[:1] == ["--each"]:
-            each, args = int(args[1]), args[2:]
-        for a in args:
-            first, _, last = a.partition("-")
-            named |= {(1, p) for p in range(int(first), int(last or first) + 1)}
-        bundle(sorted(set(next_pages(each)) | named))
-    elif len(sys.argv) == 3 and sys.argv[1] == "apply":
-        apply(Path(sys.argv[2]))
-    else:
-        print(__doc__)
-        return 2
-    return 0
-
+ANTHON_DESK = DeskBook(
+    name="Anthon", repo="ahaspel/anthon-edition", label=label, scan=scan,
+    css=Path(__file__).with_name("desk.css"), starts=TEXT_STARTS, keys=KEYS, help=HELP)
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(ANTHON_DESK, sys.argv[1:], __doc__))

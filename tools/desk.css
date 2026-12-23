@@ -1,0 +1,22 @@
+/* The Anthon's part of the desk (wikikit.scan.desk_site): its face, Junicode
+   (the user's choice, 2026-10-18), whole, from the files beside this page
+   (wikikit.scan.desk.DESK_FONTS).  Georgia has no polytonic Greek and cannot
+   place a combining mark (the breve of Aby̆la hung loose), and letters borrowed
+   for those stood taller than their word's small capitals; Junicode sets a
+   word in one face.  Google Fonts' subsets leave out the rarer marks. */
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Regular.woff2) format("woff2"); }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Italic.woff2) format("woff2"); font-style: italic; }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-Bold.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "Junicode"; src: url(fonts/Junicode-BoldItalic.woff2) format("woff2"); font-weight: 700; font-style: italic; }
+/* Junicode draws two straight apostrophes, the italic's mark, exactly as it
+   draws a quotation mark: the straight ones in a typewriter face. */
+@font-face { font-family: "Straight Marks"; unicode-range: U+0022, U+0027;
+  src: local("Consolas"), local("Menlo"), local("DejaVu Sans Mono"), local("Courier New"); }
+:root {
+  --text: "Straight Marks", "Junicode", "Noto Serif", "Times New Roman", serif;
+  --reader: "Junicode", Cambria, "Times New Roman", "Cambria Math", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
+  --reader-size: 1.1rem;
+}
+/* Junicode's own figures are old-style, a 1 like a small capital I ("p. 11"
+   read as II): lining, so a figure is told from a letter. */
+.render, textarea, .headrow input, select { font-variant-numeric: lining-nums; }
