@@ -34,4 +34,13 @@ uv run --no-sync wikikit corpus-export
 echo "=== Post-export: math, cross-references, render [$(elapsed)]"
 uv run --no-sync python -m wikikit.pipeline.post_export
 
+uv run --no-sync python tools/divisions.py
+
+echo "=== Site pages and the local search [$(elapsed)]"
+uv run --no-sync python -m wikikit.site.build
+# the search engine on this machine, and the key it was started with here
+MEILI_INDEX=anthon ARTICLES_DIR=data/derived/articles \
+  MEILI_MASTER_KEY="$(uv run --no-sync python tools/local_search_key.py)" \
+  uv run --no-sync python ../wikikit/src/wikikit/site/index_search.py | tail -1
+
 echo "=== Anthon build finished [$(elapsed)] $(date '+%Y-%m-%d %H:%M:%S')"
