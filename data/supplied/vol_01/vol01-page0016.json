@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 16,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n15",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n15",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1382,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     146,
+     0,
+     2712,
+     167
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     146,
+     158,
+     1387,
+     1187
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     146,
+     1187,
+     1372,
+     2133
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     146,
+     2133,
+     1359,
+     2414
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     146,
+     2414,
+     1356,
+     3367
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     146,
+     3367,
+     1347,
+     4252
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     167,
+     2712,
+     1179
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     1179,
+     2712,
+     2270
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1342,
+     2270,
+     2712,
+     2884
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     2884,
+     2712,
+     3542
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     3542,
+     2712,
+     4252
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|6|LIST OF WORKS, ETC.|}}",
+   "c1s1": "¶\nPouqueville, Voyage de la Grèce, 6 vols. 8vo, Paris, 1826.\n\nPrescott, Homer the Sleeper in Horace, 8vo, Camb., 1773.\n\nPrichard, Physical History of Mankind, 8vo, 2 vols., London, 1826.\n\n———, Analysis of Egyptian Mythology, 8vo, Lond., 1819.\n\n———, Origin of the Celtic Nations, 8vo, Oxf., 1831.\n\nPrideaux, Connexions, &c., 2 vols. 8vo, London, 1831 (20th ed.).\n\n{{c|Q.}}\n\nQuarterly Review, 8vo, 66 vols.\n\n———- Journal of Education, 8vo, London.\n\n{{c|''R.''}}\n\nRabelleau, Histoire des Hébreux, 2 vols. 8vo, Paris, 1828.\n\nRaoul-Rochette, Cours d’Archéologie, 8vo, Paris, 1828.\n\nRasche, Lexicon Universæ rei numariæ veterum, 8vo, 12 vols., Lipsiæ, 1775–1802.\n\nReichard, kleine geographische Schriften, 8vo, Güns, 1836.",
+   "c1s2": "¶\nReingarum. Das alte Megaris, 12mo, Berlin, 1825.\n\nReisig, Vorlesungen über Lateinische Sprachwissenschaft, 8vo, Leipzig, 1839.\n\nRelandi, Palæstina, ex monumentis veteribus illustrata, 4to, Norimb., 1716.\n\nRemusat, Mélanges Asiatiques, 2 vols. 8vo, Paris, 1825.\n\n———, Nouveaux Mélanges Asiatiques, 8vo, 2 vols., Paris, 1829.\n\nRennell, Geography of Herodotus, 8vo, 2 vols., London, 1830.\n\n———, Geography of Western Asia, 8vo, 2 vols., London, 1831 (with atlas).\n\n———, Illustrations of Xenophon’s Anabasis, 4to, London, 1816.\n\n———, Observations on the Topography of the Plain of Troy, 4to, London, 1814.\n\nRepertorium für Biblische und Morgenlandische Literatur, 18 vols. in 5, 8vo, Leipzig, 1777–85.\n\nRetrospective Review, 16 vols. 8vo, London, 1820–28.\n\nRheinisches Museum, 8vo, Bonn, 1827.",
+   "c1s3": "¶\nRhode, Die heilige Sage, &c., der alten Baktrer, Meder, &c., 8vo, Frankfurt, 1820.\n\n——, Die religiose Bildung, &c., der Hindus, 8vo, 2 vols., Leipzig, 1827.\n\nRich, Journey to the Site of Babylon, &c., 8vo, London, 1839.",
+   "c1s4": "¶\nRicherand, Nouveaux Elémens de Physiologie, 8vo, 2 vols., Paris, 1825 (9th edition).\n\nRio, L’Histoire de l’Esprit Humain dans l’Antiquité, 2 vols. 8vo, Paris, 1829.\n\nRitter, C., Die Erdkunde, &c., 2 vols. 8vo, Berlin, 1817.\n\n———, —— ———— ——, vol. 1, Berlin, 1822 (2d edition).\n\n———, Die Stupa’s (Topes) und die Colosse von Bamiyan, 12mo, Berlin, 1838.\n\n———, Die Vorhalle Europäischer Völkergeschichten, &c., 8vo, Berlin, 1820.\n\n——, H., Geschichte der Philosophie, 8vo, 4 vols., Hamburg, 1836–39, 2d edit.\n\n————, Geschichte der Pythagorischen Philosophie, 8vo, Hamburg, 1826.\n\n————, History of Ancient Philosophy, translated by Morrison, 3 vols. 8vo, Oxford, 1838–9.\n\nRolle, Recherches sur le Culte de Bacchus, 8vo, 3 vols., Paris, 1824.\n\n——, Religions de la Grèce, 8vo, vol. 1, Chatillon-sur-",
+   "c1s5": "Seine, 1828.\n\nRollin, Histoire Romaine, 3 vols. 8vo, Paris, 1838.\n\n——, Ancient History, 8vo, New-York, 1839.\n\nRomanelli, Viaggio a Pompei, &c., 12mo, 2 vols., Napoli, 1817.\n\nRome in the Nineteenth Century, 12mo, 2 vols., New-York, 1827.\n\nRosenkranz, Handbuch einer Geschichte der Poesie, 2 vols. 8vo, Halle, 1832.\n\nRosenmüller, Biblical Geography of Central Asia, translated by N. Morren, 2 vols. 12mo, Edinburgh, 1836.\n\n————, Scholia in Vetus Testamentum, 18 vols. 8vo, Lipsiæ, 1822.\n\n————, Scholia in Novum Testamentum, 8vo, 5 vols., Norimbergæ, 1808.\n\nRosini, Antiquitates Romanæ cura Dempster, 4to, Amstel., 1685.\n\nRotteck, Allgemeine Geschichte, 9 vols. 8vo, Freyburg, 1832–4.",
+   "c2s1": "¶\nRougier, Considerations generales sur l’Histoire, 8vo, Paris, 1829.\n\n——, L’Agriculture Ancienne des Grecs, 8vo, Paris, 1830.\n\n——, L’Agriculture des Gaulois, 8vo, Paris, 1829.\n\nRüdemann, von den Sæculum, 12mo, Copenhagen, 1699\n\nRuhnken, Opuscula, 2 vols. 8vo, Lugd. Bat., 1823\n\nRühs, Die Edda, 8vo, Berlin, 1812.\n\nRussell, View of Ancient and Modern Egypt, 12mo, Edinburgh, 1831.\n\n{{c|S.}}\n\nSainte-Croix, Examen des historiens d’Alexandre le Grand, 4to, Paris, 1810 (2d edition).\n\n————, Recherches sur les Mystères du Paganis me, 8vo, 2 vols., Paris, 1817 (2d edition).\n\nSalverte, Des Sciences Occultes, &c., 2 vols. 8vo, Paris, 1829.\n\n———, Essai Historique et Philosophique sur les Noms d’Hommes, de Peuples, et de Lieux, 2 vols. 8vo, Paris, 1824.",
+   "c2s2": "¶\nSartorius, Geschichte der Ostgothen, 8vo, Leipz., 1830.\n\nSchaaff, Encyclopædie der Classischen Alterthumskunde, 8vo, 2 vols., Magdeburg, 1820.\n\nSchelling, Die Gottheiten von Samothrace, 8vo, Stuttgart, 1817.\n\nSchlegel, F., Geschichte der Alten und neuen Litteratur, 8vo, 2 vols., Wien, 1815.\n\n————, Die Sprache und Weisheit der Indier, 12mo, Heidelburg, 1808.\n\n————, Sämmtliche Werke, 8vo, 8 vols., Wien, 1822.\n\n———, A. W., Ueber Dramatische Kunst und Litteratur, 12mo, 3 vols., Heidelb., 1817.\n\n———, A. G., Leçons sur l’Histoire et la Theorie des Beaux Arts, 8vo, Paris, 1830.\n\nSchleiermacher, Platons Werke, 8vo, 5 vols., Berlin, 1817–26.\n\n——————, Introduction to the Dialogues of Plato, translated by Dobson, 8vo, London, 1836.\n\nSchlichthorst, Geographia Africæ Herodoteæ, 12mo, Gottingæ, 1788.\n\nSchmieder, Lehrbuch der alten Erdbeschreibung, 12mo, Berlin, 1802.",
+   "c2s3": "¶\nSchöll, Histoire de la Littérature Grecque, 8vo, 8 vols., Paris, 1823–25.\n\n——, Histoire abrégée de la Littérature Romaine, 8vo, 4 vols., Paris, 1815.\n\n——, Histoire abrégée de la Littérature Grecque sacrée, 8vo, Paris, 1832.\n\n——, Geschichte der Griechischen Litteratur, aus dem Französischen übersetzt von Schwarze und Pinder, 3 vols. 8vo, Leipzig, 1828–30.\n\nSchwenck, Etymologisch-Mythologische Andeutungen, &c., 8vo, Elberfeld, 1823.\n\nSelden, De anno civili veterum Judæorum, 12mo, Lugd. Bat., 1683.",
+   "c2s4": "¶\nSeyfarth, Rudimenta Hieroglyphices, 4to, Lipsiæ, 1826.\n\n———, Brevis defensio, &c., Lipsiæ, 1827.\n\n———, Beiträge zur Kenntniss der Litteratur, &c., des alten Ægypten, 4to, heft. 1, Leipzig, 1826.\n\nSharp, Early History of Egypt, 4to, London, 1836.\n\n———, History of the Ptolemies, 4to, London, 1838.\n\nSidharubam, seu Grammatica Samscrdamica, cui accedit Dissertatio Historico-Critica in Linguam Samscrdamicam, 4to, Romæ, Congr. de Prop. Fid., 1790.\n\nSigonius, Fasti Consulares, 12mo, Oxonii, 1801.\n\nSillig, Dictionary of the Artists of Antiquity, translated by Williams, 8vo, London, 1837.\n\nSimon, Die Bewohner des linken Rheinufers, Köln, 8vo, 1833.",
+   "c2s5": "¶\nSismondi, Fall of the Roman Empire, 8vo, Philad., 1835.\n\nSpangenberg, de veteris Latii religionibus domesticis, 4to, Gotting., 1806.\n\nSpanheim, Introductio ad Geographiam Sacram, 12mo, Ultrajecti, 1696.\n\n————, Orbis Romanus, 8vo, London, 1703.\n\nSpence, Origin of the Laws and Institutions of Modern Europe, 8vo, London, 1826.\n\nSpohn, Commentatio de extrema Odysseæ parte, 8vo, Lips., 1816.\n\nSprengel, Histoire de la Médecine, 8vo, 9 vols., Paris, 1815.\n\nStahr, Aristotelia. 2 vols. 8vo, Halle, 1833.\n\nStieglitz, Archæologische Unterhaltungen, 8vo, Leipzig, 1820."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2456,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14695,
+    "output_tokens": 6167,
+    "cache_creation_input_tokens": 3167,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|6|LIST OF WORKS, ETC.|}}</noinclude>{{nop}}Pouqueville, Voyage de la Grèce, 6 vols. 8vo, Paris, 1826.\n\nPrescott, Homer the Sleeper in Horace, 8vo, Camb., 1773.\n\nPrichard, Physical History of Mankind, 8vo, 2 vols., London, 1826.\n\n———, Analysis of Egyptian Mythology, 8vo, Lond., 1819.\n\n———, Origin of the Celtic Nations, 8vo, Oxf., 1831.\n\nPrideaux, Connexions, &c., 2 vols. 8vo, London, 1831 (20th ed.).\n\n{{c|Q.}}\n\nQuarterly Review, 8vo, 66 vols.\n\n———- Journal of Education, 8vo, London.\n\n{{c|''R.''}}\n\nRabelleau, Histoire des Hébreux, 2 vols. 8vo, Paris, 1828.\n\nRaoul-Rochette, Cours d’Archéologie, 8vo, Paris, 1828.\n\nRasche, Lexicon Universæ rei numariæ veterum, 8vo, 12 vols., Lipsiæ, 1775–1802.\n\nReichard, kleine geographische Schriften, 8vo, Güns, 1836.\n\nReingarum. Das alte Megaris, 12mo, Berlin, 1825.\n\nReisig, Vorlesungen über Lateinische Sprachwissenschaft, 8vo, Leipzig, 1839.\n\nRelandi, Palæstina, ex monumentis veteribus illustrata, 4to, Norimb., 1716.\n\nRemusat, Mélanges Asiatiques, 2 vols. 8vo, Paris, 1825.\n\n———, Nouveaux Mélanges Asiatiques, 8vo, 2 vols., Paris, 1829.\n\nRennell, Geography of Herodotus, 8vo, 2 vols., London, 1830.\n\n———, Geography of Western Asia, 8vo, 2 vols., London, 1831 (with atlas).\n\n———, Illustrations of Xenophon’s Anabasis, 4to, London, 1816.\n\n———, Observations on the Topography of the Plain of Troy, 4to, London, 1814.\n\nRepertorium für Biblische und Morgenlandische Literatur, 18 vols. in 5, 8vo, Leipzig, 1777–85.\n\nRetrospective Review, 16 vols. 8vo, London, 1820–28.\n\nRheinisches Museum, 8vo, Bonn, 1827.\n\nRhode, Die heilige Sage, &c., der alten Baktrer, Meder, &c., 8vo, Frankfurt, 1820.\n\n——, Die religiose Bildung, &c., der Hindus, 8vo, 2 vols., Leipzig, 1827.\n\nRich, Journey to the Site of Babylon, &c., 8vo, London, 1839.\n\nRicherand, Nouveaux Elémens de Physiologie, 8vo, 2 vols., Paris, 1825 (9th edition).\n\nRio, L’Histoire de l’Esprit Humain dans l’Antiquité, 2 vols. 8vo, Paris, 1829.\n\nRitter, C., Die Erdkunde, &c., 2 vols. 8vo, Berlin, 1817.\n\n———, —— ———— ——, vol. 1, Berlin, 1822 (2d edition).\n\n———, Die Stupa’s (Topes) und die Colosse von Bamiyan, 12mo, Berlin, 1838.\n\n———, Die Vorhalle Europäischer Völkergeschichten, &c., 8vo, Berlin, 1820.\n\n——, H., Geschichte der Philosophie, 8vo, 4 vols., Hamburg, 1836–39, 2d edit.\n\n————, Geschichte der Pythagorischen Philosophie, 8vo, Hamburg, 1826.\n\n————, History of Ancient Philosophy, translated by Morrison, 3 vols. 8vo, Oxford, 1838–9.\n\nRolle, Recherches sur le Culte de Bacchus, 8vo, 3 vols., Paris, 1824.\n\n——, Religions de la Grèce, 8vo, vol. 1, Chatillon-surSeine, 1828.\n\nRollin, Histoire Romaine, 3 vols. 8vo, Paris, 1838.\n\n——, Ancient History, 8vo, New-York, 1839.\n\nRomanelli, Viaggio a Pompei, &c., 12mo, 2 vols., Napoli, 1817.\n\nRome in the Nineteenth Century, 12mo, 2 vols., New-York, 1827.\n\nRosenkranz, Handbuch einer Geschichte der Poesie, 2 vols. 8vo, Halle, 1832.\n\nRosenmüller, Biblical Geography of Central Asia, translated by N. Morren, 2 vols. 12mo, Edinburgh, 1836.\n\n————, Scholia in Vetus Testamentum, 18 vols. 8vo, Lipsiæ, 1822.\n\n————, Scholia in Novum Testamentum, 8vo, 5 vols., Norimbergæ, 1808.\n\nRosini, Antiquitates Romanæ cura Dempster, 4to, Amstel., 1685.\n\nRotteck, Allgemeine Geschichte, 9 vols. 8vo, Freyburg, 1832–4.\n\nRougier, Considerations generales sur l’Histoire, 8vo, Paris, 1829.\n\n——, L’Agriculture Ancienne des Grecs, 8vo, Paris, 1830.\n\n——, L’Agriculture des Gaulois, 8vo, Paris, 1829.\n\nRüdemann, von den Sæculum, 12mo, Copenhagen, 1699\n\nRuhnken, Opuscula, 2 vols. 8vo, Lugd. Bat., 1823\n\nRühs, Die Edda, 8vo, Berlin, 1812.\n\nRussell, View of Ancient and Modern Egypt, 12mo, Edinburgh, 1831.\n\n{{c|S.}}\n\nSainte-Croix, Examen des historiens d’Alexandre le Grand, 4to, Paris, 1810 (2d edition).\n\n————, Recherches sur les Mystères du Paganis me, 8vo, 2 vols., Paris, 1817 (2d edition).\n\nSalverte, Des Sciences Occultes, &c., 2 vols. 8vo, Paris, 1829.\n\n———, Essai Historique et Philosophique sur les Noms d’Hommes, de Peuples, et de Lieux, 2 vols. 8vo, Paris, 1824.\n\nSartorius, Geschichte der Ostgothen, 8vo, Leipz., 1830.\n\nSchaaff, Encyclopædie der Classischen Alterthumskunde, 8vo, 2 vols., Magdeburg, 1820.\n\nSchelling, Die Gottheiten von Samothrace, 8vo, Stuttgart, 1817.\n\nSchlegel, F., Geschichte der Alten und neuen Litteratur, 8vo, 2 vols., Wien, 1815.\n\n————, Die Sprache und Weisheit der Indier, 12mo, Heidelburg, 1808.\n\n————, Sämmtliche Werke, 8vo, 8 vols., Wien, 1822.\n\n———, A. W., Ueber Dramatische Kunst und Litteratur, 12mo, 3 vols., Heidelb., 1817.\n\n———, A. G., Leçons sur l’Histoire et la Theorie des Beaux Arts, 8vo, Paris, 1830.\n\nSchleiermacher, Platons Werke, 8vo, 5 vols., Berlin, 1817–26.\n\n——————, Introduction to the Dialogues of Plato, translated by Dobson, 8vo, London, 1836.\n\nSchlichthorst, Geographia Africæ Herodoteæ, 12mo, Gottingæ, 1788.\n\nSchmieder, Lehrbuch der alten Erdbeschreibung, 12mo, Berlin, 1802.\n\nSchöll, Histoire de la Littérature Grecque, 8vo, 8 vols., Paris, 1823–25.\n\n——, Histoire abrégée de la Littérature Romaine, 8vo, 4 vols., Paris, 1815.\n\n——, Histoire abrégée de la Littérature Grecque sacrée, 8vo, Paris, 1832.\n\n——, Geschichte der Griechischen Litteratur, aus dem Französischen übersetzt von Schwarze und Pinder, 3 vols. 8vo, Leipzig, 1828–30.\n\nSchwenck, Etymologisch-Mythologische Andeutungen, &c., 8vo, Elberfeld, 1823.\n\nSelden, De anno civili veterum Judæorum, 12mo, Lugd. Bat., 1683.\n\nSeyfarth, Rudimenta Hieroglyphices, 4to, Lipsiæ, 1826.\n\n———, Brevis defensio, &c., Lipsiæ, 1827.\n\n———, Beiträge zur Kenntniss der Litteratur, &c., des alten Ægypten, 4to, heft. 1, Leipzig, 1826.\n\nSharp, Early History of Egypt, 4to, London, 1836.\n\n———, History of the Ptolemies, 4to, London, 1838.\n\nSidharubam, seu Grammatica Samscrdamica, cui accedit Dissertatio Historico-Critica in Linguam Samscrdamicam, 4to, Romæ, Congr. de Prop. Fid., 1790.\n\nSigonius, Fasti Consulares, 12mo, Oxonii, 1801.\n\nSillig, Dictionary of the Artists of Antiquity, translated by Williams, 8vo, London, 1837.\n\nSimon, Die Bewohner des linken Rheinufers, Köln, 8vo, 1833.\n\nSismondi, Fall of the Roman Empire, 8vo, Philad., 1835.\n\nSpangenberg, de veteris Latii religionibus domesticis, 4to, Gotting., 1806.\n\nSpanheim, Introductio ad Geographiam Sacram, 12mo, Ultrajecti, 1696.\n\n————, Orbis Romanus, 8vo, London, 1703.\n\nSpence, Origin of the Laws and Institutions of Modern Europe, 8vo, London, 1826.\n\nSpohn, Commentatio de extrema Odysseæ parte, 8vo, Lips., 1816.\n\nSprengel, Histoire de la Médecine, 8vo, 9 vols., Paris, 1815.\n\nStahr, Aristotelia. 2 vols. 8vo, Halle, 1833.\n\nStieglitz, Archæologische Unterhaltungen, 8vo, Leipzig, 1820.<noinclude><references/></noinclude>"
+}

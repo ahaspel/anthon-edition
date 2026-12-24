@@ -1,0 +1,94 @@
+{
+ "volume": 1,
+ "page_number": 1464,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1463",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1463",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2084,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     5,
+     0,
+     2650,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     210,
+     2650,
+     1860
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1860,
+     2650,
+     2860
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     2860,
+     2650,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1446|ROMAN MEASURES OF EXTENT AND CAPACITY.|}}",
+   "c1s1": "{| class=\"_tablecolhdborder\"\n|colspan=15 {{Ts|ac}}|TABLE IV.\n|-\n|colspan=15 {{Ts|ac}}|II. ROMAN MEASURES OF EXTENT.\n|-\n|colspan=15 {{Ts|ac}}|2. ''Uncial Subdivisions of the Jugerum.''\n|-\n!colspan=12| !!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=12|Uncia||{{Ts|ar}}| ||{{Ts|ar}}|8||{{Ts|ar}}|83.65\n|-\n|{{Ts|ac}}|2||colspan=11|Sextans||{{Ts|ar}}| ||{{Ts|ar}}|16||{{Ts|ar}}|167.31\n|-\n|{{Ts|ac}}|3||{{Ts|ac}}|1½||colspan=10|Quadrans||{{Ts|ar}}| ||{{Ts|ar}}|24||{{Ts|ar}}|250.96\n|-\n|{{Ts|ac}}|4||{{Ts|ac}}|2||{{Ts|ac}}|1⅓||colspan=9|Triens||{{Ts|ar}}| ||{{Ts|ar}}|33||{{Ts|ar}}|62.36\n|-\n|{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|1⅔||{{Ts|ac}}|1¼||colspan=8|Quincunx||{{Ts|ar}}|1||{{Ts|ar}}|1||{{Ts|ar}}|146.02\n|-\n|{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|2||{{Ts|ac}}|1½||{{Ts|ac}}|1⅕||colspan=7|Semis||{{Ts|ar}}|1||{{Ts|ar}}|9||{{Ts|ar}}|229.67\n|-\n|{{Ts|ac}}|7||{{Ts|ac}}|3½||{{Ts|ac}}|2⅓||{{Ts|ac}}|1¾||{{Ts|ac}}|1⅖||{{Ts|ac}}|1⅙||colspan=6|Septunx||{{Ts|ar}}|1||{{Ts|ar}}|18||{{Ts|ar}}|41.07\n|-\n|{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2⅔||{{Ts|ac}}|2||{{Ts|ac}}|1⅗||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅐||colspan=5|Bes||{{Ts|ar}}|1||{{Ts|ar}}|26||{{Ts|ar}}|124.73\n|-\n|{{Ts|ac}}|9||{{Ts|ac}}|4½||{{Ts|ac}}|3||{{Ts|ac}}|2¼||{{Ts|ac}}|1⅘||{{Ts|ac}}|1½||{{Ts|ac}}|1 2/7||{{Ts|ac}}|1⅛||colspan=4|Dodrans||{{Ts|ar}}|1||{{Ts|ar}}|34||{{Ts|ar}}|208.38\n|-\n|{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|3⅓||{{Ts|ac}}|2½||{{Ts|ac}}|2||{{Ts|ac}}|1⅔||{{Ts|ac}}|1 3/7||{{Ts|ac}}|1¼||{{Ts|ac}}|1⅑||colspan=3|Dextans||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|19.78\n|-\n|{{Ts|ac}}|11||{{Ts|ac}}|5½||{{Ts|ac}}|3⅔||{{Ts|ac}}|2¾||{{Ts|ac}}|2⅕||{{Ts|ac}}|1⅚||{{Ts|ac}}|1 4/7||{{Ts|ac}}|1⅜||{{Ts|ac}}|1 2/9||{{Ts|ac}}|1⅒||colspan=2|Decunx||{{Ts|ar}}|2||{{Ts|ar}}|11||{{Ts|ar}}|103.44\n|-\n|{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|4||{{Ts|ac}}|3||{{Ts|ac}}|2⅖||{{Ts|ac}}|2||{{Ts|ac}}|1 5/7||{{Ts|ac}}|1½||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅕||{{Ts|ac}}|1 1/11||{{sc|Jugĕrum}}||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187.09\n|}",
+   "c1s2": "{|\n|colspan=9 {{Ts|ac}}|TABLE V.\n|-\n|colspan=9 {{Ts|ac}}|II. ROMAN MEASURES OF EXTENT.\n|-\n|colspan=9 {{Ts|ac}}|3. ''Measures above the Jugerum.''\n|-\n!colspan=5| !!Acres.!!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=5|Jugerum||{{Ts|ar}}|||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187\n|-\n|{{Ts|ar|bt|br}}|2||colspan=4|Heredium||{{Ts|ar}}|1||{{Ts|ar}}|0||{{Ts|ar}}|39||{{Ts|ar}}|102\n|-\n|{{Ts|ar|bt|br}}|200||{{Ts|ar|bt|br}}|100||colspan=3|Centuria||{{Ts|ar}}|124||{{Ts|ar}}|2||{{Ts|ar}}|17||{{Ts|ar}}|110\n|-\n|{{Ts|ar|bt|br}}|800||{{Ts|ar|bt|br}}|400||{{Ts|ac|bt|br}}|4||Saltus||{{Ts|ar}}|498||{{Ts|ar}}|1||{{Ts|ar}}|29||{{Ts|ar}}|167\n|}",
+   "c1s3": "{| class=\"_tablecolhdborder\"\n|-\n|colspan=14 {{Ts|ac}}|TABLE VI.\n|-\n|colspan=14 {{Ts|ac}}|III. ROMAN MEASURES OF CAPACITY.\n|-\n|colspan=14 {{Ts|ac}}|1. ''For Liquids.'' (''Unit: Amphora''=5 7/10 ''gallons''.)\n|-\n!colspan=10| !!Cub. inch.!!Gall.!!qts.!!pts.\n|-\n|colspan=10|Ligula*||{{Ts|ar}}|0.69||||||{{Ts|ar}}|0.02\n|-{{Ts|bt}}\n|{{Ts|ar}}|4||colspan=9|Cyathus||{{Ts|ar}}|2.74||||||{{Ts|ar}}|0.08\n|-{{Ts|bt}}\n|{{Ts|ar}}|6||{{Ts|ar}}|1½||colspan=8|Acetabulum||{{Ts|ar}}|4.12||||||{{Ts|ar}}|0.12\n|-{{Ts|bt}}\n|{{Ts|ar}}|12||{{Ts|ar}}|3||{{Ts|ar}}|2||colspan=7|Quartarius||{{Ts|ar}}|8.23||||||{{Ts|ar}}|0.24\n|-{{Ts|bt}}\n|{{Ts|ar}}|24||{{Ts|ar}}|6||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=6|Hemina||{{Ts|ar}}|16.47||||||{{Ts|ar}}|0.48\n|-{{Ts|bt}}\n|{{Ts|ar}}|48||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Sextarius||{{Ts|ar}}|32.93||||||{{Ts|ar}}|0.95\n|-{{Ts|bt}}\n|{{Ts|ar}}|288||{{Ts|ar}}|72||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||colspan=4|Congius||{{Ts|ar}}|197.59||||{{Ts|ar}}|2||{{Ts|ar}}|1.70\n|-{{Ts|bt}}\n|{{Ts|ar}}|1152||{{Ts|ar}}|288||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|4||colspan=3|Urna||{{Ts|ar}}|970.38||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|0.82\n|-{{Ts|bt}}\n|{{Ts|ar}}|2304||{{Ts|ar}}|576||{{Ts|ar}}|384||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=2|{{sc|Amphora}}||{{Ts|ar}}|1580.75||{{Ts|ar}}|5||{{Ts|ar}}|2||{{Ts|ar}}|1.64\n|-{{Ts|bt}}\n|{{Ts|ar}}|46080||{{Ts|ar}}|11520||{{Ts|ar}}|7680||{{Ts|ar}}|3840||{{Ts|ar}}|1920||{{Ts|ar}}|960||{{Ts|ar}}|160||{{Ts|ar}}|40||{{Ts|ar}}|20||Culeus||{{Ts|ar}}|31615.01||{{Ts|ar}}|114||{{Ts|ar}}|0||{{Ts|ar}}|0.80\n|}\n{{smaller block|* By a comparison of the Congius with the Libra, the Ligula will be found to correspond very nearly with three drachms (ʒ iii) liquid measure of the apothecaries.}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 13511,
+    "output_tokens": 7654,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12668
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1446|ROMAN MEASURES OF EXTENT AND CAPACITY.|}}</noinclude>{| class=\"_tablecolhdborder\"\n|colspan=15 {{Ts|ac}}|TABLE IV.\n|-\n|colspan=15 {{Ts|ac}}|II. ROMAN MEASURES OF EXTENT.\n|-\n|colspan=15 {{Ts|ac}}|2. ''Uncial Subdivisions of the Jugerum.''\n|-\n!colspan=12| !!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=12|Uncia||{{Ts|ar}}| ||{{Ts|ar}}|8||{{Ts|ar}}|83.65\n|-\n|{{Ts|ac}}|2||colspan=11|Sextans||{{Ts|ar}}| ||{{Ts|ar}}|16||{{Ts|ar}}|167.31\n|-\n|{{Ts|ac}}|3||{{Ts|ac}}|1½||colspan=10|Quadrans||{{Ts|ar}}| ||{{Ts|ar}}|24||{{Ts|ar}}|250.96\n|-\n|{{Ts|ac}}|4||{{Ts|ac}}|2||{{Ts|ac}}|1⅓||colspan=9|Triens||{{Ts|ar}}| ||{{Ts|ar}}|33||{{Ts|ar}}|62.36\n|-\n|{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|1⅔||{{Ts|ac}}|1¼||colspan=8|Quincunx||{{Ts|ar}}|1||{{Ts|ar}}|1||{{Ts|ar}}|146.02\n|-\n|{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|2||{{Ts|ac}}|1½||{{Ts|ac}}|1⅕||colspan=7|Semis||{{Ts|ar}}|1||{{Ts|ar}}|9||{{Ts|ar}}|229.67\n|-\n|{{Ts|ac}}|7||{{Ts|ac}}|3½||{{Ts|ac}}|2⅓||{{Ts|ac}}|1¾||{{Ts|ac}}|1⅖||{{Ts|ac}}|1⅙||colspan=6|Septunx||{{Ts|ar}}|1||{{Ts|ar}}|18||{{Ts|ar}}|41.07\n|-\n|{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2⅔||{{Ts|ac}}|2||{{Ts|ac}}|1⅗||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅐||colspan=5|Bes||{{Ts|ar}}|1||{{Ts|ar}}|26||{{Ts|ar}}|124.73\n|-\n|{{Ts|ac}}|9||{{Ts|ac}}|4½||{{Ts|ac}}|3||{{Ts|ac}}|2¼||{{Ts|ac}}|1⅘||{{Ts|ac}}|1½||{{Ts|ac}}|1 2/7||{{Ts|ac}}|1⅛||colspan=4|Dodrans||{{Ts|ar}}|1||{{Ts|ar}}|34||{{Ts|ar}}|208.38\n|-\n|{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|3⅓||{{Ts|ac}}|2½||{{Ts|ac}}|2||{{Ts|ac}}|1⅔||{{Ts|ac}}|1 3/7||{{Ts|ac}}|1¼||{{Ts|ac}}|1⅑||colspan=3|Dextans||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|19.78\n|-\n|{{Ts|ac}}|11||{{Ts|ac}}|5½||{{Ts|ac}}|3⅔||{{Ts|ac}}|2¾||{{Ts|ac}}|2⅕||{{Ts|ac}}|1⅚||{{Ts|ac}}|1 4/7||{{Ts|ac}}|1⅜||{{Ts|ac}}|1 2/9||{{Ts|ac}}|1⅒||colspan=2|Decunx||{{Ts|ar}}|2||{{Ts|ar}}|11||{{Ts|ar}}|103.44\n|-\n|{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|4||{{Ts|ac}}|3||{{Ts|ac}}|2⅖||{{Ts|ac}}|2||{{Ts|ac}}|1 5/7||{{Ts|ac}}|1½||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅕||{{Ts|ac}}|1 1/11||{{sc|Jugĕrum}}||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187.09\n|}\n{| style=\"margin:auto\"\n|colspan=9 {{Ts|ac}}|TABLE V.\n|-\n|colspan=9 {{Ts|ac}}|II. ROMAN MEASURES OF EXTENT.\n|-\n|colspan=9 {{Ts|ac}}|3. ''Measures above the Jugerum.''\n|-\n!colspan=5| !!Acres.!!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=5|Jugerum||{{Ts|ar}}|||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187\n|-\n|{{Ts|ar|bt|br}}|2||colspan=4|Heredium||{{Ts|ar}}|1||{{Ts|ar}}|0||{{Ts|ar}}|39||{{Ts|ar}}|102\n|-\n|{{Ts|ar|bt|br}}|200||{{Ts|ar|bt|br}}|100||colspan=3|Centuria||{{Ts|ar}}|124||{{Ts|ar}}|2||{{Ts|ar}}|17||{{Ts|ar}}|110\n|-\n|{{Ts|ar|bt|br}}|800||{{Ts|ar|bt|br}}|400||{{Ts|ac|bt|br}}|4||Saltus||{{Ts|ar}}|498||{{Ts|ar}}|1||{{Ts|ar}}|29||{{Ts|ar}}|167\n|}\n{| class=\"_tablecolhdborder\"\n|-\n|colspan=14 {{Ts|ac}}|TABLE VI.\n|-\n|colspan=14 {{Ts|ac}}|III. ROMAN MEASURES OF CAPACITY.\n|-\n|colspan=14 {{Ts|ac}}|1. ''For Liquids.'' (''Unit: Amphora''=5 7/10 ''gallons''.)\n|-\n!colspan=10| !!Cub. inch.!!Gall.!!qts.!!pts.\n|-\n|colspan=10|Ligula*||{{Ts|ar}}|0.69||||||{{Ts|ar}}|0.02\n|-{{Ts|bt}}\n|{{Ts|ar}}|4||colspan=9|Cyathus||{{Ts|ar}}|2.74||||||{{Ts|ar}}|0.08\n|-{{Ts|bt}}\n|{{Ts|ar}}|6||{{Ts|ar}}|1½||colspan=8|Acetabulum||{{Ts|ar}}|4.12||||||{{Ts|ar}}|0.12\n|-{{Ts|bt}}\n|{{Ts|ar}}|12||{{Ts|ar}}|3||{{Ts|ar}}|2||colspan=7|Quartarius||{{Ts|ar}}|8.23||||||{{Ts|ar}}|0.24\n|-{{Ts|bt}}\n|{{Ts|ar}}|24||{{Ts|ar}}|6||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=6|Hemina||{{Ts|ar}}|16.47||||||{{Ts|ar}}|0.48\n|-{{Ts|bt}}\n|{{Ts|ar}}|48||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Sextarius||{{Ts|ar}}|32.93||||||{{Ts|ar}}|0.95\n|-{{Ts|bt}}\n|{{Ts|ar}}|288||{{Ts|ar}}|72||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||colspan=4|Congius||{{Ts|ar}}|197.59||||{{Ts|ar}}|2||{{Ts|ar}}|1.70\n|-{{Ts|bt}}\n|{{Ts|ar}}|1152||{{Ts|ar}}|288||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|4||colspan=3|Urna||{{Ts|ar}}|970.38||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|0.82\n|-{{Ts|bt}}\n|{{Ts|ar}}|2304||{{Ts|ar}}|576||{{Ts|ar}}|384||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=2|{{sc|Amphora}}||{{Ts|ar}}|1580.75||{{Ts|ar}}|5||{{Ts|ar}}|2||{{Ts|ar}}|1.64\n|-{{Ts|bt}}\n|{{Ts|ar}}|46080||{{Ts|ar}}|11520||{{Ts|ar}}|7680||{{Ts|ar}}|3840||{{Ts|ar}}|1920||{{Ts|ar}}|960||{{Ts|ar}}|160||{{Ts|ar}}|40||{{Ts|ar}}|20||Culeus||{{Ts|ar}}|31615.01||{{Ts|ar}}|114||{{Ts|ar}}|0||{{Ts|ar}}|0.80\n|}\n{{smaller block|* By a comparison of the Congius with the Libra, the Ligula will be found to correspond very nearly with three drachms (ʒ iii) liquid measure of the apothecaries.}}<noinclude><references/></noinclude>"
+}

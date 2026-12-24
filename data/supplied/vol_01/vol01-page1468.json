@@ -1,0 +1,94 @@
+{
+ "volume": 1,
+ "page_number": 1468,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1467",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1467",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.15,
+  "column_width": 2711,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     5,
+     0,
+     2716,
+     208
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     208,
+     2716,
+     1911
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     1911,
+     2716,
+     3420
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     5,
+     3420,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1450|GRECIAN MEASURES OF CAPACITY.—GRECIAN WEIGHTS.|}}",
+   "c1s1": "{| class=\"_tablecolhdborder\"\n|colspan=17 {{Ts|ac}}|TABLE XVI.—III. GRECIAN MEASURES OF CAPACITY.\n|-\n|colspan=17 {{Ts|ac}}|1. ''For Liquids.'' (''Unit:'' Μετρητής=8½ ''gallons.'')\n|-\n!colspan=12| !!cub. ft.!!cub. in.!!gall.!!qts.!!pts.\n|-\n|colspan=12|Κοχλιὰριον..........||||{{Ts|ar}}|0.27||||||{{Ts|ar}}|0.008\n|-\n|{{Ts|ar}}|2||colspan=11|Χήμη..........||||{{Ts|ar}}|0.55||||||{{Ts|ar}}|0.016\n|-\n|{{Ts|ar}}|2½||{{Ts|ar}}|1¼||colspan=10|Μύστρον..........||||{{Ts|ar}}|0.69||||||{{Ts|ar}}|0.02\n|-\n|{{Ts|ar}}|5||{{Ts|ar}}|2½||{{Ts|ar}}|2||colspan=9|Κόγχη..........||||{{Ts|ar}}|1.37||||||{{Ts|ar}}|0.04\n|-\n|{{Ts|ar}}|10||{{Ts|ar}}|5||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=8|Κύαθος..........||||{{Ts|ar}}|2.74||||||{{Ts|ar}}|0.08\n|-\n|{{Ts|ar}}|15||{{Ts|ar}}|7½||{{Ts|ar}}|6||{{Ts|ar}}|3||{{Ts|ar}}|1½||colspan=7|Ὀξύβαφον..........||||{{Ts|ar}}|4.12||||||{{Ts|ar}}|0.12\n|-\n|{{Ts|ar}}|30||{{Ts|ar}}|15||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||{{Ts|ar}}|2||colspan=6|Τέταρτον..........||||{{Ts|ar}}|8.23||||||{{Ts|ar}}|0.24\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|30||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Κοτύλη..........||||{{Ts|ar}}|16.47||||||{{Ts|ar}}|0.48\n|-\n|{{Ts|ar}}|120||{{Ts|ar}}|60||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=4|Ξέστης..........||||{{Ts|ar}}|32.93||||||{{Ts|ar}}|0.95\n|-\n|{{Ts|ar}}|720||{{Ts|ar}}|360||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||colspan=3|Χοῦς..........||||{{Ts|ar}}|197.59||||{{Ts|ar}}|2||{{Ts|ar}}|1.70\n|-\n|{{Ts|ar}}|4320||{{Ts|ar}}|2160||{{Ts|ar}}|1728||{{Ts|ar}}|864||{{Ts|ar}}|432||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|36||{{Ts|ar}}|6||colspan=2|Διώτη......||||{{Ts|ar}}|1185.56||{{Ts|ar}}|4||{{Ts|ar}}|1||{{Ts|ar}}|0.23\n|-\n|{{Ts|ar}}|8640||{{Ts|ar}}|4320||{{Ts|ar}}|3456||{{Ts|ar}}|1728||{{Ts|ar}}|864||{{Ts|ar}}|576||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|12||{{Ts|ar}}|2||Μετρητής||{{Ts|ar}}|1||{{Ts|ar}}|643.13||{{Ts|ar}}|8||{{Ts|ar}}|2||{{Ts|ar}}|0.46\n|-{{Ts|bt}}\n|colspan=11| ||{{Ts|ar}}|10..||{{Ts|ar}}|13||{{Ts|ar}}|1247.26||{{Ts|ar}}|85||{{Ts|ar}}|2||{{Ts|ar}}|0.60\n|-\n|colspan=11| ||{{Ts|ar}}|100..||{{Ts|ar}}|137||{{Ts|ar}}|375.60||{{Ts|ar}}|855||{{Ts|ar}}|2||{{Ts|ar}}|1.97\n|-\n|colspan=11| ||{{Ts|ar}}|1000..||{{Ts|ar}}|1372||{{Ts|ar}}|310.||{{Ts|ar}}|8557||{{Ts|ar}}|1||{{Ts|ar}}|1.70\n|}",
+   "c1s2": "{| class=\"_tablecolhdborder\"\n!colspan=16|TABLE XVII.—III. GRECIAN MEASURES OF CAPACITY.\n|-\n|colspan=16 {{Ts|ac}}|2. ''For things dry.'' (''Unit'': Μέδιμνος=1½ ''bushels''.)\n|-\n|colspan=10| ||{{Ts|ar}}|cub. ft.||{{Ts|ar}}|cub. in.||{{Ts|ar}}|bush.||{{Ts|ar}}|pks.||{{Ts|ar}}|qts.||{{Ts|ar}}|pts.\n|-\n|colspan=10|Κοχλιάριον|| ||{{Ts|ar}}|0.22|| || || ||{{Ts|ar}}|.008\n|-\n|{{Ts|ar}}|10||colspan=9|Κύαθος|| ||{{Ts|ar}}|2.74|| || || ||{{Ts|ar}}|.079\n|-\n|{{Ts|ar}}|15||{{Ts|ar}}|1½||colspan=8|Ὀξύβαφον|| ||{{Ts|ar}}|4.12|| || || ||{{Ts|ar}}|.12\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|6||{{Ts|ar}}|4||colspan=7|Κοτύλη|| ||{{Ts|ar}}|16.47|| || || ||{{Ts|ar}}|.48\n|-\n|{{Ts|ar}}|120||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=6|Ξέστης|| ||{{Ts|ar}}|32.93|| || || ||{{Ts|ar}}|.95\n|-\n|{{Ts|ar}}|240||{{Ts|ar}}|24||{{Ts|ar}}|16||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Χοῖνιξ|| ||{{Ts|ar}}|65.86|| || || ||{{Ts|ar}}|1.90\n|-\n|{{Ts|ar}}|960||{{Ts|ar}}|96||{{Ts|ar}}|64||{{Ts|ar}}|16||{{Ts|ar}}|8||{{Ts|ar}}|4||colspan=4|Ἡμίεκτον|| ||{{Ts|ar}}|263.46|| || ||{{Ts|ar}}|3||{{Ts|ar}}|1.61\n|-\n|{{Ts|ar}}|1920||{{Ts|ar}}|192||{{Ts|ar}}|128||{{Ts|ar}}|32||{{Ts|ar}}|16||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=3|Ἕκτος|| ||{{Ts|ar}}|526.92|| || ||{{Ts|ar}}|7||{{Ts|ar}}|1.21\n|-\n|{{Ts|ar}}|3840||{{Ts|ar}}|384||{{Ts|ar}}|256||{{Ts|ar}}|64||{{Ts|ar}}|32||{{Ts|ar}}|16||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=2|Τριτός|| ||{{Ts|ar}}|1053.83|| ||{{Ts|ar}}|1||{{Ts|ar}}|7||{{Ts|ar}}|0.43\n|-\n|{{Ts|ar}}|11520||{{Ts|ar}}|1152||{{Ts|ar}}|768||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||Μέδιμνος||{{Ts|ar}}|1||{{Ts|ar}}|1433.5||{{Ts|ar}}|1||{{Ts|ar}}|1||{{Ts|ar}}|5||{{Ts|ar}}|1.28\n|-{{Ts|bt}}\n|colspan=10 {{Ts|ar}}|10||{{Ts|ar}}|18||{{Ts|ar}}|511.||{{Ts|ar}}|14||{{Ts|ar}}|1||{{Ts|ar}}|0||{{Ts|ar}}|0.8\n|-\n|colspan=10 {{Ts|ar}}|100||{{Ts|ar}}|182||{{Ts|ar}}|1654.||{{Ts|ar}}|142||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|2.\n|-\n|colspan=10 {{Ts|ar}}|1000||{{Ts|ar}}|1829||{{Ts|ar}}|989.||{{Ts|ar}}|1426||{{Ts|ar}}|0||{{Ts|ar}}|7||{{Ts|ar}}|2.\n|}",
+   "c1s3": "{| class=\"_tablecolhdborder\"\n|colspan=9 {{Ts|ac}}|TABLE XVIII.—IV. GRECIAN WEIGHTS.\n|-\n|colspan=9 {{Ts|ac}}|1. ''Weights below the Drachm.'' (''Unit'': Δραχμή=67 ''grs.'')\n|-\n!colspan=6| !!colspan=2|Troy Weight.!!Avoirdupoise Wt.\n|-\n!colspan=6| !!dwts.!!grs.!!drs.\n|-\n|colspan=6|Lepton (Λεπτόν)|| ||{{Ts|ar}}|0.2||{{Ts|ac}}|0.007\n|-\n|{{Ts|ar|bt}}|7||colspan=5|Chalcus (Χαλκοῦς)|| ||{{Ts|ar}}|1.4||{{Ts|ac}}|0.05\n|-\n|{{Ts|ar|bt}}|28||{{Ts|ar|bt}}|4||colspan=4|Half Obolus (Ἡμιοβόλιον)|| ||{{Ts|ar}}|5.6||{{Ts|ac}}|0.21\n|-\n|{{Ts|ar|bt}}|56||{{Ts|ar|bt}}|8||{{Ts|ar|bt}}|2||colspan=3|Obolus (Ὀβολός)|| ||{{Ts|ar}}|11.2||{{Ts|ac}}|0.41\n|-\n|{{Ts|ar|bt}}|112||{{Ts|ar|bt}}|16||{{Ts|ar|bt}}|4||{{Ts|ac|bt}}|2||colspan=2|Diobolus (Διοβόλον)|| ||{{Ts|ar}}|22.4||{{Ts|ac}}|0.82\n|-\n|{{Ts|ar|bt}}|336||{{Ts|ar|bt}}|48||{{Ts|ar|bt}}|12||{{Ts|ac|bt}}|6||{{Ts|ac|bt}}|3||{{sc|Drachm}} (Δραχμή)||{{Ts|ac}}|2||{{Ts|ar}}|19.3||{{Ts|ac}}|2.46\n|}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 13759,
+    "output_tokens": 8251,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12668
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1450|GRECIAN MEASURES OF CAPACITY.—GRECIAN WEIGHTS.|}}</noinclude>{| class=\"_tablecolhdborder\"\n|colspan=17 {{Ts|ac}}|TABLE XVI.—III. GRECIAN MEASURES OF CAPACITY.\n|-\n|colspan=17 {{Ts|ac}}|1. ''For Liquids.'' (''Unit:'' Μετρητής=8½ ''gallons.'')\n|-\n!colspan=12| !!cub. ft.!!cub. in.!!gall.!!qts.!!pts.\n|-\n|colspan=12|Κοχλιὰριον..........||||{{Ts|ar}}|0.27||||||{{Ts|ar}}|0.008\n|-\n|{{Ts|ar}}|2||colspan=11|Χήμη..........||||{{Ts|ar}}|0.55||||||{{Ts|ar}}|0.016\n|-\n|{{Ts|ar}}|2½||{{Ts|ar}}|1¼||colspan=10|Μύστρον..........||||{{Ts|ar}}|0.69||||||{{Ts|ar}}|0.02\n|-\n|{{Ts|ar}}|5||{{Ts|ar}}|2½||{{Ts|ar}}|2||colspan=9|Κόγχη..........||||{{Ts|ar}}|1.37||||||{{Ts|ar}}|0.04\n|-\n|{{Ts|ar}}|10||{{Ts|ar}}|5||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=8|Κύαθος..........||||{{Ts|ar}}|2.74||||||{{Ts|ar}}|0.08\n|-\n|{{Ts|ar}}|15||{{Ts|ar}}|7½||{{Ts|ar}}|6||{{Ts|ar}}|3||{{Ts|ar}}|1½||colspan=7|Ὀξύβαφον..........||||{{Ts|ar}}|4.12||||||{{Ts|ar}}|0.12\n|-\n|{{Ts|ar}}|30||{{Ts|ar}}|15||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||{{Ts|ar}}|2||colspan=6|Τέταρτον..........||||{{Ts|ar}}|8.23||||||{{Ts|ar}}|0.24\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|30||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Κοτύλη..........||||{{Ts|ar}}|16.47||||||{{Ts|ar}}|0.48\n|-\n|{{Ts|ar}}|120||{{Ts|ar}}|60||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=4|Ξέστης..........||||{{Ts|ar}}|32.93||||||{{Ts|ar}}|0.95\n|-\n|{{Ts|ar}}|720||{{Ts|ar}}|360||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|48||{{Ts|ar}}|24||{{Ts|ar}}|12||{{Ts|ar}}|6||colspan=3|Χοῦς..........||||{{Ts|ar}}|197.59||||{{Ts|ar}}|2||{{Ts|ar}}|1.70\n|-\n|{{Ts|ar}}|4320||{{Ts|ar}}|2160||{{Ts|ar}}|1728||{{Ts|ar}}|864||{{Ts|ar}}|432||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|36||{{Ts|ar}}|6||colspan=2|Διώτη......||||{{Ts|ar}}|1185.56||{{Ts|ar}}|4||{{Ts|ar}}|1||{{Ts|ar}}|0.23\n|-\n|{{Ts|ar}}|8640||{{Ts|ar}}|4320||{{Ts|ar}}|3456||{{Ts|ar}}|1728||{{Ts|ar}}|864||{{Ts|ar}}|576||{{Ts|ar}}|288||{{Ts|ar}}|144||{{Ts|ar}}|72||{{Ts|ar}}|12||{{Ts|ar}}|2||Μετρητής||{{Ts|ar}}|1||{{Ts|ar}}|643.13||{{Ts|ar}}|8||{{Ts|ar}}|2||{{Ts|ar}}|0.46\n|-{{Ts|bt}}\n|colspan=11| ||{{Ts|ar}}|10..||{{Ts|ar}}|13||{{Ts|ar}}|1247.26||{{Ts|ar}}|85||{{Ts|ar}}|2||{{Ts|ar}}|0.60\n|-\n|colspan=11| ||{{Ts|ar}}|100..||{{Ts|ar}}|137||{{Ts|ar}}|375.60||{{Ts|ar}}|855||{{Ts|ar}}|2||{{Ts|ar}}|1.97\n|-\n|colspan=11| ||{{Ts|ar}}|1000..||{{Ts|ar}}|1372||{{Ts|ar}}|310.||{{Ts|ar}}|8557||{{Ts|ar}}|1||{{Ts|ar}}|1.70\n|}\n{| class=\"_tablecolhdborder\"\n!colspan=16|TABLE XVII.—III. GRECIAN MEASURES OF CAPACITY.\n|-\n|colspan=16 {{Ts|ac}}|2. ''For things dry.'' (''Unit'': Μέδιμνος=1½ ''bushels''.)\n|-\n|colspan=10| ||{{Ts|ar}}|cub. ft.||{{Ts|ar}}|cub. in.||{{Ts|ar}}|bush.||{{Ts|ar}}|pks.||{{Ts|ar}}|qts.||{{Ts|ar}}|pts.\n|-\n|colspan=10|Κοχλιάριον|| ||{{Ts|ar}}|0.22|| || || ||{{Ts|ar}}|.008\n|-\n|{{Ts|ar}}|10||colspan=9|Κύαθος|| ||{{Ts|ar}}|2.74|| || || ||{{Ts|ar}}|.079\n|-\n|{{Ts|ar}}|15||{{Ts|ar}}|1½||colspan=8|Ὀξύβαφον|| ||{{Ts|ar}}|4.12|| || || ||{{Ts|ar}}|.12\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|6||{{Ts|ar}}|4||colspan=7|Κοτύλη|| ||{{Ts|ar}}|16.47|| || || ||{{Ts|ar}}|.48\n|-\n|{{Ts|ar}}|120||{{Ts|ar}}|12||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=6|Ξέστης|| ||{{Ts|ar}}|32.93|| || || ||{{Ts|ar}}|.95\n|-\n|{{Ts|ar}}|240||{{Ts|ar}}|24||{{Ts|ar}}|16||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=5|Χοῖνιξ|| ||{{Ts|ar}}|65.86|| || || ||{{Ts|ar}}|1.90\n|-\n|{{Ts|ar}}|960||{{Ts|ar}}|96||{{Ts|ar}}|64||{{Ts|ar}}|16||{{Ts|ar}}|8||{{Ts|ar}}|4||colspan=4|Ἡμίεκτον|| ||{{Ts|ar}}|263.46|| || ||{{Ts|ar}}|3||{{Ts|ar}}|1.61\n|-\n|{{Ts|ar}}|1920||{{Ts|ar}}|192||{{Ts|ar}}|128||{{Ts|ar}}|32||{{Ts|ar}}|16||{{Ts|ar}}|8||{{Ts|ar}}|2||colspan=3|Ἕκτος|| ||{{Ts|ar}}|526.92|| || ||{{Ts|ar}}|7||{{Ts|ar}}|1.21\n|-\n|{{Ts|ar}}|3840||{{Ts|ar}}|384||{{Ts|ar}}|256||{{Ts|ar}}|64||{{Ts|ar}}|32||{{Ts|ar}}|16||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=2|Τριτός|| ||{{Ts|ar}}|1053.83|| ||{{Ts|ar}}|1||{{Ts|ar}}|7||{{Ts|ar}}|0.43\n|-\n|{{Ts|ar}}|11520||{{Ts|ar}}|1152||{{Ts|ar}}|768||{{Ts|ar}}|192||{{Ts|ar}}|96||{{Ts|ar}}|48||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||Μέδιμνος||{{Ts|ar}}|1||{{Ts|ar}}|1433.5||{{Ts|ar}}|1||{{Ts|ar}}|1||{{Ts|ar}}|5||{{Ts|ar}}|1.28\n|-{{Ts|bt}}\n|colspan=10 {{Ts|ar}}|10||{{Ts|ar}}|18||{{Ts|ar}}|511.||{{Ts|ar}}|14||{{Ts|ar}}|1||{{Ts|ar}}|0||{{Ts|ar}}|0.8\n|-\n|colspan=10 {{Ts|ar}}|100||{{Ts|ar}}|182||{{Ts|ar}}|1654.||{{Ts|ar}}|142||{{Ts|ar}}|2||{{Ts|ar}}|3||{{Ts|ar}}|2.\n|-\n|colspan=10 {{Ts|ar}}|1000||{{Ts|ar}}|1829||{{Ts|ar}}|989.||{{Ts|ar}}|1426||{{Ts|ar}}|0||{{Ts|ar}}|7||{{Ts|ar}}|2.\n|}\n{| class=\"_tablecolhdborder\"\n|colspan=9 {{Ts|ac}}|TABLE XVIII.—IV. GRECIAN WEIGHTS.\n|-\n|colspan=9 {{Ts|ac}}|1. ''Weights below the Drachm.'' (''Unit'': Δραχμή=67 ''grs.'')\n|-\n!colspan=6| !!colspan=2|Troy Weight.!!Avoirdupoise Wt.\n|-\n!colspan=6| !!dwts.!!grs.!!drs.\n|-\n|colspan=6|Lepton (Λεπτόν)|| ||{{Ts|ar}}|0.2||{{Ts|ac}}|0.007\n|-\n|{{Ts|ar|bt}}|7||colspan=5|Chalcus (Χαλκοῦς)|| ||{{Ts|ar}}|1.4||{{Ts|ac}}|0.05\n|-\n|{{Ts|ar|bt}}|28||{{Ts|ar|bt}}|4||colspan=4|Half Obolus (Ἡμιοβόλιον)|| ||{{Ts|ar}}|5.6||{{Ts|ac}}|0.21\n|-\n|{{Ts|ar|bt}}|56||{{Ts|ar|bt}}|8||{{Ts|ar|bt}}|2||colspan=3|Obolus (Ὀβολός)|| ||{{Ts|ar}}|11.2||{{Ts|ac}}|0.41\n|-\n|{{Ts|ar|bt}}|112||{{Ts|ar|bt}}|16||{{Ts|ar|bt}}|4||{{Ts|ac|bt}}|2||colspan=2|Diobolus (Διοβόλον)|| ||{{Ts|ar}}|22.4||{{Ts|ac}}|0.82\n|-\n|{{Ts|ar|bt}}|336||{{Ts|ar|bt}}|48||{{Ts|ar|bt}}|12||{{Ts|ac|bt}}|6||{{Ts|ac|bt}}|3||{{sc|Drachm}} (Δραχμή)||{{Ts|ac}}|2||{{Ts|ar}}|19.3||{{Ts|ac}}|2.46\n|}<noinclude><references/></noinclude>"
+}

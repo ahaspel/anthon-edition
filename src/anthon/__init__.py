@@ -14,6 +14,9 @@ Weights, and Moneys of the Greeks and Romans with its tables.
 """
 from wikikit.corpora import Corpus
 
+from anthon.boundaries import article_starts
+from anthon.titles import article_end, title_end, title_qualifier
+
 
 def _page_scan(volume: int, leaf: int):
     """`anthon.scans.scan`, imported when a transcription asks for a page."""
@@ -40,6 +43,28 @@ TABLES = {1463: (215, 1473, 3000), 1464: (210, 1860, 2860), 1465: (170, 1460, 29
           1466: (150, 1600, 3110), 1467: (213, 1670, 3087), 1468: (208, 1911, 3420)}
 
 
+def printed_page(leaf: int) -> str | None:
+    """The page number the book prints on a leaf, or None where it numbers
+    none.  Read from the feet of the scans (2026-12-24): the numbering is not
+    one count, for eight pages were added to the plates with starred numbers,
+    89*-92* before page 89 and 93*-96* before page 93."""
+    if 7 <= leaf <= 10:
+        return ("v", "vi", "vii", "viii")[leaf - 7]           # the Preface
+    if 11 <= leaf <= 17:
+        return str(leaf - 10)                                 # the List of Works
+    if 19 <= leaf <= 98:
+        return str(leaf - 10)
+    if 99 <= leaf <= 102:
+        return f"{leaf - 10}*"
+    if 103 <= leaf <= 106:
+        return str(leaf - 14)
+    if 107 <= leaf <= 110:
+        return f"{leaf - 14}*"
+    if 111 <= leaf <= LAST and leaf not in (1454, 1456):      # blank leaves; 1426 is counted
+        return str(leaf - 18)
+    return None
+
+
 def _page_layout(volume: int, leaf: int):
     from wikikit.scan.layout import PageLayout
     if leaf in FRONT or leaf in TABLES:
@@ -64,6 +89,17 @@ ANTHON = Corpus(
     site="https://reference.aaronhaspel.com/anthon",
     # What the transcriber is told about this book: its pages in its own words.
     data_files=frozenset({"templates/scan_page.md"}),
+    # Where articles start: a paragraph opening with a title-word in small
+    # capitals (anthon/boundaries.py); from the dictionary's first leaf through
+    # the Essay's last table.
+    article_starts=article_starts,
+    article_pages={1: (19, LAST)},
+    # What they are called and where they end (anthon/titles.py).  Proofreading
+    # corrects titles, and no address may move with them.
+    title_end=title_end,
+    title_qualifier=title_qualifier,
+    article_end=article_end,
+    addresses_by_place=True,
     # Every page is transcribed from its scan.
     page_scan=_page_scan,
     page_scan_url=_page_scan_url,

@@ -1,0 +1,111 @@
+{
+ "volume": 1,
+ "page_number": 10,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n9",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n9",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 2637,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     4,
+     23,
+     2641,
+     192
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     192,
+     2641,
+     1222
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     1222,
+     2641,
+     2282
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2282,
+     2641,
+     3134
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     3134,
+     2641,
+     4189
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|viii|PREFACE.|}}",
+   "c1s1": "substituting the title of “Encyclopædia of Useful Knowledge” for the more vulgar one of “Penny Cyclopædia,” he always conceived that he was doing a service to that very publication itself. At all events, the change of title, if it were indeed such, appears to have been a very proper one, since it met with the tacit approbation of certain so-called critics, who would never have allowed this opportunity of gratifying personal animosity to have passed unheeded, had they conceived it capable of furnishing any ground of attack.\n\nThe account of Coins, Weights, and Measures, which accompanied the edition of Lempriere in two volumes, has been appended to the present work in a more condensed and convenient form. It is from the pen of Abraham B. Conger, Esq., formerly one of the Mathematical instructers in Columbia College, but at present a member of the New-York bar. The very great clearness and ability which characterize this Essay have been fully acknowledged by its republication abroad in the Edinburgh edition of Potter’s Grecian Antiquities, and it will be found far superior to the labours of Arbuthnot, as given in the Dictionary of Lempriere.\n\nBefore concluding, the author must express his grateful obligations to his friend, Francis",
+   "c1s2": "Adams, Esq., of Banchory Ternan, near Aberdeen (Scotland), for the valuable contributions furnished by him under the articles ''Aëtius'', ''Alexander of Tralles'', ''Aretæus'', ''Celsus'', ''Dioscorides'', ''Galenus'', ''Hippocrates'', ''Nicander'', ''Oribasius'', ''Paulus Ægineta'', and many other medical biographies scattered throughout the present work. Mr. Adams is well known abroad as the learned author of “Hermes Philologicus,” and the English translator of “Paul of Ægina.” Whatever comes from his pen, therefore, carries with it the double recommendation of professional talent and sound and accurate scholarship.\n\nWith regard to the typographical execution of the present volume, the author need say but little. The whole speaks for itself, and for the unsparing liberality of the publishers. In point of accuracy, the author is sure that no work of its size has ever surpassed it; and for this accuracy he is mainly indebted to the unremitting care of his talented young friend, Mr. Henry Drisler, a graduate of Columbia College, and one of the Instructers in the College-school, of whose valuable services he has had occasion to speak in the preface to a previous work.\n\n''Columbia College'', ''August'' 1, 1842.",
+   "c1s3": "¶\nIn preparing the present edition for the press, the greatest care has been taken to correct any typographical errors that may hitherto have escaped notice, and to introduce such other alterations as the additional reading of the author, and new materials, furnished by works of a similar nature, have enabled him to make. In furtherance of this view, he has appended a Supplement to the present volume, containing all that appeared to him important in the first number of the new Classical Dictionary, now in a course of publication from the London press, as well as in the numbers, which have thus far appeared, of Pauly’s “''Real-Encyclopädie der Classischen Alterthumswissenschaft'',” which constitutes, in fact, the principal source of supply from which the authors of the new Classical Dictionary have drawn their materials. The articles contained in the Supplement will be found referred to in the body of the work under their respective heads, thus enabling the reader to ascertain, at a glance, what additions have been actually made.",
+   "c1s4": "''Columbia College'', ''March'' 1, 1843."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 13562,
+    "output_tokens": 1285,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 15835
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|viii|PREFACE.|}}</noinclude>substituting the title of “Encyclopædia of Useful Knowledge” for the more vulgar one of “Penny Cyclopædia,” he always conceived that he was doing a service to that very publication itself. At all events, the change of title, if it were indeed such, appears to have been a very proper one, since it met with the tacit approbation of certain so-called critics, who would never have allowed this opportunity of gratifying personal animosity to have passed unheeded, had they conceived it capable of furnishing any ground of attack.\n\nThe account of Coins, Weights, and Measures, which accompanied the edition of Lempriere in two volumes, has been appended to the present work in a more condensed and convenient form. It is from the pen of Abraham B. Conger, Esq., formerly one of the Mathematical instructers in Columbia College, but at present a member of the New-York bar. The very great clearness and ability which characterize this Essay have been fully acknowledged by its republication abroad in the Edinburgh edition of Potter’s Grecian Antiquities, and it will be found far superior to the labours of Arbuthnot, as given in the Dictionary of Lempriere.\n\nBefore concluding, the author must express his grateful obligations to his friend, Francis Adams, Esq., of Banchory Ternan, near Aberdeen (Scotland), for the valuable contributions furnished by him under the articles ''Aëtius'', ''Alexander of Tralles'', ''Aretæus'', ''Celsus'', ''Dioscorides'', ''Galenus'', ''Hippocrates'', ''Nicander'', ''Oribasius'', ''Paulus Ægineta'', and many other medical biographies scattered throughout the present work. Mr. Adams is well known abroad as the learned author of “Hermes Philologicus,” and the English translator of “Paul of Ægina.” Whatever comes from his pen, therefore, carries with it the double recommendation of professional talent and sound and accurate scholarship.\n\nWith regard to the typographical execution of the present volume, the author need say but little. The whole speaks for itself, and for the unsparing liberality of the publishers. In point of accuracy, the author is sure that no work of its size has ever surpassed it; and for this accuracy he is mainly indebted to the unremitting care of his talented young friend, Mr. Henry Drisler, a graduate of Columbia College, and one of the Instructers in the College-school, of whose valuable services he has had occasion to speak in the preface to a previous work.\n\n''Columbia College'', ''August'' 1, 1842.\n\nIn preparing the present edition for the press, the greatest care has been taken to correct any typographical errors that may hitherto have escaped notice, and to introduce such other alterations as the additional reading of the author, and new materials, furnished by works of a similar nature, have enabled him to make. In furtherance of this view, he has appended a Supplement to the present volume, containing all that appeared to him important in the first number of the new Classical Dictionary, now in a course of publication from the London press, as well as in the numbers, which have thus far appeared, of Pauly’s “''Real-Encyclopädie der Classischen Alterthumswissenschaft'',” which constitutes, in fact, the principal source of supply from which the authors of the new Classical Dictionary have drawn their materials. The articles contained in the Supplement will be found referred to in the body of the work under their respective heads, thus enabling the reader to ascertain, at a glance, what additions have been actually made. ''Columbia College'', ''March'' 1, 1843.<noinclude><references/></noinclude>"
+}
