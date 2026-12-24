@@ -27,6 +27,7 @@ echo "=== Detecting articles [$(elapsed)]"
 uv run --no-sync wikikit detect-boundaries 1
 
 uv run --no-sync python tools/page_maps.py
+uv run --no-sync python tools/build_scans.py      # only what is missing
 
 echo "=== Assembling + exporting [$(elapsed)]"
 uv run --no-sync wikikit corpus-export
