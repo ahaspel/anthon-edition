@@ -30,13 +30,20 @@ def _page_scan_url(volume: int, leaf: int) -> str:
 #: front matter and preface (1-10); two, with a rule between, from the List of
 #: Works (11) through the dictionary, the Supplement and the Essay's text
 #: (1462); the Essay's tables across the whole page (1463-1468: Tables I-XVIII).
-FRONT, TABLES, LAST = range(1, 11), range(1463, 1469), 1468
+#: Each page of tables divides between its three tables (looked at
+#: 2026-12-24): the rows of the levelled scan where the head ends and where
+#: the second and third tables begin.
+FRONT, LAST = range(1, 11), 1468
+#: The dedication, a few words spread down the page, is read in one look.
+DEDICATION = {5: (142,)}
+TABLES = {1463: (215, 1473, 3000), 1464: (210, 1860, 2860), 1465: (170, 1460, 2910),
+          1466: (150, 1600, 3110), 1467: (213, 1670, 3087), 1468: (208, 1911, 3420)}
 
 
 def _page_layout(volume: int, leaf: int):
     from wikikit.scan.layout import PageLayout
     if leaf in FRONT or leaf in TABLES:
-        return PageLayout(columns=1)
+        return PageLayout(columns=1, cuts=(TABLES | DEDICATION).get(leaf, ()))
     if leaf <= LAST:
         return PageLayout(columns=2)
     return PageLayout()                       # the blank leaves and the binding
