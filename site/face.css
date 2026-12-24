@@ -1,0 +1,10 @@
+/* The Anthon's text face, Gentium Plus (SIL, Open Font License:
+   https://openfontlicense.org), whole; the user's choice, 2026-12-24.  Georgia
+   cannot place the breve of a heading like ÆSCHY̆LUS and has no polytonic Greek;
+   Gentium sets a word, its marks and its Greek in one design.  It is drawn
+   smaller than Georgia, for which the engine's pages are sized: size-adjust
+   brings it level, everywhere at once. */
+@font-face { font-family: "Gentium Plus"; src: url("GentiumPlus-Regular.woff2") format("woff2"); size-adjust: 107%; font-display: swap; }
+@font-face { font-family: "Gentium Plus"; src: url("GentiumPlus-Italic.woff2") format("woff2"); font-style: italic; size-adjust: 107%; font-display: swap; }
+@font-face { font-family: "Gentium Plus"; src: url("GentiumPlus-Bold.woff2") format("woff2"); font-weight: 700; size-adjust: 107%; font-display: swap; }
+@font-face { font-family: "Gentium Plus"; src: url("GentiumPlus-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; size-adjust: 107%; font-display: swap; }

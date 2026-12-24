@@ -91,6 +91,7 @@ ANTHON = Corpus(
     edition_label="Fourth Edition",
     monogram="A",
     site_dir="site",
+    text_face='"Gentium Plus", Georgia',  # its files and face.css are in site/
     search_index="anthon",
     # Not yet: no search key, no analytics site, no volume-scan address; and
     # the book names no contributors.  Empty, not absent, so the local preview

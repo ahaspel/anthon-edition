@@ -41,7 +41,7 @@ STYLE = """
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
             --border: #d4cab8; --link: #7b3f00; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg);
+    body { margin: 0; font-family: "Gentium Plus", Georgia, "Times New Roman", serif; background: var(--bg);
            color: var(--text); line-height: 1.6; }
     a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
@@ -54,6 +54,7 @@ PAGE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>[[title]] &middot; Anthon&rsquo;s Classical Dictionary</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/face.css">
   <style>[[style]]
     .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
@@ -96,6 +97,7 @@ HOME = """<!DOCTYPE html>
   <title>Anthon&rsquo;s Classical Dictionary</title>
   <meta name="description" content="Charles Anthon&rsquo;s Classical Dictionary, fourth edition: the names of the Greek and Roman world, searchable and cross-referenced, each article beside its printed page." />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/face.css">
   <script src="/article-urls.js"></script>
   <script src="/search-api.js"></script>
   <script src="/typeahead.js"></script>
