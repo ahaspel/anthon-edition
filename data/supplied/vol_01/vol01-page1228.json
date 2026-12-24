@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1228,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1227",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1227",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1321,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     194,
+     0,
+     2714,
+     190
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     194,
+     189,
+     1408,
+     1096
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     194,
+     1096,
+     1411,
+     2121
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     194,
+     2121,
+     1412,
+     2714
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     194,
+     2714,
+     1413,
+     3633
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     194,
+     3633,
+     1416,
+     4375
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     190,
+     2714,
+     1148
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     1148,
+     2714,
+     1955
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1403,
+     1955,
+     2714,
+     2875
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     2875,
+     2714,
+     3360
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3360,
+     2714,
+     4375
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SEM||SEN}}",
+   "c1s1": "vol. 1, p. 209.—''Id.'', ''ad Schirin.'', vol. 1, p. 36, n. 4.—''Dalberg'', ''ad Scheik Mohammed'', ''Fanis Dabistan'', p. 110, ''seqq.''—''Bähr'', ''ad Ctes.'', p. 415.)—Regarded as a matter of authentic history, the narrative of Semiramis presents many chronological difficulties. This is fully apparent in the discrepance that exists among various writers relative to the era of her reign. Thus, for example, if we adopt the traditions which Ctesias, Diodorus Siculus, Justin, Eusebius, and Georgius Syncellus have followed as their guides, Semiramis will have been anterior to Augustus at least eighteen centuries; while, on the other hand, Larcher makes her to have been the wife of Nabonassar, and to have exercised sovereign sway during the latter years of that prince’s reign, when he was prevented from ruling by a severe malady. (''Larcher'', ''Hist. d’Herod.''—''Chro-",
+   "c1s2": "''nol.'', vol. 7, p. 171.)\n\n{{sc|Semnōnes}}, called by Strabo Σέμνωνες, by Ptolemy Σέμνονες, by Velleius Paterculus Senones, and by Tacitus Semnones. They were a German nation, and, according to Velleius Paterculus (2, 106), the Albis or ''Elbe'' separated their territories from those of the Hermunduri; while, from Ptolemy’s account, they would seem to have inhabited what is now ''Brandenburg''. They originally formed a part of the kingdom of Maroboduus, but afterward separated from it along with the Langobardi. Mannert is of opinion that the name of Semnones was given by the German tribes, not to a single nation, but to all the nations in the vicinity of the Elbe, from whom the more southern Germans were descended. (''Geogr.'', vol. 3, p 334.) The Semnones must not be confounded with the Senones, a Celtic race who settled on the coast of Umbria. (''Vid.'' Senones.)\n\n{{sc|Semōnes}}, an inferior class of divinities, such as",
+   "c1s3": "Priapus, Silenus, the Fauns, &c. They were called Semones (i. e., ''semi-homines'') from their holding a middle kind of rank between gods and men. Certain deified heroes were also included under this appellation. (''Ovid'', ''Fast.'', 6, 213.)\n\n{{sc|Semproniă}}, I. a Roman matron, daughter of Scipio Africanus the elder, and mother of the two Gracchi. (''Vid.'' Cornelia III.)—II. A sister of the Gracchi, and wife of the younger Scipio Africanus. She was suspected of having been privy, along with Carbo, Gracchus, and Flaccus, to the murder of her husband.—",
+   "c1s4": "The name of Sempronia was common to the females of the families of the Sempronii, Scipios, and Gracchi.\n\n{{sc|Semprōnĭa Lex}}, I. ''de Magistratibus'', by C. Sempronius Gracchus, the tribune, A.U.C. 630, ordained that no person who had been legally deprived of a magistracy for misdemeanours should be capable of bearing an office again. This law was afterward repealed by the author.—II. Another, ''de Civitate'', by the same, A.U.C. 630. It ordained that no capital judgment should be passed over a Roman citizen without the order of the people.—III. Another, ''de Comitiis'', by the same, A.U.C. 635. It ordained that, in giving their votes, the centuries should be chosen by lot, and not give it according to the order of their classes.—IV. Another, ''de Provinciis'', by the same, A.U.C. 630. It enacted that the senators should appoint provinces for the consuls every year before their election.—V.",
+   "c1s5": "Another, called ''agraria prima'', by T. Sempronius Gracchus, the tribune, A U.C. 620. (''Vid.'' Agrariæ Leges.)—VI. Another, called ''agraria altera'', by the same. It required that all the ready money which was found in the treasury of Attalus, king of Pergamus, who had left the Romans his heirs, should be divided among the poorer citizens of Rome, to supply them with all the various instruments requisite in husbandry, and that the lands of that monarch should be farmed out by the Roman censors, and the money drawn from thence should be divided among the people.—VII. Another, ''de Civitate Italis danda'', by the same, that the freedom of the state should be given to all the",
+   "c2s1": "Italians.—VIII. Another, called ''Frumentaria'', by C. Sempronius Gracchus. It required that corn should be distributed among the people, so much to every individual, for every ''modius'' (or peck) of which it was required that they should only pay the trifling sum of a ''semissis'' and a ''triens''.—IX. Another, ''de Usura'', by M. Sempronius, the tribune, A.U.C. 560, long before the time of the Gracchi. It ordained that, in lending money to the Latins and the allies of Rome, the Roman laws should be observed as well as among the citizens. The object of this law was to check the fraud of usurers, who lent their money in the name of the allies at higher interest than what was allowed at Rome.—X. Another, ''de Judicibus'', by C. Sempronius Gracchus, A.U.C. 630. It required that the right of judging, which had been assigned to the senatorian order, should be transferred from them to the Roman",
+   "c2s2": "knights.—XI. Another, ''Militaris'', by the same, A.U C. 630. It enacted that the soldiers should be clothed at the public expense, without any diminution of their usual pay. It also ordered that no person should be obliged to serve in the army before the age of seventeen. (''Plut.'', ''Vit. Gracc.'')\n\n{{sc|Sempronĭus}}, the father of the Gracchi. (''Vid.'' Gracchus.)\n\n{{sc|Sena}}, I. Julia, a city of Etruria, to the east of Volaterræ. The designation Julia implies a colony founded by Julius or Augustus Cæsar. It is mentioned by Tacitus (''Hist.'', 4, 45) and Pliny (3, 5). The modern name is ''Sienna.''—II. A city of Umbria in Italy, on the seacoast, northwest of Ancona, and near the mouth of the river Misus. It was a settlement",
+   "c2s3": "made by the Galli Senones, after their irruption into Italy, A.U.C. 396. The Romans colonized it after they had expelled, or, rather, exterminated the Senones, A.U.C. 471 (''Polyb.'', 2, 19), but, according to Livy (''Epit.'', 11), some years before that date. During the civil war between Sylla and Marius, Sena, which sided with the latter, was taken and sacked by Pompey. (''Appian'', ''Civ. Bell.'', 1, 88.) The modern name is ''Senigaglia.'' (''Cramer’s Anc. Italy'', vol. 1, p. 258.)\n\n{{sc|Senĕca}}, I. M. {{sc|Annæus}}, a rhetorician and orator, born at Corduba, in Spain, of equestrian family, about 58 B.C. He came to Rome, where he contracted an intimate friendship with Porcius Latro, and where he taught rhetoric and oratory until his fifty-second year. He then returned to his native city, and married Helvia, a female distinguished for her beauty and talents, who made him the father of three sons, L. Annæus",
+   "c2s4": "Seneca, the philosopher; M. Annæus Novatus, who, having been adopted by Junius Gallio, took the name of Junius Annæus Gallio, and was, as proprætor of Achaia, the judge of St. Paul (''Acts'', 18, 12); and Annæus Mela, the father of the poet Lucan. After the birth of his three sons, Seneca went back to Rome, and there passed the remainder of his life. We have two works of this writer remaining, one entitled ''Suasoriarum liber'' i., the other ''Controversiarum libri'' x.",
+   "c2s5": "Each of these contains passages from discourses which had been pronounced on various occasions, and from debates which had taken place in the schools, in his presence, between the most celebrated rhetoricians. The subjects of these were fictitious causes or questions, proposed for discussion by the professors, such as the following: “Shall Alexander embark on the ocean?”—“Shall the three hundred Spartans at Thermopylæ, after being abandoned by the other Greeks, betake themselves to flight?”—“Shall Cicero apologize to Marc Antony?”—“Shall Cicero consent to burn his works, if Antony insists upon the sacrifice?” &c.—Seneca addressed these works to his sons. We discover in them some fine thoughts, and some traits of eloquence; but they are filled, at the same time, with subtle refinements and frigid declamation. We see plain indications of a declining taste. Neither of these productions is complete. They have been often"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14742,
+    "output_tokens": 3520,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SEM||SEN}}</noinclude>vol. 1, p. 209.—''Id.'', ''ad Schirin.'', vol. 1, p. 36, n. 4.—''Dalberg'', ''ad Scheik Mohammed'', ''Fanis Dabistan'', p. 110, ''seqq.''—''Bähr'', ''ad Ctes.'', p. 415.)—Regarded as a matter of authentic history, the narrative of Semiramis presents many chronological difficulties. This is fully apparent in the discrepance that exists among various writers relative to the era of her reign. Thus, for example, if we adopt the traditions which Ctesias, Diodorus Siculus, Justin, Eusebius, and Georgius Syncellus have followed as their guides, Semiramis will have been anterior to Augustus at least eighteen centuries; while, on the other hand, Larcher makes her to have been the wife of Nabonassar, and to have exercised sovereign sway during the latter years of that prince’s reign, when he was prevented from ruling by a severe malady. (''Larcher'', ''Hist. d’Herod.''—''Chro''nol.'', vol. 7, p. 171.)\n\n{{sc|Semnōnes}}, called by Strabo Σέμνωνες, by Ptolemy Σέμνονες, by Velleius Paterculus Senones, and by Tacitus Semnones. They were a German nation, and, according to Velleius Paterculus (2, 106), the Albis or ''Elbe'' separated their territories from those of the Hermunduri; while, from Ptolemy’s account, they would seem to have inhabited what is now ''Brandenburg''. They originally formed a part of the kingdom of Maroboduus, but afterward separated from it along with the Langobardi. Mannert is of opinion that the name of Semnones was given by the German tribes, not to a single nation, but to all the nations in the vicinity of the Elbe, from whom the more southern Germans were descended. (''Geogr.'', vol. 3, p 334.) The Semnones must not be confounded with the Senones, a Celtic race who settled on the coast of Umbria. (''Vid.'' Senones.)\n\n{{sc|Semōnes}}, an inferior class of divinities, such as Priapus, Silenus, the Fauns, &c. They were called Semones (i. e., ''semi-homines'') from their holding a middle kind of rank between gods and men. Certain deified heroes were also included under this appellation. (''Ovid'', ''Fast.'', 6, 213.)\n\n{{sc|Semproniă}}, I. a Roman matron, daughter of Scipio Africanus the elder, and mother of the two Gracchi. (''Vid.'' Cornelia III.)—II. A sister of the Gracchi, and wife of the younger Scipio Africanus. She was suspected of having been privy, along with Carbo, Gracchus, and Flaccus, to the murder of her husband.— The name of Sempronia was common to the females of the families of the Sempronii, Scipios, and Gracchi.\n\n{{sc|Semprōnĭa Lex}}, I. ''de Magistratibus'', by C. Sempronius Gracchus, the tribune, A.U.C. 630, ordained that no person who had been legally deprived of a magistracy for misdemeanours should be capable of bearing an office again. This law was afterward repealed by the author.—II. Another, ''de Civitate'', by the same, A.U.C. 630. It ordained that no capital judgment should be passed over a Roman citizen without the order of the people.—III. Another, ''de Comitiis'', by the same, A.U.C. 635. It ordained that, in giving their votes, the centuries should be chosen by lot, and not give it according to the order of their classes.—IV. Another, ''de Provinciis'', by the same, A.U.C. 630. It enacted that the senators should appoint provinces for the consuls every year before their election.—V. Another, called ''agraria prima'', by T. Sempronius Gracchus, the tribune, A U.C. 620. (''Vid.'' Agrariæ Leges.)—VI. Another, called ''agraria altera'', by the same. It required that all the ready money which was found in the treasury of Attalus, king of Pergamus, who had left the Romans his heirs, should be divided among the poorer citizens of Rome, to supply them with all the various instruments requisite in husbandry, and that the lands of that monarch should be farmed out by the Roman censors, and the money drawn from thence should be divided among the people.—VII. Another, ''de Civitate Italis danda'', by the same, that the freedom of the state should be given to all the Italians.—VIII. Another, called ''Frumentaria'', by C. Sempronius Gracchus. It required that corn should be distributed among the people, so much to every individual, for every ''modius'' (or peck) of which it was required that they should only pay the trifling sum of a ''semissis'' and a ''triens''.—IX. Another, ''de Usura'', by M. Sempronius, the tribune, A.U.C. 560, long before the time of the Gracchi. It ordained that, in lending money to the Latins and the allies of Rome, the Roman laws should be observed as well as among the citizens. The object of this law was to check the fraud of usurers, who lent their money in the name of the allies at higher interest than what was allowed at Rome.—X. Another, ''de Judicibus'', by C. Sempronius Gracchus, A.U.C. 630. It required that the right of judging, which had been assigned to the senatorian order, should be transferred from them to the Roman knights.—XI. Another, ''Militaris'', by the same, A.U C. 630. It enacted that the soldiers should be clothed at the public expense, without any diminution of their usual pay. It also ordered that no person should be obliged to serve in the army before the age of seventeen. (''Plut.'', ''Vit. Gracc.'')\n\n{{sc|Sempronĭus}}, the father of the Gracchi. (''Vid.'' Gracchus.)\n\n{{sc|Sena}}, I. Julia, a city of Etruria, to the east of Volaterræ. The designation Julia implies a colony founded by Julius or Augustus Cæsar. It is mentioned by Tacitus (''Hist.'', 4, 45) and Pliny (3, 5). The modern name is ''Sienna.''—II. A city of Umbria in Italy, on the seacoast, northwest of Ancona, and near the mouth of the river Misus. It was a settlement made by the Galli Senones, after their irruption into Italy, A.U.C. 396. The Romans colonized it after they had expelled, or, rather, exterminated the Senones, A.U.C. 471 (''Polyb.'', 2, 19), but, according to Livy (''Epit.'', 11), some years before that date. During the civil war between Sylla and Marius, Sena, which sided with the latter, was taken and sacked by Pompey. (''Appian'', ''Civ. Bell.'', 1, 88.) The modern name is ''Senigaglia.'' (''Cramer’s Anc. Italy'', vol. 1, p. 258.)\n\n{{sc|Senĕca}}, I. M. {{sc|Annæus}}, a rhetorician and orator, born at Corduba, in Spain, of equestrian family, about 58 B.C. He came to Rome, where he contracted an intimate friendship with Porcius Latro, and where he taught rhetoric and oratory until his fifty-second year. He then returned to his native city, and married Helvia, a female distinguished for her beauty and talents, who made him the father of three sons, L. Annæus Seneca, the philosopher; M. Annæus Novatus, who, having been adopted by Junius Gallio, took the name of Junius Annæus Gallio, and was, as proprætor of Achaia, the judge of St. Paul (''Acts'', 18, 12); and Annæus Mela, the father of the poet Lucan. After the birth of his three sons, Seneca went back to Rome, and there passed the remainder of his life. We have two works of this writer remaining, one entitled ''Suasoriarum liber'' i., the other ''Controversiarum libri'' x. Each of these contains passages from discourses which had been pronounced on various occasions, and from debates which had taken place in the schools, in his presence, between the most celebrated rhetoricians. The subjects of these were fictitious causes or questions, proposed for discussion by the professors, such as the following: “Shall Alexander embark on the ocean?”—“Shall the three hundred Spartans at Thermopylæ, after being abandoned by the other Greeks, betake themselves to flight?”—“Shall Cicero apologize to Marc Antony?”—“Shall Cicero consent to burn his works, if Antony insists upon the sacrifice?” &c.—Seneca addressed these works to his sons. We discover in them some fine thoughts, and some traits of eloquence; but they are filled, at the same time, with subtle refinements and frigid declamation. We see plain indications of a declining taste. Neither of these productions is complete. They have been often<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1439,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1438",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1438",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1280,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2502,
+     220
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     208,
+     1311,
+     983
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     983,
+     1306,
+     2012
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2012,
+     1299,
+     2926
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2926,
+     1297,
+     3944
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3944,
+     1295,
+     4318
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1296,
+     220,
+     2502,
+     1310
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1290,
+     1310,
+     2502,
+     2387
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1286,
+     2387,
+     2502,
+     3244
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1285,
+     3244,
+     2502,
+     4318
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||SUPPLEMENT.|1421}}",
+   "c1s1": "¶\n{{sc|Agacly̆tus}} (Ἀγακλυτός), the author of a work about Olympia (Περὶ Ὀλυμπίας), which is referred to by Suidas and Photius (''s. v.'' Κυψελιδῶν).\n\n{{sc|Agallis}} (Ἀγαλλίς), of Corcyra, a female grammarian, who wrote upon Homer. (''Athen.'', 1, p. 14, d.) Some have supposed, from two passages in Suidas (''s. v.'' Ἀνάγαλλις and Ὄρχησις), that we ought to read Anagallis in this passage of Athenæus. The scholiast upon Homer and Eustathius (''ad Il.'', 18, 491) mention a grammarian of the name of Agallias, a pupil of Aristophanes the grammarian, also a Corcyræan and a commentator upon Homer, who may be the same as Agallis, or, perhaps, her father.",
+   "c1s2": "¶\n{{sc|Agamēde}} (Αγαμήδη), I. a daughter of Augeias and wife of Mulius, who, according to Homer (''Il.'', 11, 739), was acquainted with the healing powers of all the plants that grow upon the earth. Hyginus (''Fab.'', 157) makes her the mother of Belus, Actor, and Dictys, by Poseidon.—II. A daughter of Macaria, from whom Agamede, a place in Lesbos, was believed to have derived its name. (''Steph. Byz.'', ''s. v.'' Ἀγαμήδη.)\n\n{{sc|Agapētus}} (Ἀγαπητός), I. Metropolitan Bishop of Rhodes, A.D. 457. When the Emperor Leo wrote to him for the opinion of his suffragans and himself on the council of Chalcedon, he defended it against Timotheus Ælurus, in a letter still extant in a Latin translation, ''Conciliorum Nova Collectio à Mansi'', vol. 7, p. 580.—II. St., born at Rome, was archdeacon, and raised to the Holy See, A.D. 535. He was no sooner consecrated than he took off the anathemas pronounced by Pope Boniface II. against",
+   "c1s3": "his deceased rival Dioscorus on a false charge of simony. He received an appeal from the Catholics of Constantinople, when Anthimus, the Monophysite, was made their bishop by Theodora. The fear of an invasion of Italy by Justinian led the Goth Theodatus to oblige St. Agapetus to go himself to Constantinople, in hope that Justinian might be diverted from his purpose. (''Vid. Breviarium S. Liberati, ap. Mansi'', ''Concilia'', vol. 9, p. 695.) As to this last object, he could make no impression on the emperor, but he succeeded in persuading him to depose Anthimus; and when Mennas was chosen to succeed him, Agapetus laid his own hands upon him. The council and the Synodal (interpreted into Greek) sent by Agapetus relating to these affairs may be found ''ap. Mansi'', vol. 8, p. 869, 921. Complaints were sent him from various quarters against the",
+   "c1s4": "Monophysite Acephali; but he died suddenly, A.D. 536, April 22, and they were read in a council held on 2d May, by Mennas. (''Mansi'', ''ibid.'', p. 874.) There are two letters from St. Agapetus to Justinian in reply to a letter from the emperor, in the latter of which he refuses to acknowledge the Orders of the Arians; and there are two others: 1. To the bishops of Africa, on the same subject; 2. To Reparatus, bishop of Carthage, in answer to a letter of congratulation on his elevation to the pontificate. (''Mansi'', ''Concilia'', 8, p. 846–850.)—III. Deacon of the Church of St. Sophia, A.D. 527. There are two other ''Agapeti'' mentioned in a council held by Mennas at this time at Constantinople, who were archimandrites, or abbots. Agapetus was tutor to Justinian, and, on the accession of the latter to the empire, addressed to him ''Admonitions on the duty of a Prince'', in 72 sections, the initial letters of which form the dedication (ἔκθεσις κεφ-",
+   "c1s5": "αλαίων παραινετικῶν σχεδιασθεῖσα). The repute in which this work was held appears from its common title, viz., the ''Royal Sections'' (σχέδη βασιλικά). It was published, with a Latin version, by ''Zach. Callierg.'', 8vo, Ven., 1509, afterward by ''J. Brunon'', 8vo, Lips., 1669; ''Gröbel'', 8vo, Lips., 1733, and in Gallandi’s ''Bibliotheca'', vol. 11, p. 255, &c., Ven., 1676,",
+   "c2s1": "after the edition of Bandurius (Benedictine). It was translated into French by Louis XIII., 8vo, Par., 1612, and by Th. Paynell into English, 12mo, Lond., 1550.—IV. An ancient Greek physician, whose remedy for the gout is mentioned with approbation by Alexander Trallianus (11, p. 303) and Paulus Ægineta (3, 78, p. 497; 7, 11, p. 661). He probably lived between the third and sixth centuries after Christ, or certainly not later, as Alexander Trallianus, by whom he is quoted, is supposed to have flourished about the beginning of the sixth century.\n\n{{sc|Agapius}} (Ἀγάπιος), an ancient physician of Alexandrea, who taught and practised medicine at Byzantium with great success and reputation, and acquired immense riches. Of his date it can only be determined, that he must have lived before the end of the fifth century after Christ, as Damascius (from whom Photius, ''Biblioth.'', cod. 242, and Suidas have taken their account of him) lived about that time.",
+   "c2s2": "¶\n{{sc|Agarista}} (Ἀγαρίστη,) II. the daughter of Cleisthenes, tyrant of Sicyon, whom her father promised to give in marriage to the best of the Greeks. Suitors came to Sicyon from all parts of Greece, and among others Megacles, the son of Alcmæon, from Athens. After they had been detained at Sicyon for a whole year, during which time Cleisthenes made trial of them in various ways, he gave Agarista to Alcmæon. From this marriage came the Cleisthenes who divided the Athenians into ten tribes, and Hippocrates. (''Herodotus'', 6, 126–130.—Compare ''Athenæus'', 6, p. 273, b, c; 12, 541, b, c.)\n\n{{sc|Agathēmĕrus}}, II. {{sc|Claudius}} (Κλαύδιος Ἀγαθήμερος), an ancient Greek physician, who lived in the first century after Christ. He was born at Lacedæmon, and was a pupil of the philosopher Cornutus, in whose house he became acquainted with the poet Persius, about A.D. 50. (''Pseudo-Sueton.'', ''vita Persii.'') In the old editions of Suetonius he is called",
+   "c2s3": "Agaternus'', a mistake which was first corrected by Reinesius (''Syntagma Inscript. Antiq.'', p. 610), from the epitaph upon him and his wife, Myrtale, which is preserved in the ''Marmora Oxoniensia'' and the ''Greek Anthology'', vol. 3, p. 381, § 224, ''ed. Tauchn.'' The apparent anomaly of a Roman prænomen being given to a Greek, may be accounted for by the fact, which we learn from Suetonius (''Tiber.'', 6), that the Spartans were the hereditary clients of the Claudia gens. (''C. G. Kühn'', ''Additam. ad Elench. Medic. Vet. a J. A. Fabricio, in'' “''Biblioth. Græca'',” ''exhibit.'')\n\n{{sc|Agathīnus}} (Ἀγάθινος), an eminent ancient Greek physician, the founder of a new medical sect, to which he gave the name of ''Episynthetici.'' (''Dict. of Ant.'', ''s. v.'' {{sc|Episynthetici}}.) He was born at Sparta, and must have lived in the first century after Christ,",
+   "c2s4": "as he was the pupil of Athenæus, and the tutor of Archigenes. (''Galen'', ''Definit. Med.'', c. 14, vol. 19, p. 353.—''Suidas'', ''s. v.'' Ἀρχιγένης.—''Eudoc.'', ''Violar.'', ''ap. Villoison'', ''Anecd. Gr.'', vol. 1, p. 65.) He is said to have been once seized with an attack of delirium, brought on by want of sleep, from which he was delivered by his pupil Archigenes, who ordered his head to be fomented with a great quantity of warm oil. (''Aëtius'', ''tetr.'' 1, ''serm.'' 3, 172, p. 156.) He is frequently quoted by Galen, who mentions him among the Pneumatici. (''De Dignosc. Puls.'', 1, 3, vol. 8, p. 787.) None of his writings are now extant, but a few fragments are contained in Matthæi’s Collection, entitled ''XXI. Veterum et Clarorum Medicorum Græcorum Varia Opuscula'', ''Mosquæ'', 1808, 4to. See, also, Palladius, ''Comment. in Hippocr.'', “''De Morb. Popul.'', lib. 6,” ''ap. Dietz'', ''Scholia in Hippocr. et Galen.'', vol. 2, p. 56. The particular opinions of his sect are not exactly known, but they were probably nearly the same as those of the Eclectici. (''Dict. of Ant.'', ''s. v.''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14490,
+    "output_tokens": 5511,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||SUPPLEMENT.|1421}}</noinclude>{{nop}}{{sc|Agacly̆tus}} (Ἀγακλυτός), the author of a work about Olympia (Περὶ Ὀλυμπίας), which is referred to by Suidas and Photius (''s. v.'' Κυψελιδῶν).\n\n{{sc|Agallis}} (Ἀγαλλίς), of Corcyra, a female grammarian, who wrote upon Homer. (''Athen.'', 1, p. 14, d.) Some have supposed, from two passages in Suidas (''s. v.'' Ἀνάγαλλις and Ὄρχησις), that we ought to read Anagallis in this passage of Athenæus. The scholiast upon Homer and Eustathius (''ad Il.'', 18, 491) mention a grammarian of the name of Agallias, a pupil of Aristophanes the grammarian, also a Corcyræan and a commentator upon Homer, who may be the same as Agallis, or, perhaps, her father.\n\n{{sc|Agamēde}} (Αγαμήδη), I. a daughter of Augeias and wife of Mulius, who, according to Homer (''Il.'', 11, 739), was acquainted with the healing powers of all the plants that grow upon the earth. Hyginus (''Fab.'', 157) makes her the mother of Belus, Actor, and Dictys, by Poseidon.—II. A daughter of Macaria, from whom Agamede, a place in Lesbos, was believed to have derived its name. (''Steph. Byz.'', ''s. v.'' Ἀγαμήδη.)\n\n{{sc|Agapētus}} (Ἀγαπητός), I. Metropolitan Bishop of Rhodes, A.D. 457. When the Emperor Leo wrote to him for the opinion of his suffragans and himself on the council of Chalcedon, he defended it against Timotheus Ælurus, in a letter still extant in a Latin translation, ''Conciliorum Nova Collectio à Mansi'', vol. 7, p. 580.—II. St., born at Rome, was archdeacon, and raised to the Holy See, A.D. 535. He was no sooner consecrated than he took off the anathemas pronounced by Pope Boniface II. against his deceased rival Dioscorus on a false charge of simony. He received an appeal from the Catholics of Constantinople, when Anthimus, the Monophysite, was made their bishop by Theodora. The fear of an invasion of Italy by Justinian led the Goth Theodatus to oblige St. Agapetus to go himself to Constantinople, in hope that Justinian might be diverted from his purpose. (''Vid. Breviarium S. Liberati, ap. Mansi'', ''Concilia'', vol. 9, p. 695.) As to this last object, he could make no impression on the emperor, but he succeeded in persuading him to depose Anthimus; and when Mennas was chosen to succeed him, Agapetus laid his own hands upon him. The council and the Synodal (interpreted into Greek) sent by Agapetus relating to these affairs may be found ''ap. Mansi'', vol. 8, p. 869, 921. Complaints were sent him from various quarters against the Monophysite Acephali; but he died suddenly, A.D. 536, April 22, and they were read in a council held on 2d May, by Mennas. (''Mansi'', ''ibid.'', p. 874.) There are two letters from St. Agapetus to Justinian in reply to a letter from the emperor, in the latter of which he refuses to acknowledge the Orders of the Arians; and there are two others: 1. To the bishops of Africa, on the same subject; 2. To Reparatus, bishop of Carthage, in answer to a letter of congratulation on his elevation to the pontificate. (''Mansi'', ''Concilia'', 8, p. 846–850.)—III. Deacon of the Church of St. Sophia, A.D. 527. There are two other ''Agapeti'' mentioned in a council held by Mennas at this time at Constantinople, who were archimandrites, or abbots. Agapetus was tutor to Justinian, and, on the accession of the latter to the empire, addressed to him ''Admonitions on the duty of a Prince'', in 72 sections, the initial letters of which form the dedication (ἔκθεσις κεφαλαίων παραινετικῶν σχεδιασθεῖσα). The repute in which this work was held appears from its common title, viz., the ''Royal Sections'' (σχέδη βασιλικά). It was published, with a Latin version, by ''Zach. Callierg.'', 8vo, Ven., 1509, afterward by ''J. Brunon'', 8vo, Lips., 1669; ''Gröbel'', 8vo, Lips., 1733, and in Gallandi’s ''Bibliotheca'', vol. 11, p. 255, &c., Ven., 1676, after the edition of Bandurius (Benedictine). It was translated into French by Louis XIII., 8vo, Par., 1612, and by Th. Paynell into English, 12mo, Lond., 1550.—IV. An ancient Greek physician, whose remedy for the gout is mentioned with approbation by Alexander Trallianus (11, p. 303) and Paulus Ægineta (3, 78, p. 497; 7, 11, p. 661). He probably lived between the third and sixth centuries after Christ, or certainly not later, as Alexander Trallianus, by whom he is quoted, is supposed to have flourished about the beginning of the sixth century.\n\n{{sc|Agapius}} (Ἀγάπιος), an ancient physician of Alexandrea, who taught and practised medicine at Byzantium with great success and reputation, and acquired immense riches. Of his date it can only be determined, that he must have lived before the end of the fifth century after Christ, as Damascius (from whom Photius, ''Biblioth.'', cod. 242, and Suidas have taken their account of him) lived about that time.\n\n{{sc|Agarista}} (Ἀγαρίστη,) II. the daughter of Cleisthenes, tyrant of Sicyon, whom her father promised to give in marriage to the best of the Greeks. Suitors came to Sicyon from all parts of Greece, and among others Megacles, the son of Alcmæon, from Athens. After they had been detained at Sicyon for a whole year, during which time Cleisthenes made trial of them in various ways, he gave Agarista to Alcmæon. From this marriage came the Cleisthenes who divided the Athenians into ten tribes, and Hippocrates. (''Herodotus'', 6, 126–130.—Compare ''Athenæus'', 6, p. 273, b, c; 12, 541, b, c.)\n\n{{sc|Agathēmĕrus}}, II. {{sc|Claudius}} (Κλαύδιος Ἀγαθήμερος), an ancient Greek physician, who lived in the first century after Christ. He was born at Lacedæmon, and was a pupil of the philosopher Cornutus, in whose house he became acquainted with the poet Persius, about A.D. 50. (''Pseudo-Sueton.'', ''vita Persii.'') In the old editions of Suetonius he is called Agaternus'', a mistake which was first corrected by Reinesius (''Syntagma Inscript. Antiq.'', p. 610), from the epitaph upon him and his wife, Myrtale, which is preserved in the ''Marmora Oxoniensia'' and the ''Greek Anthology'', vol. 3, p. 381, § 224, ''ed. Tauchn.'' The apparent anomaly of a Roman prænomen being given to a Greek, may be accounted for by the fact, which we learn from Suetonius (''Tiber.'', 6), that the Spartans were the hereditary clients of the Claudia gens. (''C. G. Kühn'', ''Additam. ad Elench. Medic. Vet. a J. A. Fabricio, in'' “''Biblioth. Græca'',” ''exhibit.'')\n\n{{sc|Agathīnus}} (Ἀγάθινος), an eminent ancient Greek physician, the founder of a new medical sect, to which he gave the name of ''Episynthetici.'' (''Dict. of Ant.'', ''s. v.'' {{sc|Episynthetici}}.) He was born at Sparta, and must have lived in the first century after Christ, as he was the pupil of Athenæus, and the tutor of Archigenes. (''Galen'', ''Definit. Med.'', c. 14, vol. 19, p. 353.—''Suidas'', ''s. v.'' Ἀρχιγένης.—''Eudoc.'', ''Violar.'', ''ap. Villoison'', ''Anecd. Gr.'', vol. 1, p. 65.) He is said to have been once seized with an attack of delirium, brought on by want of sleep, from which he was delivered by his pupil Archigenes, who ordered his head to be fomented with a great quantity of warm oil. (''Aëtius'', ''tetr.'' 1, ''serm.'' 3, 172, p. 156.) He is frequently quoted by Galen, who mentions him among the Pneumatici. (''De Dignosc. Puls.'', 1, 3, vol. 8, p. 787.) None of his writings are now extant, but a few fragments are contained in Matthæi’s Collection, entitled ''XXI. Veterum et Clarorum Medicorum Græcorum Varia Opuscula'', ''Mosquæ'', 1808, 4to. See, also, Palladius, ''Comment. in Hippocr.'', “''De Morb. Popul.'', lib. 6,” ''ap. Dietz'', ''Scholia in Hippocr. et Galen.'', vol. 2, p. 56. The particular opinions of his sect are not exactly known, but they were probably nearly the same as those of the Eclectici. (''Dict. of Ant.'', ''s. v.''<noinclude><references/></noinclude>"
+}

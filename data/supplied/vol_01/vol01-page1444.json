@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1444,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1443",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1443",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1376,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     132,
+     1,
+     2716,
+     214
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     209,
+     1371,
+     1156
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1156,
+     1361,
+     1968
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1968,
+     1356,
+     2993
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     2993,
+     1364,
+     4013
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     4013,
+     1364,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     214,
+     2716,
+     1267
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     1267,
+     2716,
+     1968
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     1968,
+     2716,
+     2833
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     2833,
+     2716,
+     3690
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     3690,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1426|SUPPLEMENT.|}}",
+   "c1s1": "Postumius as commander in consequence of the name. Livy (30, 45) states expressly, that Scipio Africanus was the first Roman who obtained a surname from his conquests. (''Niebuhr'', ''Hist. of Rome'', 1, p. 556.)—II. {{sc|Sp. Postumius A. f. P. n. Albus Regillensis}}, apparently, according to the Fasti, the son of the preceding (though it must be observed, that in these early times no dependance can be placed upon these genealogies), was consul B.C. 466. (''Liv.'', 3, 2.—''Dionys.'', 9, 60.) He was one of the three commissioners sent into Greece to collect information about the laws of that country, and was a member of the first decemvirate in 451. (''Liv.'', 3, 31, 33.—''Dionys.'', 10, 52, 56.) He commanded, as legatus, the centre of the Roman army in the battle in which the Æquians and Volscians were defeated in 446. (''Liv.'', 3, 70.)—III. {{sc|A. Postumius A. f. P. n.}}",
+   "c1s2": "{{sc|Albus Regillensis}}, apparently son of No. I., was consul B.C. 464, and carried on war against the Æquians. He was sent as ambassador to the Æquians in 458, on which occasion he was insulted by their commander. (''Liv.'', 3, 4, 5, 25.—''Dionys.'', 9, 62, 65.)—IV. {{sc|Sp. Postumius Sp. f. A. n. Albus Regillensis}}, apparently son of No. II., was consular tribune B.C. 432, and served as legatus in the war in the following year. (''Liv.'', 4, 25, 27.)—V. {{sc|P. Postumius A. f. A. n. Albinus Regillensis}}, whom Livy calls Marcus, was consular tribune B.C. 414, and was killed in an insurrection of the soldiers, whom he had deprived of the plunder of the Æquian town of Bolæ, which he had promised them. (''Liv.'', 4, 49, 50.)—VI. {{sc|M. Postumius A. f. A. n.}}",
+   "c1s3": "{{sc|Albinus Regillensis}}, is mentioned by Livy (5, 1) as consular tribune in B.C. 403, but was, in reality, censor in that year with M. Furius Camillus. (''Fasti Capitol.'') In their censorship a fine was imposed upon all men who remained single up to old age. (''Val. Max.'', 2, 9, § 1.—''Plut.'', ''Cam.'', 5.—''Dict. of Ant.'', ''s. v. Uxorium.'')—VII. A. {{sc|Postumius Albinus Regillensis}}, consular tribune B.C. 397, collected, with his colleague L. Julius, an army of volunteers, since the tribunes prevented them from making a regular levy, and cut off a body of Tarquinienses, who were returning home after plundering the Roman territory. (''Liv.'', 5, 16.)—VIII. {{sc|Sp. Postumius Albinus Regillensis}}, consular tribune B.C. 394, carried on the war against the Æquians; he at first suffered a defeat, but afterward conquered them completely. (''Liv.'', 5, 26, 28.)—IX. {{sc|Sp. Postumius}}, was consul B.C. 334, and invaded, with his colleague T. Veturius Calvinus, the country of the Sidicini; but,",
+   "c1s4": "on account of the great forces which the enemy had collected, and the report that the Samnites were coming to their assistance, a dictator was appointed. (''Liv.'', 8, 16, 17.) He was censor in 332 and magister equitum in 327, when M. Claudius Marcellus was appointed dictator to hold the comitia (8, 17, 23). In 321, he was consul a second time with T. Veturius Calvinus, and marched against the Samnites, but was defeated near Caudium, and obliged to surrender with his whole army, who were sent under the yoke. As the price of his deliverance and that of the army, he and his colleague and the other commanders swore, in the name of the Republic, to a humiliating peace. The consuls, on their return to Rome, laid down their office after appointing a dictator; and the senate, on the advice of Postumius, resolved that all persons who had sworn to the peace should be given up to the Samnites. Postumius, with the other prisoners,",
+   "c1s5": "accordingly went to the Samnites, but they refused to accept them. (''Liv.'', 9, 1–10.—''Appian'', ''De Reb. Samn.'', 2–6.—''Cic.'', ''De Off.'', 3, 30; ''Cato'', 12.)—X. A. {{sc|Postumius}} A. {{sc|f.}} L. {{sc|n.}}, was consul B.C. 242 with Lutatius Catulus, who defeated the Carthaginians off the Ægates, and thus brought the first Punic war",
+   "c2s1": "to an end. Albinus was kept in the city, against his will, by the Pontifex Maximus, because he was Flamen Martialis. (''Liv.'', ''Epit.'', 19; 23, 13.—''Eutrop.'', 2, 27.—''Val. Max.'', 1, 1, § 2.) He was censor in 234. (''Fasti Capitol.'')—XI. L. {{sc|Postumius}} A. {{sc|f.}} A. {{sc|n.}}, apparently a son of the preceding, was consul B.C. 234, and again in 229. In his second consulship he made war upon the Illyrians. (''Eutrop.'', 3, 4.—''Oros.'', 4, 13.—''Dion Cass.'', ''Frag.'', 151.—''Polyb.'', 2, 11, &c., who erroneously calls him ''Aulus'' instead of ''Lucius''.) In 216, the third year of the second Punic war, he was made prætor, and sent into Cisalpine Gaul, and while absent was elected consul the third time for the following year, 215. But he did not live to enter upon his consulship; for he and his army were destroyed by the Boii, in the wood Litana, in Cisalpine Gaul. His head was cut off, and, after being lined with gold, was dedicated to the gods by the Boii, and used as a sacred drink-",
+   "c2s2": "ing-vessel. (''Liv.'', 22, 35; 23, 24.—''Polyb.'', 3, 106, 118.—''Cic.'', ''Tusc.'', 1, 37.)—XII. {{sc|Sp. Postumius L. f. A. n.}}, was prætor peregrinus in B.C. 189 (''Liv.'', 37, 47, 50), and consul in 186. In his consulship the senatus consultum was passed, which is still extant, suppressing the worship of Bacchus in Rome, in consequence of the abominable crimes which were committed in connexion with it. (''Liv.'', 39, 6, 11, &c.—''Val. Max.'', 6, 3, § 7.—''Plin.'', ''H. N.'', 33, 10.—''Dict. of Ant.'', p. 366.) He was also augur, and died in 179, at an advanced age. (''Liv.'', 40, 42.—''Cic.'', ''Cato'', 3.)—XIII. {{sc|A. Postumius A. f. A. n.}}, was curule ædile B.C. 187, when he exhibited the",
+   "c2s3": "Great Games, prætor 185, and consul 180. (''Liv'', 39, 7, 23; 40, 35.) In his consulship he conducted the war against the Ligurians (40, 41). He was censor in 174 with Q. Fulvius. Their censorship was a severe one: they expelled nine members from the senate, and degraded many of equestrian rank. They executed, however, many public works. (''Liv.'', 41, 32; 42, 10.—Comp. ''Cic.'', ''Verr.'', 1, 41.) He was elected, in his censorship, one of the decemviri sacrorum, in the place of L. Cornelius Lentulus. (''Liv.'', 42, 10.) Albinus was engaged in many public missions. In 175, he was sent into Northern Greece to inquire into the truth of the representations of the Dardanians and Thessalians about the Bastarnæ and Perseus. (''Polyb.'', 26, 9.) In 171, he was sent as one of the ambassadors to Crete (''Liv.'', 42, 35); and",
+   "c2s4": "after the conquest of Macedonia in 168, he was one of the ten commissioners appointed to settle the affairs of the country with Æmilius Paullus (45, 17). Livy not unfrequently calls him Luscus, from which it would seem that he was blind of one eye.—XIV. {{sc|Sp. Postumius A. f. A. n. Albinus Paullulus}}, probably a brother of Nos. XIII. and XV., perhaps obtained the surname of Paullulus, as being small of stature, to distinguish him more accurately from his two brothers. He was prætor in Sicily B.C. 183, and consul 174. (''Liv.'', 39, 45; 41, 26; 43, 2.)—XV. {{sc|L. Postumius A. f. A. n.}}, probably a brother of Nos. XIII. and XIV., was prætor B.C. 180, and obtained the province of farther Spain. His command was prolonged in the following year. After conquering the Vaccæi and Lusitani, he returned to Rome in 178,",
+   "c2s5": "and obtained a triumph on account of his victories. (''Liv.'', 40, 35, 44, 47, 48, 50; 41, 3, 11.) He was consul in 173, with M. Popillius Lænas; and the war in Liguria was assigned to both consuls. Albinus, however, was first sent into Campania to separate the land of the state from that of private persons; and this business occupied him all the summer, so that he was unable to go into his province. He was the first Roman magistrate who put the allies to any expense in travelling through their territories. (''Liv.'', 41, 33; 42, 1, 9.) The festival of the Floralia, which had been discontinued, was"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15465,
+    "output_tokens": 3786,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1426|SUPPLEMENT.|}}</noinclude>Postumius as commander in consequence of the name. Livy (30, 45) states expressly, that Scipio Africanus was the first Roman who obtained a surname from his conquests. (''Niebuhr'', ''Hist. of Rome'', 1, p. 556.)—II. {{sc|Sp. Postumius A. f. P. n. Albus Regillensis}}, apparently, according to the Fasti, the son of the preceding (though it must be observed, that in these early times no dependance can be placed upon these genealogies), was consul B.C. 466. (''Liv.'', 3, 2.—''Dionys.'', 9, 60.) He was one of the three commissioners sent into Greece to collect information about the laws of that country, and was a member of the first decemvirate in 451. (''Liv.'', 3, 31, 33.—''Dionys.'', 10, 52, 56.) He commanded, as legatus, the centre of the Roman army in the battle in which the Æquians and Volscians were defeated in 446. (''Liv.'', 3, 70.)—III. {{sc|A. Postumius A. f. P. n. Albus Regillensis}}, apparently son of No. I., was consul B.C. 464, and carried on war against the Æquians. He was sent as ambassador to the Æquians in 458, on which occasion he was insulted by their commander. (''Liv.'', 3, 4, 5, 25.—''Dionys.'', 9, 62, 65.)—IV. {{sc|Sp. Postumius Sp. f. A. n. Albus Regillensis}}, apparently son of No. II., was consular tribune B.C. 432, and served as legatus in the war in the following year. (''Liv.'', 4, 25, 27.)—V. {{sc|P. Postumius A. f. A. n. Albinus Regillensis}}, whom Livy calls Marcus, was consular tribune B.C. 414, and was killed in an insurrection of the soldiers, whom he had deprived of the plunder of the Æquian town of Bolæ, which he had promised them. (''Liv.'', 4, 49, 50.)—VI. {{sc|M. Postumius A. f. A. n. Albinus Regillensis}}, is mentioned by Livy (5, 1) as consular tribune in B.C. 403, but was, in reality, censor in that year with M. Furius Camillus. (''Fasti Capitol.'') In their censorship a fine was imposed upon all men who remained single up to old age. (''Val. Max.'', 2, 9, § 1.—''Plut.'', ''Cam.'', 5.—''Dict. of Ant.'', ''s. v. Uxorium.'')—VII. A. {{sc|Postumius Albinus Regillensis}}, consular tribune B.C. 397, collected, with his colleague L. Julius, an army of volunteers, since the tribunes prevented them from making a regular levy, and cut off a body of Tarquinienses, who were returning home after plundering the Roman territory. (''Liv.'', 5, 16.)—VIII. {{sc|Sp. Postumius Albinus Regillensis}}, consular tribune B.C. 394, carried on the war against the Æquians; he at first suffered a defeat, but afterward conquered them completely. (''Liv.'', 5, 26, 28.)—IX. {{sc|Sp. Postumius}}, was consul B.C. 334, and invaded, with his colleague T. Veturius Calvinus, the country of the Sidicini; but, on account of the great forces which the enemy had collected, and the report that the Samnites were coming to their assistance, a dictator was appointed. (''Liv.'', 8, 16, 17.) He was censor in 332 and magister equitum in 327, when M. Claudius Marcellus was appointed dictator to hold the comitia (8, 17, 23). In 321, he was consul a second time with T. Veturius Calvinus, and marched against the Samnites, but was defeated near Caudium, and obliged to surrender with his whole army, who were sent under the yoke. As the price of his deliverance and that of the army, he and his colleague and the other commanders swore, in the name of the Republic, to a humiliating peace. The consuls, on their return to Rome, laid down their office after appointing a dictator; and the senate, on the advice of Postumius, resolved that all persons who had sworn to the peace should be given up to the Samnites. Postumius, with the other prisoners, accordingly went to the Samnites, but they refused to accept them. (''Liv.'', 9, 1–10.—''Appian'', ''De Reb. Samn.'', 2–6.—''Cic.'', ''De Off.'', 3, 30; ''Cato'', 12.)—X. A. {{sc|Postumius}} A. {{sc|f.}} L. {{sc|n.}}, was consul B.C. 242 with Lutatius Catulus, who defeated the Carthaginians off the Ægates, and thus brought the first Punic war to an end. Albinus was kept in the city, against his will, by the Pontifex Maximus, because he was Flamen Martialis. (''Liv.'', ''Epit.'', 19; 23, 13.—''Eutrop.'', 2, 27.—''Val. Max.'', 1, 1, § 2.) He was censor in 234. (''Fasti Capitol.'')—XI. L. {{sc|Postumius}} A. {{sc|f.}} A. {{sc|n.}}, apparently a son of the preceding, was consul B.C. 234, and again in 229. In his second consulship he made war upon the Illyrians. (''Eutrop.'', 3, 4.—''Oros.'', 4, 13.—''Dion Cass.'', ''Frag.'', 151.—''Polyb.'', 2, 11, &c., who erroneously calls him ''Aulus'' instead of ''Lucius''.) In 216, the third year of the second Punic war, he was made prætor, and sent into Cisalpine Gaul, and while absent was elected consul the third time for the following year, 215. But he did not live to enter upon his consulship; for he and his army were destroyed by the Boii, in the wood Litana, in Cisalpine Gaul. His head was cut off, and, after being lined with gold, was dedicated to the gods by the Boii, and used as a sacred drinking-vessel. (''Liv.'', 22, 35; 23, 24.—''Polyb.'', 3, 106, 118.—''Cic.'', ''Tusc.'', 1, 37.)—XII. {{sc|Sp. Postumius L. f. A. n.}}, was prætor peregrinus in B.C. 189 (''Liv.'', 37, 47, 50), and consul in 186. In his consulship the senatus consultum was passed, which is still extant, suppressing the worship of Bacchus in Rome, in consequence of the abominable crimes which were committed in connexion with it. (''Liv.'', 39, 6, 11, &c.—''Val. Max.'', 6, 3, § 7.—''Plin.'', ''H. N.'', 33, 10.—''Dict. of Ant.'', p. 366.) He was also augur, and died in 179, at an advanced age. (''Liv.'', 40, 42.—''Cic.'', ''Cato'', 3.)—XIII. {{sc|A. Postumius A. f. A. n.}}, was curule ædile B.C. 187, when he exhibited the Great Games, prætor 185, and consul 180. (''Liv'', 39, 7, 23; 40, 35.) In his consulship he conducted the war against the Ligurians (40, 41). He was censor in 174 with Q. Fulvius. Their censorship was a severe one: they expelled nine members from the senate, and degraded many of equestrian rank. They executed, however, many public works. (''Liv.'', 41, 32; 42, 10.—Comp. ''Cic.'', ''Verr.'', 1, 41.) He was elected, in his censorship, one of the decemviri sacrorum, in the place of L. Cornelius Lentulus. (''Liv.'', 42, 10.) Albinus was engaged in many public missions. In 175, he was sent into Northern Greece to inquire into the truth of the representations of the Dardanians and Thessalians about the Bastarnæ and Perseus. (''Polyb.'', 26, 9.) In 171, he was sent as one of the ambassadors to Crete (''Liv.'', 42, 35); and after the conquest of Macedonia in 168, he was one of the ten commissioners appointed to settle the affairs of the country with Æmilius Paullus (45, 17). Livy not unfrequently calls him Luscus, from which it would seem that he was blind of one eye.—XIV. {{sc|Sp. Postumius A. f. A. n. Albinus Paullulus}}, probably a brother of Nos. XIII. and XV., perhaps obtained the surname of Paullulus, as being small of stature, to distinguish him more accurately from his two brothers. He was prætor in Sicily B.C. 183, and consul 174. (''Liv.'', 39, 45; 41, 26; 43, 2.)—XV. {{sc|L. Postumius A. f. A. n.}}, probably a brother of Nos. XIII. and XIV., was prætor B.C. 180, and obtained the province of farther Spain. His command was prolonged in the following year. After conquering the Vaccæi and Lusitani, he returned to Rome in 178, and obtained a triumph on account of his victories. (''Liv.'', 40, 35, 44, 47, 48, 50; 41, 3, 11.) He was consul in 173, with M. Popillius Lænas; and the war in Liguria was assigned to both consuls. Albinus, however, was first sent into Campania to separate the land of the state from that of private persons; and this business occupied him all the summer, so that he was unable to go into his province. He was the first Roman magistrate who put the allies to any expense in travelling through their territories. (''Liv.'', 41, 33; 42, 1, 9.) The festival of the Floralia, which had been discontinued, was<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1425,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1424",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1424",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1317,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     29,
+     2503,
+     242
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     241,
+     1312,
+     379
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     379,
+     1312,
+     1397
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1397,
+     1308,
+     2472
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2472,
+     1305,
+     3495
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3495,
+     1298,
+     4115
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     242,
+     2503,
+     1077
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     1077,
+     2503,
+     1882
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1293,
+     1882,
+     2503,
+     2953
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1290,
+     2953,
+     2503,
+     3948
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1290,
+     3948,
+     2503,
+     4115
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ZON||ZOS}}",
+   "c1s1": "extraordinary a circumstance, however, would surely have been alluded to by some other writer, had it been",
+   "c1s2": "true. There seems good reason, therefore, to believe it fictitious. (''Encyclop. Metropol.'', div. 2, vol. 1, p. 405, ''seqq''.)\n\n{{sc|Zoĭlus}}, a sophist and grammarian of Amphipolis, who rendered himself known by his severe criticisms on the poems of Homer, for which he received the name of ''Homeromastix'', or the chastiser of Homer, and also on the productions of Plato and other writers. Ælian (''V. H.'', 11, 10) draws a very unfavourable picture of both his character and personal appearance. In all this, however, there is very probably much of exaggeration. Dionysius of Halicarnassus (''Ep. ad Pomp'' ) appears, on the other hand, to praise the man; he ranks him, at least, among those who have censured Plato, not from a feeling of envy or enmity, but a desire for the truth. The age of Zoilus is uncertain. Vitruvius (''Præf.'', ''ad'' lib. 7) refers him to the time of Ptolemy Philadelphus, and is followed by Vossius. Reinesius, however (''Var. Lect.'', 3, 2), and Ionsius",
+   "c1s3": "(''de Script. Hist. Phil.'', c. 9) are opposed to this, because Zoilus is said to have been a hearer of Polycrates, who lived in the time of Socrates. (Consult the remarks of Perizonius on this subject, ''ad Ælian.'', ''V. H.'', ''l. c.'') Some say that Zoilus was stoned to death, or exposed on a cross, by order of Ptolemy, while others maintain that he was burned alive at Smyrna. According to another account, he recited his invectives against Homer at the Olympic games, and was thrown from a rock for his offence. (''Ælian'', ''V. H.'', ''l. c.''—''Longin.'', 9, 4.)\n\n{{sc|Zona}} or {{sc|Zone}}, a city on the Ægean coast of Thrace, near the promontory of Serrhium. It is mentioned by Herodotus (7, 59) and by Hecatæus (''ap. Steph. Byz.''). Here Orpheus sang, and by his strains drew after him both the woods and the beasts that tenanted them. (''Apollon. Rhod.'', 1, 28.)\n\n{{sc|Zonăras}}, a Byzantine historian, who flourished towards the close of the eleventh and the commencement of the twelfth centuries. He held the offices",
+   "c1s4": "originally of Grand Dungarius (commander of the fleet) and chief secretary of the imperial cabinet; but he afterward became a monk, and attached himself to a religious house on Mount Athos, where he died subsequently to A.D. 1118. His ''Annals'', or Chronicle, extend from the creation of the world down to 1118 A.D., the period of the death of Alexis I. They possess a double interest: for more ancient times, he has availed himself, independently of Eutropius and Dio Cassius, of other authors that are lost to us; and at a later period he details events of which he himself was a witness. Though deficient in critical spirit, he has still displayed great good sense in adding nothing of his own to the extracts which he has inserted in his history, except what might serve to unite them together in regular order. There results from this, it is true, a great variety of style in his work, but this is easily pardoned, and the only regret is, that Zonaras had not indicated with more exactness the authors",
+   "c1s5": "whence he drew his materials. The impartiality of the writer is worthy of praise. This work is found in the collections of the Byzantine Historians.—Zonaras was the author also of a Glossary or Lexicon, in the manner of Hesychius and Suidas. It was published",
+   "c2s1": "by Tittman, in 1808, at the Leipzig press, along with the Lexicon of Photius, in 3 vols. 4to, the first two volumes being devoted to the Lexicon of Zonaras. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 288.)\n\n{{sc|Zopy̆rus}}, a Persian, son of Megabyzus, who gained possession of Babylon for Darius Hystaspis by a stratagem similar to that by which Sextus Tarquinius gained Gabii for his father. (''Vid.'' Tarquinius III.—''Herod.'', 3, 154, ''seqq.'')\n\n{{sc|Zoroaster}}, a celebrated reformer of the Magian religion, whose era is altogether uncertain. In what points his doctrines may have differed from those of the preceding period is an obscure and difficult question. It seems certain, however, that the code of sacred laws which he introduced, founded, or at least",
+   "c2s2": "enlarged, the authority and influence of the Magian caste. Its members became the keepers and expounders of the holy books, the teachers and counsellors of the king, the oracles from whom he learned the Divine will and the secrets of futurity, the mediators who obtained for him the favour of Heaven, or propitiated its anger. According to Hyde, Prideaux, and many others of the learned, Zoroaster was the same with the Zerdusht of the Persians, who was a great patriarch of the Magi, and lived between the beginning of the reign of Cyrus and the latter end of that of Darius Hystaspis. This, however, seems too late a date.—The so-called “''Oracles of Zoroaster''” have been frequently published. (Consult, on this whole subject, the very learned and able remarks of Parisot, ''Biogr. Univ.'',",
+   "c2s3": "vol. 52, p. 434, ''seqq.'', and also Rhode, ''die heilige Sage'', &c., ''der Baktrer'', ''Meder'', &c., p. 112, ''seqq.'')\n\n{{sc|Zosĭmus}}, I. a Greek historian, who appears to have flourished between A.D. 430 and 591. He was a public functionary at Constantinople. Zosimus wrote a history of the Roman emperors from the age of Augustus down to his own time. His object in writing this was to trace the causes which led to the downfall of the Roman empire, and among these he ranks the introduction of Christianity. There are many reasons which induce the belief that the work of Zosimus was not published in his lifetime, one of the strongest of which is the boldness with which he speaks of the Christian emperors. It is probable that he intended to continue the work to his own times, a design which his death prevented. A certain negligence of style, which indicates the absence of a revision on the part of the author, strongly countenances this supposition. The best editions of Zosimus have been that of Cellarius, 8vo, ''Jenæ'', 1728, and that of Reitemier. 8vo,",
+   "c2s4": "''Lips.'', 1784. The best edition now, however, is that by Bekker in the Corpus Byz. Hist., ''Bonn'', 1837, 8vo.—II. A native of Panopolis, in Egypt, who wrote, according to Suidas, a work on Chemistry (Χυμευτικά), in 28 books. The Paris and Vienna MSS. contain various detached treatises of this writer, which formed part, in all likelihood, of this voluminous production; such as a dissertation on the sacred and divine art of forming gold and silver, &c. There exist also five other works of this same writer, such as “''On the Art of making Beer''” (περὶ ζύθων ποιήσεως), &c. An edition of this last-mentioned work was published in 1814, by Grüner, ''Solisbac.'', 8vo. (''Hoffman'', ''Lex. Bibliogr.'', vol. 3, p. 830.—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 210.)",
+   "c2s5": "placed in Celtiberia, between Laminium and . . . east of Arcadia. The war of Sertorius caused . . . subsequently by Spain with . . ."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 13728,
+    "output_tokens": 3210,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ZON||ZOS}}</noinclude>extraordinary a circumstance, however, would surely have been alluded to by some other writer, had it been true. There seems good reason, therefore, to believe it fictitious. (''Encyclop. Metropol.'', div. 2, vol. 1, p. 405, ''seqq''.)\n\n{{sc|Zoĭlus}}, a sophist and grammarian of Amphipolis, who rendered himself known by his severe criticisms on the poems of Homer, for which he received the name of ''Homeromastix'', or the chastiser of Homer, and also on the productions of Plato and other writers. Ælian (''V. H.'', 11, 10) draws a very unfavourable picture of both his character and personal appearance. In all this, however, there is very probably much of exaggeration. Dionysius of Halicarnassus (''Ep. ad Pomp'' ) appears, on the other hand, to praise the man; he ranks him, at least, among those who have censured Plato, not from a feeling of envy or enmity, but a desire for the truth. The age of Zoilus is uncertain. Vitruvius (''Præf.'', ''ad'' lib. 7) refers him to the time of Ptolemy Philadelphus, and is followed by Vossius. Reinesius, however (''Var. Lect.'', 3, 2), and Ionsius (''de Script. Hist. Phil.'', c. 9) are opposed to this, because Zoilus is said to have been a hearer of Polycrates, who lived in the time of Socrates. (Consult the remarks of Perizonius on this subject, ''ad Ælian.'', ''V. H.'', ''l. c.'') Some say that Zoilus was stoned to death, or exposed on a cross, by order of Ptolemy, while others maintain that he was burned alive at Smyrna. According to another account, he recited his invectives against Homer at the Olympic games, and was thrown from a rock for his offence. (''Ælian'', ''V. H.'', ''l. c.''—''Longin.'', 9, 4.)\n\n{{sc|Zona}} or {{sc|Zone}}, a city on the Ægean coast of Thrace, near the promontory of Serrhium. It is mentioned by Herodotus (7, 59) and by Hecatæus (''ap. Steph. Byz.''). Here Orpheus sang, and by his strains drew after him both the woods and the beasts that tenanted them. (''Apollon. Rhod.'', 1, 28.)\n\n{{sc|Zonăras}}, a Byzantine historian, who flourished towards the close of the eleventh and the commencement of the twelfth centuries. He held the offices originally of Grand Dungarius (commander of the fleet) and chief secretary of the imperial cabinet; but he afterward became a monk, and attached himself to a religious house on Mount Athos, where he died subsequently to A.D. 1118. His ''Annals'', or Chronicle, extend from the creation of the world down to 1118 A.D., the period of the death of Alexis I. They possess a double interest: for more ancient times, he has availed himself, independently of Eutropius and Dio Cassius, of other authors that are lost to us; and at a later period he details events of which he himself was a witness. Though deficient in critical spirit, he has still displayed great good sense in adding nothing of his own to the extracts which he has inserted in his history, except what might serve to unite them together in regular order. There results from this, it is true, a great variety of style in his work, but this is easily pardoned, and the only regret is, that Zonaras had not indicated with more exactness the authors whence he drew his materials. The impartiality of the writer is worthy of praise. This work is found in the collections of the Byzantine Historians.—Zonaras was the author also of a Glossary or Lexicon, in the manner of Hesychius and Suidas. It was published by Tittman, in 1808, at the Leipzig press, along with the Lexicon of Photius, in 3 vols. 4to, the first two volumes being devoted to the Lexicon of Zonaras. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 288.)\n\n{{sc|Zopy̆rus}}, a Persian, son of Megabyzus, who gained possession of Babylon for Darius Hystaspis by a stratagem similar to that by which Sextus Tarquinius gained Gabii for his father. (''Vid.'' Tarquinius III.—''Herod.'', 3, 154, ''seqq.'')\n\n{{sc|Zoroaster}}, a celebrated reformer of the Magian religion, whose era is altogether uncertain. In what points his doctrines may have differed from those of the preceding period is an obscure and difficult question. It seems certain, however, that the code of sacred laws which he introduced, founded, or at least enlarged, the authority and influence of the Magian caste. Its members became the keepers and expounders of the holy books, the teachers and counsellors of the king, the oracles from whom he learned the Divine will and the secrets of futurity, the mediators who obtained for him the favour of Heaven, or propitiated its anger. According to Hyde, Prideaux, and many others of the learned, Zoroaster was the same with the Zerdusht of the Persians, who was a great patriarch of the Magi, and lived between the beginning of the reign of Cyrus and the latter end of that of Darius Hystaspis. This, however, seems too late a date.—The so-called “''Oracles of Zoroaster''” have been frequently published. (Consult, on this whole subject, the very learned and able remarks of Parisot, ''Biogr. Univ.'', vol. 52, p. 434, ''seqq.'', and also Rhode, ''die heilige Sage'', &c., ''der Baktrer'', ''Meder'', &c., p. 112, ''seqq.'')\n\n{{sc|Zosĭmus}}, I. a Greek historian, who appears to have flourished between A.D. 430 and 591. He was a public functionary at Constantinople. Zosimus wrote a history of the Roman emperors from the age of Augustus down to his own time. His object in writing this was to trace the causes which led to the downfall of the Roman empire, and among these he ranks the introduction of Christianity. There are many reasons which induce the belief that the work of Zosimus was not published in his lifetime, one of the strongest of which is the boldness with which he speaks of the Christian emperors. It is probable that he intended to continue the work to his own times, a design which his death prevented. A certain negligence of style, which indicates the absence of a revision on the part of the author, strongly countenances this supposition. The best editions of Zosimus have been that of Cellarius, 8vo, ''Jenæ'', 1728, and that of Reitemier. 8vo, ''Lips.'', 1784. The best edition now, however, is that by Bekker in the Corpus Byz. Hist., ''Bonn'', 1837, 8vo.—II. A native of Panopolis, in Egypt, who wrote, according to Suidas, a work on Chemistry (Χυμευτικά), in 28 books. The Paris and Vienna MSS. contain various detached treatises of this writer, which formed part, in all likelihood, of this voluminous production; such as a dissertation on the sacred and divine art of forming gold and silver, &c. There exist also five other works of this same writer, such as “''On the Art of making Beer''” (περὶ ζύθων ποιήσεως), &c. An edition of this last-mentioned work was published in 1814, by Grüner, ''Solisbac.'', 8vo. (''Hoffman'', ''Lex. Bibliogr.'', vol. 3, p. 830.—''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 210.) placed in Celtiberia, between Laminium and . . . east of Arcadia. The war of Sertorius caused . . . subsequently by Spain with . . .<noinclude><references/></noinclude>"
+}

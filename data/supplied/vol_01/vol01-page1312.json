@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1312,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1311",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1311",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1339,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     52,
+     56,
+     2632,
+     153
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     153,
+     1429,
+     1146
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     1146,
+     1422,
+     1904
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     1904,
+     1415,
+     2822
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     2822,
+     1408,
+     3575
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     52,
+     3575,
+     1405,
+     4321
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     153,
+     2632,
+     883
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     883,
+     2632,
+     1851
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     1851,
+     2632,
+     2607
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2607,
+     2632,
+     3470
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     3470,
+     2632,
+     4321
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TAURUS.||TEA}}",
+   "c1s1": "casus, that of the Moschian mountains, runs in a southern direction and joins the Taurus. Modern accounts represent this junction as not very marked. Strabo, who was born on the spot, and who had travelled as far as Armenia, considers the entire centre of Asia Minor, together with all Armenia, Media, and Gordyene, or ''Koordistan'', as a very elevated country, crowned with several chains of mountains, all of which are so closely joined together that they may be regarded as one. “Armenia and Media,” says he, “are situated upon Taurus.” This plateau seems also to comprehend Koordistan, and the branches which it sends out extend into Persia as far as the great desert of Kerman on one side, and towards the sources of the Gihon and the Indus on the other. By thus considering the vast Taurus of the ancients as an upland plain, and not as a chain, the testimonies of Strabo and Pliny may be reconciled with the accounts of modern travellers.",
+   "c1s2": "Two chains of mountains are detached from the plateau of Armenia to enter the peninsula of Asia; the one first confines and then crosses the channel of the Euphrates near Samosata; the other borders the Pontus Euxinus, leaving only narrow plains between it and that sea. These two chains, one of which is in part the Anti-Taurus, and the other the Paryadres of the ancients, or the mountain ''Tcheldir'' or ''Keldir'' of the moderns, are united to the west of the Euphrates, between the towns of ''Siwas'', ''Tocas'', and ''Kaisarieh'', by means of the chain of Argæus, now named ''Argeh-Dag'', whose summit is covered with perpetual snows, a circumstance which, under so low a latitude, shows an elevation of from 9 to 10,000 feet. The centre of",
+   "c1s3": "Asia resembles a terrace supported on all sides by chains of mountains. The chain which, breaking off at once from Mount Argæus and from Anti-Taurus, bounds the ancient Cilicia to the north, is more particularly known by the name of Taurus, a name which in several languages appears to have one common root, and simply signifies ''mountain.'' The elevation of this chain must be considerable, since Cicero affirms that it was impassable to armies before the month of June, on account of the snow. Diodorus details the frightful ravines and precipices which it was necessary to cross in going from Cilicia into Cappadocia. Modern travellers, who have crossed more to the west of this chain, now called ''Alah-Dag'', represent it as similar to that of the Apeninnes and Mount Hæmus. It sends off to the west several branches, some of which terminate on the shores of the Mediterranean, as the Cra-",
+   "c1s4": "gus, and the Masicystes of the ancients, in Lycia; the others, greatly inferior in elevation, extend to the coasts of the Archipelago opposite the islands of Cos and Rhodes. To the east, Mount Amanus, now the ''Alma-Dag'', a detached branch of the Taurus, separates Cilicia from Syria, having only two narrow passes, the one towards the Euphrates, the other close by the sea; the first answers to the Pylæ Amanicæ of the ancients, the other to the Pylæ Syriæ. Two other chains of mountains are sent off from the western part of the central plateau. The one is the ''Baba-Dag'' of the moderns, which formed the Tmolus, the Messogis, and the Sipylus of the ancients, and which terminates towards the islands of",
+   "c1s5": "Samos and Chios; the other, extending in a northwest direction, presents more elevated summits, among which are the celebrated Ida and the Mysian Olympus. Lastly, the northern side of the plateau is propelled towards the Euxine, and gives rise to the chain of the Olgassus, now ''Elkas-Dag'', a chain which fills with its branches all the chain between the Sangarius and the Halys. Throughout the range of mountains just described, limestone rocks appear to predominate. (''Malte-Brun'', ''Geogr.'', vol. 2, p. 64, ''seqq.'')—II. A mountain and promontory on the eastern coast of Sicily, near which Tauromenium was built. It is now ''Capo di S. Croce.'' (''Vid.'' Tauromenium.)—III. Sta-",
+   "c2s1": "tilius Taurus, a friend of Agrippa’s, conquered Lepidus in Sicily, and gained also many victories in Africa, for which he obtained triumphal honours (B.C. 26). He was twice consul; and is said also to have built the first durable amphitheatre of stone, at the desire of Augustus.—IV. Statilius Taurus, was proconsul of Africa A.D. 53, in the reign of Claudius. On his return, Agrippina, who was anxious to get possession of his fine gardens, induced Tarquitius, who had been his lieutenant in Africa, to accuse him of extortion, and also of having practised magic rites. Taurus, indignant at the charge, would not wait for the decision of the senate, but destroyed himself.",
+   "c2s2": "¶\n{{sc|Taygĕtus}}, or, in the plural form, {{sc|Taygĕta}} (-''orum''), part of a lofty ridge of mountains, which, traversing the whole of Laconia from the Arcadian frontier, terminates in the sea at the Promontory of Tænarus. Its elevation was said to be so great as to command a view of the whole Peloponnesus, as may be seen from a fragment of the Cyprian verses preserved by the scholiast on Pindar. (''Nem.'', 10, 113.) This great mountain abounded with various kinds of beasts for the chase, and supplied also the celebrated race of hounds, so much valued by the ancients on account of their sagacity and keenness of scent. It also furnished a beautiful green marble much esteemed by the Romans. (''Strabo'', 367.—''Plin.'', 37, 18.) In the terrible earthquake which desolated Laconia before the Peloponnesian war, it is related that immense masses of rock, detaching themselves from the mountain, caused dreadful devastation in their fall, which is said",
+   "c2s3": "to have been foretold by Anaximander of Miletus. (''Plin.'', 2, 79.—''Strabo'', 367.) The principal summit of Taÿgetus, named Taletum, rose above Bryseæ. It was dedicated to the sun, and sacrifices of horses were there offered to that planet. This point is probably the same now called St. Elias. (''Cramer’s Anc. Greece'', vol. 3, p. 216.) “From the western side of the plain,” observes Mr. Dodwell, “rise the grand and abrupt precipices of Taÿgetus, which is broken into many summits. The bases also of the mountain are formed by several projections distinct from each other, which branch into the plain, and hence produce that rich assemblage and luxuriant multiplicity of lines, and tints, and shades, which render it the finest",
+   "c2s4": "locality in Greece. All the plains and mountains that I have seen are surpassed in the variety of their combinations and in the beauty of their appearance by the plain of Lacedæmon and Mount Taÿgetus. The landscape may be exceeded in the dimensions of its objects, but what can exceed it in beauty of form and richness of colouring?—The mountain chain runs in a direction nearly north and south, uniting towards the north with the chain of Lycæon. Its western side rises from the Messenian Gulf, and its eastern foot bounds the level plain of Amyclæ, from which it rises abruptly. It is visible from Zante, which, in a straight line, is distant from it at least eighty-four miles. The northern crevices are covered with snow during the whole of the year. Its outline, particularly as seen from the north, is of a more serrated form than the",
+   "c2s5": "other Grecian mountains. It has five principal summits, whence it derived the modern name of ''Pentedactylus'', as it was designated by Constantine Porphyrogenitus. In winter it is covered with snow, which renders the vicinity extremely cold. In summer it reflects a powerful heat upon the Spartan plain, from which it keeps the salubrious visits of the western winds, and thus makes it one of the hottest places in Greece, and subjects the inhabitants to fevers.” (''Dodwell’s Tour'', vol. 2, p. 410.)—Compare the account of Colonel Leake (''Travels in the Morea'', vol. 1, p. 84, 191, &c.).\n\n{{sc|Teānum}}, I. Apulicum, a city of Apulia, on the right bank of the river Frento (''Fortore''). The appellation of Apulicum was added to distinguish it from the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14789,
+    "output_tokens": 3451,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TAURUS.||TEA}}</noinclude>casus, that of the Moschian mountains, runs in a southern direction and joins the Taurus. Modern accounts represent this junction as not very marked. Strabo, who was born on the spot, and who had travelled as far as Armenia, considers the entire centre of Asia Minor, together with all Armenia, Media, and Gordyene, or ''Koordistan'', as a very elevated country, crowned with several chains of mountains, all of which are so closely joined together that they may be regarded as one. “Armenia and Media,” says he, “are situated upon Taurus.” This plateau seems also to comprehend Koordistan, and the branches which it sends out extend into Persia as far as the great desert of Kerman on one side, and towards the sources of the Gihon and the Indus on the other. By thus considering the vast Taurus of the ancients as an upland plain, and not as a chain, the testimonies of Strabo and Pliny may be reconciled with the accounts of modern travellers. Two chains of mountains are detached from the plateau of Armenia to enter the peninsula of Asia; the one first confines and then crosses the channel of the Euphrates near Samosata; the other borders the Pontus Euxinus, leaving only narrow plains between it and that sea. These two chains, one of which is in part the Anti-Taurus, and the other the Paryadres of the ancients, or the mountain ''Tcheldir'' or ''Keldir'' of the moderns, are united to the west of the Euphrates, between the towns of ''Siwas'', ''Tocas'', and ''Kaisarieh'', by means of the chain of Argæus, now named ''Argeh-Dag'', whose summit is covered with perpetual snows, a circumstance which, under so low a latitude, shows an elevation of from 9 to 10,000 feet. The centre of Asia resembles a terrace supported on all sides by chains of mountains. The chain which, breaking off at once from Mount Argæus and from Anti-Taurus, bounds the ancient Cilicia to the north, is more particularly known by the name of Taurus, a name which in several languages appears to have one common root, and simply signifies ''mountain.'' The elevation of this chain must be considerable, since Cicero affirms that it was impassable to armies before the month of June, on account of the snow. Diodorus details the frightful ravines and precipices which it was necessary to cross in going from Cilicia into Cappadocia. Modern travellers, who have crossed more to the west of this chain, now called ''Alah-Dag'', represent it as similar to that of the Apeninnes and Mount Hæmus. It sends off to the west several branches, some of which terminate on the shores of the Mediterranean, as the Cragus, and the Masicystes of the ancients, in Lycia; the others, greatly inferior in elevation, extend to the coasts of the Archipelago opposite the islands of Cos and Rhodes. To the east, Mount Amanus, now the ''Alma-Dag'', a detached branch of the Taurus, separates Cilicia from Syria, having only two narrow passes, the one towards the Euphrates, the other close by the sea; the first answers to the Pylæ Amanicæ of the ancients, the other to the Pylæ Syriæ. Two other chains of mountains are sent off from the western part of the central plateau. The one is the ''Baba-Dag'' of the moderns, which formed the Tmolus, the Messogis, and the Sipylus of the ancients, and which terminates towards the islands of Samos and Chios; the other, extending in a northwest direction, presents more elevated summits, among which are the celebrated Ida and the Mysian Olympus. Lastly, the northern side of the plateau is propelled towards the Euxine, and gives rise to the chain of the Olgassus, now ''Elkas-Dag'', a chain which fills with its branches all the chain between the Sangarius and the Halys. Throughout the range of mountains just described, limestone rocks appear to predominate. (''Malte-Brun'', ''Geogr.'', vol. 2, p. 64, ''seqq.'')—II. A mountain and promontory on the eastern coast of Sicily, near which Tauromenium was built. It is now ''Capo di S. Croce.'' (''Vid.'' Tauromenium.)—III. Statilius Taurus, a friend of Agrippa’s, conquered Lepidus in Sicily, and gained also many victories in Africa, for which he obtained triumphal honours (B.C. 26). He was twice consul; and is said also to have built the first durable amphitheatre of stone, at the desire of Augustus.—IV. Statilius Taurus, was proconsul of Africa A.D. 53, in the reign of Claudius. On his return, Agrippina, who was anxious to get possession of his fine gardens, induced Tarquitius, who had been his lieutenant in Africa, to accuse him of extortion, and also of having practised magic rites. Taurus, indignant at the charge, would not wait for the decision of the senate, but destroyed himself.\n\n{{sc|Taygĕtus}}, or, in the plural form, {{sc|Taygĕta}} (-''orum''), part of a lofty ridge of mountains, which, traversing the whole of Laconia from the Arcadian frontier, terminates in the sea at the Promontory of Tænarus. Its elevation was said to be so great as to command a view of the whole Peloponnesus, as may be seen from a fragment of the Cyprian verses preserved by the scholiast on Pindar. (''Nem.'', 10, 113.) This great mountain abounded with various kinds of beasts for the chase, and supplied also the celebrated race of hounds, so much valued by the ancients on account of their sagacity and keenness of scent. It also furnished a beautiful green marble much esteemed by the Romans. (''Strabo'', 367.—''Plin.'', 37, 18.) In the terrible earthquake which desolated Laconia before the Peloponnesian war, it is related that immense masses of rock, detaching themselves from the mountain, caused dreadful devastation in their fall, which is said to have been foretold by Anaximander of Miletus. (''Plin.'', 2, 79.—''Strabo'', 367.) The principal summit of Taÿgetus, named Taletum, rose above Bryseæ. It was dedicated to the sun, and sacrifices of horses were there offered to that planet. This point is probably the same now called St. Elias. (''Cramer’s Anc. Greece'', vol. 3, p. 216.) “From the western side of the plain,” observes Mr. Dodwell, “rise the grand and abrupt precipices of Taÿgetus, which is broken into many summits. The bases also of the mountain are formed by several projections distinct from each other, which branch into the plain, and hence produce that rich assemblage and luxuriant multiplicity of lines, and tints, and shades, which render it the finest locality in Greece. All the plains and mountains that I have seen are surpassed in the variety of their combinations and in the beauty of their appearance by the plain of Lacedæmon and Mount Taÿgetus. The landscape may be exceeded in the dimensions of its objects, but what can exceed it in beauty of form and richness of colouring?—The mountain chain runs in a direction nearly north and south, uniting towards the north with the chain of Lycæon. Its western side rises from the Messenian Gulf, and its eastern foot bounds the level plain of Amyclæ, from which it rises abruptly. It is visible from Zante, which, in a straight line, is distant from it at least eighty-four miles. The northern crevices are covered with snow during the whole of the year. Its outline, particularly as seen from the north, is of a more serrated form than the other Grecian mountains. It has five principal summits, whence it derived the modern name of ''Pentedactylus'', as it was designated by Constantine Porphyrogenitus. In winter it is covered with snow, which renders the vicinity extremely cold. In summer it reflects a powerful heat upon the Spartan plain, from which it keeps the salubrious visits of the western winds, and thus makes it one of the hottest places in Greece, and subjects the inhabitants to fevers.” (''Dodwell’s Tour'', vol. 2, p. 410.)—Compare the account of Colonel Leake (''Travels in the Morea'', vol. 1, p. 84, 191, &c.).\n\n{{sc|Teānum}}, I. Apulicum, a city of Apulia, on the right bank of the river Frento (''Fortore''). The appellation of Apulicum was added to distinguish it from the<noinclude><references/></noinclude>"
+}

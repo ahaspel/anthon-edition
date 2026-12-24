@@ -1,0 +1,227 @@
+{
+ "volume": 1,
+ "page_number": 1455,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1454",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1454",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.0,
+  "column_width": 429,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     68,
+     0,
+     2532,
+     91
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     68,
+     91,
+     1127,
+     126
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     68,
+     126,
+     1127,
+     1515
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1127,
+     89,
+     2532,
+     1092
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1127,
+     1092,
+     2532,
+     1515
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     68,
+     1515,
+     2532,
+     1623
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     68,
+     1623,
+     1371,
+     2000
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1371,
+     1623,
+     2532,
+     2000
+    ]
+   },
+   {
+    "name": "c0s2",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     68,
+     2000,
+     2532,
+     2098
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     68,
+     2098,
+     1364,
+     2473
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     2098,
+     2532,
+     2473
+    ]
+   },
+   {
+    "name": "c0s3",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     68,
+     2473,
+     2532,
+     2546
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "",
+   "c1s2": "",
+   "c2s1": "",
+   "c2s2": "",
+   "c0s1": "{{c|AN}}\n\n{{c|ESSAY}}\n\n{{c|ON THE}}",
+   "c1s3": "",
+   "c2s3": "",
+   "c0s2": "{{c|MEASURES, WEIGHTS, AND MONEYS}}\n\n{{c|OF THE}}",
+   "c1s4": "",
+   "c2s4": "",
+   "c0s3": "{{c|GREEKS AND ROMANS.}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    1342,
+    1237,
+    1455,
+    1291
+   ],
+   [
+    898,
+    1512,
+    1887,
+    1626
+   ],
+   [
+    1282,
+    1797,
+    1503,
+    1833
+   ],
+   [
+    234,
+    1997,
+    2539,
+    2096
+   ],
+   [
+    1276,
+    2273,
+    1497,
+    2309
+   ],
+   [
+    695,
+    2470,
+    2072,
+    2560
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 122,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 8745,
+    "output_tokens": 2304,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" /></noinclude>{{nop}}\n\n{{c|AN}}\n\n{{c|ESSAY}}\n\n{{c|ON THE}}\n\n\n\n{{c|MEASURES, WEIGHTS, AND MONEYS}}\n\n{{c|OF THE}}\n\n\n\n{{c|GREEKS AND ROMANS.}}<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1171,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1170",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1170",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2587,
+     199
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     193,
+     1390,
+     971
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     971,
+     1389,
+     1989
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1989,
+     1390,
+     3009
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3009,
+     1390,
+     3439
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3439,
+     1394,
+     4349
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     199,
+     2587,
+     546
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     546,
+     2587,
+     1560
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     1560,
+     2587,
+     2638
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     2638,
+     2587,
+     3595
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     3595,
+     2587,
+     4349
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PYT||PYTHAGORAS.}}",
+   "c1s1": "said to deserve the sarcastic remark of Antigonus, who compared him to a gambler, “who makes many good throws, but never seems to know when he has the best of the game.” (''Plut.'', ''Vit. Pyrrh.''—''Encyclop. Metropol.'', div. 2, vol. 1, p. 667.)\n\n{{sc|Pythagŏras}}, a celebrated philosopher of Samos. Great uncertainty exists as to the year when he was born. Some, as, for example, La Nauze and Freret, make it to have been the first year of the 43d Olympiad. Bentley is in favour of the fourth year of the same Olympiad, Meiner contends for the second of the 49th, Dodwell for the fourth of the 52d. There is a difference of sixty-three years between the extremes of these dates. Some authors assert that all which",
+   "c1s2": "can be stated with any degree of certainty is, that seventy-five or eighty-five years of the life of Pythagoras (for even the duration of his life is a subject of controversy) fall within the one hundred and forty-two years that elapsed between A.C. 608 and A.C. 466. Visconti gives the preference to Eusebius, who, in fixing the death of Pythagoras in the 496th year B.C., expresses his doubts respecting the advanced age to which the philosopher is said to have attained. By his mother’s side he is said to have been connected with one of the oldest families in the island. But his father, Mnesarchus, was generally believed to have been a foreigner, and not of purely Greek origin, though it was disputed whether he was a Phœnician, or belonged to the Tyrrhenian Pelasgians of Lemnos or Imbros, and to a branch, therefore, of the Pelasgian race. If we dismiss the tales of Iamblichus concerning the early wisdom, gravity, and temperance of Pythagoras, which are said to have been such as to have filled all men",
+   "c1s3": "with admiration, to have commanded respect and reverence from gray hairs, and even to have led many to assert that he was the son of God (''Iamb.'', ''Vit. Pyth.'', n. 6), we meet with no other credible particulars of his childhood and early education, but that he was first instructed in his own country by Creophilus, and afterward by Pherecydes in the island of Scyros. (''Thirlwall’s Greece.'' vol. 2, p. 140, ''in notis.'') When he had paid the honours to his preceptor, for whom he appears to have entertained a high respect, he returned to Samos, and again studied under the direction of his first master. Much is said by Iamblichus and other later biographers of Pythagoras’s early journey into Ionia, and his visits to Thales and Anaximander; but we find no ancient account of his journey, nor any traces of its effects on his doctrine, which differs essentially from that of the Ionic school. On his way to Egypt, Iamblichus asserts that he visited Phœnicia, and conversed with the descendants of Mochus and",
+   "c1s4": "other priests of that country, and was initiated into their peculiar mysteries. And it may seem not entirely improbable that he might wish to be farther acquainted with the Phœnician philosophy, of which he had doubtless heard a general report from his father, who was probably of Phœnician origin. But it is certainly a fiction of the Alexandrean school that Pythagoras received his doctrines of numbers from the Phœ-",
+   "c1s5": "nicians, for their knowledge of numbers extended no farther than to the practical science of arithmetic. In Egypt, Pythagoras was introduced, by the recommendation of Polycrates, tyrant of Samos, to Amasis, king of Egypt, a great patron of learned men, particularly those of Greece, that he might the more easily obtain access to the colleges of the priests. The king himself could scarcely, with all his authority, prevail upon the priests to admit a stranger to the knowledge of their sacred mysteries. The college of Heliopolis, to whom the king’s instructions were sent, referred Pythagoras to the college of Memphis, as of greater antiquity; from Memphis he was dismissed, under the same pretence, to Thebes. The Theban priests, not daring to reject the royal mandate, yet loth to comply with it, prescribed Pythagoras many severe and troub-",
+   "c2s1": "lesome preliminary ceremonies, among which was that of circumcision, hoping thereby to discourage him from prosecuting his design. Pythagoras, however, executed all their injunctions with such wonderful patience and perseverance, that he obtained their entire confidence, and was instructed in their most recondite",
+   "c2s2": "doctrine. He passed twenty-two years in Egypt. During this time he made himself perfectly master of the three kinds of writing which were used in that country, the epistolary, the hieroglyphic, and the symbolical; and, having obtained access to their most learned men, in every celebrated college of priests, he became intimately conversant with their ancient records, and gained an accurate knowledge of their doctrines concerning the origin of things, with their astronomy and geometry, and, in short, with Egyptian learning in its whole extent. To his stay in Egypt he was most likely indebted, not so much for any positive knowledge or definite opinion, as for hints which roused his curiosity, and impressions which decided the bias of his mind. In the science of the Egyptians he perhaps found little to borrow; but in their political and religious institutions he saw a mighty engine, such as he might wish to wield for nobler purposes. Many writers who flourished after the commencement of the",
+   "c2s3": "Christian era, both pagan and Christian, have related that Pythagoras, immediately after he left Egypt, visited the Persian and Chaldæan Magi, and travelled so far into the East as to converse with the Indian Gymnosophists. The occasion of this journey is thus related by Iamblichus: “After spending twenty-two years in Egypt, he was conveyed by the victorious army of Cambyses, among a numerous train of captives, to Babylon, where he made himself perfectly acquainted with the learning and philosophy of the East; and, after the expiration of twelve years, when he was in the sixtieth year of his age, he returned to Samos.” Cicero, Eusebius, Lactantius, and Valerius Maximus, though they say nothing of the captivity, agree that he visited the Persian Magi. Some have even maintained that in this journey he attended upon the instructions of the celebrated Zoroaster; while others, who have placed the life of Zoroaster in an earlier period than that of Pythagoras, have asserted that the latter conversed with certain Jewish priests, who were at",
+   "c2s4": "that time in captivity at Babylon, and by this means become intimately acquainted with the Jewish laws and customs. After all, however, there is great reason to suspect the truth of the whole narrative of Pythagoras’s journey into the East; for the relation is encumbered with inextricable chronological difficulties. The whole proof of the reality of this expedition rests either upon the evidence of certain Alexandrean Platonists, who were desirous of exalting as much as possible the reputation of those ancient philosophers to whom they looked back as the first oracles of wisdom; or upon that of certain Jewish and Christian writers, who were willing to credit every tale which might seem to render it probable that the Pythagorean doctrine was derived from the Oriental philosophers, and ultimately from the Hebrew Scriptures. It seems, therefore, on the whole, most reasonable to look upon the story of his eastern journey as a mere fiction, and to",
+   "c2s5": "conclude that Pythagoras never passed over from Egypt to the East, but returned thence immediately to Samos. Pythagoras, on his return to his native island, was desirous that his fellow-citizens should reap the benefit of his travels and studies, and for this purpose attempted to institute a school for their instruction in the elements of science, but chose to adopt the Egyptian mode of teaching, and communicate his doctrines under a symbolical form. His attempt was unsuccessful. He then visited in succession Delos, Crete, Sparta, Elis (being present at the Olympic games celebrated in the latter district), and finally Phlius in Achaia, the residence of Leon, king"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15091,
+    "output_tokens": 3479,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PYT||PYTHAGORAS.}}</noinclude>said to deserve the sarcastic remark of Antigonus, who compared him to a gambler, “who makes many good throws, but never seems to know when he has the best of the game.” (''Plut.'', ''Vit. Pyrrh.''—''Encyclop. Metropol.'', div. 2, vol. 1, p. 667.)\n\n{{sc|Pythagŏras}}, a celebrated philosopher of Samos. Great uncertainty exists as to the year when he was born. Some, as, for example, La Nauze and Freret, make it to have been the first year of the 43d Olympiad. Bentley is in favour of the fourth year of the same Olympiad, Meiner contends for the second of the 49th, Dodwell for the fourth of the 52d. There is a difference of sixty-three years between the extremes of these dates. Some authors assert that all which can be stated with any degree of certainty is, that seventy-five or eighty-five years of the life of Pythagoras (for even the duration of his life is a subject of controversy) fall within the one hundred and forty-two years that elapsed between A.C. 608 and A.C. 466. Visconti gives the preference to Eusebius, who, in fixing the death of Pythagoras in the 496th year B.C., expresses his doubts respecting the advanced age to which the philosopher is said to have attained. By his mother’s side he is said to have been connected with one of the oldest families in the island. But his father, Mnesarchus, was generally believed to have been a foreigner, and not of purely Greek origin, though it was disputed whether he was a Phœnician, or belonged to the Tyrrhenian Pelasgians of Lemnos or Imbros, and to a branch, therefore, of the Pelasgian race. If we dismiss the tales of Iamblichus concerning the early wisdom, gravity, and temperance of Pythagoras, which are said to have been such as to have filled all men with admiration, to have commanded respect and reverence from gray hairs, and even to have led many to assert that he was the son of God (''Iamb.'', ''Vit. Pyth.'', n. 6), we meet with no other credible particulars of his childhood and early education, but that he was first instructed in his own country by Creophilus, and afterward by Pherecydes in the island of Scyros. (''Thirlwall’s Greece.'' vol. 2, p. 140, ''in notis.'') When he had paid the honours to his preceptor, for whom he appears to have entertained a high respect, he returned to Samos, and again studied under the direction of his first master. Much is said by Iamblichus and other later biographers of Pythagoras’s early journey into Ionia, and his visits to Thales and Anaximander; but we find no ancient account of his journey, nor any traces of its effects on his doctrine, which differs essentially from that of the Ionic school. On his way to Egypt, Iamblichus asserts that he visited Phœnicia, and conversed with the descendants of Mochus and other priests of that country, and was initiated into their peculiar mysteries. And it may seem not entirely improbable that he might wish to be farther acquainted with the Phœnician philosophy, of which he had doubtless heard a general report from his father, who was probably of Phœnician origin. But it is certainly a fiction of the Alexandrean school that Pythagoras received his doctrines of numbers from the Phœnicians, for their knowledge of numbers extended no farther than to the practical science of arithmetic. In Egypt, Pythagoras was introduced, by the recommendation of Polycrates, tyrant of Samos, to Amasis, king of Egypt, a great patron of learned men, particularly those of Greece, that he might the more easily obtain access to the colleges of the priests. The king himself could scarcely, with all his authority, prevail upon the priests to admit a stranger to the knowledge of their sacred mysteries. The college of Heliopolis, to whom the king’s instructions were sent, referred Pythagoras to the college of Memphis, as of greater antiquity; from Memphis he was dismissed, under the same pretence, to Thebes. The Theban priests, not daring to reject the royal mandate, yet loth to comply with it, prescribed Pythagoras many severe and troublesome preliminary ceremonies, among which was that of circumcision, hoping thereby to discourage him from prosecuting his design. Pythagoras, however, executed all their injunctions with such wonderful patience and perseverance, that he obtained their entire confidence, and was instructed in their most recondite doctrine. He passed twenty-two years in Egypt. During this time he made himself perfectly master of the three kinds of writing which were used in that country, the epistolary, the hieroglyphic, and the symbolical; and, having obtained access to their most learned men, in every celebrated college of priests, he became intimately conversant with their ancient records, and gained an accurate knowledge of their doctrines concerning the origin of things, with their astronomy and geometry, and, in short, with Egyptian learning in its whole extent. To his stay in Egypt he was most likely indebted, not so much for any positive knowledge or definite opinion, as for hints which roused his curiosity, and impressions which decided the bias of his mind. In the science of the Egyptians he perhaps found little to borrow; but in their political and religious institutions he saw a mighty engine, such as he might wish to wield for nobler purposes. Many writers who flourished after the commencement of the Christian era, both pagan and Christian, have related that Pythagoras, immediately after he left Egypt, visited the Persian and Chaldæan Magi, and travelled so far into the East as to converse with the Indian Gymnosophists. The occasion of this journey is thus related by Iamblichus: “After spending twenty-two years in Egypt, he was conveyed by the victorious army of Cambyses, among a numerous train of captives, to Babylon, where he made himself perfectly acquainted with the learning and philosophy of the East; and, after the expiration of twelve years, when he was in the sixtieth year of his age, he returned to Samos.” Cicero, Eusebius, Lactantius, and Valerius Maximus, though they say nothing of the captivity, agree that he visited the Persian Magi. Some have even maintained that in this journey he attended upon the instructions of the celebrated Zoroaster; while others, who have placed the life of Zoroaster in an earlier period than that of Pythagoras, have asserted that the latter conversed with certain Jewish priests, who were at that time in captivity at Babylon, and by this means become intimately acquainted with the Jewish laws and customs. After all, however, there is great reason to suspect the truth of the whole narrative of Pythagoras’s journey into the East; for the relation is encumbered with inextricable chronological difficulties. The whole proof of the reality of this expedition rests either upon the evidence of certain Alexandrean Platonists, who were desirous of exalting as much as possible the reputation of those ancient philosophers to whom they looked back as the first oracles of wisdom; or upon that of certain Jewish and Christian writers, who were willing to credit every tale which might seem to render it probable that the Pythagorean doctrine was derived from the Oriental philosophers, and ultimately from the Hebrew Scriptures. It seems, therefore, on the whole, most reasonable to look upon the story of his eastern journey as a mere fiction, and to conclude that Pythagoras never passed over from Egypt to the East, but returned thence immediately to Samos. Pythagoras, on his return to his native island, was desirous that his fellow-citizens should reap the benefit of his travels and studies, and for this purpose attempted to institute a school for their instruction in the elements of science, but chose to adopt the Egyptian mode of teaching, and communicate his doctrines under a symbolical form. His attempt was unsuccessful. He then visited in succession Delos, Crete, Sparta, Elis (being present at the Olympic games celebrated in the latter district), and finally Phlius in Achaia, the residence of Leon, king<noinclude><references/></noinclude>"
+}

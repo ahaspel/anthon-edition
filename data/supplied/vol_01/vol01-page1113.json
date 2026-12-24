@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1113,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1112",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1112",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1390,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2599,
+     199
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     199,
+     1410,
+     1291
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1291,
+     1408,
+     2365
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2365,
+     1407,
+     3435
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3435,
+     1407,
+     4322
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     193,
+     2599,
+     703
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1398,
+     703,
+     2599,
+     1559
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     1559,
+     2599,
+     2631
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1397,
+     2631,
+     2599,
+     3695
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     3695,
+     2599,
+     4322
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLINIUS.||PLINIUS.}}",
+   "c1s1": "tuting, or the reproaches he is in the habit of making against Providence. He does not, it is true, extend an equal degree of credence to everything that he relates, but it is at mere random that he either doubts or affirms, and the most puerile tales are not always those which most excite his incredulity. There is not, for example, a single fable of the Greek travellers, concerning men without heads, others without mouths, concerning men with only one foot, or very long ears, which he does not place in his seventh book, and that, too, with so much confidence as to terminate this catalogue of wonders with the following remark: “''Hæc atque talia ex hominum genere, ludibria sibi, nobis miracula, ingeniosa fecit natura.''” We may without difficulty, therefore, after observing this facility in giving credence to ridiculous stories about the human species, form an idea of the degree of discernment which Pliny has exercised in his selection of authorities respecting animals either entirely new or but little known. Hence the most fabulous creations, marti-",
+   "c1s2": "chori with human heads and the tails of scorpions, winged horses, the catoblepas whose sight alone was able to kill, play their part in his work by the side of the elephant and lion. And yet all is not false, even in those narratives that are most replete with falsities. We may sometimes detect the truth which has served them for a basis, by recalling to mind that these are extracts from the works of travellers, and by supposing that ignorance, and the love of the marvellous, on the part of ancient travellers, have led them into these exaggerations, and have dictated to them those vague and superficial descriptions, of which we find so great a number even in modern books of travels. Another very important defect in Pliny is that he does not always give the true sense of the authors whom he translates, especially when designating different species of animals. Notwithstanding the very limited means possessed by us at the present day of judging with any degree of certainty respecting this kind of error, it is easy to prove that on many occasions he has substi-",
+   "c1s3": "tuted for the Greek word, which in Aristotle designates one kind of animal, a Latin word which belongs to one entirely different. It is true, indeed, that one of the greatest difficulties experienced by the ancient naturalists was that of fixing a nomenclature, and their vicious and defective method shows itself in Pliny more than in any other. The descriptions, or, rather, imperfect indications, which he gives, are almost always insufficient for recognising the several species, when tradition has failed to preserve the particular name; and there is even a large number whose names alone are given, without any characteristic mark, or any means of distinguishing them from one another. If it were possible still to doubt respecting the advantages enjoyed by the modern over the ancient methods, these doubts would be completely dispelled, on discovering that almost all the ancient writers have said relative to the virtues of their plants is completely valueless for us, from the impossibility of distinguishing the individual plants to which they refer.",
+   "c1s4": "Our regret, however, on this account, will be greatly diminished, if we call to mind with how little care the ancients, and Pliny in particular, have designated the medical virtues of plants. They attribute so many false and even absurd properties to those plants which we know, that we may be allowed to be very indifferent respecting the virtues of those which we do not know. If we believe that part of Pliny’s work which treats of the materia medica, there is no human ailment for which nature has not prepared twenty remedies; and, most unfortunately, for the space of two centuries after the revival of learning, medical men took great pleasure in repeating these puerilities.—As regards the facts, therefore, detailed in his work, Pliny possesses at the present day no real interest, except as regards certain processes followed",
+   "c2s1": "by the ancients in the arts, and certain particulars of an historical and geographical nature, of which we would have been ignorant without his aid. That portion of his work which is devoted to the arts is the one that merits the most careful study. He traces their progress, he describes their products, he names the most celebrated artists, he indicates the manner in which their labours are conducted, and it cannot be doubted but that, if well understood, he would make",
+   "c2s2": "us acquainted with some of those secrets by means of which the ancients executed works that we have only been able imperfectly to imitate. Here again, however, the difficulties of his nomenclature present themselves; he names numerous substances, they are substances that must enter into compositions, or be subjected to the operation of the arts, and yet we know not what they are. With difficulty are we enabled to divine the nature of a few, by means of certain rather equivocal characteristics that are related of them; and hence it is that we may be said to be in want, even at the present day, of a true commentary on Pliny’s Natural History, a work that would require the most extensive acquaintance with every department of physical knowledge.—If, however, Pliny has but little merit for us as a critic and a naturalist, the case is different",
+   "c2s3": "with regard to his talents as a writer, and the immense treasure of Latin terms and forms of expression with which the abundance of his materials obliged him to supply himself, and which make his work one of the richest depôts of the Roman tongue. It has been justly remarked, that without Pliny it would be impossible to re-establish the Latin language; and this remark must be understood, not only with regard to words, but also their various acceptations, and the turn and movement of sentences. It is certain, also, that wherever he can indulge in general ideas or philosophic views, his language assumes a tone of energy and vivacity, and his thoughts somewhat of unexpected boldness, which make amends for the dryness of previous enumerations, and may find favour for him with the generality of his readers, and atone in some degree for the insufficiency of his scientific indications. It must be confessed, at the same time, however, that he is too fond of seeking for points and antitheses; that he is occasionally harsh; and that, on",
+   "c2s4": "many occasions, his language is marked by an obscurity which arises less from the subject-matter than from the desire of appearing sententious and condensed. But he is everywhere dignified and grave, everywhere full of love for justice and of respect for virtue; of horror for cruelty and baseness, of which he had before his eyes such fearful examples; and of contempt for that unbridled luxury which had so deeply corrupted the spirit of his countrymen. In this point of view Pliny cannot be too highly praised; and, notwithstanding the defects that we are compelled to notice in him when we view him as a naturalist, we may still regard him among the most distinguished writers, and those most worthy of the epithet of classic, that flourished after the age of Augustus.—In his religious principles, Pliny was almost an atheist, or, at least, he acknowledged no other deity but the world; and few philosophers have explained the system of Pantheism more in detail, and with greater spirit and energy, than he has done in his second book.—The ''Natural His-''",
+   "c2s5": "''tory'' was Pliny’s last work, for he perished the year after its publication. The particulars of his death are given in a letter of the younger Pliny to the historian Tacitus, who was anxious to transmit an account of it to posterity. The elder Pliny was then at Misenum, in command of the fleet which was appointed to guard all that part of the Mediterranean comprehended between Italy, Gaul, Spain, and Africa. We will give the rest of the account in the words of his nephew: “On the 24th of August, about one in the afternoon, my mother desired him to observe a cloud which ap-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14948,
+    "output_tokens": 2637,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLINIUS.||PLINIUS.}}</noinclude>tuting, or the reproaches he is in the habit of making against Providence. He does not, it is true, extend an equal degree of credence to everything that he relates, but it is at mere random that he either doubts or affirms, and the most puerile tales are not always those which most excite his incredulity. There is not, for example, a single fable of the Greek travellers, concerning men without heads, others without mouths, concerning men with only one foot, or very long ears, which he does not place in his seventh book, and that, too, with so much confidence as to terminate this catalogue of wonders with the following remark: “''Hæc atque talia ex hominum genere, ludibria sibi, nobis miracula, ingeniosa fecit natura.''” We may without difficulty, therefore, after observing this facility in giving credence to ridiculous stories about the human species, form an idea of the degree of discernment which Pliny has exercised in his selection of authorities respecting animals either entirely new or but little known. Hence the most fabulous creations, martichori with human heads and the tails of scorpions, winged horses, the catoblepas whose sight alone was able to kill, play their part in his work by the side of the elephant and lion. And yet all is not false, even in those narratives that are most replete with falsities. We may sometimes detect the truth which has served them for a basis, by recalling to mind that these are extracts from the works of travellers, and by supposing that ignorance, and the love of the marvellous, on the part of ancient travellers, have led them into these exaggerations, and have dictated to them those vague and superficial descriptions, of which we find so great a number even in modern books of travels. Another very important defect in Pliny is that he does not always give the true sense of the authors whom he translates, especially when designating different species of animals. Notwithstanding the very limited means possessed by us at the present day of judging with any degree of certainty respecting this kind of error, it is easy to prove that on many occasions he has substituted for the Greek word, which in Aristotle designates one kind of animal, a Latin word which belongs to one entirely different. It is true, indeed, that one of the greatest difficulties experienced by the ancient naturalists was that of fixing a nomenclature, and their vicious and defective method shows itself in Pliny more than in any other. The descriptions, or, rather, imperfect indications, which he gives, are almost always insufficient for recognising the several species, when tradition has failed to preserve the particular name; and there is even a large number whose names alone are given, without any characteristic mark, or any means of distinguishing them from one another. If it were possible still to doubt respecting the advantages enjoyed by the modern over the ancient methods, these doubts would be completely dispelled, on discovering that almost all the ancient writers have said relative to the virtues of their plants is completely valueless for us, from the impossibility of distinguishing the individual plants to which they refer. Our regret, however, on this account, will be greatly diminished, if we call to mind with how little care the ancients, and Pliny in particular, have designated the medical virtues of plants. They attribute so many false and even absurd properties to those plants which we know, that we may be allowed to be very indifferent respecting the virtues of those which we do not know. If we believe that part of Pliny’s work which treats of the materia medica, there is no human ailment for which nature has not prepared twenty remedies; and, most unfortunately, for the space of two centuries after the revival of learning, medical men took great pleasure in repeating these puerilities.—As regards the facts, therefore, detailed in his work, Pliny possesses at the present day no real interest, except as regards certain processes followed by the ancients in the arts, and certain particulars of an historical and geographical nature, of which we would have been ignorant without his aid. That portion of his work which is devoted to the arts is the one that merits the most careful study. He traces their progress, he describes their products, he names the most celebrated artists, he indicates the manner in which their labours are conducted, and it cannot be doubted but that, if well understood, he would make us acquainted with some of those secrets by means of which the ancients executed works that we have only been able imperfectly to imitate. Here again, however, the difficulties of his nomenclature present themselves; he names numerous substances, they are substances that must enter into compositions, or be subjected to the operation of the arts, and yet we know not what they are. With difficulty are we enabled to divine the nature of a few, by means of certain rather equivocal characteristics that are related of them; and hence it is that we may be said to be in want, even at the present day, of a true commentary on Pliny’s Natural History, a work that would require the most extensive acquaintance with every department of physical knowledge.—If, however, Pliny has but little merit for us as a critic and a naturalist, the case is different with regard to his talents as a writer, and the immense treasure of Latin terms and forms of expression with which the abundance of his materials obliged him to supply himself, and which make his work one of the richest depôts of the Roman tongue. It has been justly remarked, that without Pliny it would be impossible to re-establish the Latin language; and this remark must be understood, not only with regard to words, but also their various acceptations, and the turn and movement of sentences. It is certain, also, that wherever he can indulge in general ideas or philosophic views, his language assumes a tone of energy and vivacity, and his thoughts somewhat of unexpected boldness, which make amends for the dryness of previous enumerations, and may find favour for him with the generality of his readers, and atone in some degree for the insufficiency of his scientific indications. It must be confessed, at the same time, however, that he is too fond of seeking for points and antitheses; that he is occasionally harsh; and that, on many occasions, his language is marked by an obscurity which arises less from the subject-matter than from the desire of appearing sententious and condensed. But he is everywhere dignified and grave, everywhere full of love for justice and of respect for virtue; of horror for cruelty and baseness, of which he had before his eyes such fearful examples; and of contempt for that unbridled luxury which had so deeply corrupted the spirit of his countrymen. In this point of view Pliny cannot be too highly praised; and, notwithstanding the defects that we are compelled to notice in him when we view him as a naturalist, we may still regard him among the most distinguished writers, and those most worthy of the epithet of classic, that flourished after the age of Augustus.—In his religious principles, Pliny was almost an atheist, or, at least, he acknowledged no other deity but the world; and few philosophers have explained the system of Pantheism more in detail, and with greater spirit and energy, than he has done in his second book.—The ''Natural History'' was Pliny’s last work, for he perished the year after its publication. The particulars of his death are given in a letter of the younger Pliny to the historian Tacitus, who was anxious to transmit an account of it to posterity. The elder Pliny was then at Misenum, in command of the fleet which was appointed to guard all that part of the Mediterranean comprehended between Italy, Gaul, Spain, and Africa. We will give the rest of the account in the words of his nephew: “On the 24th of August, about one in the afternoon, my mother desired him to observe a cloud which ap-<noinclude><references/></noinclude>"
+}

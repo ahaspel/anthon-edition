@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1174,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1173",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1173",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1224,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     175,
+     119,
+     2598,
+     203
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     201,
+     1388,
+     988
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     988,
+     1390,
+     2019
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     2019,
+     1392,
+     2882
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     2882,
+     1399,
+     3960
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     3960,
+     1401,
+     4376
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     203,
+     2598,
+     1252
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1379,
+     1252,
+     2598,
+     2342
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     2342,
+     2598,
+     3418
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1387,
+     3418,
+     2598,
+     4376
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PYTHAGORAS.||PYTHAGORAS.}}",
+   "c1s1": "inclined to indulge, with what kind of company he chose to associate, how he passed his leisure moments, and what incidents appeared to excite in him the strongest emotions of joy and sorrow. From these and other circumstances, Pythagoras formed an accurate judgment of the qualifications of the candidate; and he admitted no one into his society till he was fully persuaded of his capacity of becoming a true philosopher. Upon the first probationary admission, the fortitude and self-command of the candidate was put to the trial by a long course of severe abstinence and rigorous exercise. The injunction of silence has already been alluded to. This silence, or ἐχεμυθία, as it was termed, is not to be confounded with that sa-",
+   "c1s2": "cred reserve with which all the disciples of Pythagoras were bound, upon oath, to receive the doctrines of their master, that they might, from no inducement whatsoever, suffer them to pass beyond the limits of their sect. Pythagoras, like all other philosophers, had his ''exoteric'', or public, and his ''esoteric'', or private, doctrines. The restraint which he put upon the words of his pupils, by enjoining silence for so long a time, was certainly, in one point of view, a very judicious expedient, as it restrained impertinent curiosity, and prevented every inconvenience of contradiction. Accordingly, we find that his disciples silenced all doubts, and refuted all objections, by appealing to his authority. Αὐτὸς ἔφα, ''ipse dixit'' (“he himself,” i. e., the master, “said so”), decided every dispute. Nor was this preparatory discipline deemed sufficiently severe without adding, during the years of initiation, an entire prohibition of seeing their master, or hearing his lectures except from behind a curtain. And even this",
+   "c1s3": "privilege was too great to be commonly allowed; for in this stage of tuition they were usually instructed by some inferior preceptor, who barely recited the doctrine of Pythagoras, without assigning the reasonings or demonstrations on which they were founded, and required the obedient pupil to receive them as unquestionable truths upon their master’s word. Those who had sufficient perseverance to pass these several steps of probation were at last admitted among the ''Esoterics'', and allowed to see and hear Pythagoras behind the curtain. But if it happened that any one, through impatience of such rigid discipline, chose to withdraw from the society before the expiration of the term of trial, he was dismissed with a share of the common stock, the double of that which he had advanced; a tomb was erected for him as for a dead man; and he",
+   "c1s4": "was to be, as such, forgotten by the brethren as if he had been actually dead. It was the peculiar privilege of the Esoterics to receive a full explanation of the whole doctrine of Pythagoras, which to others was delivered in brief precepts and dogmas under the concealment of symbols. They were also permitted to take minutes of their master’s lectures in writing, and to propose questions and offer remarks upon every subject of discourse. These disciples were particularly distinguished by the appellation of the Pythagoreans; they were also called the Mathematicians, from the studies upon which they entered immediately after their initiation. After they had made a sufficient progress in geometrical science, they were conducted to the study of nature, the investigation of primary principles, and the knowledge of God. Those who pursued these sublime speculations were called Theorists; and such as more particularly devoted themselves to theology were styled σεβαστικοί, ''religious''. Others, according to their re-",
+   "c1s5": "spective abilities and inclinations, were engaged in the study of morals, economics, and policy; and were afterward employed in managing the affairs of the fraternity, or sent into the cities of Greece to instruct them in the principles of government, or assist them in the institution of laws. The brethren of the Pythagorean college at Crotona, who were about 600 in",
+   "c2s1": "number, lived together, as in one family, with their wives and children, in a public building called ὁμακόϊον, the common auditory. The whole business of the society was conducted with the most perfect regularity. Every day was begun with a distinct deliberation upon the manner in which it should be spent, and concluded with a careful retrospect of the events which had occurred, and the business which had been transacted. They rose before the sun, that they might pay him homage; after which they repeated select verses from Homer and other poets, and made use of music, both vocal and instrumental, to enliven their spirits, and fit them for the duties of the day. They then employed several hours in the study of science. These were succeeded by an interval of leisure, which was commonly spent in a solitary walk for the purpose of contemplation. The next portion of the day was allotted to conversation. The hour immediately before dinner was filled up with various kinds of athletic ex-",
+   "c2s2": "ercises. Their dinner consisted chiefly of bread, honey, and water; for, after they were perfectly initiated, they wholly denied themselves the use of wine. The remainder of the day was devoted to civil and domestic affairs, conversation, bathing, and religious ceremonies. The Exoteric disciples of Pythagoras were taught after the Egyptian manner, by images and symbols, which must have been exceedingly obscure to those who were not initiated into the mysteries of the school. And they who were admitted to this privilege were trained, from their first admission, to observe inviolable silence with respect to the recondite doctrines of their master. That the wisdom of Pythagoras might not pass into the ears of the vulgar, they committed it chiefly to memory; and where they found it necessary to make use of writing, they were careful not to suffer their minutes to pass beyond the limits of the school. After the dissolution of their assembly by Cylon’s faction, Lysis and Archippus thought it necessary, in order to preserve the Pythagorean doctrine",
+   "c2s3": "from total oblivion, to reduce it to a systematic summary; at the same time, however, strongly enjoining their children to preserve these memoirs secret, and to transmit them in confidence to posterity. From this time books began to multiply among the followers of Pythagoras, till at length, in the time of Plato, Philolaus exposed the Pythagorean records to sale, and Archytas of Tarentum gave Plato a copy of his commentaries upon the aphorisms and precepts of his master. It is sufficiently evident, from this account of the manner in which Pythagoras taught his followers, that the sources of information concerning his doctrine must be very uncertain. Instructions designedly concealed under the veil of symbols, and chiefly transmitted by oral tradition, must always have been liable to misrepresentation. Of the imperfect records of the Pythagorean philosophy left by Lysis, Archytas, and others, nothing has escaped the wreck of time, except, perhaps, sundry fragments collected by the diligence of Stobæus, concerning the authenticity of which there",
+   "c2s4": "are some grounds for suspicion; and which, if admitted as genuine, will only exhibit an imperfect view of the moral and political doctrine of Pythagoras under the disguise of symbolical and enigmatical language. The strict injunction of secrecy, which was given by oath to the initiated Pythagoreans, has effectually prevented any original records of their doctrine concerning nature and God from passing down to posterity. We are entirely to rely for information on this head, and, indeed, concerning the whole doctrine of Pythagoras, upon Plato and his followers. Plato himself, while he enriched his system with stores from the magazine of Pythagoras, accommodated the Pythagorean doctrines, as he did also those of his master Socrates, to his own system, and thus gave an imperfect, and, we may suppose, in many particulars, a false representation of the doctrines of the Samian philosopher."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 13804,
+    "output_tokens": 2896,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PYTHAGORAS.||PYTHAGORAS.}}</noinclude>inclined to indulge, with what kind of company he chose to associate, how he passed his leisure moments, and what incidents appeared to excite in him the strongest emotions of joy and sorrow. From these and other circumstances, Pythagoras formed an accurate judgment of the qualifications of the candidate; and he admitted no one into his society till he was fully persuaded of his capacity of becoming a true philosopher. Upon the first probationary admission, the fortitude and self-command of the candidate was put to the trial by a long course of severe abstinence and rigorous exercise. The injunction of silence has already been alluded to. This silence, or ἐχεμυθία, as it was termed, is not to be confounded with that sacred reserve with which all the disciples of Pythagoras were bound, upon oath, to receive the doctrines of their master, that they might, from no inducement whatsoever, suffer them to pass beyond the limits of their sect. Pythagoras, like all other philosophers, had his ''exoteric'', or public, and his ''esoteric'', or private, doctrines. The restraint which he put upon the words of his pupils, by enjoining silence for so long a time, was certainly, in one point of view, a very judicious expedient, as it restrained impertinent curiosity, and prevented every inconvenience of contradiction. Accordingly, we find that his disciples silenced all doubts, and refuted all objections, by appealing to his authority. Αὐτὸς ἔφα, ''ipse dixit'' (“he himself,” i. e., the master, “said so”), decided every dispute. Nor was this preparatory discipline deemed sufficiently severe without adding, during the years of initiation, an entire prohibition of seeing their master, or hearing his lectures except from behind a curtain. And even this privilege was too great to be commonly allowed; for in this stage of tuition they were usually instructed by some inferior preceptor, who barely recited the doctrine of Pythagoras, without assigning the reasonings or demonstrations on which they were founded, and required the obedient pupil to receive them as unquestionable truths upon their master’s word. Those who had sufficient perseverance to pass these several steps of probation were at last admitted among the ''Esoterics'', and allowed to see and hear Pythagoras behind the curtain. But if it happened that any one, through impatience of such rigid discipline, chose to withdraw from the society before the expiration of the term of trial, he was dismissed with a share of the common stock, the double of that which he had advanced; a tomb was erected for him as for a dead man; and he was to be, as such, forgotten by the brethren as if he had been actually dead. It was the peculiar privilege of the Esoterics to receive a full explanation of the whole doctrine of Pythagoras, which to others was delivered in brief precepts and dogmas under the concealment of symbols. They were also permitted to take minutes of their master’s lectures in writing, and to propose questions and offer remarks upon every subject of discourse. These disciples were particularly distinguished by the appellation of the Pythagoreans; they were also called the Mathematicians, from the studies upon which they entered immediately after their initiation. After they had made a sufficient progress in geometrical science, they were conducted to the study of nature, the investigation of primary principles, and the knowledge of God. Those who pursued these sublime speculations were called Theorists; and such as more particularly devoted themselves to theology were styled σεβαστικοί, ''religious''. Others, according to their respective abilities and inclinations, were engaged in the study of morals, economics, and policy; and were afterward employed in managing the affairs of the fraternity, or sent into the cities of Greece to instruct them in the principles of government, or assist them in the institution of laws. The brethren of the Pythagorean college at Crotona, who were about 600 in number, lived together, as in one family, with their wives and children, in a public building called ὁμακόϊον, the common auditory. The whole business of the society was conducted with the most perfect regularity. Every day was begun with a distinct deliberation upon the manner in which it should be spent, and concluded with a careful retrospect of the events which had occurred, and the business which had been transacted. They rose before the sun, that they might pay him homage; after which they repeated select verses from Homer and other poets, and made use of music, both vocal and instrumental, to enliven their spirits, and fit them for the duties of the day. They then employed several hours in the study of science. These were succeeded by an interval of leisure, which was commonly spent in a solitary walk for the purpose of contemplation. The next portion of the day was allotted to conversation. The hour immediately before dinner was filled up with various kinds of athletic exercises. Their dinner consisted chiefly of bread, honey, and water; for, after they were perfectly initiated, they wholly denied themselves the use of wine. The remainder of the day was devoted to civil and domestic affairs, conversation, bathing, and religious ceremonies. The Exoteric disciples of Pythagoras were taught after the Egyptian manner, by images and symbols, which must have been exceedingly obscure to those who were not initiated into the mysteries of the school. And they who were admitted to this privilege were trained, from their first admission, to observe inviolable silence with respect to the recondite doctrines of their master. That the wisdom of Pythagoras might not pass into the ears of the vulgar, they committed it chiefly to memory; and where they found it necessary to make use of writing, they were careful not to suffer their minutes to pass beyond the limits of the school. After the dissolution of their assembly by Cylon’s faction, Lysis and Archippus thought it necessary, in order to preserve the Pythagorean doctrine from total oblivion, to reduce it to a systematic summary; at the same time, however, strongly enjoining their children to preserve these memoirs secret, and to transmit them in confidence to posterity. From this time books began to multiply among the followers of Pythagoras, till at length, in the time of Plato, Philolaus exposed the Pythagorean records to sale, and Archytas of Tarentum gave Plato a copy of his commentaries upon the aphorisms and precepts of his master. It is sufficiently evident, from this account of the manner in which Pythagoras taught his followers, that the sources of information concerning his doctrine must be very uncertain. Instructions designedly concealed under the veil of symbols, and chiefly transmitted by oral tradition, must always have been liable to misrepresentation. Of the imperfect records of the Pythagorean philosophy left by Lysis, Archytas, and others, nothing has escaped the wreck of time, except, perhaps, sundry fragments collected by the diligence of Stobæus, concerning the authenticity of which there are some grounds for suspicion; and which, if admitted as genuine, will only exhibit an imperfect view of the moral and political doctrine of Pythagoras under the disguise of symbolical and enigmatical language. The strict injunction of secrecy, which was given by oath to the initiated Pythagoreans, has effectually prevented any original records of their doctrine concerning nature and God from passing down to posterity. We are entirely to rely for information on this head, and, indeed, concerning the whole doctrine of Pythagoras, upon Plato and his followers. Plato himself, while he enriched his system with stores from the magazine of Pythagoras, accommodated the Pythagorean doctrines, as he did also those of his master Socrates, to his own system, and thus gave an imperfect, and, we may suppose, in many particulars, a false representation of the doctrines of the Samian philosopher.<noinclude><references/></noinclude>"
+}

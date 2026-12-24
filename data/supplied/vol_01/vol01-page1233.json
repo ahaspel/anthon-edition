@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1233,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1232",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1232",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.15,
+  "column_width": 1300,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2511,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     193,
+     1316,
+     1250
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1250,
+     1316,
+     2323
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2323,
+     1318,
+     3398
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3398,
+     1325,
+     4338
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     194,
+     2511,
+     928
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     928,
+     2511,
+     1944
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     1944,
+     2511,
+     3017
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1308,
+     3017,
+     2511,
+     3550
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1311,
+     3550,
+     2511,
+     4338
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SERES.||SERES.}}",
+   "c1s1": "lator), has ventured, however, in opposition to an opinion so positively expressed, to consider Serica, or the country of the Seres, as including merely the western parts of ''Thibet'', ''Serinagur'', ''Cashmere'', ''Little Thibet'', and perhaps a small portion of ''Little Buckharia.'' On the other hand, an English writer, Mr. Murray, in a paper inserted in the Transactions of the Royal Society of Edinburgh (vol. 8, p. 171), maintains, in accordance with Vossius, the perfect identity of the Seres with the natives of China. This latter production we have never had the opportunity of perusing. It is said, however, to be extremely interesting and satisfactory, and to be based in part upon the narrative of Ptolemy the geographer, and in part upon various discoveries made by modern travellers in the mountainous regions of Asia which lie immediately north of India. This subject has likewise been discussed in some of the numbers of the Classical Journal (vol. 1, p. 53; 3, p. 295; 6, p. 204; 7, p. 32).—As Ptolemy is our chief",
+   "c1s2": "authority in settling this long-agitated question, his statement is entitled to the first notice, although he is far from being the earliest writer who makes mention of the Seres. According to this geographer (''Ptol.'', ''Geogr.'', ''ed. Erasm.'', p. 25, ''seqq.''), it appears that the agents of a Macedonian merchant, on their way from Hierapolis to Sera, crossed the rivers Euphrates and Tigris, entered Assyria, and advanced to Ecbatana, the capital of Media; then passing through the Pylæ Caspiæ, and the chief cities of Parthia, Hyrcania, and Margiana, on the north of Persia, they arrived at Bactra; thence they proceeded to the mountainous country of the Comedes, and reached a place in Scythia called Λιθίνος πύργος, the ''Stone-Castle'' or ''Tower of Stone;'' from this spot to Sera, the capital of Serica, they were travelling during the space of seven months. What is meant by the Stone-Castle seems never to have been satisfactorily explained until very recently. Dr Hager, in his Numismatical History of the Chinese (''Description des Medailles Chinoises du Cabinet Im-''",
+   "c1s3": "''perial de France, precedé d’un Essai du Numismatique Chinoise: par J. Hager.''—Compare ''Class. Jour.'', vol. 1, p. 54), considers the Stone-Castle to have been the same with the ''Tashkand'' of modern times, and the principal city of eastern ''Turkistan.'' This, indeed, he demonstrates, not only from geographical coincidences, but from the obvious etymology of its Tartar name; ''Tash'' signifying “a stone,” and ''kand'' “a castle,” “tower,” or “fortress.” And in this etymology he is confirmed by parallel instances given by Du Halde, in his description of China, by the Oriental geography of Ebn Haukal, and other works. The route of the caravans, after leaving the Stone-Castle and proceeding farther to the east, is involved in difficulty and obscurity. Ptolemy’s only source of information respecting this part of their journey seems to have been the verbal statements of the traders themselves. They informed him that the time occupied by this part of the undertaking was seven months, and that the direction along which they proceeded inclined from east a little",
+   "c1s4": "to the south. Marinus, the geographer, as quoted by Ptolemy, computes these seven months' travel at 36,200 stadia; Ptolemy, however, taking into consideration the slow progress which the caravans must necessarily make in passing over mountains more or less covered with snow, and in stopping at various places on the route, diminishes this distance by one half, and makes the space traversed during these seven months to have been about 18,100 stadia, or 1709 geographical miles. It appears unnecessary here to enter into the computation of latitude and longitude as made by the Greek geographer. (''Ptol.'', ''Geogr.'', ''ed. Erasm.'', p. 113, ''et seqq.'') The computation of Mannert, however, is followed This writer observes, that the diminution is incorrectly printed in the edition of Erasmus: (“In der Erasmischen griechischen Ausgabe ist diese Verkleinerung unrichtig ausgedrückt.”) Suffice it to",
+   "c2s1": "say, that, to one who examines the text with care and attention, the Sera of Ptolemy will appear, if not actually to coincide with, at least to have been in the immediate vicinity of, ''Singan'', the chief city of the modern province of ''Shen-si'' in China. (''Mannert'', ''Geogr.'', vol. 4, p. 505.)—Let us now compare, for a moment, with what we have thus far stated, the account given of Serica by Ptolemy himself. (''Ptolem.'', ''Geogr.'', p. 414.) Ἡ Σηρικὴ περιορίζεται, ἀπὸ μὲν δύσεως τῇ ἐκτὸς Ἰμαοῦ ὄρους Σκυθίᾳ. Ἀπὸ δὲ ἄρκτων, ἀγνώστῳ γῇ· ὁμοίως δὲ καὶ ἀπ’ ἀνατολῶν ἀγνώστῳ γῇ. Ἀπὸ δὲ μεσημβρίας τῷ τε λοιπῷ μέρει τῆς ἐκτὸς Γάγγου Ἰνδικῆς καὶ ἔτι Σίναις. “Serica is bounded on the west",
+   "c2s2": "by Scythia beyond Imaus (''Scythia extra Imaum''); on the north by unknown land, as well as on the east; on the south by the remaining portion of India beyond the Ganges, and also by the Sinæ.” The geographer then proceeds to state (''ibid''): Ὄρη δὲ διέζωσεν Σηρικὴν, τά τε καλούμενα Ἄννιβα. καὶ τῶν Αὐξακίων τὸ ἀνατολικὸν μέρος, καὶ τὰ καλούμενα Ἀσμιραῖα ὄρη, καὶ τῶν Κασίων τὸ ἀνατολικὸν μέρος, καὶ τὸ Θάγουρον ὄρος, ἔτι δὲ τῶν Ἠμωδῶν καὶ Σηρικῶν καλουμένων τὸ ἀνατολικὸν μέρος, καὶ τὸ καλούμενον Ὀττορόκορρας. “Mountains intersect Serica; namely, the range which is called Anniba, and the eastern part of the Auxakian chain, together with those that are denominated Asmiræa, the eastern part of the Casian range, Mount Thaguron, the eastern part of the Montes Emodi and the Seric chain as they are styled, and what is called Ottorokorras.” The continuation of the Auxakian chain is in the Russian province of ''Irkutchk''; the Asmiræan Mountains are those which form the nor-",
+   "c2s3": "thern boundary of the desert of ''Cobi;'' the Casian range extends from the country of the Chochotes for the most part along the Chinese wall towards the north-east; Mount Thaguron is the southern part of the Mongolian Mountains, which stretch from the ''Hoang-ho'' towards the north; the eastern part of the Montes Emodi is the chain which stretches from Northern Thibet towards the southern part of the Chinese province of ''Shen-si'', while Ottorokorras is its continuation, traversing the province of ''Shen-si'', and giving rise to numerous tributaries of the ''Hoang-ho.'' (''Mannert'', ''Geogr.'', vol. 4, p. 495.) The geographer next proceeds to describe the rivers of Serica. According to him, two streams in particular flow through the greater part of the country of the Seres (Διαῤῥέουσι δὲ δύο μάλιστα ποταμοὶ τὸ πολὺ τῆς Σηρικῆς), the Œchardes (Οἰχάρδης) and the Bautisus (Βαύτισος). (The Erasmian edition of Ptolemy calls this river Βαυτής.) The former of these springs from three sources: one among the Auxakian Mountains under the 51st parallel of",
+   "c2s4": "latitude; a second farther to the southeast, among the Asmiræan Mountains, under the parallel of 47½; and the third much farther to the west, among the Casian Mountains, under the 44th parallel. The Œchardes, from this description of it, appears to be no other than the modern ''Selanga.'' The Bautisus, the second river which is mentioned, rises in the Casian chain, on the borders of Serica, to the southwest of one of the sources of the Œchardes, under the 43d parallel, runs towards the southeast to the Montes Emodi, for the",
+   "c2s5": "distance of about four degrees, and here receives a second arm. This last branch rises among the Montes Emodi under the 37th parallel. (''Charte des Ptolemæus'', appended to ''Ukert’s Geogr.'') From this map it will appear that the 51st parallel nearly coincides with the mouth of the Borysthenes, and the 43d nearly with that of Byzantium. The parallel of 37 is one degree north of that of Rhodes by the same map. Eight degrees eastward of the spot where these two arms unite, the Bautisus receives a third branch, which rises among the range of Ottorokorras. It would be difficult for one at the present day, who had to describe, from mere oral statements, the ''Hoang-ho'' in the earlier part of its course, to do it more accu-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14620,
+    "output_tokens": 4637,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SERES.||SERES.}}</noinclude>lator), has ventured, however, in opposition to an opinion so positively expressed, to consider Serica, or the country of the Seres, as including merely the western parts of ''Thibet'', ''Serinagur'', ''Cashmere'', ''Little Thibet'', and perhaps a small portion of ''Little Buckharia.'' On the other hand, an English writer, Mr. Murray, in a paper inserted in the Transactions of the Royal Society of Edinburgh (vol. 8, p. 171), maintains, in accordance with Vossius, the perfect identity of the Seres with the natives of China. This latter production we have never had the opportunity of perusing. It is said, however, to be extremely interesting and satisfactory, and to be based in part upon the narrative of Ptolemy the geographer, and in part upon various discoveries made by modern travellers in the mountainous regions of Asia which lie immediately north of India. This subject has likewise been discussed in some of the numbers of the Classical Journal (vol. 1, p. 53; 3, p. 295; 6, p. 204; 7, p. 32).—As Ptolemy is our chief authority in settling this long-agitated question, his statement is entitled to the first notice, although he is far from being the earliest writer who makes mention of the Seres. According to this geographer (''Ptol.'', ''Geogr.'', ''ed. Erasm.'', p. 25, ''seqq.''), it appears that the agents of a Macedonian merchant, on their way from Hierapolis to Sera, crossed the rivers Euphrates and Tigris, entered Assyria, and advanced to Ecbatana, the capital of Media; then passing through the Pylæ Caspiæ, and the chief cities of Parthia, Hyrcania, and Margiana, on the north of Persia, they arrived at Bactra; thence they proceeded to the mountainous country of the Comedes, and reached a place in Scythia called Λιθίνος πύργος, the ''Stone-Castle'' or ''Tower of Stone;'' from this spot to Sera, the capital of Serica, they were travelling during the space of seven months. What is meant by the Stone-Castle seems never to have been satisfactorily explained until very recently. Dr Hager, in his Numismatical History of the Chinese (''Description des Medailles Chinoises du Cabinet Imperial de France, precedé d’un Essai du Numismatique Chinoise: par J. Hager.''—Compare ''Class. Jour.'', vol. 1, p. 54), considers the Stone-Castle to have been the same with the ''Tashkand'' of modern times, and the principal city of eastern ''Turkistan.'' This, indeed, he demonstrates, not only from geographical coincidences, but from the obvious etymology of its Tartar name; ''Tash'' signifying “a stone,” and ''kand'' “a castle,” “tower,” or “fortress.” And in this etymology he is confirmed by parallel instances given by Du Halde, in his description of China, by the Oriental geography of Ebn Haukal, and other works. The route of the caravans, after leaving the Stone-Castle and proceeding farther to the east, is involved in difficulty and obscurity. Ptolemy’s only source of information respecting this part of their journey seems to have been the verbal statements of the traders themselves. They informed him that the time occupied by this part of the undertaking was seven months, and that the direction along which they proceeded inclined from east a little to the south. Marinus, the geographer, as quoted by Ptolemy, computes these seven months' travel at 36,200 stadia; Ptolemy, however, taking into consideration the slow progress which the caravans must necessarily make in passing over mountains more or less covered with snow, and in stopping at various places on the route, diminishes this distance by one half, and makes the space traversed during these seven months to have been about 18,100 stadia, or 1709 geographical miles. It appears unnecessary here to enter into the computation of latitude and longitude as made by the Greek geographer. (''Ptol.'', ''Geogr.'', ''ed. Erasm.'', p. 113, ''et seqq.'') The computation of Mannert, however, is followed This writer observes, that the diminution is incorrectly printed in the edition of Erasmus: (“In der Erasmischen griechischen Ausgabe ist diese Verkleinerung unrichtig ausgedrückt.”) Suffice it to say, that, to one who examines the text with care and attention, the Sera of Ptolemy will appear, if not actually to coincide with, at least to have been in the immediate vicinity of, ''Singan'', the chief city of the modern province of ''Shen-si'' in China. (''Mannert'', ''Geogr.'', vol. 4, p. 505.)—Let us now compare, for a moment, with what we have thus far stated, the account given of Serica by Ptolemy himself. (''Ptolem.'', ''Geogr.'', p. 414.) Ἡ Σηρικὴ περιορίζεται, ἀπὸ μὲν δύσεως τῇ ἐκτὸς Ἰμαοῦ ὄρους Σκυθίᾳ. Ἀπὸ δὲ ἄρκτων, ἀγνώστῳ γῇ· ὁμοίως δὲ καὶ ἀπ’ ἀνατολῶν ἀγνώστῳ γῇ. Ἀπὸ δὲ μεσημβρίας τῷ τε λοιπῷ μέρει τῆς ἐκτὸς Γάγγου Ἰνδικῆς καὶ ἔτι Σίναις. “Serica is bounded on the west by Scythia beyond Imaus (''Scythia extra Imaum''); on the north by unknown land, as well as on the east; on the south by the remaining portion of India beyond the Ganges, and also by the Sinæ.” The geographer then proceeds to state (''ibid''): Ὄρη δὲ διέζωσεν Σηρικὴν, τά τε καλούμενα Ἄννιβα. καὶ τῶν Αὐξακίων τὸ ἀνατολικὸν μέρος, καὶ τὰ καλούμενα Ἀσμιραῖα ὄρη, καὶ τῶν Κασίων τὸ ἀνατολικὸν μέρος, καὶ τὸ Θάγουρον ὄρος, ἔτι δὲ τῶν Ἠμωδῶν καὶ Σηρικῶν καλουμένων τὸ ἀνατολικὸν μέρος, καὶ τὸ καλούμενον Ὀττορόκορρας. “Mountains intersect Serica; namely, the range which is called Anniba, and the eastern part of the Auxakian chain, together with those that are denominated Asmiræa, the eastern part of the Casian range, Mount Thaguron, the eastern part of the Montes Emodi and the Seric chain as they are styled, and what is called Ottorokorras.” The continuation of the Auxakian chain is in the Russian province of ''Irkutchk''; the Asmiræan Mountains are those which form the northern boundary of the desert of ''Cobi;'' the Casian range extends from the country of the Chochotes for the most part along the Chinese wall towards the north-east; Mount Thaguron is the southern part of the Mongolian Mountains, which stretch from the ''Hoang-ho'' towards the north; the eastern part of the Montes Emodi is the chain which stretches from Northern Thibet towards the southern part of the Chinese province of ''Shen-si'', while Ottorokorras is its continuation, traversing the province of ''Shen-si'', and giving rise to numerous tributaries of the ''Hoang-ho.'' (''Mannert'', ''Geogr.'', vol. 4, p. 495.) The geographer next proceeds to describe the rivers of Serica. According to him, two streams in particular flow through the greater part of the country of the Seres (Διαῤῥέουσι δὲ δύο μάλιστα ποταμοὶ τὸ πολὺ τῆς Σηρικῆς), the Œchardes (Οἰχάρδης) and the Bautisus (Βαύτισος). (The Erasmian edition of Ptolemy calls this river Βαυτής.) The former of these springs from three sources: one among the Auxakian Mountains under the 51st parallel of latitude; a second farther to the southeast, among the Asmiræan Mountains, under the parallel of 47½; and the third much farther to the west, among the Casian Mountains, under the 44th parallel. The Œchardes, from this description of it, appears to be no other than the modern ''Selanga.'' The Bautisus, the second river which is mentioned, rises in the Casian chain, on the borders of Serica, to the southwest of one of the sources of the Œchardes, under the 43d parallel, runs towards the southeast to the Montes Emodi, for the distance of about four degrees, and here receives a second arm. This last branch rises among the Montes Emodi under the 37th parallel. (''Charte des Ptolemæus'', appended to ''Ukert’s Geogr.'') From this map it will appear that the 51st parallel nearly coincides with the mouth of the Borysthenes, and the 43d nearly with that of Byzantium. The parallel of 37 is one degree north of that of Rhodes by the same map. Eight degrees eastward of the spot where these two arms unite, the Bautisus receives a third branch, which rises among the range of Ottorokorras. It would be difficult for one at the present day, who had to describe, from mere oral statements, the ''Hoang-ho'' in the earlier part of its course, to do it more accu-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1458,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1457",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1457",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1414,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     66,
+     0,
+     2716,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     180,
+     1340,
+     808
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     808,
+     1335,
+     1402
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     1402,
+     1329,
+     2109
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     2109,
+     1324,
+     3130
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     3130,
+     1318,
+     4206
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     66,
+     4206,
+     1317,
+     4316
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     188,
+     2716,
+     1185
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     1185,
+     2716,
+     2265
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1309,
+     2265,
+     2716,
+     3290
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1308,
+     3290,
+     2716,
+     4316
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1440|MEASURES, WEIGHTS, AND MONEYS|}}",
+   "c1s1": "quently makes ''cadus'' synonymous with it, and by the Greeks it was called κεράμιον, ἀμφορεύς, and μετρητὴς Ἰταλικος. The greatest liquid measure was the ''Culeus'' or ''Culleus''=20 ''amphoræ''. The divisions of the amphoræ are easily inferred from the plebiscitum just mentioned, and from the following passage of Volusius Mæcianus: “''Quadrantal, quod, nunc plerique amphoram vocant, habet urnas'' 2, ''modios'' 3, ''semimodios'' 6, ''congios'' 8, ''sextarios'' 48, ''heminas'' 96, ''quartarios'' 192, ''cyathos'' 576.” The ''Urna'' was so called, according to Varro, “''ab urinando, quod in aquâ hauriendâ, uri-''",
+   "c1s2": "''nat, hoc est mergitur, ut urinator.''” ''Congius'' was the cube of half a ''pes''; one of Vespasian’s is still extant, marked with the letters P. X., which denote ''pondo decem'', ten being the number of pounds it contained by law. Congii of wine or oil were given to the people by the emperors and chief magistrates on holydays, which gifts were hence called ''congiarii'', and persons frequently derived surnames from the number of congii of wine they were in the habit of drinking at a draught; hence Cicero’s son was called ''Bicongius'', and Novellus Torquatus, a Milanese, ''Tricongius''. (''Plin.'', 14, 22.)",
+   "c1s3": "¶\n''Sextarius'' was ⅙ of the congius=2 ''heminæ''=4 ''quartarii''=12 ''cyathi''; hence the sextarius, from the fact of its containing 12 ''cyathi'', was regarded as the ''as'' or unit of liquid measures, and its ''unciæ'' or cyathi were denominated, according to their numbers, ''sextans'', ''quadrans'', &c. It may be remarked that the ancients, at their entertainments, were in the habit of drinking as many cyathi as there were letters in the names of their mistresses. (''Martial'', ''Epig.'', 9, 93; 1, 72.) There were two kinds of ''sextarii'', the ''castrensis'' and ''urbicus'', the former being double of the latter, or common sextarius. ''Acetabulum'' was half the ''quartarius'', and was so called, in imitation of the Greeks (to whose",
+   "c1s4": "ὀξύβαφον it corresponded), from ''acetum'', since it was first used for holding sauce for meat. ''Ligula'' or ''lingula'' at first simply signified a spoon, but was afterward regarded by the Latin physicians as a fourth of the cyathus; Pliny and Columella make ''cochlear'' or ''cochleare'' synonymous with it.\n\n2. For things dry. The unit of this measure was the ''modius'', which contained two ''semimodii'', and was ⅓ of the amphora, as is apparent from the passage of Volusius Mæcianus above quoted. The remaining measures, ''sextarius'', ''hemina'', &c., bear the same relation to the amphora in the dry as in the liquid measure.\n\n§ 4. {{sc|Determination of the Roman Measures.}}\n\nThe measures of Length, Extent, and Capacity are so intimately connected that the determination of their values will easily be deduced from that of the ''pes''. Various measurements have been made, and various",
+   "c1s5": "modes of investigation been pursued, for the purpose of assigning the value of the Roman foot, which, from the imperfection of instruments, the want of accuracy of observation, and of attention paid to the degree of injury which the specimens examined may have suffered, differ considerably in their results. We shall give a brief account of most of these observations, and, as far as possible, assign to each its proper degree of credence. All that has served as a means of calculating the value of the Roman foot may be arranged under the following classes: (''a'') Specimens of the pes found on tombstones. (''b'') Foot-rules. (''c'') Milestones. (''d'') Distances of places. (''e'') Congii. (''f'') Dimensions of ancient buildings at Rome.\n\n(''a'') There remain four celebrated specimens of the Roman foot represented on tombstones, which have been respectively named the Statilian, Cossutian, Æbutian, and Capponian feet. 1. The Statilian foot was discovered in the 16th century in the Vatican Gardens at Rome, on the tombstone of a certain Statilius:",
+   "c1s6": "though in a state of good preservation, it is of clumsy workmanship, and carelessly subdivided. Greaves",
+   "c2s1": "found it .972 feet, which measurement, however accurately it may have been determined, can now be of little use, inasmuch as the present standard foot is greater than that employed by him, by an excess not easily ascertained, though it has been estimated by Raper at 1/500, which, applied as a correction, would give the Statilian foot .970056 ft. Auzout, according to Raper, found it .96996 ft., and Revillas .96979 ft. The mean value of the Statilian foot deduced from these observations is then 11.639224 inch.—'''2'''. The Cossutian foot was found on the tombstone of Cn. Cossutius (probably the same with a celebrated architect mentioned by Vitruvius), and dug up about the same time with the Statilian, in the gardens of Angelo Colozzi, from whom it has taken the name of Colotian; the divisions are scarcely perceptible; Greaves found it .967 ft., which, corrected, is .965066 ft.—'''3'''. The Æbutian foot was discovered on the monument of M.",
+   "c2s2": "Æbutius, in the Villa Mattæi; it is but rudely divided into palmi, and its mean length is 11.6483 inch.—4. The Capponian foot was found on a marble without inscription in the Via Aurelia, and presented by the Marquis Capponi to the Capitoline Museum, where it is preserved with the three others. Revillas found it 11.625 inch. The value of the pes, if considered as the mean of these four feet, is 11.623326 inch.\n\n(''b'') From the foot-rules we might expect to derive a result more worthy of reliance, since they were constructed for the direct purpose of measurement, those on the marble being probably intended to explain the profession of the individuals to whose memory they were erected. The foot-rules were bars of iron or brass, of the length of a pes. Those most celebrated are the three discovered by Pœtus, equal in length, of which a model, cut in marble, was placed by him in the Capitol, whence the foot has been styled the Capitoline, and has been generally considered as the true Roman foot. From the numerous measurements it",
+   "c2s3": "has undergone, it has sensibly increased, so that its value must be assumed=128.695 Par. lin., its original determination by Pœtus, reduced to the French standard by Wurm. Now the Paris line being (according to the mean value of the toises of Canivet and Lenoir, as given by Mr. Hassler) equal to .007401829 English feet, the Capitoline foot equalled .95258 feet. Besides the Pætian, other foot-rules remain, not, however, celebrated; their values are mostly between .967 and .97 ft.\n\n(''c'') The distances between the milestones might furnish a correct determination of the Roman foot, were it not that none are now standing within 30 miles of Rome, and, therefore, none to be much relied on as having been originally measured off with accuracy. Bianchinus, however, a celebrated Italian philosopher and mathematician of the 17th century, from the distances of the milestones on the Appian road, deduced the Roman foot=130.6 Par. lin.=11.60015 inch.",
+   "c2s4": "¶\n(''d'') The measures of the public roads recorded in the Itinerary of Antoninus and in the Peutinger Table, can be of little assistance in our inquiry, since those records not only omit fractions, which must have existed, but are frequently at variance with each other. Besides, it is not known whether the distances are reckoned from the market-places or from the gates; and an error of half a mile in sixty, being equivalent to an error of the tenth part of an inch in a foot, no exact value of the Roman foot could be hence derived, even though the mensurations of Cassini, Riccioli, and others were totally unexceptionable.\n\n(''e'') In the description of the measures of capacity, it was stated that the congius, in accordance with a plebiscitum (the Silian law), contained ten Roman pounds of wine or water. By the determination of the libra, which is given in section v., the congius weighed 50495.3064 grs.; now as a cubic inch of distilled water, at maximum density, weighs 252.632"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15314,
+    "output_tokens": 3801,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1440|MEASURES, WEIGHTS, AND MONEYS|}}</noinclude>quently makes ''cadus'' synonymous with it, and by the Greeks it was called κεράμιον, ἀμφορεύς, and μετρητὴς Ἰταλικος. The greatest liquid measure was the ''Culeus'' or ''Culleus''=20 ''amphoræ''. The divisions of the amphoræ are easily inferred from the plebiscitum just mentioned, and from the following passage of Volusius Mæcianus: “''Quadrantal, quod, nunc plerique amphoram vocant, habet urnas'' 2, ''modios'' 3, ''semimodios'' 6, ''congios'' 8, ''sextarios'' 48, ''heminas'' 96, ''quartarios'' 192, ''cyathos'' 576.” The ''Urna'' was so called, according to Varro, “''ab urinando, quod in aquâ hauriendâ, urinat, hoc est mergitur, ut urinator.''” ''Congius'' was the cube of half a ''pes''; one of Vespasian’s is still extant, marked with the letters P. X., which denote ''pondo decem'', ten being the number of pounds it contained by law. Congii of wine or oil were given to the people by the emperors and chief magistrates on holydays, which gifts were hence called ''congiarii'', and persons frequently derived surnames from the number of congii of wine they were in the habit of drinking at a draught; hence Cicero’s son was called ''Bicongius'', and Novellus Torquatus, a Milanese, ''Tricongius''. (''Plin.'', 14, 22.)\n\n''Sextarius'' was ⅙ of the congius=2 ''heminæ''=4 ''quartarii''=12 ''cyathi''; hence the sextarius, from the fact of its containing 12 ''cyathi'', was regarded as the ''as'' or unit of liquid measures, and its ''unciæ'' or cyathi were denominated, according to their numbers, ''sextans'', ''quadrans'', &c. It may be remarked that the ancients, at their entertainments, were in the habit of drinking as many cyathi as there were letters in the names of their mistresses. (''Martial'', ''Epig.'', 9, 93; 1, 72.) There were two kinds of ''sextarii'', the ''castrensis'' and ''urbicus'', the former being double of the latter, or common sextarius. ''Acetabulum'' was half the ''quartarius'', and was so called, in imitation of the Greeks (to whose ὀξύβαφον it corresponded), from ''acetum'', since it was first used for holding sauce for meat. ''Ligula'' or ''lingula'' at first simply signified a spoon, but was afterward regarded by the Latin physicians as a fourth of the cyathus; Pliny and Columella make ''cochlear'' or ''cochleare'' synonymous with it.\n\n2. For things dry. The unit of this measure was the ''modius'', which contained two ''semimodii'', and was ⅓ of the amphora, as is apparent from the passage of Volusius Mæcianus above quoted. The remaining measures, ''sextarius'', ''hemina'', &c., bear the same relation to the amphora in the dry as in the liquid measure.\n\n§ 4. {{sc|Determination of the Roman Measures.}}\n\nThe measures of Length, Extent, and Capacity are so intimately connected that the determination of their values will easily be deduced from that of the ''pes''. Various measurements have been made, and various modes of investigation been pursued, for the purpose of assigning the value of the Roman foot, which, from the imperfection of instruments, the want of accuracy of observation, and of attention paid to the degree of injury which the specimens examined may have suffered, differ considerably in their results. We shall give a brief account of most of these observations, and, as far as possible, assign to each its proper degree of credence. All that has served as a means of calculating the value of the Roman foot may be arranged under the following classes: (''a'') Specimens of the pes found on tombstones. (''b'') Foot-rules. (''c'') Milestones. (''d'') Distances of places. (''e'') Congii. (''f'') Dimensions of ancient buildings at Rome.\n\n(''a'') There remain four celebrated specimens of the Roman foot represented on tombstones, which have been respectively named the Statilian, Cossutian, Æbutian, and Capponian feet. 1. The Statilian foot was discovered in the 16th century in the Vatican Gardens at Rome, on the tombstone of a certain Statilius: though in a state of good preservation, it is of clumsy workmanship, and carelessly subdivided. Greaves found it .972 feet, which measurement, however accurately it may have been determined, can now be of little use, inasmuch as the present standard foot is greater than that employed by him, by an excess not easily ascertained, though it has been estimated by Raper at 1/500, which, applied as a correction, would give the Statilian foot .970056 ft. Auzout, according to Raper, found it .96996 ft., and Revillas .96979 ft. The mean value of the Statilian foot deduced from these observations is then 11.639224 inch.—'''2'''. The Cossutian foot was found on the tombstone of Cn. Cossutius (probably the same with a celebrated architect mentioned by Vitruvius), and dug up about the same time with the Statilian, in the gardens of Angelo Colozzi, from whom it has taken the name of Colotian; the divisions are scarcely perceptible; Greaves found it .967 ft., which, corrected, is .965066 ft.—'''3'''. The Æbutian foot was discovered on the monument of M. Æbutius, in the Villa Mattæi; it is but rudely divided into palmi, and its mean length is 11.6483 inch.—4. The Capponian foot was found on a marble without inscription in the Via Aurelia, and presented by the Marquis Capponi to the Capitoline Museum, where it is preserved with the three others. Revillas found it 11.625 inch. The value of the pes, if considered as the mean of these four feet, is 11.623326 inch.\n\n(''b'') From the foot-rules we might expect to derive a result more worthy of reliance, since they were constructed for the direct purpose of measurement, those on the marble being probably intended to explain the profession of the individuals to whose memory they were erected. The foot-rules were bars of iron or brass, of the length of a pes. Those most celebrated are the three discovered by Pœtus, equal in length, of which a model, cut in marble, was placed by him in the Capitol, whence the foot has been styled the Capitoline, and has been generally considered as the true Roman foot. From the numerous measurements it has undergone, it has sensibly increased, so that its value must be assumed=128.695 Par. lin., its original determination by Pœtus, reduced to the French standard by Wurm. Now the Paris line being (according to the mean value of the toises of Canivet and Lenoir, as given by Mr. Hassler) equal to .007401829 English feet, the Capitoline foot equalled .95258 feet. Besides the Pætian, other foot-rules remain, not, however, celebrated; their values are mostly between .967 and .97 ft.\n\n(''c'') The distances between the milestones might furnish a correct determination of the Roman foot, were it not that none are now standing within 30 miles of Rome, and, therefore, none to be much relied on as having been originally measured off with accuracy. Bianchinus, however, a celebrated Italian philosopher and mathematician of the 17th century, from the distances of the milestones on the Appian road, deduced the Roman foot=130.6 Par. lin.=11.60015 inch.\n\n(''d'') The measures of the public roads recorded in the Itinerary of Antoninus and in the Peutinger Table, can be of little assistance in our inquiry, since those records not only omit fractions, which must have existed, but are frequently at variance with each other. Besides, it is not known whether the distances are reckoned from the market-places or from the gates; and an error of half a mile in sixty, being equivalent to an error of the tenth part of an inch in a foot, no exact value of the Roman foot could be hence derived, even though the mensurations of Cassini, Riccioli, and others were totally unexceptionable.\n\n(''e'') In the description of the measures of capacity, it was stated that the congius, in accordance with a plebiscitum (the Silian law), contained ten Roman pounds of wine or water. By the determination of the libra, which is given in section v., the congius weighed 50495.3064 grs.; now as a cubic inch of distilled water, at maximum density, weighs 252.632<noinclude><references/></noinclude>"
+}

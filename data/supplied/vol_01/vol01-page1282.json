@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1282,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1281",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1281",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1233,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     229,
+     45,
+     2669,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     229,
+     169,
+     1455,
+     475
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     229,
+     475,
+     1454,
+     1551
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     229,
+     1551,
+     1452,
+     2362
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     229,
+     2362,
+     1449,
+     3444
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     229,
+     3444,
+     1449,
+     4349
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1445,
+     173,
+     2669,
+     1229
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     1229,
+     2669,
+     2256
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1440,
+     2256,
+     2669,
+     3330
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1440,
+     3330,
+     2669,
+     4349
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|STRABO.||STRABO.}}",
+   "c1s1": "sistance. The proportion of the length of the gnomon to that of its meridian shadow at the solstice and the equinoxes, afforded the principal method of determining the distance of places from the equator, and these were, indeed, under a clear sky, a bright sun, and con-",
+   "c1s2": "tinued opportunities of repeating observations, laid down, in many instances, more nearly to the truth than could be expected from so simple and so rude an instrument. Still, however, they were liable to great uncertainty. The penumbra at the extremity of the shadow made the proportions doubtful. The semi-diameter of the sun (although Cleomedes seemed to be aware that this should be taken into the account) does not appear to be added to the altitude, and the circumstances, less important, indeed, though not to be neglected, of parallax and refraction, were altogether unknown. Instances of the incorrectness of gnomonic or sciothenic observations may be given, too gross to be ascribed to any of these defects, and evidently owing to inaccuracy in the observers. Strabo mentions, in no less than four places, that the same proportion of the length of the gnomon to its solstitial shadow was found at Byzantium and at Marseilles, though the former was situated in 41° 11′, and the other in 43° 17′ of latitude, a difference of no less",
+   "c1s3": "than 136′ on the equator, equal to 158 English miles; and this fact is reported on the authority of Hipparchus and Eratosthenes, in a case, too, which was obvious to the senses, and depended neither on hypothesis nor calculation. It is more extraordinary that this mistake, after being adopted by Ptolemy, should be continued down to ages not very remote from our own. A still greater error is to be found in Strabo respecting the situation of Carthage. He says that the proportion of the length of the gnomon to that of the equinoctial shadow is as eleven to seven. This gives by plane trigonometry a latitude of 32° 20′, which is very near to the one adopted by Ptolemy. The true latitude of Carthage, according to the best observations, is 36° 5′. The error, therefore, is 272′, or 313",
+   "c1s4": "English miles. These, and other remarks which might be here made, tend fully to show, that the ancient geographers are more deserving of praise when they express distances by measurements, in the correctness of which they excelled, than when they give them by calculations or observations, the principles of which they understood, but had not the means of reducing to practice. (''Quarterly Review'', vol. 5, p. 274, ''seqq.'')—But to return more immediately to Strabo. A circumstance which cannot fail to surprise us is the little success with which Strabo’s work appears to have met among the ancients, as far, at least, as we may infer from the silence which their writers for the most part preserve in relation to his labours. Marcianus of Heraclea, Athenæus, and Harpocration are the only ancient authors that cite him. Pliny and Pausanias do not even appear to have been acquainted with him by name. Josephus and Plutarch make mention of Strabo, but it is only to speak of his Historical Memoirs. The celebrity of Strabo dates from the middle",
+   "c1s5": "ages: it was then so universal, that the custom arose of designating him by the simple title of “the Geographer.”—The Geography of Strabo consists of two parts; the first, cosmographical, giving a description of the world, and comprising the first and second books; the second, chorographical, furnishing a detailed account of particular countries. This latter part commences with the third and ends with the seventeenth book; and thus consists of fifteen books, of which eight are devoted to Europe, six to Asia, and one to Africa.—The ''first book'' of the Geography of Strabo contains the general introduction to the work. In it the author shows the importance and utility of geographical studies. On this occasion he treats of the extent of Homer’s geographical knowledge, and defends him against his detractors, even to such a degree",
+   "c2s1": "as to support the authority of the fables related by the bard. After Homer, Strabo passes in review the works of Anaximander, Hecatæus, Democritus, and Eudoxus of Cnidus: he commends the latter for his mathematical acquirements and for everything he relates concerning Greece, while he censures him for being fabulous in his account of the Scythians. He names Dicæarchus among the writers that have treated of general geography, whereas we merely know that he wrote the Βίος Ἑλλάδος. Strabo ends his list of ancient geographers with Ephorus of Cumæ; Eratosthenes, Hipparchus, Polybius, and Posidonius forming the class of modern ones. His criticism on the first two books of Eratosthenes furnishes him with an opportunity of indulging in some researches relative to the adventures of Ulysses as given by Homer, the degree of acquaintance which the poet had with Egypt, and also the revolutions which the surface of the earth has undergone.—In the ''second book'' Strabo continues his criticism on",
+   "c2s2": "the work of Eratosthenes, and takes up the third book of that production. He makes many corrections on Hipparchus, and defends Eratosthenes against many unjust criticisms. He then proceeds to an examination of the works of Posidonius and Polybius. The remainder of the book treats of the knowledge requisite for a geographer, and particularly that of a mathematical nature: he then treats of the figure of the earth, its general divisions and climates. He states that the earth has the form of a globe, or, rather, seems to have such a form. The habitable portion of the earth resembles, according to him, a ''chlamys'' or military cloak; it is contained between two parallels, one of which passes through Ierne or ''Ireland'', and the other through what is now the island of Ceylon. The earth is immoveable and in the centre of the universe. The length of the earth from the equator to the north is 38,100 stadia, that of the habitable world 29,000. The breadth is about 70,000",
+   "c2s3": "stadia. The Caspian Sea is a gulf. The Sacrum Promontorium (Cape ''St. Vincent'') is the most westerly point of Europe.—With the ''third book'' commences the chorographical part. Spain is the first country that occupies Strabo’s attention; he first describes Bætica, then Lusitania and the northern coast as far as the Pyrenees, then the southern coast from the Columns of Hercules to the same range, and, finally, the islands in the neighbourhood of Spain, the Baleares, Gades, and the Cassiterides. In giving the description of this country Strabo follows three writers who had travelled in it. The first of these is Artemidorus, who boasted of having pushed his way as far as Gades, although the account which he gives of the phenomena that there attended the setting of the sun does not seem to indicate one who had observed them himself: this traveller was very exact in his determination of distances. The second source whence Strabo derived his information concerning Spain, and his principal guide in this book, is Posidonius. The",
+   "c2s4": "third is Polybius. Strabo, however, notes the changes which had taken place since the period of the last-mentioned writer. Independently of these three authorities, our geographer cites Ephorus, Eratosthenes, Timosthenes, Asclepiades of Myrlea, and Athenodorus.—The ''fourth book'' is taken up with the description of Gaul, Britain, Ireland, Thule, and the Alps. After having treated of the four grand divisions of Gaul, Narbonensis, Aquitania, Lugdunensis, and Belgica, Strabo gives some general details on this country and its inhabitants. The Alps afford him an opportunity of treating of the Ligurians, Salyes, Rhætii, Vindelicii, Taurisci, and other inhabitants of these mountains. For his description of Gaul Strabo could easily obtain information from persons who had filled public offices in that country (for in his day this country was completely subject to the Romans), as well as from those who had traded thither. In other respects"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 13983,
+    "output_tokens": 2927,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|STRABO.||STRABO.}}</noinclude>sistance. The proportion of the length of the gnomon to that of its meridian shadow at the solstice and the equinoxes, afforded the principal method of determining the distance of places from the equator, and these were, indeed, under a clear sky, a bright sun, and continued opportunities of repeating observations, laid down, in many instances, more nearly to the truth than could be expected from so simple and so rude an instrument. Still, however, they were liable to great uncertainty. The penumbra at the extremity of the shadow made the proportions doubtful. The semi-diameter of the sun (although Cleomedes seemed to be aware that this should be taken into the account) does not appear to be added to the altitude, and the circumstances, less important, indeed, though not to be neglected, of parallax and refraction, were altogether unknown. Instances of the incorrectness of gnomonic or sciothenic observations may be given, too gross to be ascribed to any of these defects, and evidently owing to inaccuracy in the observers. Strabo mentions, in no less than four places, that the same proportion of the length of the gnomon to its solstitial shadow was found at Byzantium and at Marseilles, though the former was situated in 41° 11′, and the other in 43° 17′ of latitude, a difference of no less than 136′ on the equator, equal to 158 English miles; and this fact is reported on the authority of Hipparchus and Eratosthenes, in a case, too, which was obvious to the senses, and depended neither on hypothesis nor calculation. It is more extraordinary that this mistake, after being adopted by Ptolemy, should be continued down to ages not very remote from our own. A still greater error is to be found in Strabo respecting the situation of Carthage. He says that the proportion of the length of the gnomon to that of the equinoctial shadow is as eleven to seven. This gives by plane trigonometry a latitude of 32° 20′, which is very near to the one adopted by Ptolemy. The true latitude of Carthage, according to the best observations, is 36° 5′. The error, therefore, is 272′, or 313 English miles. These, and other remarks which might be here made, tend fully to show, that the ancient geographers are more deserving of praise when they express distances by measurements, in the correctness of which they excelled, than when they give them by calculations or observations, the principles of which they understood, but had not the means of reducing to practice. (''Quarterly Review'', vol. 5, p. 274, ''seqq.'')—But to return more immediately to Strabo. A circumstance which cannot fail to surprise us is the little success with which Strabo’s work appears to have met among the ancients, as far, at least, as we may infer from the silence which their writers for the most part preserve in relation to his labours. Marcianus of Heraclea, Athenæus, and Harpocration are the only ancient authors that cite him. Pliny and Pausanias do not even appear to have been acquainted with him by name. Josephus and Plutarch make mention of Strabo, but it is only to speak of his Historical Memoirs. The celebrity of Strabo dates from the middle ages: it was then so universal, that the custom arose of designating him by the simple title of “the Geographer.”—The Geography of Strabo consists of two parts; the first, cosmographical, giving a description of the world, and comprising the first and second books; the second, chorographical, furnishing a detailed account of particular countries. This latter part commences with the third and ends with the seventeenth book; and thus consists of fifteen books, of which eight are devoted to Europe, six to Asia, and one to Africa.—The ''first book'' of the Geography of Strabo contains the general introduction to the work. In it the author shows the importance and utility of geographical studies. On this occasion he treats of the extent of Homer’s geographical knowledge, and defends him against his detractors, even to such a degree as to support the authority of the fables related by the bard. After Homer, Strabo passes in review the works of Anaximander, Hecatæus, Democritus, and Eudoxus of Cnidus: he commends the latter for his mathematical acquirements and for everything he relates concerning Greece, while he censures him for being fabulous in his account of the Scythians. He names Dicæarchus among the writers that have treated of general geography, whereas we merely know that he wrote the Βίος Ἑλλάδος. Strabo ends his list of ancient geographers with Ephorus of Cumæ; Eratosthenes, Hipparchus, Polybius, and Posidonius forming the class of modern ones. His criticism on the first two books of Eratosthenes furnishes him with an opportunity of indulging in some researches relative to the adventures of Ulysses as given by Homer, the degree of acquaintance which the poet had with Egypt, and also the revolutions which the surface of the earth has undergone.—In the ''second book'' Strabo continues his criticism on the work of Eratosthenes, and takes up the third book of that production. He makes many corrections on Hipparchus, and defends Eratosthenes against many unjust criticisms. He then proceeds to an examination of the works of Posidonius and Polybius. The remainder of the book treats of the knowledge requisite for a geographer, and particularly that of a mathematical nature: he then treats of the figure of the earth, its general divisions and climates. He states that the earth has the form of a globe, or, rather, seems to have such a form. The habitable portion of the earth resembles, according to him, a ''chlamys'' or military cloak; it is contained between two parallels, one of which passes through Ierne or ''Ireland'', and the other through what is now the island of Ceylon. The earth is immoveable and in the centre of the universe. The length of the earth from the equator to the north is 38,100 stadia, that of the habitable world 29,000. The breadth is about 70,000 stadia. The Caspian Sea is a gulf. The Sacrum Promontorium (Cape ''St. Vincent'') is the most westerly point of Europe.—With the ''third book'' commences the chorographical part. Spain is the first country that occupies Strabo’s attention; he first describes Bætica, then Lusitania and the northern coast as far as the Pyrenees, then the southern coast from the Columns of Hercules to the same range, and, finally, the islands in the neighbourhood of Spain, the Baleares, Gades, and the Cassiterides. In giving the description of this country Strabo follows three writers who had travelled in it. The first of these is Artemidorus, who boasted of having pushed his way as far as Gades, although the account which he gives of the phenomena that there attended the setting of the sun does not seem to indicate one who had observed them himself: this traveller was very exact in his determination of distances. The second source whence Strabo derived his information concerning Spain, and his principal guide in this book, is Posidonius. The third is Polybius. Strabo, however, notes the changes which had taken place since the period of the last-mentioned writer. Independently of these three authorities, our geographer cites Ephorus, Eratosthenes, Timosthenes, Asclepiades of Myrlea, and Athenodorus.—The ''fourth book'' is taken up with the description of Gaul, Britain, Ireland, Thule, and the Alps. After having treated of the four grand divisions of Gaul, Narbonensis, Aquitania, Lugdunensis, and Belgica, Strabo gives some general details on this country and its inhabitants. The Alps afford him an opportunity of treating of the Ligurians, Salyes, Rhætii, Vindelicii, Taurisci, and other inhabitants of these mountains. For his description of Gaul Strabo could easily obtain information from persons who had filled public offices in that country (for in his day this country was completely subject to the Romans), as well as from those who had traded thither. In other respects<noinclude><references/></noinclude>"
+}

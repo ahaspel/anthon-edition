@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1408,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1407",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1407",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1391,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     132,
+     0,
+     2716,
+     235
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     235,
+     1341,
+     1296
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1296,
+     1345,
+     2106
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     2106,
+     1351,
+     2971
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     2971,
+     1362,
+     3996
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     3996,
+     1365,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     235,
+     2716,
+     1027
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     1027,
+     2716,
+     1998
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     1998,
+     2716,
+     3076
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     3076,
+     2716,
+     3879
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     3879,
+     2716,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|VIT||ULU}}",
+   "c1s1": "claimed emperor, and the exaltation of his rival was no sooner heard in the camp, than he was likewise invested with the purple by his soldiers. He accepted with pleasure the dangerous office, and instantly marched against Otho. Three battles were fought, and in all Vitellius was conquered. A fourth, however, in the plains between Mantua and Cremona, left him master of the field and of the Roman empire. Vitellius began his reign by endeavouring to conciliate the favour of the populace and the troops by large donations and expensive amusements. He then gave a loose rein to his own debasing appetites, of which the chief was absolute gluttony of the very grossest kind. It is almost incredible, though stated by historians, that in less than four months he expended on the mere luxuries of the table a sum equal to about seven millions sterling. This bloated and pampered ruler was soon regarded by all his subjects with contempt and disgust. The unrestrained licentiousness",
+   "c1s2": "of the soldiery tended equally to make his reign hated and feared by all who were exposed to the insults and outrages in which they indulged. To supply the funds necessary for the maintenance of his excessive luxury, he resorted to the too prevalent custom of listening to the accusations of spies, and putting to death all such accused persons, that he might seize upon their property. While thus wallowing in the indulgence of the most debasing appetites, Vitellius was startled by tidings of a very alarming nature. Vespasian, who had been sent to take the command of the army in Syria in the Jewish war, and had been detained there by the desperate resistance of the Jews, had sent his own son Titus to offer his allegiance to Galba. But, before his arrival, Galba was dead, and Otho and Vitellius",
+   "c1s3": "were contending for the empire. Titus returned to his father for instructions; and, though Vespasian appeared ready to acknowledge Vitellius, his own troops were eager to raise him to the sovereignty. Being at length prevailed on to comply with the wishes of the army, he commenced his march towards Europe. The Illyrian and Pannonian armies immediately declared in his favour; and that of Illyricum, under the command of Antonius Primus, crossed the Alps and marched towards Rome to dethrone Vitellius. The Vitellian army, commanded by Cæcina, encountered that of Antonius near Cremona, but was defeated with great loss, and the city was taken. Antonius continued to advance on Rome, and crossed the passes of the Apennines while the emperor was hastening to secure them. Vitellius fled to Rome, which was soon",
+   "c1s4": "invested by the victorious army of Antonius. An insurrectionary tumult arose in the city itself, during which the Capitol was burned to the ground, and Sabinus, the brother of Vespasian, was killed. The troops of Antonius at length forced an entrance into the city, stormed the quarters of the prætorian guards, and put those turbulent bands to the sword. Vitellius endeavoured to conceal himself, but was discovered, dragged through the streets to the place of punishment for common malefactors, put to death in the most ignominious manner, and his mangled carcass cast into the Tiber amid the execrations of the multitude. Eight months and five days had this despicable wretch seemed to sway the sceptre of supreme dominion, when thus overtaken by the due reward of his debauchery and crimes. (''Hetherington’s History of Rome'', p. 185, ''seqq.'')\n\n{{sc|Vitruvĭus Pollĭo}}, M., a celebrated writer on architecture, born at Verona, and contemporary with Ju-",
+   "c1s5": "lius Cæsar and Augustus. Some, as, for example, Newton, his English translator, have placed him in the reign of Titus, but they have been refuted by Hirt, the author of an elaborate history of ancient architecture (''Geschichte der Baukunst bei den alten'', ''Berlin'', 1822, 2 vols. 4to), at the end of his dissertation on the Pantheon. (Compare ''Schöll'', ''Hist''. ''Lit''. ''Rom''., vol.",
+   "c2s1": "2, p. 189, ''seqq.'', ''in notis.'') Under Augustus, who, during the civil contest, had employed him in the construction of military engines, he was appointed inspector of public buildings; and it was at the request of this prince, and availing himself as well of the Greek works already written on that subject, as of the result of his own experience, that Vitruvius published his work on Architecture. It is in ten books. The first seven treat of architecture, in its proper sense; the last three of hydraulic architecture, gnomonics, and mechanics. The style of Vitruvius is unostentatious, concise, and sometimes obscure. Its obscurity, however, is owing to the fact of Vitruvius having been the first Roman who wrote on the subject of architecture,",
+   "c2s2": "and his using, in consequence, new terms and forms of expression to convey the meaning which he intends. The best edition is that of Schneider, ''Lips.'', 1807, in 3 vols. 8vo. It is to be regretted that the plans which originally accompanied the work of Vitruvius are lost to us. (The following works may be consulted with advantage in relation to Vitruvius: ''Hirt'', ''Geschichte'', &c., already referred to.—''Stieglitz'', ''Archæologie der Baukunst'', ''Weimar'', 1801.—''Genelli'', ''Briefe über Vitruv.'', ''Braunschw. und Berlin'', 1802.—''Rösch'', ''Erläuterungen zu Vitruv’s Baukunst'', ''Stuttg.'', 1802.—''Steiglitz archäolog. unterhalt.'', 1 ''Abth.'', ''Leipz.'', 1820.)\n\n{{sc|Ulpia Trajāna}}, a city of Dacia, the residence of Decebalus. It was taken by Trajan. and called by his name. Its previous appellation appears to have been Sarmizegetusa. The modern name is ''Varhely'' or ''Varhel.'' (''Inscript.'', ''ap. Grut.''—''Inscript.'', ''ap. Zamos. Analect.'', 5.)",
+   "c2s3": "¶\n{{sc|Ulpiānum}}, I. a town of upper Mœsia, said by Procopius to have been repaired and embellished by Justinian, and called Justiniana Secunda. It is now ''Giustendil.'' (''Procop.'', ''B. G.'', 4, 25.)—II. One of the principal towns of Dacia, now perhaps ''Kolsovar.''\n\n{{sc|Ulpiānus Domitius}}, one of those who have conferred the greatest honour on Roman jurisprudence, was born at Tyre. Under Septimius Severus he became the colleague of Sextus Pomponius in the judicial stations which he filled. He continued to discharge these same official duties under Caracalla and Macrinus, but was sent into exile after the death of Heliogabalus. Alexander Severus recalled him, made him one of his council, and treated him with the greatest regard. He appointed him, also, prætorian prefect. In this post he rendered himself odious to the soldiery, who complained that he wished to abridge the privileges which they had enjoyed under Heliogabalus. They frequently demanded his death; and on one occasion, the emperor, to save him, covered",
+   "c2s4": "him with his purple. Ulpian, however, was at last massacred by them, almost in the very arms of the emperor, to whom he had fled for refuge. The people took up arms to defend him, and a violent contest arose, which lasted during three days. Ulpian wrote the most works of any Roman jurist: we have the titles of more than thirty of his productions, among which was a digest in forty-eight books; a commentary on the ''Edictum Perpetuum'', in eighty-three; and another on the ''Lex Julia Papia'', in twenty. Of all these works there remain twenty-nine chapters of that entitled ''Regulæ Juris'', and which consisted of seven books. They were inserted in the abridgment of the Roman law made by order of Alaric. We have also his commentaries in Greek on Demosthenes.",
+   "c2s5": "The heathen writers have concurred in their eulogy of Ulpian, but the Christians have reproached him for inciting the emperor to a persecution of their sect. (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 286, ''seqq.''—''Bähr'', ''Gesch. der Röm. Lit.'', p. 560.)\n\n{{sc|Ulŭbræ}}, a small town of Latium, at no great distance, probably, from Velitræ. Its marshy situation is plainly alluded to by Cicero, who calls the inhabitants ''little frogs''. (''Ep. ad Fam.'', 7, 18.) Horace"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15507,
+    "output_tokens": 3412,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|VIT||ULU}}</noinclude>claimed emperor, and the exaltation of his rival was no sooner heard in the camp, than he was likewise invested with the purple by his soldiers. He accepted with pleasure the dangerous office, and instantly marched against Otho. Three battles were fought, and in all Vitellius was conquered. A fourth, however, in the plains between Mantua and Cremona, left him master of the field and of the Roman empire. Vitellius began his reign by endeavouring to conciliate the favour of the populace and the troops by large donations and expensive amusements. He then gave a loose rein to his own debasing appetites, of which the chief was absolute gluttony of the very grossest kind. It is almost incredible, though stated by historians, that in less than four months he expended on the mere luxuries of the table a sum equal to about seven millions sterling. This bloated and pampered ruler was soon regarded by all his subjects with contempt and disgust. The unrestrained licentiousness of the soldiery tended equally to make his reign hated and feared by all who were exposed to the insults and outrages in which they indulged. To supply the funds necessary for the maintenance of his excessive luxury, he resorted to the too prevalent custom of listening to the accusations of spies, and putting to death all such accused persons, that he might seize upon their property. While thus wallowing in the indulgence of the most debasing appetites, Vitellius was startled by tidings of a very alarming nature. Vespasian, who had been sent to take the command of the army in Syria in the Jewish war, and had been detained there by the desperate resistance of the Jews, had sent his own son Titus to offer his allegiance to Galba. But, before his arrival, Galba was dead, and Otho and Vitellius were contending for the empire. Titus returned to his father for instructions; and, though Vespasian appeared ready to acknowledge Vitellius, his own troops were eager to raise him to the sovereignty. Being at length prevailed on to comply with the wishes of the army, he commenced his march towards Europe. The Illyrian and Pannonian armies immediately declared in his favour; and that of Illyricum, under the command of Antonius Primus, crossed the Alps and marched towards Rome to dethrone Vitellius. The Vitellian army, commanded by Cæcina, encountered that of Antonius near Cremona, but was defeated with great loss, and the city was taken. Antonius continued to advance on Rome, and crossed the passes of the Apennines while the emperor was hastening to secure them. Vitellius fled to Rome, which was soon invested by the victorious army of Antonius. An insurrectionary tumult arose in the city itself, during which the Capitol was burned to the ground, and Sabinus, the brother of Vespasian, was killed. The troops of Antonius at length forced an entrance into the city, stormed the quarters of the prætorian guards, and put those turbulent bands to the sword. Vitellius endeavoured to conceal himself, but was discovered, dragged through the streets to the place of punishment for common malefactors, put to death in the most ignominious manner, and his mangled carcass cast into the Tiber amid the execrations of the multitude. Eight months and five days had this despicable wretch seemed to sway the sceptre of supreme dominion, when thus overtaken by the due reward of his debauchery and crimes. (''Hetherington’s History of Rome'', p. 185, ''seqq.'')\n\n{{sc|Vitruvĭus Pollĭo}}, M., a celebrated writer on architecture, born at Verona, and contemporary with Julius Cæsar and Augustus. Some, as, for example, Newton, his English translator, have placed him in the reign of Titus, but they have been refuted by Hirt, the author of an elaborate history of ancient architecture (''Geschichte der Baukunst bei den alten'', ''Berlin'', 1822, 2 vols. 4to), at the end of his dissertation on the Pantheon. (Compare ''Schöll'', ''Hist''. ''Lit''. ''Rom''., vol. 2, p. 189, ''seqq.'', ''in notis.'') Under Augustus, who, during the civil contest, had employed him in the construction of military engines, he was appointed inspector of public buildings; and it was at the request of this prince, and availing himself as well of the Greek works already written on that subject, as of the result of his own experience, that Vitruvius published his work on Architecture. It is in ten books. The first seven treat of architecture, in its proper sense; the last three of hydraulic architecture, gnomonics, and mechanics. The style of Vitruvius is unostentatious, concise, and sometimes obscure. Its obscurity, however, is owing to the fact of Vitruvius having been the first Roman who wrote on the subject of architecture, and his using, in consequence, new terms and forms of expression to convey the meaning which he intends. The best edition is that of Schneider, ''Lips.'', 1807, in 3 vols. 8vo. It is to be regretted that the plans which originally accompanied the work of Vitruvius are lost to us. (The following works may be consulted with advantage in relation to Vitruvius: ''Hirt'', ''Geschichte'', &c., already referred to.—''Stieglitz'', ''Archæologie der Baukunst'', ''Weimar'', 1801.—''Genelli'', ''Briefe über Vitruv.'', ''Braunschw. und Berlin'', 1802.—''Rösch'', ''Erläuterungen zu Vitruv’s Baukunst'', ''Stuttg.'', 1802.—''Steiglitz archäolog. unterhalt.'', 1 ''Abth.'', ''Leipz.'', 1820.)\n\n{{sc|Ulpia Trajāna}}, a city of Dacia, the residence of Decebalus. It was taken by Trajan. and called by his name. Its previous appellation appears to have been Sarmizegetusa. The modern name is ''Varhely'' or ''Varhel.'' (''Inscript.'', ''ap. Grut.''—''Inscript.'', ''ap. Zamos. Analect.'', 5.)\n\n{{sc|Ulpiānum}}, I. a town of upper Mœsia, said by Procopius to have been repaired and embellished by Justinian, and called Justiniana Secunda. It is now ''Giustendil.'' (''Procop.'', ''B. G.'', 4, 25.)—II. One of the principal towns of Dacia, now perhaps ''Kolsovar.''\n\n{{sc|Ulpiānus Domitius}}, one of those who have conferred the greatest honour on Roman jurisprudence, was born at Tyre. Under Septimius Severus he became the colleague of Sextus Pomponius in the judicial stations which he filled. He continued to discharge these same official duties under Caracalla and Macrinus, but was sent into exile after the death of Heliogabalus. Alexander Severus recalled him, made him one of his council, and treated him with the greatest regard. He appointed him, also, prætorian prefect. In this post he rendered himself odious to the soldiery, who complained that he wished to abridge the privileges which they had enjoyed under Heliogabalus. They frequently demanded his death; and on one occasion, the emperor, to save him, covered him with his purple. Ulpian, however, was at last massacred by them, almost in the very arms of the emperor, to whom he had fled for refuge. The people took up arms to defend him, and a violent contest arose, which lasted during three days. Ulpian wrote the most works of any Roman jurist: we have the titles of more than thirty of his productions, among which was a digest in forty-eight books; a commentary on the ''Edictum Perpetuum'', in eighty-three; and another on the ''Lex Julia Papia'', in twenty. Of all these works there remain twenty-nine chapters of that entitled ''Regulæ Juris'', and which consisted of seven books. They were inserted in the abridgment of the Roman law made by order of Alaric. We have also his commentaries in Greek on Demosthenes. The heathen writers have concurred in their eulogy of Ulpian, but the Christians have reproached him for inciting the emperor to a persecution of their sect. (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 286, ''seqq.''—''Bähr'', ''Gesch. der Röm. Lit.'', p. 560.)\n\n{{sc|Ulŭbræ}}, a small town of Latium, at no great distance, probably, from Velitræ. Its marshy situation is plainly alluded to by Cicero, who calls the inhabitants ''little frogs''. (''Ep. ad Fam.'', 7, 18.) Horace<noinclude><references/></noinclude>"
+}

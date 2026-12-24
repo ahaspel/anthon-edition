@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 1200,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1199",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1199",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1230,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     207,
+     100,
+     2659,
+     171
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     169,
+     1455,
+     691
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     691,
+     1453,
+     1716
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     1716,
+     1452,
+     2634
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     2634,
+     1451,
+     3061
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     3061,
+     1455,
+     4138
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     4138,
+     1455,
+     4343
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1445,
+     171,
+     2659,
+     1235
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     1235,
+     2659,
+     2313
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     2313,
+     2659,
+     3394
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     3394,
+     2659,
+     4343
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SAL||SAL}}",
+   "c1s1": "present name is ''Colouri'', which is that also of the principal town. (''Cramer’s Anc. Greece'', vol. 2, p. 364, ''seqq''.)—III. A city in the island of Cyprus, situate about the middle of the eastern side. It was founded by Teucer, son of Telamon, and called by him after Salamis, his native place, from which he had been banished by his father. (''Horat.'', 1, 7, 21.) This city was the largest, strongest, and most important one in the island. (''Diod. Sic.'', 14, 98.—''Id.'', 16, 42.) Its",
+   "c1s2": "harbour was secure, and protected against every wind, and sufficiently large to contain an entire fleet. (''Scylax'', p 41.—''Diod.'', 20, 21.) The monarchs of Salamis exercised a leading influence in the affairs of the island, and the conquest of this place involved the fate of Cyprus at large. (''Diod'', ''l. c.''—''Id.'', 12, 3.) Under the Roman dominion the entire eastern part of the island was attached to the jurisdiction of Salamis. The insurrection of the Jews in Trajan’s reign brought with it the ruin of a great portion of the city (''Euseb.'', ''Chron.'', ''ann.'' 19, ''Traj.''—''Oros.'', 7, 12); it did not, however, cause the entire downfall of Salamis, as it is still mentioned after this period by Ptolemy and in the Peutinger Table. In the reign of Constantine, however, an earthquake and inundation of the sea completed the downfall of the place, and a large portion of the inhabitants were buried beneath its ruins. (''Cedrenus'', ''ad ann.'' 29, ''Constant. Mag.''—''Malala'', ''Chron.'', l. xii., ''Sub. Constantio Chloro.'') Constantius restored",
+   "c1s3": "it, made it the capital of the whole island, and called it, from his own name, Constantia. (''Hierocles'', p. 706.) A few remains of this city still exist. (''Pococke'', 2, p. 313.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 572, ''seqq.'')\n\n{{sc|Salapĭa}}, a city of Apulia, near the coast, above the river Aufidius, and between that river and the Salapina Palus. According to Strabo, it was the emporium of Arpi: without such authority, however, we should have fixed upon Sipontum as answering that purpose better, from its greater proximity. (''Strab.'', 282.) This town laid claim to a Grecian origin. The Rhodians, who early distinguished themselves by a spirit of enterprise in navigation, asserted, that, among other distant colonies, they had founded, in conjunction with some Coans, a city named Salpia, on the Daunian coast. This account of Strabo’s (654) seems con-",
+   "c1s4": "firmed by Vitruvius, who attributes the foundation of this settlement to a Rhodian chief named Elpias (1, 4.—Compare ''Meurs. in Rhod.'', 1, 18). It is probable, however, that Salapia was at first dependant upon the more powerful city of Arpi, and, like that city, it subsequently lost much of the peculiar character which belonged to the Greek colonies from its intercourse with the natives. We do not hear of Sala-",
+   "c1s5": "pia in Roman history till the second Punic war, when it is represented as falling into the hands of the Carthaginians, after the battle of Cannæ (''Liv.'', 24, 20); but, not long after, it was delivered up to Marcellus by the party which favoured the Roman interest, together with the garrison which Hannibal had placed there. (''Livy'', 26, 28.) The Carthaginian general seems to have felt the loss of this town severely; and it was probably the desire of revenge which prompted him, after the death and defeat of Marcellus, to adopt the stratagem of sending letters, sealed with that commander’s ring, to the magistrates of the town, in order to obtain admission with his troops. The Salapitani, however, being warned of his design, the attempt proved abortive. (''Liv.'', 27, 28.—''App.'', ''Han.'', 51.) The proximity of Salapia to the lake or marsh already mentioned, is said to have proved so injurious to the health of the inhabitants, that some years after these events they removed nearer the coast, where they built a new town, with the assistance of M. Hostilius,",
+   "c1s6": "a Roman prætor, who caused a communication to be opened between the lake and the sea. Considerable remains of both towns are still standing, at some dis-",
+   "c2s1": "tance from each other, under the name of ''Salpi'', which confirms this account of Vitruvius (1, 4.—Compare ''Cicero'', ''de Leg. Agr.'', 2.—''Plin.'', 3, 11.—''Cramer’s Anc. Italy'', vol. 2, p. 284).\n\n{{sc|Salassi}}, a people of Gallia Cisalpina, in the north-western angle of that country, and at the foot of the Alps. The main part of their territory lay chiefly, however, in a long valley, which reached to the summits of the Graian and Pennine Alps, the ''Little'' and ''Great St. Bernard.'' The passages over these mountains into Gaul were too important an object for the Romans not to make them anxious to secure them by the conquest of the Salassi. But these hardy mountaineers, though attacked as early as 609 U.C., held out for a long time, and were not finally subdued till the reign of Augustus. Such was the difficult nature of their country, that they could easily intercept all communication through the valleys by occupying the heights. Strabo represents them as carrying on a",
+   "c2s2": "sort of predatory warfare, during which they seized and ransomed some distinguished Romans, and even ventured to plunder the baggage and military chest of Julius Cæsar. Augustus caused their country at last to be occupied permanently by a large force under Terentius Varro. A large number of the Salassi perished in this last war, and the rest, to the number of 36,000, were sold and reduced to slavery. (''Strabo'', 205.—''Dio Cass.'', 1, 53.—''Oros.'', 5, 4.—''Liv.'', ''Epit.'', 53.) A city was built on the ground occupied by Varro’s camp, and Augustus honoured the rising colony by giving it the name of Augusta Prætoria, now ''Aosta''. (''Cramer’s Anc. Italy'', vol. 1, p. 49, ''seqq.'')\n\n{{sc|Salentīni}}, a people of Italy, in the territory of Messapia. They cannot be distinguished with accuracy from the Calabri, as we find the former appellation used by several writers in a very extensive sense, and applied, not only to the greater part of Messapia or Iapygia, but even to districts entirely removed from it. Strabo himself confesses the difficulty of assign-",
+   "c2s3": "ing any exact limits to these two people; and he contents himself with observing, that the country of the Salentini lay properly around the Iapygian promontory. (''Strab.'', 277, 281.) It was asserted that they were a colony of Cretans, who, under the conduct of Idomeneus their king, had arrived thither in their wanderings after the capture of Troy. (''Virg.'', ''Æn.'', 3, 400.) The Romans, under pretence of their having assisted Pyrrhus in his expedition into Italy, soon after invaded the territory of this insignificant people, and had no difficulty in taking the few towns which they possessed. (''Florus'', 1, 20.—''Liv.'', ''Epit.'', 15.) The Salentini subsequently revolted, during the second Punic war, but they were again reduced by the consul Claudius Nero. (''Liv.'', 27, 36.)—It is probable that they derived their name from a town called Salentia, the existence of which is, however, only attested by Stephanus Byzantinus, who calls it a Messapian city (''s. v.'' Σαλεντία).—The Salentinian promontory is the same with the Iapygian. (''Cramer’s Ancient Italy'',",
+   "c2s4": "vol. 2, p. 313.)\n\n{{sc|Salernum}}, a city of Campania, southeast of Neapolis, and near the shore of the Sinus Pæstanus. It was said to have been built by the Romans as a check upon the Picentini. It was not, therefore, like the modern town of ''Salerno'', close to the sea, but on the height above, where considerable remains have been observed. (''Cluv.'', ''Ital. Antiq.'', vol. 2, p. 1189.—''Romanelli'', vol. 3, p. 612.) According to Livy, Salernum became a Roman colony seven years after the conclusion of the second Punic war (34, 45.—''Vell. Paterc.'', 1, 14).—Horace tells us, that the air of Sa lernum was recommended to him by his physician for a complaint in his eyes. (''Cramer’s Anc. Italy'', vol. 2, p. 214, ''seqq.'')\n\n{{sc|Salĭi}}, I. a college of priests at Rome, instituted in honour of Mars, and appointed by Numa to take care"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 13984,
+    "output_tokens": 3344,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SAL||SAL}}</noinclude>present name is ''Colouri'', which is that also of the principal town. (''Cramer’s Anc. Greece'', vol. 2, p. 364, ''seqq''.)—III. A city in the island of Cyprus, situate about the middle of the eastern side. It was founded by Teucer, son of Telamon, and called by him after Salamis, his native place, from which he had been banished by his father. (''Horat.'', 1, 7, 21.) This city was the largest, strongest, and most important one in the island. (''Diod. Sic.'', 14, 98.—''Id.'', 16, 42.) Its harbour was secure, and protected against every wind, and sufficiently large to contain an entire fleet. (''Scylax'', p 41.—''Diod.'', 20, 21.) The monarchs of Salamis exercised a leading influence in the affairs of the island, and the conquest of this place involved the fate of Cyprus at large. (''Diod'', ''l. c.''—''Id.'', 12, 3.) Under the Roman dominion the entire eastern part of the island was attached to the jurisdiction of Salamis. The insurrection of the Jews in Trajan’s reign brought with it the ruin of a great portion of the city (''Euseb.'', ''Chron.'', ''ann.'' 19, ''Traj.''—''Oros.'', 7, 12); it did not, however, cause the entire downfall of Salamis, as it is still mentioned after this period by Ptolemy and in the Peutinger Table. In the reign of Constantine, however, an earthquake and inundation of the sea completed the downfall of the place, and a large portion of the inhabitants were buried beneath its ruins. (''Cedrenus'', ''ad ann.'' 29, ''Constant. Mag.''—''Malala'', ''Chron.'', l. xii., ''Sub. Constantio Chloro.'') Constantius restored it, made it the capital of the whole island, and called it, from his own name, Constantia. (''Hierocles'', p. 706.) A few remains of this city still exist. (''Pococke'', 2, p. 313.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 572, ''seqq.'')\n\n{{sc|Salapĭa}}, a city of Apulia, near the coast, above the river Aufidius, and between that river and the Salapina Palus. According to Strabo, it was the emporium of Arpi: without such authority, however, we should have fixed upon Sipontum as answering that purpose better, from its greater proximity. (''Strab.'', 282.) This town laid claim to a Grecian origin. The Rhodians, who early distinguished themselves by a spirit of enterprise in navigation, asserted, that, among other distant colonies, they had founded, in conjunction with some Coans, a city named Salpia, on the Daunian coast. This account of Strabo’s (654) seems confirmed by Vitruvius, who attributes the foundation of this settlement to a Rhodian chief named Elpias (1, 4.—Compare ''Meurs. in Rhod.'', 1, 18). It is probable, however, that Salapia was at first dependant upon the more powerful city of Arpi, and, like that city, it subsequently lost much of the peculiar character which belonged to the Greek colonies from its intercourse with the natives. We do not hear of Salapia in Roman history till the second Punic war, when it is represented as falling into the hands of the Carthaginians, after the battle of Cannæ (''Liv.'', 24, 20); but, not long after, it was delivered up to Marcellus by the party which favoured the Roman interest, together with the garrison which Hannibal had placed there. (''Livy'', 26, 28.) The Carthaginian general seems to have felt the loss of this town severely; and it was probably the desire of revenge which prompted him, after the death and defeat of Marcellus, to adopt the stratagem of sending letters, sealed with that commander’s ring, to the magistrates of the town, in order to obtain admission with his troops. The Salapitani, however, being warned of his design, the attempt proved abortive. (''Liv.'', 27, 28.—''App.'', ''Han.'', 51.) The proximity of Salapia to the lake or marsh already mentioned, is said to have proved so injurious to the health of the inhabitants, that some years after these events they removed nearer the coast, where they built a new town, with the assistance of M. Hostilius, a Roman prætor, who caused a communication to be opened between the lake and the sea. Considerable remains of both towns are still standing, at some distance from each other, under the name of ''Salpi'', which confirms this account of Vitruvius (1, 4.—Compare ''Cicero'', ''de Leg. Agr.'', 2.—''Plin.'', 3, 11.—''Cramer’s Anc. Italy'', vol. 2, p. 284).\n\n{{sc|Salassi}}, a people of Gallia Cisalpina, in the north-western angle of that country, and at the foot of the Alps. The main part of their territory lay chiefly, however, in a long valley, which reached to the summits of the Graian and Pennine Alps, the ''Little'' and ''Great St. Bernard.'' The passages over these mountains into Gaul were too important an object for the Romans not to make them anxious to secure them by the conquest of the Salassi. But these hardy mountaineers, though attacked as early as 609 U.C., held out for a long time, and were not finally subdued till the reign of Augustus. Such was the difficult nature of their country, that they could easily intercept all communication through the valleys by occupying the heights. Strabo represents them as carrying on a sort of predatory warfare, during which they seized and ransomed some distinguished Romans, and even ventured to plunder the baggage and military chest of Julius Cæsar. Augustus caused their country at last to be occupied permanently by a large force under Terentius Varro. A large number of the Salassi perished in this last war, and the rest, to the number of 36,000, were sold and reduced to slavery. (''Strabo'', 205.—''Dio Cass.'', 1, 53.—''Oros.'', 5, 4.—''Liv.'', ''Epit.'', 53.) A city was built on the ground occupied by Varro’s camp, and Augustus honoured the rising colony by giving it the name of Augusta Prætoria, now ''Aosta''. (''Cramer’s Anc. Italy'', vol. 1, p. 49, ''seqq.'')\n\n{{sc|Salentīni}}, a people of Italy, in the territory of Messapia. They cannot be distinguished with accuracy from the Calabri, as we find the former appellation used by several writers in a very extensive sense, and applied, not only to the greater part of Messapia or Iapygia, but even to districts entirely removed from it. Strabo himself confesses the difficulty of assigning any exact limits to these two people; and he contents himself with observing, that the country of the Salentini lay properly around the Iapygian promontory. (''Strab.'', 277, 281.) It was asserted that they were a colony of Cretans, who, under the conduct of Idomeneus their king, had arrived thither in their wanderings after the capture of Troy. (''Virg.'', ''Æn.'', 3, 400.) The Romans, under pretence of their having assisted Pyrrhus in his expedition into Italy, soon after invaded the territory of this insignificant people, and had no difficulty in taking the few towns which they possessed. (''Florus'', 1, 20.—''Liv.'', ''Epit.'', 15.) The Salentini subsequently revolted, during the second Punic war, but they were again reduced by the consul Claudius Nero. (''Liv.'', 27, 36.)—It is probable that they derived their name from a town called Salentia, the existence of which is, however, only attested by Stephanus Byzantinus, who calls it a Messapian city (''s. v.'' Σαλεντία).—The Salentinian promontory is the same with the Iapygian. (''Cramer’s Ancient Italy'', vol. 2, p. 313.)\n\n{{sc|Salernum}}, a city of Campania, southeast of Neapolis, and near the shore of the Sinus Pæstanus. It was said to have been built by the Romans as a check upon the Picentini. It was not, therefore, like the modern town of ''Salerno'', close to the sea, but on the height above, where considerable remains have been observed. (''Cluv.'', ''Ital. Antiq.'', vol. 2, p. 1189.—''Romanelli'', vol. 3, p. 612.) According to Livy, Salernum became a Roman colony seven years after the conclusion of the second Punic war (34, 45.—''Vell. Paterc.'', 1, 14).—Horace tells us, that the air of Sa lernum was recommended to him by his physician for a complaint in his eyes. (''Cramer’s Anc. Italy'', vol. 2, p. 214, ''seqq.'')\n\n{{sc|Salĭi}}, I. a college of priests at Rome, instituted in honour of Mars, and appointed by Numa to take care<noinclude><references/></noinclude>"
+}

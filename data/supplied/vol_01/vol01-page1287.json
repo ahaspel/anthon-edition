@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1287,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1286",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1286",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1399,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2625,
+     201
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     196,
+     1416,
+     1242
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1242,
+     1424,
+     2328
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2328,
+     1424,
+     2487
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2487,
+     1428,
+     3505
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3505,
+     1432,
+     4344
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     201,
+     2625,
+     924
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1405,
+     924,
+     2625,
+     1892
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     1892,
+     2625,
+     2966
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     2966,
+     2625,
+     3932
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     3932,
+     2625,
+     4344
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SUA||SUE}}",
+   "c1s1": "The only thing in which it could be kept was a mule’s hoof; every other kind of vessel split immediately on receiving it. Hence, say the ancient writers, it was in a mule’s hoof that some of this water was sent to Asia by Antipater, for the purpose of poisoning Alexander. (''Plin.'', 30, 53.—''Ælian, H. A.'', 10, 40.—''Justin'', 12, 14.—''Quint. Curt.'', 10, 10, 25.—''Senec.'', ''Quæst. Nat.'', 3, 25.—''Vitruv.'', 8, 3.—''Varro, ap. Solin.'', c. 7.) Herodotus relates that Cleomenes, king of Sparta, assembled in this quarter the Arcadian chiefs whom he had united in a plot against that city, and made them swear by this “infernal” stream that they would persevere in their resolutions. The historian describes the Nonacrian Styx as a scanty rill, distilling from the rock, and falling into a hollow basin surrounded by a wall (6, 75). Pausanias, however, represents the Styx as falling from one of the most elevated summits that he had ever seen (8, 17, 5), and this statement agrees with the accounts of modern travellers.",
+   "c1s2": "(''Von Stackelberg'', ''La Grèce'', ''Vues pittoresques'', &c., ''livrais.'' xvii., ''Paris'', 1831.—''Pouqueville'', ''Voyage de la Grèce'', vol. 5, p. 458.) On comparing the language of Herodotus with that of Pausanias in another passage (8, 18, 2), it would appear that the historian merely speaks of the Styx after it has descended from the mountain-height. The modern name of the Styx is ''Mavronero'', or “Black Water,” an appellation derived from the dark colour of the rocks over which it flows. (''Von Stackelberg'', ''l. c.''—''Pouqueville'', ''l. c.'') Various etymologies are assigned for the ancient name. Servius derives it from the ''hateful'' and ''gloomy'' nature of the stream (ἀπὸ τοῦ στυγεροῦ.—''Serv. ad Virg.'', ''Æn.'', 6, 133). According to another account, when Ceres, in the course of her wandering to recover her lost daughter, was pursued by Neptune, and compelled to change herself into a mare, she came to this Arcadian stream, and, having beheld her altered form in it, was so disgusted at the sight that she regarded its waters with ''hatred'', and made them black of hue (ἐστύ-",
+   "c1s3": "γησέ τε καὶ τὸ ὕδωρ μέλαν ἐποίησε.—''Ptol.'', ''Hephæst.'', ''ap. Phot.'', ''cod.'', 190 ; vol. 1, p. 148, ''ed. Bekk.'').—III. A fabulous river of the lower world, the idea of which",
+   "c1s4": "was in all probability borrowed from the Styx of Arcadia. It was said to encompass the lower region nine times in its winding course (''Virg.'', ''Georg.'', 4, 480), and is described by the poets as a broad, dull, and sluggish stream of but little depth, whence the expression “Stygian lake” (''Æn.'', 6, 134), “Stygian fen” (''Æn.'', 6, 323), and the like, so frequently applied to it. According to the popular belief, the gods regarded this stream with so much reverence that they were accustomed to swear by it, and deemed such an oath the most binding in its nature. (''Æn.'', 6, 324.) If, however, any deity ever violated an oath thus taken, the punishment was believed to be deprivation of nectar and ambrosia, and the loss of all heavenly privileges for the space of ten whole years. Hesiod, in a curious passage of the Theogony, gives the particulars of this punishment very minutely, but makes it apply to the case of celestial perjury in general, not merely to the violation of an oath taken in the name of the infernal",
+   "c1s5": "river. According to the poet, when any one of the gods is guilty of perjury, Iris is sent down to Hades, and brings up thence, in a golden vase, some of the chilling water of this celebrated stream. The offending deity is compelled to swallow the noxious draught, and thereupon he lies outstretched for one whole year, without sense or motion, nor partakes of the nectar and ambrosia. At the end of this year other troubles are in store for him. For nine whole years is he now separated from the society of the gods, neither attending at the council of Jove nor partaking of the banquet. In the tenth year his punishment ends, and he is restored to his former privileges. (''Hes.'', ''Theog.'', 783, ''seqq.''—Compare ''Hom.'', ''Il.'', 14, 272.—''Heyne'', ''ad loc.'')\n\n{{sc|Suada}}, the goddess of Persuasion, called Pitho",
+   "c2s1": "(Πειθώ) by the Greeks. Hermesianax made her one of the Graces. (''Hermes.'', ''ap. Pausan.'', 9, 35.)\n\n{{sc|Suastus}}, a river of India, falling into the Indus near the modern city of ''Attock''. D’Anville makes the modern name of the Suastus to be the ''Suvat''. Mannert supposes this to be the same river with that called Choaspes by Strabo and Curtius, and the name Suastus, which is used by Ptolemy in speaking of this stream, to be an error. (''Mannert'', ''Geogr.'', vol. 5, pt. 1, p. 30.)\n\n{{sc|Sublicĭus Pons}}, the most ancient, and also the first in order, if we ascend the river, of all the bridges thrown over the Tiber at Rome. It was called ''Sub-''",
+   "c2s2": "''licius'' because constructed of wood, and resting on ''piles'' or ''stakes'' (''sublicæ.''—''Fest.'', ''s. v. Sublicius''). This bridge was built by Ancus Marcius (''Liv.'', 1, 33), but was rendered more celebrated for the gallant manner in which it was defended by Horatius Cocles against the forces of Porsenna. For some centuries after, this bridge was, through motives of religious feeling, kept constantly in repair with the same materials of which it had been originally framed, without the addition of a single nail for the purpose. This continued, as we learn from Dio Cassius (50, 9), till towards the end of the republic, when it was rebuilt of stone by the censor Paulus Æmilius Lepidus. (''Plut.'', ''Vit. Num.'') Julius Capitolinus states (c. 8) that it was repaired by Antoninus Pius in marble. (''Cramer’s Anc. Italy'', vol. 1, p. 467.)\n\n{{sc|Suburra}}, one of the most populous and busy parts of ancient Rome. If, however, the Suburra was one",
+   "c2s3": "of the most frequented parts of Rome, it was also the most profligate. (''Propert.'', 4, 7, 15, ''seq.''—''Horat.'', ''Epod.'', 5, 57.—''Martial'', 6, 66.) The term Suburra is sometimes used synonymously with that of Rome, especially by Juvenal. (''Sat'', 3, 5.—''Ib.'', 10, 155.) Julius Cæsar is said to have first lived in this part of Rome, and in rather an humble dwelling. (''Sueton.'', ''Vit. Jul.'', 46.) Varro gives various etymologies for the name (''L. L.'', 4, 8), but they all appear unsatisfactory. (''Cramer’s Anc. Italy'', vol. 1, p. 369.)\n\n{{sc|Sucro}}, I. now ''Xucar'', a river of Hispania Tarraconensis, in the territory of the Contestani. It rises in Mount Idubeda, and falls into the Mediterranean. (''Mela'', 2, 6.—''Plin.'', 3, 3.)—II. A city of Hispania Tarraconensis, in the territory of the Edetani, and at the mouth of the river Sucro. It lay between Carthago Nova and the river Iberus. It was in ruins as early as the days of Pliny. The modern ''Cullera'' marks its site. (''Plin.'', 3, 3.—''Liv.'', 28, 26.—''Id.'', 29, 19.)\n\n{{sc|Suessa}}, I. Pometia, an ancient Volscian city, the",
+   "c2s4": "site of which must ever remain a matter of mere conjecture. It appears to have been in the neighbourhood of the Pomptinæ Paludes, to which it gave name. This town was taken and sacked by Tarquinius Superbus, and the booty is said to have furnished him with the means for laying the foundation of the Capitol. (''Liv.'', 1, 53.) It was again, at a later period, taken and sacked by the consul Servilius, and from that period we lose all traces of it in history. Suessa Pometia was a colony of Alba, according to Dionysius (1, 4) and Virgil (''Æn.'', 6, 773.—''Cramer’s Anc. Italy'' vol. 2, p. 95, ''seq.'').—II. Aurunca, the capital of the Aurunci. (''Vid.'' Aurunci.)\n\n{{sc|Suessiōnes}}, a people of Gallia Belgica, between the Remi, Veromandui, Vadocasses, Meldi, and Catalauni. Their capital, Augusta, afterward Suessiones, now ''Soissons'', stands on Oxona, now the ''Aisne''. They were subdued by Cæsar. (''Cæs.'', ''B. G.'', 8, 6.—",
+   "c2s5": "''Liv.'', ''Epit.'', 104 —''Plin.'', 4, 17.)\n\n{{sc|Suetonius}}, I. C. Paulinus, a Roman commander, who, in the reign of Claudius, made war upon the Mauri, and was the first Roman general that crossed Mount Atlas with an army. He commanded subsequently in Britain, and there crushed a dangerous rebellion. He wrote an account of his campaign in Af-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15189,
+    "output_tokens": 4865,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SUA||SUE}}</noinclude>The only thing in which it could be kept was a mule’s hoof; every other kind of vessel split immediately on receiving it. Hence, say the ancient writers, it was in a mule’s hoof that some of this water was sent to Asia by Antipater, for the purpose of poisoning Alexander. (''Plin.'', 30, 53.—''Ælian, H. A.'', 10, 40.—''Justin'', 12, 14.—''Quint. Curt.'', 10, 10, 25.—''Senec.'', ''Quæst. Nat.'', 3, 25.—''Vitruv.'', 8, 3.—''Varro, ap. Solin.'', c. 7.) Herodotus relates that Cleomenes, king of Sparta, assembled in this quarter the Arcadian chiefs whom he had united in a plot against that city, and made them swear by this “infernal” stream that they would persevere in their resolutions. The historian describes the Nonacrian Styx as a scanty rill, distilling from the rock, and falling into a hollow basin surrounded by a wall (6, 75). Pausanias, however, represents the Styx as falling from one of the most elevated summits that he had ever seen (8, 17, 5), and this statement agrees with the accounts of modern travellers. (''Von Stackelberg'', ''La Grèce'', ''Vues pittoresques'', &c., ''livrais.'' xvii., ''Paris'', 1831.—''Pouqueville'', ''Voyage de la Grèce'', vol. 5, p. 458.) On comparing the language of Herodotus with that of Pausanias in another passage (8, 18, 2), it would appear that the historian merely speaks of the Styx after it has descended from the mountain-height. The modern name of the Styx is ''Mavronero'', or “Black Water,” an appellation derived from the dark colour of the rocks over which it flows. (''Von Stackelberg'', ''l. c.''—''Pouqueville'', ''l. c.'') Various etymologies are assigned for the ancient name. Servius derives it from the ''hateful'' and ''gloomy'' nature of the stream (ἀπὸ τοῦ στυγεροῦ.—''Serv. ad Virg.'', ''Æn.'', 6, 133). According to another account, when Ceres, in the course of her wandering to recover her lost daughter, was pursued by Neptune, and compelled to change herself into a mare, she came to this Arcadian stream, and, having beheld her altered form in it, was so disgusted at the sight that she regarded its waters with ''hatred'', and made them black of hue (ἐστύγησέ τε καὶ τὸ ὕδωρ μέλαν ἐποίησε.—''Ptol.'', ''Hephæst.'', ''ap. Phot.'', ''cod.'', 190 ; vol. 1, p. 148, ''ed. Bekk.'').—III. A fabulous river of the lower world, the idea of which was in all probability borrowed from the Styx of Arcadia. It was said to encompass the lower region nine times in its winding course (''Virg.'', ''Georg.'', 4, 480), and is described by the poets as a broad, dull, and sluggish stream of but little depth, whence the expression “Stygian lake” (''Æn.'', 6, 134), “Stygian fen” (''Æn.'', 6, 323), and the like, so frequently applied to it. According to the popular belief, the gods regarded this stream with so much reverence that they were accustomed to swear by it, and deemed such an oath the most binding in its nature. (''Æn.'', 6, 324.) If, however, any deity ever violated an oath thus taken, the punishment was believed to be deprivation of nectar and ambrosia, and the loss of all heavenly privileges for the space of ten whole years. Hesiod, in a curious passage of the Theogony, gives the particulars of this punishment very minutely, but makes it apply to the case of celestial perjury in general, not merely to the violation of an oath taken in the name of the infernal river. According to the poet, when any one of the gods is guilty of perjury, Iris is sent down to Hades, and brings up thence, in a golden vase, some of the chilling water of this celebrated stream. The offending deity is compelled to swallow the noxious draught, and thereupon he lies outstretched for one whole year, without sense or motion, nor partakes of the nectar and ambrosia. At the end of this year other troubles are in store for him. For nine whole years is he now separated from the society of the gods, neither attending at the council of Jove nor partaking of the banquet. In the tenth year his punishment ends, and he is restored to his former privileges. (''Hes.'', ''Theog.'', 783, ''seqq.''—Compare ''Hom.'', ''Il.'', 14, 272.—''Heyne'', ''ad loc.'')\n\n{{sc|Suada}}, the goddess of Persuasion, called Pitho (Πειθώ) by the Greeks. Hermesianax made her one of the Graces. (''Hermes.'', ''ap. Pausan.'', 9, 35.)\n\n{{sc|Suastus}}, a river of India, falling into the Indus near the modern city of ''Attock''. D’Anville makes the modern name of the Suastus to be the ''Suvat''. Mannert supposes this to be the same river with that called Choaspes by Strabo and Curtius, and the name Suastus, which is used by Ptolemy in speaking of this stream, to be an error. (''Mannert'', ''Geogr.'', vol. 5, pt. 1, p. 30.)\n\n{{sc|Sublicĭus Pons}}, the most ancient, and also the first in order, if we ascend the river, of all the bridges thrown over the Tiber at Rome. It was called ''Sublicius'' because constructed of wood, and resting on ''piles'' or ''stakes'' (''sublicæ.''—''Fest.'', ''s. v. Sublicius''). This bridge was built by Ancus Marcius (''Liv.'', 1, 33), but was rendered more celebrated for the gallant manner in which it was defended by Horatius Cocles against the forces of Porsenna. For some centuries after, this bridge was, through motives of religious feeling, kept constantly in repair with the same materials of which it had been originally framed, without the addition of a single nail for the purpose. This continued, as we learn from Dio Cassius (50, 9), till towards the end of the republic, when it was rebuilt of stone by the censor Paulus Æmilius Lepidus. (''Plut.'', ''Vit. Num.'') Julius Capitolinus states (c. 8) that it was repaired by Antoninus Pius in marble. (''Cramer’s Anc. Italy'', vol. 1, p. 467.)\n\n{{sc|Suburra}}, one of the most populous and busy parts of ancient Rome. If, however, the Suburra was one of the most frequented parts of Rome, it was also the most profligate. (''Propert.'', 4, 7, 15, ''seq.''—''Horat.'', ''Epod.'', 5, 57.—''Martial'', 6, 66.) The term Suburra is sometimes used synonymously with that of Rome, especially by Juvenal. (''Sat'', 3, 5.—''Ib.'', 10, 155.) Julius Cæsar is said to have first lived in this part of Rome, and in rather an humble dwelling. (''Sueton.'', ''Vit. Jul.'', 46.) Varro gives various etymologies for the name (''L. L.'', 4, 8), but they all appear unsatisfactory. (''Cramer’s Anc. Italy'', vol. 1, p. 369.)\n\n{{sc|Sucro}}, I. now ''Xucar'', a river of Hispania Tarraconensis, in the territory of the Contestani. It rises in Mount Idubeda, and falls into the Mediterranean. (''Mela'', 2, 6.—''Plin.'', 3, 3.)—II. A city of Hispania Tarraconensis, in the territory of the Edetani, and at the mouth of the river Sucro. It lay between Carthago Nova and the river Iberus. It was in ruins as early as the days of Pliny. The modern ''Cullera'' marks its site. (''Plin.'', 3, 3.—''Liv.'', 28, 26.—''Id.'', 29, 19.)\n\n{{sc|Suessa}}, I. Pometia, an ancient Volscian city, the site of which must ever remain a matter of mere conjecture. It appears to have been in the neighbourhood of the Pomptinæ Paludes, to which it gave name. This town was taken and sacked by Tarquinius Superbus, and the booty is said to have furnished him with the means for laying the foundation of the Capitol. (''Liv.'', 1, 53.) It was again, at a later period, taken and sacked by the consul Servilius, and from that period we lose all traces of it in history. Suessa Pometia was a colony of Alba, according to Dionysius (1, 4) and Virgil (''Æn.'', 6, 773.—''Cramer’s Anc. Italy'' vol. 2, p. 95, ''seq.'').—II. Aurunca, the capital of the Aurunci. (''Vid.'' Aurunci.)\n\n{{sc|Suessiōnes}}, a people of Gallia Belgica, between the Remi, Veromandui, Vadocasses, Meldi, and Catalauni. Their capital, Augusta, afterward Suessiones, now ''Soissons'', stands on Oxona, now the ''Aisne''. They were subdued by Cæsar. (''Cæs.'', ''B. G.'', 8, 6.— ''Liv.'', ''Epit.'', 104 —''Plin.'', 4, 17.)\n\n{{sc|Suetonius}}, I. C. Paulinus, a Roman commander, who, in the reign of Claudius, made war upon the Mauri, and was the first Roman general that crossed Mount Atlas with an army. He commanded subsequently in Britain, and there crushed a dangerous rebellion. He wrote an account of his campaign in Af-<noinclude><references/></noinclude>"
+}

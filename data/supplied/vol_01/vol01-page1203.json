@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1203,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1202",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1202",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1380,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2674,
+     219
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     217,
+     1328,
+     1051
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1051,
+     1320,
+     2127
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2127,
+     1314,
+     3202
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3202,
+     1309,
+     4217
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4217,
+     1308,
+     4367
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1311,
+     219,
+     2674,
+     1316
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     1316,
+     2674,
+     2180
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1301,
+     2180,
+     2674,
+     3256
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     3256,
+     2674,
+     4269
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     4269,
+     2674,
+     4367
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SALLUSTIUS.||SALLUSTIUS.}}",
+   "c1s1": "of those transactions that Cato himself and other senators publicly hailed the consul as the father of his country; and that a public thanksgiving to the gods was decreed in his name, for having preserved the city from conflagration, and the citizens from massacre. This omission, which may have originated partly in enmity, and partly in disgust at the ill-disguised vanity of the consul, has in all times been regarded as the chief defect, and even stain, in the history of the Catilinarian Conspiracy.—Although not an eyewitness of the war with Jugurtha, Sallust’s situation as prætor of Numidia, which suggested the composition, was favourable to the authority of the work, by affording opportunity of collecting materials, and procuring information. He examined into the different accounts,",
+   "c1s2": "written as well as traditionary, concerning the history of Africa, particularly the documents preserved in the archives of King Hiempsal, which he caused to be translated for his own use, and which proved peculiarly serviceable in the detailed account which he has given of the inhabitants of Africa. In this history he has been accused of showing an undue partiality towards the character of Marius; and of giving, for the sake of his favourite leader, an unfair account of the massacre at Vacca. But he appears to do even more than ample justice to Metellus, since he represents the war as almost finished by him previous to the arrival of Marius, though it was, in fact, far from being concluded.—Sallust evidently regarded a fine style as one of the chief merits of an historical work. The style on which he took so much pains was carefully formed on that of Thucydides, whose manner of writing was, in a great measure, original, and, till the time of Sallust, peculiar to himself. The Roman has wonderfully succeeded in imitating the vigour and conciseness of",
+   "c1s3": "the Greek historian, and infusing into his composition something of that dignified austerity which distinguishes the work of his great model; but when we say that Sallust has imitated the conciseness of Thucydides, we mean the rapid and compressed manner in which his narrative is conducted; in short, brevity of idea rather than of language. For Thucydides, although he brings forward only the principal idea, and discards what is collateral, yet frequently employs long and involved periods. Sallust, on the other hand, is abrupt and sententious, and is generally considered as having carried this sort of brevity to a vicious excess. The use of copulatives, either for the purposes of connecting his sentences with each other, or uniting the clauses of the same sentence, is in a great measure rejected. This produces a monotonous effect, and a total want of that flow and variety which is the principal charm of the historic period. Seneca accordingly (''Epist.'', 114) talks of the “''Amputatæ sententiæ, et verba ante expectatum cadentia'',” which the practice",
+   "c1s4": "of Sallust had succeeded in rendering fashionable. It was, perhaps, partly in imitation of Thucydides that Sallust introduced into his history a number of words almost considered as obsolete, and which were selected from the works of the older authors of Rome, particularly Cato the censor. It is on this point he has been chiefly attacked by Pollio, in his letters to Plancus. He has also been taxed with the opposite vice, of coining new words, and introducing Greek idioms; but the severity of judgment which led him to imitate the ancient and austere dignity of style, made him reject those sparkling ornaments of composition which were beginning to infect the Roman taste, in consequence of the increasing popularity of the rhetorical schools of declamation, and the more frequent intercourse with Asia. On the whole, in the style of Sallust, there is too much appearance of study, and a want of that graceful ease, which is generally the effect of art, but in which art is nowhere discovered.—Of all",
+   "c1s5": "the departments of history, the delineation of character is the most trying to the temper and impartiality of the",
+   "c2s1": "writer, more especially when he has been contemporary with the individuals he portrays, and in some degree engaged in the transactions he records. Five or six of the characters drawn by Sallust have in all ages been regarded as master-pieces. He has seized the delicate shades, as well as the prominent features, and thrown over them the most lively and appropriate colouring. Those of the two principal actors in his tragic histories are forcibly given, and prepare us for the incidents which follow. The portrait drawn of Catiline conveys a lively notion of his mind and person, while the parallel drawn between Cato and Cæsar is one of the most celebrated passages in the history of the conspiracy. Of both these famed opponents we are presented with favourable likenesses. Their defects are thrown into the shade; and the bright qualities of each different species by which they were distinguished, are contrasted for the purpose of showing the various qualities by which men arrive at eminence. The introductory sketch of the genius and",
+   "c2s2": "manners of Jugurtha is no less able and spirited than the character of Catiline. The portraits of the other principal characters who figured in the Jugurthine war are also well brought out. That of Marius, in particular, is happily touched. His insatiable ambition is artfully disguised under the mask of patriotism; his cupidity and avarice are concealed under that of martial simplicity and hardihood; but, though we know, from his subsequent career, the hypocrisy of his pretensions, the character of Marius is presented to us in a more favourable light than that in which it can be viewed on a survey of his whole life. We see the blunt and gallant soldier, and not that savage whose innate cruelty of soul was first about to burst forth for the destruction of his countrymen. In drawing the portrait of Sylla, the memorable rival of Marius, the his-",
+   "c2s3": "torian represents him also such as he appeared at that period, not such as he afterward proved himself to be. We behold him with pleasure as an accomplished and subtle commander, eloquent in speech and versatile in resources; but there is no trace of the cold-blooded assassin, the tyrant, and usurper.—History, in its original state, was confined to narrative; the reader being left to form his own reflections on the deeds or events recorded. The historic art, however, conveys not complete satisfaction, unless these actions be connected with their causes—the political springs or private passions in which they originated. It is the business, therefore, of the historian, to apply the conclusions of the politician in explaining the causes and effects of the transactions he relates. These transactions the author must receive from authentic monuments or records, but the remarks deduced from them must be the offspring of his own ingenuity. The reflections with which Sallust introduces his narrative, and those he draws from it, are so just and numerous, that he",
+   "c2s4": "has by some been considered the father of philosophic history. It must always, however, be remembered, that the proper subject of history is the detail of national transactions; that whatever forms not a part of the narrative is episodical, and therefore improper, if it be too long, and do not grow naturally out of the subject. Now some of the political and moral digressions of Sallust are neither very immediately connected with his subject nor very obviously suggested by the narration. The discursive nature and inordinate length of the introduction to his histories have been strongly objected to. The first four sections of Catiline’s Conspiracy have indeed little relation to the topic. They might as well have been prefixed to any other history, and much better to a moral or philosophic treatise. In fact, a considerable part of them, descanting on the fleeting nature of wealth and beauty, and all such adventitious possessions, are borrowed from the second oration of Isocrates. Perhaps the",
+   "c2s5": "eight following sections are also disproportioned to tbe"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15661,
+    "output_tokens": 2813,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SALLUSTIUS.||SALLUSTIUS.}}</noinclude>of those transactions that Cato himself and other senators publicly hailed the consul as the father of his country; and that a public thanksgiving to the gods was decreed in his name, for having preserved the city from conflagration, and the citizens from massacre. This omission, which may have originated partly in enmity, and partly in disgust at the ill-disguised vanity of the consul, has in all times been regarded as the chief defect, and even stain, in the history of the Catilinarian Conspiracy.—Although not an eyewitness of the war with Jugurtha, Sallust’s situation as prætor of Numidia, which suggested the composition, was favourable to the authority of the work, by affording opportunity of collecting materials, and procuring information. He examined into the different accounts, written as well as traditionary, concerning the history of Africa, particularly the documents preserved in the archives of King Hiempsal, which he caused to be translated for his own use, and which proved peculiarly serviceable in the detailed account which he has given of the inhabitants of Africa. In this history he has been accused of showing an undue partiality towards the character of Marius; and of giving, for the sake of his favourite leader, an unfair account of the massacre at Vacca. But he appears to do even more than ample justice to Metellus, since he represents the war as almost finished by him previous to the arrival of Marius, though it was, in fact, far from being concluded.—Sallust evidently regarded a fine style as one of the chief merits of an historical work. The style on which he took so much pains was carefully formed on that of Thucydides, whose manner of writing was, in a great measure, original, and, till the time of Sallust, peculiar to himself. The Roman has wonderfully succeeded in imitating the vigour and conciseness of the Greek historian, and infusing into his composition something of that dignified austerity which distinguishes the work of his great model; but when we say that Sallust has imitated the conciseness of Thucydides, we mean the rapid and compressed manner in which his narrative is conducted; in short, brevity of idea rather than of language. For Thucydides, although he brings forward only the principal idea, and discards what is collateral, yet frequently employs long and involved periods. Sallust, on the other hand, is abrupt and sententious, and is generally considered as having carried this sort of brevity to a vicious excess. The use of copulatives, either for the purposes of connecting his sentences with each other, or uniting the clauses of the same sentence, is in a great measure rejected. This produces a monotonous effect, and a total want of that flow and variety which is the principal charm of the historic period. Seneca accordingly (''Epist.'', 114) talks of the “''Amputatæ sententiæ, et verba ante expectatum cadentia'',” which the practice of Sallust had succeeded in rendering fashionable. It was, perhaps, partly in imitation of Thucydides that Sallust introduced into his history a number of words almost considered as obsolete, and which were selected from the works of the older authors of Rome, particularly Cato the censor. It is on this point he has been chiefly attacked by Pollio, in his letters to Plancus. He has also been taxed with the opposite vice, of coining new words, and introducing Greek idioms; but the severity of judgment which led him to imitate the ancient and austere dignity of style, made him reject those sparkling ornaments of composition which were beginning to infect the Roman taste, in consequence of the increasing popularity of the rhetorical schools of declamation, and the more frequent intercourse with Asia. On the whole, in the style of Sallust, there is too much appearance of study, and a want of that graceful ease, which is generally the effect of art, but in which art is nowhere discovered.—Of all the departments of history, the delineation of character is the most trying to the temper and impartiality of the writer, more especially when he has been contemporary with the individuals he portrays, and in some degree engaged in the transactions he records. Five or six of the characters drawn by Sallust have in all ages been regarded as master-pieces. He has seized the delicate shades, as well as the prominent features, and thrown over them the most lively and appropriate colouring. Those of the two principal actors in his tragic histories are forcibly given, and prepare us for the incidents which follow. The portrait drawn of Catiline conveys a lively notion of his mind and person, while the parallel drawn between Cato and Cæsar is one of the most celebrated passages in the history of the conspiracy. Of both these famed opponents we are presented with favourable likenesses. Their defects are thrown into the shade; and the bright qualities of each different species by which they were distinguished, are contrasted for the purpose of showing the various qualities by which men arrive at eminence. The introductory sketch of the genius and manners of Jugurtha is no less able and spirited than the character of Catiline. The portraits of the other principal characters who figured in the Jugurthine war are also well brought out. That of Marius, in particular, is happily touched. His insatiable ambition is artfully disguised under the mask of patriotism; his cupidity and avarice are concealed under that of martial simplicity and hardihood; but, though we know, from his subsequent career, the hypocrisy of his pretensions, the character of Marius is presented to us in a more favourable light than that in which it can be viewed on a survey of his whole life. We see the blunt and gallant soldier, and not that savage whose innate cruelty of soul was first about to burst forth for the destruction of his countrymen. In drawing the portrait of Sylla, the memorable rival of Marius, the historian represents him also such as he appeared at that period, not such as he afterward proved himself to be. We behold him with pleasure as an accomplished and subtle commander, eloquent in speech and versatile in resources; but there is no trace of the cold-blooded assassin, the tyrant, and usurper.—History, in its original state, was confined to narrative; the reader being left to form his own reflections on the deeds or events recorded. The historic art, however, conveys not complete satisfaction, unless these actions be connected with their causes—the political springs or private passions in which they originated. It is the business, therefore, of the historian, to apply the conclusions of the politician in explaining the causes and effects of the transactions he relates. These transactions the author must receive from authentic monuments or records, but the remarks deduced from them must be the offspring of his own ingenuity. The reflections with which Sallust introduces his narrative, and those he draws from it, are so just and numerous, that he has by some been considered the father of philosophic history. It must always, however, be remembered, that the proper subject of history is the detail of national transactions; that whatever forms not a part of the narrative is episodical, and therefore improper, if it be too long, and do not grow naturally out of the subject. Now some of the political and moral digressions of Sallust are neither very immediately connected with his subject nor very obviously suggested by the narration. The discursive nature and inordinate length of the introduction to his histories have been strongly objected to. The first four sections of Catiline’s Conspiracy have indeed little relation to the topic. They might as well have been prefixed to any other history, and much better to a moral or philosophic treatise. In fact, a considerable part of them, descanting on the fleeting nature of wealth and beauty, and all such adventitious possessions, are borrowed from the second oration of Isocrates. Perhaps the eight following sections are also disproportioned to tbe<noinclude><references/></noinclude>"
+}

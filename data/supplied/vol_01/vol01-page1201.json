@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1201,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1200",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1200",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1343,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2560,
+     202
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     200,
+     1358,
+     1195
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1195,
+     1365,
+     2288
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2288,
+     1366,
+     3132
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3132,
+     1362,
+     3989
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3989,
+     1363,
+     4341
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     202,
+     2560,
+     1145
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     1145,
+     2560,
+     2003
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     2003,
+     2560,
+     2801
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     2801,
+     2560,
+     3552
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     3552,
+     2560,
+     4341
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SAL||SALLUSTIUS.}}",
+   "c1s1": "of the sacred shields called ''Ancilia'', B.C. 709. (''Vid.'' Ancile.) They were twelve in number. Their chief was called ''præsul'', who seems to have gone foremost in the procession; their principal musician, ''vates''; and he who admitted new members, ''magister''. Their number was afterward doubled by Tullus Hostilius, after he had obtained a victory over the Fidenates, in consequence of a vow which he had made to Mars. The Salii were all of patrician families, and the office was very honourable. The 1st of March was the day in which the Salii observed their festival in honour of Mars. They were generally dressed in a short scarlet tunic, of which only the edges were seen; they wore a large purple-coloured belt above the waist, which was fastened with brass buckles. They had on their heads round bonnets with two corners standing up, in their right hand they carried a small rod, and in their left a small buckler, one of the ancilia, or shields",
+   "c1s2": "of Mars. Lucan says that it hung from the neck. In the observation of their solemnity, they first offered sacrifices, and afterward went through the streets dancing in measured motions, sometimes all together, or at other times separately, while musical instruments were playing before them. Hence their name of Salii, from their moving along in solemn dance (''Salii a saliendo''). They placed their body in different attitudes, and struck with their rods the shields which they held in their hands. They also sung hymns in honour of the gods, particularly of Mars, Juno, Venus, and Minerva, and they were accompanied in the chorus by a certain number of virgins, habited like themselves, and called ''Saliæ''. We have in Varro a few fragments of the Salian hymns, which, even in the time of that writer, were scarcely intelligible. Thus, for example,\n<poem>“''Divum exta cante, Divum Deo supplice cante'',”</poem>\ni. e., ''Deorum exta canite, Deorum Deo'' (''Jano'') ''suppliciter canite''; and also the following:",
+   "c1s3": "<poem>\n“''omnia''\n''dapatilia comisse jani cusiones''\n''duonus ceruses divius janusque renit'',”\n</poem>\ni. e., ''Omnia dapalia comedisse Jani Curiones. Bonus creator Divius Janusque venit.''—Their feasts and entertainments were uncommonly sumptuous, whence ''dapes saliares'' is proverbially applied to such repasts as are most splendid and costly. (''Liv.'', 1, 20.—''Varro, L L.'', 4, 15.—''Ovid'', ''Fast.'', 3, 387.)—II. A German tribe of Frankish origin, whose original seat is not clearly ascertained. Wiarda makes it between the Silva Carbonaria (part of the forest of ''Ardennes'') and the River Ligeris (''Lys'', in ''Brabant''); Wersebe, however, in the vicinity of the Sala or ''Saale''. They first made their appearance on the Insula Batavorum,",
+   "c1s4": "where they were conquered by Julian; afterward in the territory of the Chamavi, by the Mosa or ''Meuse.'' Mannert seeks to identify them with the Cherusci. (''Amm. Marcell.'', 17, 8, ''seqq.''—''Zosim.'', 3, 6.)\n\n{{sc|Sallustĭus, Crispus}}, a celebrated Latin historian, born at Amiternum, in the territory of the Sabines, in the year of Rome 668. He received his education in the latter city, and in his early youth appears to have been desirous to devote himself to literary pursuits. But it was not easy for one residing in the capital to escape the contagious desire of military or political distinction. He obtained the situation of quæstor, which entitled him to a seat in the senate, at the age of twenty-seven; and about six years afterward he was elected tribune of the commons. While in this office he attached himself to the fortunes of Cæsar,",
+   "c1s5": "and, along with one of his colleagues, conducted the prosecution against Milo for the murder of Clodius. In the year of the city 704, he was excluded from the senate on the pretext of immoral conduct, but more probably from the violence of the patrician party, to which he was opposed. Aulus Gellius, on the au-",
+   "c2s1": "thority of Varro’s treatise, ''Pius aut de Pace'', informs us that he incurred this disgrace in consequence of an intrigue with Fausta, the wife of Milo, who caused him to be scourged by his slaves. (''N. A.'', 17, 18.) It has been doubted, however, by modern critics, whether it was the historian Sallust who was thus punished, or his nephew Crispus Sallustius, to whom Horace has addressed the second ode of the second book. It seems, indeed, unlikely that, in so corrupt an age, an amour with a woman of Fausta’s abandoned character should have been the real cause of his expulsion from the senate. After undergoing this ignominy, which, for the present, baffled all his hopes of preferment, he quitted Rome, and joined his patron, Cæsar, in Gaul. He continued to follow the fortunes of that commander, and, in particular, bore a share in the expedition to Africa, where the scattered remains of",
+   "c2s2": "Pompey’s party had united. That region being finally subdued, Sallust was left by Cæsar as prætor of Numidia; and about the same time married Terentia, the divorced wife of Cicero. He remained only a year in his government, but during that period enriched himself by despoiling the province. On his return to Rome he was accused by the Numidians, whom he had plundered, but escaped with impunity by means of the protection of Cæsar, and was quietly permitted to betake himself to a luxurious retirement with his ill-gotten wealth. He chose for his favourite retreats a villa at Tibur, which had belonged to Cæsar, and a magnificent palace, which he built in the suburbs of Rome, surrounded by delightful pleasure-grounds, afterward well known and celebrated by the name of the Gardens of Sallust. In these gardens, or his villa at",
+   "c2s3": "Tibur, Sallust passed the concluding years of his life, dividing his time between literary avocations and the society of his friends; among whom he numbered Lucullus, Messala, and Cornelius Nepos.—Such being his friends and studies, it seems highly improbable that he indulged in that excessive libertinism which has been attributed to him, on the erroneous supposition that he was the Sallust mentioned by Horace in the first book of his Satires. The subject of Sallust’s character is one which has excited some investigation and interest, and on which very different opinions have been formed. That he was a man of loose morals is evident; and it cannot be denied that he rapaciously plundered his province, like most Roman governors of the day. But it seems doubtful if he was that mon-",
+   "c2s4": "ster of iniquity he has been sometimes represented. He was extremely unfortunate in the first permanent notice taken of his character by his contemporaries. The decided enemy of Pompey and his faction, he had said of that celebrated chief, in his general history, that he was a man “''oris probi, animo inverecundo.''” Lenæus, the freedman of Pompey, avenged his master, by the most virulent abuse of his enemy (''Suetonius'', ''de Illustr. Gramm.'', 15), in a work which should rather be regarded as a frantic satire than an historical document. Of the injustice which he has done to the life of the historian, we may, in some degree, judge from what he says of him as an author. He calls him, as we farther learn from Suetonius, “''Nebulonem vita''",
+   "c2s5": "''scriptisque monstrosum; præterea priscorum Catonisque ineruditissimum furem.''” The life of Sallust, by Asconius Pedianus, which was written in the age of Augustus, and might have acted, at the present day, as a corrective or palliative of the unfavourable impression produced by this injurious libel, has unfortunately perished; and the next work on the subject now extant is a professed rhetorical declamation against the character of Sallust, which was given to the world in the name of Cicero, but was not written till long after the death of that orator, and is now generally assigned by critics to a rhetorician in the reign of Claudius, called Porcius Latro. The calumnies invented or exaggerated by Lenæus, and propagated in the scholastic theme"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15015,
+    "output_tokens": 3857,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SAL||SALLUSTIUS.}}</noinclude>of the sacred shields called ''Ancilia'', B.C. 709. (''Vid.'' Ancile.) They were twelve in number. Their chief was called ''præsul'', who seems to have gone foremost in the procession; their principal musician, ''vates''; and he who admitted new members, ''magister''. Their number was afterward doubled by Tullus Hostilius, after he had obtained a victory over the Fidenates, in consequence of a vow which he had made to Mars. The Salii were all of patrician families, and the office was very honourable. The 1st of March was the day in which the Salii observed their festival in honour of Mars. They were generally dressed in a short scarlet tunic, of which only the edges were seen; they wore a large purple-coloured belt above the waist, which was fastened with brass buckles. They had on their heads round bonnets with two corners standing up, in their right hand they carried a small rod, and in their left a small buckler, one of the ancilia, or shields of Mars. Lucan says that it hung from the neck. In the observation of their solemnity, they first offered sacrifices, and afterward went through the streets dancing in measured motions, sometimes all together, or at other times separately, while musical instruments were playing before them. Hence their name of Salii, from their moving along in solemn dance (''Salii a saliendo''). They placed their body in different attitudes, and struck with their rods the shields which they held in their hands. They also sung hymns in honour of the gods, particularly of Mars, Juno, Venus, and Minerva, and they were accompanied in the chorus by a certain number of virgins, habited like themselves, and called ''Saliæ''. We have in Varro a few fragments of the Salian hymns, which, even in the time of that writer, were scarcely intelligible. Thus, for example,\n<poem>“''Divum exta cante, Divum Deo supplice cante'',”</poem>\ni. e., ''Deorum exta canite, Deorum Deo'' (''Jano'') ''suppliciter canite''; and also the following:\n<poem>\n“''omnia''\n''dapatilia comisse jani cusiones''\n''duonus ceruses divius janusque renit'',”\n</poem>\ni. e., ''Omnia dapalia comedisse Jani Curiones. Bonus creator Divius Janusque venit.''—Their feasts and entertainments were uncommonly sumptuous, whence ''dapes saliares'' is proverbially applied to such repasts as are most splendid and costly. (''Liv.'', 1, 20.—''Varro, L L.'', 4, 15.—''Ovid'', ''Fast.'', 3, 387.)—II. A German tribe of Frankish origin, whose original seat is not clearly ascertained. Wiarda makes it between the Silva Carbonaria (part of the forest of ''Ardennes'') and the River Ligeris (''Lys'', in ''Brabant''); Wersebe, however, in the vicinity of the Sala or ''Saale''. They first made their appearance on the Insula Batavorum, where they were conquered by Julian; afterward in the territory of the Chamavi, by the Mosa or ''Meuse.'' Mannert seeks to identify them with the Cherusci. (''Amm. Marcell.'', 17, 8, ''seqq.''—''Zosim.'', 3, 6.)\n\n{{sc|Sallustĭus, Crispus}}, a celebrated Latin historian, born at Amiternum, in the territory of the Sabines, in the year of Rome 668. He received his education in the latter city, and in his early youth appears to have been desirous to devote himself to literary pursuits. But it was not easy for one residing in the capital to escape the contagious desire of military or political distinction. He obtained the situation of quæstor, which entitled him to a seat in the senate, at the age of twenty-seven; and about six years afterward he was elected tribune of the commons. While in this office he attached himself to the fortunes of Cæsar, and, along with one of his colleagues, conducted the prosecution against Milo for the murder of Clodius. In the year of the city 704, he was excluded from the senate on the pretext of immoral conduct, but more probably from the violence of the patrician party, to which he was opposed. Aulus Gellius, on the authority of Varro’s treatise, ''Pius aut de Pace'', informs us that he incurred this disgrace in consequence of an intrigue with Fausta, the wife of Milo, who caused him to be scourged by his slaves. (''N. A.'', 17, 18.) It has been doubted, however, by modern critics, whether it was the historian Sallust who was thus punished, or his nephew Crispus Sallustius, to whom Horace has addressed the second ode of the second book. It seems, indeed, unlikely that, in so corrupt an age, an amour with a woman of Fausta’s abandoned character should have been the real cause of his expulsion from the senate. After undergoing this ignominy, which, for the present, baffled all his hopes of preferment, he quitted Rome, and joined his patron, Cæsar, in Gaul. He continued to follow the fortunes of that commander, and, in particular, bore a share in the expedition to Africa, where the scattered remains of Pompey’s party had united. That region being finally subdued, Sallust was left by Cæsar as prætor of Numidia; and about the same time married Terentia, the divorced wife of Cicero. He remained only a year in his government, but during that period enriched himself by despoiling the province. On his return to Rome he was accused by the Numidians, whom he had plundered, but escaped with impunity by means of the protection of Cæsar, and was quietly permitted to betake himself to a luxurious retirement with his ill-gotten wealth. He chose for his favourite retreats a villa at Tibur, which had belonged to Cæsar, and a magnificent palace, which he built in the suburbs of Rome, surrounded by delightful pleasure-grounds, afterward well known and celebrated by the name of the Gardens of Sallust. In these gardens, or his villa at Tibur, Sallust passed the concluding years of his life, dividing his time between literary avocations and the society of his friends; among whom he numbered Lucullus, Messala, and Cornelius Nepos.—Such being his friends and studies, it seems highly improbable that he indulged in that excessive libertinism which has been attributed to him, on the erroneous supposition that he was the Sallust mentioned by Horace in the first book of his Satires. The subject of Sallust’s character is one which has excited some investigation and interest, and on which very different opinions have been formed. That he was a man of loose morals is evident; and it cannot be denied that he rapaciously plundered his province, like most Roman governors of the day. But it seems doubtful if he was that monster of iniquity he has been sometimes represented. He was extremely unfortunate in the first permanent notice taken of his character by his contemporaries. The decided enemy of Pompey and his faction, he had said of that celebrated chief, in his general history, that he was a man “''oris probi, animo inverecundo.''” Lenæus, the freedman of Pompey, avenged his master, by the most virulent abuse of his enemy (''Suetonius'', ''de Illustr. Gramm.'', 15), in a work which should rather be regarded as a frantic satire than an historical document. Of the injustice which he has done to the life of the historian, we may, in some degree, judge from what he says of him as an author. He calls him, as we farther learn from Suetonius, “''Nebulonem vita scriptisque monstrosum; præterea priscorum Catonisque ineruditissimum furem.''” The life of Sallust, by Asconius Pedianus, which was written in the age of Augustus, and might have acted, at the present day, as a corrective or palliative of the unfavourable impression produced by this injurious libel, has unfortunately perished; and the next work on the subject now extant is a professed rhetorical declamation against the character of Sallust, which was given to the world in the name of Cicero, but was not written till long after the death of that orator, and is now generally assigned by critics to a rhetorician in the reign of Claudius, called Porcius Latro. The calumnies invented or exaggerated by Lenæus, and propagated in the scholastic theme<noinclude><references/></noinclude>"
+}

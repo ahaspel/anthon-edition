@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1411,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1410",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1410",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1296,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     115,
+     155,
+     2642,
+     229
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     222,
+     1338,
+     1286
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     1286,
+     1338,
+     2253
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     2253,
+     1337,
+     3334
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     3334,
+     1334,
+     4395
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     229,
+     2642,
+     910
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     910,
+     2642,
+     1503
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     1503,
+     2642,
+     2362
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     2362,
+     2642,
+     3385
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     3385,
+     2642,
+     4395
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|URA||UTI}}",
+   "c1s1": "¶\n{{sc|Vologĕses}}, a name common to many of the kings of Parthia, who made war against the Roman emperors. (''Vid.'' Parthia.)\n\n{{sc|Volsci}}, a people of Latium, along the coast below Antium. No notice appears to be taken by any Latin writer of the origin of this people. According to Cato, they occupied the country of the Aborigines (''ap. Priscian.'', 5), and were at one time subject to the Etruscans. (''Id.'', ''ap. Serv.'', ''Æn.'', 11, 567.) We learn from Titinnius, an old comic writer quoted by Festus (''s. v.'' Oscum), that the Volsci had a peculiar idiom distinct from the Oscan and Latin dialects. They used the Latin characters, however, both in their inscriptions and on their coin. Notwithstanding the small extent of country which they occupied, reaching only from Antium to Terracina, a line of coast of about fifty miles, and little more than half that distance from the sea to the mountains, it swarmed with cities filled with a hardy race, destined, says the Ro-",
+   "c1s2": "man historian, as it were by fortune, to train the Roman soldier to arms by their perpetual hostility. (''Liv.'', 6, 21.) The Volsci were first attacked by the second Tarquin, and war was carried on afterward between the two nations, with short intervals, for upward of two hundred years (''Liv.'', 1, 53); and though this account is no doubt greatly exaggerated by Livy, and the numbers much overrated, enough will remain to prove that this part of Italy was at that time far more populous and better cultivated than at present. (''Cramer’s Anc. Italy'', vol. 2, p. 82.)\n\n{{sc|Voltumnæ Fanum}}, a spot in Etruria where the general assembly of the Etrurians was held on solemn occasions. (''Liv.'', 4, 23.—''Id.'', 5, 17.) Some trace of the ancient name is preserved in that of a church called ''Santa Maria in Volturno.'' (''Lanzi'', vol. 2, p. 107.—''Cramer’s Anc. Italy'', vol. 2, p. 223.)\n\n{{sc|Volsinium}}. ''Vid.'' Vulsinii.",
+   "c1s3": "¶\n{{sc|Volubĭlis}}, a city in Mauritania Tingitana, between Tocolosida and Aquæ Dacicæ, in a fruitful part of the country. It is now ''Walili''. (''Itin. Ant.'', 23.—''Mela'', 3, 10.)\n\n{{sc|Volumnia}}, the wife of Coriolanus. (''Liv.'', 2, 40.)\n\n{{sc|Vopiscus}}, one of the writers of the Augustan History. He was a native of Syracuse, and contemporary with Trebellius Pollio, having flourished towards the close of the third and in the early part of the fourth century. His father and grandfather lived on terms of intimacy with the Emperor Dioclesian. In the year 291 or 292, the prefect of Rome, Junius Tiberianus, prevailed upon Vopiscus to write a life of Aurelian, which no Latin historian had as yet taken up. He supplied him with various materials from the private papers of that prince, and also from the Ulpian library. Among the books consulted by him, Vopiscus names some Greek works. This biography was followed by the lives of Tacitus, Florian, Probus, Firmus, Saturninus, Proculus, Bonosus, Carus, Numerian, and Ca-",
+   "c1s4": "rinus. Flavius Vopiscus is distinguished from his brethren in the Augustan collection by possessing more of order and method: the letters and official papers, moreover, which he has inserted in his history, impart a considerable value to the work. As to style, however, he is on a level with the other writers in the Augustan History. He states, in his life of Aurelian, his intention of writing the life of Apollonius of Tyana, a project which he never executed. His works are given in the ''Historiæ Augustæ Scriptores''. (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 156.)\n\n{{sc|Uranĭa}}, the muse of Astronomy, usually represented as holding in one hand a globe, in the other a rod, with which she is employed in tracing out some figure. (''Vid.'' Musæ.) By some she was said to be the mother of Hymenæus. (''Catullus'', 61, 2.—''Nonnus'', 33, 67.)\n\n{{sc|Uranopŏlis}}, according to most geographers, a city on the peninsula of Athos, founded by Alexander,",
+   "c2s1": "brother of Cassander (''Athen.'', 3, 54), and the site of which is called ''Callitzi.'' (''Cramer’s Anc. Greece'', vol. 1, p. 260.) Gail, however, maintains that no such city ever existed, and that the name was a general appellation for the whole peninsula of Athos, with its five cities. (''Gail'', ''Atlas'', p. 21.)\n\n{{sc|Urănus}} (Οὐρανός, “''Heaven''” or “''sky''”), a deity, the same as Cœlus, the most ancient of all the gods. He married Terra, or the Earth, by whom he had the Titans. (''Vid.'' Titanes.)\n\n{{sc|Urcinĭum}}, a town on the western coast of Corsica, east of the Rhium Promontorium. It was fabled to",
+   "c2s2": "have been founded by Eurysaces, the son of Ajax, and is now ''Ajaccio.''\n\n{{sc|Urĭa}} (Ureium or Hyreium), a town on the coast of Apulia, giving name to the Sinus Urias, or Gulf of ''Manfredonia.'' The position of this town has never been very clearly ascertained, partly from the circumstance of there being another town of the same name in Messapia, and partly from the situation assigned to it by Pliny, to the south of the promontory of Garganus, not agreeing with the topography of Strabo. (''Plin.'', 3, 11.—''Strabo'', 284.) Hence Cluverius and",
+   "c2s3": "Cellarius were led to imagine that there were two distinct towns named Uria and Hyrium; the former situated to the south, the latter to the north of Garganus. (''Ital. Antiq.'', vol. 2, p. 1212.—''Geogr. Ant.'', lib. 2, c. 9.) It must be observed, however, that Dionysius Periegetes and Ptolemy (p. 62) mention only Hyrium, and therefore it is probable that the error has originated with Pliny. At any rate, we may safely place the Hyreium of Strabo at ''Rodi.'' (''Cramer’s Anc. Italy'', vol. 2, p. 273, ''seqq.'')\n\n{{sc|Usipĕtes}} or {{sc|Usipii}}, a German tribe. Driven by the Suevi from the interior of Germany, the Usipetes presented themselves on the banks of the Lower Rhine, crossed that stream, and passed through the territories of the Menapii into Gaul. Cæsar defeated them and drove them back over the Rhíne, and we then find",
+   "c2s4": "them settling to the north of the Luppia or ''Lippe'', and reaching to the eastern mouth of the Rhine. At a subsequent period they had their settlement between the ''Sieg'' and ''Lahn'', but gradually merged into the name of Allemanni. (''Mannert'', ''Geogr.'', vol. 3, p. 153, 239.)\n\n{{sc|Ustīca}}, a mountain and valley in the Sabine territory, near Horace’s farm. (''Horat.'', ''Od.'', 1, 17, 11.)\n\n{{sc|Utĭca}}, a city of Africa, on the seacoast, northwest of Carthage, and separated from its immediate district by the river Bagradas. The Greeks called the name Ityke (Ἰτύκη), probably by a corruption. Utica was the earliest, or one of the earliest colonies planted by Tyre on the African coast, and Bochart deduces the name from the Phœnician ''Atica'', i. e., “ancient.” (''Geogr. Sacr.'', 1, 24, col. 474, l. 1.) Velleius Paterculus makes it to have been founded about the time that Codrus was king at Athens, about 1150 B.C., consequently in the period when the Greeks were be-",
+   "c2s5": "ginning to make their settlements along the coast of Asia Minor (1, 2). Justin asserts that Utica was more ancient than Carthage (18, 4, 5). It was originally a free and independent city, like all the other large settlements of the Phœnicians, and had a senate and suffetes, or presiding magistrates, of its own. As Carthage, however, rose gradually into power, it assumed a kind of protection over Utica, as would appear in particular from the language of the second treaty between Rome and Carthage, where the latter state speaks not only for itself, but also for the people of Utica. (''Polyb.'', 3, 24.) At a subsequent period we find Utica, it is true, still with a separate constitution of its own, but, in reality, more or less dependant upon the power of Carthage. Hence the disaffection frequently shown by the inhabitants to the Carthaginian cause, the case with which Agathocles made himself master of the place, and its siding with the re-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 139,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14346,
+    "output_tokens": 4186,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|URA||UTI}}</noinclude>{{nop}}{{sc|Vologĕses}}, a name common to many of the kings of Parthia, who made war against the Roman emperors. (''Vid.'' Parthia.)\n\n{{sc|Volsci}}, a people of Latium, along the coast below Antium. No notice appears to be taken by any Latin writer of the origin of this people. According to Cato, they occupied the country of the Aborigines (''ap. Priscian.'', 5), and were at one time subject to the Etruscans. (''Id.'', ''ap. Serv.'', ''Æn.'', 11, 567.) We learn from Titinnius, an old comic writer quoted by Festus (''s. v.'' Oscum), that the Volsci had a peculiar idiom distinct from the Oscan and Latin dialects. They used the Latin characters, however, both in their inscriptions and on their coin. Notwithstanding the small extent of country which they occupied, reaching only from Antium to Terracina, a line of coast of about fifty miles, and little more than half that distance from the sea to the mountains, it swarmed with cities filled with a hardy race, destined, says the Roman historian, as it were by fortune, to train the Roman soldier to arms by their perpetual hostility. (''Liv.'', 6, 21.) The Volsci were first attacked by the second Tarquin, and war was carried on afterward between the two nations, with short intervals, for upward of two hundred years (''Liv.'', 1, 53); and though this account is no doubt greatly exaggerated by Livy, and the numbers much overrated, enough will remain to prove that this part of Italy was at that time far more populous and better cultivated than at present. (''Cramer’s Anc. Italy'', vol. 2, p. 82.)\n\n{{sc|Voltumnæ Fanum}}, a spot in Etruria where the general assembly of the Etrurians was held on solemn occasions. (''Liv.'', 4, 23.—''Id.'', 5, 17.) Some trace of the ancient name is preserved in that of a church called ''Santa Maria in Volturno.'' (''Lanzi'', vol. 2, p. 107.—''Cramer’s Anc. Italy'', vol. 2, p. 223.)\n\n{{sc|Volsinium}}. ''Vid.'' Vulsinii.\n\n{{sc|Volubĭlis}}, a city in Mauritania Tingitana, between Tocolosida and Aquæ Dacicæ, in a fruitful part of the country. It is now ''Walili''. (''Itin. Ant.'', 23.—''Mela'', 3, 10.)\n\n{{sc|Volumnia}}, the wife of Coriolanus. (''Liv.'', 2, 40.)\n\n{{sc|Vopiscus}}, one of the writers of the Augustan History. He was a native of Syracuse, and contemporary with Trebellius Pollio, having flourished towards the close of the third and in the early part of the fourth century. His father and grandfather lived on terms of intimacy with the Emperor Dioclesian. In the year 291 or 292, the prefect of Rome, Junius Tiberianus, prevailed upon Vopiscus to write a life of Aurelian, which no Latin historian had as yet taken up. He supplied him with various materials from the private papers of that prince, and also from the Ulpian library. Among the books consulted by him, Vopiscus names some Greek works. This biography was followed by the lives of Tacitus, Florian, Probus, Firmus, Saturninus, Proculus, Bonosus, Carus, Numerian, and Carinus. Flavius Vopiscus is distinguished from his brethren in the Augustan collection by possessing more of order and method: the letters and official papers, moreover, which he has inserted in his history, impart a considerable value to the work. As to style, however, he is on a level with the other writers in the Augustan History. He states, in his life of Aurelian, his intention of writing the life of Apollonius of Tyana, a project which he never executed. His works are given in the ''Historiæ Augustæ Scriptores''. (''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 156.)\n\n{{sc|Uranĭa}}, the muse of Astronomy, usually represented as holding in one hand a globe, in the other a rod, with which she is employed in tracing out some figure. (''Vid.'' Musæ.) By some she was said to be the mother of Hymenæus. (''Catullus'', 61, 2.—''Nonnus'', 33, 67.)\n\n{{sc|Uranopŏlis}}, according to most geographers, a city on the peninsula of Athos, founded by Alexander, brother of Cassander (''Athen.'', 3, 54), and the site of which is called ''Callitzi.'' (''Cramer’s Anc. Greece'', vol. 1, p. 260.) Gail, however, maintains that no such city ever existed, and that the name was a general appellation for the whole peninsula of Athos, with its five cities. (''Gail'', ''Atlas'', p. 21.)\n\n{{sc|Urănus}} (Οὐρανός, “''Heaven''” or “''sky''”), a deity, the same as Cœlus, the most ancient of all the gods. He married Terra, or the Earth, by whom he had the Titans. (''Vid.'' Titanes.)\n\n{{sc|Urcinĭum}}, a town on the western coast of Corsica, east of the Rhium Promontorium. It was fabled to have been founded by Eurysaces, the son of Ajax, and is now ''Ajaccio.''\n\n{{sc|Urĭa}} (Ureium or Hyreium), a town on the coast of Apulia, giving name to the Sinus Urias, or Gulf of ''Manfredonia.'' The position of this town has never been very clearly ascertained, partly from the circumstance of there being another town of the same name in Messapia, and partly from the situation assigned to it by Pliny, to the south of the promontory of Garganus, not agreeing with the topography of Strabo. (''Plin.'', 3, 11.—''Strabo'', 284.) Hence Cluverius and Cellarius were led to imagine that there were two distinct towns named Uria and Hyrium; the former situated to the south, the latter to the north of Garganus. (''Ital. Antiq.'', vol. 2, p. 1212.—''Geogr. Ant.'', lib. 2, c. 9.) It must be observed, however, that Dionysius Periegetes and Ptolemy (p. 62) mention only Hyrium, and therefore it is probable that the error has originated with Pliny. At any rate, we may safely place the Hyreium of Strabo at ''Rodi.'' (''Cramer’s Anc. Italy'', vol. 2, p. 273, ''seqq.'')\n\n{{sc|Usipĕtes}} or {{sc|Usipii}}, a German tribe. Driven by the Suevi from the interior of Germany, the Usipetes presented themselves on the banks of the Lower Rhine, crossed that stream, and passed through the territories of the Menapii into Gaul. Cæsar defeated them and drove them back over the Rhíne, and we then find them settling to the north of the Luppia or ''Lippe'', and reaching to the eastern mouth of the Rhine. At a subsequent period they had their settlement between the ''Sieg'' and ''Lahn'', but gradually merged into the name of Allemanni. (''Mannert'', ''Geogr.'', vol. 3, p. 153, 239.)\n\n{{sc|Ustīca}}, a mountain and valley in the Sabine territory, near Horace’s farm. (''Horat.'', ''Od.'', 1, 17, 11.)\n\n{{sc|Utĭca}}, a city of Africa, on the seacoast, northwest of Carthage, and separated from its immediate district by the river Bagradas. The Greeks called the name Ityke (Ἰτύκη), probably by a corruption. Utica was the earliest, or one of the earliest colonies planted by Tyre on the African coast, and Bochart deduces the name from the Phœnician ''Atica'', i. e., “ancient.” (''Geogr. Sacr.'', 1, 24, col. 474, l. 1.) Velleius Paterculus makes it to have been founded about the time that Codrus was king at Athens, about 1150 B.C., consequently in the period when the Greeks were beginning to make their settlements along the coast of Asia Minor (1, 2). Justin asserts that Utica was more ancient than Carthage (18, 4, 5). It was originally a free and independent city, like all the other large settlements of the Phœnicians, and had a senate and suffetes, or presiding magistrates, of its own. As Carthage, however, rose gradually into power, it assumed a kind of protection over Utica, as would appear in particular from the language of the second treaty between Rome and Carthage, where the latter state speaks not only for itself, but also for the people of Utica. (''Polyb.'', 3, 24.) At a subsequent period we find Utica, it is true, still with a separate constitution of its own, but, in reality, more or less dependant upon the power of Carthage. Hence the disaffection frequently shown by the inhabitants to the Carthaginian cause, the case with which Agathocles made himself master of the place, and its siding with the re-<noinclude><references/></noinclude>"
+}

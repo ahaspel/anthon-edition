@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 1103,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1102",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1102",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1446,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2655,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     184,
+     1471,
+     1243
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1243,
+     1467,
+     2316
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2316,
+     1463,
+     3386
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3386,
+     1461,
+     4332
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1459,
+     186,
+     2655,
+     1242
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1455,
+     1242,
+     2655,
+     2313
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     2313,
+     2655,
+     3389
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1452,
+     3389,
+     2655,
+     4332
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLATO.||PLATO.}}",
+   "c1s1": "dependent of all conventional arrangement; the other, Cratylus, a disciple of Heraclitus, regards them as arbitrary signs of our ideas, imposed on the objects which they designate, either from accident, use, or some fitness which they possess. Socrates shows the insufficiency of each of these systems, without, however, replacing them by a third. This discussion gives rise to many etymological discussions, which cannot now be very interesting for us.—10. Φίληβος, ἢ περὶ ἡδονῆς, “''Philebus, or concerning Pleasure''.” This dialogue is distinguished from those already mentioned in that it is not limited to the overthrow of false doctrines, but examines the subject matter itself with great care. It has an end in view strictly dogmatical, that is, to establish a truth and enunciate a positive proposition: this proposition is, that good consists neither in pleasure nor in knowledge, but in the union of the first and the second with the sovereign good, which is God. The Philebus is almost entirely de-",
+   "c1s2": "void of irony; but it is sometimes deficient in clearness. It is one of the principal sources from which to obtain an acquaintance with the moral system of Plato.—11. Συμπόσιον, ἢ περὶ ἔρωτος, “''The Banquet, or concerning Love.''” Plato appears to have had a double object in view in writing this dialogue: the first, to discourse upon the nature of love; and the other, to defend Socrates against the calumnies to which he had been exposed. Agathon celebrates by a banquet a poetical victory which has just been gained by him. The guests agree that each one, in turn, shall write a eulogium on love. Phædrus, Pausanias, Eryximachus, Aristophanes, and Agathon, speak each on this subject, according to their respective principles and views; and in this species of oratorical encounter, Aristophanes assumes a character most in accordance with his peculiar talent, that of satire. Socrates, who succeeds, paints metaphysical love, that is, philosophy, the end of which is to excite the love of virtue, the only true and imperishable source of",
+   "c1s3": "beauty. The Banquet is that one of the productions of Plato on which he would seem to have bestowed the greatest care. He has spread over it all the riches of his imagination, his eloquence, and his talent for composition.—12. Πολιτεία, ἢ περὶ δικαίου, “''A Republic, or concerning what is Just.''” The following able analysis of this celebrated production is deserving of insertion. (''Southern Review'', ''No.'' 7, p. 127, ''seqq.'') “To say of Plato’s Republic that it is the idea of a perfect commonwealth, is not to give by any means an adequate, or even a just description of it. It is, in one sense, to be sure, a dream of social and political perfection, and, so far, its common title is not altogether inapplicable to it; but it bears hardly any resemblance to the things that generally pass under that name; to the figments, for example, of Harrington and Sir Thomas More. Compared with it, Telemachus, though a mere epic in prose, is didactic and practical; the Cyropædia deserves to be regarded as the manual of soldiers and statesmen, and as the best scheme of",
+   "c1s4": "discipline for forming them. Plato’s is a mere vision, and that vision is altogether characteristic of his genius as his contemporaries conceived of it. It is something between prose and poetry in style; it is something made up both of poetry and philosophy in the plan and design. But a very small part of it is given to any topics that can pretend to the character of political. Indeed, Socrates expressly says, that the institution of a commonwealth is but a subordinate object with him. His principal aim is to unfold the mystery of perfect justice. Of the title of the work, the latter part (περὶ δικαίου) is unquestionably the more appropriate designation. If it were possible to have any doubts, after reading the work, the repeated and emphatic declarations of the philosopher himself would remove them. It is in the second book that he first alludes to the commonwealth, and then the purpose",
+   "c2s1": "for which he professes to treat of it is unequivocally explained. He compares himself to one who, not having very good eyes, is required to read a text at some distance from him, written in distressingly small letters, and who prepares himself for his task by conning over the very same text which he happens to find set forth somewhere else in larger characters. The justice, the high and perfect justice, whose nature he is endeavouring to penetrate and unfold, exists not only in individuals, but, on a grander scale, in the more conspicuous and palpable image of that artificial being, a body politic. This idea is perpetually recurring. Thus it runs through the whole eighth book, which, it may be remarked by the way, is a dissertation of incomparable excellence, and decidedly the most practical part of the work. In this book he treats of ''injustice.'' He again resorts to the larger type, to the capital letters. He illustrates the effects of that vice, or, rather, of that vicious and diseased state of the soul.",
+   "c2s2": "by corresponding distempers and mutations of the body politic. We are told that the form of government is an image of the character of the citizen; that whatever may be said of the democracy or the oligarchy, applies as strictly to the democrat and the oligarchist; that there are as many shapes or species of polity, as there are types or varieties of the human soul; that, as the most perfect commonwealth is only public virtue imbodied in the institutions of a country, so every vice generates some abuse or corruption in the state, some pernicious disorder, some lawless power incompatible with national liberty. In running this parallel between the individual and the corporate existence, he unfolds his idea of the τὸ δικαίον, not in a prologue, as Tiedemann affirms, but throughout the whole body of his work. He begins by showing that there can be no happiness without it here; and ends by a revelation of other worlds, and a state of beatific perfection, which it fits the soul to enter upon hereafter. We must take care, however, not to confound",
+   "c2s3": "this sublime justice with the vulgar attribute commonly known by that name. Plato’s justice is that so magnificently described by Hooker, ‘that law whose seat is the bosom of God, and whose voice the harmony of the world.’—The whole dialogue is a Pythagorean mystery. Plato finds the key of the universe in the doctrine of number and proportion. He sees them pervading all nature, moral and physical, holding together its most distant parts and most heterogeneous materials, and harmonizing them into order, and beauty, and rhythm. Socrates declares his assent to the Pythagorean tenet, that astronomy is to the eye what music is to the ear. The spheres, with the Sirens that preside over them, and the sweet melodies of that eternal diapason, the four elements combined in the formation of the world, the beautiful vicissitude of the seasons, light and darkness, height and depth, all existences and their negations, all antecedents and consequences, all cause and effect, reveal the same mystery to the adept. Man is, in like manner, sub-",
+   "c2s4": "ject throughout his whole nature to this universal law. Of the four cardinal virtues, take temperance for an example. What is it but a perfect discipline of the passions by which they are all equally controlled, or, rather, a perfect concord and symphony in which each sounds its proper note and no other; in which no desire is either too high or too low; in which the enjoyment of the present moment is never allowed to hurt that of the future, nor passion to rebel against reason, nor one passion to invade the province or to usurp the rights of another. The τὸ δικαίον goes somewhat farther. It is that state of the soul wherein the three parts of which it is composed, the intellectual, the irascible, and the sensual, exercise each its proper function and influence; in which the four cardinal virtues are blended together in such just proportion, in such symphonious unison; in which all the faculties of the mind, while they are"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15274,
+    "output_tokens": 2731,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLATO.||PLATO.}}</noinclude>dependent of all conventional arrangement; the other, Cratylus, a disciple of Heraclitus, regards them as arbitrary signs of our ideas, imposed on the objects which they designate, either from accident, use, or some fitness which they possess. Socrates shows the insufficiency of each of these systems, without, however, replacing them by a third. This discussion gives rise to many etymological discussions, which cannot now be very interesting for us.—10. Φίληβος, ἢ περὶ ἡδονῆς, “''Philebus, or concerning Pleasure''.” This dialogue is distinguished from those already mentioned in that it is not limited to the overthrow of false doctrines, but examines the subject matter itself with great care. It has an end in view strictly dogmatical, that is, to establish a truth and enunciate a positive proposition: this proposition is, that good consists neither in pleasure nor in knowledge, but in the union of the first and the second with the sovereign good, which is God. The Philebus is almost entirely devoid of irony; but it is sometimes deficient in clearness. It is one of the principal sources from which to obtain an acquaintance with the moral system of Plato.—11. Συμπόσιον, ἢ περὶ ἔρωτος, “''The Banquet, or concerning Love.''” Plato appears to have had a double object in view in writing this dialogue: the first, to discourse upon the nature of love; and the other, to defend Socrates against the calumnies to which he had been exposed. Agathon celebrates by a banquet a poetical victory which has just been gained by him. The guests agree that each one, in turn, shall write a eulogium on love. Phædrus, Pausanias, Eryximachus, Aristophanes, and Agathon, speak each on this subject, according to their respective principles and views; and in this species of oratorical encounter, Aristophanes assumes a character most in accordance with his peculiar talent, that of satire. Socrates, who succeeds, paints metaphysical love, that is, philosophy, the end of which is to excite the love of virtue, the only true and imperishable source of beauty. The Banquet is that one of the productions of Plato on which he would seem to have bestowed the greatest care. He has spread over it all the riches of his imagination, his eloquence, and his talent for composition.—12. Πολιτεία, ἢ περὶ δικαίου, “''A Republic, or concerning what is Just.''” The following able analysis of this celebrated production is deserving of insertion. (''Southern Review'', ''No.'' 7, p. 127, ''seqq.'') “To say of Plato’s Republic that it is the idea of a perfect commonwealth, is not to give by any means an adequate, or even a just description of it. It is, in one sense, to be sure, a dream of social and political perfection, and, so far, its common title is not altogether inapplicable to it; but it bears hardly any resemblance to the things that generally pass under that name; to the figments, for example, of Harrington and Sir Thomas More. Compared with it, Telemachus, though a mere epic in prose, is didactic and practical; the Cyropædia deserves to be regarded as the manual of soldiers and statesmen, and as the best scheme of discipline for forming them. Plato’s is a mere vision, and that vision is altogether characteristic of his genius as his contemporaries conceived of it. It is something between prose and poetry in style; it is something made up both of poetry and philosophy in the plan and design. But a very small part of it is given to any topics that can pretend to the character of political. Indeed, Socrates expressly says, that the institution of a commonwealth is but a subordinate object with him. His principal aim is to unfold the mystery of perfect justice. Of the title of the work, the latter part (περὶ δικαίου) is unquestionably the more appropriate designation. If it were possible to have any doubts, after reading the work, the repeated and emphatic declarations of the philosopher himself would remove them. It is in the second book that he first alludes to the commonwealth, and then the purpose for which he professes to treat of it is unequivocally explained. He compares himself to one who, not having very good eyes, is required to read a text at some distance from him, written in distressingly small letters, and who prepares himself for his task by conning over the very same text which he happens to find set forth somewhere else in larger characters. The justice, the high and perfect justice, whose nature he is endeavouring to penetrate and unfold, exists not only in individuals, but, on a grander scale, in the more conspicuous and palpable image of that artificial being, a body politic. This idea is perpetually recurring. Thus it runs through the whole eighth book, which, it may be remarked by the way, is a dissertation of incomparable excellence, and decidedly the most practical part of the work. In this book he treats of ''injustice.'' He again resorts to the larger type, to the capital letters. He illustrates the effects of that vice, or, rather, of that vicious and diseased state of the soul. by corresponding distempers and mutations of the body politic. We are told that the form of government is an image of the character of the citizen; that whatever may be said of the democracy or the oligarchy, applies as strictly to the democrat and the oligarchist; that there are as many shapes or species of polity, as there are types or varieties of the human soul; that, as the most perfect commonwealth is only public virtue imbodied in the institutions of a country, so every vice generates some abuse or corruption in the state, some pernicious disorder, some lawless power incompatible with national liberty. In running this parallel between the individual and the corporate existence, he unfolds his idea of the τὸ δικαίον, not in a prologue, as Tiedemann affirms, but throughout the whole body of his work. He begins by showing that there can be no happiness without it here; and ends by a revelation of other worlds, and a state of beatific perfection, which it fits the soul to enter upon hereafter. We must take care, however, not to confound this sublime justice with the vulgar attribute commonly known by that name. Plato’s justice is that so magnificently described by Hooker, ‘that law whose seat is the bosom of God, and whose voice the harmony of the world.’—The whole dialogue is a Pythagorean mystery. Plato finds the key of the universe in the doctrine of number and proportion. He sees them pervading all nature, moral and physical, holding together its most distant parts and most heterogeneous materials, and harmonizing them into order, and beauty, and rhythm. Socrates declares his assent to the Pythagorean tenet, that astronomy is to the eye what music is to the ear. The spheres, with the Sirens that preside over them, and the sweet melodies of that eternal diapason, the four elements combined in the formation of the world, the beautiful vicissitude of the seasons, light and darkness, height and depth, all existences and their negations, all antecedents and consequences, all cause and effect, reveal the same mystery to the adept. Man is, in like manner, subject throughout his whole nature to this universal law. Of the four cardinal virtues, take temperance for an example. What is it but a perfect discipline of the passions by which they are all equally controlled, or, rather, a perfect concord and symphony in which each sounds its proper note and no other; in which no desire is either too high or too low; in which the enjoyment of the present moment is never allowed to hurt that of the future, nor passion to rebel against reason, nor one passion to invade the province or to usurp the rights of another. The τὸ δικαίον goes somewhat farther. It is that state of the soul wherein the three parts of which it is composed, the intellectual, the irascible, and the sensual, exercise each its proper function and influence; in which the four cardinal virtues are blended together in such just proportion, in such symphonious unison; in which all the faculties of the mind, while they are<noinclude><references/></noinclude>"
+}

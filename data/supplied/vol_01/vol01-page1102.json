@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1102,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1101",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1101",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1250,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     126,
+     114,
+     2566,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     126,
+     180,
+     1349,
+     1241
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     126,
+     1241,
+     1342,
+     2271
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     126,
+     2271,
+     1333,
+     3351
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     126,
+     3351,
+     1332,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1340,
+     182,
+     2566,
+     489
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     489,
+     2566,
+     1570
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     1570,
+     2566,
+     2485
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     2485,
+     2566,
+     3026
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     3026,
+     2566,
+     3937
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     3937,
+     2566,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLATO.||PLATO.}}",
+   "c1s1": "lic, but also the enemies and calumniators of Socrates, and even many of the illustrious men whom Athens had produced, especially Pericles. What most of all, however, characterizes this production, is, that Socrates does not pursue his ordinary method of question and answer; he pronounces, on the contrary, connected discourses; and, far from merely stating doubts, he expresses his sentiments in clear and precise terms. In general, there reigns in this dialogue a more serious tone than that which pervades the two previous ones, and less of irony. But the place of the latter is supplied by a caustic kind of manner, which is not found in the others. According to Stallbaum, this dialogue was written not long after 413 B.C. A writer in the Jena Review controverts this opinion. (''Stallbaum, ad Phileb.'', p. xl.—''Jena Allgem. Lit. Zeit.'', 1822, No. 195.)—4. ''Φαίδων'', ''ἢ περὶ Ψυχῆς'', “''Phædon, or concerning the Soul.''” This dialogue is one of the most remarkable of those that bear the name of Plato. The",
+   "c1s2": "interlocutors are Phædon, the subsequent founder of the school of Elis, and Echecrates. The former of these gives the latter an account of all that happened towards the close of Socrates' life, and relates the conversation of this philosopher with Cebes and Simmias. Socrates undertakes to prove the immortality of the soul by its spirituality; and we have here the first traces of a demonstration, which modern philosophy, under the guidance of revelation, has carried on to so successful a result. The doctrine which Plato here puts into the mouth of Socrates is not entirely pure; it is amalgamated with the Pythagorean hypothesis of the metempsychosis, and with all sorts of fables borrowed from the Greek mythology.—The Phædon is regarded by all critics as one of the dialogues of Plato respecting the authenticity of which not the least doubt can be raised. And yet, if we are to believe an epigram in the Anthology (''Epidict.'', n. 358, ''Anthol. Pal.''; 1, 44, ''Anthol. Plan.''), the celebrated",
+   "c1s3": "Panætius rejected it as supposititious. It is most probable, however, that the author of the epigram in question mistook the sense of the passage in which Panætius spoke of the Phædon, and that the philosopher merely meant to say that Plato puts into the mouth of Socrates a doctrine which he, Panætius, did not admit; for we know from Cicero that Panætius differed in this point from the tenets of Plato. (''Tusc. Disp.'', 1, 32.)—5. Θεαίτητος, ἢ περὶ ἐπιστήμης, “''Theætetus, or concerning Science.''” The geometer, Theodorus of Cyrene, his pupil Theætetus, and Socrates, are the interlocutors in this dialogue: the subject discussed is the nature of science. Socrates, assuming the character of ignorance, and comparing himself to a midwife, pretends that all his wisdom is limited to the aiding of others in giving birth to their ideas. Under this pretext he refuses to define science; and yet, at the same time, he shows the inadmissibility of all the definitions given by Theætetus. This dialogue is a kind of sportive dialectics, and leads",
+   "c1s4": "to no positive result. In it Plato, as usual, combats the sophists; he turns his arms, too, against all the schools that had been produced from the Socratic, namely, the Megaric, Cynic, and Cyrenaic: he attacks, in particular, the dualistic system of Heraclitus.—6. Σοφιστὴς, ἢ περὶ τοῦ ὄντος, “''The Sophist, or concerning that which exists.''” This dialogue is a continuation, as it were, of the preceding. After having shown, in the Theætetus, that there exists no science obtained through the medium of the senses, Plato here examines the contrary doctrine, maintained by the Eleatic school, namely, that of existence, and shows its inadmissibility. Although the subject of this dialogue is speculative and abstract in its nature, Plato nevertheless has succeeded in imparting to it a pleasing and varied air, and has sprinkled it with many satirical allusions: the greater part of these last, however, are lost for us, from our limited acquaintance with the",
+   "c2s1": "circumstances to which they refer.—7. Πολιτικὸς, ἢ περὶ βασιλείας, “''The Statesman, or concerning the Art of Governing''.” The researches commenced in the Theætetus and Sophist are applied in this dialogue to the case of the statesman. We are here made ac-",
+   "c2s2": "quainted with Plato’s ideas respecting Providence, or the manner in which God governs the world, as well as respecting the changes which the latter has undergone. We see in it also his opinion on the different forms of government, among which he gives the preference to that in which the power is vested in the hands of a single person. This dialogue contains an Oriental mythus, according to which the Deity takes rest at certain periods, and during this time abandons to chance the government of the world. Such a doctrine being unworthy of Plato, Socher thinks that this dialogue, as well as the Sophist, cannot be regarded as his. And yet they must, in that event, have been produced by some contemporary, since Aristotle cites the present dialogue, though in truth without assigning it to Plato by name.—8. Παρμενίδης, ἢ περὶ Ἰδεῶν, “''Parmenides, or concerning Ideas.''” This dialogue is a kind of appendage to the three that precede. As in these the false dialectics of the Megaric school had been refuted, so in this Parmenides, the head of",
+   "c2s3": "the true dialectic system, comes forward to support his doctrine of absolute unity, and does it with great force of reasoning. The Parmenides is the most difficult of all Plato’s works, as well from the abstract topics and metaphysical subtleties discussed in it, as because the author is driven to the necessity of employing terms either entirely new, or else little used, in treating of matters on which no writer had as yet exercised his pen. The Parmenides leads to no positive result; it has merely for its end the demonstration of certain propositions of a philosophical nature; and it tends solely to exercise the mind in metaphysical speculation, and to show, by an example, the true dialectic method. It is uncertain, however, whether we have the end of this production. The Parmenides has a form entirely philosophic, and without any dramatic movement. The characters of the several interlocu-",
+   "c2s4": "tors are not as distinctly marked as in the other dialogues. Socrates appears in it as a very young person, and as one just beginning to turn his attention to philosophical subjects, and to whom many of the propositions of the schools are as yet new. It has been inferred from this circumstance that Plato wished to give credit to the tradition that Socrates had seen Parmenides in his youth. Socher rejects this dialogue, together with the two that immediately follow. (Consult ''Schmidt'', ''Parmenides als dialektisches Kunstwerk''",
+   "c2s5": "''dargestellt'', ''Berlin'', 1821.—''Goetz'', ''Uebers. des Parmen.'', pt. iv, p. 107.)—9. Κρατύλος, ἢ περὶ ὀνομάτων ὀρθότητος, “''Cratylus, or concerning the Correct Use of Words.''” This dialogue is written in ridicule of the etymologies to which the sophists attached so much importance as to make use of them for demonstrations with which to support their propositions. They even went so far as to assert that we may learn the nature of objects from the words by which they are designated, inasmuch as a perfect accordance prevailed between each thing in nature, and the appellation by which it was known. Agreeing in the main principle, they made of it applications widely different in their nature. The adherents of the Eleatic school pretended that the authors of language, in their invention of words, went on the supposition that everything in nature is immutable: the followers of Heraclitus",
+   "c2s6": "maintained directly the reverse. Setting out from these two points of view, so diametrically opposed to each other, these philosophers analyzed the meaning of words, each in accordance with his favourite theory.—Of the interlocutors of the Cratylus, one, Hermogenes, a disciple of Parmenides, maintains that there is an inherent force and propriety in words, in-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    7
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14017,
+    "output_tokens": 3578,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLATO.||PLATO.}}</noinclude>lic, but also the enemies and calumniators of Socrates, and even many of the illustrious men whom Athens had produced, especially Pericles. What most of all, however, characterizes this production, is, that Socrates does not pursue his ordinary method of question and answer; he pronounces, on the contrary, connected discourses; and, far from merely stating doubts, he expresses his sentiments in clear and precise terms. In general, there reigns in this dialogue a more serious tone than that which pervades the two previous ones, and less of irony. But the place of the latter is supplied by a caustic kind of manner, which is not found in the others. According to Stallbaum, this dialogue was written not long after 413 B.C. A writer in the Jena Review controverts this opinion. (''Stallbaum, ad Phileb.'', p. xl.—''Jena Allgem. Lit. Zeit.'', 1822, No. 195.)—4. ''Φαίδων'', ''ἢ περὶ Ψυχῆς'', “''Phædon, or concerning the Soul.''” This dialogue is one of the most remarkable of those that bear the name of Plato. The interlocutors are Phædon, the subsequent founder of the school of Elis, and Echecrates. The former of these gives the latter an account of all that happened towards the close of Socrates' life, and relates the conversation of this philosopher with Cebes and Simmias. Socrates undertakes to prove the immortality of the soul by its spirituality; and we have here the first traces of a demonstration, which modern philosophy, under the guidance of revelation, has carried on to so successful a result. The doctrine which Plato here puts into the mouth of Socrates is not entirely pure; it is amalgamated with the Pythagorean hypothesis of the metempsychosis, and with all sorts of fables borrowed from the Greek mythology.—The Phædon is regarded by all critics as one of the dialogues of Plato respecting the authenticity of which not the least doubt can be raised. And yet, if we are to believe an epigram in the Anthology (''Epidict.'', n. 358, ''Anthol. Pal.''; 1, 44, ''Anthol. Plan.''), the celebrated Panætius rejected it as supposititious. It is most probable, however, that the author of the epigram in question mistook the sense of the passage in which Panætius spoke of the Phædon, and that the philosopher merely meant to say that Plato puts into the mouth of Socrates a doctrine which he, Panætius, did not admit; for we know from Cicero that Panætius differed in this point from the tenets of Plato. (''Tusc. Disp.'', 1, 32.)—5. Θεαίτητος, ἢ περὶ ἐπιστήμης, “''Theætetus, or concerning Science.''” The geometer, Theodorus of Cyrene, his pupil Theætetus, and Socrates, are the interlocutors in this dialogue: the subject discussed is the nature of science. Socrates, assuming the character of ignorance, and comparing himself to a midwife, pretends that all his wisdom is limited to the aiding of others in giving birth to their ideas. Under this pretext he refuses to define science; and yet, at the same time, he shows the inadmissibility of all the definitions given by Theætetus. This dialogue is a kind of sportive dialectics, and leads to no positive result. In it Plato, as usual, combats the sophists; he turns his arms, too, against all the schools that had been produced from the Socratic, namely, the Megaric, Cynic, and Cyrenaic: he attacks, in particular, the dualistic system of Heraclitus.—6. Σοφιστὴς, ἢ περὶ τοῦ ὄντος, “''The Sophist, or concerning that which exists.''” This dialogue is a continuation, as it were, of the preceding. After having shown, in the Theætetus, that there exists no science obtained through the medium of the senses, Plato here examines the contrary doctrine, maintained by the Eleatic school, namely, that of existence, and shows its inadmissibility. Although the subject of this dialogue is speculative and abstract in its nature, Plato nevertheless has succeeded in imparting to it a pleasing and varied air, and has sprinkled it with many satirical allusions: the greater part of these last, however, are lost for us, from our limited acquaintance with the circumstances to which they refer.—7. Πολιτικὸς, ἢ περὶ βασιλείας, “''The Statesman, or concerning the Art of Governing''.” The researches commenced in the Theætetus and Sophist are applied in this dialogue to the case of the statesman. We are here made acquainted with Plato’s ideas respecting Providence, or the manner in which God governs the world, as well as respecting the changes which the latter has undergone. We see in it also his opinion on the different forms of government, among which he gives the preference to that in which the power is vested in the hands of a single person. This dialogue contains an Oriental mythus, according to which the Deity takes rest at certain periods, and during this time abandons to chance the government of the world. Such a doctrine being unworthy of Plato, Socher thinks that this dialogue, as well as the Sophist, cannot be regarded as his. And yet they must, in that event, have been produced by some contemporary, since Aristotle cites the present dialogue, though in truth without assigning it to Plato by name.—8. Παρμενίδης, ἢ περὶ Ἰδεῶν, “''Parmenides, or concerning Ideas.''” This dialogue is a kind of appendage to the three that precede. As in these the false dialectics of the Megaric school had been refuted, so in this Parmenides, the head of the true dialectic system, comes forward to support his doctrine of absolute unity, and does it with great force of reasoning. The Parmenides is the most difficult of all Plato’s works, as well from the abstract topics and metaphysical subtleties discussed in it, as because the author is driven to the necessity of employing terms either entirely new, or else little used, in treating of matters on which no writer had as yet exercised his pen. The Parmenides leads to no positive result; it has merely for its end the demonstration of certain propositions of a philosophical nature; and it tends solely to exercise the mind in metaphysical speculation, and to show, by an example, the true dialectic method. It is uncertain, however, whether we have the end of this production. The Parmenides has a form entirely philosophic, and without any dramatic movement. The characters of the several interlocutors are not as distinctly marked as in the other dialogues. Socrates appears in it as a very young person, and as one just beginning to turn his attention to philosophical subjects, and to whom many of the propositions of the schools are as yet new. It has been inferred from this circumstance that Plato wished to give credit to the tradition that Socrates had seen Parmenides in his youth. Socher rejects this dialogue, together with the two that immediately follow. (Consult ''Schmidt'', ''Parmenides als dialektisches Kunstwerk dargestellt'', ''Berlin'', 1821.—''Goetz'', ''Uebers. des Parmen.'', pt. iv, p. 107.)—9. Κρατύλος, ἢ περὶ ὀνομάτων ὀρθότητος, “''Cratylus, or concerning the Correct Use of Words.''” This dialogue is written in ridicule of the etymologies to which the sophists attached so much importance as to make use of them for demonstrations with which to support their propositions. They even went so far as to assert that we may learn the nature of objects from the words by which they are designated, inasmuch as a perfect accordance prevailed between each thing in nature, and the appellation by which it was known. Agreeing in the main principle, they made of it applications widely different in their nature. The adherents of the Eleatic school pretended that the authors of language, in their invention of words, went on the supposition that everything in nature is immutable: the followers of Heraclitus maintained directly the reverse. Setting out from these two points of view, so diametrically opposed to each other, these philosophers analyzed the meaning of words, each in accordance with his favourite theory.—Of the interlocutors of the Cratylus, one, Hermogenes, a disciple of Parmenides, maintains that there is an inherent force and propriety in words, in-<noinclude><references/></noinclude>"
+}

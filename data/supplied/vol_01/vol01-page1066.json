@@ -1,0 +1,178 @@
+{
+ "volume": 1,
+ "page_number": 1066,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1065",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1065",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1222,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     183,
+     21,
+     2605,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     190,
+     1404,
+     1244
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     1244,
+     1400,
+     2164
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     2164,
+     1400,
+     2974
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     2974,
+     1398,
+     3993
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     183,
+     3993,
+     1398,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1392,
+     194,
+     2605,
+     1245
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     1245,
+     2605,
+     2262
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2262,
+     2605,
+     3296
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3296,
+     2605,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PHOCIS.||PHO}}",
+   "c1s1": "''bo'', 416.) Its appellation was said to be derived from Phocus the son of Æacus. (''Pausan.'', 2, 4.—''Eustath. ad Il.'', 2, 519.) The more ancient inhabitants of the country were probably of the race of the Leleges; but the name of Phocians already prevailed at the time of the siege of Troy, since we find them enumerated in Homer’s catalogue of Grecian warriors. (''Il.'', 2, 517.) From Herodotus we learn that, prior to the Persian invasion, the Phocians had been much engaged in war with the Thessalians, and had often successfully resisted the invasions of that people (8, 27, ''seqq.''—''Pausan.'', 10, 1). But when the defile of Thermopylæ was forced by the army of Xerxes, the Thessalians, who had espoused the cause of that monarch, are said to have urged him, out of enmity to the Phocians, to ravage and lay waste with fire and sword the territory of this people. (''Herod.'', 8, 32.) Delphi and Parnassus on this occasion served as places of refuge for many of the unfortunate inhabitants; but numbers fell into",
+   "c1s2": "the hands of the victorious Persians, and were compelled to serve in their ranks under the command of Mardonius. (''Herod.'', 9, 17.) They seized, however, the earliest opportunity of joining their fellow-countrymen in arms; and many of the Persians, who were dispersed after the rout of Platæa, are said to have fallen victims to their revengeful fury. (''Herod.'', 9, 31.—''Pausan.'', 10, 2.)—A little prior to the Peloponnesian war, a dispute arose respecting the temple at Delphi, which threatened to involve in hostilities the principal states of Greece. This edifice was claimed apparently by the Phocians as the common property of the whole nation, whereas the Delphians asserted it to be their own exclusive possession. The Lacedæmonians are said by Thucydides to have declared in favour of the latter, whose cause they maintained by force of arms. The Athenians, on the other hand,",
+   "c1s3": "were no less favourable to the Phocians, and, on the retreat of the Spartan forces, sent a body of troops to occupy the temple, and deliver it into their hands. The service thus rendered by the Athenians seems greatly to have cemented the ties of friendly union which already subsisted between the two republics. (''Thucyd.'', 3, 95.)—After the battle of Leuctra, Phocis, as we learn from Xenophon, became subject for a time to Bœotia (''Hist. Gr.'', 6, 5, 23), until a change of circumstances gave a new impulse to the character of this small republic, and called forth all the energies of the people in defence of their country. A fine had been imposed on them by an edict of the Amphictyons for some reason, which Pausanias professes not to have been able to ascertain, and which they themselves con-",
+   "c1s4": "ceived to be wholly unmerited. Diodorus asserts that it was in consequence of their having cultivated a part of the Cirrhean territory which had been declared sacred (16, 23). By the advice of Philomelus, a Phocian high in rank and estimation, it was determined to oppose the execution of the hostile decree, and, in order more effectually to secure the means of resistance, to seize upon the temple of Delphi and its treasures. This measure having been carried into immediate execution, they were thus furnished with abundant supplies for raising troops to defend their country. (''Pausan.'', 10, 2.—''Diod. Sic.'', ''l. c.'') These events led to what the Greek historians have termed the ''Sacred War'', which broke out in the second year of the 106th Olympiad, B.C. 355. The Thebans were the first to take up arms in the cause of religion, which had been thus openly violated by the Phocians; and, in a battle that took place soon after the commencement of hostilities, the latter were defeated with considerable loss,",
+   "c1s5": "and their leader Philomelus perished in the rout which ensued. (''Diod. Sic.'', 16, 31.—''Pausan.'', 10, 2.) The Phocians, however, were not intimidated by this ill success, and, having raised a fresh army, headed by Onomarchus, they obtained several important advantages against the Amphictyonic army, notwithstanding",
+   "c2s1": "the accession of Philip of Macedon to the confederacy. Onomarchus, having united his forces with those of Lycophron, tyrant of Pheræ, then at war with Philip, was enabled to vanquish the latter in two successive engagements, and compel him to evacuate Thessaly. Philip, however, was soon in a state to resume hostilities and re-enter Thessaly, when a third battle was fought, which terminated in the discomfiture and death of Onomarchus. Diodorus asserts that he was taken prisoner, and put to death by order of Philip; Pausanias, that he perished by the hands of his own soldiers. (''Diod. Sic.'', 16, 35.—''Pausan.'', 10, 2.) He was succeeded by his brother Phayllus, who at first appears to have been successful, but was at length overthrown in several engagements with the Bœotian troops; and was soon after seized with a disorder which terminated fatally. On his death the command devolved upon Phalæcus, who, according to Pausanias (10, 2), was his son, but Diodorus affirms that he was the son of",
+   "c2s2": "Onomarchus. This leader being not long after deposed, the army was intrusted to a commission, at the head of which was Philo, whose total want of probity soon became evident, by the disappearance of large sums from the sacred treasury. He was, in consequence, brought to trial, condemned, and put to death. Diodorus estimates the whole amount of what was taken from Delphi during the war at 10,000 talents (16, 56). Phalæcus was now restored to the command; but, finding the resources of the state nearly exhausted, and Philip being placed by the Amphictyonic council at the head of their forces, he deemed all farther resistance useless, and submitted to the King of Macedon on condition of being allowed to retire with his troops to the Peloponnesus. This convention put an end at once to the Sacred War, after a duration of ten years, when a decree was passed in the Amphictyonic council, by which it was adjudged that the walls of all the Phocian towns should be razed to the",
+   "c2s3": "ground, and their right of voting in the council transferred to those of Macedonia. (''Diod. Sic.'', 16, 60.) Phocis, however, soon after recovered from this state of degradation and subjection, by the assistance of Athens and Thebes, who united in restoring its cities in a great measure to their former condition. In return for these benefits, the Phocians joined the confederacy that had been formed by the two republics against Philip; they also took part in the Lamiac war after the death of Alexander; and when the Gauls made their unsuccessful attempt on the temple of Delphi, they are said by Pausanias to have displayed the greatest zeal and alacrity in the pursuit of the common enemy, as if anxious to efface the recollection of the disgrace they had formerly incurred. (''Pausan.'', 10, 3.) Other passages, which serve to illustrate the history of Phocis, will be found in Demosthenes (''de Fals. Legat.''), Isocrates (''ad Phil.''), Aristotle (''Anal. Pr.'', 2, 24).—The maritime part of this province oc-",
+   "c2s4": "cupied an extent of coast of nearly one day’s sail, as Dicæarchus reports (v. 79), from the border of the Locri Ozolæ to the confines of Bœotia. (''Cramer’s Anc. Greece'', vol. 2, p. 147, ''seqq.'')\n\n{{sc|Phocus}}, the son of Phocion. He was remarkable only for a dissolute mode of life, and was in no respect worthy of his parent, although Phocion had sent him to Sparta to be trained after the strict discipline of Lycurgus. (''Plut.'', ''Vit. Phoc.'')\n\n{{sc|Phocylĭdes}}, a gnomic poet contemporary with Theognis, and a native of Miletus, whom Suidas calls a philosopher, and whose birth-year he makes to have been 647 after the fall of Troy, or Olympiad 59. The ancient writers are silent respecting his life, and the few genuine fragments which we possess of his poems contain no allusion to his personal circumstances. He composed epic and elegiac poems, which the ancients ranked, like the productions of Theognis, in the gnomic class. (''Isocr. ad Nicocl.'', ''init.''—''Id. ib.'' c. 12.—"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    428,
+    4318,
+    524,
+    4372
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 184,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14152,
+    "output_tokens": 3536,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PHOCIS.||PHO}}</noinclude>''bo'', 416.) Its appellation was said to be derived from Phocus the son of Æacus. (''Pausan.'', 2, 4.—''Eustath. ad Il.'', 2, 519.) The more ancient inhabitants of the country were probably of the race of the Leleges; but the name of Phocians already prevailed at the time of the siege of Troy, since we find them enumerated in Homer’s catalogue of Grecian warriors. (''Il.'', 2, 517.) From Herodotus we learn that, prior to the Persian invasion, the Phocians had been much engaged in war with the Thessalians, and had often successfully resisted the invasions of that people (8, 27, ''seqq.''—''Pausan.'', 10, 1). But when the defile of Thermopylæ was forced by the army of Xerxes, the Thessalians, who had espoused the cause of that monarch, are said to have urged him, out of enmity to the Phocians, to ravage and lay waste with fire and sword the territory of this people. (''Herod.'', 8, 32.) Delphi and Parnassus on this occasion served as places of refuge for many of the unfortunate inhabitants; but numbers fell into the hands of the victorious Persians, and were compelled to serve in their ranks under the command of Mardonius. (''Herod.'', 9, 17.) They seized, however, the earliest opportunity of joining their fellow-countrymen in arms; and many of the Persians, who were dispersed after the rout of Platæa, are said to have fallen victims to their revengeful fury. (''Herod.'', 9, 31.—''Pausan.'', 10, 2.)—A little prior to the Peloponnesian war, a dispute arose respecting the temple at Delphi, which threatened to involve in hostilities the principal states of Greece. This edifice was claimed apparently by the Phocians as the common property of the whole nation, whereas the Delphians asserted it to be their own exclusive possession. The Lacedæmonians are said by Thucydides to have declared in favour of the latter, whose cause they maintained by force of arms. The Athenians, on the other hand, were no less favourable to the Phocians, and, on the retreat of the Spartan forces, sent a body of troops to occupy the temple, and deliver it into their hands. The service thus rendered by the Athenians seems greatly to have cemented the ties of friendly union which already subsisted between the two republics. (''Thucyd.'', 3, 95.)—After the battle of Leuctra, Phocis, as we learn from Xenophon, became subject for a time to Bœotia (''Hist. Gr.'', 6, 5, 23), until a change of circumstances gave a new impulse to the character of this small republic, and called forth all the energies of the people in defence of their country. A fine had been imposed on them by an edict of the Amphictyons for some reason, which Pausanias professes not to have been able to ascertain, and which they themselves conceived to be wholly unmerited. Diodorus asserts that it was in consequence of their having cultivated a part of the Cirrhean territory which had been declared sacred (16, 23). By the advice of Philomelus, a Phocian high in rank and estimation, it was determined to oppose the execution of the hostile decree, and, in order more effectually to secure the means of resistance, to seize upon the temple of Delphi and its treasures. This measure having been carried into immediate execution, they were thus furnished with abundant supplies for raising troops to defend their country. (''Pausan.'', 10, 2.—''Diod. Sic.'', ''l. c.'') These events led to what the Greek historians have termed the ''Sacred War'', which broke out in the second year of the 106th Olympiad, B.C. 355. The Thebans were the first to take up arms in the cause of religion, which had been thus openly violated by the Phocians; and, in a battle that took place soon after the commencement of hostilities, the latter were defeated with considerable loss, and their leader Philomelus perished in the rout which ensued. (''Diod. Sic.'', 16, 31.—''Pausan.'', 10, 2.) The Phocians, however, were not intimidated by this ill success, and, having raised a fresh army, headed by Onomarchus, they obtained several important advantages against the Amphictyonic army, notwithstanding the accession of Philip of Macedon to the confederacy. Onomarchus, having united his forces with those of Lycophron, tyrant of Pheræ, then at war with Philip, was enabled to vanquish the latter in two successive engagements, and compel him to evacuate Thessaly. Philip, however, was soon in a state to resume hostilities and re-enter Thessaly, when a third battle was fought, which terminated in the discomfiture and death of Onomarchus. Diodorus asserts that he was taken prisoner, and put to death by order of Philip; Pausanias, that he perished by the hands of his own soldiers. (''Diod. Sic.'', 16, 35.—''Pausan.'', 10, 2.) He was succeeded by his brother Phayllus, who at first appears to have been successful, but was at length overthrown in several engagements with the Bœotian troops; and was soon after seized with a disorder which terminated fatally. On his death the command devolved upon Phalæcus, who, according to Pausanias (10, 2), was his son, but Diodorus affirms that he was the son of Onomarchus. This leader being not long after deposed, the army was intrusted to a commission, at the head of which was Philo, whose total want of probity soon became evident, by the disappearance of large sums from the sacred treasury. He was, in consequence, brought to trial, condemned, and put to death. Diodorus estimates the whole amount of what was taken from Delphi during the war at 10,000 talents (16, 56). Phalæcus was now restored to the command; but, finding the resources of the state nearly exhausted, and Philip being placed by the Amphictyonic council at the head of their forces, he deemed all farther resistance useless, and submitted to the King of Macedon on condition of being allowed to retire with his troops to the Peloponnesus. This convention put an end at once to the Sacred War, after a duration of ten years, when a decree was passed in the Amphictyonic council, by which it was adjudged that the walls of all the Phocian towns should be razed to the ground, and their right of voting in the council transferred to those of Macedonia. (''Diod. Sic.'', 16, 60.) Phocis, however, soon after recovered from this state of degradation and subjection, by the assistance of Athens and Thebes, who united in restoring its cities in a great measure to their former condition. In return for these benefits, the Phocians joined the confederacy that had been formed by the two republics against Philip; they also took part in the Lamiac war after the death of Alexander; and when the Gauls made their unsuccessful attempt on the temple of Delphi, they are said by Pausanias to have displayed the greatest zeal and alacrity in the pursuit of the common enemy, as if anxious to efface the recollection of the disgrace they had formerly incurred. (''Pausan.'', 10, 3.) Other passages, which serve to illustrate the history of Phocis, will be found in Demosthenes (''de Fals. Legat.''), Isocrates (''ad Phil.''), Aristotle (''Anal. Pr.'', 2, 24).—The maritime part of this province occupied an extent of coast of nearly one day’s sail, as Dicæarchus reports (v. 79), from the border of the Locri Ozolæ to the confines of Bœotia. (''Cramer’s Anc. Greece'', vol. 2, p. 147, ''seqq.'')\n\n{{sc|Phocus}}, the son of Phocion. He was remarkable only for a dissolute mode of life, and was in no respect worthy of his parent, although Phocion had sent him to Sparta to be trained after the strict discipline of Lycurgus. (''Plut.'', ''Vit. Phoc.'')\n\n{{sc|Phocylĭdes}}, a gnomic poet contemporary with Theognis, and a native of Miletus, whom Suidas calls a philosopher, and whose birth-year he makes to have been 647 after the fall of Troy, or Olympiad 59. The ancient writers are silent respecting his life, and the few genuine fragments which we possess of his poems contain no allusion to his personal circumstances. He composed epic and elegiac poems, which the ancients ranked, like the productions of Theognis, in the gnomic class. (''Isocr. ad Nicocl.'', ''init.''—''Id. ib.'' c. 12.—<noinclude><references/></noinclude>"
+}

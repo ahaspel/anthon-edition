@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1106,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1105",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1105",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1353,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     138,
+     19,
+     2710,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     179,
+     1384,
+     1246
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     1246,
+     1377,
+     1563
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     1563,
+     1375,
+     2430
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     2430,
+     1372,
+     3400
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     138,
+     3400,
+     1376,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     182,
+     2710,
+     1137
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     1137,
+     2710,
+     1995
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1363,
+     1995,
+     2710,
+     2807
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1363,
+     2807,
+     2710,
+     3878
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1365,
+     3878,
+     2710,
+     4359
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLATO.||PLATO.}}",
+   "c1s1": "''Bresl.'', 1826.)—20. Λύσις, ἢ περὶ φιλίας, “''Lysis, or concerning Friendship.''” The author here treats, without coming to any decision, a question which has occupied much of the attention both of ancient and modern philosophers, namely, “What produces friendship and love?” (Plato’s and Aristotle’s ideas on friendship are finely given by Bouterwek, in the fourth volume of the “''Neuen Vesta.''”) According to Diogenes Laertius (3, 24), Socrates, on hearing this dialogue read, exclaimed, “By Hercules! how many things does this young man falsely report of me!” Hence it appears to have been the work of Plato’s youth. Schleiermacher regards this dialogue as authentic. Ast and Socher reject it.—21. 'Αλκιβιάδης ὁ μείζων, ἢ περὶ φύσεως ἀνθρώπου, “''The first'' (or ''greater'') ''Alcibiades, or concerning the Nature of Man.''” The second member of this title, added by the commentators, does not suit the subject. The dialogue has reference merely to Alcibiades, who, young and",
+   "c1s2": "presumptuous, without knowledge and without experience, is on the point of presenting himself before the people to be employed in the government of the state. Socrates directs him to study first the principles of law and politics. The end of this piece is to show the true nature of the attachment which Socrates had",
+   "c1s3": "for this young man, an attachment which made him so desirous of correcting his faults.—As Socrates, in the course of this dialogue, compares the Deity to light, certain commentators have discovered in this expression the germe, as they think, of the system of emanation, in which God is light and matter is darkness.—Schleiermacher considers this production as supposititious.—22. Ἀλκιβιάδης β′, ἢ περὶ προσευχῆς, “''The second Alcibiades, or concerning Prayer''.” Socrates shows Alcibiades the emptiness and inconsistency of the prayers which mortals address to the divinity, unable as they are to tell whether the things for which they pray will turn to their advantage or not. Socher declares against this dialogue.—23. Μενέξενος, ἢ ἐπιτάφιος, “''Menexenus, or the Funeral Oration''.” This funeral oration, in honour of those",
+   "c1s4": "Athenians who had died for their country, is put in the mouth of Aspasia, and is supposed to have been an extemporaneous production on her part. The end of Plato, in composing this satirical piece, was, without doubt, to show that oratory was not a very difficult art. Böckh very acutely maintains, in his commentary on the Minos, that Plato, in many of his dialogues, comes forth in a polemic attitude against the celebrated Lysias, and especially in his Menexenus. (''Böckh'', ''ad Min.'', p. 182, ''seqq.'') The events connected with the history of Athens, which are alluded to in the course of this dialogue, reach to the peace of Antalcidas, concluded fourteen years after the death of Socrates. This anachronism, which may be pardoned in a satirical production, has nevertheless induced Schleiermacher to regard as supposititious the beginning and end of the dialogue. Schleiermacher’s opinion, which is also that of Ast, and which was first",
+   "c1s5": "started by Schlegel, in Wieland’s Attische Museum (vol. 1, pt. 2, p. 262, ''seqq.''), has found an opponent in Loers, in his edition of the Menexenus, ''Colon. Agripp.'', 1824.—24. Λάχης, ἢ περὶ ἀνδρείας, “''Laches, or concerning Bravery.''” The author shows that it is difficult to say what bravery properly is: his principal object, however, is to enforce the necessity of not confining the education of the young to mere bodily exercises.—25. Ἱππίας μείζων, ἢ περὶ τοῦ καλοῦ, “''The greater Hippias, or concerning what is Beautiful.''” A piece of banter against the sophist Hippias.—26. Ἱππίας ὁ ἐλάττων, ἢ περὶ ψευδοῦς, “''Hippias the Less, or concerning Falsehood.''” In order to ridicule more effectually the vanity of Hippias, who pretended to a knowledge of all sciences and all arts, so as to boast that he carried nothing about him that was not his own manufacture, as his clothing, his ring,",
+   "c2s1": "&c., Socrates proves that this universal genius is not able to maintain, with any success, a thesis evidently true. The captious reasonings in which he entangles his adversary, extort from the latter a proposition manifestly false, namely, that a lie is preferable to the truth.—27. Εὐθύφρων, ἢ περὶ ὁσίου, “''Euthyphron, or concerning Piety.''” This dialogue, written after the accusation of Socrates, and before his condemnation, appears to have a double end; first, to establish by the principles of dialectics the idea of piety, which Socrates numbered among the cardinal virtues, but of which only a passing notice is taken in the previous dialogues; and, secondly, that of defending Socrates against the charge of irreligion. Plato shows the falsity of the ideas entertained by the vulgar, and even by the priests, in relation to what was agreeable to the Deity, and to the religious duties of men;",
+   "c2s2": "and he justifies Socrates by showing that it was only on this ground the philosopher attacked the national religion. The interlocutors are Socrates and a certain Euthyphron, who, from a sense of religious duty, misunderstood by him, was induced to become the accuser of his own father. Socrates compels him to confess that he does not even know in what religious duty consists; he ridicules the notions which the vulgar entertain of the Deity; but, unhappily, he is satisfied with throwing down, without thinking of building up again, for he puts nothing in the place of the system which he has prostrated; it would have been dangerous, however, to have done this, under the circumstances of the case. The light tone in which the process against Socrates is alluded to, would seem to show that his friends deceived themselves as to the result.—Ast attacks the",
+   "c2s3": "authenticity of this dialogue, on the ground principally of its not containing any one speculative view. Wiggers, on the contrary, has defended it, in his “''Commentatio in Platonis Euthyphronem'',” ''Rostoch'', 1805, 4to.—28. Ἴων, ἢ περὶ Ἰλιάδος, “''Ion, or concerning the Iliad''” (more correctly, ''of Poetic Enthusiasm''). The interlocutors are Socrates and Ion, the latter a native of Ephesus, and one of those rhapsodists who roamed through Greece, reciting the poems of Homer, Hesiod, and other great masters of the art. Much difference of opinion has prevailed in relation both to the merit of this dialogue and the object which Plato had in view in composing it. Sydenham (''Synopsis, or General views, of the Works of Plato, Lond.'', 1759, 4to) and Arnaud (''Mem. de l’Acad. des Inscr.'', &c.,",
+   "c2s4": "vol. 37, p. 1, ''seqq.'') consider this production as levelled at the poets, “those eternal enemies of truth.” As Plato, however, was afraid of incurring the resentment of this irascible class of persons, he only attacked, say the writers just named, the rhapsodists. Socher also views this dialogue in the light of a satire against poets. Some commentators, on the other hand, think that there is no necessity for going so far in order to discover Plato’s object: it was to repress the enthusiasm of the blinded admirers of poetry, which is as distinctly opposed to truth as the false logic of the sophists. (''Platonis Ion'', ''ed. Nitsch'', ''Lips.'', 1822, 8vo.)—29. Σωκράτους ἀπολογία, “''Defence of Socrates.''” Diogenes Laertius (2, 41) informs us, that Plato made an attempt to defend Socrates before his judges, but that the latter refused to hear him. The present piece, written after the death of Socrates, is a monument erected to his memory, and an ''éloge'' pronounced, as it were, before all Greece Placed in the mouth of him whom it undertakes to de-",
+   "c2s5": "fend, it combines simplicity and modesty with truth, and with that dignity which a good man derives from the consciousness of innocence, when he is attacked by the wicked. We learn, indeed, from Xenophon that this was precisely the tone in which Socrates addressed his judges, and that, instead of deigning to refute the charges alleged against him, he merely unfolded to their view the history of his past life. Dionysius"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15085,
+    "output_tokens": 4020,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLATO.||PLATO.}}</noinclude>''Bresl.'', 1826.)—20. Λύσις, ἢ περὶ φιλίας, “''Lysis, or concerning Friendship.''” The author here treats, without coming to any decision, a question which has occupied much of the attention both of ancient and modern philosophers, namely, “What produces friendship and love?” (Plato’s and Aristotle’s ideas on friendship are finely given by Bouterwek, in the fourth volume of the “''Neuen Vesta.''”) According to Diogenes Laertius (3, 24), Socrates, on hearing this dialogue read, exclaimed, “By Hercules! how many things does this young man falsely report of me!” Hence it appears to have been the work of Plato’s youth. Schleiermacher regards this dialogue as authentic. Ast and Socher reject it.—21. 'Αλκιβιάδης ὁ μείζων, ἢ περὶ φύσεως ἀνθρώπου, “''The first'' (or ''greater'') ''Alcibiades, or concerning the Nature of Man.''” The second member of this title, added by the commentators, does not suit the subject. The dialogue has reference merely to Alcibiades, who, young and presumptuous, without knowledge and without experience, is on the point of presenting himself before the people to be employed in the government of the state. Socrates directs him to study first the principles of law and politics. The end of this piece is to show the true nature of the attachment which Socrates had for this young man, an attachment which made him so desirous of correcting his faults.—As Socrates, in the course of this dialogue, compares the Deity to light, certain commentators have discovered in this expression the germe, as they think, of the system of emanation, in which God is light and matter is darkness.—Schleiermacher considers this production as supposititious.—22. Ἀλκιβιάδης β′, ἢ περὶ προσευχῆς, “''The second Alcibiades, or concerning Prayer''.” Socrates shows Alcibiades the emptiness and inconsistency of the prayers which mortals address to the divinity, unable as they are to tell whether the things for which they pray will turn to their advantage or not. Socher declares against this dialogue.—23. Μενέξενος, ἢ ἐπιτάφιος, “''Menexenus, or the Funeral Oration''.” This funeral oration, in honour of those Athenians who had died for their country, is put in the mouth of Aspasia, and is supposed to have been an extemporaneous production on her part. The end of Plato, in composing this satirical piece, was, without doubt, to show that oratory was not a very difficult art. Böckh very acutely maintains, in his commentary on the Minos, that Plato, in many of his dialogues, comes forth in a polemic attitude against the celebrated Lysias, and especially in his Menexenus. (''Böckh'', ''ad Min.'', p. 182, ''seqq.'') The events connected with the history of Athens, which are alluded to in the course of this dialogue, reach to the peace of Antalcidas, concluded fourteen years after the death of Socrates. This anachronism, which may be pardoned in a satirical production, has nevertheless induced Schleiermacher to regard as supposititious the beginning and end of the dialogue. Schleiermacher’s opinion, which is also that of Ast, and which was first started by Schlegel, in Wieland’s Attische Museum (vol. 1, pt. 2, p. 262, ''seqq.''), has found an opponent in Loers, in his edition of the Menexenus, ''Colon. Agripp.'', 1824.—24. Λάχης, ἢ περὶ ἀνδρείας, “''Laches, or concerning Bravery.''” The author shows that it is difficult to say what bravery properly is: his principal object, however, is to enforce the necessity of not confining the education of the young to mere bodily exercises.—25. Ἱππίας μείζων, ἢ περὶ τοῦ καλοῦ, “''The greater Hippias, or concerning what is Beautiful.''” A piece of banter against the sophist Hippias.—26. Ἱππίας ὁ ἐλάττων, ἢ περὶ ψευδοῦς, “''Hippias the Less, or concerning Falsehood.''” In order to ridicule more effectually the vanity of Hippias, who pretended to a knowledge of all sciences and all arts, so as to boast that he carried nothing about him that was not his own manufacture, as his clothing, his ring, &c., Socrates proves that this universal genius is not able to maintain, with any success, a thesis evidently true. The captious reasonings in which he entangles his adversary, extort from the latter a proposition manifestly false, namely, that a lie is preferable to the truth.—27. Εὐθύφρων, ἢ περὶ ὁσίου, “''Euthyphron, or concerning Piety.''” This dialogue, written after the accusation of Socrates, and before his condemnation, appears to have a double end; first, to establish by the principles of dialectics the idea of piety, which Socrates numbered among the cardinal virtues, but of which only a passing notice is taken in the previous dialogues; and, secondly, that of defending Socrates against the charge of irreligion. Plato shows the falsity of the ideas entertained by the vulgar, and even by the priests, in relation to what was agreeable to the Deity, and to the religious duties of men; and he justifies Socrates by showing that it was only on this ground the philosopher attacked the national religion. The interlocutors are Socrates and a certain Euthyphron, who, from a sense of religious duty, misunderstood by him, was induced to become the accuser of his own father. Socrates compels him to confess that he does not even know in what religious duty consists; he ridicules the notions which the vulgar entertain of the Deity; but, unhappily, he is satisfied with throwing down, without thinking of building up again, for he puts nothing in the place of the system which he has prostrated; it would have been dangerous, however, to have done this, under the circumstances of the case. The light tone in which the process against Socrates is alluded to, would seem to show that his friends deceived themselves as to the result.—Ast attacks the authenticity of this dialogue, on the ground principally of its not containing any one speculative view. Wiggers, on the contrary, has defended it, in his “''Commentatio in Platonis Euthyphronem'',” ''Rostoch'', 1805, 4to.—28. Ἴων, ἢ περὶ Ἰλιάδος, “''Ion, or concerning the Iliad''” (more correctly, ''of Poetic Enthusiasm''). The interlocutors are Socrates and Ion, the latter a native of Ephesus, and one of those rhapsodists who roamed through Greece, reciting the poems of Homer, Hesiod, and other great masters of the art. Much difference of opinion has prevailed in relation both to the merit of this dialogue and the object which Plato had in view in composing it. Sydenham (''Synopsis, or General views, of the Works of Plato, Lond.'', 1759, 4to) and Arnaud (''Mem. de l’Acad. des Inscr.'', &c., vol. 37, p. 1, ''seqq.'') consider this production as levelled at the poets, “those eternal enemies of truth.” As Plato, however, was afraid of incurring the resentment of this irascible class of persons, he only attacked, say the writers just named, the rhapsodists. Socher also views this dialogue in the light of a satire against poets. Some commentators, on the other hand, think that there is no necessity for going so far in order to discover Plato’s object: it was to repress the enthusiasm of the blinded admirers of poetry, which is as distinctly opposed to truth as the false logic of the sophists. (''Platonis Ion'', ''ed. Nitsch'', ''Lips.'', 1822, 8vo.)—29. Σωκράτους ἀπολογία, “''Defence of Socrates.''” Diogenes Laertius (2, 41) informs us, that Plato made an attempt to defend Socrates before his judges, but that the latter refused to hear him. The present piece, written after the death of Socrates, is a monument erected to his memory, and an ''éloge'' pronounced, as it were, before all Greece Placed in the mouth of him whom it undertakes to defend, it combines simplicity and modesty with truth, and with that dignity which a good man derives from the consciousness of innocence, when he is attacked by the wicked. We learn, indeed, from Xenophon that this was precisely the tone in which Socrates addressed his judges, and that, instead of deigning to refute the charges alleged against him, he merely unfolded to their view the history of his past life. Dionysius<noinclude><references/></noinclude>"
+}

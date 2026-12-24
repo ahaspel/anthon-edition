@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1183,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1182",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1182",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1402,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2695,
+     223
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     206,
+     1311,
+     1278
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1278,
+     1309,
+     2024
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2024,
+     1310,
+     3104
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3104,
+     1312,
+     3958
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3958,
+     1312,
+     4383
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1301,
+     223,
+     2695,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1301,
+     1279,
+     2695,
+     2299
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     2299,
+     2695,
+     2888
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     2888,
+     2695,
+     3421
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     3421,
+     2695,
+     4383
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|RHE||RHE}}",
+   "c1s1": "and Saturn devoured a stone which his wife had given him as her own child. The fears of Saturn were soon proved to be well founded. A year after, the child, whose name was Jupiter, became so strong and powerful, that he drove his father from his throne. (''Vid.'' Saturnus.)—II. or Rhea Silvia, the mother of Romulus and Remus. (''Vid.'' Ilia.)\n\n{{sc|Rhegĭum}}, one of the most celebrated and flourishing cities of Magna Græcia, at the extremity of Italy, in the territory of the Bruttii, and in a southeastern direction from Messana on the opposite coast of Sicily. This city is known to have been founded nearly 700 years B.C., by a party of Zanclæans from Sicily, together with some Chalcidians from Eubœa, and Messenians from the Peloponnesus. (''Antioch. Syrac.'', ''Strab.'', 257.—''Herac.'', ''Pont. fragm.'', 25.—''Pausan.'', 4, 23.) It may, however, lay claim to a still more remote origin, if it be true, as Cato affirmed, that it was once in the possession of the Aurunci. (''Ap. Val.''",
+   "c1s2": "''Prob. ecl. et. Fragm. Hist.'') According to Æschylus, as quoted by Strabo, the name of Rhegium was supposed to refer to the great catastrophe which had once separated Italy from Sicily (ἀφ' οὗ δὴ Ῥήγιον κικλήσκεται.—Compare ''Virg.'', ''Æn.'', 3, 414). That geographer suggests as his own opinion, that this term was derived from the Latin word ''Regium''; and thus considers it as only expressive of the importance and dignity of the town to which it was attached. (''Strab.'', 257.) It appears, however, from the more ancient coins of Rhegium, that the original name of the place was RECION. In these the epigraph is REC. RECI. RECINOS, in characters partaking more of the Oscan than of the Greek form. Those of a more recent",
+   "c1s3": "date are decidedly Greek, ΡΗΓ. ΡΗΓΙΝΩΝ, being inscribed on them. (''Sestini'', ''Mon. Vet.'', p. 18.)—We may collect from different passages, that the constitution of Rhegium was at first an oligarchy under the superior direction of a chief, who was always chosen from a Messenian family. (''Heyne'', ''Opusc. Acad.'', vol. 2, p. 270.—''Sainte-Croix'', ''sur la Legisl. de la Grande Grece'', ''Mem. des Acad. des Inscr.'', vol. 42, p. 312.) Charondas, the celebrated lawgiver of Catana in Sicily, is said also to have given laws to the Rhegians. (''Heracl. Pont.'', ''l. c.''—''Ælian'', ''V. H.'', 3, 17.—''Aristot.'', ''Polit.'', 2, 10.) This form of government lasted nearly 200 years, until Anaxilaus, the second of that name, usurped the sole authority, and became tyrant of Rhegium about 496 B.C. (''Strabo'', ''l. c.''—''Aristot.'', ''Polit.'', 5, 12.) Under this prince, who, though aspiring and ambitious, appears to have been possessed of considerable talents and many good qualities (''Justin'', 4, 2), the prosperity of Rhegium, far from declining, reached its highest elevation. Anaxilaus having succeeded in",
+   "c1s4": "making himself master of Messana, in conjunction with a party of Samians, who had quitted their country, which was then threatened with the Persian yoke (''Herod.'', 6, 23.—''Thucyd.'', 6, 5), confided the sovereignty of that important town to his son Cleophron. (''Schol. ad Pind.'', ''Pyth.'', 2, 34.) His views were next directed against the Locrians; and it is probable that here also he would have been successful, having already obtained a decided advantage over them in the field, and having proceeded, farther, to lay siege to their town (''Justin'', 21, 3), when he was compelled to withdraw his forces by the influence of Hiero, king of Syracuse, whose enmity he was unwilling to incur. (''Schol. ad Pind.'', ''l. c.'') Anaxilaus reigned eighteen years, and, on his death, intrusted the sovereignty to Micithus, his minister and chief counsellor, until his sons",
+   "c1s5": "should arrive at a proper age to undertake the management of affairs. He held the power until the young princes had attained this age, and then resigning it to them, retired to Tegea. About six years after his resignation, the Rhegians succeeded in recovering their liberty, and freeing themselves from the tyrannical government of the sons of Anaxilaus. The city,",
+   "c2s1": "however, remained long a prey to adverse factions, and it was not till it had undergone various changes and revolutions in its internal administration that it obtained at last a moderate and stable form of government. (''Thucyd.'', 4, 1.—''Justin'', 4, 3.) The connexion which subsisted between Rhegium and the Chalcidian colonies in Sicily, induced Rhegium to take part with the Athenians in their first hostilities against the Syracusans and Locrians; the latter, indeed, proved their constant enemies, and sought to injure them by every means in their power. (''Thucyd.'', 4, 24.) In the great Sicilian expedition the Rhegians observed a strict neutrality; for, though the Athenian fleet was long moored in their roads, and its commanders employed all their arts of persuasion to prevail upon them to join their cause, they remained firm in their determination. (''Thucyd.'', 6, 44.) The same policy seems to have directed their counsels at the time that Dionysius the elder was meditating the sub-",
+   "c2s2": "jection of Sicily and Magna Græcia. They constantly opposed the designs of that tyrant; and, had the other states of Magna Græcia displayed the same energy, the ambitious views of this artful prince would have been completely frustrated; but, after the defeat experienced by their forces on the Elleporus, they offered no farther resistance; and Rhegium being thus left unsupported, was compelled, after a gallant defence of nearly a year, to yield to the Sicilian forces. The few inhabitants who escaped from famine and the sword were removed to Sicily, and the place was given up to pillage and destruction. Some years after, it was, however, partly restored by the younger Dionysius, who gave it the name of Phœbia. (''Strabo'', 258.) During the war with Pyrrhus, this city was seized by a body of Campanians, who had been stationed there as a garrison by the Romans, and was, in consequence, exposed to all the licentiousness and rapacity of those mercenary troops. The Roman sen-",
+   "c2s3": "ate at length freed the unfortunate citizens from their persecutors, and consigned the latter to the fate which they so justly merited. (''Strabo'', ''l. c.''—''Polyb.'', 1, 7.—''Liv.'', ''Epit.'', 12 ''et'' 15.)—The city of Rhegium sustained great injury at a later period from the repeated shocks of an earthquake, which occurred not long before the Social war, or 90 B.C. It was, in consequence, nearly deserted when Augustus, after having conquered Sextus Pompeius, established there a considerable body of veteran soldiers for his fleet; and Strabo affirms, that in his day this colony was in a",
+   "c2s4": "flourishing state. (''Strab.'', 259.) Hence also the appellation of Julium, which later authors have applied to designate this town. (''Ptol.'', p. 62.) Few cities of Magna Græcia could boast of having given birth to so many distinguished characters as Rhegium, whether statesmen, philosophers, men of literature, or artists of celebrity. Among the first were many followers of Pythagoras, who are enumerated by Iamblichus in his life of that philosopher. Theagenes, Hippys, Lycus, surnamed Butera, and Glaucus, were historians of",
+   "c2s5": "note; Ibycus, Cleomenes, and Lycus, the adoptive father of Lycophron, were poets, whose works were well known in Greece. Clearchus and Pythagoras are spoken of as statuaries of great reputation; the latter, indeed, is said to have even excelled the famous Myron. (''Plin.'', 35, 8.—''Pausan.'', 6, 4.) The modern name of the place is ''Reggio''. (''Cramer’s Anc. Italy'', vol. 2, p. 427.)\n\n{{sc|Rhenēa}}, a small island near Delos; so near, in fact, that Polycrates of Samos is said to have dedicated it to Apollo, connecting it to the latter island by means of a chain. (''Thucyd.'', 3, 104.) Strabo says the distance which separates them is four stadia. (''Strabo'', 480.—''Herod.'', 3, 96.—''Plin.'', 4, 12.) Its other names were Celadussa and Artemis. According to modern maps, Rhenea, which is larger than Delos, is also called ''Sdili''. (''Cramer’s Anc. Greece'', vol. 3, p. 401.)"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15760,
+    "output_tokens": 3423,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|RHE||RHE}}</noinclude>and Saturn devoured a stone which his wife had given him as her own child. The fears of Saturn were soon proved to be well founded. A year after, the child, whose name was Jupiter, became so strong and powerful, that he drove his father from his throne. (''Vid.'' Saturnus.)—II. or Rhea Silvia, the mother of Romulus and Remus. (''Vid.'' Ilia.)\n\n{{sc|Rhegĭum}}, one of the most celebrated and flourishing cities of Magna Græcia, at the extremity of Italy, in the territory of the Bruttii, and in a southeastern direction from Messana on the opposite coast of Sicily. This city is known to have been founded nearly 700 years B.C., by a party of Zanclæans from Sicily, together with some Chalcidians from Eubœa, and Messenians from the Peloponnesus. (''Antioch. Syrac.'', ''Strab.'', 257.—''Herac.'', ''Pont. fragm.'', 25.—''Pausan.'', 4, 23.) It may, however, lay claim to a still more remote origin, if it be true, as Cato affirmed, that it was once in the possession of the Aurunci. (''Ap. Val. Prob. ecl. et. Fragm. Hist.'') According to Æschylus, as quoted by Strabo, the name of Rhegium was supposed to refer to the great catastrophe which had once separated Italy from Sicily (ἀφ' οὗ δὴ Ῥήγιον κικλήσκεται.—Compare ''Virg.'', ''Æn.'', 3, 414). That geographer suggests as his own opinion, that this term was derived from the Latin word ''Regium''; and thus considers it as only expressive of the importance and dignity of the town to which it was attached. (''Strab.'', 257.) It appears, however, from the more ancient coins of Rhegium, that the original name of the place was RECION. In these the epigraph is REC. RECI. RECINOS, in characters partaking more of the Oscan than of the Greek form. Those of a more recent date are decidedly Greek, ΡΗΓ. ΡΗΓΙΝΩΝ, being inscribed on them. (''Sestini'', ''Mon. Vet.'', p. 18.)—We may collect from different passages, that the constitution of Rhegium was at first an oligarchy under the superior direction of a chief, who was always chosen from a Messenian family. (''Heyne'', ''Opusc. Acad.'', vol. 2, p. 270.—''Sainte-Croix'', ''sur la Legisl. de la Grande Grece'', ''Mem. des Acad. des Inscr.'', vol. 42, p. 312.) Charondas, the celebrated lawgiver of Catana in Sicily, is said also to have given laws to the Rhegians. (''Heracl. Pont.'', ''l. c.''—''Ælian'', ''V. H.'', 3, 17.—''Aristot.'', ''Polit.'', 2, 10.) This form of government lasted nearly 200 years, until Anaxilaus, the second of that name, usurped the sole authority, and became tyrant of Rhegium about 496 B.C. (''Strabo'', ''l. c.''—''Aristot.'', ''Polit.'', 5, 12.) Under this prince, who, though aspiring and ambitious, appears to have been possessed of considerable talents and many good qualities (''Justin'', 4, 2), the prosperity of Rhegium, far from declining, reached its highest elevation. Anaxilaus having succeeded in making himself master of Messana, in conjunction with a party of Samians, who had quitted their country, which was then threatened with the Persian yoke (''Herod.'', 6, 23.—''Thucyd.'', 6, 5), confided the sovereignty of that important town to his son Cleophron. (''Schol. ad Pind.'', ''Pyth.'', 2, 34.) His views were next directed against the Locrians; and it is probable that here also he would have been successful, having already obtained a decided advantage over them in the field, and having proceeded, farther, to lay siege to their town (''Justin'', 21, 3), when he was compelled to withdraw his forces by the influence of Hiero, king of Syracuse, whose enmity he was unwilling to incur. (''Schol. ad Pind.'', ''l. c.'') Anaxilaus reigned eighteen years, and, on his death, intrusted the sovereignty to Micithus, his minister and chief counsellor, until his sons should arrive at a proper age to undertake the management of affairs. He held the power until the young princes had attained this age, and then resigning it to them, retired to Tegea. About six years after his resignation, the Rhegians succeeded in recovering their liberty, and freeing themselves from the tyrannical government of the sons of Anaxilaus. The city, however, remained long a prey to adverse factions, and it was not till it had undergone various changes and revolutions in its internal administration that it obtained at last a moderate and stable form of government. (''Thucyd.'', 4, 1.—''Justin'', 4, 3.) The connexion which subsisted between Rhegium and the Chalcidian colonies in Sicily, induced Rhegium to take part with the Athenians in their first hostilities against the Syracusans and Locrians; the latter, indeed, proved their constant enemies, and sought to injure them by every means in their power. (''Thucyd.'', 4, 24.) In the great Sicilian expedition the Rhegians observed a strict neutrality; for, though the Athenian fleet was long moored in their roads, and its commanders employed all their arts of persuasion to prevail upon them to join their cause, they remained firm in their determination. (''Thucyd.'', 6, 44.) The same policy seems to have directed their counsels at the time that Dionysius the elder was meditating the subjection of Sicily and Magna Græcia. They constantly opposed the designs of that tyrant; and, had the other states of Magna Græcia displayed the same energy, the ambitious views of this artful prince would have been completely frustrated; but, after the defeat experienced by their forces on the Elleporus, they offered no farther resistance; and Rhegium being thus left unsupported, was compelled, after a gallant defence of nearly a year, to yield to the Sicilian forces. The few inhabitants who escaped from famine and the sword were removed to Sicily, and the place was given up to pillage and destruction. Some years after, it was, however, partly restored by the younger Dionysius, who gave it the name of Phœbia. (''Strabo'', 258.) During the war with Pyrrhus, this city was seized by a body of Campanians, who had been stationed there as a garrison by the Romans, and was, in consequence, exposed to all the licentiousness and rapacity of those mercenary troops. The Roman senate at length freed the unfortunate citizens from their persecutors, and consigned the latter to the fate which they so justly merited. (''Strabo'', ''l. c.''—''Polyb.'', 1, 7.—''Liv.'', ''Epit.'', 12 ''et'' 15.)—The city of Rhegium sustained great injury at a later period from the repeated shocks of an earthquake, which occurred not long before the Social war, or 90 B.C. It was, in consequence, nearly deserted when Augustus, after having conquered Sextus Pompeius, established there a considerable body of veteran soldiers for his fleet; and Strabo affirms, that in his day this colony was in a flourishing state. (''Strab.'', 259.) Hence also the appellation of Julium, which later authors have applied to designate this town. (''Ptol.'', p. 62.) Few cities of Magna Græcia could boast of having given birth to so many distinguished characters as Rhegium, whether statesmen, philosophers, men of literature, or artists of celebrity. Among the first were many followers of Pythagoras, who are enumerated by Iamblichus in his life of that philosopher. Theagenes, Hippys, Lycus, surnamed Butera, and Glaucus, were historians of note; Ibycus, Cleomenes, and Lycus, the adoptive father of Lycophron, were poets, whose works were well known in Greece. Clearchus and Pythagoras are spoken of as statuaries of great reputation; the latter, indeed, is said to have even excelled the famous Myron. (''Plin.'', 35, 8.—''Pausan.'', 6, 4.) The modern name of the place is ''Reggio''. (''Cramer’s Anc. Italy'', vol. 2, p. 427.)\n\n{{sc|Rhenēa}}, a small island near Delos; so near, in fact, that Polycrates of Samos is said to have dedicated it to Apollo, connecting it to the latter island by means of a chain. (''Thucyd.'', 3, 104.) Strabo says the distance which separates them is four stadia. (''Strabo'', 480.—''Herod.'', 3, 96.—''Plin.'', 4, 12.) Its other names were Celadussa and Artemis. According to modern maps, Rhenea, which is larger than Delos, is also called ''Sdili''. (''Cramer’s Anc. Greece'', vol. 3, p. 401.)<noinclude><references/></noinclude>"
+}

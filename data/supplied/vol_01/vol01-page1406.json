@@ -1,0 +1,178 @@
+{
+ "volume": 1,
+ "page_number": 1406,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1405",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1405",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1398,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     118,
+     2,
+     2716,
+     226
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     221,
+     1342,
+     1287
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     1287,
+     1335,
+     2370
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     2370,
+     1339,
+     3448
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     118,
+     3448,
+     1344,
+     4490
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     226,
+     2716,
+     1290
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     1290,
+     2716,
+     2045
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1324,
+     2045,
+     2716,
+     3121
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     3121,
+     2716,
+     3444
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     3444,
+     2716,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}",
+   "c1s1": "of settling colonies (''Catrou'', ''Œuvres de Virgile'', vol. 3, p. 486), or to supply Augustus with political rules for the government and legislation of a great empire; but he evidently designed, not merely to deduce the descent of Augustus and the Romans from Æneas and his companions, but, by creating a perfect character in his hero, to shadow out the eminent qualities of his imperial patron; to recommend his virtues to his countrymen, who would readily apply to him the amiable portrait; and perhaps to suggest, that he was the ruler of the world announced of old by the prophecies and oracles of the Saturnian land. (''Æn.'', 6, 789, ''seqq.'') No one who has read the Æneid, and studied the historical character of Augustus, or the early events of his reign, can doubt that Æneas is an allegorical representation of that emperor.—The chief objection which critics in all ages have urged against the Æneid, or, at least, against the poetical character of its author, is the defect in what forms the most essential quality of a",
+   "c1s2": "poet, originality and the power of invention. It has never, indeed, been denied that he possessed a species of invention, if it may be so called, which consists in placing ideas that have been preoccupied in a new light, or presenting assemblages, which have been already exhibited, in a new point of view. Nor has it been disputed that he often succeeds in bestowing on them the charm of novelty, by the power of more perfect diction, and by that poetic touch which transmutes whatever it lights on into gold. But it is alleged that he has contrived few incidents, and opened up no new veins of thought. It is well known that the Roman dramatic writers, instead of contriving plots of their own, translated the master-pieces of Sophocles, Euripides, and Menander. The same imitative spirit naturally enough prevailed in the first attempts at Epic poetry. When any beautiful model exists in an art, it so engrosses and intimidates the mind, that we are apt to think that, in order to execute successfully any work of a similar description, the approved prototype",
+   "c1s3": "must be imitated. It is supposed that what had pleased once must please always; and circumstances, in themselves unimportant, or perhaps accidental, are converted into general and immutable rules. It was natural, then, for the Romans, struck with admiration at the sublime and beautiful productions of the epic muse of Greece, to follow her lessons with servility. The mind of Virgil also led him to imitation. His excellence lay in the propriety, beauty, and majesty of his poetical character, in his judicious contrivance of composition, his correctness of drawing, his purity of taste, his artful adaptation of the conceptions of others to his own purposes, and his skill in the combination of materials. Accordingly, when Virgil first applied himself to frame a poem, which might celebrate his imperial master, and emulate the productions of Greece, in a department of poetry wherein she was as yet unrivalled, he first naturally bent a reverent eye on Homer; and, though he differed widely from his Grecian master in the qualities of his mind and genius, he be-",
+   "c1s4": "came his most strict and devoted disciple. The Latin dramatists, in preparing their pieces for the stage, had frequently compounded them of the plots of two Greek plays, melted, as it were, into one; and thus compensated for the want of invention and severe simplicity of composition by greater richness and variety of incident. From their example, Virgil comprehended in his plan the arguments both of the Iliad and Odyssey; the one serving him as a guide for the wanderings and adventures of his hero previous to the landing in Latium, and the other as a model for the wars which he sustained in Italy, to gain his destined bride Lavinia. He had thus before him all the beauties and defects of Homer, as lights to gaze at and as rocks to be shunned, with the judgment of ages on both, as a chart which might conduct him to yet greater perfection. In the Iliad, however, there was this superior-",
+   "c2s1": "ity, that a sense of injury (easily communicated to the reader) existed among the Greeks; and in the Odyssey, we feel, as it were, the hero’s desire of returning to his native country. But both these ruling principles of action are wanting in the Æneid, where the Trojans rather inflict than sustain injury, and reluctantly seek a settlement in new and unknown lands.—Besides the well-known and authentic works of Virgil that have now been enumerated, several poems still exist which are very generally ascribed to him, but which, from their inferiority, are supposed to be the productions of his early youth. Of these, the longest is the ''Culex'', which has been translated by Spenser under the title of ''Virgil’s Gnat''. There can be no doubt, from two epigrams of Martial (8, 56; 14, 185), that there was a poem called ''Culex'' which had been written by Virgil. But it may be questioned if the ''Culex'' to which Martial alludes be the same with the poem under that name which we now possess.",
+   "c2s2": "The ''Culex'', which still appears in some of the editions of Virgil, is not without passages of considerable merit; but it exhibits few marks of the taste and judgment of the Mantuan bard. A compressed and pregnant brevity is one of the chief characteristics of that great poet’s genuine works; but the ''Culex'', as we now have it, is overloaded and diffuse, every thought and description being spun out through as many lines as possible. Those critics who contend for the authenticity of the ''Culex'', account for this redundancy by supposing that it was the first, and, indeed, a boyish production of its illustrious author. The ''Culex'', however, which Virgil wrote, had no claim to such an excuse. For Statius mentions, in his ''Genethliacon'' of Lucan, that the Phar-",
+   "c2s3": "salia of that poet had been completed by him before the age at which Virgil wrote the ''Culex.'' Now the Pharsalia was finished when Lucan was twenty-six; so that, according to Statius, the ''Culex'' could not have been written till after Virgil had attained that age, and ought, consequently, to have been as perfect in point of composition as his earliest eclogues. The probability therefore is, that the subject was of Virgil’s invention, and that some of the verses are truly Virgilian, but that the poem had been lengthened out and interpolated by the transcribers of the middle ages. The subject of the ''Culex'' may be considered as partly pastoral and partly mock-heroic; but the mockery is of a gentle and delicate description, and much real beauty and tenderness break out amid the assumed solemnity. A goatherd leads out his flocks to feed upon the pastures near Mount Cithæron. Having fallen asleep, he is suddenly roused from his slumbers by the bite of a gnat; and, while awakening, he crushes to death the insect which had inflicted the",
+   "c2s4": "wound. He then perceives a huge serpent approaching, which, if his sleep had not been broken, would inevitably have destroyed him. The shade of the gnat appears to the shepherd on the following night, and reproaches him with having occasioned its death at the moment when it had saved his life. The insect de-",
+   "c2s5": "scribes all that it had seen in the infernal regions during its wanderings, having as yet obtained no fixed habitation. Next day the shepherd prepares a tomb, in order to procure repose for the ghost of his benefactor, and celebrates in due form its funeral obsequies. By far the finest, and probably the most genuine, passage of the poem is that near the beginning, in which the author describes the goatherd leading out his flocks to their pasture, and in which he descants on the pleasures of a country life. As amended by Heyne, and cleared from the interpolations of the scholiasts, we may find in it the germe of those flowers of song which afterward expanded to such maturity and perfection in the Georgics.—The ''Ciris'', a poem of the same doubtful authenticity with the ''Culex'', and which some commentators have attributed to Cornelius Gallus, records the well-known mythological fable of Scylla, daughter of Nisus, and her"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    350,
+    4372,
+    509,
+    4432
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 163,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15511,
+    "output_tokens": 2676,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}</noinclude>of settling colonies (''Catrou'', ''Œuvres de Virgile'', vol. 3, p. 486), or to supply Augustus with political rules for the government and legislation of a great empire; but he evidently designed, not merely to deduce the descent of Augustus and the Romans from Æneas and his companions, but, by creating a perfect character in his hero, to shadow out the eminent qualities of his imperial patron; to recommend his virtues to his countrymen, who would readily apply to him the amiable portrait; and perhaps to suggest, that he was the ruler of the world announced of old by the prophecies and oracles of the Saturnian land. (''Æn.'', 6, 789, ''seqq.'') No one who has read the Æneid, and studied the historical character of Augustus, or the early events of his reign, can doubt that Æneas is an allegorical representation of that emperor.—The chief objection which critics in all ages have urged against the Æneid, or, at least, against the poetical character of its author, is the defect in what forms the most essential quality of a poet, originality and the power of invention. It has never, indeed, been denied that he possessed a species of invention, if it may be so called, which consists in placing ideas that have been preoccupied in a new light, or presenting assemblages, which have been already exhibited, in a new point of view. Nor has it been disputed that he often succeeds in bestowing on them the charm of novelty, by the power of more perfect diction, and by that poetic touch which transmutes whatever it lights on into gold. But it is alleged that he has contrived few incidents, and opened up no new veins of thought. It is well known that the Roman dramatic writers, instead of contriving plots of their own, translated the master-pieces of Sophocles, Euripides, and Menander. The same imitative spirit naturally enough prevailed in the first attempts at Epic poetry. When any beautiful model exists in an art, it so engrosses and intimidates the mind, that we are apt to think that, in order to execute successfully any work of a similar description, the approved prototype must be imitated. It is supposed that what had pleased once must please always; and circumstances, in themselves unimportant, or perhaps accidental, are converted into general and immutable rules. It was natural, then, for the Romans, struck with admiration at the sublime and beautiful productions of the epic muse of Greece, to follow her lessons with servility. The mind of Virgil also led him to imitation. His excellence lay in the propriety, beauty, and majesty of his poetical character, in his judicious contrivance of composition, his correctness of drawing, his purity of taste, his artful adaptation of the conceptions of others to his own purposes, and his skill in the combination of materials. Accordingly, when Virgil first applied himself to frame a poem, which might celebrate his imperial master, and emulate the productions of Greece, in a department of poetry wherein she was as yet unrivalled, he first naturally bent a reverent eye on Homer; and, though he differed widely from his Grecian master in the qualities of his mind and genius, he became his most strict and devoted disciple. The Latin dramatists, in preparing their pieces for the stage, had frequently compounded them of the plots of two Greek plays, melted, as it were, into one; and thus compensated for the want of invention and severe simplicity of composition by greater richness and variety of incident. From their example, Virgil comprehended in his plan the arguments both of the Iliad and Odyssey; the one serving him as a guide for the wanderings and adventures of his hero previous to the landing in Latium, and the other as a model for the wars which he sustained in Italy, to gain his destined bride Lavinia. He had thus before him all the beauties and defects of Homer, as lights to gaze at and as rocks to be shunned, with the judgment of ages on both, as a chart which might conduct him to yet greater perfection. In the Iliad, however, there was this superiority, that a sense of injury (easily communicated to the reader) existed among the Greeks; and in the Odyssey, we feel, as it were, the hero’s desire of returning to his native country. But both these ruling principles of action are wanting in the Æneid, where the Trojans rather inflict than sustain injury, and reluctantly seek a settlement in new and unknown lands.—Besides the well-known and authentic works of Virgil that have now been enumerated, several poems still exist which are very generally ascribed to him, but which, from their inferiority, are supposed to be the productions of his early youth. Of these, the longest is the ''Culex'', which has been translated by Spenser under the title of ''Virgil’s Gnat''. There can be no doubt, from two epigrams of Martial (8, 56; 14, 185), that there was a poem called ''Culex'' which had been written by Virgil. But it may be questioned if the ''Culex'' to which Martial alludes be the same with the poem under that name which we now possess. The ''Culex'', which still appears in some of the editions of Virgil, is not without passages of considerable merit; but it exhibits few marks of the taste and judgment of the Mantuan bard. A compressed and pregnant brevity is one of the chief characteristics of that great poet’s genuine works; but the ''Culex'', as we now have it, is overloaded and diffuse, every thought and description being spun out through as many lines as possible. Those critics who contend for the authenticity of the ''Culex'', account for this redundancy by supposing that it was the first, and, indeed, a boyish production of its illustrious author. The ''Culex'', however, which Virgil wrote, had no claim to such an excuse. For Statius mentions, in his ''Genethliacon'' of Lucan, that the Pharsalia of that poet had been completed by him before the age at which Virgil wrote the ''Culex.'' Now the Pharsalia was finished when Lucan was twenty-six; so that, according to Statius, the ''Culex'' could not have been written till after Virgil had attained that age, and ought, consequently, to have been as perfect in point of composition as his earliest eclogues. The probability therefore is, that the subject was of Virgil’s invention, and that some of the verses are truly Virgilian, but that the poem had been lengthened out and interpolated by the transcribers of the middle ages. The subject of the ''Culex'' may be considered as partly pastoral and partly mock-heroic; but the mockery is of a gentle and delicate description, and much real beauty and tenderness break out amid the assumed solemnity. A goatherd leads out his flocks to feed upon the pastures near Mount Cithæron. Having fallen asleep, he is suddenly roused from his slumbers by the bite of a gnat; and, while awakening, he crushes to death the insect which had inflicted the wound. He then perceives a huge serpent approaching, which, if his sleep had not been broken, would inevitably have destroyed him. The shade of the gnat appears to the shepherd on the following night, and reproaches him with having occasioned its death at the moment when it had saved his life. The insect describes all that it had seen in the infernal regions during its wanderings, having as yet obtained no fixed habitation. Next day the shepherd prepares a tomb, in order to procure repose for the ghost of his benefactor, and celebrates in due form its funeral obsequies. By far the finest, and probably the most genuine, passage of the poem is that near the beginning, in which the author describes the goatherd leading out his flocks to their pasture, and in which he descants on the pleasures of a country life. As amended by Heyne, and cleared from the interpolations of the scholiasts, we may find in it the germe of those flowers of song which afterward expanded to such maturity and perfection in the Georgics.—The ''Ciris'', a poem of the same doubtful authenticity with the ''Culex'', and which some commentators have attributed to Cornelius Gallus, records the well-known mythological fable of Scylla, daughter of Nisus, and her<noinclude><references/></noinclude>"
+}

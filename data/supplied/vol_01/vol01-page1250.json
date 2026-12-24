@@ -1,0 +1,210 @@
+{
+ "volume": 1,
+ "page_number": 1250,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1249",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1249",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1238,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     175,
+     110,
+     2606,
+     180
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     177,
+     1404,
+     484
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     484,
+     1403,
+     1512
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     1512,
+     1394,
+     2161
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     2161,
+     1389,
+     3242
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     3242,
+     1383,
+     4047
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     4047,
+     1381,
+     4365
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     180,
+     2606,
+     973
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     973,
+     2606,
+     1942
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     1942,
+     2606,
+     2752
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2752,
+     2606,
+     3615
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     3615,
+     2606,
+     4365
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SICILIA.||SICILIA.}}",
+   "c1s1": "country, around the river Sicanus, to the island which, from them, received the name of Sicania. But, on a more intimate acquaintance with Iberia, the Greeks found no river there of the name of Sicanus; they therefore conceived it to be identical with the Sicoris,",
+   "c1s2": "a tributary of the Iberus. No Ligurians, however, ever settled in Spain, and therefore no Sicani could ever have been driven by them from that country. The only solution of this difficulty is, that as the Iberians settled also along the coast of Gaul, the Sicanus was a river of southern Gaul, which subsequently changed its name, and could not afterward be identified. But another difficulty presents itself. In what way did the Sicani, after being thus expelled, reach the island of Sicily? The nearest and readiest route was by sea; but where could these rude children of nature have obtained a fleet? Did they proceed by land? This path would be, if possible, still more arduous, as they would have to cut their way through various branches of their very conquerors, the Ligures, and then encounter many valiant tribes in central and southern Italy. Virgil seems to have been startled by the difficulties of this hypothesis, since he makes the Sicani inhabitants of Latium, or, rather, with the li-",
+   "c1s3": "cense of a poet, confounds them with the Siculi. (''Æn.'', 7, 795; 8, 342.) Other writers, however, whom Diodorus Siculus (5, 2) considers most worthy of reliance, declared themselves against this wandering of the Sicani, and made them an indigenous race in Sicily. The chief argument in favour of this position was deduced from the traditions of the people themselves, who laid claim to the title of Autochthones. (''Thucyd.'', 6, 2.) This opinion found a warm supporter in Timæus, as we are informed by Diodorus (5, 6).—To these primitive inhabitants came the Siculi. These were an Italian race from Latium (''vid.'' Siculi), and,",
+   "c1s4": "previously to their settlement in Sicily, they had established themselves, for a time, among the Morgetes, in what is now called ''Calabria.'' On their crossing over into the island, the Siculi took possession of the country in the vicinity of Ætna. They met with no opposition at first from the Sicani, for that people had long before been driven away by an eruption from the mountain, and had fled to the western parts of the island. (''Diod.'', 5, 6.) As the Siculi, however, extended themselves to the west, they could not fail eventually of coming in contact with the Sicani. Wars ensued, until they regulated by treaty their respective limits. (''Diod.'', 5, 6.) According to Thucydides, however, the Siculi defeated in battle the Sicani, and drove and confined them to the southern and western parts of the island.—Sicily received accessions also to the number of its inhabitants from other sources. 1. The Cretans; these, according to traditions half historical and half mythological, came to this island along with Minos, when in pursuit of Dædalus. After the",
+   "c1s5": "death of their king, they settled in the territories of Cocalus, a monarch of the Sicani. They subsequently became blended with the Siculi. 2. The Elymi. According to Thucydides, a number of Trojans escaping to Sicily, and settling in the country bordering on the Sicani, they both together obtained the name of Elymi. 3. The Phœnicians, too, formed settlements around the whole of Sicily, taking in the promontories and little islands adjacent. These settlements were not, however, meant as colonies, but only commercial stations. After, however, the Greeks had come over in great numbers, they abandoned the greater part of their settlements, and drew together the rest, occupying Motya, Solœis, and Panormus, near the Elymi, both in reliance on their assistance, and because from",
+   "c1s6": "this part of Sicily was the shortest passage to Carthage. (''Thucyd.'', 6, 2.) An account of the Grecian settlements is given in Thucydides (6, 3), and they had already attained a flourishing maturity before a new power developed itself and entered the lists with them for",
+   "c2s1": "the possession of the island. This was Carthage, and the first serious demonstration was made when Xerxes was prosecuting his invasion of Greece. The Carthaginians, who, as Diodorus asserts, were in league with the Persian monarch, landed with a large army at Panormus, and threatened Himera. The pretext for this movement on the part of Carthage was furnished by a quarrel with Theron, tyrant of Agrigentum; and, according to the usual practice of the Carthaginians, the armament had been strengthened from many barbarous nations, the Tuscan fleet being also joined to it by treaty. But Gelon, monarch of Syracuse, marched to the assistance of Theron, leaving the command of his fleet to his brother Hiero; and Hiero defeated",
+   "c2s2": "the Carthaginian and Tuscan fleet, while, about the same time, the Carthaginian land force was completely broken at Himera by the united armies of Syracuse and Acragas. It is said by some authors that Gelon’s victory took place on the same day with the battle of Salamis. No farther conquest was attempted in Sicily by Carthage for many years after, though she still remained in possession of the old Phœnician settlements, and could therefore make a descent on the island whenever she might again feel inclined. It was not till after the termination of the contest between the Athenians and Syracusans, when the latter, notwithstanding their success, remained greatly enfeebled by the struggle, that Carthage again sought an opportunity of invading the island. This was soon afforded by the disputes between Selinus and Ægesta; the Carthaginians landed at Motya, took Selinus, and established themselves over the entire western half of",
+   "c2s3": "Sicily. They would have spread themselves farther, had it not been for the power of Dionysius of Syracuse; and to this man, with all his tyrannical qualities, the Greeks of Sicily were mainly indebted for their deliverance from the yoke of Carthage. He was often defeated, it is true, but as often found the means of withstanding his opponents anew; until at last it was agreed between the contending parties that the river Himera should form the limit between the Syracusan and Grecian territories on the east, and the Carthaginian dependencies on the west. The peace that ensued was, however, of short duration, and Carthage sought every opportunity of advancing her power, afforded by the internal dissensions of the Greeks, as often as these occurred. From time to time, it is",
+   "c2s4": "true, there arose at Syracuse men of eminent abilities, such as a Timoleon and an Agathocles, who kept in check the aspiring power of Carthage; yet it was but too apparent that this power was gaining a decided ascendancy, when the Romans, alarmed at the movements of so powerful a neighbour, were induced to interfere (''vid.'' Messana), and, after a protracted struggle of twenty-four years, succeeded in making themselves masters of the whole of Sicily. (''Vid.'' Pœnicum Bellum.) It must not be supposed, however, that, during these contests of the Carthaginians with the Greeks in the first instance, and afterward of the former with the Romans, the early inhabitants of the country were merely idle spectators. In what relation the Sicani, in the western part of the island, stood to the Greeks, we have no means of ascertain-",
+   "c2s5": "ing. When the Carthaginians appeared there they submitted without a struggle; though at times, as Syracusan leaders penetrated into their territories, they assumed a brief attitude of independence. The situation of the Siculi, in the eastern quarter of the island, was different from this. They acknowledged the sway of Gelon, and also of his two brothers; but when, on the expulsion of the latter of these, intestine dissensions arose in Syracuse, an individual of commanding character among the Siculi, by name Duketius, succeeded in forming a union among the petty states of his countrymen, and placed himself at the head of the confederacy. The effort was, however, only short-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    389,
+    4318,
+    527,
+    4378
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 13956,
+    "output_tokens": 3119,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SICILIA.||SICILIA.}}</noinclude>country, around the river Sicanus, to the island which, from them, received the name of Sicania. But, on a more intimate acquaintance with Iberia, the Greeks found no river there of the name of Sicanus; they therefore conceived it to be identical with the Sicoris, a tributary of the Iberus. No Ligurians, however, ever settled in Spain, and therefore no Sicani could ever have been driven by them from that country. The only solution of this difficulty is, that as the Iberians settled also along the coast of Gaul, the Sicanus was a river of southern Gaul, which subsequently changed its name, and could not afterward be identified. But another difficulty presents itself. In what way did the Sicani, after being thus expelled, reach the island of Sicily? The nearest and readiest route was by sea; but where could these rude children of nature have obtained a fleet? Did they proceed by land? This path would be, if possible, still more arduous, as they would have to cut their way through various branches of their very conquerors, the Ligures, and then encounter many valiant tribes in central and southern Italy. Virgil seems to have been startled by the difficulties of this hypothesis, since he makes the Sicani inhabitants of Latium, or, rather, with the license of a poet, confounds them with the Siculi. (''Æn.'', 7, 795; 8, 342.) Other writers, however, whom Diodorus Siculus (5, 2) considers most worthy of reliance, declared themselves against this wandering of the Sicani, and made them an indigenous race in Sicily. The chief argument in favour of this position was deduced from the traditions of the people themselves, who laid claim to the title of Autochthones. (''Thucyd.'', 6, 2.) This opinion found a warm supporter in Timæus, as we are informed by Diodorus (5, 6).—To these primitive inhabitants came the Siculi. These were an Italian race from Latium (''vid.'' Siculi), and, previously to their settlement in Sicily, they had established themselves, for a time, among the Morgetes, in what is now called ''Calabria.'' On their crossing over into the island, the Siculi took possession of the country in the vicinity of Ætna. They met with no opposition at first from the Sicani, for that people had long before been driven away by an eruption from the mountain, and had fled to the western parts of the island. (''Diod.'', 5, 6.) As the Siculi, however, extended themselves to the west, they could not fail eventually of coming in contact with the Sicani. Wars ensued, until they regulated by treaty their respective limits. (''Diod.'', 5, 6.) According to Thucydides, however, the Siculi defeated in battle the Sicani, and drove and confined them to the southern and western parts of the island.—Sicily received accessions also to the number of its inhabitants from other sources. 1. The Cretans; these, according to traditions half historical and half mythological, came to this island along with Minos, when in pursuit of Dædalus. After the death of their king, they settled in the territories of Cocalus, a monarch of the Sicani. They subsequently became blended with the Siculi. 2. The Elymi. According to Thucydides, a number of Trojans escaping to Sicily, and settling in the country bordering on the Sicani, they both together obtained the name of Elymi. 3. The Phœnicians, too, formed settlements around the whole of Sicily, taking in the promontories and little islands adjacent. These settlements were not, however, meant as colonies, but only commercial stations. After, however, the Greeks had come over in great numbers, they abandoned the greater part of their settlements, and drew together the rest, occupying Motya, Solœis, and Panormus, near the Elymi, both in reliance on their assistance, and because from this part of Sicily was the shortest passage to Carthage. (''Thucyd.'', 6, 2.) An account of the Grecian settlements is given in Thucydides (6, 3), and they had already attained a flourishing maturity before a new power developed itself and entered the lists with them for the possession of the island. This was Carthage, and the first serious demonstration was made when Xerxes was prosecuting his invasion of Greece. The Carthaginians, who, as Diodorus asserts, were in league with the Persian monarch, landed with a large army at Panormus, and threatened Himera. The pretext for this movement on the part of Carthage was furnished by a quarrel with Theron, tyrant of Agrigentum; and, according to the usual practice of the Carthaginians, the armament had been strengthened from many barbarous nations, the Tuscan fleet being also joined to it by treaty. But Gelon, monarch of Syracuse, marched to the assistance of Theron, leaving the command of his fleet to his brother Hiero; and Hiero defeated the Carthaginian and Tuscan fleet, while, about the same time, the Carthaginian land force was completely broken at Himera by the united armies of Syracuse and Acragas. It is said by some authors that Gelon’s victory took place on the same day with the battle of Salamis. No farther conquest was attempted in Sicily by Carthage for many years after, though she still remained in possession of the old Phœnician settlements, and could therefore make a descent on the island whenever she might again feel inclined. It was not till after the termination of the contest between the Athenians and Syracusans, when the latter, notwithstanding their success, remained greatly enfeebled by the struggle, that Carthage again sought an opportunity of invading the island. This was soon afforded by the disputes between Selinus and Ægesta; the Carthaginians landed at Motya, took Selinus, and established themselves over the entire western half of Sicily. They would have spread themselves farther, had it not been for the power of Dionysius of Syracuse; and to this man, with all his tyrannical qualities, the Greeks of Sicily were mainly indebted for their deliverance from the yoke of Carthage. He was often defeated, it is true, but as often found the means of withstanding his opponents anew; until at last it was agreed between the contending parties that the river Himera should form the limit between the Syracusan and Grecian territories on the east, and the Carthaginian dependencies on the west. The peace that ensued was, however, of short duration, and Carthage sought every opportunity of advancing her power, afforded by the internal dissensions of the Greeks, as often as these occurred. From time to time, it is true, there arose at Syracuse men of eminent abilities, such as a Timoleon and an Agathocles, who kept in check the aspiring power of Carthage; yet it was but too apparent that this power was gaining a decided ascendancy, when the Romans, alarmed at the movements of so powerful a neighbour, were induced to interfere (''vid.'' Messana), and, after a protracted struggle of twenty-four years, succeeded in making themselves masters of the whole of Sicily. (''Vid.'' Pœnicum Bellum.) It must not be supposed, however, that, during these contests of the Carthaginians with the Greeks in the first instance, and afterward of the former with the Romans, the early inhabitants of the country were merely idle spectators. In what relation the Sicani, in the western part of the island, stood to the Greeks, we have no means of ascertaining. When the Carthaginians appeared there they submitted without a struggle; though at times, as Syracusan leaders penetrated into their territories, they assumed a brief attitude of independence. The situation of the Siculi, in the eastern quarter of the island, was different from this. They acknowledged the sway of Gelon, and also of his two brothers; but when, on the expulsion of the latter of these, intestine dissensions arose in Syracuse, an individual of commanding character among the Siculi, by name Duketius, succeeded in forming a union among the petty states of his countrymen, and placed himself at the head of the confederacy. The effort was, however, only short-<noinclude><references/></noinclude>"
+}

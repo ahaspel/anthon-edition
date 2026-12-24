@@ -1,0 +1,199 @@
+{
+ "volume": 1,
+ "page_number": 1318,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1317",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1317",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1316,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     207,
+     1,
+     2716,
+     214
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     214,
+     1426,
+     777
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     777,
+     1423,
+     1589
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     1589,
+     1417,
+     2507
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     2507,
+     1414,
+     3150
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     3150,
+     1416,
+     4012
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     207,
+     4012,
+     1416,
+     4379
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1412,
+     211,
+     2716,
+     1211
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     1211,
+     2716,
+     2184
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     2184,
+     2716,
+     3262
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     3262,
+     2716,
+     4357
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     4357,
+     2716,
+     4379
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TER||TER}}",
+   "c1s1": "¶\n{{sc|Tergeste}}, a city of Venetia, in the territory of the Carni, now ''Trieste.'' It was situate at the northeastern extremity of the Sinus Tergestinus. In Strabo we find it sometimes called Tergesta, or Tergestæ in the plural. (''Strab.'', 314.) The Greeks knew it by the name of Tergestrum. (''Artemid.'', ''ap. Steph. Byz.''—''Dionys. Perieg.'', v. 384.) It suffered severely, on one occasion, from a sudden incursion of the Iapydes. (''Appian, B. Ill.'', 18.—''Strabo'', 207.)\n\n{{sc|Terīna}}, a town of the Bruttii, on the coast of the",
+   "c1s2": "Mare Tyrrhenum. It is now ''St. Euphemia.'' The adjacent bay was called Sinus Terinæus. The earliest writers who have noticed this place are Scylax (''Periplus'', p. 5) and Lycophron. Strabo informs us that it was destroyed by Hannibal, when he found that he could no longer retain it. It was probably restored at a later period, as we find it named by Pliny and Ptolemy. (''Cramer’s Anc. Greece'', vol. 2, p. 416.)\n\n{{sc|Termĭlæ}}. ''Vid.'' Lycia.\n\n{{sc|Terminalĭa}}, an annual festival at Rome, observed in honour of the god Terminus, in the month of February. It was then usual for peasants to assemble near the principal landmarks which separated their fields, and, after they had crowned them with garlands and flowers, to make libations of milk and wine, and to",
+   "c1s3": "sacrifice a lamb or a young pig. This festival was originally established by Numa; and though at first it was forbidden to shed the blood of victims, yet, in process of time, landmarks were plentifully sprinkled with it. (''Ovid'', ''Fast.'', 2, 641.)\n\n{{sc|Termĭnus}}, a divinity at Rome, who was supposed to preside over boundaries. His worship was first introduced at Rome by Numa, who persuaded his subjects that the limits of their lands were under the immediate care and superintendence of Heaven. His temple was on the Tarpeian rock, and he was represented with a human head, without feet or arms, to intimate that he never moved, wherever he was. It is said that when Tarquin the Proud wished to build a temple on the Tarpeian rock to Jupiter, the god Terminus alone refused to give way. (''Ovid'', ''Fast.'', 2, 641.—''Plut.'', ''Vit. Num.'')",
+   "c1s4": "¶\n{{sc|Terpander}}, a lyric poet and musician of Lesbos, 670 B.C., whose date is determined by his appearance in the mother-country of Greece: of his early life in Lesbos nothing is known. The first account of him describes him in Peloponnesus, which at that time surpassed the rest of Greece in political power, in well-ordered governments, and probably also in mental cultivation. It is one of the most certain dates of ancient chronology, that, in the 26th Olympiad (B.C. 676), musical contests were first introduced at the feast of Apollo Carneius, and at their first celebration Terpander was crowned victor. He was also victor four suc-",
+   "c1s5": "cessive times in the musical contest at the Pythian temple of Delphi. In Lacedæmon, whose citizens, from the earliest times, had been distinguished for their love of music and dancing, the first scientific cultivation of music was ascribed to Terpander (''Plut.'', ''de Mus.'', c. 9); and a record of the precise time had been preserved, probably in the registers of public games. Hence it appears that Terpander was a younger contemporary of Callinus and Archilochus; so that the dispute among the ancients, whether Terpander or Archilochus were the older, must probably be decided by supposing them to have lived about the same time. At the head of all the inventions of Terpander stands the seven-stringed cithara. The only accompaniment for the voice used by the early Greeks was a four-stringed cithara, the ''tetrachord;'' and this instrument had been",
+   "c1s6": "so generally used, and held in such repute, that the whole system of music was founded upon the tetrachord. Terpander was the first who added three strings to this instrument, as he himself testifies in two extant verses. (''Euclid'', ''Introd. Harm.'', p. 19.—For some remarks on Terpander’s invention, and on",
+   "c2s1": "the Greek musical scale generally, consult ''Müller'', ''Hist. Gr. Lit.'', p. 151, ''seqq.'')\n\n{{sc|Terpsichŏre}}, one of the Muses, daughter of Jupiter and Mnemosyne. She presided over dancing, of which she was reckoned the inventress, and in which, as her name intimates, she took delight (from τέρπω, “''to delight'',” and χορός, a ''chorus'' or ''dance''). To her was sometimes ascribed the invention of the cithara, and not to Mercury. She is represented like a young virgin crowned with laurel, and holding in her hand a musical instrument. (''Juv.'', ''Sat.'', 7, 35.)\n\n{{sc|Terra}}, one of the most ancient deities in classical mythology, wife of Uranus, and mother of Oceanus, the Titans, Cyclopes, Giants, Thea, Rhea, Themis, Phœbe, Tethys, and Mnemosyne. (''Vid.'' Ops, and Tellus.)\n\n{{sc|Terracīna}}, a city of Latium, called also Anxur, situate on the seacoast, in a northeastern direction from",
+   "c2s2": "the Circeian Promontory. Anxur was probably its Volscian name. (''Vid.'' Anxur.) We learn from Horace (''Sat.'', 1, 5, 25) that this city stood on the lofty rock at the foot of which the modern ''Terracina'' is situated. According to Strabo (233), it was first named Trachina, a Greek appellation indicative of the ruggedness of its situation. Ovid calls it Trachas. (''Met.'', 15, 717.) In Dionysius it is written Ταῤῥακήνα. With the generality of Latin writers it is, however, called Tarracina (''Mela'', 2, 4), and sometimes, in the plural, Tarracinæ. (''Liv.'', 4, 59.) The Romans took this place after a siege of short duration, when it was given up to plunder. (''Liv.'', ''l. c.'') It was, however, retaken by the Volsci, who surprised the garrison. (''Liv.'', 5, 8.) It subsequently fell again into the hands of the Romans, and became of consequence as a naval station. Its port is noticed by Livy (27, 4), and it is classed by that historian with those colonies which were re-",
+   "c2s3": "quired to furnish sailors and stores for the Roman fleet (27, 38). It is styled “''splendidus locus''” by Valerius Maximus, who relates a remarkable trial which took place there (8, 1, 13). From Tacitus we learn that it was a municipium (''Hist.'', 4, 5); and the efforts made by the parties of Vitellius and Vespasian to obtain possession of this place, sufficiently prove that it was then looked upon as a very important post. (''Hist.'', 3, 76, ''seqq.'') The Emperor Galba was born at a village near Terracina. (''Cramer’s Anc. Italy'', vol. 2, p. 100.)\n\n{{sc|Tertulliānus}}, J. {{sc|Septimius Florens}}, a celebrated Christian writer, born at Carthage about the middle of the second century, and considered the most early Latin father extant. He was originally a pagan, but afterward embraced Christianity, of which he became an able advocate by his writings, which showed that he was possessed of a lively imagination, impetuous eloquence, elevated style, and strength of reasoning. It is not known at what period of life he became a Christian. He himself informs us that he was",
+   "c2s4": "originally a pagan, and of corrupt morals; but the latter phrase must necessarily be taken in a mild sense, with reference to one who practised such rigid morality as Tertullian subsequently did. It is probable that before his conversion he taught rhetoric, and followed the profession of an advocate; at least, his works show a great acquaintance with the principles of law. He became priest at Carthage, or, according to the vulgar opinion, at Rome. He soon, however, separated from the Catholic Church to throw himself into the errors of the Montanists, who, exaggerating Christian purity, regarded as a sin all participation in the pleasures of the world, all communication with individuals attached to idolatry, and even the study of the sciences of the day. St. Jerome says that the envy and the calumnies of the Roman clergy against Tertullian was the occasion of this step on his part; and from this remark some have concluded, though without sufficient grounds, that he was expelled from the Church of Rome by the intolerant",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14766,
+    "output_tokens": 3703,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|TER||TER}}</noinclude>{{nop}}{{sc|Tergeste}}, a city of Venetia, in the territory of the Carni, now ''Trieste.'' It was situate at the northeastern extremity of the Sinus Tergestinus. In Strabo we find it sometimes called Tergesta, or Tergestæ in the plural. (''Strab.'', 314.) The Greeks knew it by the name of Tergestrum. (''Artemid.'', ''ap. Steph. Byz.''—''Dionys. Perieg.'', v. 384.) It suffered severely, on one occasion, from a sudden incursion of the Iapydes. (''Appian, B. Ill.'', 18.—''Strabo'', 207.)\n\n{{sc|Terīna}}, a town of the Bruttii, on the coast of the Mare Tyrrhenum. It is now ''St. Euphemia.'' The adjacent bay was called Sinus Terinæus. The earliest writers who have noticed this place are Scylax (''Periplus'', p. 5) and Lycophron. Strabo informs us that it was destroyed by Hannibal, when he found that he could no longer retain it. It was probably restored at a later period, as we find it named by Pliny and Ptolemy. (''Cramer’s Anc. Greece'', vol. 2, p. 416.)\n\n{{sc|Termĭlæ}}. ''Vid.'' Lycia.\n\n{{sc|Terminalĭa}}, an annual festival at Rome, observed in honour of the god Terminus, in the month of February. It was then usual for peasants to assemble near the principal landmarks which separated their fields, and, after they had crowned them with garlands and flowers, to make libations of milk and wine, and to sacrifice a lamb or a young pig. This festival was originally established by Numa; and though at first it was forbidden to shed the blood of victims, yet, in process of time, landmarks were plentifully sprinkled with it. (''Ovid'', ''Fast.'', 2, 641.)\n\n{{sc|Termĭnus}}, a divinity at Rome, who was supposed to preside over boundaries. His worship was first introduced at Rome by Numa, who persuaded his subjects that the limits of their lands were under the immediate care and superintendence of Heaven. His temple was on the Tarpeian rock, and he was represented with a human head, without feet or arms, to intimate that he never moved, wherever he was. It is said that when Tarquin the Proud wished to build a temple on the Tarpeian rock to Jupiter, the god Terminus alone refused to give way. (''Ovid'', ''Fast.'', 2, 641.—''Plut.'', ''Vit. Num.'')\n\n{{sc|Terpander}}, a lyric poet and musician of Lesbos, 670 B.C., whose date is determined by his appearance in the mother-country of Greece: of his early life in Lesbos nothing is known. The first account of him describes him in Peloponnesus, which at that time surpassed the rest of Greece in political power, in well-ordered governments, and probably also in mental cultivation. It is one of the most certain dates of ancient chronology, that, in the 26th Olympiad (B.C. 676), musical contests were first introduced at the feast of Apollo Carneius, and at their first celebration Terpander was crowned victor. He was also victor four successive times in the musical contest at the Pythian temple of Delphi. In Lacedæmon, whose citizens, from the earliest times, had been distinguished for their love of music and dancing, the first scientific cultivation of music was ascribed to Terpander (''Plut.'', ''de Mus.'', c. 9); and a record of the precise time had been preserved, probably in the registers of public games. Hence it appears that Terpander was a younger contemporary of Callinus and Archilochus; so that the dispute among the ancients, whether Terpander or Archilochus were the older, must probably be decided by supposing them to have lived about the same time. At the head of all the inventions of Terpander stands the seven-stringed cithara. The only accompaniment for the voice used by the early Greeks was a four-stringed cithara, the ''tetrachord;'' and this instrument had been so generally used, and held in such repute, that the whole system of music was founded upon the tetrachord. Terpander was the first who added three strings to this instrument, as he himself testifies in two extant verses. (''Euclid'', ''Introd. Harm.'', p. 19.—For some remarks on Terpander’s invention, and on the Greek musical scale generally, consult ''Müller'', ''Hist. Gr. Lit.'', p. 151, ''seqq.'')\n\n{{sc|Terpsichŏre}}, one of the Muses, daughter of Jupiter and Mnemosyne. She presided over dancing, of which she was reckoned the inventress, and in which, as her name intimates, she took delight (from τέρπω, “''to delight'',” and χορός, a ''chorus'' or ''dance''). To her was sometimes ascribed the invention of the cithara, and not to Mercury. She is represented like a young virgin crowned with laurel, and holding in her hand a musical instrument. (''Juv.'', ''Sat.'', 7, 35.)\n\n{{sc|Terra}}, one of the most ancient deities in classical mythology, wife of Uranus, and mother of Oceanus, the Titans, Cyclopes, Giants, Thea, Rhea, Themis, Phœbe, Tethys, and Mnemosyne. (''Vid.'' Ops, and Tellus.)\n\n{{sc|Terracīna}}, a city of Latium, called also Anxur, situate on the seacoast, in a northeastern direction from the Circeian Promontory. Anxur was probably its Volscian name. (''Vid.'' Anxur.) We learn from Horace (''Sat.'', 1, 5, 25) that this city stood on the lofty rock at the foot of which the modern ''Terracina'' is situated. According to Strabo (233), it was first named Trachina, a Greek appellation indicative of the ruggedness of its situation. Ovid calls it Trachas. (''Met.'', 15, 717.) In Dionysius it is written Ταῤῥακήνα. With the generality of Latin writers it is, however, called Tarracina (''Mela'', 2, 4), and sometimes, in the plural, Tarracinæ. (''Liv.'', 4, 59.) The Romans took this place after a siege of short duration, when it was given up to plunder. (''Liv.'', ''l. c.'') It was, however, retaken by the Volsci, who surprised the garrison. (''Liv.'', 5, 8.) It subsequently fell again into the hands of the Romans, and became of consequence as a naval station. Its port is noticed by Livy (27, 4), and it is classed by that historian with those colonies which were required to furnish sailors and stores for the Roman fleet (27, 38). It is styled “''splendidus locus''” by Valerius Maximus, who relates a remarkable trial which took place there (8, 1, 13). From Tacitus we learn that it was a municipium (''Hist.'', 4, 5); and the efforts made by the parties of Vitellius and Vespasian to obtain possession of this place, sufficiently prove that it was then looked upon as a very important post. (''Hist.'', 3, 76, ''seqq.'') The Emperor Galba was born at a village near Terracina. (''Cramer’s Anc. Italy'', vol. 2, p. 100.)\n\n{{sc|Tertulliānus}}, J. {{sc|Septimius Florens}}, a celebrated Christian writer, born at Carthage about the middle of the second century, and considered the most early Latin father extant. He was originally a pagan, but afterward embraced Christianity, of which he became an able advocate by his writings, which showed that he was possessed of a lively imagination, impetuous eloquence, elevated style, and strength of reasoning. It is not known at what period of life he became a Christian. He himself informs us that he was originally a pagan, and of corrupt morals; but the latter phrase must necessarily be taken in a mild sense, with reference to one who practised such rigid morality as Tertullian subsequently did. It is probable that before his conversion he taught rhetoric, and followed the profession of an advocate; at least, his works show a great acquaintance with the principles of law. He became priest at Carthage, or, according to the vulgar opinion, at Rome. He soon, however, separated from the Catholic Church to throw himself into the errors of the Montanists, who, exaggerating Christian purity, regarded as a sin all participation in the pleasures of the world, all communication with individuals attached to idolatry, and even the study of the sciences of the day. St. Jerome says that the envy and the calumnies of the Roman clergy against Tertullian was the occasion of this step on his part; and from this remark some have concluded, though without sufficient grounds, that he was expelled from the Church of Rome by the intolerant<noinclude><references/></noinclude>"
+}

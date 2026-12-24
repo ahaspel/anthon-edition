@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1299,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1298",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1298",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1311,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2531,
+     183
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     158,
+     1336,
+     1225
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1225,
+     1330,
+     2314
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2314,
+     1326,
+     3339
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3339,
+     1328,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1323,
+     183,
+     2531,
+     966
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1321,
+     966,
+     2531,
+     1341
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1318,
+     1341,
+     2531,
+     2420
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     2420,
+     2531,
+     3487
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     3487,
+     2531,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TACITUS.||TACITUS.}}",
+   "c1s1": "second consulship of Trajan is mentioned in the tract (c. 37), and that was A.U.C. 851, in conjunction with Nerva, who died before the end of January. It is therefore certain that the description of Germany saw the light in the course of that year.—In this treatise but little reliance can be placed on the geographical notices of Tacitus, which are very defective. His remarks on the manners, usages, and political institutions of this people are, on the other hand, peculiarly valuable. The historian is supposed by the best critics to have derived his principal information relative to the Germans from persons who had served against them, and, in particular, from Virginius Rufus, who, as we learn from the Letters of Pliny, was the friend of Tacitus. The great work, also, of the elder Pliny on Germany, now lost, must have been an important aid. As to the object of the historian in composing this work, some have even gone so far as to suppose that his sole intention was to satirize the corrupt mor-",
+   "c1s2": "als of his contemporaries, by holding forth to view an ideal and highly-coloured picture of barbarian virtue. According to these same writers, his object was to bring back his countrymen to their ancient simplicity of manners, and thus oppose an effectual barrier to those enemies who menaced the safety of their descendants. But a perusal of the work in question destroys all this fanciful hypothesis. The analogy between many of the rude manners of the early Germans and those of the aborigines of North America at once stamps the work with the seal of truth. What if Tacitus dwells with a certain predilection upon the simple manners of Germany? It surely is natural in one who had become disgusted with the excesses of Italy. We are not to suppose, however, that this work of Tacitus is free from errors. The very manner in which he acquired his information on this subject must have led to misconceptions and mistakes. Religious prejudices also served occasionally to mislead the historian, who beheld the traces of Greek and Roman mytholo-",
+   "c1s3": "gy even in the North.—The friendship that subsisted between Tacitus and the younger Pliny is well known. It was founded on the consonance of their studies and their virtues. They were both convinced that a striking picture of former tyranny ought to be placed in contrast to the felicity of the times that succeeded. Pliny acted up to his own idea of this in the panegyric on Trajan, where we find a vein of satire against Domitian running throughout the whole piece. It appears in his letters that he had some thoughts of writing a history on the same principle; but he had not resolution to undertake that arduous task. Tacitus had more vigour of mind; he thought more intensely, and with deeper penetration than his friend. We find that he had formed, at an early period, the plan of his History, and resolved to execute it in order to show the horrors of slavery, and the debasement of the Roman people through the whole of Domitian’s reign. (''Vit. Agr.'', c. 3.) He did not, however, though em-",
+   "c1s4": "ployed in a great and important work, renounce immediately all his practice in the forum, but continued to be employed there until the trial of Marius Priscus, who had been proconsul of Africa, and stood impeached before the senate at the suit of the province. Priscus had presented a memorial, praying to be tried by a commission of select judges. Tacitus and Pliny, by the special appointment of the fathers, were advocates on the part of the Africans. They thought it their duty to inform the house that the crimes alleged against Priscus were of too atrocious a nature to fall within the cognizance of an inferior court. The case was therefore heard at an adjourned meeting of the senate, and the eloquence of Pliny and Tacitus, but more particularly of the latter, succeeded in establishing the guilt of the accused. The senate concluded the business with a declaration that Tacitus and Pliny had executed the trust reposed in them to the full sat-",
+   "c2s1": "isfaction of the house. The cause was tried A.U.C. 853, in the third year of Trajan’s reign. From that time Tacitus dedicated himself altogether to his History. Pliny informs us (''Ep.'', 4, 13), that our author was frequented by a number of visiters, who admired his genius, and for that reason went in crowds to his levée. From that conflux of men of letters Tacitus could not fail to gain the best information. Pliny sent a full detail of all the circumstances attending the death of his uncle, the elder Pliny, who lost his life in the eruption of Vesuvius, in order that an exact relation of that event might be transmitted to posterity.—Trajan reigned nineteen years. He died suddenly in Cilicia, A.U.C. 870, A.D. 117. The exact time",
+   "c2s2": "when Tacitus published his History is uncertain, but it was in some period of Trajan’s reign. He was resolved to send his work into the world in that happy age when he could think with freedom, and what he thought he could publish with perfect security. (''Hist.'', 1, 1.) He began from the accession of Galba, A.U.C. 822, and followed down the thread of his nar-",
+   "c2s3": "rative to the death of Domitian, in the year 849; the whole comprising a period of seven-and-twenty years, full of important events and sudden revolutions, in which the prætorian bands, the armies in Germany, and the legions in Syria claimed a right to raise whom they thought proper to the imperial seat, without any regard for the authority of the senate. Such was the subject Tacitus had before him. The summary view which he has given of those disastrous times is the most awful picture of civil commotion and the wild distraction of a frantic people. It is not exactly known into how many books the work was divided. Vossius makes the number no less than thirty; but, to the great loss of the literary world, we have only the first four books, and the commencement of the fifth. The work must have been a large one, if we may judge from the portion that has reached us, since this contains the transactions of little more than a single year. The reign of Titus, “the delight of human kind,” is totally lost, and Domitian has esca-",
+   "c2s4": "ped the vengeance of the historian’s pen. The History being finished, Tacitus did not think that he had completed his portraiture of slavery. He went back to Tiberius, who left a model of tyranny for his successors. This second work he called by the name of Annals. It included a period of four-and-fifty years, from the year 767 to the death of Nero in 821. During the period embraced by the History the whole empire was convulsed, and the author had to arrange the operations of armies in Germany, Batavia, Gaul, Italy, and Judæa, all in motion almost at the same time. This was not the case in the Annals. The Roman world was in a state of general tranquillity, and the history of domestic transactions was to supply Tacitus with materials. The author has given us, with his usual brevity, the true characters of this part of his work. “The detail,” he says, “into which he was obliged to enter, while it gave lessons of prudence, was in danger of being dry and unentertaining. In other histories, the operations of armies, the situation of",
+   "c2s5": "countries, the events of war, and the exploits of illustrious generals awaken curiosity and expand the imagination. We have nothing before us but acts of despotism, continual accusations, the treachery of friends, the ruin of innocence, and trial after trial, always ending in the same catastrophe. Events like these will give to the work a tedious uniformity, without an object to enliven attention, without an incident to prevent satiety.” (''Ann'', 4, 33.) But the genius of Tacitus surmounted every difficulty. He was able to keep attention awake, to please the imagination, and enlighten the understanding. The style of the Annals differs from that of the History, which required stately periods, pomp of expression, and harmonious sentences. The Annals are written in a strain more subdued and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14968,
+    "output_tokens": 2733,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TACITUS.||TACITUS.}}</noinclude>second consulship of Trajan is mentioned in the tract (c. 37), and that was A.U.C. 851, in conjunction with Nerva, who died before the end of January. It is therefore certain that the description of Germany saw the light in the course of that year.—In this treatise but little reliance can be placed on the geographical notices of Tacitus, which are very defective. His remarks on the manners, usages, and political institutions of this people are, on the other hand, peculiarly valuable. The historian is supposed by the best critics to have derived his principal information relative to the Germans from persons who had served against them, and, in particular, from Virginius Rufus, who, as we learn from the Letters of Pliny, was the friend of Tacitus. The great work, also, of the elder Pliny on Germany, now lost, must have been an important aid. As to the object of the historian in composing this work, some have even gone so far as to suppose that his sole intention was to satirize the corrupt morals of his contemporaries, by holding forth to view an ideal and highly-coloured picture of barbarian virtue. According to these same writers, his object was to bring back his countrymen to their ancient simplicity of manners, and thus oppose an effectual barrier to those enemies who menaced the safety of their descendants. But a perusal of the work in question destroys all this fanciful hypothesis. The analogy between many of the rude manners of the early Germans and those of the aborigines of North America at once stamps the work with the seal of truth. What if Tacitus dwells with a certain predilection upon the simple manners of Germany? It surely is natural in one who had become disgusted with the excesses of Italy. We are not to suppose, however, that this work of Tacitus is free from errors. The very manner in which he acquired his information on this subject must have led to misconceptions and mistakes. Religious prejudices also served occasionally to mislead the historian, who beheld the traces of Greek and Roman mythology even in the North.—The friendship that subsisted between Tacitus and the younger Pliny is well known. It was founded on the consonance of their studies and their virtues. They were both convinced that a striking picture of former tyranny ought to be placed in contrast to the felicity of the times that succeeded. Pliny acted up to his own idea of this in the panegyric on Trajan, where we find a vein of satire against Domitian running throughout the whole piece. It appears in his letters that he had some thoughts of writing a history on the same principle; but he had not resolution to undertake that arduous task. Tacitus had more vigour of mind; he thought more intensely, and with deeper penetration than his friend. We find that he had formed, at an early period, the plan of his History, and resolved to execute it in order to show the horrors of slavery, and the debasement of the Roman people through the whole of Domitian’s reign. (''Vit. Agr.'', c. 3.) He did not, however, though employed in a great and important work, renounce immediately all his practice in the forum, but continued to be employed there until the trial of Marius Priscus, who had been proconsul of Africa, and stood impeached before the senate at the suit of the province. Priscus had presented a memorial, praying to be tried by a commission of select judges. Tacitus and Pliny, by the special appointment of the fathers, were advocates on the part of the Africans. They thought it their duty to inform the house that the crimes alleged against Priscus were of too atrocious a nature to fall within the cognizance of an inferior court. The case was therefore heard at an adjourned meeting of the senate, and the eloquence of Pliny and Tacitus, but more particularly of the latter, succeeded in establishing the guilt of the accused. The senate concluded the business with a declaration that Tacitus and Pliny had executed the trust reposed in them to the full satisfaction of the house. The cause was tried A.U.C. 853, in the third year of Trajan’s reign. From that time Tacitus dedicated himself altogether to his History. Pliny informs us (''Ep.'', 4, 13), that our author was frequented by a number of visiters, who admired his genius, and for that reason went in crowds to his levée. From that conflux of men of letters Tacitus could not fail to gain the best information. Pliny sent a full detail of all the circumstances attending the death of his uncle, the elder Pliny, who lost his life in the eruption of Vesuvius, in order that an exact relation of that event might be transmitted to posterity.—Trajan reigned nineteen years. He died suddenly in Cilicia, A.U.C. 870, A.D. 117. The exact time when Tacitus published his History is uncertain, but it was in some period of Trajan’s reign. He was resolved to send his work into the world in that happy age when he could think with freedom, and what he thought he could publish with perfect security. (''Hist.'', 1, 1.) He began from the accession of Galba, A.U.C. 822, and followed down the thread of his narrative to the death of Domitian, in the year 849; the whole comprising a period of seven-and-twenty years, full of important events and sudden revolutions, in which the prætorian bands, the armies in Germany, and the legions in Syria claimed a right to raise whom they thought proper to the imperial seat, without any regard for the authority of the senate. Such was the subject Tacitus had before him. The summary view which he has given of those disastrous times is the most awful picture of civil commotion and the wild distraction of a frantic people. It is not exactly known into how many books the work was divided. Vossius makes the number no less than thirty; but, to the great loss of the literary world, we have only the first four books, and the commencement of the fifth. The work must have been a large one, if we may judge from the portion that has reached us, since this contains the transactions of little more than a single year. The reign of Titus, “the delight of human kind,” is totally lost, and Domitian has escaped the vengeance of the historian’s pen. The History being finished, Tacitus did not think that he had completed his portraiture of slavery. He went back to Tiberius, who left a model of tyranny for his successors. This second work he called by the name of Annals. It included a period of four-and-fifty years, from the year 767 to the death of Nero in 821. During the period embraced by the History the whole empire was convulsed, and the author had to arrange the operations of armies in Germany, Batavia, Gaul, Italy, and Judæa, all in motion almost at the same time. This was not the case in the Annals. The Roman world was in a state of general tranquillity, and the history of domestic transactions was to supply Tacitus with materials. The author has given us, with his usual brevity, the true characters of this part of his work. “The detail,” he says, “into which he was obliged to enter, while it gave lessons of prudence, was in danger of being dry and unentertaining. In other histories, the operations of armies, the situation of countries, the events of war, and the exploits of illustrious generals awaken curiosity and expand the imagination. We have nothing before us but acts of despotism, continual accusations, the treachery of friends, the ruin of innocence, and trial after trial, always ending in the same catastrophe. Events like these will give to the work a tedious uniformity, without an object to enliven attention, without an incident to prevent satiety.” (''Ann'', 4, 33.) But the genius of Tacitus surmounted every difficulty. He was able to keep attention awake, to please the imagination, and enlighten the understanding. The style of the Annals differs from that of the History, which required stately periods, pomp of expression, and harmonious sentences. The Annals are written in a strain more subdued and<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1231,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1230",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1230",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1310,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2525,
+     209
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     206,
+     1326,
+     888
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     888,
+     1325,
+     1695
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1695,
+     1325,
+     2555
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2555,
+     1325,
+     3469
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3469,
+     1325,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1317,
+     209,
+     2525,
+     1213
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     1213,
+     2525,
+     2234
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     2234,
+     2525,
+     2932
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     2932,
+     2525,
+     3736
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     3736,
+     2525,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SENECA.||SEN}}",
+   "c1s1": "er, a young man of great promise. It contains some fine passages, but is unworthy of coming from the pen of Seneca, on account of the gross flattery with which it abounds. Diderot, in his Essay on the Life of Seneca, has attacked the authenticity of the work, and Ruhkopf, one of the latest editors of Seneca, has followed in the same path.—4. ''De Consolatione, ad Marciam.'' Another consolatory epistle to a friend who had lost her son. It is a touching and eloquent piece, and was written under Claudius, after the return of Seneca from exile.—5. ''De Providentia, sive quare bonis viris mala accidant, cum sit Providentia,'' “On",
+   "c1s2": "Providence, or why, if there be a superintending Providence, evils happen to the good!” It is not a general dissertation on Providence, but merely an attempt to justify Providence, and refute the cavils and murmurs of the discontented. The piece ends with recommending suicide to the unfortunate as their last refuge! It was written under the reign of Nero, and forms part of a complete treatise on ethics, of which Seneca speaks in his letters.—6. ''De Animi tranquillitate'', “On Serenity of Mind.” This work, written soon after the return of Seneca to Rome, has not the usual form of his productions. It is preceded by a letter of Annæus Serenus, in which that friend depicts to Seneca the disquietude, and disgust of life, which torment him, and requests his advice. Seneca",
+   "c1s3": "replies, and shows the mode in which this mental malady may be combated.—7. ''De Constantia sapientis, sive quod in sapientem non cadit injuria'', “Of the firmness of the sage, or proof that the wise man can suffer no injury.” This work is based on the principles and paradoxes of the porch. It is addressed to Annæus Serenus.—8. ''De Clementia'', “On Clemency.” Addressed to Nero. It was in three books, and was composed during the second year of the prince’s reign. The subject is rather the mild administration of government. A great part of the second, and the third book, are lost.—The diction in this work is simpler and nobler than in the other works of Seneca.—9. ''De Brevitate vitæ'', “On the shortness of life.” Addressed to Paulinus, the father, or else the brother of Seneca’s second wife, and who filled",
+   "c1s4": "the station of ''Præfectus Annonæ.'' Seneca recommends him to renounce his public employments in a spirit directly contrary to that in which he urges Serenus to engage in public affairs. These contradictions sometimes occur in the works of Seneca.—10. ''De Vita Beata,'' “On a Happy Life.” Addressed to Gallio, the brother of Seneca.—11. ''De Otio aut secessu sapientis,'' “On the Leisure or Retirement of the Sage.” The first twenty-seven chapters are wanting. Some critics believe that it formed part of the preceding.—12. ''De Beneficiis,'' “On Benefits.” In seven books. Seneca treats, in this fine work, of the manner of conferring benefits, and the duty of him who receives them, and collaterally of gratitude and ingratitude. It was written at the close of Seneca’s life, when he had retired from the court of Nero to the solitude of his villa.—13. One hundred and",
+   "c1s5": "twenty-four letters, addressed to Lucilius Junior. Though Seneca has given to these pieces an epistolary form, they are rather moral treatises on various subjects. We find in them many excellent maxims, and a real treasure of practical philosophy. They were written during the later years of Seneca, after his retirement from court.—14. Ἀποκολοκύνθωσις, “The Metamorphosis into a Gourd.” A Varronian Satire, directed against the Emperor Claudius. It is unworthy a philosopher like Seneca, and in very bad taste.—15. ''Naturalium Quæstionum libri'' vii., “Seven books of Questions on Nature.” Independently of the importance of the subjects discussed, the work has the accidental merit of making us acquainted with the point to which the ancients carried their scientific researches without the aid of instruments. In some",
+   "c2s1": "cases it will be found that they have anticipated modern discoveries. “The theory of earthquakes,” says Humboldt, “as given by Seneca, contains the germe of all that has been stated in our own times concerning the action of elastic vapours enclosed in the interior of the globe.” (''Voyage aux contrées équinoxiales'', vol. 1, p. 313, ''ed.'' 4to.)—We have also, in the early editions, ''fourteen letters of Seneca to St. Paul'', or of the apostle to the philosopher, which were at one time received as genuine, but are now regarded as spurious. And yet St. Jerome and St. Augustine cite them, without expressing the least doubt as to their authenticity. It may be remarked, moreover, that an old tradition in the church makes an intimate friendship to have subsisted between St. Paul and Seneca. This tradition can scarcely be regarded as mere fable, and derives considerable support from the singular resemblance that has been found to exist be-",
+   "c2s2": "tween many passages from the writings of these distinguished men. (Consult ''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p, 446, ''seqq.'') Neither is there anything improbable in this tradition as regards the time. The apostle is supposed to have arrived in Rome in the spring of 61 A.D. The prætorian prefect allowed him to occupy a separate dwelling, with a soldier for a guard. This prefect was Burrhus, the friend of Seneca; and the latter, it is very natural to suppose, heard of the new-comer through him. Seneca, indeed, may have received some information respecting the apostle at an earlier period; for the proprætor of Achaia, before whom St. Paul was brought at Corinth, was Seneca’s own brother, who, having passed by adoption into another family, had taken the name of Junius Annæus Gallio. The Roman governor could hardly fail to make some mention of the apostle in his letters home.—There are also some tragedies ascribed to Seneca. Quintilian supposes that the ''Medea'' is his",
+   "c2s3": "composition; while, according to others, the ''Troades'' and the ''Hippolytus'' were also written by him, and the ''Agamemnon'', ''Hercules Furens'', ''Thyestes'', and ''Hercules in Œta'', were composed by his father. Lipsius has imagined that the Medea, which he regards as the best of these tragedies, was written by Seneca the philosopher, and that the rest were the productions of another of the same name, who lived in the time of Trajan. Most critics, following the first part of the hypothesis of Lipsius, assign the ''Medea'' to Seneca, but they likewise ascribe to him the ''Hippolytus'', ''Agamemnon'', and ''Troades''; and some of them give this latter piece the preference to the ''Medea''. The",
+   "c2s4": "remaining tragedies they consider to be the productions of various writers, appended to the tragedies of Seneca by editors or copyists. As to these compositions, it is hardly possible to find a really good tragedy among them. All, even the ''Medea'', are defective in plan and in the management of the piece; they are all barren of action and full of declamation. We find in them, it is true, occasional bold thoughts, and expressions approaching the sublime, but they are often misplaced. They are modelled after the Greek tragedies, but are very far from being good copies, and are generally fatiguing by reason of the exaggeration and emphatic tone which reign throughout. The best editions of Seneca are, that of Lipsius, ''Antv'', 1652, fol. (the best of his five); that ''cum notis variorum'',",
+   "c2s5": "printed at Amsterdam, 1672, 3 vols. 8vo; that of Ruhkopf, ''Lips.'', 1797–1811, 5 vols. 8vo; of the philosophical works, that of Bouillet, ''Paris'', 1827–30, 5 vols. 8vo, forming part of the collection of Lemaire. The best editions of the tragedies separately are, that of Gronovius, ''Lugd. Bat.'', 1661, 8vo; that of Baden, ''Lips.'', 1821, 8vo, 2 vols.; and that of Pierrot, ''Paris'', 1829–32, 3 vols. 8vo, forming part of Lemaire’s collection.\n\n{{sc|Senŏnes}}, I. a nation of Gallia Transalpina, who, under the conduct of Brennus, invaded Italy and pil-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14808,
+    "output_tokens": 3202,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SENECA.||SEN}}</noinclude>er, a young man of great promise. It contains some fine passages, but is unworthy of coming from the pen of Seneca, on account of the gross flattery with which it abounds. Diderot, in his Essay on the Life of Seneca, has attacked the authenticity of the work, and Ruhkopf, one of the latest editors of Seneca, has followed in the same path.—4. ''De Consolatione, ad Marciam.'' Another consolatory epistle to a friend who had lost her son. It is a touching and eloquent piece, and was written under Claudius, after the return of Seneca from exile.—5. ''De Providentia, sive quare bonis viris mala accidant, cum sit Providentia,'' “On Providence, or why, if there be a superintending Providence, evils happen to the good!” It is not a general dissertation on Providence, but merely an attempt to justify Providence, and refute the cavils and murmurs of the discontented. The piece ends with recommending suicide to the unfortunate as their last refuge! It was written under the reign of Nero, and forms part of a complete treatise on ethics, of which Seneca speaks in his letters.—6. ''De Animi tranquillitate'', “On Serenity of Mind.” This work, written soon after the return of Seneca to Rome, has not the usual form of his productions. It is preceded by a letter of Annæus Serenus, in which that friend depicts to Seneca the disquietude, and disgust of life, which torment him, and requests his advice. Seneca replies, and shows the mode in which this mental malady may be combated.—7. ''De Constantia sapientis, sive quod in sapientem non cadit injuria'', “Of the firmness of the sage, or proof that the wise man can suffer no injury.” This work is based on the principles and paradoxes of the porch. It is addressed to Annæus Serenus.—8. ''De Clementia'', “On Clemency.” Addressed to Nero. It was in three books, and was composed during the second year of the prince’s reign. The subject is rather the mild administration of government. A great part of the second, and the third book, are lost.—The diction in this work is simpler and nobler than in the other works of Seneca.—9. ''De Brevitate vitæ'', “On the shortness of life.” Addressed to Paulinus, the father, or else the brother of Seneca’s second wife, and who filled the station of ''Præfectus Annonæ.'' Seneca recommends him to renounce his public employments in a spirit directly contrary to that in which he urges Serenus to engage in public affairs. These contradictions sometimes occur in the works of Seneca.—10. ''De Vita Beata,'' “On a Happy Life.” Addressed to Gallio, the brother of Seneca.—11. ''De Otio aut secessu sapientis,'' “On the Leisure or Retirement of the Sage.” The first twenty-seven chapters are wanting. Some critics believe that it formed part of the preceding.—12. ''De Beneficiis,'' “On Benefits.” In seven books. Seneca treats, in this fine work, of the manner of conferring benefits, and the duty of him who receives them, and collaterally of gratitude and ingratitude. It was written at the close of Seneca’s life, when he had retired from the court of Nero to the solitude of his villa.—13. One hundred and twenty-four letters, addressed to Lucilius Junior. Though Seneca has given to these pieces an epistolary form, they are rather moral treatises on various subjects. We find in them many excellent maxims, and a real treasure of practical philosophy. They were written during the later years of Seneca, after his retirement from court.—14. Ἀποκολοκύνθωσις, “The Metamorphosis into a Gourd.” A Varronian Satire, directed against the Emperor Claudius. It is unworthy a philosopher like Seneca, and in very bad taste.—15. ''Naturalium Quæstionum libri'' vii., “Seven books of Questions on Nature.” Independently of the importance of the subjects discussed, the work has the accidental merit of making us acquainted with the point to which the ancients carried their scientific researches without the aid of instruments. In some cases it will be found that they have anticipated modern discoveries. “The theory of earthquakes,” says Humboldt, “as given by Seneca, contains the germe of all that has been stated in our own times concerning the action of elastic vapours enclosed in the interior of the globe.” (''Voyage aux contrées équinoxiales'', vol. 1, p. 313, ''ed.'' 4to.)—We have also, in the early editions, ''fourteen letters of Seneca to St. Paul'', or of the apostle to the philosopher, which were at one time received as genuine, but are now regarded as spurious. And yet St. Jerome and St. Augustine cite them, without expressing the least doubt as to their authenticity. It may be remarked, moreover, that an old tradition in the church makes an intimate friendship to have subsisted between St. Paul and Seneca. This tradition can scarcely be regarded as mere fable, and derives considerable support from the singular resemblance that has been found to exist between many passages from the writings of these distinguished men. (Consult ''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p, 446, ''seqq.'') Neither is there anything improbable in this tradition as regards the time. The apostle is supposed to have arrived in Rome in the spring of 61 A.D. The prætorian prefect allowed him to occupy a separate dwelling, with a soldier for a guard. This prefect was Burrhus, the friend of Seneca; and the latter, it is very natural to suppose, heard of the new-comer through him. Seneca, indeed, may have received some information respecting the apostle at an earlier period; for the proprætor of Achaia, before whom St. Paul was brought at Corinth, was Seneca’s own brother, who, having passed by adoption into another family, had taken the name of Junius Annæus Gallio. The Roman governor could hardly fail to make some mention of the apostle in his letters home.—There are also some tragedies ascribed to Seneca. Quintilian supposes that the ''Medea'' is his composition; while, according to others, the ''Troades'' and the ''Hippolytus'' were also written by him, and the ''Agamemnon'', ''Hercules Furens'', ''Thyestes'', and ''Hercules in Œta'', were composed by his father. Lipsius has imagined that the Medea, which he regards as the best of these tragedies, was written by Seneca the philosopher, and that the rest were the productions of another of the same name, who lived in the time of Trajan. Most critics, following the first part of the hypothesis of Lipsius, assign the ''Medea'' to Seneca, but they likewise ascribe to him the ''Hippolytus'', ''Agamemnon'', and ''Troades''; and some of them give this latter piece the preference to the ''Medea''. The remaining tragedies they consider to be the productions of various writers, appended to the tragedies of Seneca by editors or copyists. As to these compositions, it is hardly possible to find a really good tragedy among them. All, even the ''Medea'', are defective in plan and in the management of the piece; they are all barren of action and full of declamation. We find in them, it is true, occasional bold thoughts, and expressions approaching the sublime, but they are often misplaced. They are modelled after the Greek tragedies, but are very far from being good copies, and are generally fatiguing by reason of the exaggeration and emphatic tone which reign throughout. The best editions of Seneca are, that of Lipsius, ''Antv'', 1652, fol. (the best of his five); that ''cum notis variorum'', printed at Amsterdam, 1672, 3 vols. 8vo; that of Ruhkopf, ''Lips.'', 1797–1811, 5 vols. 8vo; of the philosophical works, that of Bouillet, ''Paris'', 1827–30, 5 vols. 8vo, forming part of the collection of Lemaire. The best editions of the tragedies separately are, that of Gronovius, ''Lugd. Bat.'', 1661, 8vo; that of Baden, ''Lips.'', 1821, 8vo, 2 vols.; and that of Pierrot, ''Paris'', 1829–32, 3 vols. 8vo, forming part of Lemaire’s collection.\n\n{{sc|Senŏnes}}, I. a nation of Gallia Transalpina, who, under the conduct of Brennus, invaded Italy and pil-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1280,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1279",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1279",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1282,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     179,
+     97,
+     2690,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     174,
+     1486,
+     1174
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     1174,
+     1483,
+     2261
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     2261,
+     1479,
+     3281
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     179,
+     3281,
+     1477,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1475,
+     184,
+     2690,
+     1230
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1472,
+     1230,
+     2690,
+     2041
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1467,
+     2041,
+     2690,
+     3120
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1467,
+     3120,
+     2690,
+     3334
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1467,
+     3334,
+     2690,
+     4359
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|STO||STR}}",
+   "c1s1": "discourses. On moral topics Stilpo is said to have taught, that the highest felicity consists in a mind free from the dominion of passion, a doctrine similar to that of the Stoics. (''Enfield’s History of Philosophy'', vol. 1, p. 202.)\n\n{{sc|Stobæus}}, Joannes, a native of Stobi, in Macedonia, whence his name Stobæus. The particulars of his life are unknown, and we are even ignorant of the age in which he lived. All that can be said of his era is, that he was subsequent to Hierocles of Alexandrea, since he has left us extracts from his works; and as he cites no more recent writer, it is probable that he lived not long after him. Stobæus had read much; he had acquired the habit of reading with a pen in his hand, and of making extracts from whatever seemed to him remarkable. Having made a large collection of these extracts, he arranged them in systematic order for the use of his son, whose education seems to",
+   "c1s2": "have constituted the father’s principal employment. This was the origin of a collection in four books, which he published under the title of Ἀνθολόγιον ἐκλογῶν, ἀποφθεγμάτων, ὑποθηκῶν (“''An Anthology of Extracts, Sentences, and Precepts''”). This work has come down to us, but under a form somewhat different, and which has consequently embarrassed the commentators. We have three books of extracts made by Stobæus, but they are given in the manuscripts as two distinct works: one composed of two books, the other of a single one. The former is entitled “''Physical, Dialectic, and Moral Selections'',” the latter “''Discourses.''” There exists, however, some confusion in this respect in the manuscripts. Some, which contain merely the Eclogæ or Extracts, call them the first and second books of Stobæus, without any more particular designation. Others give both works the title of Anthology.—In the Eclogæ and Discourses, Stobæus appears to have proposed to himself two different objects. The Eclogæ form, so to speak, an his-",
+   "c1s3": "torical work, because they make us acquainted with the opinions of ancient authors on questions of a physical, speculative, and moral nature, whereas the Discourses constitute merely a moral work. It is on account of this diversity that some critics have thought that the Eclogæ never formed part of the Anthology, but originally made a separate work, and that the third and fourth books of the Anthology are lost. This hypothesis, however, seems at variance with the account that Photius gives of the Anthology of Stobæus. “The first book,” says he, “is entirely physical; the commencement of the second is strictly philosophical (λογικός), but the greater part is moral. The third and fourth books are almost entirely devoted to moral and political subjects.” It would seem from this that it is wrong to divide the extracts of Stobæus into two works, and that we possess actually, under two titles, his Anthology in four books, excepting that the copyists have united the third and fourth books into one.—",
+   "c1s4": "It is from Photius also that we learn the object which Stobæus had in view when he made these selections, for we have not the beginning of the first book, where no doubt it was stated. Stobæus had devoted this part to a eulogium on philosophy, which was followed by an historical sketch of the ancient schools, and of their doctrines in relation to geometry, music, and arithmetic: of this chapter we have only the end, in which the subject of arithmetic is treated. The object of Stobæus, according to Photius, was to erect a column which might serve as a landmark to his son Septimius during the latter’s course through life. The first book is subdivided into sixty chapters; the second contained forty-six, but we have only the first nine. The third book, or the first of the Discourses, was, in the time of Photius, composed of forty-two chapters, and the second of fifty-eight. In the manuscripts these one hundred chapters form only one book: the copyists, however, have, by their subdivis-",
+   "c2s1": "ion of some of the Discourses, made the number of chapters amount to one hundred and twenty-five, or, rather, one hundred and twenty-seven. Each chapter of the Eclogæ, and each discourse, has a particulur title, under which the author has arranged his extracts, commencing with the poets, and passing from them, in order, to orators, philosophers, physicians, &c. The source whence each extract is obtained is indicated in the margin. These extracts are drawn from more than five hundred authors, both poets and prose writers, whose works have in a great measure perished. We find here, in particular, numerous passages from the ancient comic writers.—The best edition of the Eclogæ is that of Heeren, ''Götting.'', 1792, 2 vols. (in 4) 8vo. It contains a very valuable dissertation by the editor, on the sources whence Stobæus obtained his materials. (''Commentatio de Fontibus Eclogarum Joannis Stobæi.'')—The best edition of the Discourses is that of Gaisford, under the title, ''Joannis Stobæi''",
+   "c2s2": "''Florilegium, Oxon.'', 1822, 4 vols. 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 133, ''seqq.'')\n\n{{sc|Stobi}}, a city of Macedonia, in the district of Pæonia, to the north of Edessa, and not far from the junction of the Erigonus and Axius. Livy informs us that Philip wished to found a new city in its vicinity, to be called Perses, after his eldest son (39, 54). On the conquest of Macedonia by the Romans, Stobi was made the depôt of the salt with which the Dardani were supplied from that country (45, 29). At a later period it became not only a Roman colony, but a Roman municipium, a privilege rarely conferred beyond the limits of Italy. (''Plin.'', 4, 10.—''Ulp.'', ''Dig. de Cons. lex ult.'') In the reign of Constantine, Stobi was considered as the chief town of Macedonia Secunda, or",
+   "c2s3": "Salutaris, as it was then called. (''Hierocl.'', ''Syn.'', p. 641.—''Malch.'', ''Exc. Legat.'', p. 61.) Stobi was the birthplace of Joannes Stobæus, the author of the Greek Florilegium which bears his name. The modern ''Istib'' is said to mark the site of the ancient city. (''Cramer’s Ancient Greece'', vol. 1, p. 271.—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 931.)\n\n{{sc|Stœchădes}}, islands in the Mediterranean, off the coast of Gaul, and in a southeast direction from Telo Martius or ''Toulon'', now ''Isles d’Hieres''. Strabo and Ptolemy make them five in number, but Pliny only three. They are called Prote (''Parquerolles''), Mese (''Porto Cros''), and Hypæa (''du Levant'' or ''Titan''). They are said to have their name from their being ranged on the same ''line'' (στοῖχος—''Plin.'', 3, 5.—''Mela'', 2, 7).\n\n{{sc|Stoĭci}}, a celebrated sect of philosophers, founded by Zeno of Citium. They received their name from the ''portico'' (στοά) where the philosopher delivered his lectures. This was the “Pœcile,” adorned with various",
+   "c2s4": "paintings from the pencil of Polygnotus and other eminent masters, and hence was called, by way of eminence, ''the Porch.'' An account of the Stoic doctrine will be found at the end of the article Zeno.",
+   "c2s5": "¶\n{{sc|Strabo}}, I. a Roman cognomen in the Fannian, Pompeian, and other families. It was first applied to those whose eyes were distorted, but afterward became a general name.—II. A celebrated geographer, born at Amasea in Pontus. The year of his birth is not exactly known, but it may be placed about fifty-four B.C. (''Clinton'', ''Fasti Hellenici'', pt. 2, p. 277.) He studied at Nyssa under Aristodemus, at Amisus under Tyrannion, and at Seleucia under Xenarchus. He then proceeded to Alexandrea, and attached himself first to the peripatetic Bœthus of Sidon; but Athenodorus of Tarsus eventually gained him over to the doctrines of the Porch. He then visited various parts of Asia Minor, Syria, Phœnicia, and Egypt as far as Syene and the Cataracts of the Nile. In this latter country he formed an intimate acquaintance with Ælius Gallus, the Roman governor. In the year 24 B.C. this general undertook, by order of Augustus, an expedition into"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14356,
+    "output_tokens": 3813,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|STO||STR}}</noinclude>discourses. On moral topics Stilpo is said to have taught, that the highest felicity consists in a mind free from the dominion of passion, a doctrine similar to that of the Stoics. (''Enfield’s History of Philosophy'', vol. 1, p. 202.)\n\n{{sc|Stobæus}}, Joannes, a native of Stobi, in Macedonia, whence his name Stobæus. The particulars of his life are unknown, and we are even ignorant of the age in which he lived. All that can be said of his era is, that he was subsequent to Hierocles of Alexandrea, since he has left us extracts from his works; and as he cites no more recent writer, it is probable that he lived not long after him. Stobæus had read much; he had acquired the habit of reading with a pen in his hand, and of making extracts from whatever seemed to him remarkable. Having made a large collection of these extracts, he arranged them in systematic order for the use of his son, whose education seems to have constituted the father’s principal employment. This was the origin of a collection in four books, which he published under the title of Ἀνθολόγιον ἐκλογῶν, ἀποφθεγμάτων, ὑποθηκῶν (“''An Anthology of Extracts, Sentences, and Precepts''”). This work has come down to us, but under a form somewhat different, and which has consequently embarrassed the commentators. We have three books of extracts made by Stobæus, but they are given in the manuscripts as two distinct works: one composed of two books, the other of a single one. The former is entitled “''Physical, Dialectic, and Moral Selections'',” the latter “''Discourses.''” There exists, however, some confusion in this respect in the manuscripts. Some, which contain merely the Eclogæ or Extracts, call them the first and second books of Stobæus, without any more particular designation. Others give both works the title of Anthology.—In the Eclogæ and Discourses, Stobæus appears to have proposed to himself two different objects. The Eclogæ form, so to speak, an historical work, because they make us acquainted with the opinions of ancient authors on questions of a physical, speculative, and moral nature, whereas the Discourses constitute merely a moral work. It is on account of this diversity that some critics have thought that the Eclogæ never formed part of the Anthology, but originally made a separate work, and that the third and fourth books of the Anthology are lost. This hypothesis, however, seems at variance with the account that Photius gives of the Anthology of Stobæus. “The first book,” says he, “is entirely physical; the commencement of the second is strictly philosophical (λογικός), but the greater part is moral. The third and fourth books are almost entirely devoted to moral and political subjects.” It would seem from this that it is wrong to divide the extracts of Stobæus into two works, and that we possess actually, under two titles, his Anthology in four books, excepting that the copyists have united the third and fourth books into one.— It is from Photius also that we learn the object which Stobæus had in view when he made these selections, for we have not the beginning of the first book, where no doubt it was stated. Stobæus had devoted this part to a eulogium on philosophy, which was followed by an historical sketch of the ancient schools, and of their doctrines in relation to geometry, music, and arithmetic: of this chapter we have only the end, in which the subject of arithmetic is treated. The object of Stobæus, according to Photius, was to erect a column which might serve as a landmark to his son Septimius during the latter’s course through life. The first book is subdivided into sixty chapters; the second contained forty-six, but we have only the first nine. The third book, or the first of the Discourses, was, in the time of Photius, composed of forty-two chapters, and the second of fifty-eight. In the manuscripts these one hundred chapters form only one book: the copyists, however, have, by their subdivision of some of the Discourses, made the number of chapters amount to one hundred and twenty-five, or, rather, one hundred and twenty-seven. Each chapter of the Eclogæ, and each discourse, has a particulur title, under which the author has arranged his extracts, commencing with the poets, and passing from them, in order, to orators, philosophers, physicians, &c. The source whence each extract is obtained is indicated in the margin. These extracts are drawn from more than five hundred authors, both poets and prose writers, whose works have in a great measure perished. We find here, in particular, numerous passages from the ancient comic writers.—The best edition of the Eclogæ is that of Heeren, ''Götting.'', 1792, 2 vols. (in 4) 8vo. It contains a very valuable dissertation by the editor, on the sources whence Stobæus obtained his materials. (''Commentatio de Fontibus Eclogarum Joannis Stobæi.'')—The best edition of the Discourses is that of Gaisford, under the title, ''Joannis Stobæi Florilegium, Oxon.'', 1822, 4 vols. 8vo. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 133, ''seqq.'')\n\n{{sc|Stobi}}, a city of Macedonia, in the district of Pæonia, to the north of Edessa, and not far from the junction of the Erigonus and Axius. Livy informs us that Philip wished to found a new city in its vicinity, to be called Perses, after his eldest son (39, 54). On the conquest of Macedonia by the Romans, Stobi was made the depôt of the salt with which the Dardani were supplied from that country (45, 29). At a later period it became not only a Roman colony, but a Roman municipium, a privilege rarely conferred beyond the limits of Italy. (''Plin.'', 4, 10.—''Ulp.'', ''Dig. de Cons. lex ult.'') In the reign of Constantine, Stobi was considered as the chief town of Macedonia Secunda, or Salutaris, as it was then called. (''Hierocl.'', ''Syn.'', p. 641.—''Malch.'', ''Exc. Legat.'', p. 61.) Stobi was the birthplace of Joannes Stobæus, the author of the Greek Florilegium which bears his name. The modern ''Istib'' is said to mark the site of the ancient city. (''Cramer’s Ancient Greece'', vol. 1, p. 271.—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 931.)\n\n{{sc|Stœchădes}}, islands in the Mediterranean, off the coast of Gaul, and in a southeast direction from Telo Martius or ''Toulon'', now ''Isles d’Hieres''. Strabo and Ptolemy make them five in number, but Pliny only three. They are called Prote (''Parquerolles''), Mese (''Porto Cros''), and Hypæa (''du Levant'' or ''Titan''). They are said to have their name from their being ranged on the same ''line'' (στοῖχος—''Plin.'', 3, 5.—''Mela'', 2, 7).\n\n{{sc|Stoĭci}}, a celebrated sect of philosophers, founded by Zeno of Citium. They received their name from the ''portico'' (στοά) where the philosopher delivered his lectures. This was the “Pœcile,” adorned with various paintings from the pencil of Polygnotus and other eminent masters, and hence was called, by way of eminence, ''the Porch.'' An account of the Stoic doctrine will be found at the end of the article Zeno.\n\n{{sc|Strabo}}, I. a Roman cognomen in the Fannian, Pompeian, and other families. It was first applied to those whose eyes were distorted, but afterward became a general name.—II. A celebrated geographer, born at Amasea in Pontus. The year of his birth is not exactly known, but it may be placed about fifty-four B.C. (''Clinton'', ''Fasti Hellenici'', pt. 2, p. 277.) He studied at Nyssa under Aristodemus, at Amisus under Tyrannion, and at Seleucia under Xenarchus. He then proceeded to Alexandrea, and attached himself first to the peripatetic Bœthus of Sidon; but Athenodorus of Tarsus eventually gained him over to the doctrines of the Porch. He then visited various parts of Asia Minor, Syria, Phœnicia, and Egypt as far as Syene and the Cataracts of the Nile. In this latter country he formed an intimate acquaintance with Ælius Gallus, the Roman governor. In the year 24 B.C. this general undertook, by order of Augustus, an expedition into<noinclude><references/></noinclude>"
+}

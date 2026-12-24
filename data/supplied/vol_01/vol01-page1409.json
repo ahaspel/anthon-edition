@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 1409,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1408",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1408",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1380,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     92,
+     171,
+     2654,
+     245
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     241,
+     1291,
+     1288
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     1288,
+     1290,
+     1888
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     1888,
+     1294,
+     2854
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     2854,
+     1302,
+     3868
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     92,
+     3868,
+     1306,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1282,
+     245,
+     2654,
+     603
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1280,
+     603,
+     2654,
+     1351
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1280,
+     1351,
+     2654,
+     1940
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1282,
+     1940,
+     2654,
+     2794
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1285,
+     2794,
+     2654,
+     3326
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     3326,
+     2654,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ULY||UMB}}",
+   "c1s1": "and Juvenal give us but a wretched idea of the place. (''Horat.'', ''Ep.'', 1, 11, 30.—''Juv.'', 10, 101.—''Cramer’s Anc. Italy'', vol. 2, p. 85.)\n\n{{sc|Ulysses}}, a king of Ithaca, son of Anticlea and Laertes, or, according to some, of Sisyphus. (''Vid.'' Sisyphus, and Anticlea.) He became, like the other princes of Greece, one of the suiters of Helen; but, as he despaired of success in his application on account of the great number of his competitors, he solicited the hand of Penelope, the daughter of Icarius. Tyndarus, the father of Helen, favoured the addresses of Ulysses, as by him he was directed to choose one of his daughter’s suiters without offending the others, and to bind them all by a solemn oath that they would unite together in protecting Helen if any violence were ever offered to her person. Ulysses had no sooner obtained the hand of Penelope than he returned to Ithaca, where his father resigned him the crown, and retired to peace and rural solitude. The abduction",
+   "c1s2": "of Helen, however, by Paris, did not long permit him to remain in his kingdom; and as he was bound, in common with the rest, to defend her against every intruder, he was summoned to the war with the other princes of Greece. Pretending to be insane, not to leave his beloved Penelope, he yoked a horse and a bull together, and ploughed the seashore, where he sowed salt instead of grain. The artifice, however, was soon detected; and Palamedes, by placing before the plough of Ulysses his infant son Telemachus, convinced the world that the father was not insane, who",
+   "c1s3": "had the foresight to turn away the plough from the furrow, not to hurt his child. Ulysses was therefore obliged to go to the war; but he did not forget him who had exposed his pretended insanity. (''Vid.'' Palamedes.) During the Trojan war, the King of Ithaca distinguished himself by his prudence and sagacity as well as by his valour. By his means Achilles was discovered among the daughters of Lycomedes, king of Scyros (''vid.'' Achilles); and Philoctetes was induced to abandon Lemnos, and to come to the Trojan war with the arrows of Hercules. (''Vid.'' Philoctetes.) With the assistance of Diomedes he slew Rhesus, and destroyed many of the sleeping Thracians in the midst of their camp (''vid.'' Rhesus, and Dolon); and, in conjunction with the same warrior, he carried off the Palladium of Troy. (''Vid.'' Palladium, where, however, other accounts are given.) These, as well as other services, obtained for him the",
+   "c1s4": "armour of Achilles, which Ajax had disputed with him. After the Trojan war Ulysses embarked on board his ships to return to Greece, but he was exposed to a number of misfortunes before he reached his native country: he was thrown by the winds upon the coasts of Africa, and visited the country of the Lotophagi (''vid.'' Lotophagi), and afterward that of the Cyclopes, where his adventure in the cave of Polyphemus occurred. (''Vid.'' Cyclopes, and Polyphemus.) He came next, in the course of his wanderings, to the island of Æolus, monarch of the winds, who gave him, tied up in a bag of ox-hide, all the winds which could obstruct his return to Ithaca; but the curiosity of his companions to know what the bag contained proved nearly fatal. The winds rushed out, and hurried them back to Æolia; the king of which, judging, from what had befallen them, that they were hated by the gods, drove them with reproaches from his isle. Thence he was carried to the land of the",
+   "c1s5": "Læstrygonians (''vid.'' Læstrygones), where he lost all his vessels except the one in which he himself was; and, on escaping from this gigantic and cannibal race, he came to the island of Ææa, the abode of Circe. After dwelling here for an entire year, the warrior and his companions were anxious to depart; but the goddess told the hero that he must previously cross the ocean, and enter the abode of Hades, to consult the blind prophet Tiresias. Accordingly, they left",
+   "c2s1": "Ææa rather late in the day, as it would appear, and, impelled by a favouring north wind, their ship reached by sunset the opposite coast of ocean, the land of perpetual gloom. Ulysses obeyed the directions of the goddess in digging a small pit, into which he poured mulse, wine, water, flour, and the blood of the victims.",
+   "c2s2": "The dead came trooping out of the abode of Hades, and Ulysses there saw the heroines of former days, and conversed with the shades of Agamemnon and Achilles. Terror at length came over him; he hastened back to his ship; the stream carried it along, and they reached Ææa while it was yet night. Leaving Ææa on their homeward voyage, Ulysses and his companions came to the islands of the Sirens (''vid.'' Sirenes), and, after having escaped from these, and shunned the Wandering Rocks, they reached the terrific Scylla and Charybdis. (''Vid.'' Scylla and Charybdis.) As he sailed by Scylla, Ulysses saw six of his followers seized and devoured by the monster, after which he came to Thrinakia, the island of the",
+   "c2s3": "sun-god. (''Vid.'' Thrinakia.) Here his companions sacrilegiously fed upon the sacred herds, and were punished immediately after their departure. No sooner had they lost sight of land than a violent storm arose; their vessel was struck by a thunderbolt; it went to pieces, and all were drowned except Ulysses. When his ship had been thus destroyed, he fastened the mast and keel together, and placed himself upon them. The wind, changing to the south, carried him back to Scylla and Charybdis. As he came by the latter, she absorbed the mast and keel; but the hero",
+   "c2s4": "caught hold of a wild fig-tree that grew on the rock above, and held by it till they were thrown out again. He then floated along for nine days, and on the tenth reached Ogygia, the isle of Calypso. After eight years' residence with this ocean-nymph (''vid.'' Calypso), Ulysses resumed his wanderings on a raft of his own construction; and he had already come in sight of the island of the Phæacians (''vid.'' Phæacia), when Neptune, still mindful that his son Polyphemus had been deprived of sight by means of the King of Ithaca, raised a storm and sunk his raft. He was carried along, after this, as he swam, by a strong northerly wind for two days and nights, and on the third day landed on the island of Phæacia, where he was kindly received by King Alcinoüs and his daughter Nausicaa. Here he recited the narrative of his adventures, and after this he was con-",
+   "c2s5": "veyed in a Phæacian vessel to the shore of Ithaca. He had been absent twenty years, and he found, on his return, his palace beset by numerous suiters for the hand of Penelope, who were indulging day after day in riotous carousals, and wasting the resources of the monarch of Ithaca. Disguising himself as a beggar, Ulysses made himself known merely to his son Telemachus and his faithful herdsman Eumæus. With them he concerted measures to re-establish himself on his throne. These measures were crowned with success.",
+   "c2s6": "The suiters were all slain, and Ulysses was restored to the bosom of his family. (''Vid.'' Laertes, Penelope, Telemachus, Eumæus.) He lived about sixteen years after his return, and was at last killed by his son Telegonus, who had landed in Ithaca with the hope of making himself known to his father. This unfortunate event had been foretold to him by Tiresias, who assured him that he should die by the violence of something that was to issue from the bosom of the sea. (''Vid.'' Telegonus.) The adventures of Ulysses, on his return from the Trojan war, form the subject of Homer’s Odyssey. (''Keightley’s Mythology'', p. 259, ''seqq''.)\n\n{{sc|Umbrĭa}}, a country of Italy, to the east of Etruria and north of the Sabine territory. The Latin writers were evidently acquainted with no people of Italy more ancient than the Umbri (compare ''Florus'', 1, 17.—''Plin.'', 3, 14), and Dionysius of Halicarnassus assures us that they were one of the oldest and most nu"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14529,
+    "output_tokens": 3023,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ULY||UMB}}</noinclude>and Juvenal give us but a wretched idea of the place. (''Horat.'', ''Ep.'', 1, 11, 30.—''Juv.'', 10, 101.—''Cramer’s Anc. Italy'', vol. 2, p. 85.)\n\n{{sc|Ulysses}}, a king of Ithaca, son of Anticlea and Laertes, or, according to some, of Sisyphus. (''Vid.'' Sisyphus, and Anticlea.) He became, like the other princes of Greece, one of the suiters of Helen; but, as he despaired of success in his application on account of the great number of his competitors, he solicited the hand of Penelope, the daughter of Icarius. Tyndarus, the father of Helen, favoured the addresses of Ulysses, as by him he was directed to choose one of his daughter’s suiters without offending the others, and to bind them all by a solemn oath that they would unite together in protecting Helen if any violence were ever offered to her person. Ulysses had no sooner obtained the hand of Penelope than he returned to Ithaca, where his father resigned him the crown, and retired to peace and rural solitude. The abduction of Helen, however, by Paris, did not long permit him to remain in his kingdom; and as he was bound, in common with the rest, to defend her against every intruder, he was summoned to the war with the other princes of Greece. Pretending to be insane, not to leave his beloved Penelope, he yoked a horse and a bull together, and ploughed the seashore, where he sowed salt instead of grain. The artifice, however, was soon detected; and Palamedes, by placing before the plough of Ulysses his infant son Telemachus, convinced the world that the father was not insane, who had the foresight to turn away the plough from the furrow, not to hurt his child. Ulysses was therefore obliged to go to the war; but he did not forget him who had exposed his pretended insanity. (''Vid.'' Palamedes.) During the Trojan war, the King of Ithaca distinguished himself by his prudence and sagacity as well as by his valour. By his means Achilles was discovered among the daughters of Lycomedes, king of Scyros (''vid.'' Achilles); and Philoctetes was induced to abandon Lemnos, and to come to the Trojan war with the arrows of Hercules. (''Vid.'' Philoctetes.) With the assistance of Diomedes he slew Rhesus, and destroyed many of the sleeping Thracians in the midst of their camp (''vid.'' Rhesus, and Dolon); and, in conjunction with the same warrior, he carried off the Palladium of Troy. (''Vid.'' Palladium, where, however, other accounts are given.) These, as well as other services, obtained for him the armour of Achilles, which Ajax had disputed with him. After the Trojan war Ulysses embarked on board his ships to return to Greece, but he was exposed to a number of misfortunes before he reached his native country: he was thrown by the winds upon the coasts of Africa, and visited the country of the Lotophagi (''vid.'' Lotophagi), and afterward that of the Cyclopes, where his adventure in the cave of Polyphemus occurred. (''Vid.'' Cyclopes, and Polyphemus.) He came next, in the course of his wanderings, to the island of Æolus, monarch of the winds, who gave him, tied up in a bag of ox-hide, all the winds which could obstruct his return to Ithaca; but the curiosity of his companions to know what the bag contained proved nearly fatal. The winds rushed out, and hurried them back to Æolia; the king of which, judging, from what had befallen them, that they were hated by the gods, drove them with reproaches from his isle. Thence he was carried to the land of the Læstrygonians (''vid.'' Læstrygones), where he lost all his vessels except the one in which he himself was; and, on escaping from this gigantic and cannibal race, he came to the island of Ææa, the abode of Circe. After dwelling here for an entire year, the warrior and his companions were anxious to depart; but the goddess told the hero that he must previously cross the ocean, and enter the abode of Hades, to consult the blind prophet Tiresias. Accordingly, they left Ææa rather late in the day, as it would appear, and, impelled by a favouring north wind, their ship reached by sunset the opposite coast of ocean, the land of perpetual gloom. Ulysses obeyed the directions of the goddess in digging a small pit, into which he poured mulse, wine, water, flour, and the blood of the victims. The dead came trooping out of the abode of Hades, and Ulysses there saw the heroines of former days, and conversed with the shades of Agamemnon and Achilles. Terror at length came over him; he hastened back to his ship; the stream carried it along, and they reached Ææa while it was yet night. Leaving Ææa on their homeward voyage, Ulysses and his companions came to the islands of the Sirens (''vid.'' Sirenes), and, after having escaped from these, and shunned the Wandering Rocks, they reached the terrific Scylla and Charybdis. (''Vid.'' Scylla and Charybdis.) As he sailed by Scylla, Ulysses saw six of his followers seized and devoured by the monster, after which he came to Thrinakia, the island of the sun-god. (''Vid.'' Thrinakia.) Here his companions sacrilegiously fed upon the sacred herds, and were punished immediately after their departure. No sooner had they lost sight of land than a violent storm arose; their vessel was struck by a thunderbolt; it went to pieces, and all were drowned except Ulysses. When his ship had been thus destroyed, he fastened the mast and keel together, and placed himself upon them. The wind, changing to the south, carried him back to Scylla and Charybdis. As he came by the latter, she absorbed the mast and keel; but the hero caught hold of a wild fig-tree that grew on the rock above, and held by it till they were thrown out again. He then floated along for nine days, and on the tenth reached Ogygia, the isle of Calypso. After eight years' residence with this ocean-nymph (''vid.'' Calypso), Ulysses resumed his wanderings on a raft of his own construction; and he had already come in sight of the island of the Phæacians (''vid.'' Phæacia), when Neptune, still mindful that his son Polyphemus had been deprived of sight by means of the King of Ithaca, raised a storm and sunk his raft. He was carried along, after this, as he swam, by a strong northerly wind for two days and nights, and on the third day landed on the island of Phæacia, where he was kindly received by King Alcinoüs and his daughter Nausicaa. Here he recited the narrative of his adventures, and after this he was conveyed in a Phæacian vessel to the shore of Ithaca. He had been absent twenty years, and he found, on his return, his palace beset by numerous suiters for the hand of Penelope, who were indulging day after day in riotous carousals, and wasting the resources of the monarch of Ithaca. Disguising himself as a beggar, Ulysses made himself known merely to his son Telemachus and his faithful herdsman Eumæus. With them he concerted measures to re-establish himself on his throne. These measures were crowned with success. The suiters were all slain, and Ulysses was restored to the bosom of his family. (''Vid.'' Laertes, Penelope, Telemachus, Eumæus.) He lived about sixteen years after his return, and was at last killed by his son Telegonus, who had landed in Ithaca with the hope of making himself known to his father. This unfortunate event had been foretold to him by Tiresias, who assured him that he should die by the violence of something that was to issue from the bosom of the sea. (''Vid.'' Telegonus.) The adventures of Ulysses, on his return from the Trojan war, form the subject of Homer’s Odyssey. (''Keightley’s Mythology'', p. 259, ''seqq''.)\n\n{{sc|Umbrĭa}}, a country of Italy, to the east of Etruria and north of the Sabine territory. The Latin writers were evidently acquainted with no people of Italy more ancient than the Umbri (compare ''Florus'', 1, 17.—''Plin.'', 3, 14), and Dionysius of Halicarnassus assures us that they were one of the oldest and most nu<noinclude><references/></noinclude>"
+}

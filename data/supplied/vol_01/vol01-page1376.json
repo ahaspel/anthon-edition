@@ -1,0 +1,194 @@
+{
+ "volume": 1,
+ "page_number": 1376,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1375",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1375",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1425,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     1,
+     2716,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     205,
+     1450,
+     1165
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1165,
+     1445,
+     2245
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2245,
+     1444,
+     3164
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3164,
+     1444,
+     4046
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     4046,
+     1445,
+     4395
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1436,
+     207,
+     2716,
+     1221
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1434,
+     1221,
+     2716,
+     2295
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     2295,
+     2716,
+     2569
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     2569,
+     2716,
+     3593
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     3593,
+     2716,
+     4395
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TRO||TROJA.}}",
+   "c1s1": "¶\n{{sc|Troglodȳtæ}}, an appellation denoting a people who dwelt in caves (''τρώγλη, a cave'', and ''δύνω, to enter''). The ancients found Troglodytes in various parts of the world, but the name remained peculiarly appropriated to the inhabitants of the western coast of the Sinus Arabicus in Æthiopia; and from them the entire coast took, with the Greeks, the name of Troglodytice (Τρωγλοδυτική). It commenced to the south of Berenice, and reached to the southernmost extremity of the gulf. (''Plin.'', 6, 29.—''Id.'', 2, 70.—''Id.'', 6, 19.)\n\n{{sc|Trogus Pompeius}}, a Latin historian, who flourished in the time of Augustus. He was descended from a Gallic family, to which Pompey the Great had extended the rights of Roman citizenship, and from him, in all probability, the name Pompeius was derived, the family name having been Trogus. The father of the historian was secretary to Julius Cæsar. (''Justin'', 43,",
+   "c1s2": "5, 11.) Trogus Pompeius wrote an historical work in forty-four books, compiled from some of the best of the ancient historical writers. An abridgment of this work was made by Justin, and has come down to us; but the original work itself is lost. (Consult remarks under the article Justinus I.)\n\n{{sc|Troja}}, I. a celebrated city, the capital of Troas, which appears from Homer to have stood in the immediate vicinity of the sources of the Scamander, on a rising ground between that river and the Simoïs. The Trojans or Teucri appear to have been of Thracian origin, and their first monarch is said to have been Teucer. In the reign of this king Troy was not as yet built. Dardanus, probably a Pelasgic chief, came from the island of Samothrace to the Teucrian territory, received from Teucer his daughter Baticia in marriage, together with the cession of part of his kingdom, founded the city of Dardanus, and called the adjacent region Dardania. Dardanus had two sons, Ilus and Erichthonius. Ilus died without issue, and was suc-",
+   "c1s3": "ceeded by Erichthonius, who married Asyoche, daughter of the Simoïs, and became by her the father of Tros. This last, on succeeding to the throne, called the country Troas or Troja, and had three sons, Ilus, Assaracus, and Ganymedes. Ilus, having come off victorious in certain games at the court of a neighbouring monarch of Phrygia, received from the latter, among other rewards, a dappled heifer, and permission to found a city wherever the heifer should lie down. The animal, having come to a place called the “hill of Ate” (Ἄτης λόφος), lay down thereon, and here, accordingly, Ilus founded his city, which he called Ilium, and which afterward obtained also the name of Troy. (''Apollod.'', 3, 12, 1, ''seqq.'') This place, the citadel of which was called Pergamus, became now the capital of all Troas, and, during the reign of Laomedon, the successor of Ilus, was surrounded with",
+   "c1s4": "walls, which the poets fabled were the work of Apollo and Neptune. (''Vid.'' Laomedon.) During the reign of this last-mentioned monarch, Troy was taken by Hercules, assisted by Telamon, son of Æacus, but was restored by the victor to Priam, the son of its conquered king. (''Vid.'' Laomedon, and Priamus.) Priam reigned here in peace and prosperity for many years, having a number of adjacent tribes under his sway, until his son Paris, attracted to Laconia by the fame of Helen’s beauty, abused the hospitality of Menelaüs by carrying off his queen in his absence. All the chiefs of Greece, thereupon combined their forces, under the command of Agamemnon, to avenge this outrage, sailed with a great armament to Troy, and, after a siege of ten years, took and razed it to the ground (B.C. 1184).",
+   "c1s5": "¶\n{{c|1. ''Legend of the Trojan War.''}}\n\nJupiter, seeing the earth overstocked with inhabitants, consulted with Themis how to remedy the evil. The best course seemed to be a war between Hellas and Troy; and Discord thereupon, by his direction,",
+   "c2s1": "came to the banquet of the gods at the nuptials of Peleus and Thetis, and flung down a golden apple, inscribed “The Apple for the Fair One” (Τῇ καλῇ τὸ μῆλον). Juno, Minerva, and Venus, claiming it, Jupiter directed Mercury to conduct them to Mount Ida, for the question to be determined by Paris, the son of Priam. The prize was awarded to Venus, who had promised the judge the beautiful Helen in marriage. Venus then directed him to build a ship, and desired her son Æneas to be the companion of his adventure. The soothsaying Helenus and Cassandra announced in vain the woes that were to follow; the vessel put to sea, and Paris arrived at Lacedæmon, where he shared the hospitality of Menelaüs, the husband of Helen. The Trojan, at the banquet, bestowed gifts on his fair hostess, and shortly after Menelaüs sailed to Crete, directing his wife to entertain the guests while they stayed. But Venus caused Helen and Paris to",
+   "c2s2": "become mutually enamoured; and the guilty pair, filling the ship with the property of Menelaüs, embark and depart, accompanied by the son of Anchises. Menelaüs, returning to his home, consulted with his brother Agamemnon about an expedition against Troy. He then repaired to Nestor at Pylos, and, going through Hellas, they assembled chiefs for the war. The general place of rendezvous was Aulis in Bœotia. From this port the combined Grecian fleet proceeded to Troy; but, reaching Teuthrania, in Mysia, on the coast of Asia, and taking it for the Trojan territory, they landed and ravaged the country. Telephus, the monarch of the land, came to oppose them, and killed Thersander, the son of Polynices, but was himself severely wounded by Achilles. As they were sailing thence, their fleet was dispersed by a storm. Telephus, after this, having, by direction of an oracle, come to Argos in search of a cure for his wound, is healed by Achilles, and undertakes to conduct the Greeks to Troy. The fleet again assembled at Aulis, where the",
+   "c2s3": "affair of Iphigenia occurred. (''Vid.'' Iphigenia.) The wind, after the anger of Diana had been appeased, no longer proving adverse, the fleet made sail, and reached the isle of Tenedos, where Philoctetes received a wound from a water-snake, and the smell from this",
+   "c2s4": "proving very offensive, they carried him to the isle of Lemnos and left him there. (''Vid.'' Philoctetes.) When the Achæan host appeared off the coast of Troy, the Trojans came down to oppose their landing, and Protesilaus fell by the hand of Hector; but Achilles, having slain Cycnus, the son of Neptune, put the enemy to flight. An assault on the city having failed, the Greeks turned to ravaging the surrounding country, and took several towns. Then followed a war of ten long years, the principal events of which have been given elsewhere. (''Vid.'' Achilles, Chryses, Briseïs, Agamemnon, Penthesilea, Memnon, &c.) In the last year of the war, Ulysses took Helenus by stratagem, and, having learned from him how Troy might be captured, Diomede was sent to Lemnos to fetch Philoctetes, who, being cured by Machaon, killed Paris. Minerva then directed Epeus to construct a huge horse of wood; and, the horse being completed, the bravest warriors conceal themselves in it, and the rest set fire",
+   "c2s5": "to their tents and sail away to Tenedos. The Trojans, thinking their toils and dangers all over, break down a part of their walls, and, drawing the horse into the city, indulge in festivity. There was a debate what to do with the horse; some were for throwing it from the rock, others for burning it, others for consecrating it to Minerva. The last opinion prevailed, and the banquets were spread. Two vast serpents now appeared, and destroyed Laocoon and his sons; dismayed by which prodigy, Æneas forthwith retired to Mount Ida. Sinon, then, who had got into the city by means of a forged tale, raised torches as a signal to those at Tenedos. They return, the warriors descend from the horse, and the city is taken."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    428,
+    4342,
+    572,
+    4402
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 185,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15820,
+    "output_tokens": 3499,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TRO||TROJA.}}</noinclude>{{nop}}{{sc|Troglodȳtæ}}, an appellation denoting a people who dwelt in caves (''τρώγλη, a cave'', and ''δύνω, to enter''). The ancients found Troglodytes in various parts of the world, but the name remained peculiarly appropriated to the inhabitants of the western coast of the Sinus Arabicus in Æthiopia; and from them the entire coast took, with the Greeks, the name of Troglodytice (Τρωγλοδυτική). It commenced to the south of Berenice, and reached to the southernmost extremity of the gulf. (''Plin.'', 6, 29.—''Id.'', 2, 70.—''Id.'', 6, 19.)\n\n{{sc|Trogus Pompeius}}, a Latin historian, who flourished in the time of Augustus. He was descended from a Gallic family, to which Pompey the Great had extended the rights of Roman citizenship, and from him, in all probability, the name Pompeius was derived, the family name having been Trogus. The father of the historian was secretary to Julius Cæsar. (''Justin'', 43, 5, 11.) Trogus Pompeius wrote an historical work in forty-four books, compiled from some of the best of the ancient historical writers. An abridgment of this work was made by Justin, and has come down to us; but the original work itself is lost. (Consult remarks under the article Justinus I.)\n\n{{sc|Troja}}, I. a celebrated city, the capital of Troas, which appears from Homer to have stood in the immediate vicinity of the sources of the Scamander, on a rising ground between that river and the Simoïs. The Trojans or Teucri appear to have been of Thracian origin, and their first monarch is said to have been Teucer. In the reign of this king Troy was not as yet built. Dardanus, probably a Pelasgic chief, came from the island of Samothrace to the Teucrian territory, received from Teucer his daughter Baticia in marriage, together with the cession of part of his kingdom, founded the city of Dardanus, and called the adjacent region Dardania. Dardanus had two sons, Ilus and Erichthonius. Ilus died without issue, and was succeeded by Erichthonius, who married Asyoche, daughter of the Simoïs, and became by her the father of Tros. This last, on succeeding to the throne, called the country Troas or Troja, and had three sons, Ilus, Assaracus, and Ganymedes. Ilus, having come off victorious in certain games at the court of a neighbouring monarch of Phrygia, received from the latter, among other rewards, a dappled heifer, and permission to found a city wherever the heifer should lie down. The animal, having come to a place called the “hill of Ate” (Ἄτης λόφος), lay down thereon, and here, accordingly, Ilus founded his city, which he called Ilium, and which afterward obtained also the name of Troy. (''Apollod.'', 3, 12, 1, ''seqq.'') This place, the citadel of which was called Pergamus, became now the capital of all Troas, and, during the reign of Laomedon, the successor of Ilus, was surrounded with walls, which the poets fabled were the work of Apollo and Neptune. (''Vid.'' Laomedon.) During the reign of this last-mentioned monarch, Troy was taken by Hercules, assisted by Telamon, son of Æacus, but was restored by the victor to Priam, the son of its conquered king. (''Vid.'' Laomedon, and Priamus.) Priam reigned here in peace and prosperity for many years, having a number of adjacent tribes under his sway, until his son Paris, attracted to Laconia by the fame of Helen’s beauty, abused the hospitality of Menelaüs by carrying off his queen in his absence. All the chiefs of Greece, thereupon combined their forces, under the command of Agamemnon, to avenge this outrage, sailed with a great armament to Troy, and, after a siege of ten years, took and razed it to the ground (B.C. 1184).\n\n{{c|1. ''Legend of the Trojan War.''}}\n\nJupiter, seeing the earth overstocked with inhabitants, consulted with Themis how to remedy the evil. The best course seemed to be a war between Hellas and Troy; and Discord thereupon, by his direction, came to the banquet of the gods at the nuptials of Peleus and Thetis, and flung down a golden apple, inscribed “The Apple for the Fair One” (Τῇ καλῇ τὸ μῆλον). Juno, Minerva, and Venus, claiming it, Jupiter directed Mercury to conduct them to Mount Ida, for the question to be determined by Paris, the son of Priam. The prize was awarded to Venus, who had promised the judge the beautiful Helen in marriage. Venus then directed him to build a ship, and desired her son Æneas to be the companion of his adventure. The soothsaying Helenus and Cassandra announced in vain the woes that were to follow; the vessel put to sea, and Paris arrived at Lacedæmon, where he shared the hospitality of Menelaüs, the husband of Helen. The Trojan, at the banquet, bestowed gifts on his fair hostess, and shortly after Menelaüs sailed to Crete, directing his wife to entertain the guests while they stayed. But Venus caused Helen and Paris to become mutually enamoured; and the guilty pair, filling the ship with the property of Menelaüs, embark and depart, accompanied by the son of Anchises. Menelaüs, returning to his home, consulted with his brother Agamemnon about an expedition against Troy. He then repaired to Nestor at Pylos, and, going through Hellas, they assembled chiefs for the war. The general place of rendezvous was Aulis in Bœotia. From this port the combined Grecian fleet proceeded to Troy; but, reaching Teuthrania, in Mysia, on the coast of Asia, and taking it for the Trojan territory, they landed and ravaged the country. Telephus, the monarch of the land, came to oppose them, and killed Thersander, the son of Polynices, but was himself severely wounded by Achilles. As they were sailing thence, their fleet was dispersed by a storm. Telephus, after this, having, by direction of an oracle, come to Argos in search of a cure for his wound, is healed by Achilles, and undertakes to conduct the Greeks to Troy. The fleet again assembled at Aulis, where the affair of Iphigenia occurred. (''Vid.'' Iphigenia.) The wind, after the anger of Diana had been appeased, no longer proving adverse, the fleet made sail, and reached the isle of Tenedos, where Philoctetes received a wound from a water-snake, and the smell from this proving very offensive, they carried him to the isle of Lemnos and left him there. (''Vid.'' Philoctetes.) When the Achæan host appeared off the coast of Troy, the Trojans came down to oppose their landing, and Protesilaus fell by the hand of Hector; but Achilles, having slain Cycnus, the son of Neptune, put the enemy to flight. An assault on the city having failed, the Greeks turned to ravaging the surrounding country, and took several towns. Then followed a war of ten long years, the principal events of which have been given elsewhere. (''Vid.'' Achilles, Chryses, Briseïs, Agamemnon, Penthesilea, Memnon, &c.) In the last year of the war, Ulysses took Helenus by stratagem, and, having learned from him how Troy might be captured, Diomede was sent to Lemnos to fetch Philoctetes, who, being cured by Machaon, killed Paris. Minerva then directed Epeus to construct a huge horse of wood; and, the horse being completed, the bravest warriors conceal themselves in it, and the rest set fire to their tents and sail away to Tenedos. The Trojans, thinking their toils and dangers all over, break down a part of their walls, and, drawing the horse into the city, indulge in festivity. There was a debate what to do with the horse; some were for throwing it from the rock, others for burning it, others for consecrating it to Minerva. The last opinion prevailed, and the banquets were spread. Two vast serpents now appeared, and destroyed Laocoon and his sons; dismayed by which prodigy, Æneas forthwith retired to Mount Ida. Sinon, then, who had got into the city by means of a forged tale, raised torches as a signal to those at Tenedos. They return, the warriors descend from the horse, and the city is taken.<noinclude><references/></noinclude>"
+}

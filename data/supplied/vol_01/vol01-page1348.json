@@ -1,0 +1,163 @@
+{
+ "volume": 1,
+ "page_number": 1348,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1347",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1347",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1283,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     151,
+     0,
+     2716,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     184,
+     1461,
+     1244
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     1244,
+     1456,
+     2217
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     2217,
+     1449,
+     3299
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     3299,
+     1449,
+     4365
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1448,
+     160,
+     2716,
+     1243
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1440,
+     1243,
+     2716,
+     2325
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1439,
+     2325,
+     2716,
+     3403
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1439,
+     3403,
+     2716,
+     4365
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THESSALIA.||THESSALIA.}}",
+   "c1s1": "for pasturing and the cultivation of corn; its coasts, especially the Sinus Pagasæus, afforded the best harbours for shipping; nature seemed hardly to have left a wish ungratified. It was in Thessaly that the tribe of the Hellenes, according to tradition, first applied themselves to agriculture; and thence its several branches spread over the more southern lands. (''Vid.'' Hellas.) Almost all the names of its towns recall some association connected with the primitive history and heroic age of the nation.—Early traditions, preserved by the Greek poets and other writers, ascribe to Thessaly the more ancient names of Pyrrha, Æmonia, and Æolis. (''Rhian.'', ''ap. Schol. in Apoll. Rhod.'', 3, 1089.—''Steph. Byz.'', ''s. v.'' Αἱμονία.—''Herod.'', 7, 176.) Passing over the two former appellations, which belong rather to the age of mythology, the latter may afford us matter for historical reflections, as referring to that remote period when the plains of Thessaly were occupied by the Æolian Pelasgi, to whom Greece",
+   "c1s2": "was probably indebted for the first dawnings of civilization, and the earliest cultivation of her language. (''Strabo'', 220.) This people originally came, as Herodotus informs us, from Thesprotia (''Herod.'', 7, 176.—''Strab.'', 444); but how long they remained in possession of the country, and at what precise period it assumed the name of Thessaly, cannot, perhaps, now be determined. In the poems of Homer it never occurs, although the several principalities and kingdoms of which it is composed are there distinctly enumerated and described, together with the different chiefs to whom they were subject: thus Hellas and Phthia are assigned to Achilles; the Melian and Pagasean territories to Protesilaus and Eumelus; Magnesia to Philoctetes and Eurypylus; Estiæotis and Pelasgia to Medon and the sons of Æsculapius, with other petty leaders. It is from Homer, therefore, that we derive the earliest information relative to the history of this",
+   "c1s3": "fairest portion of Greece. This state of things, however, was not of long continuance; and a new constitution, dating probably from the period of the Trojan expedition, seems to have been adopted by the common consent of the Thessalian states. They agreed to unite themselves into one confederate body, under the direction of one supreme magistrate or chief, distinguished by the title of Tagus (Ταγός), and elected by the consent of the whole republic. The details of this federal system are little known; but Strabo assures us that the Thessalian confederacy was the most considerable, as well as the earliest, society of the kind established in Greece. (''Strab.'', 429.) How far its constitution was connected with the celebrated Amphictyonic council, it seems impossible to determine, since we are so little acquainted with the origin and history of that ancient assembly. There can be little doubt, however, that this singular coalition, which embraced matters of a political as well as a religious nature, first rose among the states of Thessaly, as we find that the ma-",
+   "c1s4": "jority of the nation who had votes in the council were either actually Thessalians, or connected in some way with that part of Greece. This mode of government, however, seems to have succeeded as little in Thessaly as in the other Hellenic republics where it was adopted; and that province, which, from its local advantages, ought to have ranked among the most powerful and leading states of Greece, we find, if we except a period of brilliant but momentary splendour, to have been one of the most weak and insignificant. We learn from Herodotus, that when Xerxes meditated the invasion of Greece, he was encouraged in the design by the Aleuadæ, whom the historian terms kings of Thessaly, but who, probably, like the Pisistratidæ, had only usurped the regal power, and, upon being deprived of their authority, sought the aid of the Persian monarch to recover their lost dominion. (''Herod.'', 7, 6.) It is evident that the Thessalian nation did not concur in their projects, as we find they applied for assistance in this",
+   "c2s1": "emergency to the rest of Greece; but, as it was not deemed expedient to join forces against the common enemy, from the impossibility of making any effectual resistance to the north of Thermopylæ, the Thessalians were left to their own resources, and consequently submitted to the Persian arms (''Herod.'', 7, 172, ''seqq.''), which Herodotus insinuates they did the more readily, that they might thus profit by foreign aid in avenging themselves on the Phocians, with whom they had been engaged in frequent but unsuccessful hostilities. (''Herod.'', 8, 27.)—Little notice is taken by the Greek historians of the affairs of Thessaly, from the Persian invasion to the battle of Leuctra, except the fact mentioned by Thucydides of an expedition having been undertaken by the Athenians, under the command of Myronides, with a view of reinstating Orestes, son of Echecratidas, prince of Thessaly, who had been banished from his country. The Athenian general, on that occasion, advanced as far as Pharsalus; but his",
+   "c2s2": "progress being checked by the superiority of the Thessalian cavalry, he was forced to retire without having accomplished any of the objects of the expedition. (''Thucyd.'', 1, 111.)—The Thessalians appear to have taken no part in the Peloponnesian war, though they might naturally be inclined to favour the Athenian cause, from their early alliance with that state. Hence it was that Brasidas felt it necessary to use such secrecy and despatch in traversing their territory on his march towards Thrace. (''Thucyd.'', 4, 78.) Some troops, which were afterward sent by the Lacedæmonians in order to re-enforce their army in that quarter, met with a more determined opposition, and were compelled to retrace their steps. (''Thucyd.'', 5, 13.) On another occasion we find the Thessalians in league with the Bœotians, endeavouring to harass and intercept the march of Agesilaus through their country, on his return from Asia Minor. This attempt, however, was rendered abortive by the skilful manœuvres of the Spartan prince; and the cavalry of Thessaly, notwith-",
+   "c2s3": "standing its boasted superiority, met with a decided repulse from the Lacedæmonian horse. (''Xen.'', ''Hist. Gr'', 4, 3, 2.)—While Sparta, however, was struggling to make head against the formidable coalition, of which Bœotia had taken the lead, Thessaly was acquiring a degree of importance and weight among the states of Greece which it had never possessed in any former period of its history. This was effected, apparently, solely by the energy and ability of Jason, who, from being chief or tyrant of Pheræ, had risen to the rank of Tagus, or commander of the Thessalian states. By his influence and talents, the confederacy received the accession of several important cities; and an imposing military force, amounting to 8000 cavalry, more than 20,000 heavy-armed infantry, and light troops sufficient to oppose the world, had been raised and fitted by him for the service of the commonwealth. (''Xen.'', ''Hist. Gr.'', 6, 1, 6.) His other resources being equally effective, Thessaly seemed destined, under his direction, to become the leading power in Greece. We",
+   "c2s4": "may estimate the influence that he had already acquired, from the circumstance of his having been called upon to act as mediator between the Bœotians and Spartans after the battle of Leuctra. (''Xen.'', ''Hist. Gr.'', 6, 4, 22.)—This brilliant period of political influence and power was, however, of short duration, as Jason not long after lost his life by the hand of an assassin, during the celebration of some games which he had instituted; and Thessaly, on his death, relapsed into that state of weakness and insignificance from which it had so lately emerged. (''Xen.'', ''Hist. Gr.'', 6, 4, 32.) The Thessalians, finding themselves unable to defend their liberties, continually threatened by the tyrants of Pheræ, successors of Jason, first sought the protection of the Bœotians, who sent to their aid a body of troops commanded by the brave Pelopidas. They next applied for assistance to Philip of Macedon,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 14963,
+    "output_tokens": 3023,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THESSALIA.||THESSALIA.}}</noinclude>for pasturing and the cultivation of corn; its coasts, especially the Sinus Pagasæus, afforded the best harbours for shipping; nature seemed hardly to have left a wish ungratified. It was in Thessaly that the tribe of the Hellenes, according to tradition, first applied themselves to agriculture; and thence its several branches spread over the more southern lands. (''Vid.'' Hellas.) Almost all the names of its towns recall some association connected with the primitive history and heroic age of the nation.—Early traditions, preserved by the Greek poets and other writers, ascribe to Thessaly the more ancient names of Pyrrha, Æmonia, and Æolis. (''Rhian.'', ''ap. Schol. in Apoll. Rhod.'', 3, 1089.—''Steph. Byz.'', ''s. v.'' Αἱμονία.—''Herod.'', 7, 176.) Passing over the two former appellations, which belong rather to the age of mythology, the latter may afford us matter for historical reflections, as referring to that remote period when the plains of Thessaly were occupied by the Æolian Pelasgi, to whom Greece was probably indebted for the first dawnings of civilization, and the earliest cultivation of her language. (''Strabo'', 220.) This people originally came, as Herodotus informs us, from Thesprotia (''Herod.'', 7, 176.—''Strab.'', 444); but how long they remained in possession of the country, and at what precise period it assumed the name of Thessaly, cannot, perhaps, now be determined. In the poems of Homer it never occurs, although the several principalities and kingdoms of which it is composed are there distinctly enumerated and described, together with the different chiefs to whom they were subject: thus Hellas and Phthia are assigned to Achilles; the Melian and Pagasean territories to Protesilaus and Eumelus; Magnesia to Philoctetes and Eurypylus; Estiæotis and Pelasgia to Medon and the sons of Æsculapius, with other petty leaders. It is from Homer, therefore, that we derive the earliest information relative to the history of this fairest portion of Greece. This state of things, however, was not of long continuance; and a new constitution, dating probably from the period of the Trojan expedition, seems to have been adopted by the common consent of the Thessalian states. They agreed to unite themselves into one confederate body, under the direction of one supreme magistrate or chief, distinguished by the title of Tagus (Ταγός), and elected by the consent of the whole republic. The details of this federal system are little known; but Strabo assures us that the Thessalian confederacy was the most considerable, as well as the earliest, society of the kind established in Greece. (''Strab.'', 429.) How far its constitution was connected with the celebrated Amphictyonic council, it seems impossible to determine, since we are so little acquainted with the origin and history of that ancient assembly. There can be little doubt, however, that this singular coalition, which embraced matters of a political as well as a religious nature, first rose among the states of Thessaly, as we find that the majority of the nation who had votes in the council were either actually Thessalians, or connected in some way with that part of Greece. This mode of government, however, seems to have succeeded as little in Thessaly as in the other Hellenic republics where it was adopted; and that province, which, from its local advantages, ought to have ranked among the most powerful and leading states of Greece, we find, if we except a period of brilliant but momentary splendour, to have been one of the most weak and insignificant. We learn from Herodotus, that when Xerxes meditated the invasion of Greece, he was encouraged in the design by the Aleuadæ, whom the historian terms kings of Thessaly, but who, probably, like the Pisistratidæ, had only usurped the regal power, and, upon being deprived of their authority, sought the aid of the Persian monarch to recover their lost dominion. (''Herod.'', 7, 6.) It is evident that the Thessalian nation did not concur in their projects, as we find they applied for assistance in this emergency to the rest of Greece; but, as it was not deemed expedient to join forces against the common enemy, from the impossibility of making any effectual resistance to the north of Thermopylæ, the Thessalians were left to their own resources, and consequently submitted to the Persian arms (''Herod.'', 7, 172, ''seqq.''), which Herodotus insinuates they did the more readily, that they might thus profit by foreign aid in avenging themselves on the Phocians, with whom they had been engaged in frequent but unsuccessful hostilities. (''Herod.'', 8, 27.)—Little notice is taken by the Greek historians of the affairs of Thessaly, from the Persian invasion to the battle of Leuctra, except the fact mentioned by Thucydides of an expedition having been undertaken by the Athenians, under the command of Myronides, with a view of reinstating Orestes, son of Echecratidas, prince of Thessaly, who had been banished from his country. The Athenian general, on that occasion, advanced as far as Pharsalus; but his progress being checked by the superiority of the Thessalian cavalry, he was forced to retire without having accomplished any of the objects of the expedition. (''Thucyd.'', 1, 111.)—The Thessalians appear to have taken no part in the Peloponnesian war, though they might naturally be inclined to favour the Athenian cause, from their early alliance with that state. Hence it was that Brasidas felt it necessary to use such secrecy and despatch in traversing their territory on his march towards Thrace. (''Thucyd.'', 4, 78.) Some troops, which were afterward sent by the Lacedæmonians in order to re-enforce their army in that quarter, met with a more determined opposition, and were compelled to retrace their steps. (''Thucyd.'', 5, 13.) On another occasion we find the Thessalians in league with the Bœotians, endeavouring to harass and intercept the march of Agesilaus through their country, on his return from Asia Minor. This attempt, however, was rendered abortive by the skilful manœuvres of the Spartan prince; and the cavalry of Thessaly, notwithstanding its boasted superiority, met with a decided repulse from the Lacedæmonian horse. (''Xen.'', ''Hist. Gr'', 4, 3, 2.)—While Sparta, however, was struggling to make head against the formidable coalition, of which Bœotia had taken the lead, Thessaly was acquiring a degree of importance and weight among the states of Greece which it had never possessed in any former period of its history. This was effected, apparently, solely by the energy and ability of Jason, who, from being chief or tyrant of Pheræ, had risen to the rank of Tagus, or commander of the Thessalian states. By his influence and talents, the confederacy received the accession of several important cities; and an imposing military force, amounting to 8000 cavalry, more than 20,000 heavy-armed infantry, and light troops sufficient to oppose the world, had been raised and fitted by him for the service of the commonwealth. (''Xen.'', ''Hist. Gr.'', 6, 1, 6.) His other resources being equally effective, Thessaly seemed destined, under his direction, to become the leading power in Greece. We may estimate the influence that he had already acquired, from the circumstance of his having been called upon to act as mediator between the Bœotians and Spartans after the battle of Leuctra. (''Xen.'', ''Hist. Gr.'', 6, 4, 22.)—This brilliant period of political influence and power was, however, of short duration, as Jason not long after lost his life by the hand of an assassin, during the celebration of some games which he had instituted; and Thessaly, on his death, relapsed into that state of weakness and insignificance from which it had so lately emerged. (''Xen.'', ''Hist. Gr.'', 6, 4, 32.) The Thessalians, finding themselves unable to defend their liberties, continually threatened by the tyrants of Pheræ, successors of Jason, first sought the protection of the Bœotians, who sent to their aid a body of troops commanded by the brave Pelopidas. They next applied for assistance to Philip of Macedon,<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,182 @@
+{
+ "volume": 1,
+ "page_number": 1218,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1217",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1217",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1408,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     57,
+     2716,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     188,
+     1440,
+     865
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     865,
+     1434,
+     1781
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1781,
+     1429,
+     2866
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2866,
+     1427,
+     3940
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3940,
+     1425,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     186,
+     2716,
+     1188
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     1188,
+     2716,
+     2269
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     2269,
+     2716,
+     3344
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     3344,
+     2716,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SCIPIO.||SCIPIO.}}",
+   "c1s1": "¶\n{{sc|Scipīo}}, a celebrated family at Rome, whose name is identified with some of the most splendid triumphs of the Roman arms. They were a branch of the Cornelian House, and are said to have derived their family appellation from the Latin term ''scipio'', “a staff,” because one of their number, Cornelius, had guided his blind father, and been to him as a staff; or, as Macrobius expresses it, “''Non aliter dicti Scipiones; nisi quod Cornelius, qui cognominem patrem luminibus carentem pro baculo regebat, Scipio cognominatus, nomen ex cognomine posteris dedit.''” (''Sat.'', 1, 6.)—The most eminent of the name were, I.",
+   "c1s2": "P. Cornelius Scipio, who served, B.C. 393, under the dictator Camillus, and distinguished himself at the taking of Veii. In 392 B.C. he was chosen military tribune with consular power, and, in conjunction with his colleague Cossus, ravaged the territory of the Falisci, and compelled them to sue for peace.—II. P. Cornelius Scipio, son of the preceding, was curule ædile 363 B.C.—III. P. Cornelius Scipio, son of the preceding, was master of the horse to the dictator Camillus, 346 B.C.—IV. P. Cornelius Scipio, son of the preceding, was dictator 305 B.C.; having been appointed such, not so much with a view to any warlike operations, as for the purpose of holding the consular comitia, the two consuls being absent in the field.—V. L. Cornelius Scipio, son of the preceding, was chosen ''interrex'' on the refusal of the dictator Manlius to hold the election for consuls under the Li-",
+   "c1s3": "cinian law. He softened down the irritated feelings of the commons by procuring the election of C. Marcius Rutilius, a plebeian, to the consulship. He obtained the consulship himself 348 B.C., but, being prevented by severe illness from conducting the war against the Gauls, he transferred the command to his plebeian colleague, M. Popilius Lænas.—VI. L. Cornelius Scipio Barbatus, grandson of the preceding, was consul 298 B.C. He fought a bloody but indecisive battle with the Etrurians, near Volaterra. The enemy, however, having abandoned their camp in the night-season, the consul laid waste the adjacent country with fire and sword. He also reduced Samnium and Lucania. His tomb was discovered in 1780, containing an epitaph in very early Latin, commemorating the events of his life and his many virtues. (''Dunlop’s Rom. Lit.'', vol. 1, p. 52, ''seq.'')—VII. Cn. Cornelius Scipio Asina, so called from his having brought into the forum, on the back of a she-ass (''asina''), the money for a piece of ground which he had purchased,",
+   "c1s4": "or, according to another account, his daughter’s marriage-portion, in order to display it before the eyes of suiters. He was the son of the preceding. In 260 B.C. he superintended, with Duilius the consul, the building of the first Roman fleet, and subsequently sailed with 17 ships, in advance of the main fleet, to Messana in Sicily. He was taken, however, by a Carthaginian squadron, and carried to Africa. Having been at length released from confinement in Carthage, he returned home and obtained the consulship; and he now avenged his former disgrace by taking many places in Sicily, and particularly Panormus. He conquered also great part of Sardinia and Corsica. He was father to Publius and Cneus Scipio. Publius, in the beginning of the second Punic war, was sent with an army to Spain to oppose Hannibal; but, when he heard that his enemy had passed over into Italy, he attempted, by his quick marches and secret evolutions, to stop his progress. He was conquered by Hannibal near the Ticinus, where he would have lost his life had",
+   "c1s5": "not his son, afterward surnamed Africanus, courageously defended him. He again passed into Spain, where he obtained some memorable victories over the Carthaginians and the inhabitants of the country. His brother Cneus shared the supreme command with him, but their great confidence proved their ruin. They separated their armies, and soon after Publius was at-",
+   "c2s1": "tacked by the two Hasdrubals and Mago, who commanded the Carthaginian armies. The forces of Publius were too few to resist with success the three Carthaginian generals. The Romans were cut to pieces, and their commander was left on the field of battle. No sooner had the enemy obtained this victory, than they immediately marched to meet Cneus Scipio, whom the revolt of 30,000 Celtiberians had weakened and alarmed. The general, who was already apprized of his brother’s death, secured an eminence, where he was soon surrounded on all sides. After desperate acts of valour he was left among the slain, or, according to some, he fled into a tower, where he was burned with some of his friends by the victorious enemy.—VIII. Publius Cornelius, surnamed ''Africanus'', was son of Publius Scipio, who was killed in Spain. He first distinguished himself at the battle of Ticinus, where he saved his father’s life. The battle of Can-",
+   "c2s2": "næ, which proved so fatal to the Roman arms, did not dishearten the young Scipio; and he no sooner heard that some of his countrymen wished in despair to abandon Italy, than, sword in hand, he obliged them to swear eternal fidelity to Rome, and to promise to put to immediate death the first person who attempted to retire from his country. In his twenty-first year Scipio was made ædile. Not long after this, the Romans heard of the defeat and death of the two Scipios in Spain, and immediately young Scipio was appointed to avenge the death of his father and of his uncle, and to vindicate the military honour of the republic. It was soon known how able he was to be at the head of an army. The various nations of Spain were conquered, and in four years the Carthaginians were completely driven out. The whole province became tributary to Rome; New Carthage submitted in one day; and in a battle 54,000 of the enemy were left dead on the field. After these signal victories, Scipio was recalled to Rome, which still trembled in continual",
+   "c2s3": "dread of Hannibal, who was at her gates. The conqueror of the Carthaginians in Spain was looked upon as a proper general to encounter Hannibal in Italy; but Scipio opposed the measures which his countrymen wished to pursue, and he declared in the senate that if Hannibal was to be conquered, he must be conquered in Africa. These bold measures were immediately adopted, though opposed by the age and experience of the great Fabius, and Scipio was empowered to conduct the war on the coast of Africa. With the dignity of consul he embarked for Carthage. Success attended his arms; his conquests were here as rapid as in Spain. The Carthaginian armies were routed, the camp of the crafty Asdrubal was set on fire during the night, and his troops totally defeated in a drawn battle. These repeated losses alarmed Carthage. Hannibal, who was victorious at the gates of Rome, was instantly recalled to defend the walls of his country, and the two greatest generals of the age met each other in the field. Terms of accommodation",
+   "c2s4": "were proposed; but in the parley which the two commanders had together, nothing satisfactory was offered; and, while the one enlarged on the vicissitudes of human affairs, the other wished to dictate like a conqueror, and recommended the decision of the controversy to the sword. This celebrated battle was fought near Zama, and both generals displayed their military knowledge in drawing up their armies and in choosing their ground. Their courage and intrepidity were not less conspicuous in charging the enemy. A thousand acts of valour were performed on both sides; and though the Carthaginians fought in their own defence, and the Romans for fame and glory, yet the conqueror of Italy was vanquished. About 20,000 Carthaginians were slain, and the same number made prisoners of war, B.C. 202. Only 2000 of the Romans were killed. This battle was decisive: the Carthaginians sued for peace, which Scipio at last granted on the most severe"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    428,
+    4312,
+    554,
+    4372
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15622,
+    "output_tokens": 3124,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SCIPIO.||SCIPIO.}}</noinclude>{{nop}}{{sc|Scipīo}}, a celebrated family at Rome, whose name is identified with some of the most splendid triumphs of the Roman arms. They were a branch of the Cornelian House, and are said to have derived their family appellation from the Latin term ''scipio'', “a staff,” because one of their number, Cornelius, had guided his blind father, and been to him as a staff; or, as Macrobius expresses it, “''Non aliter dicti Scipiones; nisi quod Cornelius, qui cognominem patrem luminibus carentem pro baculo regebat, Scipio cognominatus, nomen ex cognomine posteris dedit.''” (''Sat.'', 1, 6.)—The most eminent of the name were, I. P. Cornelius Scipio, who served, B.C. 393, under the dictator Camillus, and distinguished himself at the taking of Veii. In 392 B.C. he was chosen military tribune with consular power, and, in conjunction with his colleague Cossus, ravaged the territory of the Falisci, and compelled them to sue for peace.—II. P. Cornelius Scipio, son of the preceding, was curule ædile 363 B.C.—III. P. Cornelius Scipio, son of the preceding, was master of the horse to the dictator Camillus, 346 B.C.—IV. P. Cornelius Scipio, son of the preceding, was dictator 305 B.C.; having been appointed such, not so much with a view to any warlike operations, as for the purpose of holding the consular comitia, the two consuls being absent in the field.—V. L. Cornelius Scipio, son of the preceding, was chosen ''interrex'' on the refusal of the dictator Manlius to hold the election for consuls under the Licinian law. He softened down the irritated feelings of the commons by procuring the election of C. Marcius Rutilius, a plebeian, to the consulship. He obtained the consulship himself 348 B.C., but, being prevented by severe illness from conducting the war against the Gauls, he transferred the command to his plebeian colleague, M. Popilius Lænas.—VI. L. Cornelius Scipio Barbatus, grandson of the preceding, was consul 298 B.C. He fought a bloody but indecisive battle with the Etrurians, near Volaterra. The enemy, however, having abandoned their camp in the night-season, the consul laid waste the adjacent country with fire and sword. He also reduced Samnium and Lucania. His tomb was discovered in 1780, containing an epitaph in very early Latin, commemorating the events of his life and his many virtues. (''Dunlop’s Rom. Lit.'', vol. 1, p. 52, ''seq.'')—VII. Cn. Cornelius Scipio Asina, so called from his having brought into the forum, on the back of a she-ass (''asina''), the money for a piece of ground which he had purchased, or, according to another account, his daughter’s marriage-portion, in order to display it before the eyes of suiters. He was the son of the preceding. In 260 B.C. he superintended, with Duilius the consul, the building of the first Roman fleet, and subsequently sailed with 17 ships, in advance of the main fleet, to Messana in Sicily. He was taken, however, by a Carthaginian squadron, and carried to Africa. Having been at length released from confinement in Carthage, he returned home and obtained the consulship; and he now avenged his former disgrace by taking many places in Sicily, and particularly Panormus. He conquered also great part of Sardinia and Corsica. He was father to Publius and Cneus Scipio. Publius, in the beginning of the second Punic war, was sent with an army to Spain to oppose Hannibal; but, when he heard that his enemy had passed over into Italy, he attempted, by his quick marches and secret evolutions, to stop his progress. He was conquered by Hannibal near the Ticinus, where he would have lost his life had not his son, afterward surnamed Africanus, courageously defended him. He again passed into Spain, where he obtained some memorable victories over the Carthaginians and the inhabitants of the country. His brother Cneus shared the supreme command with him, but their great confidence proved their ruin. They separated their armies, and soon after Publius was attacked by the two Hasdrubals and Mago, who commanded the Carthaginian armies. The forces of Publius were too few to resist with success the three Carthaginian generals. The Romans were cut to pieces, and their commander was left on the field of battle. No sooner had the enemy obtained this victory, than they immediately marched to meet Cneus Scipio, whom the revolt of 30,000 Celtiberians had weakened and alarmed. The general, who was already apprized of his brother’s death, secured an eminence, where he was soon surrounded on all sides. After desperate acts of valour he was left among the slain, or, according to some, he fled into a tower, where he was burned with some of his friends by the victorious enemy.—VIII. Publius Cornelius, surnamed ''Africanus'', was son of Publius Scipio, who was killed in Spain. He first distinguished himself at the battle of Ticinus, where he saved his father’s life. The battle of Cannæ, which proved so fatal to the Roman arms, did not dishearten the young Scipio; and he no sooner heard that some of his countrymen wished in despair to abandon Italy, than, sword in hand, he obliged them to swear eternal fidelity to Rome, and to promise to put to immediate death the first person who attempted to retire from his country. In his twenty-first year Scipio was made ædile. Not long after this, the Romans heard of the defeat and death of the two Scipios in Spain, and immediately young Scipio was appointed to avenge the death of his father and of his uncle, and to vindicate the military honour of the republic. It was soon known how able he was to be at the head of an army. The various nations of Spain were conquered, and in four years the Carthaginians were completely driven out. The whole province became tributary to Rome; New Carthage submitted in one day; and in a battle 54,000 of the enemy were left dead on the field. After these signal victories, Scipio was recalled to Rome, which still trembled in continual dread of Hannibal, who was at her gates. The conqueror of the Carthaginians in Spain was looked upon as a proper general to encounter Hannibal in Italy; but Scipio opposed the measures which his countrymen wished to pursue, and he declared in the senate that if Hannibal was to be conquered, he must be conquered in Africa. These bold measures were immediately adopted, though opposed by the age and experience of the great Fabius, and Scipio was empowered to conduct the war on the coast of Africa. With the dignity of consul he embarked for Carthage. Success attended his arms; his conquests were here as rapid as in Spain. The Carthaginian armies were routed, the camp of the crafty Asdrubal was set on fire during the night, and his troops totally defeated in a drawn battle. These repeated losses alarmed Carthage. Hannibal, who was victorious at the gates of Rome, was instantly recalled to defend the walls of his country, and the two greatest generals of the age met each other in the field. Terms of accommodation were proposed; but in the parley which the two commanders had together, nothing satisfactory was offered; and, while the one enlarged on the vicissitudes of human affairs, the other wished to dictate like a conqueror, and recommended the decision of the controversy to the sword. This celebrated battle was fought near Zama, and both generals displayed their military knowledge in drawing up their armies and in choosing their ground. Their courage and intrepidity were not less conspicuous in charging the enemy. A thousand acts of valour were performed on both sides; and though the Carthaginians fought in their own defence, and the Romans for fame and glory, yet the conqueror of Italy was vanquished. About 20,000 Carthaginians were slain, and the same number made prisoners of war, B.C. 202. Only 2000 of the Romans were killed. This battle was decisive: the Carthaginians sued for peace, which Scipio at last granted on the most severe<noinclude><references/></noinclude>"
+}

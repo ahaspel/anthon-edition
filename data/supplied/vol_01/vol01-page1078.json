@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1078,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1077",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1077",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1334,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     59,
+     30,
+     2621,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     59,
+     213,
+     1420,
+     998
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     59,
+     998,
+     1415,
+     2078
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     59,
+     2078,
+     1409,
+     2677
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     59,
+     2677,
+     1409,
+     3642
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     59,
+     3642,
+     1414,
+     4384
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1407,
+     194,
+     2621,
+     999
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1401,
+     999,
+     2621,
+     2078
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     2078,
+     2621,
+     3153
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     3153,
+     2621,
+     3798
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     3798,
+     2621,
+     4384
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PIE||PIN}}",
+   "c1s1": "ing devoted a part of their territory to the raising of grain. (''Adelung'', ''Mithradates'', vol. 2, p. 96.)\n\n{{sc|Pictŏnes}}, a people of Aquitanic Gaul, a short distance below the Ligeris or ''Loire.'' Their territory corresponds to the modern ''Poitou.'' Ptolemy assigns them two capitals, Augustoritum and Limonum, but the former in strictness belonged to the Lemovices. The city of Limonum, the true capital, answers to the modern ''Poitiers.'' Strabo gives the name of this people with the short penult, Ptolemy with the long one. The short quantity is followed by Lucan (1, 436). Ammianus Marcellinus uses the form Pictavi. (''Amm. Marcell.'', 15, 11.)\n\n{{sc|Picumnus}} and {{sc|Pilumnus}}, two deities of the Latins,",
+   "c1s2": "presiding over nuptial auspices. (''Non.'', c. 12, n. 36.—''Varro'', ''ap. Non.'', ''l. c.'') The new-born child, too, was placed by the midwife on the ground, and the favour of these deities was propitiated for it. Pilumnus was also one of the three deities who kept off Silvanus from lying-in women at night. (''Varro'', ''frag.'', p. 231.) The other two were Intercido and Deverra. Three men went by night round the house, to signify that these deities were watchful: they first struck the threshold with an axe, then with a pestle (''pilum''), and finally swept (''deverrere'') with brooms; because trees are not cut (''cæduntur'') and pruned without an axe, corn bruised without a pestle, or heaped up without brooms. Hence the names of the deities, who prevented the wood-god Silvanus from molesting parturient females. (''Keightley’s Mythology'', p. 537.) Servius, in place of Picumnus, uses the name Pithumnus, and makes this deity to have been the brother of Pilumnus, and to have discovered the art of manuring land; hence he was also called ''Sterculius'' and ''Ster-''",
+   "c1s3": "''quilinus'', from ''stercus'', “manure.” The same authority makes Pilumnus to have invented the art of pounding corn in a mortar (''pilum''), whence his name. (''Serv. ad Virg.'', ''Æn.'', 9, 4.—Compare ''Plin.'', 3, 18.) Some of the ancient grammarians regarded these two deities as identical with Castor and Pollux, than which nothing can be more erroneous. Piso, one of this class of writers, deduced the name Pilumnus from ''pello'', “to drive away” or “avert,” because he averted the evils that are incident to infancy, “''quia pellit mala infantiæ.''” (''Spangenberg'', ''Vet. Lat. Relig. Do-",
+   "c1s4": "''mest.'', p. 65.)\n\n{{sc|Picus}}, a fabulous king of Latium, son of Saturn, and celebrated for his beauty and his love of steeds. He married Canens, the daughter of Janus and Venilia, renowned for the sweetness and power of her voice. One day Picus went forth to the chase clad in a purple cloak, bound round his neck with gold. He entered the wood where Circe happened to be at that time gathering magic herbs. She was instantly struck with love, and implored the prince to respond to her passion. Picus, faithful to his beloved Canens, indignantly spurned her advances, and Circe, in revenge, struck him with her wand, and instantly he was changed into a bird with purple plumage and a yellow ring around its neck. This bird was called by his name ''Picus'', “the woodpecker.” (''Ovid'', ''Met.'', 14, 320, ''seqq.''—''Plut.'', ''Quæst. Rom.'', 21.) Servius says that Picus was married to Pomona (''ad Æn.'', 7, 190).",
+   "c1s5": "—This legend seems to have been devised to give an origin for the woodpecker after the manner of the Greeks. (''Keightley’s Mythology'', p. 538.—Compare ''Spangenberg'', ''Vet. Lat. Rel. Dom.'', p. 62.)\n\n{{sc|Pierĭa}}, I. a region of Macedonia, directly north of Thessaly, and extending along the Thermaïc Gulf. It formed one of the most interesting parts of Macedonia, both in consideration of the traditions to which it has given birth, as being the first seat of the Muses, and the birthplace of Orpheus; and also of the important events which occurred there at a later period, involving the destiny of the Macedonian empire, and many other parts of Greece. The name of Pieria,",
+   "c2s1": "which was known to Homer (''Il'', 14, 226), was derived apparently from the Pieres, a Thracian people, who were subsequently expelled by the Temenidæ, the conquerors of Macedonia, and driven north beyond the Strymon and Mount Pangæus, where they formed a new settlement. (''Thucyd.'', 2, 99.—''Herod.'', 7, 112.) The boundaries which historians and geographers have assigned to this province vary; for Strabo, or, rather, his epitomiser, includes it between the Haliacmon and Axius. (''Strab.'', 330.) Livy also seems to place it north of Dium (44, 9), while most authors ascribe that town to Pieria. Ptolemy gives the name of Pieria to all the country between the mouth of the Peneus and that of the Ludias. (''Cramer’s Anc. Greece'', vol. 1,",
+   "c2s2": "p. 204.)—II. A district of Syria, bounded on the west by the Sinus Issicus, on the north by Mount Pierius (the southern continuation of Amanus), from which the region received its name. (''Ptol.''—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 851.)\n\n{{sc|Pierĭdes}}, I. a name given to the Muses, from the district of Pieria, their natal region. (''Vid.'' Musæ.)—II. The nine daughters of Pierus, who challenged the Muses to a contest of skill, and were overcome and changed into magpies. Some suppose that the victorious Muses took their name, just as Minerva, according to some authorities, assumed that of the giant Pallas after she had conquered him. (''Ovid'', ''Met.'', 5, 300.)\n\n{{sc|Piĕrus}}, a native of Thessaly, father of the Pierides who challenged the Muses. (''Vid.'' Pierides, II.)\n\n{{sc|Pigrum Mare}}, an appellation given to the extreme Northern Ocean, from its being supposed to be in a semi-congealed or sluggish state. (''Plin.'', 4, 13.—''Tacit.'', ''Germ.'', 45.)",
+   "c2s3": "¶\n{{sc|Pilumnus}}. ''Vid.'' Picumnus.\n\n{{sc|Pimplēa}}, a small town of Macedonia, not far from Dium and Libethra, where Orpheus was said by some to have been born. (''Strab.'', ''Epit.'', 330.—''Apollon. Rhod.'', 1, 23, ''et Schol. ad loc.''—''Lycophr.'', v. 273.)\n\n{{sc|Pinarĭi}} and {{sc|Potitĭi}}, two distinguished families among the subjects of Evander, at the time when Hercules visited Italy on his return from Spain. A sacrifice having been offered to the hero by Evander, the Potitii and Pinarii were invited to assist in the ceremonies and share the entertainment. It happened that the Potitii attended in time, and the entrails were served up to them; the Pinarii, arriving after the entrails were eaten, came in for the rest of the feast; hence it continued a rule, as long as the Pinarian family existed, that they should not eat of the entrails. The Potitii, instructed by Evander, were directors of that solemnity for many ages, until the solemn office of the family was delegated to public servants, on which the whole race of the Potitii became extinct.",
+   "c2s4": "This desecration of the rites of Hercules was brought about, it is said, by the censor Appius Claudius, who induced the Potitii by means of a large sum of money to teach the manner of performing these rites to the public slaves mentioned above. (''Liv.'', 1, 7.—''Id.'', 9, 29.—''Festus'', ''s. v. Potitium.''—''Serv. ad Æn.'', 8, 269.)\n\n{{sc|Pinărus}}, a river of Cilicia Campestris, rising in Mount Amanus, and falling into the Sinus Issicus near Issus. The Greek and Persian armies were at first drawn up on opposite banks of this stream: Darius on the side of Issus, Alexander towards Syria. The modern name of the Pinarus is the ''Deli-sou.''",
+   "c2s5": "(''French Strabo'', vol. 4, pt. 2, p. 384.)\n\n{{sc|Pindărus}}, a celebrated lyric poet of Thebes, in Bœotia, born, according to Böckh, in the spring of 522 B.C. (Olympiad 64.3), and who died, according to a probable statement, at the age of eighty. (''Pindar, ed. Böckh'', vol. 3, p. 12.—Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 17, who makes his birth-year 518 B.C.) He was, therefore, nearly in the prime of life at the time when Xerxes invaded Greece, and when the battles of Thermopylæ and Salamis were fought"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15060,
+    "output_tokens": 4112,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PIE||PIN}}</noinclude>ing devoted a part of their territory to the raising of grain. (''Adelung'', ''Mithradates'', vol. 2, p. 96.)\n\n{{sc|Pictŏnes}}, a people of Aquitanic Gaul, a short distance below the Ligeris or ''Loire.'' Their territory corresponds to the modern ''Poitou.'' Ptolemy assigns them two capitals, Augustoritum and Limonum, but the former in strictness belonged to the Lemovices. The city of Limonum, the true capital, answers to the modern ''Poitiers.'' Strabo gives the name of this people with the short penult, Ptolemy with the long one. The short quantity is followed by Lucan (1, 436). Ammianus Marcellinus uses the form Pictavi. (''Amm. Marcell.'', 15, 11.)\n\n{{sc|Picumnus}} and {{sc|Pilumnus}}, two deities of the Latins, presiding over nuptial auspices. (''Non.'', c. 12, n. 36.—''Varro'', ''ap. Non.'', ''l. c.'') The new-born child, too, was placed by the midwife on the ground, and the favour of these deities was propitiated for it. Pilumnus was also one of the three deities who kept off Silvanus from lying-in women at night. (''Varro'', ''frag.'', p. 231.) The other two were Intercido and Deverra. Three men went by night round the house, to signify that these deities were watchful: they first struck the threshold with an axe, then with a pestle (''pilum''), and finally swept (''deverrere'') with brooms; because trees are not cut (''cæduntur'') and pruned without an axe, corn bruised without a pestle, or heaped up without brooms. Hence the names of the deities, who prevented the wood-god Silvanus from molesting parturient females. (''Keightley’s Mythology'', p. 537.) Servius, in place of Picumnus, uses the name Pithumnus, and makes this deity to have been the brother of Pilumnus, and to have discovered the art of manuring land; hence he was also called ''Sterculius'' and ''Sterquilinus'', from ''stercus'', “manure.” The same authority makes Pilumnus to have invented the art of pounding corn in a mortar (''pilum''), whence his name. (''Serv. ad Virg.'', ''Æn.'', 9, 4.—Compare ''Plin.'', 3, 18.) Some of the ancient grammarians regarded these two deities as identical with Castor and Pollux, than which nothing can be more erroneous. Piso, one of this class of writers, deduced the name Pilumnus from ''pello'', “to drive away” or “avert,” because he averted the evils that are incident to infancy, “''quia pellit mala infantiæ.''” (''Spangenberg'', ''Vet. Lat. Relig. Do''mest.'', p. 65.)\n\n{{sc|Picus}}, a fabulous king of Latium, son of Saturn, and celebrated for his beauty and his love of steeds. He married Canens, the daughter of Janus and Venilia, renowned for the sweetness and power of her voice. One day Picus went forth to the chase clad in a purple cloak, bound round his neck with gold. He entered the wood where Circe happened to be at that time gathering magic herbs. She was instantly struck with love, and implored the prince to respond to her passion. Picus, faithful to his beloved Canens, indignantly spurned her advances, and Circe, in revenge, struck him with her wand, and instantly he was changed into a bird with purple plumage and a yellow ring around its neck. This bird was called by his name ''Picus'', “the woodpecker.” (''Ovid'', ''Met.'', 14, 320, ''seqq.''—''Plut.'', ''Quæst. Rom.'', 21.) Servius says that Picus was married to Pomona (''ad Æn.'', 7, 190). —This legend seems to have been devised to give an origin for the woodpecker after the manner of the Greeks. (''Keightley’s Mythology'', p. 538.—Compare ''Spangenberg'', ''Vet. Lat. Rel. Dom.'', p. 62.)\n\n{{sc|Pierĭa}}, I. a region of Macedonia, directly north of Thessaly, and extending along the Thermaïc Gulf. It formed one of the most interesting parts of Macedonia, both in consideration of the traditions to which it has given birth, as being the first seat of the Muses, and the birthplace of Orpheus; and also of the important events which occurred there at a later period, involving the destiny of the Macedonian empire, and many other parts of Greece. The name of Pieria, which was known to Homer (''Il'', 14, 226), was derived apparently from the Pieres, a Thracian people, who were subsequently expelled by the Temenidæ, the conquerors of Macedonia, and driven north beyond the Strymon and Mount Pangæus, where they formed a new settlement. (''Thucyd.'', 2, 99.—''Herod.'', 7, 112.) The boundaries which historians and geographers have assigned to this province vary; for Strabo, or, rather, his epitomiser, includes it between the Haliacmon and Axius. (''Strab.'', 330.) Livy also seems to place it north of Dium (44, 9), while most authors ascribe that town to Pieria. Ptolemy gives the name of Pieria to all the country between the mouth of the Peneus and that of the Ludias. (''Cramer’s Anc. Greece'', vol. 1, p. 204.)—II. A district of Syria, bounded on the west by the Sinus Issicus, on the north by Mount Pierius (the southern continuation of Amanus), from which the region received its name. (''Ptol.''—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 851.)\n\n{{sc|Pierĭdes}}, I. a name given to the Muses, from the district of Pieria, their natal region. (''Vid.'' Musæ.)—II. The nine daughters of Pierus, who challenged the Muses to a contest of skill, and were overcome and changed into magpies. Some suppose that the victorious Muses took their name, just as Minerva, according to some authorities, assumed that of the giant Pallas after she had conquered him. (''Ovid'', ''Met.'', 5, 300.)\n\n{{sc|Piĕrus}}, a native of Thessaly, father of the Pierides who challenged the Muses. (''Vid.'' Pierides, II.)\n\n{{sc|Pigrum Mare}}, an appellation given to the extreme Northern Ocean, from its being supposed to be in a semi-congealed or sluggish state. (''Plin.'', 4, 13.—''Tacit.'', ''Germ.'', 45.)\n\n{{sc|Pilumnus}}. ''Vid.'' Picumnus.\n\n{{sc|Pimplēa}}, a small town of Macedonia, not far from Dium and Libethra, where Orpheus was said by some to have been born. (''Strab.'', ''Epit.'', 330.—''Apollon. Rhod.'', 1, 23, ''et Schol. ad loc.''—''Lycophr.'', v. 273.)\n\n{{sc|Pinarĭi}} and {{sc|Potitĭi}}, two distinguished families among the subjects of Evander, at the time when Hercules visited Italy on his return from Spain. A sacrifice having been offered to the hero by Evander, the Potitii and Pinarii were invited to assist in the ceremonies and share the entertainment. It happened that the Potitii attended in time, and the entrails were served up to them; the Pinarii, arriving after the entrails were eaten, came in for the rest of the feast; hence it continued a rule, as long as the Pinarian family existed, that they should not eat of the entrails. The Potitii, instructed by Evander, were directors of that solemnity for many ages, until the solemn office of the family was delegated to public servants, on which the whole race of the Potitii became extinct. This desecration of the rites of Hercules was brought about, it is said, by the censor Appius Claudius, who induced the Potitii by means of a large sum of money to teach the manner of performing these rites to the public slaves mentioned above. (''Liv.'', 1, 7.—''Id.'', 9, 29.—''Festus'', ''s. v. Potitium.''—''Serv. ad Æn.'', 8, 269.)\n\n{{sc|Pinărus}}, a river of Cilicia Campestris, rising in Mount Amanus, and falling into the Sinus Issicus near Issus. The Greek and Persian armies were at first drawn up on opposite banks of this stream: Darius on the side of Issus, Alexander towards Syria. The modern name of the Pinarus is the ''Deli-sou.'' (''French Strabo'', vol. 4, pt. 2, p. 384.)\n\n{{sc|Pindărus}}, a celebrated lyric poet of Thebes, in Bœotia, born, according to Böckh, in the spring of 522 B.C. (Olympiad 64.3), and who died, according to a probable statement, at the age of eighty. (''Pindar, ed. Böckh'', vol. 3, p. 12.—Compare ''Clinton'', ''Fast. Hell.'', vol. 1, p. 17, who makes his birth-year 518 B.C.) He was, therefore, nearly in the prime of life at the time when Xerxes invaded Greece, and when the battles of Thermopylæ and Salamis were fought<noinclude><references/></noinclude>"
+}

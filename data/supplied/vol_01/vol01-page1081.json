@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1081,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1080",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1080",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1361,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2582,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     192,
+     1389,
+     1248
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1248,
+     1382,
+     2266
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2266,
+     1376,
+     3341
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3341,
+     1378,
+     3712
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3712,
+     1378,
+     4451
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     194,
+     2582,
+     1194
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     1194,
+     2582,
+     2268
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     2268,
+     2582,
+     3341
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     3341,
+     2582,
+     4294
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     4294,
+     2582,
+     4451
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PINDARUS.||PIR}}",
+   "c1s1": "tax, and marked by rarer dialectic forms. Lastly, there are the Lydian odes, the number of which is inconsiderable: their metre is mostly trochaic, and of a particularly soft character, agreeing with the tone of the poetry. Pindar appears to have preferred the Lydian rhythms for odes which were destined to be sung during a procession to a temple or at the altar, and in which the favour of the deity was implored in an humble spirit. (''Müller'', ''Gr. Lit.'', p. 216, ''seqq.'')—The scholar comes to the study of Pindar, as to that of one whom fable and history, poetry and criticism, have alike delighted to honour. The writers of Greece speak of him as the man whose birth was celebrated by the songs and dances of the deities themselves, in joyous anticipation of those immortal hymns which he was to frame in their praise; to whom in after life the God of Poetry himself devoted a share of the offerings brought to his shrine, and conceded a chair of honour in his most favoured temple. These were in-",
+   "c1s2": "deed fables, but fables that evinced the truth: the reputation which they testified went on increasing in magnitude and splendour. The glory of succeeding poets, the severity of the most refined criticism, the spread of sceptic philosophy no way impaired it; it was not obscured by the literary darkness of his country; it was not overpowered by the literary brightness of rival states. The fastidious Athenian was proud of the compliment paid to his city by a Bœotian; the elegant Rhodian inscribed his verses in letters of gold within the temple of his guardian deity; and, in a later age, Alexander, the son of Philip, “bade spare the house of Pindarus,” when Thebes fell in ruins beneath his hand. Pindar has not improperly been called the Sacerdotal Poet of Greece; and that he must have been of high consideration with the priesthood will be easily believed. He stood forth the champion of the “graceful religion of Greece;” and he seems to have laboured, on the one hand, to defend it from the sneers",
+   "c1s3": "and profaneness of the philosophers; and, on the other, to spiritualize it, and to prevent its degenerating into the mere image-worship of the vulgar. His deities, therefore, are neither like those of Homer, nor the insulted Olympians of Æschylus; they come in visions of the night; they stand in a moment before the eyes of the mortal who prays to them, and whom they deign to favour; they see and hear all things; they flit in an instant from land to land, and the elements yield, and are innoxuous to their impassible forms. But these forms are not minutely described; the fables respecting them are rejected in the whole as untrue, or better versions of them are given. With Pindar the deity is not the capricious, jealous being, whose evil eye the fortunate man has reason to tremble at; but just, benignant, the author and wise ruler of all things: whom it is dreadful to slander, and with whom it is idle to contend: he moulds everything to his will; he bows the spirit of the high-minded, and crowns with glory the moderate and humble; he is the",
+   "c1s4": "guardian of princes, and if he deign not to be a guide to the ruler of the city, it is hard indeed to restore the people to order and peace. Nor is this all. Pindar is not merely a devout, but he is also an eminently moral poet. Plato observes of him, in the Menon, that he maintained the immortality of the soul; and he lays down, with remarkable distinctness, the doctrine of",
+   "c1s5": "future happiness or misery. On principles such as these, it is no wonder that Pindar’s poetry should abound with maxims of the highest morality in every part; not a page, indeed, is without them. They spread a colour over the whole, of which no idea can be given by a few extracts. (''Quarterly Review'', No. 56, p. 410, ''seqq.'')—We have remaining, at the present day, forty-five of the Epinikia, or triumphal odes of Pindar, together with some few fragments of his other productions. The Epinikia are divided into four classes or kinds, and derive their names respectively from",
+   "c2s1": "the four great games of Greece. Thus we have, 1st, ''Olympic Odes'', to the number of fourteen; 2d, ''Pythian'', to the number of twelve; 3d, ''Nemean'', eleven in number; and, 4th, ''Isthmian'', amounting to eight. This division, however, is not that of the poet himself; we owe it to the grammarian Aristophanes of Byzantium. This individual selected out of the general collection of Epinikia a certain number of pieces that had reference, more or less, to victories gained at the several games of Greece. It did not suffice, in the eyes of this critic, that an ode should celebrate some victory gained in these assemblies in order to be judged worthy of a place in his selection; for there are fragments remaining of the poems of Pindar which have direct allusion to such subjects, and yet were excluded by Aristophanes. On the other hand, we find, in the selection made by him, one ode, having no reference to any particular victory, namely, the second Pythian; as",
+   "c2s2": "well as some others, which, though they celebrate deeds of martial prowess, contain no mention whatever of those peculiar exploits, of which the four great national celebrations of the Hellenic race were respectively the theatres.—Hermann has shown, that the basis of Pindar’s diction is epic, but that he employs Doric forms as often as they appear more expressive, or are better adapted to the metre which he employs. Sometimes he gives the preference to Æolic forms, which was his native dialect. Hermann also remarks, that the verses of Pindar abound in ''hiatus'', without there being any appearance of his having used the digamma, which in his days had partially disappeared from the Æolic dialect, and which Alcæus and Sappho had only occasionally employed. After the example of the ancient poets, he makes the vowel long which is followed by a mute and liquid. The remark of Hermann respecting the mixture of dialects in Pindar has been acquiesced in by Böckh, who observes, that the copyists have frequently removed the Doricisms from",
+   "c2s3": "the Olympic Odes, while they have been preserved more carefully in the other works of the poet.—The best edition of Pindar is that of Böckh, ''Lips.'', 1811–22, 3 vols. 4to. The text is corrected by the aid of thirty-seven MSS. Previous to the appearance of this edition, that of Heyne was regarded as the best. Heyne’s work appeared in 1773, ''Götting.'', 2 vols. 8vo. A second edition of it was published in 1798, ''Götting.'', 3 vols. 8vo, containing Hermann’s commentary on the metres of Pindar. The third edition appeared, after Heyne’s death, in 1817, under the supervision of Schæffer. An excellent school and college edition, by L. Dissen, based on that of Böckh, forms part of Jacobs’s and Rost’s “Bibliotheca Græca,” ''Goth. et Erfurdt.'', 1830, 8vo. (''Schöll'', ''Gesch. Gr. Lit.'', vol. 1, p. 196, ''seqq.''—''Id. ib.'', vol 3, p. 598.)\n\n{{sc|Pindenissus}}, a city of Cilicia, belonging to the Eleuthero-Cilices. It was situated on a height of great elevation and strength, forming part of the range of Amanus. Cicero took it after a siege of 57 days,",
+   "c2s4": "and compelled the Tibareni, a neighbouring tribe, to submit likewise. The modern ''Behesni'' is supposed to occupy its site. (''Cic.'', ''Ep. ad Fam.'', 15, 4.—''Id.'', ''Ep. ad Att.'', 5, 20.)\n\n{{sc|Pindus}}, I. a name applied by the Greeks to the elevated chain which separates Thessaly from Epirus, and the waters falling into the Ionian Sea and Ambracian Gulf, from those streams which discharge themselves into the Ægean. Towards the north it joined the great Illyrian and Macedonian ridges of Bora and Scardus, while to the south it was connected with the ramifications of Œta, and the Ætolian and Acarnanian mountains. (''Herodotus'', 7, 129.—''Strabo'', 430.—''Pind.'', ''Pyth.'', 9, 27.—''Virgil'', ''Eclog.'', 10, 11.—''Ovid'', ''Metamorph.'', 2, 224.—''Cramer’s Ancient Greece'', vol. 1, p. 353.)—II. A town and river of Doris in Greece. The river flowed into the Cephissus at Lilæa, a Phocian town. According to Strabo, the",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15494,
+    "output_tokens": 3231,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PINDARUS.||PIR}}</noinclude>tax, and marked by rarer dialectic forms. Lastly, there are the Lydian odes, the number of which is inconsiderable: their metre is mostly trochaic, and of a particularly soft character, agreeing with the tone of the poetry. Pindar appears to have preferred the Lydian rhythms for odes which were destined to be sung during a procession to a temple or at the altar, and in which the favour of the deity was implored in an humble spirit. (''Müller'', ''Gr. Lit.'', p. 216, ''seqq.'')—The scholar comes to the study of Pindar, as to that of one whom fable and history, poetry and criticism, have alike delighted to honour. The writers of Greece speak of him as the man whose birth was celebrated by the songs and dances of the deities themselves, in joyous anticipation of those immortal hymns which he was to frame in their praise; to whom in after life the God of Poetry himself devoted a share of the offerings brought to his shrine, and conceded a chair of honour in his most favoured temple. These were indeed fables, but fables that evinced the truth: the reputation which they testified went on increasing in magnitude and splendour. The glory of succeeding poets, the severity of the most refined criticism, the spread of sceptic philosophy no way impaired it; it was not obscured by the literary darkness of his country; it was not overpowered by the literary brightness of rival states. The fastidious Athenian was proud of the compliment paid to his city by a Bœotian; the elegant Rhodian inscribed his verses in letters of gold within the temple of his guardian deity; and, in a later age, Alexander, the son of Philip, “bade spare the house of Pindarus,” when Thebes fell in ruins beneath his hand. Pindar has not improperly been called the Sacerdotal Poet of Greece; and that he must have been of high consideration with the priesthood will be easily believed. He stood forth the champion of the “graceful religion of Greece;” and he seems to have laboured, on the one hand, to defend it from the sneers and profaneness of the philosophers; and, on the other, to spiritualize it, and to prevent its degenerating into the mere image-worship of the vulgar. His deities, therefore, are neither like those of Homer, nor the insulted Olympians of Æschylus; they come in visions of the night; they stand in a moment before the eyes of the mortal who prays to them, and whom they deign to favour; they see and hear all things; they flit in an instant from land to land, and the elements yield, and are innoxuous to their impassible forms. But these forms are not minutely described; the fables respecting them are rejected in the whole as untrue, or better versions of them are given. With Pindar the deity is not the capricious, jealous being, whose evil eye the fortunate man has reason to tremble at; but just, benignant, the author and wise ruler of all things: whom it is dreadful to slander, and with whom it is idle to contend: he moulds everything to his will; he bows the spirit of the high-minded, and crowns with glory the moderate and humble; he is the guardian of princes, and if he deign not to be a guide to the ruler of the city, it is hard indeed to restore the people to order and peace. Nor is this all. Pindar is not merely a devout, but he is also an eminently moral poet. Plato observes of him, in the Menon, that he maintained the immortality of the soul; and he lays down, with remarkable distinctness, the doctrine of future happiness or misery. On principles such as these, it is no wonder that Pindar’s poetry should abound with maxims of the highest morality in every part; not a page, indeed, is without them. They spread a colour over the whole, of which no idea can be given by a few extracts. (''Quarterly Review'', No. 56, p. 410, ''seqq.'')—We have remaining, at the present day, forty-five of the Epinikia, or triumphal odes of Pindar, together with some few fragments of his other productions. The Epinikia are divided into four classes or kinds, and derive their names respectively from the four great games of Greece. Thus we have, 1st, ''Olympic Odes'', to the number of fourteen; 2d, ''Pythian'', to the number of twelve; 3d, ''Nemean'', eleven in number; and, 4th, ''Isthmian'', amounting to eight. This division, however, is not that of the poet himself; we owe it to the grammarian Aristophanes of Byzantium. This individual selected out of the general collection of Epinikia a certain number of pieces that had reference, more or less, to victories gained at the several games of Greece. It did not suffice, in the eyes of this critic, that an ode should celebrate some victory gained in these assemblies in order to be judged worthy of a place in his selection; for there are fragments remaining of the poems of Pindar which have direct allusion to such subjects, and yet were excluded by Aristophanes. On the other hand, we find, in the selection made by him, one ode, having no reference to any particular victory, namely, the second Pythian; as well as some others, which, though they celebrate deeds of martial prowess, contain no mention whatever of those peculiar exploits, of which the four great national celebrations of the Hellenic race were respectively the theatres.—Hermann has shown, that the basis of Pindar’s diction is epic, but that he employs Doric forms as often as they appear more expressive, or are better adapted to the metre which he employs. Sometimes he gives the preference to Æolic forms, which was his native dialect. Hermann also remarks, that the verses of Pindar abound in ''hiatus'', without there being any appearance of his having used the digamma, which in his days had partially disappeared from the Æolic dialect, and which Alcæus and Sappho had only occasionally employed. After the example of the ancient poets, he makes the vowel long which is followed by a mute and liquid. The remark of Hermann respecting the mixture of dialects in Pindar has been acquiesced in by Böckh, who observes, that the copyists have frequently removed the Doricisms from the Olympic Odes, while they have been preserved more carefully in the other works of the poet.—The best edition of Pindar is that of Böckh, ''Lips.'', 1811–22, 3 vols. 4to. The text is corrected by the aid of thirty-seven MSS. Previous to the appearance of this edition, that of Heyne was regarded as the best. Heyne’s work appeared in 1773, ''Götting.'', 2 vols. 8vo. A second edition of it was published in 1798, ''Götting.'', 3 vols. 8vo, containing Hermann’s commentary on the metres of Pindar. The third edition appeared, after Heyne’s death, in 1817, under the supervision of Schæffer. An excellent school and college edition, by L. Dissen, based on that of Böckh, forms part of Jacobs’s and Rost’s “Bibliotheca Græca,” ''Goth. et Erfurdt.'', 1830, 8vo. (''Schöll'', ''Gesch. Gr. Lit.'', vol. 1, p. 196, ''seqq.''—''Id. ib.'', vol 3, p. 598.)\n\n{{sc|Pindenissus}}, a city of Cilicia, belonging to the Eleuthero-Cilices. It was situated on a height of great elevation and strength, forming part of the range of Amanus. Cicero took it after a siege of 57 days, and compelled the Tibareni, a neighbouring tribe, to submit likewise. The modern ''Behesni'' is supposed to occupy its site. (''Cic.'', ''Ep. ad Fam.'', 15, 4.—''Id.'', ''Ep. ad Att.'', 5, 20.)\n\n{{sc|Pindus}}, I. a name applied by the Greeks to the elevated chain which separates Thessaly from Epirus, and the waters falling into the Ionian Sea and Ambracian Gulf, from those streams which discharge themselves into the Ægean. Towards the north it joined the great Illyrian and Macedonian ridges of Bora and Scardus, while to the south it was connected with the ramifications of Œta, and the Ætolian and Acarnanian mountains. (''Herodotus'', 7, 129.—''Strabo'', 430.—''Pind.'', ''Pyth.'', 9, 27.—''Virgil'', ''Eclog.'', 10, 11.—''Ovid'', ''Metamorph.'', 2, 224.—''Cramer’s Ancient Greece'', vol. 1, p. 353.)—II. A town and river of Doris in Greece. The river flowed into the Cephissus at Lilæa, a Phocian town. According to Strabo, the<noinclude><references/></noinclude>"
+}

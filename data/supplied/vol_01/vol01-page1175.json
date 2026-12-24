@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1175,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1174",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1174",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1402,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2617,
+     192
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     192,
+     1420,
+     1288
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1288,
+     1419,
+     2309
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2309,
+     1419,
+     2467
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2467,
+     1419,
+     3489
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3489,
+     1420,
+     4328
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1410,
+     189,
+     2617,
+     1237
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     1237,
+     2617,
+     2311
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     2311,
+     2617,
+     3373
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     3373,
+     2617,
+     4328
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PYTHAGORAS.||PYTHAGORAS.}}",
+   "c1s1": "It was farther corrupted by the followers of Plato, even in the Old Academy, and afterward in the Alexandrean school. The latter, especially, made no scruple of obtruding their own dogmas upon the world, under the sanction of Pythagoras or any other ancient sage, and were chiefly employed in attempting to reconcile, or, rather, confound the doctrines of the ancient philosophers with later systems.—If the unconnected and doubtful records which remain can enable us to form any judgment upon this subject, the following may perhaps be considered as a faint delineation of the Pythagorean philosophy: The end of philosophy is to free the mind from those encumbrances which hinder its progress towards perfection, and to raise it to the contemplation of immutable truth, and the knowledge of divine and spiritual objects. This effect must be produced by easy steps, lest the mind, hitherto conversant only with sensible things, should revolt at the change. The first step towards wisdom is the study of mathematics, a science which contemplates objects",
+   "c1s2": "that lie in the middle way, being corporeal and incorporeal beings, and, as it were, on the confines of both, and which most advantageously inures the mind to contemplation.—The most probable explanation of the Pythagorean doctrine of numbers is, that they are used as symbolical or emblematical representations of the first principles and forms of nature, and particularly of those eternal and immutable essences to which Plato afterward gave the appellation of Ideas. Not being able, or not choosing, to explain in simple language the abstract notions of principles and forms, Pythagoras seems to have made use of numbers, as geometricians make use of diagrams, to assist the conceptions of scholars. More particularly, conceiving some analogy between numbers and the intelligent forms which subsist in the Divine Mind, he made the former a symbol of the latter. As numbers proceed from unity, or the Monad, as a simple root, whence they branch out into various combina-",
+   "c1s3": "tions, and assume new properties in their progress, so he conceived the different forms of nature to recede, at different distances, from their common source, the",
+   "c1s4": "pure and simple essence of Deity, and at every degree of distance to assume certain properties in some measure analogous to those of numbers; and hence he concluded that the origin of things, their emanation from the first being, and their subsequent progression through various orders, if not capable of a perfectly clear explanation, might, however, be illustrated by symbols and resemblances borrowed from numbers. According to some writers, the Pythagorean Monad denotes the active principle in nature, or God; the Duad, the passive principle, or matter; the Triad, the world formed by the union of the two former; and the Tetractys, the perfection of nature. The Tetractys, or quadrate, according to the Pythagoreans, was the root of the eternally flowing nature. (''Carm.'', ''Aur.'', 47.—''Iamblich.'', ''Vit. Pythag.'', 162.) What they understood by the grand Tetractys, whether the sum of the first four numbers, that is, ten; or the sum of the first four odd and the first four even, that is, thir-",
+   "c1s5": "ty-six, is unimportant; for the essential is not the symbol, but what the symbol represented. (''Plut.'', ''de Is. et Os.'', 76.—''Id.'', ''de Anim. Procr.'', 30.—''Ritter'', ''Hist. of Philos.'', vol. 1, p. 363.) Next to numbers, music had the chief place in the preparatory exercise of the Pythagorean school, by means of which the mind was to be raised above the dominion of passion, and inured to contemplation. Pythagoras considered music not only as an art to be judged of by the ear, but as a science to be reduced to mathematical principles and proportions. The musical chords are said to have been discovered by him in the following manner: As he was one day reflecting on this subject, happening to pass by a smith’s forge where several men were successively striking with their hammers a",
+   "c2s1": "piece of heated iron upon an anvil, he remarked that all the sounds produced by their strokes were harmonious except one. The sounds which he observed to be chords were the octave, the fifth, and the third; but that sound which he perceived to lie between the third and the fifth he found to be discordant. Going into the workshop, he observed that the diversity of sounds arose, not from the forms of the hammers, nor from the force with which they were struck, nor from the position of the iron, but merely from the difference of weight in the hammers. Taking, therefore, the exact weight of the several hammers, he went home, and suspended four strings of the same substance, length, and thickness, and twisted in the same degree, and hung a weight at the lower end of each, respectively, equal to the weight of the hammers; upon striking the strings, he found that the musical chords of the strings corresponded with those of the hammers. Hence it is said that he proceeded to form a musical",
+   "c2s2": "scale, and to construct stringed instruments. His scale was, after his death, engraved on brass, and preserved in the temple of Juno at Samos. Pythagoras conceived that the celestial spheres in which the planets move, striking upon the ether through which they pass, must produce a sound, and that this sound must vary according to the diversity of their magnitude, velocity, and relative distance. Taking it for granted that everything respecting the heavenly bodies is adjusted with perfect regularity, he farther imagined that all the circumstances necessary to render the sounds produced by their motions harmonious, were fixed in such exact proportions, that the most perfect harmony was produced by their revolutions. This fanciful doctrine respecting the music of the spheres gave rise to the names which Pythagoras applied to musical tones. The last note in the musical octave he called ''Hypate'' (ὑπάτη), because he supposed the sphere of Saturn, the highest planet, to give the deepest tone; and the highest note he called ''Neate'' (νεάτη), from the",
+   "c2s3": "sphere of the moon, which, being the lowest or nearest the earth, he imagined produced the shrillest sound. In like manner of the rest. It was said of Pythagoras by his followers, who hesitated at no assertion, however improbable, which might seem to exalt their master’s fame, that he was the only mortal so far favoured by the gods as to have been permitted to hear the celestial music of the spheres. Besides arithmetic and music, Pythagoras cultivated geometry, which he had learned in Egypt; but he greatly improved it by investigating new theorems, and by digesting its principles, in an order more perfectly systematical than had before been done. Several Grecians, about the time of Pythagoras, applied themselves to mathematical learning, particularly Thales in Ionia. But Pythagoras seems to have done more than any other philosopher of this period towards reducing geometry to a regular science. His definition of a point is a monad or unity with position. He taught that a geometrical point corresponds to unity in arithmetic, a line",
+   "c2s4": "to two, a superficies to three, a solid to four. Of the geometrical theorems ascribed to him, the following are the principal: That the interior angles of every triangle are together equal to two right angles; that the only polygons which will fill up the whole space about a given point are the equilateral triangle, the square, and the hexagon; the first to be taken six times, the second four times, and the third three times; and that, in rectangular triangles, the square of the side which subtends the right angle is equal to the sum of the squares of the sides that contain the right angle. Upon the invention of this latter proposition (''Euclid'', 1, 47), Plutarch says that Pythagoras offered an ox, others, an hecatomb to the gods. But this story is thought by Cicero inconsistent with the institutions of Pythagoras, which, as he supposes, did not admit of animal sacrifices.—Pythagoras inferred the stature of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15149,
+    "output_tokens": 2849,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PYTHAGORAS.||PYTHAGORAS.}}</noinclude>It was farther corrupted by the followers of Plato, even in the Old Academy, and afterward in the Alexandrean school. The latter, especially, made no scruple of obtruding their own dogmas upon the world, under the sanction of Pythagoras or any other ancient sage, and were chiefly employed in attempting to reconcile, or, rather, confound the doctrines of the ancient philosophers with later systems.—If the unconnected and doubtful records which remain can enable us to form any judgment upon this subject, the following may perhaps be considered as a faint delineation of the Pythagorean philosophy: The end of philosophy is to free the mind from those encumbrances which hinder its progress towards perfection, and to raise it to the contemplation of immutable truth, and the knowledge of divine and spiritual objects. This effect must be produced by easy steps, lest the mind, hitherto conversant only with sensible things, should revolt at the change. The first step towards wisdom is the study of mathematics, a science which contemplates objects that lie in the middle way, being corporeal and incorporeal beings, and, as it were, on the confines of both, and which most advantageously inures the mind to contemplation.—The most probable explanation of the Pythagorean doctrine of numbers is, that they are used as symbolical or emblematical representations of the first principles and forms of nature, and particularly of those eternal and immutable essences to which Plato afterward gave the appellation of Ideas. Not being able, or not choosing, to explain in simple language the abstract notions of principles and forms, Pythagoras seems to have made use of numbers, as geometricians make use of diagrams, to assist the conceptions of scholars. More particularly, conceiving some analogy between numbers and the intelligent forms which subsist in the Divine Mind, he made the former a symbol of the latter. As numbers proceed from unity, or the Monad, as a simple root, whence they branch out into various combinations, and assume new properties in their progress, so he conceived the different forms of nature to recede, at different distances, from their common source, the pure and simple essence of Deity, and at every degree of distance to assume certain properties in some measure analogous to those of numbers; and hence he concluded that the origin of things, their emanation from the first being, and their subsequent progression through various orders, if not capable of a perfectly clear explanation, might, however, be illustrated by symbols and resemblances borrowed from numbers. According to some writers, the Pythagorean Monad denotes the active principle in nature, or God; the Duad, the passive principle, or matter; the Triad, the world formed by the union of the two former; and the Tetractys, the perfection of nature. The Tetractys, or quadrate, according to the Pythagoreans, was the root of the eternally flowing nature. (''Carm.'', ''Aur.'', 47.—''Iamblich.'', ''Vit. Pythag.'', 162.) What they understood by the grand Tetractys, whether the sum of the first four numbers, that is, ten; or the sum of the first four odd and the first four even, that is, thirty-six, is unimportant; for the essential is not the symbol, but what the symbol represented. (''Plut.'', ''de Is. et Os.'', 76.—''Id.'', ''de Anim. Procr.'', 30.—''Ritter'', ''Hist. of Philos.'', vol. 1, p. 363.) Next to numbers, music had the chief place in the preparatory exercise of the Pythagorean school, by means of which the mind was to be raised above the dominion of passion, and inured to contemplation. Pythagoras considered music not only as an art to be judged of by the ear, but as a science to be reduced to mathematical principles and proportions. The musical chords are said to have been discovered by him in the following manner: As he was one day reflecting on this subject, happening to pass by a smith’s forge where several men were successively striking with their hammers a piece of heated iron upon an anvil, he remarked that all the sounds produced by their strokes were harmonious except one. The sounds which he observed to be chords were the octave, the fifth, and the third; but that sound which he perceived to lie between the third and the fifth he found to be discordant. Going into the workshop, he observed that the diversity of sounds arose, not from the forms of the hammers, nor from the force with which they were struck, nor from the position of the iron, but merely from the difference of weight in the hammers. Taking, therefore, the exact weight of the several hammers, he went home, and suspended four strings of the same substance, length, and thickness, and twisted in the same degree, and hung a weight at the lower end of each, respectively, equal to the weight of the hammers; upon striking the strings, he found that the musical chords of the strings corresponded with those of the hammers. Hence it is said that he proceeded to form a musical scale, and to construct stringed instruments. His scale was, after his death, engraved on brass, and preserved in the temple of Juno at Samos. Pythagoras conceived that the celestial spheres in which the planets move, striking upon the ether through which they pass, must produce a sound, and that this sound must vary according to the diversity of their magnitude, velocity, and relative distance. Taking it for granted that everything respecting the heavenly bodies is adjusted with perfect regularity, he farther imagined that all the circumstances necessary to render the sounds produced by their motions harmonious, were fixed in such exact proportions, that the most perfect harmony was produced by their revolutions. This fanciful doctrine respecting the music of the spheres gave rise to the names which Pythagoras applied to musical tones. The last note in the musical octave he called ''Hypate'' (ὑπάτη), because he supposed the sphere of Saturn, the highest planet, to give the deepest tone; and the highest note he called ''Neate'' (νεάτη), from the sphere of the moon, which, being the lowest or nearest the earth, he imagined produced the shrillest sound. In like manner of the rest. It was said of Pythagoras by his followers, who hesitated at no assertion, however improbable, which might seem to exalt their master’s fame, that he was the only mortal so far favoured by the gods as to have been permitted to hear the celestial music of the spheres. Besides arithmetic and music, Pythagoras cultivated geometry, which he had learned in Egypt; but he greatly improved it by investigating new theorems, and by digesting its principles, in an order more perfectly systematical than had before been done. Several Grecians, about the time of Pythagoras, applied themselves to mathematical learning, particularly Thales in Ionia. But Pythagoras seems to have done more than any other philosopher of this period towards reducing geometry to a regular science. His definition of a point is a monad or unity with position. He taught that a geometrical point corresponds to unity in arithmetic, a line to two, a superficies to three, a solid to four. Of the geometrical theorems ascribed to him, the following are the principal: That the interior angles of every triangle are together equal to two right angles; that the only polygons which will fill up the whole space about a given point are the equilateral triangle, the square, and the hexagon; the first to be taken six times, the second four times, and the third three times; and that, in rectangular triangles, the square of the side which subtends the right angle is equal to the sum of the squares of the sides that contain the right angle. Upon the invention of this latter proposition (''Euclid'', 1, 47), Plutarch says that Pythagoras offered an ox, others, an hecatomb to the gods. But this story is thought by Cicero inconsistent with the institutions of Pythagoras, which, as he supposes, did not admit of animal sacrifices.—Pythagoras inferred the stature of<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1324,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1323",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1323",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1285,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     209,
+     34,
+     2716,
+     165
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     164,
+     1428,
+     1167
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     1167,
+     1421,
+     2255
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     2255,
+     1416,
+     3270
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     209,
+     3270,
+     1417,
+     4345
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     165,
+     2716,
+     1172
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     1172,
+     2716,
+     2146
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     2146,
+     2716,
+     2362
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     2362,
+     2716,
+     3279
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     3279,
+     2716,
+     4345
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THEATRUM.||THEATRUM.}}",
+   "c1s1": "Hermeas and Proclus, the commentators on Plato, the loss is not very great.—Pratinas was a native of Phlius, and a poet of higher talent. He too attempted the new style of dramatic composition, and once obtained a tragic victory. But the manifest pre-eminence of the youthful Æschylus probably deterred the Phliasian from continuing to cultivate the graver form of the art, and led him to contrive a novel and mixed kind of play. Borrowing from tragedy its external form and mythological materials, Pratinas added a chorus of Satyrs, with their lively songs, gestures, and movements. This new composition was called the ''Satyric Drama.'' The novelty was exceedingly well-timed. The innovations of Thespis and Phrynichus had banished the Satyric chorus, with its wild pranks and merriment, to the great displeasure of the commonalty, who retained a strong regret for their old amusement amid the new and more refined exhibitions.",
+   "c1s2": "The Satyric drama gave them back, under an improved form, the favourite diversion of former times; and was received with such universal applause, that the tragic poets, in compliance with the humour of their auditors, deemed it advisable to combine this ludicrous exhibition with their graver pieces. One Satyric drama was added to each tragic trilogy, as long as the custom of contending with a series of plays, and not with single pieces, continued. Æschylus, Sophocles, and Euripides were all distinguished Satyric composers; and in the ''Cyclops'' of the latter we possess the only extant specimen of this singular composition. As regards the changes produced by Æschylus in the drama, ''vid.'' Æschylus.\n\n{{c|2. ''Dramatic Contests.''}}\n\nThe precise time at which the contests of the drama commenced is uncertain. The Arundel Marble would make them coeval with the first inventions of Thespis. On the other hand, Plutarch assures us that",
+   "c1s3": "no scenic contests were established until some years after the early Thespian exhibitions. (''Vit. Sol.'', 29.) The true account appears to be this: The contests of the Dithyrambic and Satyric choruses were almost contemporaneous with their origin. Those of the Dithyramb continued without interruption to the latest period of theatric spectacle in ancient Greece: and although the great improvements of Thespis might, for the moment, excite admiration rather than competition, yet doubtless his distinguished success soon stimulated others to attempt this new and popular kind of entertainment, and rival the originator. Under Æschylus and his immediate successors the theatrical contests advanced to a high degree of importance. They were placed under the superintendence of the magistracy; the representations were given with every advantage of stage decoration, and the expenses defrayed as a public concern. These contests were maintained at Athens with more or less splen-",
+   "c1s4": "dour and talent for several centuries, long surviving her independence and grandeur.—In accordance with the origin of the drama, its contests were confined to the ''Dionysia'', or festivals of Bacchus, the patron deity of scenic entertainments. These festivals were four in number, and occurred in the 6th, 7th, 8th, and 9th months respectively of the Attic year. (''Donaldson'', ''Theatre of the Greeks'', p. 132, and the authorities quoted by him, ''in notis.'')—1. The “''Country-Dionysia''” (Τὰ κατ’ ἀγροὺς Διονύσια) were held in all the country towns and villages throughout Attica, in Poseideon, the sixth Athenian month, corresponding to the latter part of December and the beginning of January. Aristophanes has left us a picture of this festival in the ''Acharnians'' (v. 235, &c.). About to offer a sacrifice to Bacchus, Dicæapolis appears on the stage, with his household marshalled in regular procession. His young daughter carries the sacred basket; a slave bears aloft the mystic symbol of the god; the honest",
+   "c2s1": "old countryman himself comes last, chanting the Phallic song, while the wife, stationed upon the house-top, looks on as spectatress. The number of actors is here, of course, limited to one family, as Dicæapolis had purchased the truce for himself alone. In times of peace and quiet the whole population of the δῆμος joined in the solemnities.—2. The “''Festival of the wine-press''” (τὰ Ληναῖα) was held in the month Gamelion, which corresponded to the Ionian month Lenæon, and to part of January and February. It was, like the rural Dionysia, a vintage-festival, but differed from it in being confined to a particular spot in the city of Athens, called the Lenæon, where the first wine-press (ληνός) was erected.—3. The “''Anthesteria''” (τὰ Ἀνθεστήρια, or τὰ ἐν Λίμναις) were held on the 11th, 12th, and 13th days of the month Anthesterion. This was not a vintage-festival like the other two. The new wine was drawn from the cask on the",
+   "c2s2": "first day of the feast, which was called Πιθοίγια, or “''the Broachings''.” It was tasted on the second day, which was called Χόες, or “''the drinking-cups'';” while the third day was called Χύτροι, on account of the banqueting which went on then. At the ''Choës'', each of the citizens had a separate cup, a custom which arose, according to tradition, from the presence of Orestes at the feast before he had been duly purified (''Müller’s Eumeniden'', § 50): it has been thought, however, to refer to a difference of castes among the worshippers at the time of the adoption of the Dionysian rites in the city.—4. The “''Great Dionysia''” (τὰ ἐν ἄστει, τὰ κατ’ ἄστυ, or τὰ ἀστικά) were celebrated between the 8th and 18th of Elaphebolion. (''Æschin.'', περὶ παραπρεσπ., p. 36.) This festival is always to be understood when the Dionysia are mentioned without any qualifying epithet.—At the first, second, and fourth of these festivals, it is known that theatrical ex-",
+   "c2s3": "hibitions took place. The exhibitions at the country Dionysia were generally of old pieces. Indeed, there is no instance of a play being acted on those occasions for the first time, at least after the Greek drama had",
+   "c2s4": "arrived at perfection. At the Lenæa and the great Dionysia, both tragedies and comedies were performed; at the latter, the tragedies at least were always new pieces.—At the time of the greater Dionysia there was always a great concourse of strangers in Athens: deputations bringing the tribute from the several dependant states, visitants from the cities in alliance, and foreigners from all parts of the civilized world: for these Διονύσια were the dramatic ''Olympia'' of Greece. (''Aristoph.'', ''Acharn.'', 474.)—We may estimate the importance attached to these scenic exhibitions from the care manifested in providing by public enactment for their due regulation and support. They were placed under the immediate superintendence of the first magistrates in the state: the representations at the ''great Dionysia'' under that of the chief archon, those at the ''Lenæa'' under that of him",
+   "c2s5": "called the king-archon. (''Jul. Pollux'', 8, 89, ''seqq.'') To this presiding archon the candidates presented their pieces. He selected the most deserving compositions, and assigned to every poet thus deemed worthy of admission to the contest three actors by lot, together with a chorus. The equipment of these choruses was considered a public concern, and, as such, like the fitting out of triremes and the other λειτουργίαι, or ''state duties'', was imposed upon the wealthier members of the community. The ἐπιμεληταί of each tribe selected one of their body to bear the cost and superintend the training of a chorus. This individual was termed Χορηγός, his office Χορηγία. The Choragus was considered as the religious representative of the whole people. Hence his person and the ornaments which he procured for the occasion were sacred. (''Demosth. in Mid.'', p. 519.) He was said to do the state’s work for it (λειτουργεῖν.—Consult ''Valckenaer ad Ammon.'', 2, 16.—''Ruhnk.'', ''Epist.''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14446,
+    "output_tokens": 3876,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THEATRUM.||THEATRUM.}}</noinclude>Hermeas and Proclus, the commentators on Plato, the loss is not very great.—Pratinas was a native of Phlius, and a poet of higher talent. He too attempted the new style of dramatic composition, and once obtained a tragic victory. But the manifest pre-eminence of the youthful Æschylus probably deterred the Phliasian from continuing to cultivate the graver form of the art, and led him to contrive a novel and mixed kind of play. Borrowing from tragedy its external form and mythological materials, Pratinas added a chorus of Satyrs, with their lively songs, gestures, and movements. This new composition was called the ''Satyric Drama.'' The novelty was exceedingly well-timed. The innovations of Thespis and Phrynichus had banished the Satyric chorus, with its wild pranks and merriment, to the great displeasure of the commonalty, who retained a strong regret for their old amusement amid the new and more refined exhibitions. The Satyric drama gave them back, under an improved form, the favourite diversion of former times; and was received with such universal applause, that the tragic poets, in compliance with the humour of their auditors, deemed it advisable to combine this ludicrous exhibition with their graver pieces. One Satyric drama was added to each tragic trilogy, as long as the custom of contending with a series of plays, and not with single pieces, continued. Æschylus, Sophocles, and Euripides were all distinguished Satyric composers; and in the ''Cyclops'' of the latter we possess the only extant specimen of this singular composition. As regards the changes produced by Æschylus in the drama, ''vid.'' Æschylus.\n\n{{c|2. ''Dramatic Contests.''}}\n\nThe precise time at which the contests of the drama commenced is uncertain. The Arundel Marble would make them coeval with the first inventions of Thespis. On the other hand, Plutarch assures us that no scenic contests were established until some years after the early Thespian exhibitions. (''Vit. Sol.'', 29.) The true account appears to be this: The contests of the Dithyrambic and Satyric choruses were almost contemporaneous with their origin. Those of the Dithyramb continued without interruption to the latest period of theatric spectacle in ancient Greece: and although the great improvements of Thespis might, for the moment, excite admiration rather than competition, yet doubtless his distinguished success soon stimulated others to attempt this new and popular kind of entertainment, and rival the originator. Under Æschylus and his immediate successors the theatrical contests advanced to a high degree of importance. They were placed under the superintendence of the magistracy; the representations were given with every advantage of stage decoration, and the expenses defrayed as a public concern. These contests were maintained at Athens with more or less splendour and talent for several centuries, long surviving her independence and grandeur.—In accordance with the origin of the drama, its contests were confined to the ''Dionysia'', or festivals of Bacchus, the patron deity of scenic entertainments. These festivals were four in number, and occurred in the 6th, 7th, 8th, and 9th months respectively of the Attic year. (''Donaldson'', ''Theatre of the Greeks'', p. 132, and the authorities quoted by him, ''in notis.'')—1. The “''Country-Dionysia''” (Τὰ κατ’ ἀγροὺς Διονύσια) were held in all the country towns and villages throughout Attica, in Poseideon, the sixth Athenian month, corresponding to the latter part of December and the beginning of January. Aristophanes has left us a picture of this festival in the ''Acharnians'' (v. 235, &c.). About to offer a sacrifice to Bacchus, Dicæapolis appears on the stage, with his household marshalled in regular procession. His young daughter carries the sacred basket; a slave bears aloft the mystic symbol of the god; the honest old countryman himself comes last, chanting the Phallic song, while the wife, stationed upon the house-top, looks on as spectatress. The number of actors is here, of course, limited to one family, as Dicæapolis had purchased the truce for himself alone. In times of peace and quiet the whole population of the δῆμος joined in the solemnities.—2. The “''Festival of the wine-press''” (τὰ Ληναῖα) was held in the month Gamelion, which corresponded to the Ionian month Lenæon, and to part of January and February. It was, like the rural Dionysia, a vintage-festival, but differed from it in being confined to a particular spot in the city of Athens, called the Lenæon, where the first wine-press (ληνός) was erected.—3. The “''Anthesteria''” (τὰ Ἀνθεστήρια, or τὰ ἐν Λίμναις) were held on the 11th, 12th, and 13th days of the month Anthesterion. This was not a vintage-festival like the other two. The new wine was drawn from the cask on the first day of the feast, which was called Πιθοίγια, or “''the Broachings''.” It was tasted on the second day, which was called Χόες, or “''the drinking-cups'';” while the third day was called Χύτροι, on account of the banqueting which went on then. At the ''Choës'', each of the citizens had a separate cup, a custom which arose, according to tradition, from the presence of Orestes at the feast before he had been duly purified (''Müller’s Eumeniden'', § 50): it has been thought, however, to refer to a difference of castes among the worshippers at the time of the adoption of the Dionysian rites in the city.—4. The “''Great Dionysia''” (τὰ ἐν ἄστει, τὰ κατ’ ἄστυ, or τὰ ἀστικά) were celebrated between the 8th and 18th of Elaphebolion. (''Æschin.'', περὶ παραπρεσπ., p. 36.) This festival is always to be understood when the Dionysia are mentioned without any qualifying epithet.—At the first, second, and fourth of these festivals, it is known that theatrical exhibitions took place. The exhibitions at the country Dionysia were generally of old pieces. Indeed, there is no instance of a play being acted on those occasions for the first time, at least after the Greek drama had arrived at perfection. At the Lenæa and the great Dionysia, both tragedies and comedies were performed; at the latter, the tragedies at least were always new pieces.—At the time of the greater Dionysia there was always a great concourse of strangers in Athens: deputations bringing the tribute from the several dependant states, visitants from the cities in alliance, and foreigners from all parts of the civilized world: for these Διονύσια were the dramatic ''Olympia'' of Greece. (''Aristoph.'', ''Acharn.'', 474.)—We may estimate the importance attached to these scenic exhibitions from the care manifested in providing by public enactment for their due regulation and support. They were placed under the immediate superintendence of the first magistrates in the state: the representations at the ''great Dionysia'' under that of the chief archon, those at the ''Lenæa'' under that of him called the king-archon. (''Jul. Pollux'', 8, 89, ''seqq.'') To this presiding archon the candidates presented their pieces. He selected the most deserving compositions, and assigned to every poet thus deemed worthy of admission to the contest three actors by lot, together with a chorus. The equipment of these choruses was considered a public concern, and, as such, like the fitting out of triremes and the other λειτουργίαι, or ''state duties'', was imposed upon the wealthier members of the community. The ἐπιμεληταί of each tribe selected one of their body to bear the cost and superintend the training of a chorus. This individual was termed Χορηγός, his office Χορηγία. The Choragus was considered as the religious representative of the whole people. Hence his person and the ornaments which he procured for the occasion were sacred. (''Demosth. in Mid.'', p. 519.) He was said to do the state’s work for it (λειτουργεῖν.—Consult ''Valckenaer ad Ammon.'', 2, 16.—''Ruhnk.'', ''Epist.''<noinclude><references/></noinclude>"
+}
