@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 1117,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1116",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1116",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1409,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2625,
+     205
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     203,
+     1437,
+     1258
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1258,
+     1433,
+     2277
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2277,
+     1427,
+     2706
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2706,
+     1426,
+     3776
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3776,
+     1424,
+     4350
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     205,
+     2625,
+     828
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     828,
+     2625,
+     1794
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     1794,
+     2625,
+     2600
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     2600,
+     2625,
+     3137
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3137,
+     2625,
+     3722
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     3722,
+     2625,
+     4350
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLUTARCHUS.||PLUTARCHUS.}}",
+   "c1s1": "cate the decline of national literature, but which was more than once rendered illustrious at Rome by great talents and the effects of persecution. It is well known, that, under the bad emperors, and amid the universal slavery that then prevailed, philosophy was the only asylum to which liberty fled when banished from the forum and the senate. Philosophy, in earlier days, had effected the ruin of the republic; it was then only a vain scepticism, abused to their own bad purposes by the ambitious and the corrupting. Adopting a better vocation, it became, at a later period, a species of religion, embraced by men of resolute spirit; they needed a wisdom that might teach them how to escape, by death, the cruelty of the oppressor, and they called, for this purpose, stoicism to their aid. Plutarch, the most constant and the most contemptuous opposer of the Epicurean doctrines; Plutarch, the admirer of Plato, and a disciple of his in the belief of the soul’s immortality, of divine justice, and of moral good,",
+   "c1s2": "taught his hearers truths, less pure, indeed, than those of Christianity, but which, nevertheless, in some degree adapted themselves to the pressing wants of heroic and elevated minds.—It is not known whether Plutarch prolonged his stay in Italy until that period when Domitian, by a public decree, banished all philosophers from that country. Some critics have supposed that he made many visits to Rome, but none after the reign of this emperor. One thing, however, appears well ascertained, that he returned, when still young, to his native country, and that he remained there for the rest of his days. During this his long sojourn in the land of his fathers, Plutarch was continually occupied with plans for the benefit of his countrymen; and, to give but a single instance of his zeal in the public service, he not only filled the office of archon, the chief dignity in his native city, but even discharged with great exactness, and without the least reluctance, the duties of an inferior office, that",
+   "c1s3": "of inspector of public works, which compelled him, he tells us, to measure tile, and keep a register of the loads of stone that were brought to him. All this accords but ill with the statement of Suidas, that Plutarch was honoured with the consulship by Trajan. Such a supposition is contradicted both by the silence of history and the usuages of the Romans. Another and more recent tradition, which makes Plutarch to",
+   "c1s4": "have been the preceptor of Trajan, appears to rest on no better foundation, and can derive no support whatever from any of the genuine works of the philosopher. An employment, however, which Plutarch does seem to have filled, was that of priest of Apollo, which connected him with the sacerdotal corporation at Delphi. The period of his death is not known; but the probability is that he lived and philosophized until an advanced age, as would appear both from the tone of some of his writings and various anecdotes that are related of him.—The several productions of this writer will now be briefly examined. The work to which he owes his chief celebrity is that which bears the title of Βίοι παράλληλοι (“''Parallel Lives''”). In this he gives biographical sketches of forty-four individuals, distinguished for their virtues, their talents, and their adventures, some Greek, others Roman, and gives them in such a way that a Roman is always compared with a Greek. Five other biographies are isolated ones; twelve or fourteen are lost. The five isolated lives",
+   "c1s5": "are those of Artaxerxes Mnemon, Aratus, Galba, Otho, and Homer, though this last is probably not Plutarch’s. The lives that have perished are those of Epaminondas, Scipio, Augustus, Tiberius, Caligula, Claudius, Nero, Vitellius, Hesiod, Pindar, Crates the Cynic, Deïphantus, Aristomenes, and Aratus the poet.—Many regard the Lives of Plutarch as models of biography. The principal art of the writer consists in the delineation of character; but it has been objected to him, and, it would seem, with justice, that his characters are all",
+   "c2s1": "of a piece; that he represents his heroes either as completely enslaved by some passion, or as perfectly virtuous, and that he has not been able to depict the almost infinite variety of shades between vice and virtue. What renders the perusal of these biographies particularly attractive, is our seeing his personages constantly in action; we follow them amid public affairs, we accompany them to the scenes of private life, to the interior of their dwellings, and into the very bosom of their families. “We are not writing histories,” observes Plutarch himself, “but lives. Neither is it al-",
+   "c2s2": "ways in the most distinguished exploits that men’s virtues and vices may be best discerned; but frequently some unimportant action, some short saying or jest, distinguishes a person’s real character more than fields of carnage, the greatest battles, or the most important sieges. As painters, therefore, in their portraits, labour the likeness in the face, and particularly about the eyes, in which the peculiar turn of mind most appears, and run over the rest with a less careful hand, so must we be permitted to strike off the features of the soul, in order to give a real likeness of these great men, and leave to others the circumstantial detail of their toils and their achievements.” (''Vit. Alex.'', c. 1.) This reasoning of Plutarch’s is no doubt very just, but it supposes that the writer does not go in quest of anecdotes, and that he exercises a sound and rigid criticism in the selection of those which he actually receives. Such, however, is not the case with Plu-",
+   "c2s3": "tarch.—Another defect with which he may be justly charged, is the having entirely neglected the order of chronology, so that frequently his narrative presents only an incoherent mass of facts, and the perusal of his lives leaves behind it, at times, only a confused impression. On the other hand, the Lives of Plutarch contain a treasure of practical philosophy, of morality, and of sound and useful maxims, the fruit of a long experience: indeed, it may be asserted, that oftentimes these Lives are only so many historical commentaries on certain maxims. Notwithstanding all their faults, however, the Lives of Plutarch are full of instruction for those who wish to become well acquainted with Greek and Roman history, since the author has drawn from many sources that are",
+   "c2s4": "closed upon us. He cherished an ardent love for liberty, or, rather, democracy, which he confounded with liberty, and he has been reproached with allowing himself, on certain occasions, to be so far led away by his enthusiasm as to mistake for heroism a forgetfulness of the sentiments of nature. For example, though he would seem to state with impartiality the different sensations produced by the punishment of the sons of Brutus, and the assassination of the brother of Timoleon, still it is evident, from the manner in which he",
+   "c2s5": "expresses himself, that he approves of these two actions, and that, in his eyes, the authors of them were deserving of commendation, and free from all reproach. (''Sainte-Croix'', ''Examen'', &c., p. 74, 2d ed.) Plutarch, moreover, is not even entitled to the praise of being an impartial writer. The desire of showing that there was a time when the Greeks were superior to the Romans, pervades all his recitals, and prejudices him in favour of his Grecian heroes. His ignorance of the Latin tongue, which he himself avows in his Lives of Demosthenes and Cato, leads him into va-",
+   "c2s6": "rious errors relative to Roman history. His style has neither the purity of the Attic, nor the noble simplicity which distinguishes the classic writers. He is overloaded with erudition, and with allusions that are often obscure for us.—An able examination of the sources whence Plutarch derived the materials for his lives, is given by Heeren (''De fontibus et auctoritate vitarum parallelarum Plutarchi Commentationes IV.'', ''Götting.'', 1820, 8vo), and this inquiry becomes indispensably necessary to the professed scholar, who wishes to ascertain the degree of confidence that is due to the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15403,
+    "output_tokens": 3090,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLUTARCHUS.||PLUTARCHUS.}}</noinclude>cate the decline of national literature, but which was more than once rendered illustrious at Rome by great talents and the effects of persecution. It is well known, that, under the bad emperors, and amid the universal slavery that then prevailed, philosophy was the only asylum to which liberty fled when banished from the forum and the senate. Philosophy, in earlier days, had effected the ruin of the republic; it was then only a vain scepticism, abused to their own bad purposes by the ambitious and the corrupting. Adopting a better vocation, it became, at a later period, a species of religion, embraced by men of resolute spirit; they needed a wisdom that might teach them how to escape, by death, the cruelty of the oppressor, and they called, for this purpose, stoicism to their aid. Plutarch, the most constant and the most contemptuous opposer of the Epicurean doctrines; Plutarch, the admirer of Plato, and a disciple of his in the belief of the soul’s immortality, of divine justice, and of moral good, taught his hearers truths, less pure, indeed, than those of Christianity, but which, nevertheless, in some degree adapted themselves to the pressing wants of heroic and elevated minds.—It is not known whether Plutarch prolonged his stay in Italy until that period when Domitian, by a public decree, banished all philosophers from that country. Some critics have supposed that he made many visits to Rome, but none after the reign of this emperor. One thing, however, appears well ascertained, that he returned, when still young, to his native country, and that he remained there for the rest of his days. During this his long sojourn in the land of his fathers, Plutarch was continually occupied with plans for the benefit of his countrymen; and, to give but a single instance of his zeal in the public service, he not only filled the office of archon, the chief dignity in his native city, but even discharged with great exactness, and without the least reluctance, the duties of an inferior office, that of inspector of public works, which compelled him, he tells us, to measure tile, and keep a register of the loads of stone that were brought to him. All this accords but ill with the statement of Suidas, that Plutarch was honoured with the consulship by Trajan. Such a supposition is contradicted both by the silence of history and the usuages of the Romans. Another and more recent tradition, which makes Plutarch to have been the preceptor of Trajan, appears to rest on no better foundation, and can derive no support whatever from any of the genuine works of the philosopher. An employment, however, which Plutarch does seem to have filled, was that of priest of Apollo, which connected him with the sacerdotal corporation at Delphi. The period of his death is not known; but the probability is that he lived and philosophized until an advanced age, as would appear both from the tone of some of his writings and various anecdotes that are related of him.—The several productions of this writer will now be briefly examined. The work to which he owes his chief celebrity is that which bears the title of Βίοι παράλληλοι (“''Parallel Lives''”). In this he gives biographical sketches of forty-four individuals, distinguished for their virtues, their talents, and their adventures, some Greek, others Roman, and gives them in such a way that a Roman is always compared with a Greek. Five other biographies are isolated ones; twelve or fourteen are lost. The five isolated lives are those of Artaxerxes Mnemon, Aratus, Galba, Otho, and Homer, though this last is probably not Plutarch’s. The lives that have perished are those of Epaminondas, Scipio, Augustus, Tiberius, Caligula, Claudius, Nero, Vitellius, Hesiod, Pindar, Crates the Cynic, Deïphantus, Aristomenes, and Aratus the poet.—Many regard the Lives of Plutarch as models of biography. The principal art of the writer consists in the delineation of character; but it has been objected to him, and, it would seem, with justice, that his characters are all of a piece; that he represents his heroes either as completely enslaved by some passion, or as perfectly virtuous, and that he has not been able to depict the almost infinite variety of shades between vice and virtue. What renders the perusal of these biographies particularly attractive, is our seeing his personages constantly in action; we follow them amid public affairs, we accompany them to the scenes of private life, to the interior of their dwellings, and into the very bosom of their families. “We are not writing histories,” observes Plutarch himself, “but lives. Neither is it always in the most distinguished exploits that men’s virtues and vices may be best discerned; but frequently some unimportant action, some short saying or jest, distinguishes a person’s real character more than fields of carnage, the greatest battles, or the most important sieges. As painters, therefore, in their portraits, labour the likeness in the face, and particularly about the eyes, in which the peculiar turn of mind most appears, and run over the rest with a less careful hand, so must we be permitted to strike off the features of the soul, in order to give a real likeness of these great men, and leave to others the circumstantial detail of their toils and their achievements.” (''Vit. Alex.'', c. 1.) This reasoning of Plutarch’s is no doubt very just, but it supposes that the writer does not go in quest of anecdotes, and that he exercises a sound and rigid criticism in the selection of those which he actually receives. Such, however, is not the case with Plutarch.—Another defect with which he may be justly charged, is the having entirely neglected the order of chronology, so that frequently his narrative presents only an incoherent mass of facts, and the perusal of his lives leaves behind it, at times, only a confused impression. On the other hand, the Lives of Plutarch contain a treasure of practical philosophy, of morality, and of sound and useful maxims, the fruit of a long experience: indeed, it may be asserted, that oftentimes these Lives are only so many historical commentaries on certain maxims. Notwithstanding all their faults, however, the Lives of Plutarch are full of instruction for those who wish to become well acquainted with Greek and Roman history, since the author has drawn from many sources that are closed upon us. He cherished an ardent love for liberty, or, rather, democracy, which he confounded with liberty, and he has been reproached with allowing himself, on certain occasions, to be so far led away by his enthusiasm as to mistake for heroism a forgetfulness of the sentiments of nature. For example, though he would seem to state with impartiality the different sensations produced by the punishment of the sons of Brutus, and the assassination of the brother of Timoleon, still it is evident, from the manner in which he expresses himself, that he approves of these two actions, and that, in his eyes, the authors of them were deserving of commendation, and free from all reproach. (''Sainte-Croix'', ''Examen'', &c., p. 74, 2d ed.) Plutarch, moreover, is not even entitled to the praise of being an impartial writer. The desire of showing that there was a time when the Greeks were superior to the Romans, pervades all his recitals, and prejudices him in favour of his Grecian heroes. His ignorance of the Latin tongue, which he himself avows in his Lives of Demosthenes and Cato, leads him into various errors relative to Roman history. His style has neither the purity of the Attic, nor the noble simplicity which distinguishes the classic writers. He is overloaded with erudition, and with allusions that are often obscure for us.—An able examination of the sources whence Plutarch derived the materials for his lives, is given by Heeren (''De fontibus et auctoritate vitarum parallelarum Plutarchi Commentationes IV.'', ''Götting.'', 1820, 8vo), and this inquiry becomes indispensably necessary to the professed scholar, who wishes to ascertain the degree of confidence that is due to the<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,118 @@
+{
+ "volume": 1,
+ "page_number": 8,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n7",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n7",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2748,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     7,
+     2748,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     204,
+     2748,
+     905
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     905,
+     2748,
+     1957
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1957,
+     2748,
+     2746
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2746,
+     2748,
+     3664
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3664,
+     2748,
+     4187
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|vi|PREFACE.|}}",
+   "c1s1": "advantage, it would have appeared sufficient to republish merely the edition in two volumes, without any farther improvement. The Messrs. Harper, however, thought differently on the subject. They wished a Classical Dictionary in as complete and useful a form as it could possibly be made; and, with this view, notwithstanding the large amount which had been expended on the purchase of the work, the stereotype plates were destroyed, though still perfectly serviceable, and the editor was employed to prepare a work, which, while it should embrace all that was valuable in the additions that had from time to time been made by him, was to retain but a very small portion of the old matter of Lempriere, and to supply its place with newly-prepared articles. This has now, accordingly, been done. A ''new work'' is the result; not an improved edition of the old one, but a work on which the patient",
+   "c1s2": "labour of more than two entire years has been faithfully expended, and which, though comprised in a single volume, will be found to contain much more than even the edition of Lempriere in two volumes, as published by the Messrs. Carvill. Whatever was worth preserving among the additions previously made by the editor, he has here retained; but, in general, even these are so altered and improved as, in many instances, to be difficult of recognition; while, on the other hand, all the old articles of Lempriere, excepting a few, have been superseded by new ones.\n\nSuch is a brief history of the present work. It remains now to give a general idea of the manner in which it has been executed. The principal heads embraced in the volume are, as the title indicates, the Geography, History, Biography, Mythology, and Fine Arts of the Greeks and Romans. The subject of Archæology is only incidentally noticed, as it is the intention of the author to edit, with all convenient speed, a Dictionary of Greek and Roman Antiquities, which will contain an abstract of all the valuable matter connected with these subjects that is to be found in the writings of the most eminent German philologists. Only a few, therefore, of the more important topics that have a bearing on Archæology, are introduced into the present volume, such as the Greek Theatre, and theatrical exhibitions",
+   "c1s3": "in general, the national games of Greece, the dictatorship and agrarian laws of the Romans, and some other points of a similar kind.\n\nIf the author were asked on what particular subject, among the many that are discussed in the present volume, the greatest amount of care had been expended, he would feel strongly inclined to say, that of Ancient Geography. Not that the others have been by any means slighted, and the principal degree of labour concentrated under this head. Far from it. But the fact is, that in a work like the present, the articles which relate to Ancient Geography are by far the most numerous, and, in some respects, the most important, and require a large portion of assiduous care. In what relates, therefore, to the Geography of former days, the author thinks he can say, without the least imputation of vanity, that in no work in the English language will there be found a larger body of valuable information on this most interesting subject, than in that which is here offered to the American student. In",
+   "c1s4": "connexion with the geography of past ages, various theories, moreover, are given respecting the origin and migration of different communities, and some of the more striking legends of antiquity are referred to concerning the changes which the earth’s surface has from time to time undergone. Some idea of the nature of these topics may be formed by consulting the following articles: ''Ægyptus'', ''Atlantis'', ''Gallia'', ''Græcia'', ''Lectonia'', ''Mediterraneum Mare'', ''Meroë'', ''Ogyges'', ''Pelasgi'', and ''Phœnicia''. Nor is this all. Books of Travels have been made to contribute their stores of information, and the student is thus transported in fancy to the scenes of ancient story, and wanders, as it were, amid the most striking memorials of the past.\n\nThe Historical department has also been a subject of careful attention. Here, again, the origin of nations forms a very attractive field of inquiry, and the student is put in possession of the ablest and most recent speculations of both German and English scholarship. The Argonautic expedition, for example, the legend of the Trojan war, events dimly shadowed forth in the distant horizon of “gray antiquity;” the origin of Rome, the early movements",
+   "c1s5": "of the Doric and Ionic races among the Greeks; or, what may prove still more interesting to some, the origin of civilization in India and the remote East; all these topics will be found discussed under their respective heads, and will, it is hoped, teach the young student that history is something more than a mere record of dates, or a chronicle of wars and crimes.\n\nParticular attention has also been paid to the department of Biography. This subject will be found divided into several heads: biographical sketches, namely, of public men, of individuals eminent in literature, of scientific characters, of physicians, of philosophers, and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 6,
+    "input_tokens": 13311,
+    "output_tokens": 1582,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 19002
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|vi|PREFACE.|}}</noinclude>advantage, it would have appeared sufficient to republish merely the edition in two volumes, without any farther improvement. The Messrs. Harper, however, thought differently on the subject. They wished a Classical Dictionary in as complete and useful a form as it could possibly be made; and, with this view, notwithstanding the large amount which had been expended on the purchase of the work, the stereotype plates were destroyed, though still perfectly serviceable, and the editor was employed to prepare a work, which, while it should embrace all that was valuable in the additions that had from time to time been made by him, was to retain but a very small portion of the old matter of Lempriere, and to supply its place with newly-prepared articles. This has now, accordingly, been done. A ''new work'' is the result; not an improved edition of the old one, but a work on which the patient labour of more than two entire years has been faithfully expended, and which, though comprised in a single volume, will be found to contain much more than even the edition of Lempriere in two volumes, as published by the Messrs. Carvill. Whatever was worth preserving among the additions previously made by the editor, he has here retained; but, in general, even these are so altered and improved as, in many instances, to be difficult of recognition; while, on the other hand, all the old articles of Lempriere, excepting a few, have been superseded by new ones.\n\nSuch is a brief history of the present work. It remains now to give a general idea of the manner in which it has been executed. The principal heads embraced in the volume are, as the title indicates, the Geography, History, Biography, Mythology, and Fine Arts of the Greeks and Romans. The subject of Archæology is only incidentally noticed, as it is the intention of the author to edit, with all convenient speed, a Dictionary of Greek and Roman Antiquities, which will contain an abstract of all the valuable matter connected with these subjects that is to be found in the writings of the most eminent German philologists. Only a few, therefore, of the more important topics that have a bearing on Archæology, are introduced into the present volume, such as the Greek Theatre, and theatrical exhibitions in general, the national games of Greece, the dictatorship and agrarian laws of the Romans, and some other points of a similar kind.\n\nIf the author were asked on what particular subject, among the many that are discussed in the present volume, the greatest amount of care had been expended, he would feel strongly inclined to say, that of Ancient Geography. Not that the others have been by any means slighted, and the principal degree of labour concentrated under this head. Far from it. But the fact is, that in a work like the present, the articles which relate to Ancient Geography are by far the most numerous, and, in some respects, the most important, and require a large portion of assiduous care. In what relates, therefore, to the Geography of former days, the author thinks he can say, without the least imputation of vanity, that in no work in the English language will there be found a larger body of valuable information on this most interesting subject, than in that which is here offered to the American student. In connexion with the geography of past ages, various theories, moreover, are given respecting the origin and migration of different communities, and some of the more striking legends of antiquity are referred to concerning the changes which the earth’s surface has from time to time undergone. Some idea of the nature of these topics may be formed by consulting the following articles: ''Ægyptus'', ''Atlantis'', ''Gallia'', ''Græcia'', ''Lectonia'', ''Mediterraneum Mare'', ''Meroë'', ''Ogyges'', ''Pelasgi'', and ''Phœnicia''. Nor is this all. Books of Travels have been made to contribute their stores of information, and the student is thus transported in fancy to the scenes of ancient story, and wanders, as it were, amid the most striking memorials of the past.\n\nThe Historical department has also been a subject of careful attention. Here, again, the origin of nations forms a very attractive field of inquiry, and the student is put in possession of the ablest and most recent speculations of both German and English scholarship. The Argonautic expedition, for example, the legend of the Trojan war, events dimly shadowed forth in the distant horizon of “gray antiquity;” the origin of Rome, the early movements of the Doric and Ionic races among the Greeks; or, what may prove still more interesting to some, the origin of civilization in India and the remote East; all these topics will be found discussed under their respective heads, and will, it is hoped, teach the young student that history is something more than a mere record of dates, or a chronicle of wars and crimes.\n\nParticular attention has also been paid to the department of Biography. This subject will be found divided into several heads: biographical sketches, namely, of public men, of individuals eminent in literature, of scientific characters, of physicians, of philosophers, and<noinclude><references/></noinclude>"
+}

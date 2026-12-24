@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1333,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1332",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1332",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1352,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2681,
+     222
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     215,
+     1369,
+     1220
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1220,
+     1368,
+     2301
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2301,
+     1368,
+     2994
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2994,
+     1369,
+     3532
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3532,
+     1373,
+     4374
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     222,
+     2681,
+     1276
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     1276,
+     2681,
+     2298
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     2298,
+     2681,
+     2939
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1360,
+     2939,
+     2681,
+     3527
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3527,
+     2681,
+     4374
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THEMISTOCLES.||THEMISTOCLES.}}",
+   "c1s1": "Themistocles now urged the commanders to remain, both on account of the advantage which the narrow straits of Salamis gave to the Greeks, inferior as well in the speed as in the number of their ships, and also because, by so doing, they would preserve Megara, Salamis, and Ægina, with the Athenian women and children deposited in the latter places. When he found them still obstinate, he declared that the Athenians, if their feelings and interests, after all they had done, were so little regarded, would abandon the armament, and, taking on board their families, would seek a settlement elsewhere. This threat prevailed, and it was agreed to remain; but at the approach of the enemy the Peloponnesians again were eager to depart and provide for the defence of their own territories; on which Themistocles, to prevent the mischiefs he foresaw, and partly, also, with the double policy which marked his character, to secure to himself, in case of",
+   "c1s2": "defeat, an interest with the conquerors, sent private information to the Persian admiral of the flight which was meditated by the Greeks, and advised him to guard against it by occupying both ends of the strait between Salamis and the main-land. After the glorious day of Salamis, when the remnant of the Persian fleet had been pursued as far as the island of Andros, Themistocles proposed to continue the chase, and then to sail to the Hellespont and break down the bridge. Eurybiades opposed him, on the ground that there was danger lest the Persians, being rendered desperate, might yet be successful; and the Peloponnesians generally agreeing with Eurybiades, the proposal was rejected. On this, Themistocles persuaded the Athenians, who had been most eager for pursuit, to acquiesce; while, if we believe in the motives commonly ascribed to him, he took advantage of the incident to secure for himself, in case of banishment, a refuge in Persia, by sending a secret messenger to Xerxes, to inform him of the plan which had been proposed, and",
+   "c1s3": "say that Themistocles, through friendship to him, had procured its rejection. This view of the case, however, can hardly be the correct one. It may be easily conceived that a man like Themistocles loved the arts in which he excelled for their own sake, and might exercise the faculties with which he was pre-eminently gifted upon very slight occasions. In devising a plan, conducting an intrigue, surmounting a difficulty, in leading men to his ends without their knowledge and against their will, he might find a delight which might often be in itself a sufficient motive of action. We should be led, therefore, to suppose that this was the inducement which caused him to send this other secret",
+   "c1s4": "message to Xerxes. For that, in the very moment of victory, when he had just risen to the highest degree of reputation and influence among his countrymen, he should have foreseen the changes which fortune had in store for him, and have conceived the thought of providing a place of refuge among the barbarians, to which he might fly if he should be driven out of Greece, is a conjecture that might very naturally be formed after the event, but would scarcely have been thought probable before it.—All Greece now resounded with the",
+   "c1s5": "fame of Themistocles. The deliverance just effected was universally ascribed, next to the favour of the gods, to his foresight and presence of mind; and when the Grecian commanders met in the temple of Neptune on the Isthmus, to award the palm of individual merit, no one was generous enough to resign the first place to another, but most were just enough to award the second to Themistocles. Still higher honours, however, awaited him from Sparta, a severe judge of Athenian merit. He went thither, according to Plutarch, invited; wishing, Herodotus says, to be honoured. The Spartans gave him a chaplet of olive leaves: it was the reward they had bestowed on their own admiral Eurybiades. They added a chariot, the best the city possessed; and, to distinguish him above all other",
+   "c2s1": "foreigners that had ever entered Sparta, they sent tne three hundred knights to escort him as far as the borders of Tegea on his return. He himself subsequently dedicated a temple to Diana, as the goddess of good counsel.—Immediately after the battle of Platæa, the Athenian people had begun to bring back their families, and to rebuild their city and ramparts. But the jealousy excited in the Peloponnesians by the power and spirit which Athens had displayed was far stronger than their gratitude for what it had done and suffered in the common cause. An embassy arrived from Peloponnesus to urge the Athenians not to go on with their fortifications, but rather, as far as in them lay, to demolish the walls of all other cities out of the Peloponnesus, that the enemy, if he again returned, might have no strong place to fix his headquarters in, as recently in Thebes. If this demand had been complied with, Athens would have become entirely subject to Lacedæmon. At the same time, it was dangerous to refuse,",
+   "c2s2": "since from the past conduct of Lacedæmon there was little ground to expect that gratitude would prevent it from any action prompted by jealousy or ambition; while it was vain to hope, that the military force of Athens, weakened by the number of citizens absent with the fleet, would be able to maintain itself without the aid of walls against the united strength of Peloponnesus. In this difficulty Themistocles advised them immediately to send away the Lacedæmonian ambassadors, to raise up the walls with the utmost possible celerity, men, women, and children joining in the work, and, choosing himself and some others as ambassadors to Sparta, to send him thither at once, but to detain his colleagues until the walls had attained a sufficient height for defence. He was accordingly sent to Lacedæmon, where he put off his audience from day to day, excusing himself by saying that he waited for his colleagues, who were daily expected, and wondered that they were not come. But when re-",
+   "c2s3": "ports arrived that the walls were gaining height, he bade the magistrates not to trust to rumour, but to send some competent persons to examine for themselves. They sent accordingly, and, at the same time, Themistocles secretly directed the Athenians to detain the Lacedæmonian commissioners, but with the least possible show of compulsion, till himself and his colleagues should return. The latter were now arrived, and brought news that the walls had gained the height required: and Themistocles declared to the Lacedæmonians that Athens was already sufficiently fortified, and that henceforth, if the Lacedæmonians and their",
+   "c2s4": "allies had anything to do, they must do it as to persons able to judge both of the common interest and their own. The Spartans were secretly mortified at their failure, and probably not the less so from the consciousness that the attempt had been an unhandsome one; but their discontent did not break out openly, and the ambassadors on each part went home unquestioned —No Greek had yet rendered services such as those of Themistocles to the common cause; no Athenian except Solon had conferred equal benefits upon Athens. Themistocles was not unconscious of his own merit,",
+   "c2s5": "nor careful to suppress his sense of it. He was thought to indicate it too plainly when he dedicated his temple above mentioned to Diana, and the offence was aggravated if he himself placed his statue there, where it was still seen in the days of Plutarch, who pronounces the form no less heroic than the soul of the man. In the same spirit are several stories related by Plutarch, of the indiscretion with which he sometimes alluded to the magnitude of the debt which his countrymen owed him. He would seem, indeed, not to have discovered, till it was too late, that there are obligations which neither princes nor nations can endure, and which are forfeited if they are not discharged. After the battle of Salamis, and while the terrors of the invasion were still fresh, his influence at Athens"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15646,
+    "output_tokens": 2547,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THEMISTOCLES.||THEMISTOCLES.}}</noinclude>Themistocles now urged the commanders to remain, both on account of the advantage which the narrow straits of Salamis gave to the Greeks, inferior as well in the speed as in the number of their ships, and also because, by so doing, they would preserve Megara, Salamis, and Ægina, with the Athenian women and children deposited in the latter places. When he found them still obstinate, he declared that the Athenians, if their feelings and interests, after all they had done, were so little regarded, would abandon the armament, and, taking on board their families, would seek a settlement elsewhere. This threat prevailed, and it was agreed to remain; but at the approach of the enemy the Peloponnesians again were eager to depart and provide for the defence of their own territories; on which Themistocles, to prevent the mischiefs he foresaw, and partly, also, with the double policy which marked his character, to secure to himself, in case of defeat, an interest with the conquerors, sent private information to the Persian admiral of the flight which was meditated by the Greeks, and advised him to guard against it by occupying both ends of the strait between Salamis and the main-land. After the glorious day of Salamis, when the remnant of the Persian fleet had been pursued as far as the island of Andros, Themistocles proposed to continue the chase, and then to sail to the Hellespont and break down the bridge. Eurybiades opposed him, on the ground that there was danger lest the Persians, being rendered desperate, might yet be successful; and the Peloponnesians generally agreeing with Eurybiades, the proposal was rejected. On this, Themistocles persuaded the Athenians, who had been most eager for pursuit, to acquiesce; while, if we believe in the motives commonly ascribed to him, he took advantage of the incident to secure for himself, in case of banishment, a refuge in Persia, by sending a secret messenger to Xerxes, to inform him of the plan which had been proposed, and say that Themistocles, through friendship to him, had procured its rejection. This view of the case, however, can hardly be the correct one. It may be easily conceived that a man like Themistocles loved the arts in which he excelled for their own sake, and might exercise the faculties with which he was pre-eminently gifted upon very slight occasions. In devising a plan, conducting an intrigue, surmounting a difficulty, in leading men to his ends without their knowledge and against their will, he might find a delight which might often be in itself a sufficient motive of action. We should be led, therefore, to suppose that this was the inducement which caused him to send this other secret message to Xerxes. For that, in the very moment of victory, when he had just risen to the highest degree of reputation and influence among his countrymen, he should have foreseen the changes which fortune had in store for him, and have conceived the thought of providing a place of refuge among the barbarians, to which he might fly if he should be driven out of Greece, is a conjecture that might very naturally be formed after the event, but would scarcely have been thought probable before it.—All Greece now resounded with the fame of Themistocles. The deliverance just effected was universally ascribed, next to the favour of the gods, to his foresight and presence of mind; and when the Grecian commanders met in the temple of Neptune on the Isthmus, to award the palm of individual merit, no one was generous enough to resign the first place to another, but most were just enough to award the second to Themistocles. Still higher honours, however, awaited him from Sparta, a severe judge of Athenian merit. He went thither, according to Plutarch, invited; wishing, Herodotus says, to be honoured. The Spartans gave him a chaplet of olive leaves: it was the reward they had bestowed on their own admiral Eurybiades. They added a chariot, the best the city possessed; and, to distinguish him above all other foreigners that had ever entered Sparta, they sent tne three hundred knights to escort him as far as the borders of Tegea on his return. He himself subsequently dedicated a temple to Diana, as the goddess of good counsel.—Immediately after the battle of Platæa, the Athenian people had begun to bring back their families, and to rebuild their city and ramparts. But the jealousy excited in the Peloponnesians by the power and spirit which Athens had displayed was far stronger than their gratitude for what it had done and suffered in the common cause. An embassy arrived from Peloponnesus to urge the Athenians not to go on with their fortifications, but rather, as far as in them lay, to demolish the walls of all other cities out of the Peloponnesus, that the enemy, if he again returned, might have no strong place to fix his headquarters in, as recently in Thebes. If this demand had been complied with, Athens would have become entirely subject to Lacedæmon. At the same time, it was dangerous to refuse, since from the past conduct of Lacedæmon there was little ground to expect that gratitude would prevent it from any action prompted by jealousy or ambition; while it was vain to hope, that the military force of Athens, weakened by the number of citizens absent with the fleet, would be able to maintain itself without the aid of walls against the united strength of Peloponnesus. In this difficulty Themistocles advised them immediately to send away the Lacedæmonian ambassadors, to raise up the walls with the utmost possible celerity, men, women, and children joining in the work, and, choosing himself and some others as ambassadors to Sparta, to send him thither at once, but to detain his colleagues until the walls had attained a sufficient height for defence. He was accordingly sent to Lacedæmon, where he put off his audience from day to day, excusing himself by saying that he waited for his colleagues, who were daily expected, and wondered that they were not come. But when reports arrived that the walls were gaining height, he bade the magistrates not to trust to rumour, but to send some competent persons to examine for themselves. They sent accordingly, and, at the same time, Themistocles secretly directed the Athenians to detain the Lacedæmonian commissioners, but with the least possible show of compulsion, till himself and his colleagues should return. The latter were now arrived, and brought news that the walls had gained the height required: and Themistocles declared to the Lacedæmonians that Athens was already sufficiently fortified, and that henceforth, if the Lacedæmonians and their allies had anything to do, they must do it as to persons able to judge both of the common interest and their own. The Spartans were secretly mortified at their failure, and probably not the less so from the consciousness that the attempt had been an unhandsome one; but their discontent did not break out openly, and the ambassadors on each part went home unquestioned —No Greek had yet rendered services such as those of Themistocles to the common cause; no Athenian except Solon had conferred equal benefits upon Athens. Themistocles was not unconscious of his own merit, nor careful to suppress his sense of it. He was thought to indicate it too plainly when he dedicated his temple above mentioned to Diana, and the offence was aggravated if he himself placed his statue there, where it was still seen in the days of Plutarch, who pronounces the form no less heroic than the soul of the man. In the same spirit are several stories related by Plutarch, of the indiscretion with which he sometimes alluded to the magnitude of the debt which his countrymen owed him. He would seem, indeed, not to have discovered, till it was too late, that there are obligations which neither princes nor nations can endure, and which are forfeited if they are not discharged. After the battle of Salamis, and while the terrors of the invasion were still fresh, his influence at Athens<noinclude><references/></noinclude>"
+}

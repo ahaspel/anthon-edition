@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1190,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1189",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1189",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1342,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     175,
+     19,
+     2712,
+     188
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     187,
+     1406,
+     1242
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     1242,
+     1396,
+     2324
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     2324,
+     1387,
+     3405
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     175,
+     3405,
+     1385,
+     4368
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1392,
+     188,
+     2712,
+     869
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1382,
+     869,
+     2712,
+     1948
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     1948,
+     2712,
+     2863
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2863,
+     2712,
+     3781
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     3781,
+     2712,
+     4368
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ROMA.||ROMA.}}",
+   "c1s1": "the legend preserved by Plutarch, that Romus, king of the Latins, expelled the Tyrrhenians. (''Plut.'', ''Vit. Rom.'') Such a conquest would give rise to the tradition that Rome was founded as a colony from Alba. Palatium, the settlement on the Palatine Hill, probably took its name from Palatium, a town of the Oscan Aborigines, on the declivity of the Apennines. (''Dion. Hal.'', 1, 14.)\n\n2. ''Original site, and subsequent growth of Rome.''\n\nAll traditions agree, that the original site of Rome was on the Palatine, whether they ascribe its foundation to Evander or to Romulus. The steepness of the sides of the hill would be its natural defence; and on one quarter it was still farther strengthened by a swamp which lay between the hill and river, which was afterward drained and called the Velabrum. In the course of time dwellings sprung up around the foot of the hill; but the Palatine must still have re-",
+   "c1s2": "mained the citadel of the growing town; just as at Athens that which was the original city (πόλις) became eventually the Acropolis (ἀκρόπολις). These suburbs were enclosed with a line, probably a rude fortification, which the learning of Tacitus enabled him to trace, and which he calls the ''pomœrium'' of Romulus. (''Ann.'', 12, 24.) It ran under three sides of the hill: the fourth side was occupied by the swamp just mentioned, where it was neither needful nor possible to carry a wall. The ancient city comprised within this outline, or, possibly, only the city on the summit of the hill, was called by Roman antiquaries the “Square Rome” (''Roma Quadrata.''—''Ennius'', ''ap. Fest.'', ''s. v. Quadrata Roma.''—''Plut.'', ''Vit. Rom.''—''Dio Cass.'', ''fragm.''—''Dion. Hal.'', 1, 88). There is reason to suppose, that some at least of the adjacent hills were the seat of similar settlements. The legend of the twin brothers, Romulus and Remus, appears to have arisen from the proximity to Rome of a kindred town called Remoria, either on the Aven-",
+   "c1s3": "tine, or on an eminence somewhat more distant towards the sea. (''Dion. Hal.'', 1, 85.—''Niebuhr'', ''Rom. Hist.'', vol. 1, note 618.)—The first enlargement of Rome seems to have been effected by the addition of the Cælian Hill, which, as we shall presently show, was probably occupied by a different tribe from the people of the Palatine. Dionysius speaks of Romulus as holding both the Palatine and the Cælian Mount (2, 50). The next addition to the city was the Esquiline Hill. The festival of Septimontium preserved the memory of a time when Rome included only Palatium, with its adjacent regions, Velia, Cermalus, and Fagutal; the Cælian Hill; and Oppius and Cispius, the two summits of the Esquiline. (''Festus'', ''s. v. Septimontium.''—''Niebuhr'', vol. 1, p. 382.) The Capitoline, Quirinal, and Viminal Hills were not yet comprehended in the pomœrium: the Aventine was always excluded from the hallowed boundary, even when it was substantially a part of the city. Thus we see that the notion that Rome was built on seven hills,",
+   "c1s4": "was fitted originally to circumstances different from those to which it was afterward applied.—The Quirinal and Capitoline Hills seem to have been the seat of a Sabine settlement, distinct from the Rome on the Palatine, and in early times even hostile to it. The most poetical incident in the legend of Romulus, the rape of the Sabine virgins, involves an historical meaning. It appears to refer to a time when the Romans did not possess the right of intermarriage with some neighbouring Sabine states, and sought to extort it by force of arms. (''Niebuhr'', vol. 1, p. 286.) By the right of intermarriage (''connubium'') is meant the mutual recognition, that the children of parents, citizens of the two states, were entitled to the full rank of citizens in the state of their father. This right among the ancient states of both Greece and Italy was established only by express treaty. A citizen might live",
+   "c2s1": "with a foreign woman as his wife; but, unless the intermarriage were sanctioned by public compact, his children lost their paternal rank. Niebuhr has observed, that even the poetic legend did not regard Rome as a genuine and lawful colony from Alba; otherwise it would, from the very beginning, have enjoyed the right of intermarriage with the mother city and the other Latin towns; and there would have been no consistency in the story of the want of women (vol. 1, note 628).—In the narrative of the war with the Latins, Livy calls Tatius only king of the Sabines; but when he mentions that, at the close of the",
+   "c2s2": "war, the Sabine appellation Quintes was extended to the people of Romulus, he derives it from Cures. (''Liv.'', 1, 10, 13.) Dionysius has followed the Annalists, who expressly specified Cures as the seat of the kingdom of Tatius. Strabo adopted the same tradition. Now, when we consider the exceedingly narrow limits within which all the other incidents of the early Roman traditions are confined, and even the historical events of the first years of the republic, after the kingly dominion of the city was reduced, it seems very unlikely that Rome, in its infancy, could have come into collision with Cures, which was distant from it more than twenty miles. Moreover, nothing is told of the war before the seizure of the Capitoline Hill. This is the point from which all the attacks of the Sabines proceed. Again, after the termination of the war, we hear nothing of the return of Tatius to Cures. He apparently deserts his old dominion, and establishes himself and his Sabines on the Capitoline and Quirinal Hills. (''Dion. Hal.'', 2, 46, 50.) The",
+   "c2s3": "senate of the people of Romulus and Tatius met in conference in the valley between the Palatine and Capitoline Hills; and as the Palatine was the proper seat of the one, so the Capitoline must have been that of the other. Cures vanishes from our sight; and though the union of the Romans with the Sabine people, with whom they had warred, endured unbroken, there is no trace of their possessing a wider territory than the district immediately adjacent to the hills of Rome.—These considerations are sufficient to expose the inconsistency of the vulgar legend: but the testimony to the incorporation of a part of the Sabines with the Roman people is far too strong to be set aside. The most probable supposition is, as has been before stated, that the Sabines, who in the early period of their national existence extended themselves down the left bank of the Tiber, had advanced even",
+   "c2s4": "to the neighbourhood of Rome, and had established a settlement on the Quirinal and Capitoline Hills. Of this town the Capitoline must have been the citadel. It was likewise the seat of its religious worship: for the pontifical books recorded, that, before the building of the Capitol, its site was occupied by shrines and fanes consecrated by Tatius. (''Liv.'', 1, 55.) Tatius we can scarcely regard as a more certainly historical personage than Romulus, though the story of his death at Lavinium has an historical aspect. He is only the personification of the tribe of the Titienses or Tities, who are said to have taken their name from him. But his people had a real existence. The name of their town has been lost: their own name was undoubtedly Quirites. This people lived in close neighbourhood with the Romans on the Palatine; but they were of different, and even hostile races, and no inter-",
+   "c2s5": "course subsisted between them. Between two petty states, so situated in immediate neighbourhood, it is not at all improbable that women may have been a cause of contention. We can gather from the traditions that war took place between them, which ended at last in a compact, by which not only the right of intermarriage, and a community of all other rights, were granted, but the two nations were combined into one. We can even trace the stages of their union. It appears at first to have been a federal union. Each"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14784,
+    "output_tokens": 2902,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ROMA.||ROMA.}}</noinclude>the legend preserved by Plutarch, that Romus, king of the Latins, expelled the Tyrrhenians. (''Plut.'', ''Vit. Rom.'') Such a conquest would give rise to the tradition that Rome was founded as a colony from Alba. Palatium, the settlement on the Palatine Hill, probably took its name from Palatium, a town of the Oscan Aborigines, on the declivity of the Apennines. (''Dion. Hal.'', 1, 14.)\n\n2. ''Original site, and subsequent growth of Rome.''\n\nAll traditions agree, that the original site of Rome was on the Palatine, whether they ascribe its foundation to Evander or to Romulus. The steepness of the sides of the hill would be its natural defence; and on one quarter it was still farther strengthened by a swamp which lay between the hill and river, which was afterward drained and called the Velabrum. In the course of time dwellings sprung up around the foot of the hill; but the Palatine must still have remained the citadel of the growing town; just as at Athens that which was the original city (πόλις) became eventually the Acropolis (ἀκρόπολις). These suburbs were enclosed with a line, probably a rude fortification, which the learning of Tacitus enabled him to trace, and which he calls the ''pomœrium'' of Romulus. (''Ann.'', 12, 24.) It ran under three sides of the hill: the fourth side was occupied by the swamp just mentioned, where it was neither needful nor possible to carry a wall. The ancient city comprised within this outline, or, possibly, only the city on the summit of the hill, was called by Roman antiquaries the “Square Rome” (''Roma Quadrata.''—''Ennius'', ''ap. Fest.'', ''s. v. Quadrata Roma.''—''Plut.'', ''Vit. Rom.''—''Dio Cass.'', ''fragm.''—''Dion. Hal.'', 1, 88). There is reason to suppose, that some at least of the adjacent hills were the seat of similar settlements. The legend of the twin brothers, Romulus and Remus, appears to have arisen from the proximity to Rome of a kindred town called Remoria, either on the Aventine, or on an eminence somewhat more distant towards the sea. (''Dion. Hal.'', 1, 85.—''Niebuhr'', ''Rom. Hist.'', vol. 1, note 618.)—The first enlargement of Rome seems to have been effected by the addition of the Cælian Hill, which, as we shall presently show, was probably occupied by a different tribe from the people of the Palatine. Dionysius speaks of Romulus as holding both the Palatine and the Cælian Mount (2, 50). The next addition to the city was the Esquiline Hill. The festival of Septimontium preserved the memory of a time when Rome included only Palatium, with its adjacent regions, Velia, Cermalus, and Fagutal; the Cælian Hill; and Oppius and Cispius, the two summits of the Esquiline. (''Festus'', ''s. v. Septimontium.''—''Niebuhr'', vol. 1, p. 382.) The Capitoline, Quirinal, and Viminal Hills were not yet comprehended in the pomœrium: the Aventine was always excluded from the hallowed boundary, even when it was substantially a part of the city. Thus we see that the notion that Rome was built on seven hills, was fitted originally to circumstances different from those to which it was afterward applied.—The Quirinal and Capitoline Hills seem to have been the seat of a Sabine settlement, distinct from the Rome on the Palatine, and in early times even hostile to it. The most poetical incident in the legend of Romulus, the rape of the Sabine virgins, involves an historical meaning. It appears to refer to a time when the Romans did not possess the right of intermarriage with some neighbouring Sabine states, and sought to extort it by force of arms. (''Niebuhr'', vol. 1, p. 286.) By the right of intermarriage (''connubium'') is meant the mutual recognition, that the children of parents, citizens of the two states, were entitled to the full rank of citizens in the state of their father. This right among the ancient states of both Greece and Italy was established only by express treaty. A citizen might live with a foreign woman as his wife; but, unless the intermarriage were sanctioned by public compact, his children lost their paternal rank. Niebuhr has observed, that even the poetic legend did not regard Rome as a genuine and lawful colony from Alba; otherwise it would, from the very beginning, have enjoyed the right of intermarriage with the mother city and the other Latin towns; and there would have been no consistency in the story of the want of women (vol. 1, note 628).—In the narrative of the war with the Latins, Livy calls Tatius only king of the Sabines; but when he mentions that, at the close of the war, the Sabine appellation Quintes was extended to the people of Romulus, he derives it from Cures. (''Liv.'', 1, 10, 13.) Dionysius has followed the Annalists, who expressly specified Cures as the seat of the kingdom of Tatius. Strabo adopted the same tradition. Now, when we consider the exceedingly narrow limits within which all the other incidents of the early Roman traditions are confined, and even the historical events of the first years of the republic, after the kingly dominion of the city was reduced, it seems very unlikely that Rome, in its infancy, could have come into collision with Cures, which was distant from it more than twenty miles. Moreover, nothing is told of the war before the seizure of the Capitoline Hill. This is the point from which all the attacks of the Sabines proceed. Again, after the termination of the war, we hear nothing of the return of Tatius to Cures. He apparently deserts his old dominion, and establishes himself and his Sabines on the Capitoline and Quirinal Hills. (''Dion. Hal.'', 2, 46, 50.) The senate of the people of Romulus and Tatius met in conference in the valley between the Palatine and Capitoline Hills; and as the Palatine was the proper seat of the one, so the Capitoline must have been that of the other. Cures vanishes from our sight; and though the union of the Romans with the Sabine people, with whom they had warred, endured unbroken, there is no trace of their possessing a wider territory than the district immediately adjacent to the hills of Rome.—These considerations are sufficient to expose the inconsistency of the vulgar legend: but the testimony to the incorporation of a part of the Sabines with the Roman people is far too strong to be set aside. The most probable supposition is, as has been before stated, that the Sabines, who in the early period of their national existence extended themselves down the left bank of the Tiber, had advanced even to the neighbourhood of Rome, and had established a settlement on the Quirinal and Capitoline Hills. Of this town the Capitoline must have been the citadel. It was likewise the seat of its religious worship: for the pontifical books recorded, that, before the building of the Capitol, its site was occupied by shrines and fanes consecrated by Tatius. (''Liv.'', 1, 55.) Tatius we can scarcely regard as a more certainly historical personage than Romulus, though the story of his death at Lavinium has an historical aspect. He is only the personification of the tribe of the Titienses or Tities, who are said to have taken their name from him. But his people had a real existence. The name of their town has been lost: their own name was undoubtedly Quirites. This people lived in close neighbourhood with the Romans on the Palatine; but they were of different, and even hostile races, and no intercourse subsisted between them. Between two petty states, so situated in immediate neighbourhood, it is not at all improbable that women may have been a cause of contention. We can gather from the traditions that war took place between them, which ended at last in a compact, by which not only the right of intermarriage, and a community of all other rights, were granted, but the two nations were combined into one. We can even trace the stages of their union. It appears at first to have been a federal union. Each<noinclude><references/></noinclude>"
+}

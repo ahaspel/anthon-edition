@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1191,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1190",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1190",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.15,
+  "column_width": 1329,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2543,
+     251
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     251,
+     1351,
+     1346
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1346,
+     1348,
+     2429
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2429,
+     1346,
+     3232
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3232,
+     1344,
+     4088
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4088,
+     1343,
+     4395
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1340,
+     247,
+     2543,
+     1247
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     1247,
+     2543,
+     2210
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     2210,
+     2543,
+     3288
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     3288,
+     2543,
+     4354
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     4354,
+     2543,
+     4395
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ROMA.||ROMA.}}",
+   "c1s1": "people had its own king and its own senate; and they only met to confer upon matters of common interest. Afterward one king was acknowledged as the common chief of the united people: the two senates became one body, and consulted for the welfare of the whole state: the national names of Romans and Quirites were extended indifferently to both divisions of the citizens; and they were no longer distinguished as nations, but only as tribes of the same people, under the denomination of Ramnes and Titienses.\n\n{{c|3. ''Early Roman Tribes.''}}\n\nWe are told that the people of Rome were divided into three tribes; and, besides the Ramnes and Titienses, a third tribe appears, who are called Luceres. That they were looked upon as an important element in the state, is manifest from the legend that Roma was the daughter of Italus and Luceria. As the distinction of the two former tribes arose from the difference of their national origin, so we may conclude",
+   "c1s2": "that the Luceres were a people of a third race, and united either by confederacy or subjection with the other two. The origin of the Titienses is distinctly marked: they were Sabines. That of the first tribe, the Ramnes, the genuine Romans of the Palatine, is not so clear; but it seems probable that they belonged to the Opican stock of the Latins. From these circumstances we might reasonably conjecture that the third tribe, the Luceres, were the remains of a people of the Pelasgian race. They are always enumerated in the third place, as the Ramnes are in the first, which accords well with the idea that they were a conquered and subject class. But there is evidence that points more directly to this conclusion. Though the origin of the Luceres was accounted uncertain by the Roman historians, so that Livy does not venture to assign a cause for their name (''Liv.'', 1, 13), yet it was generally supposed to be derived from the Etruscan Lucumo, who had fought with Romulus against Tatius. (''Varro'', ''L. L.'', 4, 9.—''Cic.'', ''Repub.'', 2, 8.—''Propert.'',",
+   "c1s3": "4, 1, 29.) Now “Lucumo” was only a title mistaken for a proper name, so that nothing could be derived from it, even if the incidents of the legend were received as historical facts. Moreover, the Etruscans, in the infancy of Rome, had not penetrated so far to the south. But the story becomes clear, if we admit that we have here the customary confusion between the Etruscans and Tyrrhenians, and that the allies of the Ramnes of the Palatine were a Tyrrhenian or Pelasgian people, a portion of the old inhabitants of Latium. Dionysius adds a circumstance to the legend which confirms this hypothesis. He says that Lucumo brought his Tyrrhenians from the city Solonium (2, 37). No such city is known to have existed; but the level tract on the seacoast south of the Tiber,",
+   "c1s4": "lying between Rome on the one hand, and Laurentum and Lavinium on the other, was called the Solonian plain. This region Dionysius probably found mentioned in some annals; this would assuredly be the seat of Pelasgian Latins; and in this very direction we are expressly told that the early dominion of Rome extended most widely. (''Niebuhr'', vol. 1, note 739.) The Tyrrhenian or Pelasgian origin of the Luceres may be deduced yet more clearly from the legend which described their leader as Lucerus, king of Ardea. (''Festus'', ''s. v. Lucerenses''.) If we inquire for the town or chief settlement of the Luceres, we shall find reason to conjecture that it was upon the Cælian Hill. We have seen that, according to one tradition, Romulus was supposed to possess the Palatine and the Cælian, while Tatius and his Quirites held the",
+   "c1s5": "Quirinal and the Capitoline. (''Dion. Hal.'', 2, 50.) As the latter hills were the seat of the second tribe, the Titienses; and the Palatine of the Ramnes, the first and genuine Romans, it seems reasonable to conclude that the Cælian was the site of the third and subject",
+   "c2s1": "tribe, the Luceres. Moreover, there is a tradition, though a confused one, that the Cælian took its name from a Tyrrhenian or Tuscan chief, Cælius or Cæles, an auxiliary of Romulus; in short, the Lucumo from whom the Luceres were supposed to deduce their appellation. (''Dion. Hal.'', 2, 36.—''Varro'', ''L. L.'', 4, 8, 9.—''Festus'', ''s. v. Cælius Mons.''—''Tac.'', ''Ann.'', 4, 65.)\n\n4. ''Of Patricians and Clients; and of the Plebeian Order.''\n\nAmong the original population of the city, those who could show a noble or free ancestry constituted the Patrician Order, the term ''Patricii'' being equivalent to ''ingenui'' (''Liv.'', 10, 8.—''Cincius'', ''ap. Fest.'', ''s. v. Patricios''); and to them alone belonged a share in the government of the state. The rest of the people were subject to the king and to the body of the Patricians: and each man, with his household, was attached, un-",
+   "c2s2": "der the appellation of Client, to the head of some Patrician family, whom he was bound to serve, and from whom he looked for protection and help. It has already been stated, that after the Sabine war and the union of the people of Romulus and Tatius, the citizens were distributed into three tribes, to which were given the names of Ramnes, Titienses, and Luceres; these three primitive tribes were subdivided into thirty ''curiæ'', ten in each tribe. In the national assembly the people were called together in their ''curiæ'': the votes of the householders in each ''curia'' were taken in the separate ''curiæ''; and the votes of the greater number of the thirty ''curiæ'' determined the business before the assembly. This assembly was called the ''Comitia Curiata''. Besides this popular assembly, there was a select and perpetual council, called the senate. At its first institution it was composed of a hundred chief men of the Patrician order. Ten of these were of",
+   "c2s3": "higher rank than the rest; and to one, the chief of all, was intrusted the care of the city whenever the king should be absent in war. After the completion of the union with the people of Tatius, the senate was doubled by the addition of a hundred Sabines; and the first Tarquinius added a third hundred to the ancient number. The senators admitted by Tarquinius were called “Fathers of the Less Houses or Kins” (''Patres Minorum Gentium''); and the old senators, “Fathers of the Greater Houses or Kins” (''Patres Majorum Gentium''). Such is a correct, although imperfect outline of the forms of the primitive constitution.—The leading feature in this outline is the position that the original population of Rome was composed only of the Patrician order and their Clients. Upon this statement all our authorities are agreed, either by express assertion or implied consent. But this statement is generally accompanied by another, arising from a false conception, which has obscured and embarrassed the whole course of early Roman history. The Clients",
+   "c2s4": "are supposed to have been the same with the Plebeians. They are conceived to have been called Plebeians as a body, in opposition to the Patrician body, but Clients individually, in relation to their particular patrons Such, at least, is the explicit statement of Dionysius, and of Plutarch, who has followed his authority; and this view of the matter has been adopted without question by modern writers. This, however, is a positive error. The Plebs, or Commonalty, was of more recent origin; and the Plebeians, in their civil rights, held a middle place between the ruling Patricians and their dependant clients. One proof of this, and perhaps the strongest that can be adduced, is drawn from the nature of the ''Comitia Curiata.'' This great national council was the most important of all the institutions connected with the ''curiæ.'' At its first origin, and as long as it continued to have a real existence, it was composed exclusively of the Patrician order. (''Dion. Hal.'', 2, 21.) It cannot be thought strange that the Clients, an inferior order of men, personally",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14980,
+    "output_tokens": 3019,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|ROMA.||ROMA.}}</noinclude>people had its own king and its own senate; and they only met to confer upon matters of common interest. Afterward one king was acknowledged as the common chief of the united people: the two senates became one body, and consulted for the welfare of the whole state: the national names of Romans and Quirites were extended indifferently to both divisions of the citizens; and they were no longer distinguished as nations, but only as tribes of the same people, under the denomination of Ramnes and Titienses.\n\n{{c|3. ''Early Roman Tribes.''}}\n\nWe are told that the people of Rome were divided into three tribes; and, besides the Ramnes and Titienses, a third tribe appears, who are called Luceres. That they were looked upon as an important element in the state, is manifest from the legend that Roma was the daughter of Italus and Luceria. As the distinction of the two former tribes arose from the difference of their national origin, so we may conclude that the Luceres were a people of a third race, and united either by confederacy or subjection with the other two. The origin of the Titienses is distinctly marked: they were Sabines. That of the first tribe, the Ramnes, the genuine Romans of the Palatine, is not so clear; but it seems probable that they belonged to the Opican stock of the Latins. From these circumstances we might reasonably conjecture that the third tribe, the Luceres, were the remains of a people of the Pelasgian race. They are always enumerated in the third place, as the Ramnes are in the first, which accords well with the idea that they were a conquered and subject class. But there is evidence that points more directly to this conclusion. Though the origin of the Luceres was accounted uncertain by the Roman historians, so that Livy does not venture to assign a cause for their name (''Liv.'', 1, 13), yet it was generally supposed to be derived from the Etruscan Lucumo, who had fought with Romulus against Tatius. (''Varro'', ''L. L.'', 4, 9.—''Cic.'', ''Repub.'', 2, 8.—''Propert.'', 4, 1, 29.) Now “Lucumo” was only a title mistaken for a proper name, so that nothing could be derived from it, even if the incidents of the legend were received as historical facts. Moreover, the Etruscans, in the infancy of Rome, had not penetrated so far to the south. But the story becomes clear, if we admit that we have here the customary confusion between the Etruscans and Tyrrhenians, and that the allies of the Ramnes of the Palatine were a Tyrrhenian or Pelasgian people, a portion of the old inhabitants of Latium. Dionysius adds a circumstance to the legend which confirms this hypothesis. He says that Lucumo brought his Tyrrhenians from the city Solonium (2, 37). No such city is known to have existed; but the level tract on the seacoast south of the Tiber, lying between Rome on the one hand, and Laurentum and Lavinium on the other, was called the Solonian plain. This region Dionysius probably found mentioned in some annals; this would assuredly be the seat of Pelasgian Latins; and in this very direction we are expressly told that the early dominion of Rome extended most widely. (''Niebuhr'', vol. 1, note 739.) The Tyrrhenian or Pelasgian origin of the Luceres may be deduced yet more clearly from the legend which described their leader as Lucerus, king of Ardea. (''Festus'', ''s. v. Lucerenses''.) If we inquire for the town or chief settlement of the Luceres, we shall find reason to conjecture that it was upon the Cælian Hill. We have seen that, according to one tradition, Romulus was supposed to possess the Palatine and the Cælian, while Tatius and his Quirites held the Quirinal and the Capitoline. (''Dion. Hal.'', 2, 50.) As the latter hills were the seat of the second tribe, the Titienses; and the Palatine of the Ramnes, the first and genuine Romans, it seems reasonable to conclude that the Cælian was the site of the third and subject tribe, the Luceres. Moreover, there is a tradition, though a confused one, that the Cælian took its name from a Tyrrhenian or Tuscan chief, Cælius or Cæles, an auxiliary of Romulus; in short, the Lucumo from whom the Luceres were supposed to deduce their appellation. (''Dion. Hal.'', 2, 36.—''Varro'', ''L. L.'', 4, 8, 9.—''Festus'', ''s. v. Cælius Mons.''—''Tac.'', ''Ann.'', 4, 65.)\n\n4. ''Of Patricians and Clients; and of the Plebeian Order.''\n\nAmong the original population of the city, those who could show a noble or free ancestry constituted the Patrician Order, the term ''Patricii'' being equivalent to ''ingenui'' (''Liv.'', 10, 8.—''Cincius'', ''ap. Fest.'', ''s. v. Patricios''); and to them alone belonged a share in the government of the state. The rest of the people were subject to the king and to the body of the Patricians: and each man, with his household, was attached, under the appellation of Client, to the head of some Patrician family, whom he was bound to serve, and from whom he looked for protection and help. It has already been stated, that after the Sabine war and the union of the people of Romulus and Tatius, the citizens were distributed into three tribes, to which were given the names of Ramnes, Titienses, and Luceres; these three primitive tribes were subdivided into thirty ''curiæ'', ten in each tribe. In the national assembly the people were called together in their ''curiæ'': the votes of the householders in each ''curia'' were taken in the separate ''curiæ''; and the votes of the greater number of the thirty ''curiæ'' determined the business before the assembly. This assembly was called the ''Comitia Curiata''. Besides this popular assembly, there was a select and perpetual council, called the senate. At its first institution it was composed of a hundred chief men of the Patrician order. Ten of these were of higher rank than the rest; and to one, the chief of all, was intrusted the care of the city whenever the king should be absent in war. After the completion of the union with the people of Tatius, the senate was doubled by the addition of a hundred Sabines; and the first Tarquinius added a third hundred to the ancient number. The senators admitted by Tarquinius were called “Fathers of the Less Houses or Kins” (''Patres Minorum Gentium''); and the old senators, “Fathers of the Greater Houses or Kins” (''Patres Majorum Gentium''). Such is a correct, although imperfect outline of the forms of the primitive constitution.—The leading feature in this outline is the position that the original population of Rome was composed only of the Patrician order and their Clients. Upon this statement all our authorities are agreed, either by express assertion or implied consent. But this statement is generally accompanied by another, arising from a false conception, which has obscured and embarrassed the whole course of early Roman history. The Clients are supposed to have been the same with the Plebeians. They are conceived to have been called Plebeians as a body, in opposition to the Patrician body, but Clients individually, in relation to their particular patrons Such, at least, is the explicit statement of Dionysius, and of Plutarch, who has followed his authority; and this view of the matter has been adopted without question by modern writers. This, however, is a positive error. The Plebs, or Commonalty, was of more recent origin; and the Plebeians, in their civil rights, held a middle place between the ruling Patricians and their dependant clients. One proof of this, and perhaps the strongest that can be adduced, is drawn from the nature of the ''Comitia Curiata.'' This great national council was the most important of all the institutions connected with the ''curiæ.'' At its first origin, and as long as it continued to have a real existence, it was composed exclusively of the Patrician order. (''Dion. Hal.'', 2, 21.) It cannot be thought strange that the Clients, an inferior order of men, personally<noinclude><references/></noinclude>"
+}

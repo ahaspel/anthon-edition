@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1181,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1180",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1180",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.2,
+  "column_width": 1430,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     5,
+     2716,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     206,
+     1306,
+     1258
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1258,
+     1303,
+     2333
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2333,
+     1302,
+     3405
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3405,
+     1305,
+     4351
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1295,
+     206,
+     2716,
+     934
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1294,
+     934,
+     2716,
+     2009
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1292,
+     2009,
+     2716,
+     3079
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1292,
+     3079,
+     2716,
+     4042
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1296,
+     4042,
+     2716,
+     4351
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|REGULUS.||REGULUS.}}",
+   "c1s1": "Punic war. He reduced Brundisium, and, in his second consulship, took 64, and sunk 30, galleys of the Carthaginian fleet off Ecnomus, on the coast of Sicily. After this victory, Regulus and his colleage Manlius sailed to Africa, and seized on Clupea, a place situate to the east of Carthage, not far from the Hermean promontory, which they made their place of arms. Manlius was recalled, but Regulus was left to prosecute the war; and so rapid was his success, that he made himself master of about 200 places on the coast, in the number of which was Tunetum or ''Tunis''. The Carthaginians sued for peace, but Regulus would grant them none, except on conditions that could not be endured. His rapid success had rendered him haughty and intractable, and now it made him rash and imprudent. A Lacedæmonian leader, named Xanthippus, arrived at Carthage with a re-enforcement of Greek troops, and soon changed the aspect of affairs. Observing to the Carthaginians that their overthrows",
+   "c1s2": "were entirely owing to their having fought on ground, where their cavalry, in which alone they were superior to the Romans, had not room to act, he promised to repair this mistake, and accordingly posted his forces in a plain, where the elephants and Carthaginian horse might be of service. Regulus followed him, imagining himself invincible; but he was defeated and taken prisoner, along with 500 of his countrymen. After being kept some years in prison, he was sent to Rome to propose an exchange of prisoners, having been first compelled to bind himself by an oath that he would return in case he proved unsuccessful. When he came to Rome, he strongly dissuaded his countrymen against an exchange of prisoners, arguing that such an example would be of fatal consequence to the republic: that citizens who had so basely surrendered their arms to the enemy were unworthy of the least compassion and incapable of serving their country: that, with regard to himself, he was so far advanced in years, that his death ought to be considered as a matter of no impor-",
+   "c1s3": "tance; whereas they had in their hands several Carthaginian generals, in the flower of their age, and capable of doing their country great services for many years. It was with difficulty the senate complied with so generous and unexampled a counsel. The illustrious exile therefore left Rome, in order to return to Carthage, unmoved by the sorrow of his friends, or the tears of his wife and children; and was treated on his return, according to the ordinary account, with the utmost degree of cruelty, the Carthaginians having heard that their offer had been rejected entirely through the opposition of Regulus. They imprisoned him for a long while in a gloomy dungeon, whence, after cutting off his eyelids, they brought him suddenly into the sun, when its beams darted their strongest heat. They next put him into a kind of chest full of nails, the points of which did not allow him a moment’s ease day or night. Lastly, after having been long tormented by being kept continually awake in this dreadful torture, his merciless enemies nailed him to a cross,",
+   "c1s4": "their usual punishment, and left him to die on it. In retaliation for this cruelty, the senate at Rome are said to have delivered two captives into the hands of the widow of Regulus, to do with them what she pleased; but that her cruelty towards them was so great, that the senate themselves were compelled at length to interfere.—Such is a general outline of the story of Regulus. The question respecting its truth or falsehood has given rise to considerable discussion. Palmerius first started an objection to the common narrative (''Exercit. in Auct. Græc.'', p. 151, ''seqq.''), and, as well from the silence of Polybius on this point as from a fragment of Diodorus Siculus (lib. 24, p. 273, ''seqq.'', ''ed. Vales''; vol. 2, p. 566, ''ed. Wesseling''; vol. 9, p. 524, ''ed. Bip''), ingeniously conjectured that Regulus was never sent from Carthage to Rome; that he was not the victim of tortures, but died of a disease during",
+   "c2s1": "his captivity; and that the whole story respecting his punishment was invented by the Roman writers, or else by the wife of Regulus, in order to palliate the cruelty of which the latter had been guilty towards the Carthaginian captives delivered into her hands. This same opinion has been embraced by many subsequent writers. (Compare ''Gesner'', ''in Chrestom.'', ''Cic.'', p. 547.—''Wesseling'', ''ad Diod.'', ''l. c.''—''Jani'', ''ad Horat.'', ''Od.'', 3, 5, 49.—''Lefeb.'', ''ad Sil. Ital.'', 6, 539.—''Toland'', ''Collection of several pieces'', ''Lond.'', 1726, vol. 2, p. 28.—''Foreign Review'', vol. 1, p. 305.—''Böllicher'', ''Geschichte der Carthager'', p. 205, &c.—''Beaufort'', ''sur l’incertitude de l’Histoire Romaine'', 1738, 8vo, ''sub''",
+   "c2s2": "''fin.''—''Rooss'', ''De Suppliciis quibus Regulus Carthagine traditus interfectus.''—''Magazin für offentl. Schulen'', ''Bremen'', 1791, vol. 2, pt. 1, p. 50, ''seqq.'') The arguments in favour of this opinion are strong, and we might almost say decisive. In the first place, the Roman writers are all at variance among themselves respecting the nature of the punishment supposed tc have been inflicted on Regulus. Cicero (''De Fin.'', 2, 20.—''Ibid.'', 5, 27.—''Pis.'', c. 19.—''De Off.'', 3, 27), Seneca (''De Prov.'', c. 3), Valerius Maximus (9, 2, ''ext.'' 1), Tuditanus and Tubero (''ap. Aul. Gell.'', 6, 4), Silius Italicus (6, 539, ''seqq.''), Aurelius Victor (c. 40), and Zonaras (''Ann.'', vol. 2), make Regulus to have had his eyelids cut off, and to have died of want of sleep and of hunger. Seneca (''loc. cit.'', ''Epist.'', ''et'' 98), Silius Italicus (2, 343, ''seqq.''), and Florus (2, 2), speak also of the cross as an instrument of his sufferings. And, finally, Seneca (''De Prov.'', c. 3.—''De tranq. an.'', c. 15.—''Epist.'', 67), Cicero (''Pis.'', 19), Valerius Maximus (9, 2, ''ext.'' 1), Aurelius Victor and",
+   "c2s3": "Zonaras (''ll.'', ''cc.''), Silius Italicus (6, 539, ''seqq.''), Orosius (4, 8), Augustin (''De Civ. Dei'', 1, 15), Appian (''De Reb. Pun.'', c. 4.—''Exc.'', 2, ''ex.'' lib. 5.—''De Reb. Sic.'', vol. 1, p. 93, ''ed. Schweigh.''), tell of a narrow box or barrel, full of nails, in which he was confined; and, being compelled to stand continually, perished at last with exhaustion. This discrepance, therefore, gives the whole story much the appearance of a popular fable, owing its origin to, and heightened in many of its features by, national feeling.—Another argument against the authenticity of the narrative in question is derived from the total silence of Polybius, who treats fully, in his history, of the events of the first Punic war, respecting not merely the punishment of Regulus, but even his coming to Rome and his return to Carthage.—A third and still stronger argument is deduced from the language of Diodorus Siculus, who makes the widow of Regulus to have been urged to punish the captives in her hands from the persuasion that her husband had died the victim of ''carelessness'' and",
+   "c2s4": "''neglect'' on the part of the Carthaginians (νομίσασα δι’ ἀμέλειαν αὐτὸν ἐκλελοιπέναι τὸ ζῆν, ''frag.'', lib. 24; vol. 9, p. 344, ''ed. Bip.'') The natural inference from such language is, that the husband had not been treated with sufficient care while labouring under some malady, and that this neglect caused his death; it is impossible to derive from the words of the text any meaning favourable to the idea of positive and actual punishment.—The captives in the hands of the widow of Regulus were two in number, Bostar and Hamilcar, and they had been delivered up to her, it is said, to pacify her complaints, and as hostages for the safety of Regulus. For five days they were kept without food: Bostar died of hunger and grief, and Hamilcar was then shut up with the dead body for five days longer, a scanty allowance of food being at the same time given him. The stench from the corpse and other circumstances caused the affair to become known, and",
+   "c2s5": "the sons of Regulus narrowly escaped being condemned to death by the people. Hamilcar was taken away from his cruel keeper, and carefully attended until his restoration to health. (''Diod. Sic.'', ''frag.'', lib. 24, vol. 9, p. 346, ''ed. Bip.'') Would the Roman senate and"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15650,
+    "output_tokens": 3492,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|REGULUS.||REGULUS.}}</noinclude>Punic war. He reduced Brundisium, and, in his second consulship, took 64, and sunk 30, galleys of the Carthaginian fleet off Ecnomus, on the coast of Sicily. After this victory, Regulus and his colleage Manlius sailed to Africa, and seized on Clupea, a place situate to the east of Carthage, not far from the Hermean promontory, which they made their place of arms. Manlius was recalled, but Regulus was left to prosecute the war; and so rapid was his success, that he made himself master of about 200 places on the coast, in the number of which was Tunetum or ''Tunis''. The Carthaginians sued for peace, but Regulus would grant them none, except on conditions that could not be endured. His rapid success had rendered him haughty and intractable, and now it made him rash and imprudent. A Lacedæmonian leader, named Xanthippus, arrived at Carthage with a re-enforcement of Greek troops, and soon changed the aspect of affairs. Observing to the Carthaginians that their overthrows were entirely owing to their having fought on ground, where their cavalry, in which alone they were superior to the Romans, had not room to act, he promised to repair this mistake, and accordingly posted his forces in a plain, where the elephants and Carthaginian horse might be of service. Regulus followed him, imagining himself invincible; but he was defeated and taken prisoner, along with 500 of his countrymen. After being kept some years in prison, he was sent to Rome to propose an exchange of prisoners, having been first compelled to bind himself by an oath that he would return in case he proved unsuccessful. When he came to Rome, he strongly dissuaded his countrymen against an exchange of prisoners, arguing that such an example would be of fatal consequence to the republic: that citizens who had so basely surrendered their arms to the enemy were unworthy of the least compassion and incapable of serving their country: that, with regard to himself, he was so far advanced in years, that his death ought to be considered as a matter of no importance; whereas they had in their hands several Carthaginian generals, in the flower of their age, and capable of doing their country great services for many years. It was with difficulty the senate complied with so generous and unexampled a counsel. The illustrious exile therefore left Rome, in order to return to Carthage, unmoved by the sorrow of his friends, or the tears of his wife and children; and was treated on his return, according to the ordinary account, with the utmost degree of cruelty, the Carthaginians having heard that their offer had been rejected entirely through the opposition of Regulus. They imprisoned him for a long while in a gloomy dungeon, whence, after cutting off his eyelids, they brought him suddenly into the sun, when its beams darted their strongest heat. They next put him into a kind of chest full of nails, the points of which did not allow him a moment’s ease day or night. Lastly, after having been long tormented by being kept continually awake in this dreadful torture, his merciless enemies nailed him to a cross, their usual punishment, and left him to die on it. In retaliation for this cruelty, the senate at Rome are said to have delivered two captives into the hands of the widow of Regulus, to do with them what she pleased; but that her cruelty towards them was so great, that the senate themselves were compelled at length to interfere.—Such is a general outline of the story of Regulus. The question respecting its truth or falsehood has given rise to considerable discussion. Palmerius first started an objection to the common narrative (''Exercit. in Auct. Græc.'', p. 151, ''seqq.''), and, as well from the silence of Polybius on this point as from a fragment of Diodorus Siculus (lib. 24, p. 273, ''seqq.'', ''ed. Vales''; vol. 2, p. 566, ''ed. Wesseling''; vol. 9, p. 524, ''ed. Bip''), ingeniously conjectured that Regulus was never sent from Carthage to Rome; that he was not the victim of tortures, but died of a disease during his captivity; and that the whole story respecting his punishment was invented by the Roman writers, or else by the wife of Regulus, in order to palliate the cruelty of which the latter had been guilty towards the Carthaginian captives delivered into her hands. This same opinion has been embraced by many subsequent writers. (Compare ''Gesner'', ''in Chrestom.'', ''Cic.'', p. 547.—''Wesseling'', ''ad Diod.'', ''l. c.''—''Jani'', ''ad Horat.'', ''Od.'', 3, 5, 49.—''Lefeb.'', ''ad Sil. Ital.'', 6, 539.—''Toland'', ''Collection of several pieces'', ''Lond.'', 1726, vol. 2, p. 28.—''Foreign Review'', vol. 1, p. 305.—''Böllicher'', ''Geschichte der Carthager'', p. 205, &c.—''Beaufort'', ''sur l’incertitude de l’Histoire Romaine'', 1738, 8vo, ''sub fin.''—''Rooss'', ''De Suppliciis quibus Regulus Carthagine traditus interfectus.''—''Magazin für offentl. Schulen'', ''Bremen'', 1791, vol. 2, pt. 1, p. 50, ''seqq.'') The arguments in favour of this opinion are strong, and we might almost say decisive. In the first place, the Roman writers are all at variance among themselves respecting the nature of the punishment supposed tc have been inflicted on Regulus. Cicero (''De Fin.'', 2, 20.—''Ibid.'', 5, 27.—''Pis.'', c. 19.—''De Off.'', 3, 27), Seneca (''De Prov.'', c. 3), Valerius Maximus (9, 2, ''ext.'' 1), Tuditanus and Tubero (''ap. Aul. Gell.'', 6, 4), Silius Italicus (6, 539, ''seqq.''), Aurelius Victor (c. 40), and Zonaras (''Ann.'', vol. 2), make Regulus to have had his eyelids cut off, and to have died of want of sleep and of hunger. Seneca (''loc. cit.'', ''Epist.'', ''et'' 98), Silius Italicus (2, 343, ''seqq.''), and Florus (2, 2), speak also of the cross as an instrument of his sufferings. And, finally, Seneca (''De Prov.'', c. 3.—''De tranq. an.'', c. 15.—''Epist.'', 67), Cicero (''Pis.'', 19), Valerius Maximus (9, 2, ''ext.'' 1), Aurelius Victor and Zonaras (''ll.'', ''cc.''), Silius Italicus (6, 539, ''seqq.''), Orosius (4, 8), Augustin (''De Civ. Dei'', 1, 15), Appian (''De Reb. Pun.'', c. 4.—''Exc.'', 2, ''ex.'' lib. 5.—''De Reb. Sic.'', vol. 1, p. 93, ''ed. Schweigh.''), tell of a narrow box or barrel, full of nails, in which he was confined; and, being compelled to stand continually, perished at last with exhaustion. This discrepance, therefore, gives the whole story much the appearance of a popular fable, owing its origin to, and heightened in many of its features by, national feeling.—Another argument against the authenticity of the narrative in question is derived from the total silence of Polybius, who treats fully, in his history, of the events of the first Punic war, respecting not merely the punishment of Regulus, but even his coming to Rome and his return to Carthage.—A third and still stronger argument is deduced from the language of Diodorus Siculus, who makes the widow of Regulus to have been urged to punish the captives in her hands from the persuasion that her husband had died the victim of ''carelessness'' and ''neglect'' on the part of the Carthaginians (νομίσασα δι’ ἀμέλειαν αὐτὸν ἐκλελοιπέναι τὸ ζῆν, ''frag.'', lib. 24; vol. 9, p. 344, ''ed. Bip.'') The natural inference from such language is, that the husband had not been treated with sufficient care while labouring under some malady, and that this neglect caused his death; it is impossible to derive from the words of the text any meaning favourable to the idea of positive and actual punishment.—The captives in the hands of the widow of Regulus were two in number, Bostar and Hamilcar, and they had been delivered up to her, it is said, to pacify her complaints, and as hostages for the safety of Regulus. For five days they were kept without food: Bostar died of hunger and grief, and Hamilcar was then shut up with the dead body for five days longer, a scanty allowance of food being at the same time given him. The stench from the corpse and other circumstances caused the affair to become known, and the sons of Regulus narrowly escaped being condemned to death by the people. Hamilcar was taken away from his cruel keeper, and carefully attended until his restoration to health. (''Diod. Sic.'', ''frag.'', lib. 24, vol. 9, p. 346, ''ed. Bip.'') Would the Roman senate and<noinclude><references/></noinclude>"
+}

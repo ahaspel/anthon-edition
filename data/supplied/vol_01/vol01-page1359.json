@@ -1,0 +1,171 @@
+{
+ "volume": 1,
+ "page_number": 1359,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1358",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1358",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 2544,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2544,
+     241
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     239,
+     1328,
+     1222
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1222,
+     1338,
+     2313
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2313,
+     1342,
+     3390
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3390,
+     1352,
+     4385
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1317,
+     241,
+     2544,
+     1082
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     1082,
+     2544,
+     1776
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1325,
+     1776,
+     2544,
+     2853
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     2853,
+     2544,
+     3927
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     3927,
+     2544,
+     4385
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TIBULLUS.||TIBULLUS.}}",
+   "c1s1": "<poem>?</poem> No — verse within paragraph, no blank lines around.\n\nthat no part of the land of which Tibullus had been deprived was restored to him, as we find not in his elegies a single expression of gratitude or compliment, from which it might be conjectured that Augustus had atoned to him for the wrongs of Octavius. It is evident, however, that he was not reduced to extreme want. It might even be inferred, from a distich in one of his elegies (2, 4), that his chief paternal seat had been preserved to him:\n<poem>\n“''Quinetiam sedes jubeat si vendere avitas\nIte sub imperium, sub titulumque, Lares.''”\n</poem>\nHorace, too, in a complimentary epistle (1, 4), written long after the partition of the lands, says that the gods had bestowed on him wealth, and the art of enjoying it:\n<poem>\n“''Di tibi divitias dederunt, artemque fruendi.''”\n</poem>",
+   "c1s2": "His own idea of the enjoyment of such wealth as he possessed seems to have been (judging, at least, from his poems) a rural life of tranquillity and repose, of which the sole employment should consist in the peaceful avocations of husbandry, and the leisure hours should be devoted to the Muses or to pleasure. His friendship, however, for Messala, and, perhaps, some hope of improving his moderate and diminished fortune, induced him to attend that celebrated commander in various military expeditions. It would appear that he had accompanied him in not less than three. But the precise periods at which they were undertaken, and the order in which they succeeded each other, are subjects involved in much uncertainty and contradiction. The first was commenced in 719, against the Sallassi, a fierce and warlike people, who inhabited the Pennine or Graian Alps, and from their fastnesses had long bid defiance to every effort made by a regular army for their subjugation.—His next expedition with Messala was to Aquitanic Gaul. That",
+   "c1s3": "province having revolted in 724, Messala was intrusted with the task of reducing it to obedience; and he proceeded on this service immediately after the battle of Actium. Several sharp actions took place, in which Tibullus signalized his courage; and the success of this campaign, if we may believe himself, was in no small degree attributable to his bravery and exertions. In the following season, Messala, being intrusted by the emperor with an extraordinary command in the East, requested Tibullus to accompany him; and to this proposal our poet, though, it would appear, with some reluctance, at length consented. He had not, however, been long at sea, when his health suffered so severely that he was obliged to be put on shore at an island, which Tibullus names by its poetical appellation of Phæacia, but which was then commonly called Corcyra, now ''Corfu.'' He soon recovered from this dangerous sickness, and, as soon as he was able to renew his voyage, he joined Messala, and travelled with him through Syria, Cilicia, and Egypt. Having",
+   "c1s4": "returned to Italy, he again retired to his farm at Pedum, where, though he occasionally visited the capital, he chiefly resided for the remainder of his life.—Tibullus was endued with elegant manners and a handsome person, which involved him in many licentious connexions. But, though devoted to pleasure, he at the same time drew closer his connexion with the most learned and polished of his countrymen, as Valgius, Macer, and Horace. He continued, likewise, an uninterrupted friendship with Messala, who was now at the height of his reputation, his home being the resort of the learned, and his patronage the surest passport to the gates of fame. Tibullus’ enjoyment of this sort of life was considerably impaired by the state of his health, which had continued to be delicate ever since the illness with which he was attacked at Corcyra. His existence was protracted till 734, and his death, which happened in that year, was deplored by Ovid in a long",
+   "c2s1": "elegiac poem.—The events and circumstances of the life of Tibullus have exercised a remarkable influence on his writings. Those occurrences to which he was exposed tended to give a peculiar turn to his thoughts, and a peculiar colouring to his language. The Roman fair of the highest rank had become alike licentious and venal; and the property of those ancient possessors of the Italian soil, who had adhered to the republican party, was divided by unprincipled usurpers among their rapacious soldiery. Unhappy in love, and less prosperous in fortune than in early youth he had reason to anticipate, all that he utters on these topics is stamped with such reality, that no reader can suspect for a moment either that his complaints were borrowed from Greek sources, or were the mere crea-",
+   "c2s2": "tions of fancy. His feelings seem to have been too acute to permit him the possession of that perfect repose and equanimity of spirit which he justly accounted the chief blessing of life. That indifference to eminence and wealth, which Horace perhaps enjoyed, and which seems to have been so earnestly desired by Tibullus, was rather pretended by him than actually felt; and his inability to procure either the advantages of fortune or delights of contentment is the source of constant struggle and disappointment. Hence the irritability, melancholy, and changeableness of his temper. Such circumstances in the life, and such features in the character of Tibullus, will be",
+   "c2s3": "found explanatory and illustrative of much which we find in his elegies. These elegies have been divided by German writers into ''Erotic'', ''Rural'', ''Devotional'', and ''Panegyrical.'' The chief ingredients in his poems are no doubt derived from such topics; but many of his elegies partake of all these qualities, and there are few of them which can be accounted as purely belonging to any of the above classes. The elegies, however, in which amatory sentiments predominate, are by far the most numerous.—One can scarcely be a poet and in love, it has been said, without also loving the country. Its scenes supply the sweetest images; there the shepherds have their cool retreats, and love-songs have their echoes. Accordingly, the pastoral delineations which occur in the elegies of Tibullus are closely interwoven with the erotic sentiments; and there are few, indeed, of his amorous verses which are not beautified by that reference to rural feelings which forms the great and characteristic charm of the works of the Latin poets. Again, as rural pictures are inter-",
+   "c2s4": "mixed, in the elegies of Tibullus, with amatory sentiments and feelings, so his poems, which have been classed together as devotional, are closely connected with his pastoral verses. They are full of images of rural theology, and it is to the rustic and domestic gods that his devotion is chiefly paid. He renders thanks to these deities for the prosperity of his little farm, or piously prepares a festival to their honour.—His panegyrics on his friends form the least pleasing and least valuable part of the writings of Tibullus. This subject was not suited to the elegiac strain, or to the soft and tender genius of the poet. When he assumes the tone of familiar friendship, as in the poems on the birthdays of Messala and of his friend Cornutus, his compliments are easy and graceful. But his long and laboured panegyric on Messala, in the fourth book, written on occasion of his patron obtaining the consulship, shows how little he was qualified to excel in this species of composition. The compositions evidently most adapted to the genius of",
+   "c2s5": "Tibullus are poems not merely written in elegiac verse, but which answer to our understanding of the word ''Elegy'' in the subject and sentiments. The tone of complaint best accords with his soul. He seems naturally to have been possessed of extreme sensibility; and at that period of life when the mind lays in its store of ideas for the future voyage, he had been subjected to much suffering and disappointment."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 16707,
+    "output_tokens": 2907,
+    "cache_creation_input_tokens": 3167,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TIBULLUS.||TIBULLUS.}}</noinclude><poem>?</poem> No — verse within paragraph, no blank lines around.\n\nthat no part of the land of which Tibullus had been deprived was restored to him, as we find not in his elegies a single expression of gratitude or compliment, from which it might be conjectured that Augustus had atoned to him for the wrongs of Octavius. It is evident, however, that he was not reduced to extreme want. It might even be inferred, from a distich in one of his elegies (2, 4), that his chief paternal seat had been preserved to him:\n<poem>\n“''Quinetiam sedes jubeat si vendere avitas\nIte sub imperium, sub titulumque, Lares.''”\n</poem>\nHorace, too, in a complimentary epistle (1, 4), written long after the partition of the lands, says that the gods had bestowed on him wealth, and the art of enjoying it:\n<poem>\n“''Di tibi divitias dederunt, artemque fruendi.''”\n</poem>\nHis own idea of the enjoyment of such wealth as he possessed seems to have been (judging, at least, from his poems) a rural life of tranquillity and repose, of which the sole employment should consist in the peaceful avocations of husbandry, and the leisure hours should be devoted to the Muses or to pleasure. His friendship, however, for Messala, and, perhaps, some hope of improving his moderate and diminished fortune, induced him to attend that celebrated commander in various military expeditions. It would appear that he had accompanied him in not less than three. But the precise periods at which they were undertaken, and the order in which they succeeded each other, are subjects involved in much uncertainty and contradiction. The first was commenced in 719, against the Sallassi, a fierce and warlike people, who inhabited the Pennine or Graian Alps, and from their fastnesses had long bid defiance to every effort made by a regular army for their subjugation.—His next expedition with Messala was to Aquitanic Gaul. That province having revolted in 724, Messala was intrusted with the task of reducing it to obedience; and he proceeded on this service immediately after the battle of Actium. Several sharp actions took place, in which Tibullus signalized his courage; and the success of this campaign, if we may believe himself, was in no small degree attributable to his bravery and exertions. In the following season, Messala, being intrusted by the emperor with an extraordinary command in the East, requested Tibullus to accompany him; and to this proposal our poet, though, it would appear, with some reluctance, at length consented. He had not, however, been long at sea, when his health suffered so severely that he was obliged to be put on shore at an island, which Tibullus names by its poetical appellation of Phæacia, but which was then commonly called Corcyra, now ''Corfu.'' He soon recovered from this dangerous sickness, and, as soon as he was able to renew his voyage, he joined Messala, and travelled with him through Syria, Cilicia, and Egypt. Having returned to Italy, he again retired to his farm at Pedum, where, though he occasionally visited the capital, he chiefly resided for the remainder of his life.—Tibullus was endued with elegant manners and a handsome person, which involved him in many licentious connexions. But, though devoted to pleasure, he at the same time drew closer his connexion with the most learned and polished of his countrymen, as Valgius, Macer, and Horace. He continued, likewise, an uninterrupted friendship with Messala, who was now at the height of his reputation, his home being the resort of the learned, and his patronage the surest passport to the gates of fame. Tibullus’ enjoyment of this sort of life was considerably impaired by the state of his health, which had continued to be delicate ever since the illness with which he was attacked at Corcyra. His existence was protracted till 734, and his death, which happened in that year, was deplored by Ovid in a long elegiac poem.—The events and circumstances of the life of Tibullus have exercised a remarkable influence on his writings. Those occurrences to which he was exposed tended to give a peculiar turn to his thoughts, and a peculiar colouring to his language. The Roman fair of the highest rank had become alike licentious and venal; and the property of those ancient possessors of the Italian soil, who had adhered to the republican party, was divided by unprincipled usurpers among their rapacious soldiery. Unhappy in love, and less prosperous in fortune than in early youth he had reason to anticipate, all that he utters on these topics is stamped with such reality, that no reader can suspect for a moment either that his complaints were borrowed from Greek sources, or were the mere creations of fancy. His feelings seem to have been too acute to permit him the possession of that perfect repose and equanimity of spirit which he justly accounted the chief blessing of life. That indifference to eminence and wealth, which Horace perhaps enjoyed, and which seems to have been so earnestly desired by Tibullus, was rather pretended by him than actually felt; and his inability to procure either the advantages of fortune or delights of contentment is the source of constant struggle and disappointment. Hence the irritability, melancholy, and changeableness of his temper. Such circumstances in the life, and such features in the character of Tibullus, will be found explanatory and illustrative of much which we find in his elegies. These elegies have been divided by German writers into ''Erotic'', ''Rural'', ''Devotional'', and ''Panegyrical.'' The chief ingredients in his poems are no doubt derived from such topics; but many of his elegies partake of all these qualities, and there are few of them which can be accounted as purely belonging to any of the above classes. The elegies, however, in which amatory sentiments predominate, are by far the most numerous.—One can scarcely be a poet and in love, it has been said, without also loving the country. Its scenes supply the sweetest images; there the shepherds have their cool retreats, and love-songs have their echoes. Accordingly, the pastoral delineations which occur in the elegies of Tibullus are closely interwoven with the erotic sentiments; and there are few, indeed, of his amorous verses which are not beautified by that reference to rural feelings which forms the great and characteristic charm of the works of the Latin poets. Again, as rural pictures are intermixed, in the elegies of Tibullus, with amatory sentiments and feelings, so his poems, which have been classed together as devotional, are closely connected with his pastoral verses. They are full of images of rural theology, and it is to the rustic and domestic gods that his devotion is chiefly paid. He renders thanks to these deities for the prosperity of his little farm, or piously prepares a festival to their honour.—His panegyrics on his friends form the least pleasing and least valuable part of the writings of Tibullus. This subject was not suited to the elegiac strain, or to the soft and tender genius of the poet. When he assumes the tone of familiar friendship, as in the poems on the birthdays of Messala and of his friend Cornutus, his compliments are easy and graceful. But his long and laboured panegyric on Messala, in the fourth book, written on occasion of his patron obtaining the consulship, shows how little he was qualified to excel in this species of composition. The compositions evidently most adapted to the genius of Tibullus are poems not merely written in elegiac verse, but which answer to our understanding of the word ''Elegy'' in the subject and sentiments. The tone of complaint best accords with his soul. He seems naturally to have been possessed of extreme sensibility; and at that period of life when the mind lays in its store of ideas for the future voyage, he had been subjected to much suffering and disappointment.<noinclude><references/></noinclude>"
+}

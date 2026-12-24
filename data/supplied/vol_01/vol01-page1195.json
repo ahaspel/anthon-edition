@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1195,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1194",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1194",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1341,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2570,
+     203
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     203,
+     1371,
+     1101
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1101,
+     1367,
+     1905
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1905,
+     1365,
+     2654
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2654,
+     1362,
+     3568
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3568,
+     1356,
+     4362
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     203,
+     2570,
+     1048
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     1048,
+     2570,
+     2067
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     2067,
+     2570,
+     3140
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     3140,
+     2570,
+     3459
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1348,
+     3459,
+     2570,
+     4362
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|RUB||RUG}}",
+   "c1s1": "Sextus, a native of Ameria, defended by Cicero in the first public or criminal trial in which that orator spoke. The father of Roscius had two mortal enemies, of his own name and district. During the proscriptions of Sylla, he was assassinated one evening while returning home from supper; and on the pretence that he was in the list of the proscribed, his estate was purchased for a mere nominal price by Chrysogonus, a favourite slave, to whom Sylla had given freedom, and whom he had permitted to buy the property of Roscius as a forfeiture. Part of the valuable lands thus acquired was made over by Chrysogonus to the Roscii. These new proprietors, in order to secure themselves in the possession, hired one Erucius, an informer and prosecutor by profession, to charge the son with the murder of his father, and they, at the same time, sub-",
+   "c1s2": "orned witnesses, in order to convict him of the parricide. Cicero succeeded in obtaining his acquittal, and was highly applauded by the whole city for his courage in espousing a cause so well calculated to give offence to Sylla, then in the height of his power. The oration delivered on this occasion is still extant, and must not be confounded with another that has also come down to us in defence of the tragedian Roscius, and which involved merely a question of civil right. (''Cic.'', ''pro Rosc. Amer.'')—III. Otho. (''Vid.'' Otho II.)\n\n{{sc|Rotomāgus}}, a city of Gallia Lugdunensis, at a later period the capital of Lugdunensis Secunda. Now ''Rouen.'' (''Ptol.'')\n\n{{sc|Roxāna}}, a Bactrian female, remarkable for her beau-",
+   "c1s3": "ty. She was the daughter of Oxyartes, commander of the Sogdian rock for Darius; and, on the reduction of this stronghold by Alexander, became the wife of the conqueror. At the death of the monarch she was enceinte, and was subsequently delivered of a son, who received the name of Alexander Ægus, and who was acknowledged as king along with Philip Aridæus. Roxana having become jealous of the authority of Statira, the other wife of Alexander, destroyed her by the aid of Perdiccas; but she herself was afterward shut up in Amphipolis, and put to death by Cassander. (''Plut.'', ''Vit. Alex.''—''Quint. Curt'', 8, 4.—''Id.'', 10, 6.—''Justin'', 12, 15, &c.)\n\n{{sc|Roxolāni}}. ''Vid.'' Rhoxolani.",
+   "c1s4": "¶\n{{sc|Rubĕas Promontorium}}, a promontory mentioned by Pytheas (''Plin.'', 4, 13), and supposed by many to be the same with the ''North Cape'', but shown by Mannert to correspond rather to the northern extremity of ''Curland''. (''Geogr.'', vol. 3, p. 300, ''seqq.'')\n\n{{sc|Rubi}}, a town of Apulia, between Canusium and Butuntun, now ''Ruvo''. The inhabitants were called ''Rubustini'' and ''Rubitini''. (''Plin.'', 3, 11.) It is also referred to by Horace and Frontinus. (''Horat.'', ''Sat.'', 1, 5, 94.—''Frontin.'', ''de Col.'') For an account of some interesting discoveries made near ''Ruvo'', consult Romanelli (vol. 2, p. 172.—''Cramer’s Ancient Italy'', vol. 2, p. 299).\n\n{{sc|Rubicon}}, a small stream of Italy, falling into the Adriatic a little to the north of Ariminum, and forming, in part, the northern boundary of Italia Propria. It was on this last account that it was forbidden the Ro-",
+   "c1s5": "man generals to pass the Rubicon with an armed force, under the most dreadful imprecations; for in violating this injunction they would enter on the immediate territory of the republic, and would be, in effect, declaring war upon their country. Cæsar crossed this stream with his army at the commencement of the civil war, and harangued his troops at Ariminum. When Augustus subsequently included Gallia Cisalpina within the limits of Italy, the Rubicon sank in importance; and in modern times it is difficult to ascertain the position of the true stream. D’Anville makes it correspond with a current which, formed of three brooks, is called at its mouth ''Fiumesino.'' A formal papal decree, however, issued in 1756, decided in favour of the",
+   "c2s1": "''Lusa;'' but popular tradition designates the ''Pisatell'' as the true stream, and this river best suits the account we have of the situation of the Rubicon. (''Mannert'', ''Geogr.'', vol. 9, pt. 1, p. 243, ''seqq.''—''Appian'', ''Bell. Civ.'', 2, 135.—''Suet.'', ''Cæs.'', 30.—''Plut.'', ''Vit. Cæs. et Pomp.''—''Cic.'', ''Phil.'', 6, 3.—''Strab.'', 227.—''Plin.'', 3, 15.)\n\n{{sc|Rubīgo}}, a goddess. (''Vid.'' Robigo.)\n\n{{sc|Rubo}} or {{sc|Rhubon}}, a river of Sarmatia, now the ''Windau'' according to Wilhelm (''Germanien, und seine Bewohner'', ''Weimar'', 1823); but, according to Gossellin, the ''Niemen''.\n\n{{sc|Rudĭæ}}, I. a city of Italy, in the territory of the Calabri, in Iapygia, and below Brundisium. It was rendered famous by being the birthplace of Ennius. (''Sil. Ital.'', 12, 393.—''Horat.'', ''Od.'', 4, 8, 20.—''Ovid'', ''A. A.'',",
+   "c2s2": "3, 409.—''Strabo'', 281.) The more proper form of the name is Rhudiæ, the appellation being one of Greek origin. According to an antiquarian writer, the remains of Rhudiæ, still known by the name of ''Ruge'', were to be seen close to those of the town of Lupiæ; he also states, that these towns were so near to each other that they might be said to form but one. (''Ant. de Ferar. de sit. Iapyg.'', p. 77.—Compare ''D’Anville'', ''Anal Geogr. de l’Italie'', p. 230.—''Cramer’s Anc. Italy'', vol. 2, p. 308.)—II. A town of Apulia, in Italy, placed in the Tabula Theodosiana between Canusium and Rubi. It is sometimes called, for distinction’ sake, Rudiæ (or Rhudiæ) Peucetiæ, as it lay in the district of Peucetia; the other Rudiæ being styled Rudiæ Calabriæ. Romanelli places the site of this town at ''Andria'' (vol. 2, p. 170.—''Plin.'', 3, 11.—''Mela'', 2, 4.—''Cramer’s Ancient Italy'', vol. 2, p. 299.)\n\n{{sc|Rufīnus}}, I. minister of state to the Emperors Theodosius and Arcadius, and a native of Gaul. He was",
+   "c2s3": "naturally vindictive and cruel, and is supposed to have stimulated Theodosius to the dreadful massacre of Thessalonica. After the death of this monarch, he succeeded, in fact, to absolute authority over the Eastern empire in the reign of Arcadius. He soon, however, fell beneath the power of Stilicho, general under Honorius in the Western empire, and was put to death by the army. He is said to have aspired to the supreme authority.—II. A Latin poet, supposed to have flourished about the sixth century. Cruquius published a small poem, which he attributed to Rufinus, on the fable of Pasiphaë, which he found in an old manuscript. This poem is composed of verses written in all the different measures employed by Horace, and is, therefore, sometimes prefixed to editions of the latter poet. It is regarded by many as the production of some grammarian, and, probably, of the same Rufinus, a treatise on metres by whom still remains, as well as a small poem, in thirty-two verses, on Love. (''Burmann'', ''Anthol. Lat.'', vol. 1, p. 513, 663.—''Schöll'', ''Hist. Lit.''",
+   "c2s4": "''Rom.'', vol. 3, p. 99.)—III. A grammarian of Antioch, alluded to in the previous article. Besides the works there mentioned, he wrote also a commentary on the metres of Terence.—IV. An ecclesiastical writer, a native of Concordia, a place near Aquileia. By some he is called Toranius. He was the friend of St. Je-",
+   "c2s5": "rome, with whom, however, he had at one time a quarrel on points of doctrine. His death occurred A.D. 408. Rufinus translated, from Greek into Latin, Josephus, and the Ecclesiastical History of Eusebius, &c.; besides which, he left some treatises in defence of Origen, and on other subjects. His works were printed at Paris in 1580.\n\n{{sc|Rugĭi}}, a people of Germany, on the coast of the Sinus Codanus, between the Viadrus or ''Oder'' and the Vistula, and situate to the west of the Gothones. They were in possession of the isle of Rugia (now ''Rugen''), where the goddess Hertha was worshipped with peculiar reverence. Ptolemy gives Rhugium as their capital. At a subsequent period they founded a new kingdom on the northern side of the Danube, named after them Rugiland, in Austria and Upper Hungary,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15103,
+    "output_tokens": 4175,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|RUB||RUG}}</noinclude>Sextus, a native of Ameria, defended by Cicero in the first public or criminal trial in which that orator spoke. The father of Roscius had two mortal enemies, of his own name and district. During the proscriptions of Sylla, he was assassinated one evening while returning home from supper; and on the pretence that he was in the list of the proscribed, his estate was purchased for a mere nominal price by Chrysogonus, a favourite slave, to whom Sylla had given freedom, and whom he had permitted to buy the property of Roscius as a forfeiture. Part of the valuable lands thus acquired was made over by Chrysogonus to the Roscii. These new proprietors, in order to secure themselves in the possession, hired one Erucius, an informer and prosecutor by profession, to charge the son with the murder of his father, and they, at the same time, suborned witnesses, in order to convict him of the parricide. Cicero succeeded in obtaining his acquittal, and was highly applauded by the whole city for his courage in espousing a cause so well calculated to give offence to Sylla, then in the height of his power. The oration delivered on this occasion is still extant, and must not be confounded with another that has also come down to us in defence of the tragedian Roscius, and which involved merely a question of civil right. (''Cic.'', ''pro Rosc. Amer.'')—III. Otho. (''Vid.'' Otho II.)\n\n{{sc|Rotomāgus}}, a city of Gallia Lugdunensis, at a later period the capital of Lugdunensis Secunda. Now ''Rouen.'' (''Ptol.'')\n\n{{sc|Roxāna}}, a Bactrian female, remarkable for her beauty. She was the daughter of Oxyartes, commander of the Sogdian rock for Darius; and, on the reduction of this stronghold by Alexander, became the wife of the conqueror. At the death of the monarch she was enceinte, and was subsequently delivered of a son, who received the name of Alexander Ægus, and who was acknowledged as king along with Philip Aridæus. Roxana having become jealous of the authority of Statira, the other wife of Alexander, destroyed her by the aid of Perdiccas; but she herself was afterward shut up in Amphipolis, and put to death by Cassander. (''Plut.'', ''Vit. Alex.''—''Quint. Curt'', 8, 4.—''Id.'', 10, 6.—''Justin'', 12, 15, &c.)\n\n{{sc|Roxolāni}}. ''Vid.'' Rhoxolani.\n\n{{sc|Rubĕas Promontorium}}, a promontory mentioned by Pytheas (''Plin.'', 4, 13), and supposed by many to be the same with the ''North Cape'', but shown by Mannert to correspond rather to the northern extremity of ''Curland''. (''Geogr.'', vol. 3, p. 300, ''seqq.'')\n\n{{sc|Rubi}}, a town of Apulia, between Canusium and Butuntun, now ''Ruvo''. The inhabitants were called ''Rubustini'' and ''Rubitini''. (''Plin.'', 3, 11.) It is also referred to by Horace and Frontinus. (''Horat.'', ''Sat.'', 1, 5, 94.—''Frontin.'', ''de Col.'') For an account of some interesting discoveries made near ''Ruvo'', consult Romanelli (vol. 2, p. 172.—''Cramer’s Ancient Italy'', vol. 2, p. 299).\n\n{{sc|Rubicon}}, a small stream of Italy, falling into the Adriatic a little to the north of Ariminum, and forming, in part, the northern boundary of Italia Propria. It was on this last account that it was forbidden the Roman generals to pass the Rubicon with an armed force, under the most dreadful imprecations; for in violating this injunction they would enter on the immediate territory of the republic, and would be, in effect, declaring war upon their country. Cæsar crossed this stream with his army at the commencement of the civil war, and harangued his troops at Ariminum. When Augustus subsequently included Gallia Cisalpina within the limits of Italy, the Rubicon sank in importance; and in modern times it is difficult to ascertain the position of the true stream. D’Anville makes it correspond with a current which, formed of three brooks, is called at its mouth ''Fiumesino.'' A formal papal decree, however, issued in 1756, decided in favour of the ''Lusa;'' but popular tradition designates the ''Pisatell'' as the true stream, and this river best suits the account we have of the situation of the Rubicon. (''Mannert'', ''Geogr.'', vol. 9, pt. 1, p. 243, ''seqq.''—''Appian'', ''Bell. Civ.'', 2, 135.—''Suet.'', ''Cæs.'', 30.—''Plut.'', ''Vit. Cæs. et Pomp.''—''Cic.'', ''Phil.'', 6, 3.—''Strab.'', 227.—''Plin.'', 3, 15.)\n\n{{sc|Rubīgo}}, a goddess. (''Vid.'' Robigo.)\n\n{{sc|Rubo}} or {{sc|Rhubon}}, a river of Sarmatia, now the ''Windau'' according to Wilhelm (''Germanien, und seine Bewohner'', ''Weimar'', 1823); but, according to Gossellin, the ''Niemen''.\n\n{{sc|Rudĭæ}}, I. a city of Italy, in the territory of the Calabri, in Iapygia, and below Brundisium. It was rendered famous by being the birthplace of Ennius. (''Sil. Ital.'', 12, 393.—''Horat.'', ''Od.'', 4, 8, 20.—''Ovid'', ''A. A.'', 3, 409.—''Strabo'', 281.) The more proper form of the name is Rhudiæ, the appellation being one of Greek origin. According to an antiquarian writer, the remains of Rhudiæ, still known by the name of ''Ruge'', were to be seen close to those of the town of Lupiæ; he also states, that these towns were so near to each other that they might be said to form but one. (''Ant. de Ferar. de sit. Iapyg.'', p. 77.—Compare ''D’Anville'', ''Anal Geogr. de l’Italie'', p. 230.—''Cramer’s Anc. Italy'', vol. 2, p. 308.)—II. A town of Apulia, in Italy, placed in the Tabula Theodosiana between Canusium and Rubi. It is sometimes called, for distinction’ sake, Rudiæ (or Rhudiæ) Peucetiæ, as it lay in the district of Peucetia; the other Rudiæ being styled Rudiæ Calabriæ. Romanelli places the site of this town at ''Andria'' (vol. 2, p. 170.—''Plin.'', 3, 11.—''Mela'', 2, 4.—''Cramer’s Ancient Italy'', vol. 2, p. 299.)\n\n{{sc|Rufīnus}}, I. minister of state to the Emperors Theodosius and Arcadius, and a native of Gaul. He was naturally vindictive and cruel, and is supposed to have stimulated Theodosius to the dreadful massacre of Thessalonica. After the death of this monarch, he succeeded, in fact, to absolute authority over the Eastern empire in the reign of Arcadius. He soon, however, fell beneath the power of Stilicho, general under Honorius in the Western empire, and was put to death by the army. He is said to have aspired to the supreme authority.—II. A Latin poet, supposed to have flourished about the sixth century. Cruquius published a small poem, which he attributed to Rufinus, on the fable of Pasiphaë, which he found in an old manuscript. This poem is composed of verses written in all the different measures employed by Horace, and is, therefore, sometimes prefixed to editions of the latter poet. It is regarded by many as the production of some grammarian, and, probably, of the same Rufinus, a treatise on metres by whom still remains, as well as a small poem, in thirty-two verses, on Love. (''Burmann'', ''Anthol. Lat.'', vol. 1, p. 513, 663.—''Schöll'', ''Hist. Lit. Rom.'', vol. 3, p. 99.)—III. A grammarian of Antioch, alluded to in the previous article. Besides the works there mentioned, he wrote also a commentary on the metres of Terence.—IV. An ecclesiastical writer, a native of Concordia, a place near Aquileia. By some he is called Toranius. He was the friend of St. Jerome, with whom, however, he had at one time a quarrel on points of doctrine. His death occurred A.D. 408. Rufinus translated, from Greek into Latin, Josephus, and the Ecclesiastical History of Eusebius, &c.; besides which, he left some treatises in defence of Origen, and on other subjects. His works were printed at Paris in 1580.\n\n{{sc|Rugĭi}}, a people of Germany, on the coast of the Sinus Codanus, between the Viadrus or ''Oder'' and the Vistula, and situate to the west of the Gothones. They were in possession of the isle of Rugia (now ''Rugen''), where the goddess Hertha was worshipped with peculiar reverence. Ptolemy gives Rhugium as their capital. At a subsequent period they founded a new kingdom on the northern side of the Danube, named after them Rugiland, in Austria and Upper Hungary,<noinclude><references/></noinclude>"
+}

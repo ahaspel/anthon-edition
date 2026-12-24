@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1052,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1051",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1051",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1378,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     32,
+     125,
+     2607,
+     198
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     195,
+     1404,
+     503
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     503,
+     1403,
+     1419
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     1419,
+     1402,
+     2446
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     2446,
+     1399,
+     3521
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     32,
+     3521,
+     1398,
+     4371
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     198,
+     2607,
+     1098
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1098,
+     2607,
+     1691
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1389,
+     1691,
+     2607,
+     2766
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     2766,
+     2607,
+     3831
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1388,
+     3831,
+     2607,
+     4371
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PHILIPPUS.||PHILIPPUS.}}",
+   "c1s1": "to the purposes of his lofty ambition. A moral estimate of such a man’s character is comprised in the bare mention of his ruling passion, and cannot be enlarged by any investigation into the motives of particular actions ; and it is scarcely worth while to consider him",
+   "c1s2": "in any other light than as an instrument of Providence for fixing the destiny of nations.—It was in the 105th Olympiad, and about 360 B.C., that Philip took charge of the government of Macedonia, not as monarch, but as the nearest kinsman, and as guardian of the royal infant, the son of his brother Perdiccas. The situation in which he was now placed was one of great apparent difficulty and danger, and the throne which he had to defend was threatened by enemies in many quarters, by the victorious Illyrians as well as by the Pæonians, and lastly by an Athenian force, which was destined to place Argæus, a pretender to the crown, on the throne of Macedon. The Illyrians, happily, did not press their advantage; and the Pæonians were induced to desist from hostilities by skilful negotiations, and secret presents made to their leaders. The Athenians were encountered in the field, and, after sus-",
+   "c1s3": "taining a defeat, were forced to surrender. (''Diod. Sic.'', 16, 3.) Philip, however, generously granted them their liberty, and immediately sent a deputation to Athens with proposals of peace, which were gladly accepted. (''Demosth. in Aristocr.'', § 144.) By the death of the reigning prince of Pæonia that country was soon after annexed to the dominion of Philip, but whether by right of succession or by conquest we are not informed. He next directed his arms against the Illyrians, who were totally routed after a severe conflict. The loss of the enemy is said to have amounted to 7000 men; and they were compelled to accept the terms of peace imposed by the conqueror. They ceded to him all that they possessed east of the Lake of Lychnitis, and thus not only gave him the command of the principal pass by which they had been used to penetrate into Macedonia, but opened a way by which he might at any time descend through their own territory to the shores of the Adriatic. (Consult ''Leake’s Northern''",
+   "c1s4": "''Greece'', vol. 3, p. 321.) It may safely be presumed that, after this brilliant success, Philip no longer hesitated to assume the kingly title. His usurpation, for such it appears to have been according to the laws of Macedon, was, however, most probably sanctioned by the unanimous consent of both the army and nation. How secure he felt himself in their affections is manifest from his treatment of his deposed nephew. He was so little jealous of him, that he brought him to his court, and, in time, bestowed the hand of one of his daughters upon him. (''Polyæn.'', 8, 60.—''Arrian'', ''Exp. Al.'', 1, 5.—''Athenæus'', 13, p. 557.) The transfer of the crown was so quiet and noiseless that it seems not to have reached the ears of the Athenian orators, whose silence may, at all events, be admitted as a proof that there was nothing in the transaction on which they could ground a charge against Philip.—His victory over the Illyrians is connected by Diodorus with the institution of the Macedonian phalanx, which he is said to have invented. The testimony of the",
+   "c1s5": "ancients on this point has been very confidently rejected in modern times, without any just reason. We may indeed doubt whether this body, as it existed in the beginning of Philip’s reign, differed in any important feature from that which was already familiar to the Greeks, or, at least, from the Theban phalanx. But it is another question whether the Macedonian armies had ever been organized on this plan; and there is nothing to prevent us from admitting the statement of authors, certainly better informed than ourselves, that it was first introduced by Philip. Nor is there any difficulty in believing, that he at the same time made some improvements in the arms or the structure of the phalanx, which entitled it to its peculiar epithet, and him to the honour of an inventor. Both the tactics",
+   "c2s1": "and the discipline of the army seem to have been in a very low state under his predecessors; and this was, perhaps, the main cause of the defeats which they so often experienced from the neighbouring barbarians. Philip paid no less attention to the discipline than to the organization of his forces; and his regulations were enforced with inflexible severity.—In the course of about a year from his brother’s death, Philip had freed himself from all his domestic embarrassments, and had seated himself firmly on the throne. In a summary account like the present, we must necessarily confine ourselves to a rapid sketch of the principal events of his reign. Allied with Athens, we find him, in conjunction with that power, carrying on operations against the republic of Olynthus, and seizing upon the city of Potidæa; but, soon after, from some cause",
+   "c2s2": "which is not apparent, he made peace with the Olynthians, and turned his arms against Amphipolis, which had preserved its independence ever since the days of Brasidas. After a siege of some duration, the place was taken and added to his dominions, and Philip next turned his attention to the acquisition of some valuable gold-mines on the Thracian coast, which belonged to the people of Thasos. For this purpose he crossed the Strymon, and, having easily overcome the resistance that was offered on the part of Cotys, king of Thrace, he took possession of Crenides, the Tha-",
+   "c2s3": "sian mining establishment, where he founded a considerable town, and named it Philippi. The Athenians, meanwhile, incited the Thracians and Illyrians to take up arms against the King of Macedon, whose rising power inspired them with well-founded grounds for jealousy and alarm; but the latter were again defeated by Parmenio, and Philip easily repelled the former in person The small republic of Methone, which had also shown a spirit of hostility at the instigation of Athens, was surrounded by a Macedonian army, and, though the town held out for more than a year, and Philip received during the siege a wound by which he lost an eye, it was at length compelled to surrender. At this period, the Thessalian towns, being threatened by the forces of Lycophron, tyrant of Pheræ, supported by the Phocians, urgently sought the aid of the King of Macedon. He accordingly entered Thessaly at the head of a powerful army, and in its plains encountered the enemy, commanded by Onomarchus, the Phocian leader. Here, however, the",
+   "c2s4": "usual good fortune of Philip forsook him; and, being twice vanquished with great loss, he effected his retreat into Macedonia with considerable difficulty. Undismayed, however, by these reverses, and having quickly recruited his army, he once more entered Thessaly, whither also Onomarchus directed his march from Phocis. The two armies were again engaged at no great distance from Pheræ, when Philip gained a complete victory; six thousand of the enemy having perished on the field, among whom was Onomarchus, their general. This success was followed up by the capture of Pheræ, Pagasæ, and the whole of Thessaly, which henceforth warmly espoused the interests of Philip on every occasion. (''Justin'', 8, 2.—''Polyb.'', 9, 33.) Meanwhile, the republic of Olynthus, which had recovered its strength under the protection of Macedonia, came to a rupture with that power, probably at the instigation of a party in Athens. War was, in consequence, determined upon, and the Olynthians, supported by a considerable Athenian force under Chares,",
+   "c2s5": "twice ventured to attack the army of Philip, but, being unsuccessful on both occasions, were at length compelled to retire within the walls of their city, to which the enemy immediately laid siege. At variance among themselves, and open to treachery and defection, from the bribery employed, as it is said, on more than one occasion by Philip, the Olynthians were ultimately forced to surrender; when the King of Macedon, bent on the destruction of a state which had so often men-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14687,
+    "output_tokens": 2658,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PHILIPPUS.||PHILIPPUS.}}</noinclude>to the purposes of his lofty ambition. A moral estimate of such a man’s character is comprised in the bare mention of his ruling passion, and cannot be enlarged by any investigation into the motives of particular actions ; and it is scarcely worth while to consider him in any other light than as an instrument of Providence for fixing the destiny of nations.—It was in the 105th Olympiad, and about 360 B.C., that Philip took charge of the government of Macedonia, not as monarch, but as the nearest kinsman, and as guardian of the royal infant, the son of his brother Perdiccas. The situation in which he was now placed was one of great apparent difficulty and danger, and the throne which he had to defend was threatened by enemies in many quarters, by the victorious Illyrians as well as by the Pæonians, and lastly by an Athenian force, which was destined to place Argæus, a pretender to the crown, on the throne of Macedon. The Illyrians, happily, did not press their advantage; and the Pæonians were induced to desist from hostilities by skilful negotiations, and secret presents made to their leaders. The Athenians were encountered in the field, and, after sustaining a defeat, were forced to surrender. (''Diod. Sic.'', 16, 3.) Philip, however, generously granted them their liberty, and immediately sent a deputation to Athens with proposals of peace, which were gladly accepted. (''Demosth. in Aristocr.'', § 144.) By the death of the reigning prince of Pæonia that country was soon after annexed to the dominion of Philip, but whether by right of succession or by conquest we are not informed. He next directed his arms against the Illyrians, who were totally routed after a severe conflict. The loss of the enemy is said to have amounted to 7000 men; and they were compelled to accept the terms of peace imposed by the conqueror. They ceded to him all that they possessed east of the Lake of Lychnitis, and thus not only gave him the command of the principal pass by which they had been used to penetrate into Macedonia, but opened a way by which he might at any time descend through their own territory to the shores of the Adriatic. (Consult ''Leake’s Northern Greece'', vol. 3, p. 321.) It may safely be presumed that, after this brilliant success, Philip no longer hesitated to assume the kingly title. His usurpation, for such it appears to have been according to the laws of Macedon, was, however, most probably sanctioned by the unanimous consent of both the army and nation. How secure he felt himself in their affections is manifest from his treatment of his deposed nephew. He was so little jealous of him, that he brought him to his court, and, in time, bestowed the hand of one of his daughters upon him. (''Polyæn.'', 8, 60.—''Arrian'', ''Exp. Al.'', 1, 5.—''Athenæus'', 13, p. 557.) The transfer of the crown was so quiet and noiseless that it seems not to have reached the ears of the Athenian orators, whose silence may, at all events, be admitted as a proof that there was nothing in the transaction on which they could ground a charge against Philip.—His victory over the Illyrians is connected by Diodorus with the institution of the Macedonian phalanx, which he is said to have invented. The testimony of the ancients on this point has been very confidently rejected in modern times, without any just reason. We may indeed doubt whether this body, as it existed in the beginning of Philip’s reign, differed in any important feature from that which was already familiar to the Greeks, or, at least, from the Theban phalanx. But it is another question whether the Macedonian armies had ever been organized on this plan; and there is nothing to prevent us from admitting the statement of authors, certainly better informed than ourselves, that it was first introduced by Philip. Nor is there any difficulty in believing, that he at the same time made some improvements in the arms or the structure of the phalanx, which entitled it to its peculiar epithet, and him to the honour of an inventor. Both the tactics and the discipline of the army seem to have been in a very low state under his predecessors; and this was, perhaps, the main cause of the defeats which they so often experienced from the neighbouring barbarians. Philip paid no less attention to the discipline than to the organization of his forces; and his regulations were enforced with inflexible severity.—In the course of about a year from his brother’s death, Philip had freed himself from all his domestic embarrassments, and had seated himself firmly on the throne. In a summary account like the present, we must necessarily confine ourselves to a rapid sketch of the principal events of his reign. Allied with Athens, we find him, in conjunction with that power, carrying on operations against the republic of Olynthus, and seizing upon the city of Potidæa; but, soon after, from some cause which is not apparent, he made peace with the Olynthians, and turned his arms against Amphipolis, which had preserved its independence ever since the days of Brasidas. After a siege of some duration, the place was taken and added to his dominions, and Philip next turned his attention to the acquisition of some valuable gold-mines on the Thracian coast, which belonged to the people of Thasos. For this purpose he crossed the Strymon, and, having easily overcome the resistance that was offered on the part of Cotys, king of Thrace, he took possession of Crenides, the Thasian mining establishment, where he founded a considerable town, and named it Philippi. The Athenians, meanwhile, incited the Thracians and Illyrians to take up arms against the King of Macedon, whose rising power inspired them with well-founded grounds for jealousy and alarm; but the latter were again defeated by Parmenio, and Philip easily repelled the former in person The small republic of Methone, which had also shown a spirit of hostility at the instigation of Athens, was surrounded by a Macedonian army, and, though the town held out for more than a year, and Philip received during the siege a wound by which he lost an eye, it was at length compelled to surrender. At this period, the Thessalian towns, being threatened by the forces of Lycophron, tyrant of Pheræ, supported by the Phocians, urgently sought the aid of the King of Macedon. He accordingly entered Thessaly at the head of a powerful army, and in its plains encountered the enemy, commanded by Onomarchus, the Phocian leader. Here, however, the usual good fortune of Philip forsook him; and, being twice vanquished with great loss, he effected his retreat into Macedonia with considerable difficulty. Undismayed, however, by these reverses, and having quickly recruited his army, he once more entered Thessaly, whither also Onomarchus directed his march from Phocis. The two armies were again engaged at no great distance from Pheræ, when Philip gained a complete victory; six thousand of the enemy having perished on the field, among whom was Onomarchus, their general. This success was followed up by the capture of Pheræ, Pagasæ, and the whole of Thessaly, which henceforth warmly espoused the interests of Philip on every occasion. (''Justin'', 8, 2.—''Polyb.'', 9, 33.) Meanwhile, the republic of Olynthus, which had recovered its strength under the protection of Macedonia, came to a rupture with that power, probably at the instigation of a party in Athens. War was, in consequence, determined upon, and the Olynthians, supported by a considerable Athenian force under Chares, twice ventured to attack the army of Philip, but, being unsuccessful on both occasions, were at length compelled to retire within the walls of their city, to which the enemy immediately laid siege. At variance among themselves, and open to treachery and defection, from the bribery employed, as it is said, on more than one occasion by Philip, the Olynthians were ultimately forced to surrender; when the King of Macedon, bent on the destruction of a state which had so often men-<noinclude><references/></noinclude>"
+}

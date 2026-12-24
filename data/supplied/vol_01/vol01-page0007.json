@@ -1,0 +1,111 @@
+{
+ "volume": 1,
+ "page_number": 7,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n6",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n6",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 2745,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2745,
+     471
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     471,
+     2745,
+     1533
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1533,
+     2745,
+     2588
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2588,
+     2745,
+     3635
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3635,
+     2745,
+     4305
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "PREFACE\n\nTO THE FOURTH EDITION.\n\n¶\n{{sc|In}} laying the result of his labours before the public, the author wishes it to be distinctly understood, that the present volume is not, as some might perhaps imagine, merely an improved edition of the Classical Dictionary of Lempriere, but a work entirely new, and resembling its predecessor in nothing but the name. The author owes it, in fact, to himself to be thus explicit in his statement, since he would feel but poorly compensated for the heavy toil expended on the present work, were he regarded as having merely remodelled, or given a new arrangement to, the labours of another. So far from this having been done, there are, in truth, but few articles, and those not very important ones, wherein any re-",
+   "c1s2": "semblance can be traced between Lempriere’s work and the present. In every other respect, the Classical Dictionary now offered to the public will be found to be as different from Lempriere’s as the nature of the case can possibly admit.\n\nIt cannot be denied that Lempriere’s Classical Dictionary was a very popular work in its day. The numerous editions through which it ran would show this very conclusively, without the necessity of any farther proof. Still, however, it may be asserted with equal safety, that this same popularity was mainly owing to the circumstance of there being no competitor in the field. Considered in itself, indeed, the work put forth but very feeble claims to patronage, for its scholarship was superficial and inaccurate, and its language was frequently marked by a grossness of allusion, which rendered the book a very unfit one to be put into the hands of the young. And yet so strong a hold had it taken of public favour both at home and in our own country, that not only were no additions or corrections made in the work, but the very idea itself of making such was deemed altogether visionary. The author of the present volume remembers very well what surprise was excited, when, on having been employed to prepare a new edition of Lempriere in 1825, he hinted the propriety of making some alterations in the text. The answer received from a certain quarter",
+   "c1s3": "was, that one might as well think of making alterations in the Scriptures as in the pages of Dr. Lempriere! and that all an editor had to do was merely to revise the references contained in the English work. When, however, several palpable errors, on the part of Lempriere, had been pointed out by him, and the editor was allowed to correct these and others of a similar kind, he still felt the impossibility of presenting the work to the American public in that state in which alone it ought to have appeared, partly from the undue estimation in which the labours of Dr. Lempriere were as yet generally held, and partly from a consciousness of his own inability, through the want of a more extended course of reading, to do justice to such a task. With all its imperfections, however, the edition referred to was well received; and when a second one was soon after called for, the publisher felt himself imboldened to allow the editor the privilege of introducing more extensive improvements, and of making the work, in every point of view, more deserving of patronage.\n\nThe republication of this latter edition in England, and the implied confession, connected with such a step, that the original work of Lempriere stood in need of improvement, now broke the charm which had fettered the judgments of so many of our own countrymen, and it then began to be conceded on all sides that the Classical Dictionary of Dr. Lempriere",
+   "c1s4": "was by no means entitled to the claim of infallibility; nay, indeed, that it was defective throughout. When the ownership of the work, therefore, passed into the hands of the Messrs. Carvill, and a new edition was again wanted, those intelligent and enterprising publishers gave the editor permission to make whatever alterations and improvements he might see fit; and the Classical Dictionary now appeared in two octavo volumes, enriched with new materials derived from various sources, and presenting a much fairer claim than before to the attention of the student.\n\nThis last-mentioned edition became, in its turn, soon exhausted, and a new one was demanded; when the copyright of the work passed from the Messrs. Carvill to the Brothers Harper. To individuals of less liberal spirit, and more alive to the prospect of immediate"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 13654,
+    "output_tokens": 1429,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 15835
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>PREFACE\n\nTO THE FOURTH EDITION.\n\n{{sc|In}} laying the result of his labours before the public, the author wishes it to be distinctly understood, that the present volume is not, as some might perhaps imagine, merely an improved edition of the Classical Dictionary of Lempriere, but a work entirely new, and resembling its predecessor in nothing but the name. The author owes it, in fact, to himself to be thus explicit in his statement, since he would feel but poorly compensated for the heavy toil expended on the present work, were he regarded as having merely remodelled, or given a new arrangement to, the labours of another. So far from this having been done, there are, in truth, but few articles, and those not very important ones, wherein any resemblance can be traced between Lempriere’s work and the present. In every other respect, the Classical Dictionary now offered to the public will be found to be as different from Lempriere’s as the nature of the case can possibly admit.\n\nIt cannot be denied that Lempriere’s Classical Dictionary was a very popular work in its day. The numerous editions through which it ran would show this very conclusively, without the necessity of any farther proof. Still, however, it may be asserted with equal safety, that this same popularity was mainly owing to the circumstance of there being no competitor in the field. Considered in itself, indeed, the work put forth but very feeble claims to patronage, for its scholarship was superficial and inaccurate, and its language was frequently marked by a grossness of allusion, which rendered the book a very unfit one to be put into the hands of the young. And yet so strong a hold had it taken of public favour both at home and in our own country, that not only were no additions or corrections made in the work, but the very idea itself of making such was deemed altogether visionary. The author of the present volume remembers very well what surprise was excited, when, on having been employed to prepare a new edition of Lempriere in 1825, he hinted the propriety of making some alterations in the text. The answer received from a certain quarter was, that one might as well think of making alterations in the Scriptures as in the pages of Dr. Lempriere! and that all an editor had to do was merely to revise the references contained in the English work. When, however, several palpable errors, on the part of Lempriere, had been pointed out by him, and the editor was allowed to correct these and others of a similar kind, he still felt the impossibility of presenting the work to the American public in that state in which alone it ought to have appeared, partly from the undue estimation in which the labours of Dr. Lempriere were as yet generally held, and partly from a consciousness of his own inability, through the want of a more extended course of reading, to do justice to such a task. With all its imperfections, however, the edition referred to was well received; and when a second one was soon after called for, the publisher felt himself imboldened to allow the editor the privilege of introducing more extensive improvements, and of making the work, in every point of view, more deserving of patronage.\n\nThe republication of this latter edition in England, and the implied confession, connected with such a step, that the original work of Lempriere stood in need of improvement, now broke the charm which had fettered the judgments of so many of our own countrymen, and it then began to be conceded on all sides that the Classical Dictionary of Dr. Lempriere was by no means entitled to the claim of infallibility; nay, indeed, that it was defective throughout. When the ownership of the work, therefore, passed into the hands of the Messrs. Carvill, and a new edition was again wanted, those intelligent and enterprising publishers gave the editor permission to make whatever alterations and improvements he might see fit; and the Classical Dictionary now appeared in two octavo volumes, enriched with new materials derived from various sources, and presenting a much fairer claim than before to the attention of the student.\n\nThis last-mentioned edition became, in its turn, soon exhausted, and a new one was demanded; when the copyright of the work passed from the Messrs. Carvill to the Brothers Harper. To individuals of less liberal spirit, and more alive to the prospect of immediate<noinclude><references/></noinclude>"
+}

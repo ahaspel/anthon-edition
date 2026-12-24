@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1131,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1130",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1130",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1408,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2623,
+     221
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     219,
+     1432,
+     1279
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1279,
+     1426,
+     2193
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2193,
+     1423,
+     3104
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3104,
+     1424,
+     3698
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3698,
+     1424,
+     4381
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     221,
+     2623,
+     1169
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     1169,
+     2623,
+     1977
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     1977,
+     2623,
+     2616
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     2616,
+     2623,
+     3368
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     3368,
+     2623,
+     4381
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|POM||POMPEIUS.}}",
+   "c1s1": "ber of skeletons discovered in Pompeii does not exceed sixty; and ten times this number would be inconsiderable, when compared with the extent and population of the city. Besides, the first agitation and threatening aspect of the mountain must have filled every breast with terror, and banished all gayety and amusement. No doubt the previous intimations were of such a nature as to have fully apprized the inhabitants of their danger, and induced the great mass of them to save themselves by flight. The discovery of Pompeii (''vid.'' Herculaneum), after having lain so long buried and unknown, has furnished us with many curious and valuable remains of antiquity. The excavations are still continued. Although two thirds are still covered, it is estimated that the town was three quarters of a mile in length by nearly half a mile in breadth. The walls are from eighteen to twenty feet high, and twelve thick, and contained several main gates, of which six have been uncovered. Twenty",
+   "c1s2": "streets, fifteen feet wide, paved with lava, and having footways of three feet broad, have also been excavated. The houses are joined together, and are generally only two stories, with terraces for roofs. The fronts are often shops, with inscriptions, frescoes, and ornaments of every kind. The principal rooms are in the rear: in the centre is a court, which often contains a marble fountain. In some of the houses the rooms have been found very richly ornamented. A forum, surrounded by handsome buildings, two theatres, temples, baths, fountains, statues, urns, utensils of all sorts, &c., have been discovered. Most of the objects of curiosity have been deposited in the museums of Naples and Portici: among them are a great number of manuscripts. It is certainly surprising, that this most interesting city should have remained undiscovered till so late a period, and that antiquaries",
+   "c1s3": "and learned men should have so long and materially erred about its situation. In many places, masses of ruins, portions of the buried theatres, temples, and houses, were not two feet below the surface of the soil. The country people were continually digging up pieces of worked marble and other antique objects. In several spots they had even laid open the outer walls of the town; and yet men did not find out what it was that the peculiarly isolated mound of cinders and ashes, earth and pumice-stone covered. There is another circumstance which increases the wonder of Pompeii being so long concealed. A subterraneous canal, cut from the river Sarno, traverses the city, and is seen darkly and silently gliding under the temple of Isis. This is said to have been cut towards the middle of the fifteenth century, to supply the contiguous town of ''Torre dell’ Annunziata'' with fresh water; it",
+   "c1s4": "probably ran anciently in the same channel; but, in cutting it or clearing it, workmen must have crossed under Pompeii from one side to the other.—For a more detailed account of the excavations made at this place, consult Sir W. Gell’s “''Pompeiana'',” ''Lond.'', 1832, 8vo; Within’s ''Views of Pompeii''; Cooke’s ''Delineations'' (''London'', 1827, 2 vols. fol., 90 plates); Bibent’s Plan of Pompeii (''Paris'', 1826), showing the progress of the excavations from 1763 to 1825; Romanelli, ''Viaggio a Pompei ed Ercolano'', &c.\n\n{{sc|Pompeius}}, I. Q. Nepos Rufus, was consul B.C.",
+   "c1s5": "141, and the first of the Pompeian family who was elevated to that high office. He is said to have attained to it by practising a deception on his friend Lælius, who was a candidate for the same station, by promising to obtain votes for him, but obtaining them, in fact, for himself. Pompeius was sent into Spain, where he laid fruitless siege to Numantia: he gained, however, some slight advantages over the Edetani. Having been continued in command the ensuing year, he again besieged Numantia, and by dint of intrigues induced the inhabitants to solicit a treaty of peace, which he granted them on very advantageous terms.",
+   "c2s1": "Not long after this, however, when a successor had come, Pompeius denied the whole affair, and insisted that the Numantines had surrendered at discretion. The matter was laid before the Roman senate, and, notwithstanding the numerous proofs adduced by the Numantine deputies, it was decided that no such treaty had been made. Pompeius was afterward accused of extortion, but his great wealth afforded him the means of acquittal. He was chosen censor B.C. 130. (''Vell. Paterc.'', 2, 1.—''Id.'', 2, 21.—''Id.'', 2, 90.—''Florus'', 2, 18.)—II. Q. Rufus, son of the preceding, was consul with Sylla, B.C. 88, and, together with his colleague, opposed the law by which the tribune Sulpicius sought to extend the rights of citizenship to all the Italian allies. War having been declared against Mithradates, and Asia and Italy being named the provinces of the consuls, the latter fell to the lot of Pom-",
+   "c2s2": "peius. (''Appian'', ''Bell. Mith.'', 55 ) Before Sylla departed for his command, he endeavoured, together with his colleague, to baffle the projects of Sulpicius by proclaiming frequent holydays, and ordering, consequently, a suspension of the public business. But Sulpicius, on one of these occasions, attacked the consuls with an armed force, calling upon them to repeal their proclamation for the festival; and, on their refusal, a riot ensued, in which Pompeius escaped with difficulty to a place of concealment; but his son was killed. At a subsequent period, when Sylla had made himself master of Rome and re-established his party, Pompeius was sent to take command of the army, that was still kept on foot, to oppose the remnants of the Italian confederacy. But he was murdered by the",
+   "c2s3": "troops as soon as he arrived among them, the soldiers having been instigated to the deed by Cn. Pompeius, the general whom Quintus was to supersede. (''Appian'', ''Bell. Civ.'', 1, 55, ''seqq.''—''Vell. Paterc.'', 2, 17.—''Liv.'', ''Epit.'', 77.)—III. Cn. Strabo, father of Pompey the Great, was one of the principal Roman commanders in the Social war. He brought the siege of Asculum to a triumphant issue (''Liv.'', ''Epit.'', 75, 76), an event which was peculiarly gratifying to the Romans, as that town had set the first example of revolt, and had accompanied it with the massacre of two Roman officers and a number of Roman citizens. He also",
+   "c2s4": "gained a victory over the Marsi, and compelled that people, together with the Vestini, Marrucini, and Peligni, to make a separate peace. This is the same Cn. Pompeius who is mentioned at the close of the previous article (No. II.), as having instigated his soldiery to murder Q. Pompeius, the new commander sent to supersede him. He retained, after that, the command of the army in Umbria, and was applied to by the senate for aid against Cinna; but, being more anxious to make the troubles of his country an occasion of his own advancement, he remained for some time in suspense, as if waiting to see which party would purchase his services at the highest price, and thus allowed Cinna and his faction to consolidate",
+   "c2s5": "their force beyond the possibility of successful resistance. At last, however, he resolved to march to Rome, and espouse the cause of the senate. A battle was fought between his army and that of Cinna immediately under the walls of the capital. But, though the slaughter was great, the event seems to have been indecisive; and, soon after, Cn. Pompeius was killed by lightning in his own tent. (''Vell. Paterc.'', 2, 44.—''Appian'', ''Bell. Civ.'', 1, 68.)—According to Plutarch, the Romans never entertained a stronger and more rancorous hatred for any general than for Pompeius Strabo. They dragged his corpse from the bier on the way to the funeral pile, and treated it with the greatest indignity. (''Plut.'', ''Vit. Pomp. init.'')—IV. Cneius, surnamed ''Magnus'', or “the Great,” was the son of Cn. Pompeius Strabo (No. III.), and holds a conspicuous rank in Roman history, by reason of his numerous exploits, and, more particularly, his collision"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15355,
+    "output_tokens": 3372,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|POM||POMPEIUS.}}</noinclude>ber of skeletons discovered in Pompeii does not exceed sixty; and ten times this number would be inconsiderable, when compared with the extent and population of the city. Besides, the first agitation and threatening aspect of the mountain must have filled every breast with terror, and banished all gayety and amusement. No doubt the previous intimations were of such a nature as to have fully apprized the inhabitants of their danger, and induced the great mass of them to save themselves by flight. The discovery of Pompeii (''vid.'' Herculaneum), after having lain so long buried and unknown, has furnished us with many curious and valuable remains of antiquity. The excavations are still continued. Although two thirds are still covered, it is estimated that the town was three quarters of a mile in length by nearly half a mile in breadth. The walls are from eighteen to twenty feet high, and twelve thick, and contained several main gates, of which six have been uncovered. Twenty streets, fifteen feet wide, paved with lava, and having footways of three feet broad, have also been excavated. The houses are joined together, and are generally only two stories, with terraces for roofs. The fronts are often shops, with inscriptions, frescoes, and ornaments of every kind. The principal rooms are in the rear: in the centre is a court, which often contains a marble fountain. In some of the houses the rooms have been found very richly ornamented. A forum, surrounded by handsome buildings, two theatres, temples, baths, fountains, statues, urns, utensils of all sorts, &c., have been discovered. Most of the objects of curiosity have been deposited in the museums of Naples and Portici: among them are a great number of manuscripts. It is certainly surprising, that this most interesting city should have remained undiscovered till so late a period, and that antiquaries and learned men should have so long and materially erred about its situation. In many places, masses of ruins, portions of the buried theatres, temples, and houses, were not two feet below the surface of the soil. The country people were continually digging up pieces of worked marble and other antique objects. In several spots they had even laid open the outer walls of the town; and yet men did not find out what it was that the peculiarly isolated mound of cinders and ashes, earth and pumice-stone covered. There is another circumstance which increases the wonder of Pompeii being so long concealed. A subterraneous canal, cut from the river Sarno, traverses the city, and is seen darkly and silently gliding under the temple of Isis. This is said to have been cut towards the middle of the fifteenth century, to supply the contiguous town of ''Torre dell’ Annunziata'' with fresh water; it probably ran anciently in the same channel; but, in cutting it or clearing it, workmen must have crossed under Pompeii from one side to the other.—For a more detailed account of the excavations made at this place, consult Sir W. Gell’s “''Pompeiana'',” ''Lond.'', 1832, 8vo; Within’s ''Views of Pompeii''; Cooke’s ''Delineations'' (''London'', 1827, 2 vols. fol., 90 plates); Bibent’s Plan of Pompeii (''Paris'', 1826), showing the progress of the excavations from 1763 to 1825; Romanelli, ''Viaggio a Pompei ed Ercolano'', &c.\n\n{{sc|Pompeius}}, I. Q. Nepos Rufus, was consul B.C. 141, and the first of the Pompeian family who was elevated to that high office. He is said to have attained to it by practising a deception on his friend Lælius, who was a candidate for the same station, by promising to obtain votes for him, but obtaining them, in fact, for himself. Pompeius was sent into Spain, where he laid fruitless siege to Numantia: he gained, however, some slight advantages over the Edetani. Having been continued in command the ensuing year, he again besieged Numantia, and by dint of intrigues induced the inhabitants to solicit a treaty of peace, which he granted them on very advantageous terms. Not long after this, however, when a successor had come, Pompeius denied the whole affair, and insisted that the Numantines had surrendered at discretion. The matter was laid before the Roman senate, and, notwithstanding the numerous proofs adduced by the Numantine deputies, it was decided that no such treaty had been made. Pompeius was afterward accused of extortion, but his great wealth afforded him the means of acquittal. He was chosen censor B.C. 130. (''Vell. Paterc.'', 2, 1.—''Id.'', 2, 21.—''Id.'', 2, 90.—''Florus'', 2, 18.)—II. Q. Rufus, son of the preceding, was consul with Sylla, B.C. 88, and, together with his colleague, opposed the law by which the tribune Sulpicius sought to extend the rights of citizenship to all the Italian allies. War having been declared against Mithradates, and Asia and Italy being named the provinces of the consuls, the latter fell to the lot of Pompeius. (''Appian'', ''Bell. Mith.'', 55 ) Before Sylla departed for his command, he endeavoured, together with his colleague, to baffle the projects of Sulpicius by proclaiming frequent holydays, and ordering, consequently, a suspension of the public business. But Sulpicius, on one of these occasions, attacked the consuls with an armed force, calling upon them to repeal their proclamation for the festival; and, on their refusal, a riot ensued, in which Pompeius escaped with difficulty to a place of concealment; but his son was killed. At a subsequent period, when Sylla had made himself master of Rome and re-established his party, Pompeius was sent to take command of the army, that was still kept on foot, to oppose the remnants of the Italian confederacy. But he was murdered by the troops as soon as he arrived among them, the soldiers having been instigated to the deed by Cn. Pompeius, the general whom Quintus was to supersede. (''Appian'', ''Bell. Civ.'', 1, 55, ''seqq.''—''Vell. Paterc.'', 2, 17.—''Liv.'', ''Epit.'', 77.)—III. Cn. Strabo, father of Pompey the Great, was one of the principal Roman commanders in the Social war. He brought the siege of Asculum to a triumphant issue (''Liv.'', ''Epit.'', 75, 76), an event which was peculiarly gratifying to the Romans, as that town had set the first example of revolt, and had accompanied it with the massacre of two Roman officers and a number of Roman citizens. He also gained a victory over the Marsi, and compelled that people, together with the Vestini, Marrucini, and Peligni, to make a separate peace. This is the same Cn. Pompeius who is mentioned at the close of the previous article (No. II.), as having instigated his soldiery to murder Q. Pompeius, the new commander sent to supersede him. He retained, after that, the command of the army in Umbria, and was applied to by the senate for aid against Cinna; but, being more anxious to make the troubles of his country an occasion of his own advancement, he remained for some time in suspense, as if waiting to see which party would purchase his services at the highest price, and thus allowed Cinna and his faction to consolidate their force beyond the possibility of successful resistance. At last, however, he resolved to march to Rome, and espouse the cause of the senate. A battle was fought between his army and that of Cinna immediately under the walls of the capital. But, though the slaughter was great, the event seems to have been indecisive; and, soon after, Cn. Pompeius was killed by lightning in his own tent. (''Vell. Paterc.'', 2, 44.—''Appian'', ''Bell. Civ.'', 1, 68.)—According to Plutarch, the Romans never entertained a stronger and more rancorous hatred for any general than for Pompeius Strabo. They dragged his corpse from the bier on the way to the funeral pile, and treated it with the greatest indignity. (''Plut.'', ''Vit. Pomp. init.'')—IV. Cneius, surnamed ''Magnus'', or “the Great,” was the son of Cn. Pompeius Strabo (No. III.), and holds a conspicuous rank in Roman history, by reason of his numerous exploits, and, more particularly, his collision<noinclude><references/></noinclude>"
+}

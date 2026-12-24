@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1263,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1262",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1262",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2653,
+     179
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     174,
+     1302,
+     1226
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1226,
+     1298,
+     2315
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2315,
+     1295,
+     3173
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3173,
+     1298,
+     4085
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4085,
+     1298,
+     4335
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1290,
+     179,
+     2653,
+     1237
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1287,
+     1237,
+     2653,
+     2307
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1286,
+     2307,
+     2653,
+     3381
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1286,
+     3381,
+     2653,
+     4335
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SMY||SOC}}",
+   "c1s1": "fice, or the Chrysa here mentioned, were those to which Homer has alluded, in the commencement of the first book of the Iliad, as the abode of Chryses, the priest of Apollo. He places these more to the south, and on the Adramyttian Gulf. (''Strab.'', ''l. c.'')—The best explanation, however, of the whole fable appears to be that which makes the rat to have been in Egypt a type of primitive night. Hence this animal, placed at the feet of Apollo’s statue, indicated the victory of day over night; and at a later period it was regarded as an emblem of the prophetic power of the god, which read the events of the future, notwithstanding the darkness that enveloped them. (''Constant'', ''De la Religion'', vol 2, p. 394, ''in notis''.)\n\n{{sc|Smyrna}}, a celebrated city of Asia Minor, on the coast of Ionia, and at the head of a bay to which it gave name. The place was said to have derived its name from an Amazon so called, who, having conquered Ephesus, had in the first instance transmitted",
+   "c1s2": "her appellation to that city. The Ephesians afterward founded the town, to which it has ever since been appropriated; and Strabo, who dwells at length on this point, cites several poets to prove that the name of Smyrna was once applied specifically to a spot near Ephesus, and afterward generally to the whole of its precincts. The same writer affirms that the Ephesian colonists were afterward expelled from Smyrna by the Æolians; but, being aided by the Colophonians, who had received them into their city, they once more returned to Smyrna and retook it. (''Strabo'', 634.) Herodotus differs from Strabo in some particulars: he states that Smyrna originally belonged to the Æolians, who received into the city some Colophonian exiles. These afterward basely requited the hospitality of the inhabitants by shutting the gates upon them while they were without the walls celebrating a festival, and so made themselves masters of the place. (''Pausan.'', 5, 8.) They were besieged by the Æolians, but to no purpose; and at last it was agreed that",
+   "c1s3": "they should remain in possession of the place upon delivering up to the former inhabitants their private property. (''Herod.'', 1, 149.) Smyrna after this ceased to be an Æolian city, and became a member of the Ionian confederacy. It was subsequently taken and destroyed by Alyattes, king of Lydia, and the inhabitants were scattered among the adjacent villages. (''Herod.'', 1, 16.—''Scylax'', p. 37.) They lived thus for the space of four hundred years, and the city remained during all this time deserted and in ruins, until Antigonus, one of Alexander’s generals, charmed with the situation, founded, about twenty stadia from the site of the old, a new city called Smyrna, on the southern shore of the gulf. Lysimachus completed what Antigonus had begun, and the new city became one of the most beautiful in Lower Asia. (''Strabo'',",
+   "c1s4": "646.) Another account makes Alexander the founder of this city, and Pliny and Pausanias both adopt this opinion; but it is contradicted by the simple fact that Alexander, in his expedition against Darius, never came to this spot, but passed on rapidly from Sardis to Ephesus. (''Pliny'', 5, 29.—''Pausan.'', 7, 5.)—Smyrna was one of the many places that laid claim to being the birthplace of Homer, and it enjoyed, perhaps, the best title of all to this distinguished honour. In commemoration of the bard, a beautiful square structure was erected, called Homerion, in which his statue was placed. This same name was given to a brass coin, struck at Smyrna in commemoration of the same event. (''Strabo'', ''l. c.''—''Cic.'', ''pro Arch.'', c. 8.) The Smyrneans also showed a cave, where it was said that Homer composed his verses. Chandler informs us that he had searched for this cavern, and succeeded in",
+   "c1s5": "discovering it above the aqueduct of the Meles. It is about four feet wide, the roof formed of a huge rock, cracked and slanting, the sides and bottom sandy. Beyond it is a passage cut, leading into a kind of well.",
+   "c2s1": "(''Travels in Asia Minor'', p. 91.)—Under the Roman sway Smyrna still continued a flourishing city, though not, as some have supposed, the capital of the province of Asia. Its schools of eloquence and philosophy were in considerable repute. (''Aristid.'', ''in Smyrn.'') The Christian Church flourished also through the zeal and care of Polycarp, its first bishop, who is said to have suffered martyrdom in the stadium of the city, about 166 years after the birth of our Saviour. (''Iren.'', 3, 3, 4, p. 176.) There is also an epistle from Ignatius to the Smyrneans, and another addressed to Polycarp. Smyrna experienced great vicissitudes under the Greek emperors. Having been occupied by Tzachas, a Turkish chief, towards the close of the eleventh century, it was nearly destroyed by a Greek fleet, commanded by John Ducas. It was, however, restored by the Emperor Comnenus, but suffered again severely from a siege which it sustained against the forces of Tamerlane. Not long after this (A.D. 1083), it fell into the",
+   "c2s2": "hands of the Turks. The Greeks shortly after obtained possession of it anew, only again to lose it; and, under Mohammed I., the city became finally attached to the Turkish empire. It is now called ''Ismir'', and by the Western nations ''Smyrna'', and is the great mart of the Levant trade. (''Mannert'', ''Geogr.'', vol. 6, pt. 3, p. 332, ''seqq.''—''Cramer’s Asia Minor'', vol. 1, p. 337, ''seqq.'')\n\n{{sc|Socrătes}}, a celebrated philosopher, born at Alopece, a village near Athens, B.C. 469. His parents were of low rank. His father, Sophroniscus, was a statuary; his mother, Phænarete, a midwife. Sophroniscus brought up his son, contrary to his inclination, in his own manual employment; in which Socrates, though his mind was constantly aspiring after higher objects, was not unskilled. While he was a young man, he is said to have made statues of the habited Graces, which were allowed a place in the citadel of Athens. Upon the death of his father he was left with no other inheritance than the small sum",
+   "c2s3": "of 80 ''minæ'' (about 1400 dollars), which, through the dishonesty of a relation, to whom Sophroniscus left the charge of his affairs, he soon lost. This laid him under the necessity of supporting himself by labour, and he continued to practise the art of statuary in Athens; at the same time, however, devoting all the leisure he could command to the study of philosophy. Crito, a wealthy Athenian, remarking the strong propensity to study which this young man discovered, and admiring his ingenious disposition and distinguished abilities, took him under his patronage, and intrusted him with the instruction of his children. The opportunities which Socrates by this means enjoyed of attending the public lectures of the most eminent philosophers, so far increased his thirst after wisdom, that he determined to relinquish his occupation, and every prospect of emolument which that might afford, in order to devote himself entirely to his favourite pursuit. His first preceptor in philosophy was Anaxagoras. After this eminent master of the Ionic school",
+   "c2s4": "left Athens, Socrates attached himself to Archelaus. Under these instructers he diligently prosecuted the study of nature, in the usual manner of the philosophers of the age, and became well acquainted with their doctrines. Prodicus, the sophist, was his preceptor in eloquence, Evenus in poetry, Theodorus in geometry, and Damo in music. Aspasia, a woman no less celebrated for her intellectual than her personal accomplishments, whose house was frequented by the most celebrated characters of the day, had also some share in the education of Socrates. With these endowments, both natural and acquired, Socrates appeared in Athens under the respectable characters of a good citizen and a true philosopher. Being called upon by his country to take up arms in the long and severe struggle between Athens and Sparta, he signalized himself at the siege of Potidæa by both his valour"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15348,
+    "output_tokens": 2950,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SMY||SOC}}</noinclude>fice, or the Chrysa here mentioned, were those to which Homer has alluded, in the commencement of the first book of the Iliad, as the abode of Chryses, the priest of Apollo. He places these more to the south, and on the Adramyttian Gulf. (''Strab.'', ''l. c.'')—The best explanation, however, of the whole fable appears to be that which makes the rat to have been in Egypt a type of primitive night. Hence this animal, placed at the feet of Apollo’s statue, indicated the victory of day over night; and at a later period it was regarded as an emblem of the prophetic power of the god, which read the events of the future, notwithstanding the darkness that enveloped them. (''Constant'', ''De la Religion'', vol 2, p. 394, ''in notis''.)\n\n{{sc|Smyrna}}, a celebrated city of Asia Minor, on the coast of Ionia, and at the head of a bay to which it gave name. The place was said to have derived its name from an Amazon so called, who, having conquered Ephesus, had in the first instance transmitted her appellation to that city. The Ephesians afterward founded the town, to which it has ever since been appropriated; and Strabo, who dwells at length on this point, cites several poets to prove that the name of Smyrna was once applied specifically to a spot near Ephesus, and afterward generally to the whole of its precincts. The same writer affirms that the Ephesian colonists were afterward expelled from Smyrna by the Æolians; but, being aided by the Colophonians, who had received them into their city, they once more returned to Smyrna and retook it. (''Strabo'', 634.) Herodotus differs from Strabo in some particulars: he states that Smyrna originally belonged to the Æolians, who received into the city some Colophonian exiles. These afterward basely requited the hospitality of the inhabitants by shutting the gates upon them while they were without the walls celebrating a festival, and so made themselves masters of the place. (''Pausan.'', 5, 8.) They were besieged by the Æolians, but to no purpose; and at last it was agreed that they should remain in possession of the place upon delivering up to the former inhabitants their private property. (''Herod.'', 1, 149.) Smyrna after this ceased to be an Æolian city, and became a member of the Ionian confederacy. It was subsequently taken and destroyed by Alyattes, king of Lydia, and the inhabitants were scattered among the adjacent villages. (''Herod.'', 1, 16.—''Scylax'', p. 37.) They lived thus for the space of four hundred years, and the city remained during all this time deserted and in ruins, until Antigonus, one of Alexander’s generals, charmed with the situation, founded, about twenty stadia from the site of the old, a new city called Smyrna, on the southern shore of the gulf. Lysimachus completed what Antigonus had begun, and the new city became one of the most beautiful in Lower Asia. (''Strabo'', 646.) Another account makes Alexander the founder of this city, and Pliny and Pausanias both adopt this opinion; but it is contradicted by the simple fact that Alexander, in his expedition against Darius, never came to this spot, but passed on rapidly from Sardis to Ephesus. (''Pliny'', 5, 29.—''Pausan.'', 7, 5.)—Smyrna was one of the many places that laid claim to being the birthplace of Homer, and it enjoyed, perhaps, the best title of all to this distinguished honour. In commemoration of the bard, a beautiful square structure was erected, called Homerion, in which his statue was placed. This same name was given to a brass coin, struck at Smyrna in commemoration of the same event. (''Strabo'', ''l. c.''—''Cic.'', ''pro Arch.'', c. 8.) The Smyrneans also showed a cave, where it was said that Homer composed his verses. Chandler informs us that he had searched for this cavern, and succeeded in discovering it above the aqueduct of the Meles. It is about four feet wide, the roof formed of a huge rock, cracked and slanting, the sides and bottom sandy. Beyond it is a passage cut, leading into a kind of well. (''Travels in Asia Minor'', p. 91.)—Under the Roman sway Smyrna still continued a flourishing city, though not, as some have supposed, the capital of the province of Asia. Its schools of eloquence and philosophy were in considerable repute. (''Aristid.'', ''in Smyrn.'') The Christian Church flourished also through the zeal and care of Polycarp, its first bishop, who is said to have suffered martyrdom in the stadium of the city, about 166 years after the birth of our Saviour. (''Iren.'', 3, 3, 4, p. 176.) There is also an epistle from Ignatius to the Smyrneans, and another addressed to Polycarp. Smyrna experienced great vicissitudes under the Greek emperors. Having been occupied by Tzachas, a Turkish chief, towards the close of the eleventh century, it was nearly destroyed by a Greek fleet, commanded by John Ducas. It was, however, restored by the Emperor Comnenus, but suffered again severely from a siege which it sustained against the forces of Tamerlane. Not long after this (A.D. 1083), it fell into the hands of the Turks. The Greeks shortly after obtained possession of it anew, only again to lose it; and, under Mohammed I., the city became finally attached to the Turkish empire. It is now called ''Ismir'', and by the Western nations ''Smyrna'', and is the great mart of the Levant trade. (''Mannert'', ''Geogr.'', vol. 6, pt. 3, p. 332, ''seqq.''—''Cramer’s Asia Minor'', vol. 1, p. 337, ''seqq.'')\n\n{{sc|Socrătes}}, a celebrated philosopher, born at Alopece, a village near Athens, B.C. 469. His parents were of low rank. His father, Sophroniscus, was a statuary; his mother, Phænarete, a midwife. Sophroniscus brought up his son, contrary to his inclination, in his own manual employment; in which Socrates, though his mind was constantly aspiring after higher objects, was not unskilled. While he was a young man, he is said to have made statues of the habited Graces, which were allowed a place in the citadel of Athens. Upon the death of his father he was left with no other inheritance than the small sum of 80 ''minæ'' (about 1400 dollars), which, through the dishonesty of a relation, to whom Sophroniscus left the charge of his affairs, he soon lost. This laid him under the necessity of supporting himself by labour, and he continued to practise the art of statuary in Athens; at the same time, however, devoting all the leisure he could command to the study of philosophy. Crito, a wealthy Athenian, remarking the strong propensity to study which this young man discovered, and admiring his ingenious disposition and distinguished abilities, took him under his patronage, and intrusted him with the instruction of his children. The opportunities which Socrates by this means enjoyed of attending the public lectures of the most eminent philosophers, so far increased his thirst after wisdom, that he determined to relinquish his occupation, and every prospect of emolument which that might afford, in order to devote himself entirely to his favourite pursuit. His first preceptor in philosophy was Anaxagoras. After this eminent master of the Ionic school left Athens, Socrates attached himself to Archelaus. Under these instructers he diligently prosecuted the study of nature, in the usual manner of the philosophers of the age, and became well acquainted with their doctrines. Prodicus, the sophist, was his preceptor in eloquence, Evenus in poetry, Theodorus in geometry, and Damo in music. Aspasia, a woman no less celebrated for her intellectual than her personal accomplishments, whose house was frequented by the most celebrated characters of the day, had also some share in the education of Socrates. With these endowments, both natural and acquired, Socrates appeared in Athens under the respectable characters of a good citizen and a true philosopher. Being called upon by his country to take up arms in the long and severe struggle between Athens and Sparta, he signalized himself at the siege of Potidæa by both his valour<noinclude><references/></noinclude>"
+}

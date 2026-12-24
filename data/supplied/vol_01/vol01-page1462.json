@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 1462,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1461",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1461",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1359,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2712,
+     282
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     282,
+     1370,
+     1333
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1333,
+     1372,
+     2413
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2413,
+     1376,
+     3324
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3324,
+     1379,
+     3950
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     277,
+     2712,
+     1332
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     1332,
+     2712,
+     2254
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1363,
+     2254,
+     2712,
+     3296
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     3296,
+     2712,
+     3950
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1444|MEASURES, WEIGHTS, AND MONEYS OF THE GREEKS AND ROMANS.|}}",
+   "c1s1": "assumed it=82⅐ Par. grs.=67.3349 grs. The values of the remaining weights are easily calculated, and may be seen in Tables XVIII. and XIX.\n\n§ 12. {{sc|Grecian Coins}}.\n\nIt is a matter of doubt when the Greeks commenced the coinage of metallic ores. The Oxonian marbles render it apparent that Phido, king of the Argives, about 700 B.C. struck some silver pieces, and there yet remain many Macedonian coins purporting to be struck five centuries B.C. Of all the Greek cities, Athens was most celebrated for the fineness of her silver, and the justness of its weight; and Xenophon mentions, that wherever Attic silver was carried, it sold to advantage. Indeed, their money deserves our particular attention, since we have unexceptionable evidence of its standard weight, and since it furnishes us with the knowledge we possess of the moneys of the other Greek cities. Copper was not coined till",
+   "c1s2": "the 26th year of the Peloponnesian war, when Callias was a second time archon. It was soon after publicly cried down by a proclamation, which declared silver the lawful money of Athens; it, however, was shortly after again introduced. The common opinion, that the Athenians coined gold, is considered by some to be without sufficient authority. That they had no gold coin at the beginning of the Peloponnesian war, appears from the account given by Pliny of the treasure amassed in the Acropolis, which consisted of silver in coin, and gold and silver in bullion. Athenæus tells us that gold was very sparingly circulated in Greece, until the Phocians despoiled and plundered the temple at Delphi. But the gold-mines in the neighbourhood of Philippi were so improved by Philip of Macedon as to yield 1000 talents yearly, from which were struck the Philippics. When Greece became subject to the Romans, the standard of the conquerors was introduced, and there remain some gold coins which were struck subsequently to this event,",
+   "c1s3": "of the weight of the aureus; one of these is preserved in the British Museum, which, though a little worn, bears the evidence of elegant workmanship: its impress on one side is the head of Minerva, and on the other an owl and oil-bottle, with the inscription ΑΘΗ, ΝΗ, the last two letters being placed under the oil-bottle. The Persian daric seems to have been the gold coin best known at Athens when in her lofty state of independence, and was called στατήρ, probably because it was originally the standard by which the δραχμή was adjusted; and subsequently the Philippics were standarded by means of the daric or the drachma. The Greeks counted by means of τάλαντα, μναῖ, τετράδραχμα, and δραχμαί, and their method of standarding excelled the Roman in point of ease and convenience, since their coins were weights also.\n\nThe brazen coins were Χαλκοῦς=⅛ ὀβολός; and",
+   "c1s4": "λέπτον=⅐ Χαλκοῦς. The ὀβολός was so called, because, previously to the introduction of coined money, it was in the form of a small ''spit''. The silver coins referring to the ὀβολός are, τετρόβολον, τριόβολον, διόβολον, ἡμιοβόλιον, and δίχαλκον; but those are most celebrated which refer to the δραχμή, viz., δίδραχμον, τρίδραχμον, τετράδραχμον. Rome de l’Isle mentions a Greek coin of silver, =11 δραχμαί, and Plato and Julius Pollux speak of the πεντηκοντάδραχ-",
+   "c2s1": "μον, which, were it a coin, must have been very large. Δραχμή quasi δραγμή, is interpreted a handful of 6 ὀβολοί, which were equal to it in value; it was employed in the computations of the Greeks, as the sestertius was by the Romans, Plutarch affording us many examples. The δραχμή varied in different countries determining the τάλαντον of corresponding variation; that of Ægina was called παχεῖα, since it equalled 1⅔ Attic drachms, in contradistinction to the Attic, called λεπτή.\n\nThere is mention made of the βοῦς, a coin so called from the stamp of an ox with which it was impressed, reputed equal to the δίδραχμον, and coined of gold and silver. This was perhaps one of the most ancient Greek coins, being known to Homer, if we credit the testimony of Julius Pollux, and to it that immortal bard is supposed to allude when he sings of Glaucus changing his golden armour, worth 100 βόες, for the brazen one of Diomede. The τετράδραχμον, or silver",
+   "c2s2": "στατήρ, appears to have been the coin most generally in use among the Greeks. Livy informs us, that between the years 564 and 566 A.U.C. there were brought to Rome by M. Fulvius 118,000, by M. Acilius 113,000, by L. A. Regillus 34,700, and by Scipio Asiaticus 22,400 τετράδραχμα. So many specimens of them remain, that they are to be found at the present day in almost every collection. Letronne having accurately examined 500 of them, and arranged them according to the centuries in which they were struck, deduced the mean weight of the old Attic δραχμή, coined two centuries and more B.C., =82⅐ Par. grs.=67.3349 grs. ; and its purity being .97, its value is 9d. 2.85 far., or 17 cts. 5.93 mills Federal currency. The latter Attic δραχμή was also found=77⅐ Par. grs.=63.236 grs. ; and its value thereby determined is 9d. 0.487 far., or 16 cts. 5.22 mills. The",
+   "c2s3": "Χρυσοῦς, or golden στατήρ, weighed 2, and was valued at 20 δραχμαί; golden pieces were coined of double and half its weight; and though no Attic staters remain at the present day, there have been preserved some darics and Philippics, whose purity is very remarkable, being .979. The ratio of gold and silver varied at different periods. Herodotus estimates it as 13 to 1; in the dialogue of Hipparchus, commonly ascribed to Plato, it is 12 to 1; and Lysias, the orator, assumes it as 10 to 1, which last ratio was preserved without alteration.\n\nThe Mina (Μνᾶ), according to Plutarch, equalled 75 δραχμαί, till the time of Solon, who made it contain 100. The Attic talent of silver equalled 60 minæ; that of Ægina, which was current at Corinth, was 100; and the Attic talent of gold was 600 minæ, according to the proportion of gold and silver just premised. For the values of the different coins, see Tables XX. and XXI.",
+   "c2s4": "¶\n{{sc|Note}}.—The method of calculating the value of the old Attic drachm is as follows: Its weight being 67.3349 mint-pound grs., or 67.3631 Troughton’s grs., and its purity being .97, it contains 65.3148 mt. pd. grs., or 65.3422 Tr. grs. of ''pure'' silver. Now 371.25 mt. pd. grs. of pure silver being coined into 100 cts., and 5328 Tr. grs. of pure silver being coined into 792d. (see Pres. Adams’s Report), the value of the old Attic drachm is hence determined in the Federal and Sterling currencies. In a similar manner, the values of the less Attic drachm and of the denarius have been calculated"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 14240,
+    "output_tokens": 3922,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1444|MEASURES, WEIGHTS, AND MONEYS OF THE GREEKS AND ROMANS.|}}</noinclude>assumed it=82⅐ Par. grs.=67.3349 grs. The values of the remaining weights are easily calculated, and may be seen in Tables XVIII. and XIX.\n\n§ 12. {{sc|Grecian Coins}}.\n\nIt is a matter of doubt when the Greeks commenced the coinage of metallic ores. The Oxonian marbles render it apparent that Phido, king of the Argives, about 700 B.C. struck some silver pieces, and there yet remain many Macedonian coins purporting to be struck five centuries B.C. Of all the Greek cities, Athens was most celebrated for the fineness of her silver, and the justness of its weight; and Xenophon mentions, that wherever Attic silver was carried, it sold to advantage. Indeed, their money deserves our particular attention, since we have unexceptionable evidence of its standard weight, and since it furnishes us with the knowledge we possess of the moneys of the other Greek cities. Copper was not coined till the 26th year of the Peloponnesian war, when Callias was a second time archon. It was soon after publicly cried down by a proclamation, which declared silver the lawful money of Athens; it, however, was shortly after again introduced. The common opinion, that the Athenians coined gold, is considered by some to be without sufficient authority. That they had no gold coin at the beginning of the Peloponnesian war, appears from the account given by Pliny of the treasure amassed in the Acropolis, which consisted of silver in coin, and gold and silver in bullion. Athenæus tells us that gold was very sparingly circulated in Greece, until the Phocians despoiled and plundered the temple at Delphi. But the gold-mines in the neighbourhood of Philippi were so improved by Philip of Macedon as to yield 1000 talents yearly, from which were struck the Philippics. When Greece became subject to the Romans, the standard of the conquerors was introduced, and there remain some gold coins which were struck subsequently to this event, of the weight of the aureus; one of these is preserved in the British Museum, which, though a little worn, bears the evidence of elegant workmanship: its impress on one side is the head of Minerva, and on the other an owl and oil-bottle, with the inscription ΑΘΗ, ΝΗ, the last two letters being placed under the oil-bottle. The Persian daric seems to have been the gold coin best known at Athens when in her lofty state of independence, and was called στατήρ, probably because it was originally the standard by which the δραχμή was adjusted; and subsequently the Philippics were standarded by means of the daric or the drachma. The Greeks counted by means of τάλαντα, μναῖ, τετράδραχμα, and δραχμαί, and their method of standarding excelled the Roman in point of ease and convenience, since their coins were weights also.\n\nThe brazen coins were Χαλκοῦς=⅛ ὀβολός; and λέπτον=⅐ Χαλκοῦς. The ὀβολός was so called, because, previously to the introduction of coined money, it was in the form of a small ''spit''. The silver coins referring to the ὀβολός are, τετρόβολον, τριόβολον, διόβολον, ἡμιοβόλιον, and δίχαλκον; but those are most celebrated which refer to the δραχμή, viz., δίδραχμον, τρίδραχμον, τετράδραχμον. Rome de l’Isle mentions a Greek coin of silver, =11 δραχμαί, and Plato and Julius Pollux speak of the πεντηκοντάδραχμον, which, were it a coin, must have been very large. Δραχμή quasi δραγμή, is interpreted a handful of 6 ὀβολοί, which were equal to it in value; it was employed in the computations of the Greeks, as the sestertius was by the Romans, Plutarch affording us many examples. The δραχμή varied in different countries determining the τάλαντον of corresponding variation; that of Ægina was called παχεῖα, since it equalled 1⅔ Attic drachms, in contradistinction to the Attic, called λεπτή.\n\nThere is mention made of the βοῦς, a coin so called from the stamp of an ox with which it was impressed, reputed equal to the δίδραχμον, and coined of gold and silver. This was perhaps one of the most ancient Greek coins, being known to Homer, if we credit the testimony of Julius Pollux, and to it that immortal bard is supposed to allude when he sings of Glaucus changing his golden armour, worth 100 βόες, for the brazen one of Diomede. The τετράδραχμον, or silver στατήρ, appears to have been the coin most generally in use among the Greeks. Livy informs us, that between the years 564 and 566 A.U.C. there were brought to Rome by M. Fulvius 118,000, by M. Acilius 113,000, by L. A. Regillus 34,700, and by Scipio Asiaticus 22,400 τετράδραχμα. So many specimens of them remain, that they are to be found at the present day in almost every collection. Letronne having accurately examined 500 of them, and arranged them according to the centuries in which they were struck, deduced the mean weight of the old Attic δραχμή, coined two centuries and more B.C., =82⅐ Par. grs.=67.3349 grs. ; and its purity being .97, its value is 9d. 2.85 far., or 17 cts. 5.93 mills Federal currency. The latter Attic δραχμή was also found=77⅐ Par. grs.=63.236 grs. ; and its value thereby determined is 9d. 0.487 far., or 16 cts. 5.22 mills. The Χρυσοῦς, or golden στατήρ, weighed 2, and was valued at 20 δραχμαί; golden pieces were coined of double and half its weight; and though no Attic staters remain at the present day, there have been preserved some darics and Philippics, whose purity is very remarkable, being .979. The ratio of gold and silver varied at different periods. Herodotus estimates it as 13 to 1; in the dialogue of Hipparchus, commonly ascribed to Plato, it is 12 to 1; and Lysias, the orator, assumes it as 10 to 1, which last ratio was preserved without alteration.\n\nThe Mina (Μνᾶ), according to Plutarch, equalled 75 δραχμαί, till the time of Solon, who made it contain 100. The Attic talent of silver equalled 60 minæ; that of Ægina, which was current at Corinth, was 100; and the Attic talent of gold was 600 minæ, according to the proportion of gold and silver just premised. For the values of the different coins, see Tables XX. and XXI.\n\n{{sc|Note}}.—The method of calculating the value of the old Attic drachm is as follows: Its weight being 67.3349 mint-pound grs., or 67.3631 Troughton’s grs., and its purity being .97, it contains 65.3148 mt. pd. grs., or 65.3422 Tr. grs. of ''pure'' silver. Now 371.25 mt. pd. grs. of pure silver being coined into 100 cts., and 5328 Tr. grs. of pure silver being coined into 792d. (see Pres. Adams’s Report), the value of the old Attic drachm is hence determined in the Federal and Sterling currencies. In a similar manner, the values of the less Attic drachm and of the denarius have been calculated<noinclude><references/></noinclude>"
+}

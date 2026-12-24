@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1215,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1214",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1214",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1327,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2652,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     212,
+     1317,
+     1213
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1213,
+     1318,
+     2178
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2178,
+     1315,
+     3036
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3036,
+     1316,
+     3733
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3733,
+     1321,
+     4354
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     216,
+     2652,
+     946
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     946,
+     2652,
+     1964
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1305,
+     1964,
+     2652,
+     3033
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1305,
+     3033,
+     2652,
+     3946
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1310,
+     3946,
+     2652,
+     4354
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SAT||SAT}}",
+   "c1s1": "when unable to make head against his powerful adversary.—IV. Pompeius, a writer in the reign of Trajan. He was greatly esteemed by Pliny the younger, who speaks of him with great warmth and approbation as an historian, a poet, and an orator. Pliny always consulted the opinion of Saturninus before he published his compositions. (''Plin.'', ''Epist.'', 1, 8.—''Id.'', 1, 16.)\n\n{{sc|Saturnus}} (called by the Greeks Κρόνος), a son of Cœlus or Uranus, and Terra, or the goddess of the earth. Terra bore to Uranus a mighty progeny, the Titans, six males and six females. The youngest of the former was Saturn. These children were hated by their father, who, as soon as they were born, thrust them out of his sight into a cavern of Earth. (''Völcker'', ''Myth. der Iap.'', 283.—Compare ''Apollod.'', 1, 1, 3.) Earth, grieved at this unnatural conduct, produced “the substance of hoary steel,” and, forming from it a sickle, roused her children, the Titans, to rebellion",
+   "c1s2": "against their father; but fear seized on them all except Saturn, who, lying in wait with the sickle with which his mother had armed him, mutilated his unsuspecting father. The drops which fell on the earth from the wound gave birth to the Erinnyes, the Giants, and the Melian nymphs. (''Hes.'', ''Theog.'', 155, ''seqq.'')—After this, Saturn obtained his father’s kingdom, with the consent of his brethren, provided he did not bring up any male children. Pursuant to this agreement, Saturn always devoured his sons as soon as born, because, as some observe, he dreaded from them a retaliation of his unkindness to his father, till his wife Rhea, unwilling to see her children perish, concealed from her husband the birth of Jupiter, Neptune, and Pluto, and, instead of the children, she gave him large stones, which he immediately swallowed, without perceiving the deceit. The other Titans having been informed that Saturn had concealed his male children,",
+   "c1s3": "made war against him, dethroned and imprisoned him with Rhea; and Jupiter, who was secretly educated in Crete, was no sooner grown up, than he flew to deliver his father, and to place him on his throne. Saturn, unmindful of his son’s kindness, conspired against him; but Jupiter banished him from his throne, and the father fled for safety into Italy, where the country retained the name of ''Latium'', as being the place of his ''concealment'' (from ''lateo'', “to lie concealed”). Janus, who was then King of Italy, received Saturn with marks of attention. He made him his partner on the throne; and the King of Heaven employed himself in civilizing the barbarous manners of the people of Italy, and in teaching them agriculture, and the useful and liberal arts. His reign there was so mild and popular, so beneficent and virtuous, that mankind have called it",
+   "c1s4": "the ''golden age'', to intimate the happiness and tranquillity which the earth then enjoyed. Saturn was father of Chiron, the centaur, by Philyra, whom he previously changed into a mare, to avoid the observation of Rhea.—Hesiod, in his didactic poem, says that Saturn ruled over the Isles of the Blessed, at the end of the earth, by the “deep-eddying ocean” (''Op. et D.'', 167, ''seq.''); and Pindar gives a luxuriant description of this blissful abode, where the departed heroes of Greece dwelt beneath the mild rule of Saturn and his assessor Rhadamanthus. (''Ol.'', 2, 123, ''seqq.'') At a later period, it was fabled that Saturn lay asleep, guarded by Briareus, in a desert island near Britannia, in the",
+   "c1s5": "Western Ocean. (''Plut.'', ''de Defect. Orac.'', 18.—''Id.'', ''de Fac. in Orb. Lun.'', 26.—''Procop.'', ''Bell. Goth.'', 4, 20.—Compare ''Tzetz. ad Lycophr.'', 1204.) Saturn was in after times confounded with the grim deity Moloch, to whom the Tyrians and Carthaginians offered their children in sacrifice. The slight analogy of this practice with the legend of Saturn’s devouring his children, may have sufficed for the Greeks to infer an identity of their ancient deity with the object of Phœnician worship. It was not improbably the circumstance of both gods being armed with a sickle,",
+   "c2s1": "which led to the inference of the Κρόνος of the Greeks being the same with the Saturnus of the Latins. (''Buttmann'', ''Mythologus'', vol. 2, p. 28, ''seqq''.) The fabled flight of this last from Olympus to Hesperia or Italy, and his there establishing the golden age, may have been indebted for its origin to the legend of the reign of Kronus over the Islands of the Blessed in the western stream of Ocean. There were no temples of Kronus in Greece; but there was a chapel of Kronus and Rhea at Athens (''Pausan''., 1, 18, 7), and sacrifices were made to him on the Kronian Hill at Olympia. (''Pausan''., 6, 20, 1.) The Athenians, moreover, had a festival in his honour, named the Kronia, which was",
+   "c2s2": "celebrated on the twelfth day of the month Hecatombæon, or at the end of July, and which, as described, strongly resembles the Italian Saturnalia. (''Demosth.'', ''Timocr.'', p. 708.—''Philoc.'', ''ap. Macrob.'', ''Sat.'', 1, 10.)—The only epithet given to Kronus by the elder poets is ''crooked-counselled'' (ἀγκυλομήτης). Nonnus (25, 234) calls him ''broad-bearded'' (εὐρυγένειος). (''Keightley’s Mythology'', p. 68, ''seqq.'')—Among the Romans, in the sacrifices the priest always performed the ceremony with his head uncovered, which was unusual at other solemnities. The god is generally represented as an old man bent through age and infirmity. He holds a scythe in his right hand, with a serpent which bites its own tail, which is an emblem of time and of the revolution of the year. In his left hand he has a child, which he raises up as if instantly to devour it. Tatius, king of the Sabines, is fabled to have first built a temple to Saturn on the Capitoline Hill; a second was afterward added by Tullus Hostilius, and",
+   "c2s3": "a third by the first consuls. On his statues were generally hung fetters, in commemoration of the chains he had worn when imprisoned by Jupiter. From this circumstance, all slaves that obtained their liberty generally dedicated their fetters to him. During the celebration of the Saturnalia, the chains were taken from the statues, to intimate the freedom and independence which mankind enjoyed during the golden age. At Rome the treasury was in his temple, intimating, it is said, that agriculture is the source of wealth. (''Plut.'', ''Quæst. Rom.'', 42.) The ''Nundinæ'', or market days, were also sacred to this god. (''Aul. Gell.'', 13, 22.—''Livy'', 8, 1.—''Id.'', 45, 33.)—Bochart considers Saturn to have been the same with Noah; and so well convinced of this is he, as to remark, “''Noam esse Saturnum tam multa docent, ut vix sit dubitandi locus.''” (''Geogr. Sacr.'', 1, 1.) This school of mythology, however, has long ago been succeeded by one of a more rational nature. According to others, Saturn was the same with Time, the Greek words",
+   "c2s4": "which stand for Saturn and Time differing only in one letter (Κρόνος, ''Saturn'', χρόνος, ''time''); and on this account Saturn is represented as devouring his children, and casting them up again, as Time devours and consumes all things which it has produced, which at length revive again, and are, as it were, renewed: or else days, months, and years are the children of Time, which he constantly devours and produces anew. Niebuhr regards Saturn and Ops as the god and goddess of the earth, its vivifying and its receptively-productive powers. (''Rom. Hist.'', vol. 1, p. 66, ''Cambr. transl.'') Creuzer makes Saturn the great god of nature, in many respects assimilated to Janus. He is the god who suffices for himself, the god who is satisfied with his own comprehensive powers. (''Symbolik, par Guigniaut'', vol. 3, p. 499.) Hence the derivation of the name from the Latin ''Satur'', “full,” “satisfied.”",
+   "c2s5": "¶\n{{sc|Saty̆ri}}, demigods of the country, whose origin is unknown. They are represented like men, but with the feet and the legs of goats, short horns on the head, and the whole body covered with thick hair. The Romans called them indiscriminately ''Fauni'', ''Panes'', and ''Silvani.''—Hesiod is the first who mentions the Satyrs; he says that they, the Curetes, and the mount"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15544,
+    "output_tokens": 3383,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SAT||SAT}}</noinclude>when unable to make head against his powerful adversary.—IV. Pompeius, a writer in the reign of Trajan. He was greatly esteemed by Pliny the younger, who speaks of him with great warmth and approbation as an historian, a poet, and an orator. Pliny always consulted the opinion of Saturninus before he published his compositions. (''Plin.'', ''Epist.'', 1, 8.—''Id.'', 1, 16.)\n\n{{sc|Saturnus}} (called by the Greeks Κρόνος), a son of Cœlus or Uranus, and Terra, or the goddess of the earth. Terra bore to Uranus a mighty progeny, the Titans, six males and six females. The youngest of the former was Saturn. These children were hated by their father, who, as soon as they were born, thrust them out of his sight into a cavern of Earth. (''Völcker'', ''Myth. der Iap.'', 283.—Compare ''Apollod.'', 1, 1, 3.) Earth, grieved at this unnatural conduct, produced “the substance of hoary steel,” and, forming from it a sickle, roused her children, the Titans, to rebellion against their father; but fear seized on them all except Saturn, who, lying in wait with the sickle with which his mother had armed him, mutilated his unsuspecting father. The drops which fell on the earth from the wound gave birth to the Erinnyes, the Giants, and the Melian nymphs. (''Hes.'', ''Theog.'', 155, ''seqq.'')—After this, Saturn obtained his father’s kingdom, with the consent of his brethren, provided he did not bring up any male children. Pursuant to this agreement, Saturn always devoured his sons as soon as born, because, as some observe, he dreaded from them a retaliation of his unkindness to his father, till his wife Rhea, unwilling to see her children perish, concealed from her husband the birth of Jupiter, Neptune, and Pluto, and, instead of the children, she gave him large stones, which he immediately swallowed, without perceiving the deceit. The other Titans having been informed that Saturn had concealed his male children, made war against him, dethroned and imprisoned him with Rhea; and Jupiter, who was secretly educated in Crete, was no sooner grown up, than he flew to deliver his father, and to place him on his throne. Saturn, unmindful of his son’s kindness, conspired against him; but Jupiter banished him from his throne, and the father fled for safety into Italy, where the country retained the name of ''Latium'', as being the place of his ''concealment'' (from ''lateo'', “to lie concealed”). Janus, who was then King of Italy, received Saturn with marks of attention. He made him his partner on the throne; and the King of Heaven employed himself in civilizing the barbarous manners of the people of Italy, and in teaching them agriculture, and the useful and liberal arts. His reign there was so mild and popular, so beneficent and virtuous, that mankind have called it the ''golden age'', to intimate the happiness and tranquillity which the earth then enjoyed. Saturn was father of Chiron, the centaur, by Philyra, whom he previously changed into a mare, to avoid the observation of Rhea.—Hesiod, in his didactic poem, says that Saturn ruled over the Isles of the Blessed, at the end of the earth, by the “deep-eddying ocean” (''Op. et D.'', 167, ''seq.''); and Pindar gives a luxuriant description of this blissful abode, where the departed heroes of Greece dwelt beneath the mild rule of Saturn and his assessor Rhadamanthus. (''Ol.'', 2, 123, ''seqq.'') At a later period, it was fabled that Saturn lay asleep, guarded by Briareus, in a desert island near Britannia, in the Western Ocean. (''Plut.'', ''de Defect. Orac.'', 18.—''Id.'', ''de Fac. in Orb. Lun.'', 26.—''Procop.'', ''Bell. Goth.'', 4, 20.—Compare ''Tzetz. ad Lycophr.'', 1204.) Saturn was in after times confounded with the grim deity Moloch, to whom the Tyrians and Carthaginians offered their children in sacrifice. The slight analogy of this practice with the legend of Saturn’s devouring his children, may have sufficed for the Greeks to infer an identity of their ancient deity with the object of Phœnician worship. It was not improbably the circumstance of both gods being armed with a sickle, which led to the inference of the Κρόνος of the Greeks being the same with the Saturnus of the Latins. (''Buttmann'', ''Mythologus'', vol. 2, p. 28, ''seqq''.) The fabled flight of this last from Olympus to Hesperia or Italy, and his there establishing the golden age, may have been indebted for its origin to the legend of the reign of Kronus over the Islands of the Blessed in the western stream of Ocean. There were no temples of Kronus in Greece; but there was a chapel of Kronus and Rhea at Athens (''Pausan''., 1, 18, 7), and sacrifices were made to him on the Kronian Hill at Olympia. (''Pausan''., 6, 20, 1.) The Athenians, moreover, had a festival in his honour, named the Kronia, which was celebrated on the twelfth day of the month Hecatombæon, or at the end of July, and which, as described, strongly resembles the Italian Saturnalia. (''Demosth.'', ''Timocr.'', p. 708.—''Philoc.'', ''ap. Macrob.'', ''Sat.'', 1, 10.)—The only epithet given to Kronus by the elder poets is ''crooked-counselled'' (ἀγκυλομήτης). Nonnus (25, 234) calls him ''broad-bearded'' (εὐρυγένειος). (''Keightley’s Mythology'', p. 68, ''seqq.'')—Among the Romans, in the sacrifices the priest always performed the ceremony with his head uncovered, which was unusual at other solemnities. The god is generally represented as an old man bent through age and infirmity. He holds a scythe in his right hand, with a serpent which bites its own tail, which is an emblem of time and of the revolution of the year. In his left hand he has a child, which he raises up as if instantly to devour it. Tatius, king of the Sabines, is fabled to have first built a temple to Saturn on the Capitoline Hill; a second was afterward added by Tullus Hostilius, and a third by the first consuls. On his statues were generally hung fetters, in commemoration of the chains he had worn when imprisoned by Jupiter. From this circumstance, all slaves that obtained their liberty generally dedicated their fetters to him. During the celebration of the Saturnalia, the chains were taken from the statues, to intimate the freedom and independence which mankind enjoyed during the golden age. At Rome the treasury was in his temple, intimating, it is said, that agriculture is the source of wealth. (''Plut.'', ''Quæst. Rom.'', 42.) The ''Nundinæ'', or market days, were also sacred to this god. (''Aul. Gell.'', 13, 22.—''Livy'', 8, 1.—''Id.'', 45, 33.)—Bochart considers Saturn to have been the same with Noah; and so well convinced of this is he, as to remark, “''Noam esse Saturnum tam multa docent, ut vix sit dubitandi locus.''” (''Geogr. Sacr.'', 1, 1.) This school of mythology, however, has long ago been succeeded by one of a more rational nature. According to others, Saturn was the same with Time, the Greek words which stand for Saturn and Time differing only in one letter (Κρόνος, ''Saturn'', χρόνος, ''time''); and on this account Saturn is represented as devouring his children, and casting them up again, as Time devours and consumes all things which it has produced, which at length revive again, and are, as it were, renewed: or else days, months, and years are the children of Time, which he constantly devours and produces anew. Niebuhr regards Saturn and Ops as the god and goddess of the earth, its vivifying and its receptively-productive powers. (''Rom. Hist.'', vol. 1, p. 66, ''Cambr. transl.'') Creuzer makes Saturn the great god of nature, in many respects assimilated to Janus. He is the god who suffices for himself, the god who is satisfied with his own comprehensive powers. (''Symbolik, par Guigniaut'', vol. 3, p. 499.) Hence the derivation of the name from the Latin ''Satur'', “full,” “satisfied.”\n\n{{sc|Saty̆ri}}, demigods of the country, whose origin is unknown. They are represented like men, but with the feet and the legs of goats, short horns on the head, and the whole body covered with thick hair. The Romans called them indiscriminately ''Fauni'', ''Panes'', and ''Silvani.''—Hesiod is the first who mentions the Satyrs; he says that they, the Curetes, and the mount<noinclude><references/></noinclude>"
+}

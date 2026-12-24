@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1244,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1243",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1243",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1322,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     139,
+     53,
+     2664,
+     159
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     156,
+     1356,
+     897
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     897,
+     1357,
+     1923
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     1923,
+     1363,
+     2946
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     2946,
+     1367,
+     3378
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     139,
+     3378,
+     1374,
+     4342
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     159,
+     2664,
+     845
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     845,
+     2664,
+     1924
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1349,
+     1924,
+     2664,
+     3003
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1355,
+     3003,
+     2664,
+     3434
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1359,
+     3434,
+     2664,
+     4342
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SESOSTRIS.||SESOSTRIS.}}",
+   "c1s1": "basis of this calculation. Our authors likewise adopt M. Champollion Figeac’s date, 1473, for the accession of Sesostris, and the common term of two hundred and fifteen years for the residence of the Israelites in Egypt. Joseph might thus have been sold under Mœris; Jacob and his family entered Egypt under his successor, Miphre-Thoutmosis, and departed in the third year of Amenophis Rhamses, father of Sesostris. Several curious incidental points make in favour of this system. At a period assigned to the ministry of Joseph, clearly, the native princes were on the throne; the priesthood were in honour and power, particularly those of Phre. The obelisk raised by Mœris Miphra,",
+   "c1s2": "at Heliopolis, will be remembered: his son likewise bore the title of Miphre. Now Joseph was married to the daughter of Pet-e-phre, the priest of Phre, at On or Heliopolis. At this period, too, the shepherds were recently expelled, and, therefore, an “abomination to the Egyptians,” and the land of Goshen was vacant by their expulsion. Diodorus, it may be observed, gives seven generations between Mœris and Sesostris, which, at three for a century, amounts nearly to the date of the residence of the Israelites in Egypt. Towards the close of the period the race of Rhamses ascended the throne; and Raamses is the name of one of the cities built by the oppressed Israelites. Such are the curious incidental illustrations of this system, the same, we may observe, with that of Usher and Bishop Cumberland; but we must not dissemble the difficulties. The Exodus, according to the dates adopted, took place seventeen years before the death of Amenophis; he, therefore, could not have been the Pharaoh drowned",
+   "c1s3": "in the Red Sea; a difficulty rendered still more startling by the very interesting description of the sepulchral cave of this Amenophis V. by Champollion, and which seems clearly to intimate that this Pharaoh reposed with his ancestors in the splendid excavation of Biban-el-Malook. Here, however, M. Greppo moves a previous question.—Have we distinct authority in the Hebrew Scriptures for the death of Pharaoh? In the contemporary descriptions it is the host, the chariots, the horsemen of Pharaoh which are swallowed up; and there is no expression that intimates, with any degree of clearness, the death of the monarch; the earliest apparently express authority for the death of the king is a poetic passage in the one hundred and thirty-sixth Psalm (v. 15), which is generally considered to have been written after the captivity, and even this may, perhaps, bear a different construction. There is a second difficulty still more formidable.—The scene of the Mosaic narrative is un-",
+   "c1s4": "doubtedly laid in Lower Egypt, and seems to fix the residence of the kings in some part of the northern region; but it seems equally clear that Thebes was the usual dwelling-place of this Ammonian race of sovereigns. Tradition agrees with the general impression of the narrative; it hovers between Tanis and Memphis, with a manifest predilection for the former. The Tanitic branch of the Nile is said to be that on which",
+   "c1s5": "Moses was exposed; and the “wonders in the field of Zoan” indicate the same scenes on much higher authority. The LXX. and the Chaldee paraphrast render Zoan by Tanis. We are aware that Champollion will not “bear a rival near the throne” of his magnificent Pharaohs, and other opponents may object the “all Egypt” of the Scriptures. As to the latter objection, it may certainly be questioned whether “all Egypt” included the Thebaïd; but if Champollion (were we to suggest the possibility of a collateral dynasty and a second kingdom, at this period, in the northern part of the region) should urge the improbability that conquering sovereigns like Horus, Mandouee, or especially Rameses Meiamoun, would endure the independence of a part, as it were, of the great Egyptian monarchy, we can only rejoin the frequency with which the great sovereignties of the East",
+   "c2s1": "are dismembered by the assertion of independence of some powerful satrap, or the division between the sons on the death of a king. In the twenty-eighth year of Ægyptus (the Rameses Meiamoun of the monuments), says Eusebius, in the Chronicon (''Armen. Vers.''), “''Busiris in partibus Nili fluvii tyrannidem exercebat, transeuntesque perigrinos spoliabat.''”—Have any monuments been discovered in Lower Egypt between Mœris and Sesostris? Would not the restriction of the dominions of the latter part of the great Theban dynasty to Upper Egypt, and of their conquests to the south and east, account for Herodotus, who wrote",
+   "c2s2": "from Memphian authority, making Sesostris the immediate successor of Mœris? Might not the blow inflicted on the Tanite kingdom by the loss of its slave population and its army, enable Sesostris with greater ease to consolidate the whole realm into one mighty monarchy? We are not, however, blind to the objections against this scheme, and rather throw it out for consideration than urge it with the least positiveness. Yet far be it from us to confine the inquisitive reader to a choice between these two hypotheses. He may consult Mr. Faber, who will inform him that the Pharaoh who perished in the Red Sea was one of the shepherd kings. We may turn to Josephus, and find that the shepherds and the Israelites were the same; but by what strange transformation a peaceful minister and his family of seventy persons became a horde of conquering savages and a dynasty of kings, we are at a loss to conceive: Perizonius, however, has ably supported this untenable hypothesis. There is another theory, which we are inclined to suspect",
+   "c2s3": "was that of Manetho, and, therefore, worthy of consideration; but it is so strangely disfigured in Josephus, that it is difficult to know to whom we are to ascribe the flagrant contradictions. By this account, Amenophis was inserted by Manetho ''after'' Sesostris and his son Rhamses, yet he is immediately after represented, either by Manetho or Josephus, as their ''predecessor''; he it was who expelled a second race of leprous shepherds, and his fate was moulded up with a tradition of a great catrastrophe connected with religion. This would throw the Exodus a century later (the Jewish date comes as low as 1312), and would be somewhat embarrassing to chronology, but it would settle the question about Sesostris; and the Jews of all ages were more likely to exaggerate than depress the antiquity of their nation.—If, however, according to the general view, we place the Exodus before the accession of Sesostris, in what manner do we account for the silence of the holy books concerning this universal conqueror? M. Coquerel and M. Greppo answer at",
+   "c2s4": "once, and with apparent probability, that the triumphant armies of the Egyptian marched through Palestine during the forty years which the Israelites passed in the secret and inaccessible desert. Yet a preliminary question may be started—according to the general accounts, Did the Egyptian pass through Palestine? By the line of march which we have drawn out from what seem the best authorities, he certainly did not,",
+   "c2s5": "excepting possibly on his return, and of his return nothing is said, excepting that he arrived, whether by land or sea is not stated, at Pelusium. We will not urge the words of Justin, that this great conqueror had a strange predilection for remote conquests, and despised those which lay near his own borders; but it is possible that the comparative insignificance of Palestine, or its ready submission, might preserve it from actual invasion, if it did not happen to be on the line of march. It is true that Herodotus sends forth the Egyptian to win his first laurels by the conquest of Cyprus and Phœnicia; but the subjugation of the island clearly denotes a maritime expedition. The conquest of Phœnicia is confirmed by a very singular monument, a bilinguar inscription in hieroglyphics and arrow-headed characters the former of which show the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    6
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14575,
+    "output_tokens": 2869,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SESOSTRIS.||SESOSTRIS.}}</noinclude>basis of this calculation. Our authors likewise adopt M. Champollion Figeac’s date, 1473, for the accession of Sesostris, and the common term of two hundred and fifteen years for the residence of the Israelites in Egypt. Joseph might thus have been sold under Mœris; Jacob and his family entered Egypt under his successor, Miphre-Thoutmosis, and departed in the third year of Amenophis Rhamses, father of Sesostris. Several curious incidental points make in favour of this system. At a period assigned to the ministry of Joseph, clearly, the native princes were on the throne; the priesthood were in honour and power, particularly those of Phre. The obelisk raised by Mœris Miphra, at Heliopolis, will be remembered: his son likewise bore the title of Miphre. Now Joseph was married to the daughter of Pet-e-phre, the priest of Phre, at On or Heliopolis. At this period, too, the shepherds were recently expelled, and, therefore, an “abomination to the Egyptians,” and the land of Goshen was vacant by their expulsion. Diodorus, it may be observed, gives seven generations between Mœris and Sesostris, which, at three for a century, amounts nearly to the date of the residence of the Israelites in Egypt. Towards the close of the period the race of Rhamses ascended the throne; and Raamses is the name of one of the cities built by the oppressed Israelites. Such are the curious incidental illustrations of this system, the same, we may observe, with that of Usher and Bishop Cumberland; but we must not dissemble the difficulties. The Exodus, according to the dates adopted, took place seventeen years before the death of Amenophis; he, therefore, could not have been the Pharaoh drowned in the Red Sea; a difficulty rendered still more startling by the very interesting description of the sepulchral cave of this Amenophis V. by Champollion, and which seems clearly to intimate that this Pharaoh reposed with his ancestors in the splendid excavation of Biban-el-Malook. Here, however, M. Greppo moves a previous question.—Have we distinct authority in the Hebrew Scriptures for the death of Pharaoh? In the contemporary descriptions it is the host, the chariots, the horsemen of Pharaoh which are swallowed up; and there is no expression that intimates, with any degree of clearness, the death of the monarch; the earliest apparently express authority for the death of the king is a poetic passage in the one hundred and thirty-sixth Psalm (v. 15), which is generally considered to have been written after the captivity, and even this may, perhaps, bear a different construction. There is a second difficulty still more formidable.—The scene of the Mosaic narrative is undoubtedly laid in Lower Egypt, and seems to fix the residence of the kings in some part of the northern region; but it seems equally clear that Thebes was the usual dwelling-place of this Ammonian race of sovereigns. Tradition agrees with the general impression of the narrative; it hovers between Tanis and Memphis, with a manifest predilection for the former. The Tanitic branch of the Nile is said to be that on which Moses was exposed; and the “wonders in the field of Zoan” indicate the same scenes on much higher authority. The LXX. and the Chaldee paraphrast render Zoan by Tanis. We are aware that Champollion will not “bear a rival near the throne” of his magnificent Pharaohs, and other opponents may object the “all Egypt” of the Scriptures. As to the latter objection, it may certainly be questioned whether “all Egypt” included the Thebaïd; but if Champollion (were we to suggest the possibility of a collateral dynasty and a second kingdom, at this period, in the northern part of the region) should urge the improbability that conquering sovereigns like Horus, Mandouee, or especially Rameses Meiamoun, would endure the independence of a part, as it were, of the great Egyptian monarchy, we can only rejoin the frequency with which the great sovereignties of the East are dismembered by the assertion of independence of some powerful satrap, or the division between the sons on the death of a king. In the twenty-eighth year of Ægyptus (the Rameses Meiamoun of the monuments), says Eusebius, in the Chronicon (''Armen. Vers.''), “''Busiris in partibus Nili fluvii tyrannidem exercebat, transeuntesque perigrinos spoliabat.''”—Have any monuments been discovered in Lower Egypt between Mœris and Sesostris? Would not the restriction of the dominions of the latter part of the great Theban dynasty to Upper Egypt, and of their conquests to the south and east, account for Herodotus, who wrote from Memphian authority, making Sesostris the immediate successor of Mœris? Might not the blow inflicted on the Tanite kingdom by the loss of its slave population and its army, enable Sesostris with greater ease to consolidate the whole realm into one mighty monarchy? We are not, however, blind to the objections against this scheme, and rather throw it out for consideration than urge it with the least positiveness. Yet far be it from us to confine the inquisitive reader to a choice between these two hypotheses. He may consult Mr. Faber, who will inform him that the Pharaoh who perished in the Red Sea was one of the shepherd kings. We may turn to Josephus, and find that the shepherds and the Israelites were the same; but by what strange transformation a peaceful minister and his family of seventy persons became a horde of conquering savages and a dynasty of kings, we are at a loss to conceive: Perizonius, however, has ably supported this untenable hypothesis. There is another theory, which we are inclined to suspect was that of Manetho, and, therefore, worthy of consideration; but it is so strangely disfigured in Josephus, that it is difficult to know to whom we are to ascribe the flagrant contradictions. By this account, Amenophis was inserted by Manetho ''after'' Sesostris and his son Rhamses, yet he is immediately after represented, either by Manetho or Josephus, as their ''predecessor''; he it was who expelled a second race of leprous shepherds, and his fate was moulded up with a tradition of a great catrastrophe connected with religion. This would throw the Exodus a century later (the Jewish date comes as low as 1312), and would be somewhat embarrassing to chronology, but it would settle the question about Sesostris; and the Jews of all ages were more likely to exaggerate than depress the antiquity of their nation.—If, however, according to the general view, we place the Exodus before the accession of Sesostris, in what manner do we account for the silence of the holy books concerning this universal conqueror? M. Coquerel and M. Greppo answer at once, and with apparent probability, that the triumphant armies of the Egyptian marched through Palestine during the forty years which the Israelites passed in the secret and inaccessible desert. Yet a preliminary question may be started—according to the general accounts, Did the Egyptian pass through Palestine? By the line of march which we have drawn out from what seem the best authorities, he certainly did not, excepting possibly on his return, and of his return nothing is said, excepting that he arrived, whether by land or sea is not stated, at Pelusium. We will not urge the words of Justin, that this great conqueror had a strange predilection for remote conquests, and despised those which lay near his own borders; but it is possible that the comparative insignificance of Palestine, or its ready submission, might preserve it from actual invasion, if it did not happen to be on the line of march. It is true that Herodotus sends forth the Egyptian to win his first laurels by the conquest of Cyprus and Phœnicia; but the subjugation of the island clearly denotes a maritime expedition. The conquest of Phœnicia is confirmed by a very singular monument, a bilinguar inscription in hieroglyphics and arrow-headed characters the former of which show the<noinclude><references/></noinclude>"
+}

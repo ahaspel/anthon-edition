@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1220,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1219",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1219",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1409,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     105,
+     2716,
+     171
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     171,
+     1432,
+     1236
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1236,
+     1430,
+     1987
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1987,
+     1428,
+     3015
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3015,
+     1425,
+     3930
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3930,
+     1425,
+     4350
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     171,
+     2716,
+     1071
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1419,
+     1071,
+     2716,
+     2154
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     2154,
+     2716,
+     3233
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     3233,
+     2716,
+     4329
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1417,
+     4329,
+     2716,
+     4350
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SCIPIO.||SCIPIO.}}",
+   "c1s1": "they prayed that an inquiry might be made for the purpose of ascertaining what money had been received from Antiochus and from his allies. The petition was instantly received, and Asiaticus, charged with having suffered himself to be corrupted by Antiochus, was summoned to appear before the tribunal of Terentius Culeo, who was on this occasion created prætor. The judge, who was an inveterate enemy to the family of the Scipios, soon found Asiaticus, with his two lieutenants and his quæstor, guilty of having received, the first 6000 pounds' weight of gold and 480 pounds' weight of silver, and the others nearly an equal sum, from the monarch against whom, in the name of the Roman people, they were enjoined to make war. They were condemned to pay large fines; but, while the others gave security, Scipio declared that he had accounted to the public for all the money which he had brought from Asia, and therefore that he was innocent. Notwithstanding this grave protestation,",
+   "c1s2": "the officers of justice were ordered to convey him to prison; but, while they were in the actual discharge of their duty, Sempronius Gracchus, one of the tribunes, interfered, and declared, “that he should make no objection to their raising the money out of his effects, but that he would never suffer a Roman general to be dragged to the common prison, wherein the leaders of the enemy, that were taken in battle by him, had been confined.” When the entire property of Lucius Scipio was seized and valued, it was found inadequate to the payment of the sum demanded; and what redounded to his honour was, that, among all his effects, there was not found the trace of the smallest article that could be considered Asiatic. His friends",
+   "c1s3": "and relations, indignant at the treatment he had received, came and offered to make compensation for his loss; but he refused to accept of anything except what was barely necessary for subsistence. Whatever was needful, says Livy, for domestic use, was purchased at the sale of his property by his nearest relations; and the public hatred now recoiled on all who were concerned in the prosecution. (''Livy'', 38, 60.) Some time after he was appointed to settle the disputes between Eumenes and Seleucus; and, at his return, the Romans, ashamed of their severity towards him, rewarded his merit with such uncommon liberality, that Asiaticus was enabled to celebrate games, in honour of his victory over Antiochus, for ten successive days at his own expense.—X. P. Cornelius Scipio Nasīca was son of Cneus Scipio, and cousin to Scipio Africanus. He was refused the consulship, though supported by the interest and the fame of the conqueror of Hannibal; but he afterward obtained it, and in",
+   "c1s4": "that honourable office conquered the Boii, and gained a triumph. He was also successful in an expedition which he undertook in Spain. When the statue of Cybele was brought to Rome from Phrygia, the Roman senate delegated one of their body, who was the most remarkable for the purity of his manners and the innocence of his life, to go and meet the goddess in the harbour of Ostia. Nasica was the object of their choice, and, as such, he was enjoined to bring the statue of the goddess to Rome with the greatest pomp and solemnity. Nasica also distinguished himself by the active part he took in confuting the accusations laid against the two Scipios, Africanus and Asiaticus. There was also another of the same name, who distinguished himself by his enmity against the Gracchi, to whom he was nearly related.—(''Paterc.'', 2, 1, &c.—''Flor.'', 2, 15.—''Liv.'', 29, 14, &c.)—XI. Pub-",
+   "c1s5": "lius Æmilianus, son of Paulus Æmilius, the conqueror of Perseus, was adopted by the son of Scipio Africanus, being already a relation of the Scipio family, since Africanus had married his aunt. He received the same surname as his grandfather, and was called ''Africanus the Younger'' on account of his victories over Carthage. Æmilianus first appeared in the Ro-",
+   "c2s1": "man armies under his father, and afterward distinguished himself as a legionary tribune in the Spanish provinces, where he killed a Spaniard of gigantic stature, and obtained a mural crown at the siege of Intercatia. He passed into Africa to visit King Masinissa, the ally of Rome, and he was the spectator of a long and bloody battle which was fought between that monarch and the Carthaginians. (''Vid.'' Masinissa.) Some time after Æmilianus was made ædile, and next appointed consul, though under the age required for that important office. The surname which he had received from his grandfather he was destined lawfully to claim as his own. He was empowered to finish the war with Carthage; and as he was permitted by the senate to choose his colleague, he took with him his friend Lælius, whose father of the same name",
+   "c2s2": "had formerly enjoyed the confidence and shared the victories of the first Africanus. The siege of Carthage was already begun, but the operations of the Romans were not continued with vigour. Scipio had no sooner appeared before the walls of the enemy than every communication with the land was cut off, and, that they might not have the command of the sea, a stupendous mole was thrown across the harbour with immense labour and expense. This, which might have disheartened the most active enemy, rendered the Carthaginians more eager in the cause of freedom and independence; all the inhabitants, without distinction of rank, age, or sex, employed themselves without cessation to dig another harbour, and to build and equip another fleet. In a short time, in spite of the vigilance and activity of Æmilianus, the Romans were astonished to see another harbour formed, and fifty gallies suddenly issued under sail, ready for the engagement. This unexpected fleet, by immediately attacking the Roman ships, might have gained the vic-",
+   "c2s3": "tory; but the delay of the Carthaginians proved fatal to their cause, and the enemy had sufficient time to prepare themselves. Scipio soon got the possession of a small eminence in the harbour, and, by the success of his subsequent operations, he broke open one of the gates of the city and entered the streets, where he made his way by fire and sword. The surrender of above 50,000 men was followed by a reduction of the citadel, and the total submission of Carthage, B.C. 147. The captive city was set on fire; and, though Scipio was obliged to demolish its very walls to obey the orders of the Romans, yet he wept bitterly over the melancholy and tragical scene; and, in bewailing the miseries of Carthage, he expressed his fears lest Rome, in her turn, in some future age, should exhibit such a dreadful conflagration. The return of Æmilianus to Rome was that of another conqueror of Hannibal, and, like him, he was honoured with a magnificent triumph, and received the surname of ''Africanus''. He was not long left in the enjoyment of his glory be-",
+   "c2s4": "fore he was called to obtain fresh honours. He was chosen consul a second time, and appointed to finish the war which the Romans had hitherto carried on without success against Numantia. The fall of Numantia was more glorious for Scipio than that of the capital of Africa. From his conquests in Spain Æmilianus was honoured with a second triumph, and with the surname of ''Numantinus.'' Yet his popularity was short-lived; and, by telling the people that the murder of their favourite, his brother-in-law Gracchus, was lawful, since he was turbulent and inimical to the peace of the republic, Scipio incurred the displeasure of the tribunes, and was received with hisses by the assembled people. His authority for a moment quelled their turbulence, when he reproached them for their cowardice, and exclaimed, ''Factious wretches! do you think that your clamours can intimidate me? me, whom the fury of your enemies never daunted? Is this the gratitude that you owe to my father Paulus, who conquered Macedonia, and to me?''",
+   "c2s5": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15467,
+    "output_tokens": 2835,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|SCIPIO.||SCIPIO.}}</noinclude>they prayed that an inquiry might be made for the purpose of ascertaining what money had been received from Antiochus and from his allies. The petition was instantly received, and Asiaticus, charged with having suffered himself to be corrupted by Antiochus, was summoned to appear before the tribunal of Terentius Culeo, who was on this occasion created prætor. The judge, who was an inveterate enemy to the family of the Scipios, soon found Asiaticus, with his two lieutenants and his quæstor, guilty of having received, the first 6000 pounds' weight of gold and 480 pounds' weight of silver, and the others nearly an equal sum, from the monarch against whom, in the name of the Roman people, they were enjoined to make war. They were condemned to pay large fines; but, while the others gave security, Scipio declared that he had accounted to the public for all the money which he had brought from Asia, and therefore that he was innocent. Notwithstanding this grave protestation, the officers of justice were ordered to convey him to prison; but, while they were in the actual discharge of their duty, Sempronius Gracchus, one of the tribunes, interfered, and declared, “that he should make no objection to their raising the money out of his effects, but that he would never suffer a Roman general to be dragged to the common prison, wherein the leaders of the enemy, that were taken in battle by him, had been confined.” When the entire property of Lucius Scipio was seized and valued, it was found inadequate to the payment of the sum demanded; and what redounded to his honour was, that, among all his effects, there was not found the trace of the smallest article that could be considered Asiatic. His friends and relations, indignant at the treatment he had received, came and offered to make compensation for his loss; but he refused to accept of anything except what was barely necessary for subsistence. Whatever was needful, says Livy, for domestic use, was purchased at the sale of his property by his nearest relations; and the public hatred now recoiled on all who were concerned in the prosecution. (''Livy'', 38, 60.) Some time after he was appointed to settle the disputes between Eumenes and Seleucus; and, at his return, the Romans, ashamed of their severity towards him, rewarded his merit with such uncommon liberality, that Asiaticus was enabled to celebrate games, in honour of his victory over Antiochus, for ten successive days at his own expense.—X. P. Cornelius Scipio Nasīca was son of Cneus Scipio, and cousin to Scipio Africanus. He was refused the consulship, though supported by the interest and the fame of the conqueror of Hannibal; but he afterward obtained it, and in that honourable office conquered the Boii, and gained a triumph. He was also successful in an expedition which he undertook in Spain. When the statue of Cybele was brought to Rome from Phrygia, the Roman senate delegated one of their body, who was the most remarkable for the purity of his manners and the innocence of his life, to go and meet the goddess in the harbour of Ostia. Nasica was the object of their choice, and, as such, he was enjoined to bring the statue of the goddess to Rome with the greatest pomp and solemnity. Nasica also distinguished himself by the active part he took in confuting the accusations laid against the two Scipios, Africanus and Asiaticus. There was also another of the same name, who distinguished himself by his enmity against the Gracchi, to whom he was nearly related.—(''Paterc.'', 2, 1, &c.—''Flor.'', 2, 15.—''Liv.'', 29, 14, &c.)—XI. Publius Æmilianus, son of Paulus Æmilius, the conqueror of Perseus, was adopted by the son of Scipio Africanus, being already a relation of the Scipio family, since Africanus had married his aunt. He received the same surname as his grandfather, and was called ''Africanus the Younger'' on account of his victories over Carthage. Æmilianus first appeared in the Roman armies under his father, and afterward distinguished himself as a legionary tribune in the Spanish provinces, where he killed a Spaniard of gigantic stature, and obtained a mural crown at the siege of Intercatia. He passed into Africa to visit King Masinissa, the ally of Rome, and he was the spectator of a long and bloody battle which was fought between that monarch and the Carthaginians. (''Vid.'' Masinissa.) Some time after Æmilianus was made ædile, and next appointed consul, though under the age required for that important office. The surname which he had received from his grandfather he was destined lawfully to claim as his own. He was empowered to finish the war with Carthage; and as he was permitted by the senate to choose his colleague, he took with him his friend Lælius, whose father of the same name had formerly enjoyed the confidence and shared the victories of the first Africanus. The siege of Carthage was already begun, but the operations of the Romans were not continued with vigour. Scipio had no sooner appeared before the walls of the enemy than every communication with the land was cut off, and, that they might not have the command of the sea, a stupendous mole was thrown across the harbour with immense labour and expense. This, which might have disheartened the most active enemy, rendered the Carthaginians more eager in the cause of freedom and independence; all the inhabitants, without distinction of rank, age, or sex, employed themselves without cessation to dig another harbour, and to build and equip another fleet. In a short time, in spite of the vigilance and activity of Æmilianus, the Romans were astonished to see another harbour formed, and fifty gallies suddenly issued under sail, ready for the engagement. This unexpected fleet, by immediately attacking the Roman ships, might have gained the victory; but the delay of the Carthaginians proved fatal to their cause, and the enemy had sufficient time to prepare themselves. Scipio soon got the possession of a small eminence in the harbour, and, by the success of his subsequent operations, he broke open one of the gates of the city and entered the streets, where he made his way by fire and sword. The surrender of above 50,000 men was followed by a reduction of the citadel, and the total submission of Carthage, B.C. 147. The captive city was set on fire; and, though Scipio was obliged to demolish its very walls to obey the orders of the Romans, yet he wept bitterly over the melancholy and tragical scene; and, in bewailing the miseries of Carthage, he expressed his fears lest Rome, in her turn, in some future age, should exhibit such a dreadful conflagration. The return of Æmilianus to Rome was that of another conqueror of Hannibal, and, like him, he was honoured with a magnificent triumph, and received the surname of ''Africanus''. He was not long left in the enjoyment of his glory before he was called to obtain fresh honours. He was chosen consul a second time, and appointed to finish the war which the Romans had hitherto carried on without success against Numantia. The fall of Numantia was more glorious for Scipio than that of the capital of Africa. From his conquests in Spain Æmilianus was honoured with a second triumph, and with the surname of ''Numantinus.'' Yet his popularity was short-lived; and, by telling the people that the murder of their favourite, his brother-in-law Gracchus, was lawful, since he was turbulent and inimical to the peace of the republic, Scipio incurred the displeasure of the tribunes, and was received with hisses by the assembled people. His authority for a moment quelled their turbulence, when he reproached them for their cowardice, and exclaimed, ''Factious wretches! do you think that your clamours can intimidate me? me, whom the fury of your enemies never daunted? Is this the gratitude that you owe to my father Paulus, who conquered Macedonia, and to me?''<noinclude><references/></noinclude>"
+}

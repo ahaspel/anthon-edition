@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1184,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1183",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1183",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1411,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     21,
+     138,
+     2715,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     216,
+     1452,
+     1167
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     1167,
+     1450,
+     2032
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     2032,
+     1447,
+     2734
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     2734,
+     1451,
+     3812
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     21,
+     3812,
+     1452,
+     4397
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1442,
+     199,
+     2715,
+     1275
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1439,
+     1275,
+     2715,
+     2251
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     2251,
+     2715,
+     3055
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1440,
+     3055,
+     2715,
+     3871
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     3871,
+     2715,
+     4397
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|RHI||RHO}}",
+   "c1s1": "¶\n{{sc|Rhenus}}, I. a celebrated river of Europe, rising in the Lepontine Alps, a little to the east of Mount ''St. Gothard'', in the country of the ''Grisons''. It passes through Lacus Brigantinus, or the ''Lake of Constance'', and afterward through Lacus Acronius, or the ''Lake of Zell'', and continues to run nearly west until it reaches Basilia or ''Bâsle''. Here it takes a northern direction, and becomes the boundary between Gallia and Germania, and afterward between the latter and Belgium. At ''Schenck'', or ''Schenken Schans'', the Rhenus sends off its left-hand branch, the Vahalis or ''Waal'', which flows west, and joins the Mosa or ''Meuse''. After parting with the Vahalis, the Rhenus flows on a few miles farther to the north, and then divides into two streams, of which the one to the right hand had the name of Flevo, or Flevus, or Flevum, now the ''Yssal'', and the other that of Helium,",
+   "c1s2": "now the ''Leck.'' The latter joins the ''Meuse'' above ''Rotterdam.'' The ''Yssal'' was originally unconnected with the Rhine, but was joined to it by the canal of Drusus. Before it reached the sea, it traversed a small lake called Flevo, which, by the increase of waters it received through the ''Yssal'' from the Rhine, became in time expanded, and forms now the ''Zuyder Zee.'' (''Vid'' Flevo.) The whole course of the Rhine is 900 miles, of which 630 are navigable from Bâsle to the sea. The Rhine was long a barrier between the Romans and Germans; it was first crossed by Julius Cæsar.—The word ''Rhein'', which signifies a “current” or “stream,” appears to be of Celtic or ancient Germanic origin. (''Cæs.'', ''B. G'', 4, 20.—''Tac.'', ''Germ.'', 1, 28, 29—''Id.'', ''Ann.'', 2, 6.—''Id.'', ''Hist.'', 2, 26.—''Mela'', 2, 5.—''Id.'', 3, 2.—''Plin.'', 4, 15.)—II. A small river of",
+   "c1s3": "Cisalpine Gaul, rising in the northern part of Etruria, and falling into the Padus or ''Po.'' It is now the ''Reno'', and is celebrated in history for the meeting of the second triumvirate, which took place A.U.C. 709, in an island formed by its stream. Appian seems to place the island in the Lavinius; but his testimony ought not to stand against the authority of Plutarch (''Vit. Cic. et Ant.''), Dio Cassius (46, 55), and Suetonius (''Vit. Aug''., c. 96), who all agree in placing the scene of the event close to Bononia or ''Bologna.'' The spot which witnessed this famous meeting is probably that which is now known by the name of ''Crocetta del Trebbo'', where there is an island in the",
+   "c1s4": "''Rheno'', about half a mile long and one third broad, and about two miles to the west of ''Bologna''. (''Cramer’s Anc. Italy'', vol. 1, p. 88.)\n\n{{sc|Rhesus}}, a king of Thrace, son of the Strymon and the muse Terpsichore, who marched, at a late period of the Trojan war, to the aid of Priam, with a numerous army. His arrival was expected with great impatience, as an ancient oracle had declared that Troy should never be taken if the horses of Rhesus drank the waters of the Xanthus, and fed upon the grass of the Trojan plains. This oracle was well known to the Greeks, and therefore two of their best generals, Diomedes and Ulysses, were commissioned by the rest to intercept the Thracian prince. The Greeks entered his camp in the night, slew him, and carried away his horses to their camp. (''Apollod.'', 1, 3.—''Virg.'', ''Æn.'', 1, 473.—''Ovid'', ''Met.'', 13, 98.)\n\n{{sc|Rhianus}}, a Greek poet, a native of Bena in Crete, who flourished about 230 B.C. He was originally a slave in a school of exercise. Rhianus wrote an ''Her-''",
+   "c1s5": "''acleid'', ''Thessalica'', ''Messeniaca'', ''Achaïca'', and ''Eliaca''. Of all these poems we have only about thirty-three lines remaining. The titles of his productions appear to indicate, that if, like Chœrilus of Samos, he gave history an epic form, his choice, nevertheless, fell on subjects which lost themselves in remote antiquity, or which, like the Messenian war, were almost as much within the domain of imagination as of history.—The fragments of Rhianus are contained in the collections of Winterton, Brunck, Gaisford, and Boissonade.",
+   "c2s1": "Ten epigrams of his also remain, which are given in the Anthology. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 123.)\n\n{{sc|Rhinocolūra}}, a town on the coast of the Mediterranean; assigned at one time to Egypt, at another to Syria, and lying on the confines of both. It was an important commercial place, and the great mart for the Arabian trade The modern ''El Arish'' occupies its site. It derives its name, according to Strabo, from the circumstance of offenders being sent thither as to a place of exile, after having been first deprived of their noses (ῥίν, ''the nose'', and κωλύω, ''to mutilate''), a custom said to have been practised by one of the Æthiopian invaders of Egypt. (''Strab.'', 780.) The story is evidently untrue; and the name would appear to be, not of Greek, but Egyptian origin. Diodorus Siculus (1, 60) says that this town was destitute of all the conveniences of life; that its water was bitter and obnoxious; and that it was surrounded with salt marshes.",
+   "c2s2": "It was in the vicinity of this place that the Israelites were nourished with quails. (''Liv.'', 45, 11.—''Plin.'', 5, 13.—''Itin. Ant.'', 151.—''Hierocl.'', p. 726.)\n\n{{sc|Rhion}}, or, as the Latins write the word, {{sc|Rhium}}, a promontory of Achaia, opposite Antirrhium in Ætolia. The strait is seven stadia across. The castle of the ''Morea'' occupies the site of this place at the present day. (''Itin. of Morea'', p. 6—''Chandler’s Travels'', vol. 2, ch. 72.) Strabo makes the strait only five stadia, but he seems to identify Rhium with Drepanum. (''Strab.'', 335.—''Vid.'' remarks under Antirrhium.)\n\n{{sc|Rhiphæi}}, mountains in the north of Europe, near the sources of the Tanaïs, according to Ptolemy. What he designates, however, as such, do not, in reality, exist there. If he marks a chain of mountains more to the north, actual observation affords nothing corresponding, except it be the chain which separates Russia from Siberia. (''Plin.'', 4, 12.—''Lucan'', 3, 272;",
+   "c2s3": "3, 382; 4, 418.—''Virg.'', ''G.'', 1, 240; 4, 518.)\n\n{{sc|Rhodănus}} or {{sc|Rhone}}, a large and rapid river of Europe, rising among the Lepontine Alps, not more than two leagues south of the sources of the Rhine. It passes through the Lacus Lemanus, or ''Lake of Geneva'', five leagues below which it disappears between two rocks for a considerable way, rises again, flows with great rapidity in a southern direction, and discharges itself by three mouths into the Sinus Gallicus, or ''Gulf of Lyons'', in the Mediterranean. The largest of these mouths was, in the days of Pliny, called Massilioticum; the other two were much less, and had the common name of Libyca, although each was also known by a distinct appellation. Hispaniense Ostium denoted the western or the one next to",
+   "c2s4": "Hispania, and Metapinum that in the middle. The course of the Rhone is about 400 miles, during which it falls 5400 feet. In Strabo’s time it was navigable some distance up; but its mouths are now so full of rocks, brought down from the mountains by its impetuous current, that no ship can enter them. The upward navigation in smaller vessels can only, on account of the rapid current, be performed by draught or steam. This river is largest in summer, and is at its greatest height soon after the longest day. This is most probably occasioned by the heat of the sun melting part of the snow on the Alps during the summer months. For some remarks on the origin of the name Rhodanus, ''vid.'' Eridanus. (''Mela'', 2, 5; 3, 3.—''Ovid'', ''Met.'', 2, 258.—''Sil. Ital.'', 3, 447.—''Cæs.'', ''B. G.'', 1, 1.",
+   "c2s5": "—''Plin.'', 3, 4.—''Lucan'', 1, 433; 6, 475.)\n\n{{sc|Rhodŏpe}}, a mountain range of Thrace, forming, in a great degree, its western boundary, and evidently identical with the Scomius of Thucydides (2, 96). Herodotus gives it the appellation of Rhodope, and asserts that the Thracian river Escius (now ''Isker'') rises in this mountain (4, 49), while Thucydides makes it flow from Scomius. Again, Herodotus has placed Rhodope in the vicinity of the Bisaltæ, who were cer-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15374,
+    "output_tokens": 3488,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|RHI||RHO}}</noinclude>{{nop}}{{sc|Rhenus}}, I. a celebrated river of Europe, rising in the Lepontine Alps, a little to the east of Mount ''St. Gothard'', in the country of the ''Grisons''. It passes through Lacus Brigantinus, or the ''Lake of Constance'', and afterward through Lacus Acronius, or the ''Lake of Zell'', and continues to run nearly west until it reaches Basilia or ''Bâsle''. Here it takes a northern direction, and becomes the boundary between Gallia and Germania, and afterward between the latter and Belgium. At ''Schenck'', or ''Schenken Schans'', the Rhenus sends off its left-hand branch, the Vahalis or ''Waal'', which flows west, and joins the Mosa or ''Meuse''. After parting with the Vahalis, the Rhenus flows on a few miles farther to the north, and then divides into two streams, of which the one to the right hand had the name of Flevo, or Flevus, or Flevum, now the ''Yssal'', and the other that of Helium, now the ''Leck.'' The latter joins the ''Meuse'' above ''Rotterdam.'' The ''Yssal'' was originally unconnected with the Rhine, but was joined to it by the canal of Drusus. Before it reached the sea, it traversed a small lake called Flevo, which, by the increase of waters it received through the ''Yssal'' from the Rhine, became in time expanded, and forms now the ''Zuyder Zee.'' (''Vid'' Flevo.) The whole course of the Rhine is 900 miles, of which 630 are navigable from Bâsle to the sea. The Rhine was long a barrier between the Romans and Germans; it was first crossed by Julius Cæsar.—The word ''Rhein'', which signifies a “current” or “stream,” appears to be of Celtic or ancient Germanic origin. (''Cæs.'', ''B. G'', 4, 20.—''Tac.'', ''Germ.'', 1, 28, 29—''Id.'', ''Ann.'', 2, 6.—''Id.'', ''Hist.'', 2, 26.—''Mela'', 2, 5.—''Id.'', 3, 2.—''Plin.'', 4, 15.)—II. A small river of Cisalpine Gaul, rising in the northern part of Etruria, and falling into the Padus or ''Po.'' It is now the ''Reno'', and is celebrated in history for the meeting of the second triumvirate, which took place A.U.C. 709, in an island formed by its stream. Appian seems to place the island in the Lavinius; but his testimony ought not to stand against the authority of Plutarch (''Vit. Cic. et Ant.''), Dio Cassius (46, 55), and Suetonius (''Vit. Aug''., c. 96), who all agree in placing the scene of the event close to Bononia or ''Bologna.'' The spot which witnessed this famous meeting is probably that which is now known by the name of ''Crocetta del Trebbo'', where there is an island in the ''Rheno'', about half a mile long and one third broad, and about two miles to the west of ''Bologna''. (''Cramer’s Anc. Italy'', vol. 1, p. 88.)\n\n{{sc|Rhesus}}, a king of Thrace, son of the Strymon and the muse Terpsichore, who marched, at a late period of the Trojan war, to the aid of Priam, with a numerous army. His arrival was expected with great impatience, as an ancient oracle had declared that Troy should never be taken if the horses of Rhesus drank the waters of the Xanthus, and fed upon the grass of the Trojan plains. This oracle was well known to the Greeks, and therefore two of their best generals, Diomedes and Ulysses, were commissioned by the rest to intercept the Thracian prince. The Greeks entered his camp in the night, slew him, and carried away his horses to their camp. (''Apollod.'', 1, 3.—''Virg.'', ''Æn.'', 1, 473.—''Ovid'', ''Met.'', 13, 98.)\n\n{{sc|Rhianus}}, a Greek poet, a native of Bena in Crete, who flourished about 230 B.C. He was originally a slave in a school of exercise. Rhianus wrote an ''Heracleid'', ''Thessalica'', ''Messeniaca'', ''Achaïca'', and ''Eliaca''. Of all these poems we have only about thirty-three lines remaining. The titles of his productions appear to indicate, that if, like Chœrilus of Samos, he gave history an epic form, his choice, nevertheless, fell on subjects which lost themselves in remote antiquity, or which, like the Messenian war, were almost as much within the domain of imagination as of history.—The fragments of Rhianus are contained in the collections of Winterton, Brunck, Gaisford, and Boissonade. Ten epigrams of his also remain, which are given in the Anthology. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 123.)\n\n{{sc|Rhinocolūra}}, a town on the coast of the Mediterranean; assigned at one time to Egypt, at another to Syria, and lying on the confines of both. It was an important commercial place, and the great mart for the Arabian trade The modern ''El Arish'' occupies its site. It derives its name, according to Strabo, from the circumstance of offenders being sent thither as to a place of exile, after having been first deprived of their noses (ῥίν, ''the nose'', and κωλύω, ''to mutilate''), a custom said to have been practised by one of the Æthiopian invaders of Egypt. (''Strab.'', 780.) The story is evidently untrue; and the name would appear to be, not of Greek, but Egyptian origin. Diodorus Siculus (1, 60) says that this town was destitute of all the conveniences of life; that its water was bitter and obnoxious; and that it was surrounded with salt marshes. It was in the vicinity of this place that the Israelites were nourished with quails. (''Liv.'', 45, 11.—''Plin.'', 5, 13.—''Itin. Ant.'', 151.—''Hierocl.'', p. 726.)\n\n{{sc|Rhion}}, or, as the Latins write the word, {{sc|Rhium}}, a promontory of Achaia, opposite Antirrhium in Ætolia. The strait is seven stadia across. The castle of the ''Morea'' occupies the site of this place at the present day. (''Itin. of Morea'', p. 6—''Chandler’s Travels'', vol. 2, ch. 72.) Strabo makes the strait only five stadia, but he seems to identify Rhium with Drepanum. (''Strab.'', 335.—''Vid.'' remarks under Antirrhium.)\n\n{{sc|Rhiphæi}}, mountains in the north of Europe, near the sources of the Tanaïs, according to Ptolemy. What he designates, however, as such, do not, in reality, exist there. If he marks a chain of mountains more to the north, actual observation affords nothing corresponding, except it be the chain which separates Russia from Siberia. (''Plin.'', 4, 12.—''Lucan'', 3, 272; 3, 382; 4, 418.—''Virg.'', ''G.'', 1, 240; 4, 518.)\n\n{{sc|Rhodănus}} or {{sc|Rhone}}, a large and rapid river of Europe, rising among the Lepontine Alps, not more than two leagues south of the sources of the Rhine. It passes through the Lacus Lemanus, or ''Lake of Geneva'', five leagues below which it disappears between two rocks for a considerable way, rises again, flows with great rapidity in a southern direction, and discharges itself by three mouths into the Sinus Gallicus, or ''Gulf of Lyons'', in the Mediterranean. The largest of these mouths was, in the days of Pliny, called Massilioticum; the other two were much less, and had the common name of Libyca, although each was also known by a distinct appellation. Hispaniense Ostium denoted the western or the one next to Hispania, and Metapinum that in the middle. The course of the Rhone is about 400 miles, during which it falls 5400 feet. In Strabo’s time it was navigable some distance up; but its mouths are now so full of rocks, brought down from the mountains by its impetuous current, that no ship can enter them. The upward navigation in smaller vessels can only, on account of the rapid current, be performed by draught or steam. This river is largest in summer, and is at its greatest height soon after the longest day. This is most probably occasioned by the heat of the sun melting part of the snow on the Alps during the summer months. For some remarks on the origin of the name Rhodanus, ''vid.'' Eridanus. (''Mela'', 2, 5; 3, 3.—''Ovid'', ''Met.'', 2, 258.—''Sil. Ital.'', 3, 447.—''Cæs.'', ''B. G.'', 1, 1. —''Plin.'', 3, 4.—''Lucan'', 1, 433; 6, 475.)\n\n{{sc|Rhodŏpe}}, a mountain range of Thrace, forming, in a great degree, its western boundary, and evidently identical with the Scomius of Thucydides (2, 96). Herodotus gives it the appellation of Rhodope, and asserts that the Thracian river Escius (now ''Isker'') rises in this mountain (4, 49), while Thucydides makes it flow from Scomius. Again, Herodotus has placed Rhodope in the vicinity of the Bisaltæ, who were cer-<noinclude><references/></noinclude>"
+}

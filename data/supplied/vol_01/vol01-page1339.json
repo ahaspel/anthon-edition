@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1339,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1338",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1338",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.2,
+  "column_width": 1325,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2534,
+     201
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     198,
+     1343,
+     1031
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1031,
+     1341,
+     1998
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1998,
+     1340,
+     2798
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2798,
+     1341,
+     3820
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3820,
+     1343,
+     4346
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     201,
+     2534,
+     1301
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     1301,
+     2534,
+     2376
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     2376,
+     2534,
+     3437
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1331,
+     3437,
+     2534,
+     4346
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THE||THEOPHRASTUS.}}",
+   "c1s1": "Paris with a Latin version, and the notes of F. Goar, under the care of Combefis, in 1685, fol.\n\n{{sc|Theophĭlus}}, I. the associate of Tribonian and Dorotheus in compiling the Institutes, of which work he has left a Paraphrase in Greek, a production of great utility for the knowledge of Roman law. He also wrote a commentary, in the same language, on the Pandects, of which some fragments remain. The best edition of Theophilus is that of Reitz, ''Hag. Com.'', 1751, 4to.—II. A physician who flourished under Heraclius about A.D. 630. He wrote a treatise περὶ οὐρῶν (''De Urinis''), the best edition of which is that of Guidot, ''Lugd. Bat.'', 1703, 8vo, and 1731. The best edition of another work of his, on the Human Frame, is that of Morell, ''Paris'', 1556, 8vo.—III. A",
+   "c1s2": "bishop of Antioch, ordained to that see in 168 or 170 A.D. In his zeal for orthodoxy, he wrote against Marcion, and also against Hermogenes, and he composed other tracts, some of which are preserved. We have extant also three books against Autolycus. These works display, it is said, the earliest example of the use of the term “Trinity,” as applied to the three persons of the Godhead. His work against Autolycus was published by Conrad Gesner, at ''Zurich'', in 1546. It was annexed, also, to the Supplement of the Bibliotheca Patrum in 1624.\n\n{{sc|Theophrastus}}, a Greek philosopher, a native of Eresos in the island of Lesbos. He was born B.C. 382, and received the first rudiments of education under Alcippus, in his own country, after which he was sent by his father, who was a wealthy man, to Athens, and there became a disciple of Plato, and, after his death, of Aristotle. Under these eminent masters,",
+   "c1s3": "blessed by nature with a genius capable of excelling in every liberal accomplishment, he made great progress both in philosophy and eloquence. It was on account of his high attainments in the latter that, instead of Tyrtamus, his original name, he was called, as some say, by his master, but more probably by his own followers, ''Euphrastus'' (“the fine speaker”), and subsequently Theophrastus (“the divine speaker”). When he undertook the charge of the Peripatetic school, he conducted it with such high reputation that he had about two thousand scholars; among whom were Nicomachus, the son of Aristotle, whom his father had intrusted by will to his charge; Erasistratus, a celebrated physician; and Demetrius Phalereus, who resided with him in the same house. His erudition and",
+   "c1s4": "eloquence, united with engaging manners, recommended him to the notice of Cassander, and also of Ptolemy, who invited him to visit Egypt. So great a favourite was he among the Athenians, that, when one of his enemies accused him of teaching impious doctrines, the accuser himself escaped with difficulty the punishment which he endeavoured to bring upon Theophrastus.—Under the archonship of Xenippus, B.C. 305, Sophocles, the son of Amphiclides, obtained a decree (upon what grounds we are not informed), making it a capital offence for any philosopher to open a public school without an express license from the senate. Upon this all the philosophers left the city. But the next year, the person who had proposed the law was himself fined five talents, and the philosophers returned with great public applause to their respective schools. Theophrastus, who had suffered, with his brethren, the persecution inflicted by this oppressive decree, shared the honour of the restoration, and con-",
+   "c1s5": "tinued his debates and instructions in the Lyceum.—Theophrastus is highly celebrated for his industry, learning, and eloquence, and for his generosity and public spirit. He is said twice to have freed his country from the oppression of tyrants. He contributed liberally towards defraying the expenses attending the public meetings of the philosophers, which were held, not for the sake of show, but for learned and ingenious conversation. In the public schools he common-",
+   "c2s1": "ly appeared, as Aristotle had done, in an elegant dress, and was very attentive to the graces of elocution. He lived to the advanced age of eighty-five. Towards the close of his life he grew exceedingly infirm, and was carried to the school on a couch. He expressed great regret on account of the shortness of life; and complained that nature had given long life to stags and crows, to whom it is of so little value, and had denied it to man, who, in a longer duration, might have been able to attain the summit of science; but now, as soon as he arrives in sight of it, is taken away.—Theophrastus wrote many valuable works, some of which have come down to us. His principal work of a philosophical, or, rather, ethical character, is entitled Ἠθικοὶ Χαρακτῆρες (“''Moral Characters''”), in thirty chapters. We must take care not to be misled by this title; no moral characters appear in the work, but the author merely traces such as are of a ridiculous stamp. Hence Schneider, one of the editors of Theophrastus, has been led to the opinion, that",
+   "c2s2": "the Characters of Theophrastus, as we now have them, are only extracts from different moral works published by the philosopher; extracts made at different times and by different persons. He founds this supposition on the unconnected style so prevalent in the “Characters,” on the forms of expression which often occur there, and on the following inscription or title of a manuscript: Ἐκ τῶν Θεοφράστου Χαρακτήρων (“''Extracts from the Characters of Theophrastus''”). This opinion, however, of Schneider has found many opponents. More unanimity prevails among critics relative to the spuriousness of the preface. Its style, totally different from that of the rest of the work and of the other writings of Theophrastus; the errors in dates; the mention made of his children; in fine, the passage where Theophrastus is made to say that, after having carefully compared the good and the bad, he has believed it to be his duty to commit to writing an account of the mode of life accustomed to be pursued by each, and to arrange them into classes",
+   "c2s3": "(whereas he merely gives ridiculous characters, and his portraits offer neither vices nor their opposite virtues), all these circumstances combined make a very strong case against the authenticity of the preface in question. The “Characters” of Theophrastus stand very high as a classic work. This rank is due to them for the purity of the style and its great precision, as well as from the exactness and fidelity of the portraits. Theophrastus has sketched with admirable art the various figures which he had proposed to represent on his moral canvass: his designs are executed with a perfect finish; and his numerous imitators, among whom La Bruyère stands most conspicuous, will never conceal from view and produce a forgetfulness of the beauties of their original. We must not, however, bring to the perusal of this work that delicacy of taste, and that general tone of feeling which result from the present relations of society; we must remember that Theophrastus selects his portraits from amid a licentious democracy.—We have also, under the name of",
+   "c2s4": "Theophrastus, “''A book or fragment of Metaphysics''” (Τῶν μετὰ τὰ φυσικὰ ἀποσπασμάτιον ἢ βιβλίον ά).—Theophrastus is also regarded as the author of a treatise, Περὶ Αἰσθήσεως (“''On Perception''”), treating of the senses, the imagination, and the understanding. This work has come down to us, and also a commentary upon it, in the form of a paraphrase, by Priscian of Lydia, who lived in the sixth century.—Porphyry, in his commentary on the Harmonica of Ptolemy, has preserved for us an interesting fragment of the second book of Theophrastus' treatise on Music. A loss which we have much to regret is that of three works of Theophrastus on Laws, which made a kind of appendage to Aristotle’s treatise on Politics. The first of those productions was entitled Περὶ Νόμων (“''Of Laws''”); the second, Νόμων κατὰ στοιχεῖον κδ'"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14633,
+    "output_tokens": 3295,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THE||THEOPHRASTUS.}}</noinclude>Paris with a Latin version, and the notes of F. Goar, under the care of Combefis, in 1685, fol.\n\n{{sc|Theophĭlus}}, I. the associate of Tribonian and Dorotheus in compiling the Institutes, of which work he has left a Paraphrase in Greek, a production of great utility for the knowledge of Roman law. He also wrote a commentary, in the same language, on the Pandects, of which some fragments remain. The best edition of Theophilus is that of Reitz, ''Hag. Com.'', 1751, 4to.—II. A physician who flourished under Heraclius about A.D. 630. He wrote a treatise περὶ οὐρῶν (''De Urinis''), the best edition of which is that of Guidot, ''Lugd. Bat.'', 1703, 8vo, and 1731. The best edition of another work of his, on the Human Frame, is that of Morell, ''Paris'', 1556, 8vo.—III. A bishop of Antioch, ordained to that see in 168 or 170 A.D. In his zeal for orthodoxy, he wrote against Marcion, and also against Hermogenes, and he composed other tracts, some of which are preserved. We have extant also three books against Autolycus. These works display, it is said, the earliest example of the use of the term “Trinity,” as applied to the three persons of the Godhead. His work against Autolycus was published by Conrad Gesner, at ''Zurich'', in 1546. It was annexed, also, to the Supplement of the Bibliotheca Patrum in 1624.\n\n{{sc|Theophrastus}}, a Greek philosopher, a native of Eresos in the island of Lesbos. He was born B.C. 382, and received the first rudiments of education under Alcippus, in his own country, after which he was sent by his father, who was a wealthy man, to Athens, and there became a disciple of Plato, and, after his death, of Aristotle. Under these eminent masters, blessed by nature with a genius capable of excelling in every liberal accomplishment, he made great progress both in philosophy and eloquence. It was on account of his high attainments in the latter that, instead of Tyrtamus, his original name, he was called, as some say, by his master, but more probably by his own followers, ''Euphrastus'' (“the fine speaker”), and subsequently Theophrastus (“the divine speaker”). When he undertook the charge of the Peripatetic school, he conducted it with such high reputation that he had about two thousand scholars; among whom were Nicomachus, the son of Aristotle, whom his father had intrusted by will to his charge; Erasistratus, a celebrated physician; and Demetrius Phalereus, who resided with him in the same house. His erudition and eloquence, united with engaging manners, recommended him to the notice of Cassander, and also of Ptolemy, who invited him to visit Egypt. So great a favourite was he among the Athenians, that, when one of his enemies accused him of teaching impious doctrines, the accuser himself escaped with difficulty the punishment which he endeavoured to bring upon Theophrastus.—Under the archonship of Xenippus, B.C. 305, Sophocles, the son of Amphiclides, obtained a decree (upon what grounds we are not informed), making it a capital offence for any philosopher to open a public school without an express license from the senate. Upon this all the philosophers left the city. But the next year, the person who had proposed the law was himself fined five talents, and the philosophers returned with great public applause to their respective schools. Theophrastus, who had suffered, with his brethren, the persecution inflicted by this oppressive decree, shared the honour of the restoration, and continued his debates and instructions in the Lyceum.—Theophrastus is highly celebrated for his industry, learning, and eloquence, and for his generosity and public spirit. He is said twice to have freed his country from the oppression of tyrants. He contributed liberally towards defraying the expenses attending the public meetings of the philosophers, which were held, not for the sake of show, but for learned and ingenious conversation. In the public schools he commonly appeared, as Aristotle had done, in an elegant dress, and was very attentive to the graces of elocution. He lived to the advanced age of eighty-five. Towards the close of his life he grew exceedingly infirm, and was carried to the school on a couch. He expressed great regret on account of the shortness of life; and complained that nature had given long life to stags and crows, to whom it is of so little value, and had denied it to man, who, in a longer duration, might have been able to attain the summit of science; but now, as soon as he arrives in sight of it, is taken away.—Theophrastus wrote many valuable works, some of which have come down to us. His principal work of a philosophical, or, rather, ethical character, is entitled Ἠθικοὶ Χαρακτῆρες (“''Moral Characters''”), in thirty chapters. We must take care not to be misled by this title; no moral characters appear in the work, but the author merely traces such as are of a ridiculous stamp. Hence Schneider, one of the editors of Theophrastus, has been led to the opinion, that the Characters of Theophrastus, as we now have them, are only extracts from different moral works published by the philosopher; extracts made at different times and by different persons. He founds this supposition on the unconnected style so prevalent in the “Characters,” on the forms of expression which often occur there, and on the following inscription or title of a manuscript: Ἐκ τῶν Θεοφράστου Χαρακτήρων (“''Extracts from the Characters of Theophrastus''”). This opinion, however, of Schneider has found many opponents. More unanimity prevails among critics relative to the spuriousness of the preface. Its style, totally different from that of the rest of the work and of the other writings of Theophrastus; the errors in dates; the mention made of his children; in fine, the passage where Theophrastus is made to say that, after having carefully compared the good and the bad, he has believed it to be his duty to commit to writing an account of the mode of life accustomed to be pursued by each, and to arrange them into classes (whereas he merely gives ridiculous characters, and his portraits offer neither vices nor their opposite virtues), all these circumstances combined make a very strong case against the authenticity of the preface in question. The “Characters” of Theophrastus stand very high as a classic work. This rank is due to them for the purity of the style and its great precision, as well as from the exactness and fidelity of the portraits. Theophrastus has sketched with admirable art the various figures which he had proposed to represent on his moral canvass: his designs are executed with a perfect finish; and his numerous imitators, among whom La Bruyère stands most conspicuous, will never conceal from view and produce a forgetfulness of the beauties of their original. We must not, however, bring to the perusal of this work that delicacy of taste, and that general tone of feeling which result from the present relations of society; we must remember that Theophrastus selects his portraits from amid a licentious democracy.—We have also, under the name of Theophrastus, “''A book or fragment of Metaphysics''” (Τῶν μετὰ τὰ φυσικὰ ἀποσπασμάτιον ἢ βιβλίον ά).—Theophrastus is also regarded as the author of a treatise, Περὶ Αἰσθήσεως (“''On Perception''”), treating of the senses, the imagination, and the understanding. This work has come down to us, and also a commentary upon it, in the form of a paraphrase, by Priscian of Lydia, who lived in the sixth century.—Porphyry, in his commentary on the Harmonica of Ptolemy, has preserved for us an interesting fragment of the second book of Theophrastus' treatise on Music. A loss which we have much to regret is that of three works of Theophrastus on Laws, which made a kind of appendage to Aristotle’s treatise on Politics. The first of those productions was entitled Περὶ Νόμων (“''Of Laws''”); the second, Νόμων κατὰ στοιχεῖον κδ'<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,178 @@
+{
+ "volume": 1,
+ "page_number": 1164,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1163",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1163",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1399,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     66,
+     2625,
+     168
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     165,
+     1424,
+     1231
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1231,
+     1419,
+     2316
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2316,
+     1417,
+     3173
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     3173,
+     1418,
+     4036
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     4036,
+     1419,
+     4353
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1411,
+     168,
+     2625,
+     1235
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1409,
+     1235,
+     2625,
+     2312
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     2312,
+     2625,
+     3386
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1408,
+     3386,
+     2625,
+     4353
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PUT||PYG}}",
+   "c1s1": "¶\n{{sc|Purpurarĭæ}}, islands off the coast of Mauritania, so called from the manufacture of purple dye established in them. They answer at the present day to ''Madeira'' and the adjacent isles. (''Plin.'', 6, 32.)\n\n{{sc|Puteŏli}}, a city of Campania, now ''Pozzuoli'', on the coast, and not far from the Lucrine Lake. Its Greek name was Dicæarchia; but, when the Romans sent a colony thither, they gave it the name of Puteoli, probably from the number of its walls, or perhaps from the stench which was emitted by the sulphureous and aluminous springs in the neighbourhood. (''Strabo'', 245.—''Plin.'', 31, 2.) Respecting the origin of this place, we learn from Strabo that it was at first the harbour of Cumæ. Hence we may fairly regard it as a colony of that city, without calling in the Samians to assist in its foundation, as Stephanus Byzantinus reports, and Hieronymus. (''Euseb.'', ''Chron.'', 2.) The Romans appear to have first directed their attention to this spot in the second Punic war, when Fabius the consul was order-",
+   "c1s2": "ed to fortify and garrison the town, which had only been frequented hitherto for commercial purposes. (''Liv.'', 24, 7.) In the following year it was attacked by Hannibal without success (''Liv.'', 24, 13), and about this time became a naval station of considerable importance: armies were sent to Puteoli from thence (''Liv.'', 26, 17), and the embassy sent from Carthage, which was to sue for peace at the close of the second Punic war, disembarked here, and proceeded to Rome by land (''Liv.'', 30, 22), as did St. Paul about 250 years afterward. The apostle remained seven days at Puteoli before he set forward on his journey by the Appian Way. (''Acts'', xxviii., 13.) In the time of Strabo, this city appears to have been a place of very great commerce, and particularly connected with Alexandrea; the imports from that city, which was then the emporium of the East, being much greater than the exports of Italy. (''Strabo'', 793.—''Suet.'', ''Aug.'', 98,—''Senec.'', ''Ep.'', 77.) The harbour of Puteoli was spacious and of peculiar construction, being formed of vast piles of",
+   "c1s3": "mortar and sand, which, owing to the strongly cementing properties of the latter material, became very solid and compact masses; and these, being sunk in the sea, afforded secure anchorage for any number of vessels. (''Strab.'', 245.) Pliny (35, 13) has remarked this quality of the sand in the neighbourhood of Puteoli, which now goes by the name of ''Pozzolana''. The same writer informs us (36, 12), that this harbour possessed also the advantage of a conspicuous lighthouse. The remains which are yet to be seen in the harbour of Puteoli are commonly, but erroneously, considered to be the ruins of Caligula’s bridge; whereas that emperor is said expressly to have used boats, anchored in a double line, for the construction of the bridge which he threw over from Puteoli to Baiæ; these were covered with earth, after the manner of Xerxes’s famous",
+   "c1s4": "bridge across the Hellespont. Upon the completion of the work, Caligula is described as appearing there in great pomp, on horseback or in a chariot, for two days, followed by the prætorian band and a splendid retinue. It is evident, therefore, that this structure was designed for a temporary purpose, and it is farther mentioned that it was begun from the piles of Puteoli. (''Suet.'', ''Calig.'', 19.—''Josephus'', ''Antiq. Jud.'', 19, 1.)—Puteoli became a Roman colony A.U.C. 558, was recolonized by Augustus, and again, for the third time, by Nero. (''Tacit.'', ''Ann.'', 14, 27.) This place appears to have espoused the cause of Vespasian with great zeal, from which circumstance, according to an inscription, it obtained the title of Colonia Flavia. The same memorial informs us, that Antoninus Pius caused the harbour of Puteoli to be repaired. (''Cra-''",
+   "c1s5": "''mer’s Anc. Italy'', vol. 2, p. 163, ''seqq''.)\n\n{{sc|Puticŭli}}, a place at Rome, in the vicinity of the Esquiline. The Campus Esquilinus was, in the early days of Rome, without the walls of the city, and a number of pits were dug in it to receive the dead",
+   "c2s1": "bodies of the lower orders. These holes were called ''puticuli'', from their resemblance to wells, or, more probably, from the stench which issued from them, in consequence of this practice. (''Varro'', ''L. L.'', 4, 5.—''Fest.'', ''s. v. Putic.'') The Esquiliæ seem to have been considered as unwholesome till this mode of burial was discontinued, which change took place in the reign of Augustus, when the gardens of Mæcenas were laid out here. (''Hor.'', ''Sat.'', 1, 88.—''Id.'', ''Ep.'', 5, 100.)\n\n{{sc|Pydna}}, a city of Macedonia, on the western coast of the Sinus Thermaïcus, above Dium. The earliest mention of this town is in Scylax, who styles it a Greek city (p. 26), from which it appears at that time to have been independent of the Macedonian princes. Thucydides speaks of an attack made upon it by the Athenians before the Peloponnesian war (1, 61). It was afterward taken by Archelaüs, king of Macedon, who removed its site twenty stadia from the sea, as Diodorus asserts; but Thucydides states, that it had been,",
+   "c2s2": "long before that period, in the possession of Alexander the son of Amyntas, and that Themistocles sailed thence on his way to Persia (1, 137). After the death of Archelaüs, Pydna again fell into the hands of the Athenians; but the circumstances of this change are not known to us. It was afterward taken from them by Philip, and given to Olynthus. The next fact relative to Pydna which is recorded in history, is posterior to the reign of Alexander the Great, whose mother Olympias was here besieged by Cassander; and, all hopes of relief being cut off by the intrenchment having been made round the town from sea to sea, famine at length compelled Olympias to surrender, when she was thrown into prison, and afterward put to death. (''Diod. Sic.'', 19, 51.)—Pydna is also famous for the decisive victory gained in its neighbourhood by Paulus Æmilius over the Macedonian army under Perseus, which put an end to that ancient empire.—The epitomiser of Strabo says, that in his time it was called ''Kitros'' (''Strab'', 509); as likewise the scholiast",
+   "c2s3": "to Demosthenes; and this name is still attached to the spot at the present day. Dr. Clarke observed at ''Kitros'' a vast tumulus, which he considered, with much probability, as marking the site of the great battle fought in these plains. (''Cramer’s Anc. Greece'', vol. 1, p. 214, ''seqq''.)\n\n{{sc|Pygmæi}}, a fabulous nation of dwarfs, placed by Aristotle near the sources of the Nile (''Hist. An.'', 8, 12.—''Ælian. H. A.'', 2, 1; 3, 13); by Ctesias, in India (''Ind.'', 11); and by Eustathius, amusingly enough, in ''England'', over against Thule (ἔνθα τὰ Ἰγγλικά.—''Eustath.'', ''ad Il.'', 3, 6, p. 372.)—They were of a very diminutive size, being, according to one account, of the height merely of a πυγμή, or 20 fingers' breadth (''Eustath.'', ''l. c.''), while others made them three σπιθαμαί, or 27 inches in size. (''Plin.'', 7, 2.) The Pygmies are said to have lived under a salubrious sky and amid a perpetual spring, the northern blasts being kept off by lofty mountains. (''Plin.'', ''l. c.'') An annual warfare was waged between them and the cranes (''Hom.'',",
+   "c2s4": "''Il.'', 3, 3); and they are fabled to have advanced to battle against these birds, mounted on the backs of rams and goats, and armed with bows and arrows. They used also a kind of bells or rattles (κρόταλα) to scare them away. (''Hecatæus'', ''ap. Schol. ad Il.'', 3 6.—''Heyne'', ''ad loc.''—''Plin.'', ''l. c.'') Every spring they came down in warlike array to the seashore, for the purpose of destroying the eggs and young of the cranes, since otherwise they would have been overpowered by the number of their feathered antagonists. (''Hecatæus'', ''ap. Plin.'', ''l. c.'') Their dwellings were constructed of clay, feathers, and the shells of eggs. Aristotle, however, makes them to have lived in caves, like Troglodytes, and to have come out at harvest-time with hatchets to cut down the corn, as if to fell a forest. (''Eustath.'', ''l. c.'')—Philostratus relates, that Hercules once fell asleep in the deserts of Africa after he had con-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    428,
+    4303,
+    548,
+    4366
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15063,
+    "output_tokens": 4077,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PUT||PYG}}</noinclude>{{nop}}{{sc|Purpurarĭæ}}, islands off the coast of Mauritania, so called from the manufacture of purple dye established in them. They answer at the present day to ''Madeira'' and the adjacent isles. (''Plin.'', 6, 32.)\n\n{{sc|Puteŏli}}, a city of Campania, now ''Pozzuoli'', on the coast, and not far from the Lucrine Lake. Its Greek name was Dicæarchia; but, when the Romans sent a colony thither, they gave it the name of Puteoli, probably from the number of its walls, or perhaps from the stench which was emitted by the sulphureous and aluminous springs in the neighbourhood. (''Strabo'', 245.—''Plin.'', 31, 2.) Respecting the origin of this place, we learn from Strabo that it was at first the harbour of Cumæ. Hence we may fairly regard it as a colony of that city, without calling in the Samians to assist in its foundation, as Stephanus Byzantinus reports, and Hieronymus. (''Euseb.'', ''Chron.'', 2.) The Romans appear to have first directed their attention to this spot in the second Punic war, when Fabius the consul was ordered to fortify and garrison the town, which had only been frequented hitherto for commercial purposes. (''Liv.'', 24, 7.) In the following year it was attacked by Hannibal without success (''Liv.'', 24, 13), and about this time became a naval station of considerable importance: armies were sent to Puteoli from thence (''Liv.'', 26, 17), and the embassy sent from Carthage, which was to sue for peace at the close of the second Punic war, disembarked here, and proceeded to Rome by land (''Liv.'', 30, 22), as did St. Paul about 250 years afterward. The apostle remained seven days at Puteoli before he set forward on his journey by the Appian Way. (''Acts'', xxviii., 13.) In the time of Strabo, this city appears to have been a place of very great commerce, and particularly connected with Alexandrea; the imports from that city, which was then the emporium of the East, being much greater than the exports of Italy. (''Strabo'', 793.—''Suet.'', ''Aug.'', 98,—''Senec.'', ''Ep.'', 77.) The harbour of Puteoli was spacious and of peculiar construction, being formed of vast piles of mortar and sand, which, owing to the strongly cementing properties of the latter material, became very solid and compact masses; and these, being sunk in the sea, afforded secure anchorage for any number of vessels. (''Strab.'', 245.) Pliny (35, 13) has remarked this quality of the sand in the neighbourhood of Puteoli, which now goes by the name of ''Pozzolana''. The same writer informs us (36, 12), that this harbour possessed also the advantage of a conspicuous lighthouse. The remains which are yet to be seen in the harbour of Puteoli are commonly, but erroneously, considered to be the ruins of Caligula’s bridge; whereas that emperor is said expressly to have used boats, anchored in a double line, for the construction of the bridge which he threw over from Puteoli to Baiæ; these were covered with earth, after the manner of Xerxes’s famous bridge across the Hellespont. Upon the completion of the work, Caligula is described as appearing there in great pomp, on horseback or in a chariot, for two days, followed by the prætorian band and a splendid retinue. It is evident, therefore, that this structure was designed for a temporary purpose, and it is farther mentioned that it was begun from the piles of Puteoli. (''Suet.'', ''Calig.'', 19.—''Josephus'', ''Antiq. Jud.'', 19, 1.)—Puteoli became a Roman colony A.U.C. 558, was recolonized by Augustus, and again, for the third time, by Nero. (''Tacit.'', ''Ann.'', 14, 27.) This place appears to have espoused the cause of Vespasian with great zeal, from which circumstance, according to an inscription, it obtained the title of Colonia Flavia. The same memorial informs us, that Antoninus Pius caused the harbour of Puteoli to be repaired. (''Cramer’s Anc. Italy'', vol. 2, p. 163, ''seqq''.)\n\n{{sc|Puticŭli}}, a place at Rome, in the vicinity of the Esquiline. The Campus Esquilinus was, in the early days of Rome, without the walls of the city, and a number of pits were dug in it to receive the dead bodies of the lower orders. These holes were called ''puticuli'', from their resemblance to wells, or, more probably, from the stench which issued from them, in consequence of this practice. (''Varro'', ''L. L.'', 4, 5.—''Fest.'', ''s. v. Putic.'') The Esquiliæ seem to have been considered as unwholesome till this mode of burial was discontinued, which change took place in the reign of Augustus, when the gardens of Mæcenas were laid out here. (''Hor.'', ''Sat.'', 1, 88.—''Id.'', ''Ep.'', 5, 100.)\n\n{{sc|Pydna}}, a city of Macedonia, on the western coast of the Sinus Thermaïcus, above Dium. The earliest mention of this town is in Scylax, who styles it a Greek city (p. 26), from which it appears at that time to have been independent of the Macedonian princes. Thucydides speaks of an attack made upon it by the Athenians before the Peloponnesian war (1, 61). It was afterward taken by Archelaüs, king of Macedon, who removed its site twenty stadia from the sea, as Diodorus asserts; but Thucydides states, that it had been, long before that period, in the possession of Alexander the son of Amyntas, and that Themistocles sailed thence on his way to Persia (1, 137). After the death of Archelaüs, Pydna again fell into the hands of the Athenians; but the circumstances of this change are not known to us. It was afterward taken from them by Philip, and given to Olynthus. The next fact relative to Pydna which is recorded in history, is posterior to the reign of Alexander the Great, whose mother Olympias was here besieged by Cassander; and, all hopes of relief being cut off by the intrenchment having been made round the town from sea to sea, famine at length compelled Olympias to surrender, when she was thrown into prison, and afterward put to death. (''Diod. Sic.'', 19, 51.)—Pydna is also famous for the decisive victory gained in its neighbourhood by Paulus Æmilius over the Macedonian army under Perseus, which put an end to that ancient empire.—The epitomiser of Strabo says, that in his time it was called ''Kitros'' (''Strab'', 509); as likewise the scholiast to Demosthenes; and this name is still attached to the spot at the present day. Dr. Clarke observed at ''Kitros'' a vast tumulus, which he considered, with much probability, as marking the site of the great battle fought in these plains. (''Cramer’s Anc. Greece'', vol. 1, p. 214, ''seqq''.)\n\n{{sc|Pygmæi}}, a fabulous nation of dwarfs, placed by Aristotle near the sources of the Nile (''Hist. An.'', 8, 12.—''Ælian. H. A.'', 2, 1; 3, 13); by Ctesias, in India (''Ind.'', 11); and by Eustathius, amusingly enough, in ''England'', over against Thule (ἔνθα τὰ Ἰγγλικά.—''Eustath.'', ''ad Il.'', 3, 6, p. 372.)—They were of a very diminutive size, being, according to one account, of the height merely of a πυγμή, or 20 fingers' breadth (''Eustath.'', ''l. c.''), while others made them three σπιθαμαί, or 27 inches in size. (''Plin.'', 7, 2.) The Pygmies are said to have lived under a salubrious sky and amid a perpetual spring, the northern blasts being kept off by lofty mountains. (''Plin.'', ''l. c.'') An annual warfare was waged between them and the cranes (''Hom.'', ''Il.'', 3, 3); and they are fabled to have advanced to battle against these birds, mounted on the backs of rams and goats, and armed with bows and arrows. They used also a kind of bells or rattles (κρόταλα) to scare them away. (''Hecatæus'', ''ap. Schol. ad Il.'', 3 6.—''Heyne'', ''ad loc.''—''Plin.'', ''l. c.'') Every spring they came down in warlike array to the seashore, for the purpose of destroying the eggs and young of the cranes, since otherwise they would have been overpowered by the number of their feathered antagonists. (''Hecatæus'', ''ap. Plin.'', ''l. c.'') Their dwellings were constructed of clay, feathers, and the shells of eggs. Aristotle, however, makes them to have lived in caves, like Troglodytes, and to have come out at harvest-time with hatchets to cut down the corn, as if to fell a forest. (''Eustath.'', ''l. c.'')—Philostratus relates, that Hercules once fell asleep in the deserts of Africa after he had con-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1112,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1111",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1111",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1373,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     72,
+     95,
+     2634,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     205,
+     1436,
+     1254
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     1254,
+     1435,
+     2279
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     2279,
+     1434,
+     3358
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     72,
+     3358,
+     1435,
+     4364
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1425,
+     216,
+     2634,
+     1205
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1424,
+     1205,
+     2634,
+     2278
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     2278,
+     2634,
+     3033
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     3033,
+     2634,
+     3890
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     3890,
+     2634,
+     4364
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLINIUS.||PLINIUS}}",
+   "c1s1": "without doubt, a grammatical treatise on the precise signification and use of words. And yet it is difficult, if we follow chronological computation, not to believe that Nero named him his procurator in Spain; for it is certain, from the words of his nephew, that he filled this office: he himself mentions certain observations made by him in this country, and we find no other period in his life in which he could have gone thither. We may presume that he continued in Spain during the civil wars of Galba, Otho, and Vitellius, and even during the first years of the reign of Vespasian. It was during this period that he lost his brother-in-law; and, being unable, by reason of his absence abroad, to become his nephew’s guardian, the care of the latter was intrusted to Virginius Rufus. On his return, Pliny would seem to have stopped for a time in the south of Gaul; for he describes, with remarkable exactness, the province of Narbonensis, and, in particular, the fountain of Vaucluse. He informs us that he saw",
+   "c1s2": "in this quarter a stone said to have fallen from heaven. Vespasian, with whom he had been on intimate terms during the wars in Germany, gave him a very favourable reception, and was in the habit of calling him to him every morning before sunrise; which, according to Suetonius and Xiphilinus, was a privilege reserved by that emperor only for his particular friends. It cannot be affirmed, with any great degree of certainty, that Vespasian elevated Pliny to the rank of senator. Some writers state, moreover, though without any proof, that Pliny served in the war of Titus against the Jews. What he remarks concerning Judæa is not sufficiently exact to induce us to believe that he speaks from personal observation; and, besides, we can hardly assign to any other part of his life except this, the composition of his work on the ''History of his own Times'', in thirty-one books, and forming a continuation of that of Aufidius Bassus. If Pliny, however, did not serve in the Jewish war, he was not less the",
+   "c1s3": "friend of Titus on that account, having been his companion in the course of other contests; and it was to this prince that he dedicated the last and most important of his writings, his ''Natural History'', in thirty-seven books. The titles given to Titus in the dedication show that this laborious work was concluded in the 78th year of our era; and it is evident that it must have occupied the greater part of his life to collect together the materials. This great work is the only one of Pliny’s that has come down to us. It forms, at the same time, one of the most valuable monuments left us by antiquity, and is a proof of the most astonishing industry in a man whose time was so much occupied, first by military affairs, and subsequently by those of a civil nature. In order fully to appreciate this vast and celebrated work, we must regard it under three different aspects; its ''plan'', its ''facts'', and its ''style''. The plan is an immense one. Pliny does not propose to himself to write merely a natural history, in the restricted sense in which we employ the phrase",
+   "c1s4": "at the present day, that is, a treatise, more or less detailed, respecting animals, plants, and minerals; he embraces in his plan astronomy, physics, geography, agriculture, commerce, medicine, and the arts, as well as natural history properly so called; and he continually mingles with his remarks on these subjects a variety of observations relative to the moral constitution of man and the history of nations: so that, in many respects, his work may be regarded as having been in its day a sort of encyclopædia. After having given, in his first book, a kind of table of contents, and the names of the authors who are to supply him with facts and materials, he treats, in the second, of the world, the elements, the stars, &c. The four following books give a geographical sketch of the then known world. The seventh treats of the different races of men, and of the distinctive qualities of the human species, of the great characters which it has pro-",
+   "c2s1": "duced, and of the most remarkable human inventions. Four books are then devoted to terrestrial animals, to fishes, to birds, and to insects. The species belonging to each class are arranged according to their size or importance: their habits, their useful or hurtful properties, and their most remarkable characteristics are also discussed. At the end of the book on insects he speaks of certain substances produced by animals, and of the parts that compose the human frame. Botany occupies the largest space in the work. Ten books are devoted to an account of plants, their culture, their uses in domestic economy and the arts, and five to an enumeration of their medicinal properties. Five others treat of the remedies derived from animals; and in the last five Pliny treats of metals, mining, earths, stones, and the employment of the latter for the purposes of life, for the calls of luxury, and for the arts; while under the head of colours he makes",
+   "c2s2": "mention of the most celebrated paintings, and under the head of stones and marbles treats of the finest pieces of statuary and the most valuable gems. It is impossible but that, in even rapidly running over this prodigious number of subjects, Pliny should make us acquainted with a multitude of remarkable facts, and which are the more valuable to us as he is the only author that relates them. Unhappily, however, the manner in which he has collected and stated them makes them lose a large portion of their value, as well from his mingling together the true and the false, in an almost equal degree, as more particularly from the difficulty, and, in some cases, the impossibility, of discovering exactly to what creatures he alludes. Pliny was not such an observer of nature as Aristotle; still less was he a man of genius sufficient to seize, like this great philosopher, the laws and the relations by which nature has regulated her various productions. He is, in general, nothing more than a mere compiler, and often, too, a compiler unacquainted himself with",
+   "c2s3": "the things about which he collects the opinions of others, and, consequently, unable to appreciate the true force of these opinions, or sometimes even to comprehend their exact meaning. In a word, he is a writer almost entirely devoid of critical acumen, who, after having passed a large part of his time in making extracts from the works of others, has arranged them under certain chapters, adding thereunto, from time to time, his own reflections, which have nothing to do with scientific discussion, properly so called, but either present specimens of the most superstitious belief, or are the declamations of a chagrined philosopher, who accuses, without ceasing, men, nature, and the gods themselves. We must be careful, therefore, not to",
+   "c2s4": "regard the facts which he has accumulated in their relations to the opinion which he himself forms; but we must restore them in thought to the writers from whom he has derived them, and then apply to them the rules of sound criticism, in conformity with what we know of the writers themselves, and the circumstances in which they found themselves placed. Studied in this way, the Natural History of Pliny presents one of the richest mines of learning, since, according to his own statement, it contains extracts from more than two thousand volumes, written by authors of every description, travellers, historians, geographers, philosophers, physicians, &c.; authors, with many of whom we only become acquainted in the pages of Pliny. A comparison of his extracts with the originals themselves, where the latter have come down to",
+   "c2s5": "us, and more particularly with the writings of Aristotle, will show that Pliny, in making his selections, was far from giving the preference, on every occasion, to what was most important or most exact in the authors whom he consulted. He appears, in general, to have a strong predilection for things of a singular or marvellous nature; for such, too, as harmonize more than others with the contrasts he is fond of insti"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14665,
+    "output_tokens": 2615,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLINIUS.||PLINIUS}}</noinclude>without doubt, a grammatical treatise on the precise signification and use of words. And yet it is difficult, if we follow chronological computation, not to believe that Nero named him his procurator in Spain; for it is certain, from the words of his nephew, that he filled this office: he himself mentions certain observations made by him in this country, and we find no other period in his life in which he could have gone thither. We may presume that he continued in Spain during the civil wars of Galba, Otho, and Vitellius, and even during the first years of the reign of Vespasian. It was during this period that he lost his brother-in-law; and, being unable, by reason of his absence abroad, to become his nephew’s guardian, the care of the latter was intrusted to Virginius Rufus. On his return, Pliny would seem to have stopped for a time in the south of Gaul; for he describes, with remarkable exactness, the province of Narbonensis, and, in particular, the fountain of Vaucluse. He informs us that he saw in this quarter a stone said to have fallen from heaven. Vespasian, with whom he had been on intimate terms during the wars in Germany, gave him a very favourable reception, and was in the habit of calling him to him every morning before sunrise; which, according to Suetonius and Xiphilinus, was a privilege reserved by that emperor only for his particular friends. It cannot be affirmed, with any great degree of certainty, that Vespasian elevated Pliny to the rank of senator. Some writers state, moreover, though without any proof, that Pliny served in the war of Titus against the Jews. What he remarks concerning Judæa is not sufficiently exact to induce us to believe that he speaks from personal observation; and, besides, we can hardly assign to any other part of his life except this, the composition of his work on the ''History of his own Times'', in thirty-one books, and forming a continuation of that of Aufidius Bassus. If Pliny, however, did not serve in the Jewish war, he was not less the friend of Titus on that account, having been his companion in the course of other contests; and it was to this prince that he dedicated the last and most important of his writings, his ''Natural History'', in thirty-seven books. The titles given to Titus in the dedication show that this laborious work was concluded in the 78th year of our era; and it is evident that it must have occupied the greater part of his life to collect together the materials. This great work is the only one of Pliny’s that has come down to us. It forms, at the same time, one of the most valuable monuments left us by antiquity, and is a proof of the most astonishing industry in a man whose time was so much occupied, first by military affairs, and subsequently by those of a civil nature. In order fully to appreciate this vast and celebrated work, we must regard it under three different aspects; its ''plan'', its ''facts'', and its ''style''. The plan is an immense one. Pliny does not propose to himself to write merely a natural history, in the restricted sense in which we employ the phrase at the present day, that is, a treatise, more or less detailed, respecting animals, plants, and minerals; he embraces in his plan astronomy, physics, geography, agriculture, commerce, medicine, and the arts, as well as natural history properly so called; and he continually mingles with his remarks on these subjects a variety of observations relative to the moral constitution of man and the history of nations: so that, in many respects, his work may be regarded as having been in its day a sort of encyclopædia. After having given, in his first book, a kind of table of contents, and the names of the authors who are to supply him with facts and materials, he treats, in the second, of the world, the elements, the stars, &c. The four following books give a geographical sketch of the then known world. The seventh treats of the different races of men, and of the distinctive qualities of the human species, of the great characters which it has produced, and of the most remarkable human inventions. Four books are then devoted to terrestrial animals, to fishes, to birds, and to insects. The species belonging to each class are arranged according to their size or importance: their habits, their useful or hurtful properties, and their most remarkable characteristics are also discussed. At the end of the book on insects he speaks of certain substances produced by animals, and of the parts that compose the human frame. Botany occupies the largest space in the work. Ten books are devoted to an account of plants, their culture, their uses in domestic economy and the arts, and five to an enumeration of their medicinal properties. Five others treat of the remedies derived from animals; and in the last five Pliny treats of metals, mining, earths, stones, and the employment of the latter for the purposes of life, for the calls of luxury, and for the arts; while under the head of colours he makes mention of the most celebrated paintings, and under the head of stones and marbles treats of the finest pieces of statuary and the most valuable gems. It is impossible but that, in even rapidly running over this prodigious number of subjects, Pliny should make us acquainted with a multitude of remarkable facts, and which are the more valuable to us as he is the only author that relates them. Unhappily, however, the manner in which he has collected and stated them makes them lose a large portion of their value, as well from his mingling together the true and the false, in an almost equal degree, as more particularly from the difficulty, and, in some cases, the impossibility, of discovering exactly to what creatures he alludes. Pliny was not such an observer of nature as Aristotle; still less was he a man of genius sufficient to seize, like this great philosopher, the laws and the relations by which nature has regulated her various productions. He is, in general, nothing more than a mere compiler, and often, too, a compiler unacquainted himself with the things about which he collects the opinions of others, and, consequently, unable to appreciate the true force of these opinions, or sometimes even to comprehend their exact meaning. In a word, he is a writer almost entirely devoid of critical acumen, who, after having passed a large part of his time in making extracts from the works of others, has arranged them under certain chapters, adding thereunto, from time to time, his own reflections, which have nothing to do with scientific discussion, properly so called, but either present specimens of the most superstitious belief, or are the declamations of a chagrined philosopher, who accuses, without ceasing, men, nature, and the gods themselves. We must be careful, therefore, not to regard the facts which he has accumulated in their relations to the opinion which he himself forms; but we must restore them in thought to the writers from whom he has derived them, and then apply to them the rules of sound criticism, in conformity with what we know of the writers themselves, and the circumstances in which they found themselves placed. Studied in this way, the Natural History of Pliny presents one of the richest mines of learning, since, according to his own statement, it contains extracts from more than two thousand volumes, written by authors of every description, travellers, historians, geographers, philosophers, physicians, &c.; authors, with many of whom we only become acquainted in the pages of Pliny. A comparison of his extracts with the originals themselves, where the latter have come down to us, and more particularly with the writings of Aristotle, will show that Pliny, in making his selections, was far from giving the preference, on every occasion, to what was most important or most exact in the authors whom he consulted. He appears, in general, to have a strong predilection for things of a singular or marvellous nature; for such, too, as harmonize more than others with the contrasts he is fond of insti<noinclude><references/></noinclude>"
+}

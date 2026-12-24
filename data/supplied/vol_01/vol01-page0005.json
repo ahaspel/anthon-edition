@@ -1,0 +1,70 @@
+{
+ "volume": 1,
+ "page_number": 5,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n4",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n4",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1464,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2638,
+     142
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     142,
+     2638,
+     4308
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "¶\n{{c|TO}}\n\n{{c|JOHN ANTHON, ESQ.,}}\n\n{{c|COUNSELLOR AT LAW, &c.,}}\n\n{{c|WHO, AMID THE DUTIES OF A LABORIOUS PROFESSION, CAN STILL FIND LEISURE FOR HOLDING CONVERSE WITH THE PAGES OF ANTIQUITY, AND IN WHOM LEGAL ERUDITION IS SO HAPPILY BLENDED WITH THE LIGHTER GRACES OF ANCIENT AND MODERN LITERATURE,}}\n\n{{c|THIS WORK}}\n\n{{c|IS}}\n\n{{c|AFFECTIONATELY INSCRIBED,}}\n\n{{c|AS A FEEBLE RETURN FOR MANY ACTS OF FRATERNAL KINDNESS, AND (IF A BROTHER MAY BE ALLOWED TO EXPRESS HIMSELF IN THIS WAY) AS A TESTIMONIAL OF FOND REGARD FOR EMINENT ABILITIES IN UNISON WITH EMINENT INTEGRITY AND WORTH}}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 2,
+    "input_tokens": 5245,
+    "output_tokens": 584,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 6334
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{nop}}{{c|TO}}\n\n{{c|JOHN ANTHON, ESQ.,}}\n\n{{c|COUNSELLOR AT LAW, &c.,}}\n\n{{c|WHO, AMID THE DUTIES OF A LABORIOUS PROFESSION, CAN STILL FIND LEISURE FOR HOLDING CONVERSE WITH THE PAGES OF ANTIQUITY, AND IN WHOM LEGAL ERUDITION IS SO HAPPILY BLENDED WITH THE LIGHTER GRACES OF ANCIENT AND MODERN LITERATURE,}}\n\n{{c|THIS WORK}}\n\n{{c|IS}}\n\n{{c|AFFECTIONATELY INSCRIBED,}}\n\n{{c|AS A FEEBLE RETURN FOR MANY ACTS OF FRATERNAL KINDNESS, AND (IF A BROTHER MAY BE ALLOWED TO EXPRESS HIMSELF IN THIS WAY) AS A TESTIMONIAL OF FOND REGARD FOR EMINENT ABILITIES IN UNISON WITH EMINENT INTEGRITY AND WORTH}}<noinclude><references/></noinclude>"
+}

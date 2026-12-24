@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1242,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1241",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1241",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1220,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     165,
+     100,
+     2581,
+     166
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     166,
+     1380,
+     904
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     904,
+     1376,
+     1989
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     1989,
+     1377,
+     2990
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     2990,
+     1378,
+     3811
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     165,
+     3811,
+     1381,
+     4341
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1368,
+     166,
+     2581,
+     1066
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     1066,
+     2581,
+     1661
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     1661,
+     2581,
+     2685
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1369,
+     2685,
+     2581,
+     3707
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     3707,
+     2581,
+     4341
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SESOSTRIS.||SESOSTRIS.}}",
+   "c1s1": "edifice on the western side of the river, which corresponds with singular, if not perfect, exactness to the magnificent palace of Osymandyas described by Diodorus, is so covered with his legends as to be named by Champollion, without the least hesitation, the Rhameseion.—The date of the accession of Sesostris, as the head of the nineteenth dynasty, is of great importance, but, like all such points, involved in much difficulty. M. Champollion Figeac, by an ingenious argument deduced from the celebrated Sothic period of 1460 years, reckoned according to data furnished by Censorinus, and a well-known fragment of Theon of Alexandrea, makes out the date of 1473 B.C. Dr.",
+   "c1s2": "Young assumes 1424. Mr. Mure maintains that it cannot be placed higher than 1410, nor lower than 1400. (''Remarks on the Chronology of the Egyptian Dynasties, Lond.'', 1829.) M. Champollion Figeac’s argument is unsatisfactory, and chiefly from the uncertainty of fixing the reign of Menophres, which is the basis of the whole system, and which is altogether a gratuitous assumption. It appears, however, that the question may be brought to a short, if not precise, conclusion. The first date which approximates to certainty is the capture of Jerusalem by Sesac or Sesonchosis; the first of the twenty-second dynasty, in the year 971, or, at the earliest, 975 B.C. What, then, was the intervening time between this event and the accession of the nineteenth dynasty? The reigns of the three series, as given by Mr. Mure from the various authorities, stand thus: and first from Eusebius in the Latin text of Jerome:\n{{smaller block|<poem>Nineteenth Dynasty . . . . . 194\nTwentieth “ . . . . . . 178</poem>}}",
+   "c1s3": "{| \n|Twenty-first “||{{Ts|ar}}|130\n|-\n| ||{{Ts|ar|bt}}|502\n|-\n|Add date of capture of Jerusalem||{{Ts|ar}}|971\n|-\n| ||{{Ts|ar|bt}}|1473\n|}\nNext from Eusebius, according to the Greek text (Syncellus—Scaliger):\n{| \n|Nineteenth Dynasty||{{Ts|ar}}|202||(194)\n|-\n|Twentieth “||{{Ts|ar}}|178||\n|-\n|Twenty first “||{{Ts|ar}}|130||\n|-\n| ||{{Ts|ar|bt}}|510||\n|-\n|Add as before||{{Ts|ar}}|971||\n|-\n| ||{{Ts|ar|bt}}|1481||\n|}\nNext from Eusebius, according to the Armenian text:\n{| \n|Nineteenth Dynasty||{{Ts|ar}}|194\n|-\n|Twentieth “||{{Ts|ar}}|172\n|-\n|Twenty-first “||{{Ts|ar}}|130\n|-\n| ||{{Ts|ar|bt}}|496\n|}",
+   "c1s4": "{|\n|Add||{{Ts|ar|bb}}|971\n|-\n|||{{Ts|ar}}|1467\n|}\nNext from Africanus (Syncellus):\n{|\n|Nineteenth Dynasty||{{Ts|ar}}|210 (204)\n|-\n|Twentieth “||{{Ts|ar}}|135\n|-\n|Twenty-first “||{{Ts|ar|bb}}|130\n|-\n|||{{Ts|ar}}|475\n|-\n|Add||{{Ts|ar|bb}}|971\n|-\n|||{{Ts|ar}}|1446\n|}\nAnd, lastly, from the Old Chronicle:\n{|\n|Nineteenth Dynasty||{{Ts|ar}}|194\n|-\n|Twentieth “||{{Ts|ar}}|228\n|-\n|Twenty-first “||{{Ts|ar|bb}}|121\n|-\n|||{{Ts|ar}}|543\n|}",
+   "c1s5": "{|\n|Add . . . . . . . .||{{Ts|ar}}|971\n|-\n|||{{Ts|ar|bt}}|1514\n|}\nThe question resolves itself into the relative degrees of weight attached to Africanus, Eusebius, or the Old Chronicle, as to the reign of the Twentieth Dynasty. It should be observed, that there may be five years of error in the date of the capture of Jerusalem, and it is uncertain at what period in the reign of Sesac that",
+   "c2s1": "event took place. M. Champollion Figeac’s date, therefore, for different reasons from his own, is as probable as any other.—Ancient history is full of the triumphs of this Egyptian Alexander: was it the echo of native legends, either poetical, or, if historical, embellished by national vanity, or containing substantial truth? The memorable passage in Tacitus is at once the most brief and the fullest statement of the glories of his reign. On the visit of Germanicus to Thebes, the elder of the priests, interpreting the inscriptions in his native language, related to the wondering Roman the forces, the conquests in Africa, Asia, and Europe, and the tribute levied by the Great Rhamses. (''Tacitus'', ''Ann.'', 2, 60.)—Let us trace this line of conquest, which appeared so vast, and perhaps romantic, as to have induced those writers who, towards the end of the",
+   "c2s2": "last century, were for resolving all history, mythology, and religion into astronomy, upon grounds rather more plausible than usual, to consider the great king of Egypt no more than a mythological personification of “the giant that rejoiceth to run his course from one end of Heaven to the other.” The first conquest generally attributed to Sesostris is Æthiopia. Some writers, indeed, make him commence with a maritime expedition against Cyprus and Phœnicia; but the most probable account states that, either during his father’s life or after his own accession, he led the tri-",
+   "c2s3": "umphant banners of Egypt along the whole course of the Nile to the sacred Meroë. He conquered, says Diodorus, the southern Æthiopians, and forced them to pay tribute, ebony, gold, and elephants' teeth. Nowhere do the monuments so strikingly illustrate the history. In the Nubian temples, representations of the victories of this great king line the walls. One at Kalabsche has been described with great spirit by Heeren, from Gau’s engravings. It represents a naked queen with her children imploring the mercy of the conqueror. Now, though female sovereigns were rarely known in Egypt, in Æthiopia they were common. Even at a late period, the Candace of the Acts will occur to every reader. Besides the queen, there are the spoils at the feet of the conqueror, what seems to be ivory, with golden ingots, and huge logs of ebony. We proceed on our course, first remarking a fact which, if we remember rightly, has escaped the notice of Heeren, that the career of Sesostris is led",
+   "c2s4": "precisely along the line on which he has traced, with so much ingenuity and research, the road of ancient commerce. It might almost seem that the conqueror followed the track of the caravan or fleet, to plunder or make himself master of the successive centres or emporia of commerce, and of the different countries from which the richest articles of traffic were sent forth. The first step, as stated, was the subjugation of Æthiopia, the next of Africa to the west: of this, it is true, we have but an indifferent voucher, that of a Latin poet, and one, in general, more to be suspected of tumid hyperbole than his brethren, namely, Lucan. (''Venit ad occasum, mundique extrema Sesostris'', 10, 276.) Still, some extensive subjugation of the Libyan tribes may be assumed without much hesitation. The wild animals of the desert are perpetually led in the triumphs of the Egyptians—the antelopes, the apes, the giraffes, and the ostriches.—Arabia, to the older world, was the land of wonder and of wealth. From",
+   "c2s5": "the Hebrew prophets, who delighted to dwell on “the gifts to be brought from Arabia and Saba,” to the latest Greek and Latin poets, the geographer Dionysius and the luxuriant Nonnus, the riches and marvels of the land and people are perpetually displayed. Araby the Blessed, either producing or possessing the carrying trade of those costly spices and incenses which were so prodigally used in Egypt in embalming the dead and worshipping the gods, would naturally be an object of ambition to an Egyptian conqueror. Accordingly, even before the triumphant career of Rham-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 13873,
+    "output_tokens": 4777,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SESOSTRIS.||SESOSTRIS.}}</noinclude>edifice on the western side of the river, which corresponds with singular, if not perfect, exactness to the magnificent palace of Osymandyas described by Diodorus, is so covered with his legends as to be named by Champollion, without the least hesitation, the Rhameseion.—The date of the accession of Sesostris, as the head of the nineteenth dynasty, is of great importance, but, like all such points, involved in much difficulty. M. Champollion Figeac, by an ingenious argument deduced from the celebrated Sothic period of 1460 years, reckoned according to data furnished by Censorinus, and a well-known fragment of Theon of Alexandrea, makes out the date of 1473 B.C. Dr. Young assumes 1424. Mr. Mure maintains that it cannot be placed higher than 1410, nor lower than 1400. (''Remarks on the Chronology of the Egyptian Dynasties, Lond.'', 1829.) M. Champollion Figeac’s argument is unsatisfactory, and chiefly from the uncertainty of fixing the reign of Menophres, which is the basis of the whole system, and which is altogether a gratuitous assumption. It appears, however, that the question may be brought to a short, if not precise, conclusion. The first date which approximates to certainty is the capture of Jerusalem by Sesac or Sesonchosis; the first of the twenty-second dynasty, in the year 971, or, at the earliest, 975 B.C. What, then, was the intervening time between this event and the accession of the nineteenth dynasty? The reigns of the three series, as given by Mr. Mure from the various authorities, stand thus: and first from Eusebius in the Latin text of Jerome:\n{{smaller block|<poem>Nineteenth Dynasty . . . . . 194\nTwentieth “ . . . . . . 178</poem>}}\n{| style=\"margin:auto\"\n|Twenty-first “||{{Ts|ar}}|130\n|-\n| ||{{Ts|ar|bt}}|502\n|-\n|Add date of capture of Jerusalem||{{Ts|ar}}|971\n|-\n| ||{{Ts|ar|bt}}|1473\n|}\nNext from Eusebius, according to the Greek text (Syncellus—Scaliger):\n{| style=\"margin:auto\"\n|Nineteenth Dynasty||{{Ts|ar}}|202||(194)\n|-\n|Twentieth “||{{Ts|ar}}|178||\n|-\n|Twenty first “||{{Ts|ar}}|130||\n|-\n| ||{{Ts|ar|bt}}|510||\n|-\n|Add as before||{{Ts|ar}}|971||\n|-\n| ||{{Ts|ar|bt}}|1481||\n|}\nNext from Eusebius, according to the Armenian text:\n{| style=\"margin:auto\"\n|Nineteenth Dynasty||{{Ts|ar}}|194\n|-\n|Twentieth “||{{Ts|ar}}|172\n|-\n|Twenty-first “||{{Ts|ar}}|130\n|-\n| ||{{Ts|ar|bt}}|496\n|}\n{| style=\"margin:auto\"\n|Add||{{Ts|ar|bb}}|971\n|-\n|||{{Ts|ar}}|1467\n|}\nNext from Africanus (Syncellus):\n{| style=\"margin:auto\"\n|Nineteenth Dynasty||{{Ts|ar}}|210 (204)\n|-\n|Twentieth “||{{Ts|ar}}|135\n|-\n|Twenty-first “||{{Ts|ar|bb}}|130\n|-\n|||{{Ts|ar}}|475\n|-\n|Add||{{Ts|ar|bb}}|971\n|-\n|||{{Ts|ar}}|1446\n|}\nAnd, lastly, from the Old Chronicle:\n{| style=\"margin:auto\"\n|Nineteenth Dynasty||{{Ts|ar}}|194\n|-\n|Twentieth “||{{Ts|ar}}|228\n|-\n|Twenty-first “||{{Ts|ar|bb}}|121\n|-\n|||{{Ts|ar}}|543\n|}\n{| style=\"margin:auto\"\n|Add . . . . . . . .||{{Ts|ar}}|971\n|-\n|||{{Ts|ar|bt}}|1514\n|}\nThe question resolves itself into the relative degrees of weight attached to Africanus, Eusebius, or the Old Chronicle, as to the reign of the Twentieth Dynasty. It should be observed, that there may be five years of error in the date of the capture of Jerusalem, and it is uncertain at what period in the reign of Sesac that event took place. M. Champollion Figeac’s date, therefore, for different reasons from his own, is as probable as any other.—Ancient history is full of the triumphs of this Egyptian Alexander: was it the echo of native legends, either poetical, or, if historical, embellished by national vanity, or containing substantial truth? The memorable passage in Tacitus is at once the most brief and the fullest statement of the glories of his reign. On the visit of Germanicus to Thebes, the elder of the priests, interpreting the inscriptions in his native language, related to the wondering Roman the forces, the conquests in Africa, Asia, and Europe, and the tribute levied by the Great Rhamses. (''Tacitus'', ''Ann.'', 2, 60.)—Let us trace this line of conquest, which appeared so vast, and perhaps romantic, as to have induced those writers who, towards the end of the last century, were for resolving all history, mythology, and religion into astronomy, upon grounds rather more plausible than usual, to consider the great king of Egypt no more than a mythological personification of “the giant that rejoiceth to run his course from one end of Heaven to the other.” The first conquest generally attributed to Sesostris is Æthiopia. Some writers, indeed, make him commence with a maritime expedition against Cyprus and Phœnicia; but the most probable account states that, either during his father’s life or after his own accession, he led the triumphant banners of Egypt along the whole course of the Nile to the sacred Meroë. He conquered, says Diodorus, the southern Æthiopians, and forced them to pay tribute, ebony, gold, and elephants' teeth. Nowhere do the monuments so strikingly illustrate the history. In the Nubian temples, representations of the victories of this great king line the walls. One at Kalabsche has been described with great spirit by Heeren, from Gau’s engravings. It represents a naked queen with her children imploring the mercy of the conqueror. Now, though female sovereigns were rarely known in Egypt, in Æthiopia they were common. Even at a late period, the Candace of the Acts will occur to every reader. Besides the queen, there are the spoils at the feet of the conqueror, what seems to be ivory, with golden ingots, and huge logs of ebony. We proceed on our course, first remarking a fact which, if we remember rightly, has escaped the notice of Heeren, that the career of Sesostris is led precisely along the line on which he has traced, with so much ingenuity and research, the road of ancient commerce. It might almost seem that the conqueror followed the track of the caravan or fleet, to plunder or make himself master of the successive centres or emporia of commerce, and of the different countries from which the richest articles of traffic were sent forth. The first step, as stated, was the subjugation of Æthiopia, the next of Africa to the west: of this, it is true, we have but an indifferent voucher, that of a Latin poet, and one, in general, more to be suspected of tumid hyperbole than his brethren, namely, Lucan. (''Venit ad occasum, mundique extrema Sesostris'', 10, 276.) Still, some extensive subjugation of the Libyan tribes may be assumed without much hesitation. The wild animals of the desert are perpetually led in the triumphs of the Egyptians—the antelopes, the apes, the giraffes, and the ostriches.—Arabia, to the older world, was the land of wonder and of wealth. From the Hebrew prophets, who delighted to dwell on “the gifts to be brought from Arabia and Saba,” to the latest Greek and Latin poets, the geographer Dionysius and the luxuriant Nonnus, the riches and marvels of the land and people are perpetually displayed. Araby the Blessed, either producing or possessing the carrying trade of those costly spices and incenses which were so prodigally used in Egypt in embalming the dead and worshipping the gods, would naturally be an object of ambition to an Egyptian conqueror. Accordingly, even before the triumphant career of Rham-<noinclude><references/></noinclude>"
+}

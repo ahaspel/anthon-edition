@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 12,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n11",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n11",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1377,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     172,
+     0,
+     2746,
+     184
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     177,
+     1399,
+     1142
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     1142,
+     1391,
+     2103
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     2103,
+     1385,
+     3138
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     3138,
+     1389,
+     4172
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     172,
+     4172,
+     1389,
+     4268
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1384,
+     184,
+     2746,
+     1003
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     1003,
+     2746,
+     2096
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     2096,
+     2746,
+     3045
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     3045,
+     2746,
+     4096
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1381,
+     4096,
+     2746,
+     4268
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|2|LIST OF WORKS, ETC|}}",
+   "c1s1": "¶\nBryant, New System of Mythology, 6 vols. 8vo, London, 1807.\n\nBucke, Ruins of Ancient Cities, 2 vols. 18mo, Lond., 1840.\n\nBuckingham’s Travels in Assyria, Media, and Persia, 8vo, 2 vols., London, 1830.\n\nBudæus, De Asse, Venet. ap. Aldum, 1522.\n\nBuffon, Histoire Naturelle, 18mo, 70 vols., Paris.\n\nBulenger, De Conviviis, Lugduni, 1627.\n\nBulwer’s Athens, &c., 2 vols. 12mo, New-York, 1837.\n\nBunsen, De jure hereditario Atheniensium, 4to, Gotting., 1813.\n\nBurgess, Description of the Circus on the Via Appia, &c., 12mo, London, 1828.\n\n———, Topography and Antiquities of Rome, 2 vols. 8vo, London, 1831.\n\nBurney, History of Music, 4to, 4 vols., Lond., 1776–89.\n\nBurnouff, Essai sur le Pali, 8vo, Paris, 1826.\n\nButtmann, Mythologus, 8vo, 2 vols., Berlin, 1828.\n\n{{c|C.}}",
+   "c1s2": "¶\nCalmet, Dictionary of the Bible, 4to, 5 vols., Charlestown, 1812.\n\nCambden, Britannia, 4to, London, 1600.\n\nCardwell, Lectures on Coins, 8vo, Oxford, 1832.\n\nCarion-Nisas, Histoire de l’Art Militaire, 8vo, 2 vols., Paris, 1824.\n\nCarli, Lettres Américanes, 8vo, 2 vols., Paris, 1788.\n\nCarus, Ideen zur Geschichte der Menscheit, 8vo, Leipz., 1809.\n\n———, Ideen zur Geschichte der Philosophie, 8vo, Leipz., 1809.\n\n———, Geschichte der Psychologie, 8vo, Leipz., 1809.\n\nCasaubon, De Poesi Satyrica, 8vo, Hal., 1774.\n\nCavriani, Delle Scienze, &c., dei Romani, 8vo, 2 vols., Mantova, 1822.\n\nCellarius, Notitia Orbis Antiqui, ed. Schwartz, 4to, 2 vols., Lips., 1773.\n\n———, Historia Universalis, 12mo, 2 vols., Jenæ, 1702.\n\nChampollion, Précis du Système Hiéroglyphique, 8vo, 2 vols., Paris, 1824.",
+   "c1s3": "¶\nChardin, Voyage en Perse, &c., 11 vols. 8vo, Paris, 1811.\n\nChesnow, Introduction à l’étude de l’histoire du Moyen Age, 8vo, Bayeux, 1827.\n\nClarke, E. D., Travels, 8vo, 11 vols., London, 1816–24 (4th edition).\n\n———, A., Bibliographical Dictionary, 12mo, 8 vols., Liverpool, 1802.\n\nClassical Journal, 8vo, 40 vols., London, 1810–29.\n\n———— Manual, 8vo, London, 1827.\n\nClinton, Fasti Hellenici, 4to, 2 vols., Oxford, 1827–30.\n\nCluverius, Introductio in Universam Geographiam, 8vo, Amst., 1682.\n\nColeridge, Introduction to the Study of the Greek Classic Poets, 12mo, pt. 1, Philad., 1831.\n\nCollectio Dissertationum rarissimarum, cura Grævii, 4to, Traj. Batav., 1716.\n\nConstant, De la Religion, 8vo, 5 vols., Paris, 1826–31.\n\n————, Melanges de Littérature et de Politique, 8vo, Paris, 1829.\n\nConversations-Lexicon, 12mo, 14 vols., Leipz., 1824–26.\n\nCourt de Gebelin, Monde Primitif, 4to, 9 vols., Paris, 1787.",
+   "c1s4": "¶\nCrabb, Historical Dictionary, 4to, 2 vols., London, 1825.\n\nCramer, J. A., Description of Ancient Greece, 8vo, 3 vols., Oxford, 1828.\n\n——, Description of Ancient Italy, 8vo, 2 vols., Oxford, 1826.\n\n——, Description of Asia Minor, 2 vols. 8vo, Oxford, 1832.\n\n—— and Wickham, Dissertation on the Passage of Hannibal over the Alps, 8vo, London, 1828.\n\n——, Geschichte der Erziehung und des Unterrichts im Alterthume, 8vo, 2 vols., Elberfeld, 1832–8.\n\nCreuzer, Symbolik und Mythologie der alten Völker, 8vo, 4 vols., Leipz., 1819.\n\n——, Abriss der Römischen Antiquitäten, 8vo, Leipz., 1829.\n\n——, Dionysus, sive Commentationes Academicæ de Rerum Bacchicarum Orphicarumque Originibus et Causis, 4to, Heidelb., 1809.\n\n——, Commentationes Herodoteæ, 8vo, pt. 1, Lips., 1819.\n\n——, Symbolik, im Auszuge von Moser, 8vo, Leipz., 1822.",
+   "c1s5": "———, ein alte Athenischen Gefäss, 12mo, Leipzig, 1832.",
+   "c2s1": "¶\nCrevier, Histoire des Empereurs Romains, 8vo, 6 vols., Paris, 1818.\n\nCrusius, Lives of the Roman Poets, 12mo, 2 vols., London, 1733.\n\nCudworth, Intellectual System of the Universe, 4 vols., London, 1820.\n\nCuvier, Discours sur les Revolutions de la surface du Globe, 8vo, Paris, 1828, 5th edition.\n\n——, Theory of the Earth, by Jameson, 8vo, Edinb., 1827.\n\n{{c|D.}}\n\nDankovsky, Die Griechen als Stamm und Sprachverwandte der Slaven, 8vo, Presburg, 1828.\n\nD’Anville, Ancient Geography, 2 vols. 8vo, N. York, 1814.\n\n————-, Antiquité Geographique de l’Inde, 8vo, Paris, 1775.",
+   "c2s2": "¶\n\nD’Arc, Histoire des Conquêtes des Normands en Italie, &c., Paris, 1830.\n\nDavies, Celtic Researches, 8vo, London, 1804.\n\nDean, J. B., On the Worship of the Serpent, 8vo, London, 1830.\n\nDe Ballu, Histoire Antique de l’Eloquence chez les Grecques, 2 vols. 8vo, Paris, 1813.\n\nDe Chazelle, Etudes sur l’histoire des Arts, 8vo, Paris, 1834.\n\nDegerando, Histoire comparée des Systèmes de Philosophie, 4 vols. 8vo, Paris, 1823.\n\nDe la Bergerie, Histoire de l’Agriculture Ancienne des Grecs, 2 vols. 8vo, Paris, 1830.\n\nDella Vallé, Voyages dans la Turquie, &c., 7 vols. 8vo, Rouen, 1745.\n\nDelambre, Histoire de l’Astronomie Ancienne, 2 vols. 4to, Paris, 1817.\n\nDemosthenes als Staatsmann und Redner, von A. G. Becker, 8vo, Halle und Leipz., 1815.\n\nDe Marles, Histoire générale de l’Inde, 8vo, 6 vols., Paris, 1828.\n\nDe Pauw, Recherches Philosophiques, 7 vols. 8vo, Paris, 1795.",
+   "c2s3": "¶\nDerham, Physico-Theology, 12mo, 2 vols., Lond., 1749.\n\nDescrizione di Roma Antica, 12mo, Rom., 1697.\n\nDeuber, Geschichte der Schiffahrt im Atlantischen Ocean, 12mo, Bamberg, 1814.\n\nD’Hancarville, Antiquités Etrusques, Grecques et Romaines, 4to, 5 vols., Paris, 1787.\n\nDibdin, Introduction to the Greek and Latin Classics, 8vo, 2 vols., 1827, 4th edition.\n\nDictionnaire d’Histoire Naturelle, 17 vols. 8vo, Paris, 1822–31.\n\n———— Historique des Cultes Religieux, 8vo, 4 vols., Versailles, 1820.\n\nDiderot, Essai sur les regnes de Claude et de Néron, ou Vie de Seneque le Philosophe, 8vo, 2 vols., Paris, 1823.\n\nDillon, Viscount, the Tactics of Ælian, containing the Military System of the Grecians, 4to, London, 1814.\n\nDodwell, Classical and Topographical Tour through Greece, 4to, 2 vols., London, 1819.\n\nDonkin, Dissertation on the Course, &c., of the Niger, 8vo, London, 1829.",
+   "c2s4": "¶\nDrummond, Origines, 8vo, 2 vols., London, 1826.\n\nDubois, Description of the Character, Manners, and Customs of the People of India (Eng. trans.), 8vo, 2 vols., Philad., 1818.\n\nDucaurroy, Institutes de Justinien, 4 vols. 8vo, Paris, 1836.\n\nDu Choul, Discours de la Religion des Anciens Romains, 8vo, Lyon, 1580.\n\nDulaure, Histoire des Cultes, 2 vols. 8vo, Paris, 1825.\n\nDumbeck, Geographia pagorum German. Cis-Rhenan., 8vo, Berol., 1818.\n\nDunbar, Inquiry into the Structure and Affinity of the Greek and Latin Languages, 8vo, Edinburgh, 1827.\n\nDunlop, History of Roman Literature, 8vo, 3 vols., London, 1823–28.\n\nDupuis, Origine de tous les Cultes, 7 vols. 8vo, Paris, 1822.\n\nDureau de la Malle, Géographie Physique de la Mer Noire, &c., 8vo, Paris, 1807.\n\n———, Recherches sur la topographie de Carthage, 8vo, Paris, 1835.\n\nDutens, Origine des decouvertes attribuées aux modernes, 3me edit., à Londres, 1796, 4to.",
+   "c2s5": "¶\n{{c|E.}}\n\nEbn-Haukal, Oriental Geography, translated by Sir W Ouseley, 4to, London, 1800."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14737,
+    "output_tokens": 5961,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|2|LIST OF WORKS, ETC|}}</noinclude>{{nop}}Bryant, New System of Mythology, 6 vols. 8vo, London, 1807.\n\nBucke, Ruins of Ancient Cities, 2 vols. 18mo, Lond., 1840.\n\nBuckingham’s Travels in Assyria, Media, and Persia, 8vo, 2 vols., London, 1830.\n\nBudæus, De Asse, Venet. ap. Aldum, 1522.\n\nBuffon, Histoire Naturelle, 18mo, 70 vols., Paris.\n\nBulenger, De Conviviis, Lugduni, 1627.\n\nBulwer’s Athens, &c., 2 vols. 12mo, New-York, 1837.\n\nBunsen, De jure hereditario Atheniensium, 4to, Gotting., 1813.\n\nBurgess, Description of the Circus on the Via Appia, &c., 12mo, London, 1828.\n\n———, Topography and Antiquities of Rome, 2 vols. 8vo, London, 1831.\n\nBurney, History of Music, 4to, 4 vols., Lond., 1776–89.\n\nBurnouff, Essai sur le Pali, 8vo, Paris, 1826.\n\nButtmann, Mythologus, 8vo, 2 vols., Berlin, 1828.\n\n{{c|C.}}\n\nCalmet, Dictionary of the Bible, 4to, 5 vols., Charlestown, 1812.\n\nCambden, Britannia, 4to, London, 1600.\n\nCardwell, Lectures on Coins, 8vo, Oxford, 1832.\n\nCarion-Nisas, Histoire de l’Art Militaire, 8vo, 2 vols., Paris, 1824.\n\nCarli, Lettres Américanes, 8vo, 2 vols., Paris, 1788.\n\nCarus, Ideen zur Geschichte der Menscheit, 8vo, Leipz., 1809.\n\n———, Ideen zur Geschichte der Philosophie, 8vo, Leipz., 1809.\n\n———, Geschichte der Psychologie, 8vo, Leipz., 1809.\n\nCasaubon, De Poesi Satyrica, 8vo, Hal., 1774.\n\nCavriani, Delle Scienze, &c., dei Romani, 8vo, 2 vols., Mantova, 1822.\n\nCellarius, Notitia Orbis Antiqui, ed. Schwartz, 4to, 2 vols., Lips., 1773.\n\n———, Historia Universalis, 12mo, 2 vols., Jenæ, 1702.\n\nChampollion, Précis du Système Hiéroglyphique, 8vo, 2 vols., Paris, 1824.\n\nChardin, Voyage en Perse, &c., 11 vols. 8vo, Paris, 1811.\n\nChesnow, Introduction à l’étude de l’histoire du Moyen Age, 8vo, Bayeux, 1827.\n\nClarke, E. D., Travels, 8vo, 11 vols., London, 1816–24 (4th edition).\n\n———, A., Bibliographical Dictionary, 12mo, 8 vols., Liverpool, 1802.\n\nClassical Journal, 8vo, 40 vols., London, 1810–29.\n\n———— Manual, 8vo, London, 1827.\n\nClinton, Fasti Hellenici, 4to, 2 vols., Oxford, 1827–30.\n\nCluverius, Introductio in Universam Geographiam, 8vo, Amst., 1682.\n\nColeridge, Introduction to the Study of the Greek Classic Poets, 12mo, pt. 1, Philad., 1831.\n\nCollectio Dissertationum rarissimarum, cura Grævii, 4to, Traj. Batav., 1716.\n\nConstant, De la Religion, 8vo, 5 vols., Paris, 1826–31.\n\n————, Melanges de Littérature et de Politique, 8vo, Paris, 1829.\n\nConversations-Lexicon, 12mo, 14 vols., Leipz., 1824–26.\n\nCourt de Gebelin, Monde Primitif, 4to, 9 vols., Paris, 1787.\n\nCrabb, Historical Dictionary, 4to, 2 vols., London, 1825.\n\nCramer, J. A., Description of Ancient Greece, 8vo, 3 vols., Oxford, 1828.\n\n——, Description of Ancient Italy, 8vo, 2 vols., Oxford, 1826.\n\n——, Description of Asia Minor, 2 vols. 8vo, Oxford, 1832.\n\n—— and Wickham, Dissertation on the Passage of Hannibal over the Alps, 8vo, London, 1828.\n\n——, Geschichte der Erziehung und des Unterrichts im Alterthume, 8vo, 2 vols., Elberfeld, 1832–8.\n\nCreuzer, Symbolik und Mythologie der alten Völker, 8vo, 4 vols., Leipz., 1819.\n\n——, Abriss der Römischen Antiquitäten, 8vo, Leipz., 1829.\n\n——, Dionysus, sive Commentationes Academicæ de Rerum Bacchicarum Orphicarumque Originibus et Causis, 4to, Heidelb., 1809.\n\n——, Commentationes Herodoteæ, 8vo, pt. 1, Lips., 1819.\n\n——, Symbolik, im Auszuge von Moser, 8vo, Leipz., 1822. ———, ein alte Athenischen Gefäss, 12mo, Leipzig, 1832.\n\nCrevier, Histoire des Empereurs Romains, 8vo, 6 vols., Paris, 1818.\n\nCrusius, Lives of the Roman Poets, 12mo, 2 vols., London, 1733.\n\nCudworth, Intellectual System of the Universe, 4 vols., London, 1820.\n\nCuvier, Discours sur les Revolutions de la surface du Globe, 8vo, Paris, 1828, 5th edition.\n\n——, Theory of the Earth, by Jameson, 8vo, Edinb., 1827.\n\n{{c|D.}}\n\nDankovsky, Die Griechen als Stamm und Sprachverwandte der Slaven, 8vo, Presburg, 1828.\n\nD’Anville, Ancient Geography, 2 vols. 8vo, N. York, 1814.\n\n————-, Antiquité Geographique de l’Inde, 8vo, Paris, 1775.\n\nD’Arc, Histoire des Conquêtes des Normands en Italie, &c., Paris, 1830.\n\nDavies, Celtic Researches, 8vo, London, 1804.\n\nDean, J. B., On the Worship of the Serpent, 8vo, London, 1830.\n\nDe Ballu, Histoire Antique de l’Eloquence chez les Grecques, 2 vols. 8vo, Paris, 1813.\n\nDe Chazelle, Etudes sur l’histoire des Arts, 8vo, Paris, 1834.\n\nDegerando, Histoire comparée des Systèmes de Philosophie, 4 vols. 8vo, Paris, 1823.\n\nDe la Bergerie, Histoire de l’Agriculture Ancienne des Grecs, 2 vols. 8vo, Paris, 1830.\n\nDella Vallé, Voyages dans la Turquie, &c., 7 vols. 8vo, Rouen, 1745.\n\nDelambre, Histoire de l’Astronomie Ancienne, 2 vols. 4to, Paris, 1817.\n\nDemosthenes als Staatsmann und Redner, von A. G. Becker, 8vo, Halle und Leipz., 1815.\n\nDe Marles, Histoire générale de l’Inde, 8vo, 6 vols., Paris, 1828.\n\nDe Pauw, Recherches Philosophiques, 7 vols. 8vo, Paris, 1795.\n\nDerham, Physico-Theology, 12mo, 2 vols., Lond., 1749.\n\nDescrizione di Roma Antica, 12mo, Rom., 1697.\n\nDeuber, Geschichte der Schiffahrt im Atlantischen Ocean, 12mo, Bamberg, 1814.\n\nD’Hancarville, Antiquités Etrusques, Grecques et Romaines, 4to, 5 vols., Paris, 1787.\n\nDibdin, Introduction to the Greek and Latin Classics, 8vo, 2 vols., 1827, 4th edition.\n\nDictionnaire d’Histoire Naturelle, 17 vols. 8vo, Paris, 1822–31.\n\n———— Historique des Cultes Religieux, 8vo, 4 vols., Versailles, 1820.\n\nDiderot, Essai sur les regnes de Claude et de Néron, ou Vie de Seneque le Philosophe, 8vo, 2 vols., Paris, 1823.\n\nDillon, Viscount, the Tactics of Ælian, containing the Military System of the Grecians, 4to, London, 1814.\n\nDodwell, Classical and Topographical Tour through Greece, 4to, 2 vols., London, 1819.\n\nDonkin, Dissertation on the Course, &c., of the Niger, 8vo, London, 1829.\n\nDrummond, Origines, 8vo, 2 vols., London, 1826.\n\nDubois, Description of the Character, Manners, and Customs of the People of India (Eng. trans.), 8vo, 2 vols., Philad., 1818.\n\nDucaurroy, Institutes de Justinien, 4 vols. 8vo, Paris, 1836.\n\nDu Choul, Discours de la Religion des Anciens Romains, 8vo, Lyon, 1580.\n\nDulaure, Histoire des Cultes, 2 vols. 8vo, Paris, 1825.\n\nDumbeck, Geographia pagorum German. Cis-Rhenan., 8vo, Berol., 1818.\n\nDunbar, Inquiry into the Structure and Affinity of the Greek and Latin Languages, 8vo, Edinburgh, 1827.\n\nDunlop, History of Roman Literature, 8vo, 3 vols., London, 1823–28.\n\nDupuis, Origine de tous les Cultes, 7 vols. 8vo, Paris, 1822.\n\nDureau de la Malle, Géographie Physique de la Mer Noire, &c., 8vo, Paris, 1807.\n\n———, Recherches sur la topographie de Carthage, 8vo, Paris, 1835.\n\nDutens, Origine des decouvertes attribuées aux modernes, 3me edit., à Londres, 1796, 4to.\n\n{{c|E.}}\n\nEbn-Haukal, Oriental Geography, translated by Sir W Ouseley, 4to, London, 1800.<noinclude><references/></noinclude>"
+}

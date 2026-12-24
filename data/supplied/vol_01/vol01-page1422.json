@@ -1,0 +1,178 @@
+{
+ "volume": 1,
+ "page_number": 1422,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1421",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1421",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1418,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     100,
+     0,
+     2716,
+     216
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     100,
+     213,
+     1315,
+     951
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     100,
+     951,
+     1313,
+     1710
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     100,
+     1710,
+     1315,
+     2676
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     100,
+     2676,
+     1315,
+     3484
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     100,
+     3484,
+     1319,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1304,
+     216,
+     2716,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1304,
+     1279,
+     2716,
+     2352
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     2352,
+     2716,
+     3431
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1307,
+     3431,
+     2716,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|ZENO.||ZENO.}}",
+   "c1s1": "serting his masters, especially those of the Platonic school, and that he was not so much an inventor of new opinions as of new terms. That this was the real character of the Porch will fully appear from an attentive perusal of the clear and accurate comparison which Cicero has drawn between the doctrines of the Old Academy and those of the Stoics, in his Academic Questions. As to the moral doctrine of the Cynic sect, to which Zeno adhered to the last, there can be no doubt that he transferred it almost without alloy into his own school. In morals, the principal difference between the Cynics and the Stoics was, that the former disdained the cultivation of nature, the",
+   "c1s2": "latter affected to rise above it. On the subject of physics, Zeno received his doctrine from Pythagoras and Heraclitus through the channel of the Platonic school, as will fully appear from a careful comparison of their respective systems. The moral part of the Stoical philosophy partook of the defects of its origin. It may as justly be objected against the Stoics as the Cynics, that they assumed an artificial severity of manners and a tone of virtue above the condition of man. Their doctrine of moral wisdom was an ostentatious display of words, in which little regard was paid to nature and reason. It professed to raise human nature to a degree of perfection before unknown; but its real effect was merely to amuse the",
+   "c1s3": "ear and captivate the fancy with fictions that can never be realized. The Stoical doctrine concerning ''nature'' is as follows: according to Zeno and his followers, there existed from eternity a dark and confused chaos, in which were contained the first principles of all future beings. This chaos being at length arranged, and emerging into variable forms, became the world as it now subsists. The world, or nature, is that whole which comprehends all things, and of which all things are parts and members. The universe, though one whole, contains two principles, distinct from elements, one passive and the other active. The passive principle is pure matter without qualities; the active principle is reason, or God. This is the fundamental doctrine of the Stoics concerning nature. If the doctrine of Plato, which derives the human mind from the soul of the world, has a tendency towards enthusiasm, much more must this be the case with the Stoical doc-",
+   "c1s4": "trine, which supposes that all human souls have immediately proceeded from, and will at last return into, the divine nature. As regards a divine providence, if we compare the popular language of the Stoics upon this head with their general system, and explain the former with the fundamental principles of the latter, we shall find that the agency of deity is, according to them, nothing more than the active motion of a celestial ether, or fire, possessed of intelligence, which at first gave form to the shapeless mass of gross matter, and being always essentially united to the visible world, by the same necessary agency, preserves its order and harmony. Providence, in the Stoic creed, is only another name for absolute necessity, or fate, to which God and matter, or the universe, which consists of",
+   "c1s5": "both, is immutably subject. The Stoic doctrine of the resurrection of the body, upon which Seneca has written with so much elegance, must not be confounded with the Christian doctrine; for, according to the Stoics, men return to life, not by the voluntary appointment of a wise and merciful God, but by the law of fate; and are not renewed for the enjoyment of a better and happier condition, but drawn back into their former state of imperfection and misery. Accordingly, Seneca says, “This restoration many would reject, were it not that their renovated life is accompanied with a total oblivion of past events.” Upon the principles of physics depends the whole Stoic doctrine of ''morals.'' Conceiving God to be the principal part of nature, by whose energy all bodies are formed, moved, and arranged, and human reason to be a portion of the",
+   "c2s1": "Divinity, it was their fundamental doctrine in ethics, that, in human life, one ultimate end ought for its own sake to be pursued; and that this end is to live agreeably to nature, that is, to be conformed to the law of fate by which the world is governed, and to the reason of that divine and celestial fire which animates all things. Since man is himself a microcosm, composed, like the world, of matter and a rational principle, it becomes him to live as a part of the great whole, and to accommodate all his desires and pursuits to the general arrangement of nature. Thus, to live according to nature, as the Stoics teach, is virtue, and virtue is itself happiness; for the supreme good is to live according to a just conception of the real nature of things, choosing that which is itself eligible, and rejecting the contrary. Every man, having within himself a capacity of discerning and following the law of nature, has his happiness in his own power, and is a divinity to himself. Wisdom consists in distinguish-",
+   "c2s2": "ing good from evil. Good is that which produces happiness according to the nature of a rational being. Since those things only are truly good which are becoming and virtuous, and virtue, which is seated in the mind, is alone sufficient for happiness, external things contribute nothing towards happiness, and, therefore, are not in themselves good. The wise man will only value riches, honour, beauty, and other external enjoyments as means and instruments of virtue; for, in every condition, he is happy in the possession of a mind accommodated to nature. Pain, which does not belong to the mind, is no evil. The wise man will be happy in the midst of torture. All external things are indifferent, since they cannot affect the happiness of man. Every virtue being a conformity to nature, and every vice a deviation from it, all virtues and vices are equal. One act of beneficence or justice is not more truly so than another; one fraud is not more a fraud than another; therefore there is no difference in the essential nature of moral",
+   "c2s3": "actions, except that some are vicious and others virtuous. This is the doctrine which Horace ridicules in the 4th satire, 1st book. The Stoics advanced many extravagant assertions concerning their wise man; for example, that he feels neither pain nor pleasure; that he exercises no pity; that he is free from faults; that he is divine; that he does all things well; that he alone is great, noble, ingenuous; that he is a prophet, a priest, a king, and the like. These paradoxical vauntings are humorously ridiculed by Horace. In order to understand all this, we must bear in mind that the Stoics did not suppose such a man actually to exist, but that they framed in their imagination an image of perfection, towards which every man should continually aspire. All the extravagant notions which are to be found in their writings on this subject may be referred to their general principle of the entire sufficiency of virtue to happiness, and the consequent indifference of all external circumstances. The sum of man’s duty, according to the Stoics, with respect to",
+   "c2s4": "himself, is to subdue his passions of joy and sorrow, hope and fear, and even pity. He who is, in this respect, perfectly master of himself, is a wise man; and, in proportion as we approach a state of apathy, we advance towards perfection. A wise man, moreover, may justly and reasonably withdraw from life whenever he finds it expedient; not only because life and death are among those things which are in their nature indifferent, but also because life may be less consistent with virtue than death. Concerning the whole moral system of the Stoics, it must be remarked, that, although deserving of high encomium for the purity, extent, and variety of its doctrines, and although it must be confessed that, in many select passages of the Stoic writings, it appears exceedingly brilliant, it is nevertheless founded in false notions of nature and of man, and is raised to a degree of refinement which is"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    350,
+    4336,
+    473,
+    4390
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15665,
+    "output_tokens": 2685,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|ZENO.||ZENO.}}</noinclude>serting his masters, especially those of the Platonic school, and that he was not so much an inventor of new opinions as of new terms. That this was the real character of the Porch will fully appear from an attentive perusal of the clear and accurate comparison which Cicero has drawn between the doctrines of the Old Academy and those of the Stoics, in his Academic Questions. As to the moral doctrine of the Cynic sect, to which Zeno adhered to the last, there can be no doubt that he transferred it almost without alloy into his own school. In morals, the principal difference between the Cynics and the Stoics was, that the former disdained the cultivation of nature, the latter affected to rise above it. On the subject of physics, Zeno received his doctrine from Pythagoras and Heraclitus through the channel of the Platonic school, as will fully appear from a careful comparison of their respective systems. The moral part of the Stoical philosophy partook of the defects of its origin. It may as justly be objected against the Stoics as the Cynics, that they assumed an artificial severity of manners and a tone of virtue above the condition of man. Their doctrine of moral wisdom was an ostentatious display of words, in which little regard was paid to nature and reason. It professed to raise human nature to a degree of perfection before unknown; but its real effect was merely to amuse the ear and captivate the fancy with fictions that can never be realized. The Stoical doctrine concerning ''nature'' is as follows: according to Zeno and his followers, there existed from eternity a dark and confused chaos, in which were contained the first principles of all future beings. This chaos being at length arranged, and emerging into variable forms, became the world as it now subsists. The world, or nature, is that whole which comprehends all things, and of which all things are parts and members. The universe, though one whole, contains two principles, distinct from elements, one passive and the other active. The passive principle is pure matter without qualities; the active principle is reason, or God. This is the fundamental doctrine of the Stoics concerning nature. If the doctrine of Plato, which derives the human mind from the soul of the world, has a tendency towards enthusiasm, much more must this be the case with the Stoical doctrine, which supposes that all human souls have immediately proceeded from, and will at last return into, the divine nature. As regards a divine providence, if we compare the popular language of the Stoics upon this head with their general system, and explain the former with the fundamental principles of the latter, we shall find that the agency of deity is, according to them, nothing more than the active motion of a celestial ether, or fire, possessed of intelligence, which at first gave form to the shapeless mass of gross matter, and being always essentially united to the visible world, by the same necessary agency, preserves its order and harmony. Providence, in the Stoic creed, is only another name for absolute necessity, or fate, to which God and matter, or the universe, which consists of both, is immutably subject. The Stoic doctrine of the resurrection of the body, upon which Seneca has written with so much elegance, must not be confounded with the Christian doctrine; for, according to the Stoics, men return to life, not by the voluntary appointment of a wise and merciful God, but by the law of fate; and are not renewed for the enjoyment of a better and happier condition, but drawn back into their former state of imperfection and misery. Accordingly, Seneca says, “This restoration many would reject, were it not that their renovated life is accompanied with a total oblivion of past events.” Upon the principles of physics depends the whole Stoic doctrine of ''morals.'' Conceiving God to be the principal part of nature, by whose energy all bodies are formed, moved, and arranged, and human reason to be a portion of the Divinity, it was their fundamental doctrine in ethics, that, in human life, one ultimate end ought for its own sake to be pursued; and that this end is to live agreeably to nature, that is, to be conformed to the law of fate by which the world is governed, and to the reason of that divine and celestial fire which animates all things. Since man is himself a microcosm, composed, like the world, of matter and a rational principle, it becomes him to live as a part of the great whole, and to accommodate all his desires and pursuits to the general arrangement of nature. Thus, to live according to nature, as the Stoics teach, is virtue, and virtue is itself happiness; for the supreme good is to live according to a just conception of the real nature of things, choosing that which is itself eligible, and rejecting the contrary. Every man, having within himself a capacity of discerning and following the law of nature, has his happiness in his own power, and is a divinity to himself. Wisdom consists in distinguishing good from evil. Good is that which produces happiness according to the nature of a rational being. Since those things only are truly good which are becoming and virtuous, and virtue, which is seated in the mind, is alone sufficient for happiness, external things contribute nothing towards happiness, and, therefore, are not in themselves good. The wise man will only value riches, honour, beauty, and other external enjoyments as means and instruments of virtue; for, in every condition, he is happy in the possession of a mind accommodated to nature. Pain, which does not belong to the mind, is no evil. The wise man will be happy in the midst of torture. All external things are indifferent, since they cannot affect the happiness of man. Every virtue being a conformity to nature, and every vice a deviation from it, all virtues and vices are equal. One act of beneficence or justice is not more truly so than another; one fraud is not more a fraud than another; therefore there is no difference in the essential nature of moral actions, except that some are vicious and others virtuous. This is the doctrine which Horace ridicules in the 4th satire, 1st book. The Stoics advanced many extravagant assertions concerning their wise man; for example, that he feels neither pain nor pleasure; that he exercises no pity; that he is free from faults; that he is divine; that he does all things well; that he alone is great, noble, ingenuous; that he is a prophet, a priest, a king, and the like. These paradoxical vauntings are humorously ridiculed by Horace. In order to understand all this, we must bear in mind that the Stoics did not suppose such a man actually to exist, but that they framed in their imagination an image of perfection, towards which every man should continually aspire. All the extravagant notions which are to be found in their writings on this subject may be referred to their general principle of the entire sufficiency of virtue to happiness, and the consequent indifference of all external circumstances. The sum of man’s duty, according to the Stoics, with respect to himself, is to subdue his passions of joy and sorrow, hope and fear, and even pity. He who is, in this respect, perfectly master of himself, is a wise man; and, in proportion as we approach a state of apathy, we advance towards perfection. A wise man, moreover, may justly and reasonably withdraw from life whenever he finds it expedient; not only because life and death are among those things which are in their nature indifferent, but also because life may be less consistent with virtue than death. Concerning the whole moral system of the Stoics, it must be remarked, that, although deserving of high encomium for the purity, extent, and variety of its doctrines, and although it must be confessed that, in many select passages of the Stoic writings, it appears exceedingly brilliant, it is nevertheless founded in false notions of nature and of man, and is raised to a degree of refinement which is<noinclude><references/></noinclude>"
+}

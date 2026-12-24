@@ -1,0 +1,210 @@
+{
+ "volume": 1,
+ "page_number": 1162,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1161",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1161",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1225,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     185,
+     1,
+     2610,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     188,
+     1400,
+     1256
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     1256,
+     1400,
+     2120
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     2120,
+     1401,
+     2714
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     2714,
+     1402,
+     3254
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     3254,
+     1408,
+     4332
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     185,
+     4332,
+     1408,
+     4373
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     189,
+     2610,
+     1246
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1391,
+     1246,
+     2610,
+     2221
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1392,
+     2221,
+     2610,
+     3193
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3193,
+     2610,
+     3461
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     3461,
+     2610,
+     4373
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PTOLEMÆUS.||PUB}}",
+   "c1s1": "dus. The translation of Angelo was reprinted, with corrections made from a manuscript of the Greek text, by Calderino, ''Romæ'', 1478, fol. Twenty-seven maps accompany this edition, which appears to have been printed by Arnold Pannartz. This is the second work, with a date, that is accompanied with engravings on copper. In 1482, Donis, a German monk, and a good astronomer for his time, gave a new edition to the world, printed by Holl, at Ulm, in folio. It has fewer mistakes in the figures than those which preceded it, but just as many in the names. Several editions followed, but all swarming with errors. The celebrated Pico de Mirandola sent to Essler, at Strasbourg, a Greek manuscript of Ptolemy’s work, by the aid of which that scholar gave a new edition, not in the translation of Angelo, but in another, very literal and somewhat barbarous, by Philesius. Essler made many changes in this version, and, to justify himself, generally added the Greek term to the Latin. He placed in it 46",
+   "c1s2": "maps cut on wood. Brunet calls this edition one of little value; in this he is mistaken. The edition we have just spoken of was reprinted at Strasbourg in 1520, and also in 1522. A new translation, made by the celebrated Pirckheymer, appeared in 1525, from the Strasbourg press, fol. It contains fifty maps cut on wood.—The first ''Greek'' edition was that of Erasmus, printed from a manuscript which Theobald Fettich, a physician, had sent him, and which issued from the press of Froben, at Bâle, 1533, in 4to. The manuscript was a very good one, but, through the fault of the printer, a great number of errors were allowed to creep in among the figures. Not having a sufficient quantity of the peculiar type or mark which indicated ½, he employed in its place the letter ς, which signifies ⅙. He made use, also, of the same letter",
+   "c1s3": "on many occasions to designate ⅚. The fraction ⅔ is marked by ''γο'', but the manuscript often places the ''ο'' above the ''γ'', and in a smaller character. The compositor, not attending to this, contented himself with putting in its place ''γ'' alone, which is equivalent to ⅓. The confusion resulting from such a course is apparent, and the only mode to remedy the evil is to have recourse to the Latin editions which appeared previous to 1533. The Bâle edition was reprinted by Wechel, at Paris, 1546, 4to.—Michael Servetus (Villanovanus) retouched the translation of Pirckheymer, af-",
+   "c1s4": "ter a manuscript, and published it, with fifty maps cut on wood, at Lyons, in 1530, and again, with corrections and additions, in the same city, in 1541. These two editions of Ptolemy play a conspicuous part in the history of religious fanaticism; Calvin derived from them one of his grounds of accusation against Servetus. He was charged with having added to the description that accompanies the map of Palestine, a passage which contradicts what Moses says respecting the fertility of that country. The interpolated pas-",
+   "c1s5": "sage does actually exist, but it was added by Phrisius, who took charge of the edition of 1522.—The last impression of the Greek text was in 1618 and 1619, in 2 vols. 4to, from the Amsterdam press, by Bertius. Many faults of the previous editions are corrected in this one, by the aid of a Heidelberg manuscript, but the same errors in the figures still remain, and, to augment the confusion, the editor has placed beside them those of the Latin editions, which often differ widely. The only recent edition of the mathematical part of Ptolemy’s Geography is that of Halma, containing only the first book and the latter part of the seventh, with a French version and notes, ''Paris'', 1828, 4to. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 240, ''seqq.''—''Id. ibid.'', vol. 5, p. 271.—''Id. ibid.'', vol. 6, p. 312, &c.—Compare ''Delambre'', in ''Biogr. Univ.'', vol. 36, p. 263.)—XIX. A native of Ascalon, who followed the profession of a grammarian at Rome before the time of Herodian, by whom he is cited. He wrote a work on Synonymes, Περὶ διαφορᾶς λέξεων (“''On the difference''",
+   "c1s6": "",
+   "c2s1": "''of Words''”). It is properly the fragment merely of a larger work. Ptolemy was the author also of a Homeric Prosody, a treatise on metres, and a dissertation on Aristarchus’s revision of Homer. The fragment on “the Difference of Words” is given by Fabricius, ''Bibl. Gr.'', vol. 4, p. 515, of the old edition; vol. 6, p. 117, of the new.—XX. Surnamed Chennus, flourished under the emperors Trajan and Hadrian. Photius has preserved for us some fragments of his work, Περὶ τῆς εἰς πολυμαθίαν καινῆς ἱστορίας (“''New History of varied Erudition''”), in seven books. To give some idea of this compilation, we will mention some of the subjects of which it treats: the death of Protesilaus; that of Sophocles; that of Hercules; the history of Crœsus; the death of Achilles; that of Laius; the history of Tiresias; the death of Adonis; the origin of several epithets given to the heroes of the Iliad, and to other personages of the fabulous times. Ptolemy also wrote a drama entitled",
+   "c2s2": "the ''Sphinx''. He dared even to enter the lists against Homer with a poem in twenty-four books or cantos, entitled Ἀνθόμηρος (“''The Anti-Homer''”). Gale has placed the fragments of Ptolemy Chennus in his ''Historiæ Poëticæ Scriptores'', p. 303, ''seqq.'', and to the eighth chapter is prefixed a dissertation on this writer. The fragments are also given in the edition of Conon and Parthenius by Teucher. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 44.)\n\n{{sc|Ptolemāis}}, I. a seaport town of Phœnicia. (''Vid.'' Ace.)—II. A city on the coast of Cyrenaïca in Africa, and the port of Barce. It suffered so severely from want of water, that the inhabitants were obliged to relinquish their dwellings, and disperse themselves about the country in different directions. The attempts of Justinian to obviate this evil proved unavailing. The ruins are called at the present day ''Ptolemata''. A description of the remains of this",
+   "c2s3": "ancient city is given by Captain Beechey and others. (''Modern Traveller'', pt. 50, p. 114, ''seqq.'')—III. A city of Egypt, in the northern part of Thebaïs, northeast of Abydus. It rose in importance as the last-mentioned city declined, and eventually rivalled Memphis in size. Ptolemaïs would seem to have been founded by one of the Ptolemies, or, at all events, re-established by him on the site of some more ancient city, as the Greek name, Πτολεμαῒς ἡ Ἑρμείου (''Ptol emaïs, the city of Hermes''), would seem to indicate The city, therefore, was originally consecrated to the Egyptian Hermes. It appears to have received a severe blow to its prosperity, by reason of its resistance to the Emperor Probus. The modern village of ''Men sieh'' is in the immediate neighbourhood of Ptolemaïs. (''Mannert'', ''Geogr.'', vol. 10, pt. 1, p. 381, ''seqq.'')—IV. Originally a small promontory, on the western coast of the Sinus Arabicus. It was near the inland sea Mo-",
+   "c2s4": "noleus. A fortified port was established here by Eumedes, a commander of Ptolemy Philadelphus; and the spot was selected on account of the large forest in the vicinity, which furnished valuable naval timber for the fleets of the Ptolemies. In this forest, also, wild ele-",
+   "c2s5": "phants abounded; and, as Ptolemy wanted these animals for his armies, a regular hunting establishment was formed here, and the place received from this circumstance its second name of Θηρῶν, and also that of Ἐπιθήρας (ἐπὶ ϑήρας). In a commercial point of view it was of no great importance, as Arrian merely mentions among its exports tortoise-shell and ivory; but to the ancient astronomers and geographers it was directly the reverse, since they regarded it as the fittest place for measuring a degree, and thus ascertaining the circumference of the globe. The harbour of ''Mirza Mombanik'', about 15 geographical miles north of Massua, appears to indicate the ancient Ptolemaïs. (''Mannert'', ''Geogr.'', vol. 10, pt. 44, ''seqq.'')\n\n{{sc|Publicŏla}}, a surname given to Publius Valerius, according to Dionysius and Plutarch, on account of his"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    428,
+    4330,
+    530,
+    4378
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14290,
+    "output_tokens": 4465,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|PTOLEMÆUS.||PUB}}</noinclude>dus. The translation of Angelo was reprinted, with corrections made from a manuscript of the Greek text, by Calderino, ''Romæ'', 1478, fol. Twenty-seven maps accompany this edition, which appears to have been printed by Arnold Pannartz. This is the second work, with a date, that is accompanied with engravings on copper. In 1482, Donis, a German monk, and a good astronomer for his time, gave a new edition to the world, printed by Holl, at Ulm, in folio. It has fewer mistakes in the figures than those which preceded it, but just as many in the names. Several editions followed, but all swarming with errors. The celebrated Pico de Mirandola sent to Essler, at Strasbourg, a Greek manuscript of Ptolemy’s work, by the aid of which that scholar gave a new edition, not in the translation of Angelo, but in another, very literal and somewhat barbarous, by Philesius. Essler made many changes in this version, and, to justify himself, generally added the Greek term to the Latin. He placed in it 46 maps cut on wood. Brunet calls this edition one of little value; in this he is mistaken. The edition we have just spoken of was reprinted at Strasbourg in 1520, and also in 1522. A new translation, made by the celebrated Pirckheymer, appeared in 1525, from the Strasbourg press, fol. It contains fifty maps cut on wood.—The first ''Greek'' edition was that of Erasmus, printed from a manuscript which Theobald Fettich, a physician, had sent him, and which issued from the press of Froben, at Bâle, 1533, in 4to. The manuscript was a very good one, but, through the fault of the printer, a great number of errors were allowed to creep in among the figures. Not having a sufficient quantity of the peculiar type or mark which indicated ½, he employed in its place the letter ς, which signifies ⅙. He made use, also, of the same letter on many occasions to designate ⅚. The fraction ⅔ is marked by ''γο'', but the manuscript often places the ''ο'' above the ''γ'', and in a smaller character. The compositor, not attending to this, contented himself with putting in its place ''γ'' alone, which is equivalent to ⅓. The confusion resulting from such a course is apparent, and the only mode to remedy the evil is to have recourse to the Latin editions which appeared previous to 1533. The Bâle edition was reprinted by Wechel, at Paris, 1546, 4to.—Michael Servetus (Villanovanus) retouched the translation of Pirckheymer, after a manuscript, and published it, with fifty maps cut on wood, at Lyons, in 1530, and again, with corrections and additions, in the same city, in 1541. These two editions of Ptolemy play a conspicuous part in the history of religious fanaticism; Calvin derived from them one of his grounds of accusation against Servetus. He was charged with having added to the description that accompanies the map of Palestine, a passage which contradicts what Moses says respecting the fertility of that country. The interpolated passage does actually exist, but it was added by Phrisius, who took charge of the edition of 1522.—The last impression of the Greek text was in 1618 and 1619, in 2 vols. 4to, from the Amsterdam press, by Bertius. Many faults of the previous editions are corrected in this one, by the aid of a Heidelberg manuscript, but the same errors in the figures still remain, and, to augment the confusion, the editor has placed beside them those of the Latin editions, which often differ widely. The only recent edition of the mathematical part of Ptolemy’s Geography is that of Halma, containing only the first book and the latter part of the seventh, with a French version and notes, ''Paris'', 1828, 4to. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 240, ''seqq.''—''Id. ibid.'', vol. 5, p. 271.—''Id. ibid.'', vol. 6, p. 312, &c.—Compare ''Delambre'', in ''Biogr. Univ.'', vol. 36, p. 263.)—XIX. A native of Ascalon, who followed the profession of a grammarian at Rome before the time of Herodian, by whom he is cited. He wrote a work on Synonymes, Περὶ διαφορᾶς λέξεων (“''On the difference of Words''”). It is properly the fragment merely of a larger work. Ptolemy was the author also of a Homeric Prosody, a treatise on metres, and a dissertation on Aristarchus’s revision of Homer. The fragment on “the Difference of Words” is given by Fabricius, ''Bibl. Gr.'', vol. 4, p. 515, of the old edition; vol. 6, p. 117, of the new.—XX. Surnamed Chennus, flourished under the emperors Trajan and Hadrian. Photius has preserved for us some fragments of his work, Περὶ τῆς εἰς πολυμαθίαν καινῆς ἱστορίας (“''New History of varied Erudition''”), in seven books. To give some idea of this compilation, we will mention some of the subjects of which it treats: the death of Protesilaus; that of Sophocles; that of Hercules; the history of Crœsus; the death of Achilles; that of Laius; the history of Tiresias; the death of Adonis; the origin of several epithets given to the heroes of the Iliad, and to other personages of the fabulous times. Ptolemy also wrote a drama entitled the ''Sphinx''. He dared even to enter the lists against Homer with a poem in twenty-four books or cantos, entitled Ἀνθόμηρος (“''The Anti-Homer''”). Gale has placed the fragments of Ptolemy Chennus in his ''Historiæ Poëticæ Scriptores'', p. 303, ''seqq.'', and to the eighth chapter is prefixed a dissertation on this writer. The fragments are also given in the edition of Conon and Parthenius by Teucher. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 44.)\n\n{{sc|Ptolemāis}}, I. a seaport town of Phœnicia. (''Vid.'' Ace.)—II. A city on the coast of Cyrenaïca in Africa, and the port of Barce. It suffered so severely from want of water, that the inhabitants were obliged to relinquish their dwellings, and disperse themselves about the country in different directions. The attempts of Justinian to obviate this evil proved unavailing. The ruins are called at the present day ''Ptolemata''. A description of the remains of this ancient city is given by Captain Beechey and others. (''Modern Traveller'', pt. 50, p. 114, ''seqq.'')—III. A city of Egypt, in the northern part of Thebaïs, northeast of Abydus. It rose in importance as the last-mentioned city declined, and eventually rivalled Memphis in size. Ptolemaïs would seem to have been founded by one of the Ptolemies, or, at all events, re-established by him on the site of some more ancient city, as the Greek name, Πτολεμαῒς ἡ Ἑρμείου (''Ptol emaïs, the city of Hermes''), would seem to indicate The city, therefore, was originally consecrated to the Egyptian Hermes. It appears to have received a severe blow to its prosperity, by reason of its resistance to the Emperor Probus. The modern village of ''Men sieh'' is in the immediate neighbourhood of Ptolemaïs. (''Mannert'', ''Geogr.'', vol. 10, pt. 1, p. 381, ''seqq.'')—IV. Originally a small promontory, on the western coast of the Sinus Arabicus. It was near the inland sea Monoleus. A fortified port was established here by Eumedes, a commander of Ptolemy Philadelphus; and the spot was selected on account of the large forest in the vicinity, which furnished valuable naval timber for the fleets of the Ptolemies. In this forest, also, wild elephants abounded; and, as Ptolemy wanted these animals for his armies, a regular hunting establishment was formed here, and the place received from this circumstance its second name of Θηρῶν, and also that of Ἐπιθήρας (ἐπὶ ϑήρας). In a commercial point of view it was of no great importance, as Arrian merely mentions among its exports tortoise-shell and ivory; but to the ancient astronomers and geographers it was directly the reverse, since they regarded it as the fittest place for measuring a degree, and thus ascertaining the circumference of the globe. The harbour of ''Mirza Mombanik'', about 15 geographical miles north of Massua, appears to indicate the ancient Ptolemaïs. (''Mannert'', ''Geogr.'', vol. 10, pt. 44, ''seqq.'')\n\n{{sc|Publicŏla}}, a surname given to Publius Valerius, according to Dionysius and Plutarch, on account of his<noinclude><references/></noinclude>"
+}

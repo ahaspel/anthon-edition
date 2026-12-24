@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1322,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1321",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1321",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1340,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     111,
+     0,
+     2714,
+     155
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     111,
+     152,
+     1392,
+     1155
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     111,
+     1155,
+     1391,
+     2237
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     111,
+     2237,
+     1393,
+     3206
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     111,
+     3206,
+     1400,
+     4284
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     111,
+     4284,
+     1400,
+     4327
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     155,
+     2714,
+     1253
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     1253,
+     2714,
+     2235
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1383,
+     2235,
+     2714,
+     2878
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1385,
+     2878,
+     2714,
+     3363
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     3363,
+     2714,
+     4327
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THEATRUM.||THEATRUM.}}",
+   "c1s1": "divine worship. In Greece, pre-eminently the land of the song and the lyre, this practice prevailed from the most ancient times. At the periodic festivals of their several deities, bands of choristers, accompanied by the pipe, the lute, or the harp, sang the general praises of the god, or episodic narrations of his various achievements. The feasts of Bacchus had, of course, their sacred choruses; and these choruses, from the circumstances of the festival, naturally fell into two classes of very different character. The hymns addressed immediately to the divinity, round the hallowed altar during the solemnity of the service, were grave, lofty, and restrained. The songs inspired by the carousals of the banquet, and uttered amid the revelries of the Phallic procession, were coarse, ludicrous, and satirical, interspersed with mutual jest and gibe. The hymn which accompanied the opening sacrifice was called διθύραμβος, a term of doubtful ety-",
+   "c1s2": "mology and import. Perhaps, like the repulsive symbol of the Phallic rites, its origin must be referred to an Eastern clime.—Besides the chanters of the Dithyramb and the singers of the Phallic, there was, probably from the first introduction of Bacchic worship, a third class of performers in these annual festivals. Fauns and Satyrs were, in popular belief, the regular attendants of the deity; and the received character of these singular beings was in admirable harmony with the merry Dionysia. The goat, as an animal especially injurious to the vines, and, therefore, peculiarly obnoxious to the god of the vineyard, was the appropriate offering in the Bacchic sacrifices. In the horns and hide of the victim, all that was requisite to furnish satyric guise was at hand; and thus a band of mummers was easily formed, whose wit, waggery, and grimace would prove no insignificant addition to the amusements of the village carnival.—In these rude festivities the splendid drama of the Greeks found its origin. The lofty poetry of the Dithyramb, combined",
+   "c1s3": "with the lively exhibition of the Satyric chorus, was at length wrought out into the majestic tragedy of Sophocles. The Phallic song was expanded and improved into the wonderful comedy of Aristophanes.—In the first rise of the Bacchic festivals, the rustic singers used to pour forth their own unpolished and extemporaneous strains. By degrees, these rude choruses assumed a more artificial form. Emulation was excited, and contests between neighbouring districts led to the successive introduction of such improvements as might tend to add interest and effect to the rival exhibitions. It was probably now that a distinction in prizes was made. Heretofore a goat appears to have been the ordinary reward of the victorious choristers; and the term τραγῳδία (τράγου ᾠδή), or ''goat-song'', to have comprehended the several choral chantings in the Dionysia. To the Dithyramb a bull was now assigned, as a nobler meed for its sacred ode; the successful",
+   "c1s4": "singers of the Phallic received a basket of figs and a vessel of wine; while the goat was left to the Satyric chorus. Subsequently, when the Dithyramb and the drama had become established in all their perfection throughout the cities of Greece, the general prize was a tripod, which was commonly dedicated by the victor to Bacchus, with a tablet, bearing the names of the successful composer, choragus, and tribe.—The Dithyramb was at a very early period admitted into the Doric cities, and there cherished with peculiar attention by a succession of poets; among whom Archilochus of Paros, Arion of Methymne, Simonides of Ceos, and Lasus of Hermione were especially distinguished. Under their hands the rude extemporaneous hymn of a peasant chorus was gradually refined into a laboured composition, lofty in sentiment, studied in diction, and adorned with all the graces which music, rhythm, and the dance could supply. Thus fostered by the patronage of city communities, and so improved by the skill and talent of rival poets, the Dithyrambic cho-",
+   "c1s5": "",
+   "c2s1": "rus, in the sublimity of its odes and splendour of the accompaniments, became one of the most imposing shows among the public spectacles of Greece.—In the mean time, the representation of the laughter-loving Satyrs had been moulded into a more regular body, and continued to delight the populace with their grotesque appearance and merry pranks. It is here that we first discover something of a dramatic nature. The singers of the Dithyramb were mere choristers; they assumed no characters, and exhibited no imitation. The performers in the Satyric chorus had a part to sustain; they were actors in the strictest sense of the word. Moreover, in their extemporaneous bursts of description, remark, jest, and repartee, a kind of dialogue was introduced; irregular, no doubt, and wild, yet still a dialogue. Here, then, in this acting and this dialogue, we have, at once, the elements and the essence of the drama.—The Satyric chorus, like the Dithyramb, had found an early entrance into the Dorian cities, and was particularly cultivated at Phlius,",
+   "c2s2": "a town of Sicyon. In Attica, the future scene of the perfected drama, there remains no direct record of these Dionysian representations until the middle of the sixth century before our era. At that time Thespis, a native of Icaria, an Athenian village, was struck with the possibility of introducing various improvements into the Satyric chorus.—He saw that an incessant round of jest, and gambol, and grimace became, in the end, exhausting to the performers and wearisome even to the spectators. Accordingly, the Icarian contrived a break in the representation (''Diog. Laert.'', ''Plat.'', 66), by coming forward in person (''Plut.'', ''Vit. Sol.'', c. 29), and, from an elevated stand, describing in gesticulated narration some mythological story. When this was ended the chorus again commenced their peformances. The next step was to add life and spirit to these monologues, by making the chorus take part in the narrative through an occasional exclama-",
+   "c2s3": "tion, question, or remark. This was readily suggested by the practice of interchanging observations already established among the members of the chorus. And thus was the germe of the dialogue still farther developed. In order to disguise his features, and so produce a certain degree of histrionic illusion, Thespis is said first to have smeared his face with vermilion, then with a pigment prepared from the herb purslain, and lastly to have contrived a kind of rude mask made of linen. (''Suid.'', ''s. v.'' Θέσπις.)—Besides the addition of the actor, Thespis did much for the improvement of the chorus itself. He invented dances, which",
+   "c2s4": "were handed down through four generations to the time of Aristophanes. (''Vesp.'', 1470.) They were, as might be expected from the chorus for which they were devised, of a nature more energetic than graceful. Yet their protracted existence proves them to have possessed popularity and comparative excellence. In these dances he assiduously trained his choristers. Whatever advantages could be derived from the sister art of music were no doubt added, and care extend-",
+   "c2s5": "ed to the general organization and equipment of the chorus. The metre of his recitative was apparently trochaic; the measure in which, amid frolic and dance, the Satyric chorus gave vent to its ebullitions of joke and merriment. (''Aristot.'', ''Poet.'', 4, 17.) Indeed, from its formation, the trochee is peculiarly adapted to lively and sportive movements. (''Aristot.'', ''Rhet.'', 3, 7.) Thespis probably reduced the whole performance into some kind of unity, by causing this intermixture of song and recitative, as a whole, to tend, however loosely, to the setting forth of some one passage in Bacchic history. But the language of both actor and choristers was of a light and ludicrous cast; the subjects of the short episodes were handled in a jocose and humorous manner; and the whole performance, with its dance, song, story, and buffoonery, resembled a wild kind of ballet-farce.—The introduction of an"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15115,
+    "output_tokens": 3099,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader|THEATRUM.||THEATRUM.}}</noinclude>divine worship. In Greece, pre-eminently the land of the song and the lyre, this practice prevailed from the most ancient times. At the periodic festivals of their several deities, bands of choristers, accompanied by the pipe, the lute, or the harp, sang the general praises of the god, or episodic narrations of his various achievements. The feasts of Bacchus had, of course, their sacred choruses; and these choruses, from the circumstances of the festival, naturally fell into two classes of very different character. The hymns addressed immediately to the divinity, round the hallowed altar during the solemnity of the service, were grave, lofty, and restrained. The songs inspired by the carousals of the banquet, and uttered amid the revelries of the Phallic procession, were coarse, ludicrous, and satirical, interspersed with mutual jest and gibe. The hymn which accompanied the opening sacrifice was called διθύραμβος, a term of doubtful etymology and import. Perhaps, like the repulsive symbol of the Phallic rites, its origin must be referred to an Eastern clime.—Besides the chanters of the Dithyramb and the singers of the Phallic, there was, probably from the first introduction of Bacchic worship, a third class of performers in these annual festivals. Fauns and Satyrs were, in popular belief, the regular attendants of the deity; and the received character of these singular beings was in admirable harmony with the merry Dionysia. The goat, as an animal especially injurious to the vines, and, therefore, peculiarly obnoxious to the god of the vineyard, was the appropriate offering in the Bacchic sacrifices. In the horns and hide of the victim, all that was requisite to furnish satyric guise was at hand; and thus a band of mummers was easily formed, whose wit, waggery, and grimace would prove no insignificant addition to the amusements of the village carnival.—In these rude festivities the splendid drama of the Greeks found its origin. The lofty poetry of the Dithyramb, combined with the lively exhibition of the Satyric chorus, was at length wrought out into the majestic tragedy of Sophocles. The Phallic song was expanded and improved into the wonderful comedy of Aristophanes.—In the first rise of the Bacchic festivals, the rustic singers used to pour forth their own unpolished and extemporaneous strains. By degrees, these rude choruses assumed a more artificial form. Emulation was excited, and contests between neighbouring districts led to the successive introduction of such improvements as might tend to add interest and effect to the rival exhibitions. It was probably now that a distinction in prizes was made. Heretofore a goat appears to have been the ordinary reward of the victorious choristers; and the term τραγῳδία (τράγου ᾠδή), or ''goat-song'', to have comprehended the several choral chantings in the Dionysia. To the Dithyramb a bull was now assigned, as a nobler meed for its sacred ode; the successful singers of the Phallic received a basket of figs and a vessel of wine; while the goat was left to the Satyric chorus. Subsequently, when the Dithyramb and the drama had become established in all their perfection throughout the cities of Greece, the general prize was a tripod, which was commonly dedicated by the victor to Bacchus, with a tablet, bearing the names of the successful composer, choragus, and tribe.—The Dithyramb was at a very early period admitted into the Doric cities, and there cherished with peculiar attention by a succession of poets; among whom Archilochus of Paros, Arion of Methymne, Simonides of Ceos, and Lasus of Hermione were especially distinguished. Under their hands the rude extemporaneous hymn of a peasant chorus was gradually refined into a laboured composition, lofty in sentiment, studied in diction, and adorned with all the graces which music, rhythm, and the dance could supply. Thus fostered by the patronage of city communities, and so improved by the skill and talent of rival poets, the Dithyrambic chorus, in the sublimity of its odes and splendour of the accompaniments, became one of the most imposing shows among the public spectacles of Greece.—In the mean time, the representation of the laughter-loving Satyrs had been moulded into a more regular body, and continued to delight the populace with their grotesque appearance and merry pranks. It is here that we first discover something of a dramatic nature. The singers of the Dithyramb were mere choristers; they assumed no characters, and exhibited no imitation. The performers in the Satyric chorus had a part to sustain; they were actors in the strictest sense of the word. Moreover, in their extemporaneous bursts of description, remark, jest, and repartee, a kind of dialogue was introduced; irregular, no doubt, and wild, yet still a dialogue. Here, then, in this acting and this dialogue, we have, at once, the elements and the essence of the drama.—The Satyric chorus, like the Dithyramb, had found an early entrance into the Dorian cities, and was particularly cultivated at Phlius, a town of Sicyon. In Attica, the future scene of the perfected drama, there remains no direct record of these Dionysian representations until the middle of the sixth century before our era. At that time Thespis, a native of Icaria, an Athenian village, was struck with the possibility of introducing various improvements into the Satyric chorus.—He saw that an incessant round of jest, and gambol, and grimace became, in the end, exhausting to the performers and wearisome even to the spectators. Accordingly, the Icarian contrived a break in the representation (''Diog. Laert.'', ''Plat.'', 66), by coming forward in person (''Plut.'', ''Vit. Sol.'', c. 29), and, from an elevated stand, describing in gesticulated narration some mythological story. When this was ended the chorus again commenced their peformances. The next step was to add life and spirit to these monologues, by making the chorus take part in the narrative through an occasional exclamation, question, or remark. This was readily suggested by the practice of interchanging observations already established among the members of the chorus. And thus was the germe of the dialogue still farther developed. In order to disguise his features, and so produce a certain degree of histrionic illusion, Thespis is said first to have smeared his face with vermilion, then with a pigment prepared from the herb purslain, and lastly to have contrived a kind of rude mask made of linen. (''Suid.'', ''s. v.'' Θέσπις.)—Besides the addition of the actor, Thespis did much for the improvement of the chorus itself. He invented dances, which were handed down through four generations to the time of Aristophanes. (''Vesp.'', 1470.) They were, as might be expected from the chorus for which they were devised, of a nature more energetic than graceful. Yet their protracted existence proves them to have possessed popularity and comparative excellence. In these dances he assiduously trained his choristers. Whatever advantages could be derived from the sister art of music were no doubt added, and care extended to the general organization and equipment of the chorus. The metre of his recitative was apparently trochaic; the measure in which, amid frolic and dance, the Satyric chorus gave vent to its ebullitions of joke and merriment. (''Aristot.'', ''Poet.'', 4, 17.) Indeed, from its formation, the trochee is peculiarly adapted to lively and sportive movements. (''Aristot.'', ''Rhet.'', 3, 7.) Thespis probably reduced the whole performance into some kind of unity, by causing this intermixture of song and recitative, as a whole, to tend, however loosely, to the setting forth of some one passage in Bacchic history. But the language of both actor and choristers was of a light and ludicrous cast; the subjects of the short episodes were handled in a jocose and humorous manner; and the whole performance, with its dance, song, story, and buffoonery, resembled a wild kind of ballet-farce.—The introduction of an<noinclude><references/></noinclude>"
+}

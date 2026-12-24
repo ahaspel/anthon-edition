@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1150,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1149",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1149",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1227,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     198,
+     95,
+     2621,
+     167
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     198,
+     161,
+     1409,
+     1116
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     198,
+     1116,
+     1408,
+     1761
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     198,
+     1761,
+     1412,
+     2735
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     198,
+     2735,
+     1421,
+     3814
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     198,
+     3814,
+     1424,
+     4340
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1400,
+     167,
+     2621,
+     1065
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     1065,
+     2621,
+     2144
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1402,
+     2144,
+     2621,
+     3218
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     3218,
+     2621,
+     4021
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1415,
+     4021,
+     2621,
+     4340
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PROPERTIUS.||PRO}}",
+   "c1s1": "signed Propertius a house in his own gardens on the Esquiline Hill. He also procured for him the patronage of Volcatius Tullus, who was consul with Augustus in the year 721, and became, after the death of Mæcenas, the general protector of learning and the arts. It appears that the patrons of those days teased their dependant poets with pressing solicitations to accompany them on military expeditions and embassies. An invitation of this sort from Tullus, requesting Propertius to attend him to Egypt and Asia Minor, seems to have been declined (lib. 1, el. 6). But it would appear that he at length undertook a journey to Athens, probably as a follower of Mæcenas, when he attended Augustus in his progress through Greece (3, 21). Little farther is known concerning the events of his life, and even the precise period of his death is uncertain. He was alive in 736, when the em-",
+   "c1s2": "peror promulgated a law concerning marriage, in which severe penalties were imposed on celibacy. His death is generally placed about the year 740, when he had not exceeded the age of 40. But there seems no sufficient proof that he died earlier than 760, at which time Ovid, during his banishment, wrote an elegy, where he speaks of him as deceased.—The whole life of Propertius was devoted to female attachments. He was first enticed, in early youth, by Lycinna, an artful slave; but subsequently Cynthia became the more permanent object of his affections. The lady whom he has celebrated under this name was the",
+   "c1s3": "daughter of the poet Hostius, and her real name was Hostia (3, 13). This fascinating object of his ruling and permanent attachment had received an education equal to that of the most distinguished Roman ladies of the day. She was skilled in music, poetry, and every other accomplishment calculated to make an impression on a youthful and susceptible mind. But with all these advantages, she shared no small portion of the artifice and extravagance which characterized the domestic manners of the Roman fair in the age of Augustus. Hence our poet was the constant sport of the varying humours of his Cynthia. But, notwithstanding occasional jealousies and estrangements of affection, this female, until her death (which happened when the poet was about thirty years of age), continued to be his reigning passion, and the chief theme of his elegies.—These productions, which are nearly one hundred in number, are divided into four books. The",
+   "c1s4": "first book is almost exclusively devoted to the celebration of the poet’s love for Cynthia. In the second and third books, also, she is still his principal theme, but his strain becomes moral and didactic. He now declaims against the extravagance of his age; against that love of pomp and luxury, which, in his time, dishonoured the Roman fair, and which he beautifully contrasts with the simple manners of a distant period, concluding with a pathetic prediction of the fall of Rome, accelerated by its own overgrown wealth, and the pernicious thirst of gold. The elegies of the fourth book, which were not made public till after the death of the poet, are entirely of a different description from those by which they are preceded. They are chiefly heroical and didactic, comprehending the praises of Augustus, and long narrations drawn from Roman fable and Italian antiquities.—In point of general composition, the elegies of Propertius are almost perfect. He flourished at a period and in a capital in which style had attained its greatest purity. He lived in the society",
+   "c1s5": "of Gallus, Ovid, and Mæcenas, and under the sway of a prince whose greatest boast was the protection of learning and genius. The patronage and society he enjoyed communicated to his writings a degree of taste and politeness, which they might not have attained had he lived at an earlier period, or at a distance from the court of Augustus. Even a slight acquaintance with his works may convince us that he was an extensive reader, and his learning had supplied him with",
+   "c2s1": "such numerous topics of allusion and illustration, that it seduced him into what has justly been considered as his chief fault. Whatever is pleasing or natural in his elegies, he destroys by mixing up with it history and fable; and it is this injudicious and ill-timed pedantry that, pervading, as it does, almost all the elegies of Propertius, renders them often fatiguing, perplexing, and obscure. The adoption of this style of writing must, in a great measure, be attributed to Propertius' study and imitation of the Greek authors. None of the Latin poets had so sedulously studied the Alexandrean writers, or so closely formed on them their style and sentiments. The great objects of his imitation were Callimachus and Philetas, the latter the preceptor of Ptolemy Philadelphus.—In this respect Propertius is totally different from Tibullus, with whom he",
+   "c2s2": "has been so frequently compared. The writings of Tibullus breathe a native freshness, a simplicity and purity which are remarkably contrasted with the profusion of obscure mythological fables by which the elegies of Propertius are entangled and darkened. In consequence of this learned imitation of the Greeks, there is an appearance of labour and display in most of the elegies of Propertius, and he has always the air of what has been called an ambitious writer. Tibullus is a poet, and in love; his successor is more of an author. The love of Propertius partook more of temperament and less of sentiment than the passion of Tibullus. Propertius often thought what he should write; Tibullus always wrote what he thought.—Before closing this article, we may remark, that one peculiarity distinguishes the versification of Propertius from that of all the other Latin poets; his pentameters often terminate in a polysyllable, while those of Tibullus and Ovid end almost always in a word of two syllables, forming at one time an iambus, at another a",
+   "c2s3": "pyrrhic. Critics are not agreed whether this is the result of accident or design on the part of Propertius. It is certain, however, that the plan pursued by Tibullus and Ovid is far more conducive to harmony. (''Dunlop’s Roman Literature'', vol. 3, p. 316, ''seqq.''—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 334, ''seqq.'')—The best editions of Propertius are, that of Brouckhusius, ''Amst.'', 1727, 4to; that of Vulpius, ''Patav.'', 1755, 2 vols. 4to; that of Burmann, ''Traj. ad Rhen.'', 1780, 4to; that of Lachmann, ''Lips.'', 1816, 8vo; and that forming part of the collection of Lemaire, ''Paris'', 1832, 8vo.\n\n{{sc|Propontis}}, a name given by the Greeks to that minor basin which lies between the Ægean and Euxine, and communicates with those seas by means of two narrow straits, the Hellespont and Bosporus. Herodotus estimates its breadth at 500 stadia, and its length at 1400. (''Herod.'', 4, 85.) Modern navigators reckon about 120 miles from one strait to another; while its greatest breadth, from the European to the Asiatic coast, does not exceed 40 miles. It received its ancient",
+   "c2s4": "name from the circumstance of its lying in front of, or before the Pontus Euxinus (πρὸ Πόντου). The modern appellation is the Sea of ''Marmara'', from the modern name of the island Proconnesus. (''Mela'', 1, 19.—''Cramer’s Asia Minor'', vol. 1, p. 34.) As regards the probable formation of the Propontis, ''vid.'' Mediterraneum Mare, and Cyaneæ.\n\n{{sc|Proserpĭna}}, a daughter of Ceres by Jupiter, called by the Greeks ''Persephone'' (Περσεφόνη). The legend connected with her will be found under the article Ceres.—Proserpina, like Diana, presents the double idea of the creative and destroying power, and hence she is styled, in one of the Orphic Hymns (29, 15), ζωὴ καὶ θάνατος μούνη θνητοῖς πολυμόχθοις. On the same association of ideas was founded the curious",
+   "c2s5": "belief which ranked Venus among the Parcæ or Fates. (Compare ''Pausan.'', 1, 19—''Herm. und Creuzer'', ''Briefe über Homer'', &c., p. 38.) Wilford endeavours to prove that the name ''Proserpina'' (Περσεφόνη) is of Sanscrit origin. But this, like many other of his Ori-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 13917,
+    "output_tokens": 3029,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PROPERTIUS.||PRO}}</noinclude>signed Propertius a house in his own gardens on the Esquiline Hill. He also procured for him the patronage of Volcatius Tullus, who was consul with Augustus in the year 721, and became, after the death of Mæcenas, the general protector of learning and the arts. It appears that the patrons of those days teased their dependant poets with pressing solicitations to accompany them on military expeditions and embassies. An invitation of this sort from Tullus, requesting Propertius to attend him to Egypt and Asia Minor, seems to have been declined (lib. 1, el. 6). But it would appear that he at length undertook a journey to Athens, probably as a follower of Mæcenas, when he attended Augustus in his progress through Greece (3, 21). Little farther is known concerning the events of his life, and even the precise period of his death is uncertain. He was alive in 736, when the emperor promulgated a law concerning marriage, in which severe penalties were imposed on celibacy. His death is generally placed about the year 740, when he had not exceeded the age of 40. But there seems no sufficient proof that he died earlier than 760, at which time Ovid, during his banishment, wrote an elegy, where he speaks of him as deceased.—The whole life of Propertius was devoted to female attachments. He was first enticed, in early youth, by Lycinna, an artful slave; but subsequently Cynthia became the more permanent object of his affections. The lady whom he has celebrated under this name was the daughter of the poet Hostius, and her real name was Hostia (3, 13). This fascinating object of his ruling and permanent attachment had received an education equal to that of the most distinguished Roman ladies of the day. She was skilled in music, poetry, and every other accomplishment calculated to make an impression on a youthful and susceptible mind. But with all these advantages, she shared no small portion of the artifice and extravagance which characterized the domestic manners of the Roman fair in the age of Augustus. Hence our poet was the constant sport of the varying humours of his Cynthia. But, notwithstanding occasional jealousies and estrangements of affection, this female, until her death (which happened when the poet was about thirty years of age), continued to be his reigning passion, and the chief theme of his elegies.—These productions, which are nearly one hundred in number, are divided into four books. The first book is almost exclusively devoted to the celebration of the poet’s love for Cynthia. In the second and third books, also, she is still his principal theme, but his strain becomes moral and didactic. He now declaims against the extravagance of his age; against that love of pomp and luxury, which, in his time, dishonoured the Roman fair, and which he beautifully contrasts with the simple manners of a distant period, concluding with a pathetic prediction of the fall of Rome, accelerated by its own overgrown wealth, and the pernicious thirst of gold. The elegies of the fourth book, which were not made public till after the death of the poet, are entirely of a different description from those by which they are preceded. They are chiefly heroical and didactic, comprehending the praises of Augustus, and long narrations drawn from Roman fable and Italian antiquities.—In point of general composition, the elegies of Propertius are almost perfect. He flourished at a period and in a capital in which style had attained its greatest purity. He lived in the society of Gallus, Ovid, and Mæcenas, and under the sway of a prince whose greatest boast was the protection of learning and genius. The patronage and society he enjoyed communicated to his writings a degree of taste and politeness, which they might not have attained had he lived at an earlier period, or at a distance from the court of Augustus. Even a slight acquaintance with his works may convince us that he was an extensive reader, and his learning had supplied him with such numerous topics of allusion and illustration, that it seduced him into what has justly been considered as his chief fault. Whatever is pleasing or natural in his elegies, he destroys by mixing up with it history and fable; and it is this injudicious and ill-timed pedantry that, pervading, as it does, almost all the elegies of Propertius, renders them often fatiguing, perplexing, and obscure. The adoption of this style of writing must, in a great measure, be attributed to Propertius' study and imitation of the Greek authors. None of the Latin poets had so sedulously studied the Alexandrean writers, or so closely formed on them their style and sentiments. The great objects of his imitation were Callimachus and Philetas, the latter the preceptor of Ptolemy Philadelphus.—In this respect Propertius is totally different from Tibullus, with whom he has been so frequently compared. The writings of Tibullus breathe a native freshness, a simplicity and purity which are remarkably contrasted with the profusion of obscure mythological fables by which the elegies of Propertius are entangled and darkened. In consequence of this learned imitation of the Greeks, there is an appearance of labour and display in most of the elegies of Propertius, and he has always the air of what has been called an ambitious writer. Tibullus is a poet, and in love; his successor is more of an author. The love of Propertius partook more of temperament and less of sentiment than the passion of Tibullus. Propertius often thought what he should write; Tibullus always wrote what he thought.—Before closing this article, we may remark, that one peculiarity distinguishes the versification of Propertius from that of all the other Latin poets; his pentameters often terminate in a polysyllable, while those of Tibullus and Ovid end almost always in a word of two syllables, forming at one time an iambus, at another a pyrrhic. Critics are not agreed whether this is the result of accident or design on the part of Propertius. It is certain, however, that the plan pursued by Tibullus and Ovid is far more conducive to harmony. (''Dunlop’s Roman Literature'', vol. 3, p. 316, ''seqq.''—''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 334, ''seqq.'')—The best editions of Propertius are, that of Brouckhusius, ''Amst.'', 1727, 4to; that of Vulpius, ''Patav.'', 1755, 2 vols. 4to; that of Burmann, ''Traj. ad Rhen.'', 1780, 4to; that of Lachmann, ''Lips.'', 1816, 8vo; and that forming part of the collection of Lemaire, ''Paris'', 1832, 8vo.\n\n{{sc|Propontis}}, a name given by the Greeks to that minor basin which lies between the Ægean and Euxine, and communicates with those seas by means of two narrow straits, the Hellespont and Bosporus. Herodotus estimates its breadth at 500 stadia, and its length at 1400. (''Herod.'', 4, 85.) Modern navigators reckon about 120 miles from one strait to another; while its greatest breadth, from the European to the Asiatic coast, does not exceed 40 miles. It received its ancient name from the circumstance of its lying in front of, or before the Pontus Euxinus (πρὸ Πόντου). The modern appellation is the Sea of ''Marmara'', from the modern name of the island Proconnesus. (''Mela'', 1, 19.—''Cramer’s Asia Minor'', vol. 1, p. 34.) As regards the probable formation of the Propontis, ''vid.'' Mediterraneum Mare, and Cyaneæ.\n\n{{sc|Proserpĭna}}, a daughter of Ceres by Jupiter, called by the Greeks ''Persephone'' (Περσεφόνη). The legend connected with her will be found under the article Ceres.—Proserpina, like Diana, presents the double idea of the creative and destroying power, and hence she is styled, in one of the Orphic Hymns (29, 15), ζωὴ καὶ θάνατος μούνη θνητοῖς πολυμόχθοις. On the same association of ideas was founded the curious belief which ranked Venus among the Parcæ or Fates. (Compare ''Pausan.'', 1, 19—''Herm. und Creuzer'', ''Briefe über Homer'', &c., p. 38.) Wilford endeavours to prove that the name ''Proserpina'' (Περσεφόνη) is of Sanscrit origin. But this, like many other of his Ori-<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,94 @@
+{
+ "volume": 1,
+ "page_number": 1467,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1466",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1466",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 2154,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2612,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     213,
+     2612,
+     1670
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1670,
+     2612,
+     3087
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3087,
+     2612,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||GRECIAN MEASURES OF LENGTH AND EXTENT.|1449}}",
+   "c1s1": "{| class=\"_tablegridhdborder\"\n|colspan=13 {{Ts|ac}}|TABLE XIII.\n|-\n|colspan=13 {{Ts|ac}}|I. GRECIAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|1. ''Small Measures.'' (''Unit'': Ποῦς=1.01 ''feet.'')\n|-\n|colspan=11|Δάκτυλος ..........................................!!Feet.!!Inches.\n|-\n|colspan=11| ||||{{Ts|ar}}|0.76\n|-\n|{{Ts|ac}}|2||colspan=10|Κόνδυλος ..........................................||||{{Ts|ar}}|1.52\n|-\n|{{Ts|ac}}|4||{{Ts|ac}}|2||colspan=9|Παλαιστή, ancient Δῶρον ..........................................||||{{Ts|ar}}|3.03\n|-\n|{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2||colspan=8|Διχάς, or Ἡμιπόδιον ..........................................||||{{Ts|ar}}|6.07\n|-\n|{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|1¼||colspan=7|Λιχάς ..........................................||||{{Ts|ar}}|7.59\n|-\n|{{Ts|ac}}|11||{{Ts|ac}}|5½||{{Ts|ac}}|2¾||{{Ts|ac}}|1⅜||{{Ts|ac}}|1 1/10||colspan=6|Ὀρθόδωρον ..........................................||||{{Ts|ar}}|8.34\n|-\n|{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|1½||{{Ts|ac}}|1⅕||{{Ts|ac}}|1 1/11||colspan=5|Σπιθαμή ..........................................||||{{Ts|ar}}|9.10\n|-\n|{{Ts|ac}}|16||{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2||{{Ts|ac}}|1⅗||{{Ts|ac}}|1 5/11||{{Ts|ac}}|1⅓||colspan=4|Ποῦς ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|0.14\n|-\n|{{Ts|ac}}|18||{{Ts|ac}}|9||{{Ts|ac}}|4½||{{Ts|ac}}|2¼||{{Ts|ac}}|1⅘||{{Ts|ac}}|1 7/11||{{Ts|ac}}|1½||{{Ts|ac}}|1⅛||colspan=3|Πυγμή ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|1.65\n|-\n|{{Ts|ac}}|20||{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|2||{{Ts|ac}}|1 9/11||{{Ts|ac}}|1⅔||{{Ts|ac}}|1¼||{{Ts|ac}}|1⅑||colspan=2|Πυγών ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|3.17\n|-\n|{{Ts|ac}}|24||{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|2⅖||{{Ts|ac}}|2 2/11||{{Ts|ac}}|2||{{Ts|ac}}|1½||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅕||Πῆχυς ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|6.21\n|}",
+   "c1s2": "{| class=\"_tablecolhdborder\"\n|colspan=13 {{Ts|ac}}|TABLE XIV.\n|-\n|colspan=13 {{Ts|ac}}|I. GRECIAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|2. ''Great Measures.'' (''Unit'' : Στάδιον=607 ''feet.'')\n|-\n!colspan=10| !!Miles.!!Yds.!!Feet.\n|-\n|colspan=10|Ποῦς||||||{{Ts|ar}}|1.01\n|-\n|{{Ts|ar}}|2½||colspan=9|Βῆμα||||||{{Ts|ar}}|2.53\n|-\n|{{Ts|ar}}|6||{{Ts|ar}}|2⅖||colspan=8|Ὄργυια||||{{Ts|ar}}|2||{{Ts|ar}}|6.07\n|-\n|{{Ts|ar}}|10||{{Ts|ar}}|4||{{Ts|ar}}|1⅔||colspan=7|Δεκάπους, Ἄκαινα, Κάλαμος||||{{Ts|ar}}|3||{{Ts|ar}}|1.11\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|24||{{Ts|ar}}|10||{{Ts|ar}}|6||colspan=6|Ἅμμα||||{{Ts|ar}}|20||{{Ts|ar}}|0.69\n|-\n|{{Ts|ar}}|100||{{Ts|ar}}|40||{{Ts|ar}}|16⅔||{{Ts|ar}}|10||{{Ts|ar}}|1⅔||colspan=5|Πλέθρον||||{{Ts|ar}}|34||{{Ts|ar}}|2.15\n|-\n|{{Ts|ar}}|600||{{Ts|ar}}|240||{{Ts|ar}}|100||{{Ts|ar}}|60||{{Ts|ar}}|10||{{Ts|ar}}|6||colspan=4|Στάδιον||||{{Ts|ar}}|202||{{Ts|ar}}|0.88\n|-\n|{{Ts|ar}}|1200||{{Ts|ar}}|480||{{Ts|ar}}|200||{{Ts|ar}}|120||{{Ts|ar}}|20||{{Ts|ar}}|12||{{Ts|ar}}|2||colspan=3|Δίαυλος||||{{Ts|ar}}|404||{{Ts|ar}}|0.75\n|-\n|{{Ts|ar}}|2400||{{Ts|ar}}|960||{{Ts|ar}}|400||{{Ts|ar}}|240||{{Ts|ar}}|40||{{Ts|ar}}|24||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=2|Ἱππικόν||||{{Ts|ar}}|809||{{Ts|ar}}|0.50\n|-\n|{{Ts|ar}}|7200||{{Ts|ar}}|2880||{{Ts|ar}}|1200||{{Ts|ar}}|720||{{Ts|ar}}|120||{{Ts|ar}}|72||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||Δόλιχος||{{Ts|ar}}|1||{{Ts|ar}}|667||{{Ts|ar}}|1.51\n|}",
+   "c1s3": "{{c|TABLE XV.}}\n{{c|II. GRECIAN MEASURES OF EXTENT.}}\n{{c|(''Unit:'' Πλέθρον=¼ ''acre.'')}}\n{| class=\"_tablecolhdborder\"\n!colspan=7| !!Acres.!!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=7|Ποῦς ........................||||||||{{Ts|ar}}|1.02\n|-\n|{{Ts|ar}}|36||colspan=6|Ἑξαπόδης ........................||||||||{{Ts|ar}}|36.83\n|-\n|{{Ts|ar}}|100||{{Ts|ar}}|2 7/9||colspan=5|Ἄκαινα ........................||||||||{{Ts|ar}}|102.31\n|-\n|{{Ts|ar}}|833⅓||{{Ts|ar}}|23 4/27||{{Ts|ar}}|8⅓||colspan=4|Ἡμίεκτος ........................||||||{{Ts|ar}}|3||{{Ts|ar}}|35.79\n|-\n|{{Ts|ar}}|1666⅔||{{Ts|ar}}|46 8/27||{{Ts|ar}}|16⅔||{{Ts|ar}}|2||colspan=3|Ἕκτος ........................||||||{{Ts|ar}}|6||{{Ts|ar}}|71.59\n|-\n|{{Ts|ar}}|2500||{{Ts|ar}}|69 4/9||{{Ts|ar}}|25||{{Ts|ar}}|3||{{Ts|ar}}|1½||colspan=2|Ἄρουρα ........................||||||{{Ts|ar}}|9||{{Ts|ar}}|107.38\n|-\n|{{Ts|ar}}|10000||{{Ts|ar}}|277 7/9||{{Ts|ar}}|100||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ac}}|4||Πλέθρον ........................||||||{{Ts|ar}}|37||{{Ts|ar}}|157.26\n|-{{Ts|bt}}\n|colspan=7 {{Ts|ar}}|10 ........................||{{Ts|ar}}|2||{{Ts|ar}}|1||{{Ts|ar}}|15||{{Ts|ar}}|211.38\n|-\n|colspan=7 {{Ts|ar}}|100 ........................||{{Ts|ar}}|23||{{Ts|ar}}|1||{{Ts|ar}}|37||{{Ts|ar}}|208.08\n|-\n|colspan=7 {{Ts|ar}}|1000 ........................||{{Ts|ar}}|234||{{Ts|ar}}|3||{{Ts|ar}}|17||{{Ts|ar}}|175.07\n|}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 14825,
+    "output_tokens": 7771,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12668
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||GRECIAN MEASURES OF LENGTH AND EXTENT.|1449}}</noinclude>{| class=\"_tablegridhdborder\"\n|colspan=13 {{Ts|ac}}|TABLE XIII.\n|-\n|colspan=13 {{Ts|ac}}|I. GRECIAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|1. ''Small Measures.'' (''Unit'': Ποῦς=1.01 ''feet.'')\n|-\n|colspan=11|Δάκτυλος ..........................................!!Feet.!!Inches.\n|-\n|colspan=11| ||||{{Ts|ar}}|0.76\n|-\n|{{Ts|ac}}|2||colspan=10|Κόνδυλος ..........................................||||{{Ts|ar}}|1.52\n|-\n|{{Ts|ac}}|4||{{Ts|ac}}|2||colspan=9|Παλαιστή, ancient Δῶρον ..........................................||||{{Ts|ar}}|3.03\n|-\n|{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2||colspan=8|Διχάς, or Ἡμιπόδιον ..........................................||||{{Ts|ar}}|6.07\n|-\n|{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|1¼||colspan=7|Λιχάς ..........................................||||{{Ts|ar}}|7.59\n|-\n|{{Ts|ac}}|11||{{Ts|ac}}|5½||{{Ts|ac}}|2¾||{{Ts|ac}}|1⅜||{{Ts|ac}}|1 1/10||colspan=6|Ὀρθόδωρον ..........................................||||{{Ts|ar}}|8.34\n|-\n|{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|1½||{{Ts|ac}}|1⅕||{{Ts|ac}}|1 1/11||colspan=5|Σπιθαμή ..........................................||||{{Ts|ar}}|9.10\n|-\n|{{Ts|ac}}|16||{{Ts|ac}}|8||{{Ts|ac}}|4||{{Ts|ac}}|2||{{Ts|ac}}|1⅗||{{Ts|ac}}|1 5/11||{{Ts|ac}}|1⅓||colspan=4|Ποῦς ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|0.14\n|-\n|{{Ts|ac}}|18||{{Ts|ac}}|9||{{Ts|ac}}|4½||{{Ts|ac}}|2¼||{{Ts|ac}}|1⅘||{{Ts|ac}}|1 7/11||{{Ts|ac}}|1½||{{Ts|ac}}|1⅛||colspan=3|Πυγμή ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|1.65\n|-\n|{{Ts|ac}}|20||{{Ts|ac}}|10||{{Ts|ac}}|5||{{Ts|ac}}|2½||{{Ts|ac}}|2||{{Ts|ac}}|1 9/11||{{Ts|ac}}|1⅔||{{Ts|ac}}|1¼||{{Ts|ac}}|1⅑||colspan=2|Πυγών ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|3.17\n|-\n|{{Ts|ac}}|24||{{Ts|ac}}|12||{{Ts|ac}}|6||{{Ts|ac}}|3||{{Ts|ac}}|2⅖||{{Ts|ac}}|2 2/11||{{Ts|ac}}|2||{{Ts|ac}}|1½||{{Ts|ac}}|1⅓||{{Ts|ac}}|1⅕||Πῆχυς ..........................................||{{Ts|ac}}|1||{{Ts|ar}}|6.21\n|}\n{| class=\"_tablecolhdborder\"\n|colspan=13 {{Ts|ac}}|TABLE XIV.\n|-\n|colspan=13 {{Ts|ac}}|I. GRECIAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|2. ''Great Measures.'' (''Unit'' : Στάδιον=607 ''feet.'')\n|-\n!colspan=10| !!Miles.!!Yds.!!Feet.\n|-\n|colspan=10|Ποῦς||||||{{Ts|ar}}|1.01\n|-\n|{{Ts|ar}}|2½||colspan=9|Βῆμα||||||{{Ts|ar}}|2.53\n|-\n|{{Ts|ar}}|6||{{Ts|ar}}|2⅖||colspan=8|Ὄργυια||||{{Ts|ar}}|2||{{Ts|ar}}|6.07\n|-\n|{{Ts|ar}}|10||{{Ts|ar}}|4||{{Ts|ar}}|1⅔||colspan=7|Δεκάπους, Ἄκαινα, Κάλαμος||||{{Ts|ar}}|3||{{Ts|ar}}|1.11\n|-\n|{{Ts|ar}}|60||{{Ts|ar}}|24||{{Ts|ar}}|10||{{Ts|ar}}|6||colspan=6|Ἅμμα||||{{Ts|ar}}|20||{{Ts|ar}}|0.69\n|-\n|{{Ts|ar}}|100||{{Ts|ar}}|40||{{Ts|ar}}|16⅔||{{Ts|ar}}|10||{{Ts|ar}}|1⅔||colspan=5|Πλέθρον||||{{Ts|ar}}|34||{{Ts|ar}}|2.15\n|-\n|{{Ts|ar}}|600||{{Ts|ar}}|240||{{Ts|ar}}|100||{{Ts|ar}}|60||{{Ts|ar}}|10||{{Ts|ar}}|6||colspan=4|Στάδιον||||{{Ts|ar}}|202||{{Ts|ar}}|0.88\n|-\n|{{Ts|ar}}|1200||{{Ts|ar}}|480||{{Ts|ar}}|200||{{Ts|ar}}|120||{{Ts|ar}}|20||{{Ts|ar}}|12||{{Ts|ar}}|2||colspan=3|Δίαυλος||||{{Ts|ar}}|404||{{Ts|ar}}|0.75\n|-\n|{{Ts|ar}}|2400||{{Ts|ar}}|960||{{Ts|ar}}|400||{{Ts|ar}}|240||{{Ts|ar}}|40||{{Ts|ar}}|24||{{Ts|ar}}|4||{{Ts|ar}}|2||colspan=2|Ἱππικόν||||{{Ts|ar}}|809||{{Ts|ar}}|0.50\n|-\n|{{Ts|ar}}|7200||{{Ts|ar}}|2880||{{Ts|ar}}|1200||{{Ts|ar}}|720||{{Ts|ar}}|120||{{Ts|ar}}|72||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ar}}|3||Δόλιχος||{{Ts|ar}}|1||{{Ts|ar}}|667||{{Ts|ar}}|1.51\n|}\n\n{{c|TABLE XV.}}\n{{c|II. GRECIAN MEASURES OF EXTENT.}}\n{{c|(''Unit:'' Πλέθρον=¼ ''acre.'')}}\n{| class=\"_tablecolhdborder\"\n!colspan=7| !!Acres.!!Roods.!!Perches.!!Sq. Ft.\n|-\n|colspan=7|Ποῦς ........................||||||||{{Ts|ar}}|1.02\n|-\n|{{Ts|ar}}|36||colspan=6|Ἑξαπόδης ........................||||||||{{Ts|ar}}|36.83\n|-\n|{{Ts|ar}}|100||{{Ts|ar}}|2 7/9||colspan=5|Ἄκαινα ........................||||||||{{Ts|ar}}|102.31\n|-\n|{{Ts|ar}}|833⅓||{{Ts|ar}}|23 4/27||{{Ts|ar}}|8⅓||colspan=4|Ἡμίεκτος ........................||||||{{Ts|ar}}|3||{{Ts|ar}}|35.79\n|-\n|{{Ts|ar}}|1666⅔||{{Ts|ar}}|46 8/27||{{Ts|ar}}|16⅔||{{Ts|ar}}|2||colspan=3|Ἕκτος ........................||||||{{Ts|ar}}|6||{{Ts|ar}}|71.59\n|-\n|{{Ts|ar}}|2500||{{Ts|ar}}|69 4/9||{{Ts|ar}}|25||{{Ts|ar}}|3||{{Ts|ar}}|1½||colspan=2|Ἄρουρα ........................||||||{{Ts|ar}}|9||{{Ts|ar}}|107.38\n|-\n|{{Ts|ar}}|10000||{{Ts|ar}}|277 7/9||{{Ts|ar}}|100||{{Ts|ar}}|12||{{Ts|ar}}|6||{{Ts|ac}}|4||Πλέθρον ........................||||||{{Ts|ar}}|37||{{Ts|ar}}|157.26\n|-{{Ts|bt}}\n|colspan=7 {{Ts|ar}}|10 ........................||{{Ts|ar}}|2||{{Ts|ar}}|1||{{Ts|ar}}|15||{{Ts|ar}}|211.38\n|-\n|colspan=7 {{Ts|ar}}|100 ........................||{{Ts|ar}}|23||{{Ts|ar}}|1||{{Ts|ar}}|37||{{Ts|ar}}|208.08\n|-\n|colspan=7 {{Ts|ar}}|1000 ........................||{{Ts|ar}}|234||{{Ts|ar}}|3||{{Ts|ar}}|17||{{Ts|ar}}|175.07\n|}<noinclude><references/></noinclude>"
+}

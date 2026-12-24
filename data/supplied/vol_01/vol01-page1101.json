@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1101,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1100",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1100",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1422,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2644,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     190,
+     1451,
+     1252
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1252,
+     1445,
+     2331
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2331,
+     1439,
+     3407
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3407,
+     1437,
+     4349
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     194,
+     2644,
+     1034
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     1034,
+     2644,
+     2004
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1429,
+     2004,
+     2644,
+     3078
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     3078,
+     2644,
+     3827
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1428,
+     3827,
+     2644,
+     4349
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLATO.||PLATO.}}",
+   "c1s1": "second class of titles are frequently apt to mislead the casual observer. (''Wolf'', ''ad Sympos.'', p. 35, ''seqq.''—''Ast'', ''ad Repub.'', p. 313.—''Morgenstern'', ''ad Repub.'', p. 29.)—The works of Plato, then, are as follows: 1. Πρωταγόρας, ἢ Σοφισταί, “''Protagoras, or the Sophists.''” This dialogue, a ''chef-d’œuvre'' of Plato, is directed against the sophists, who are described in it as exceedingly unfit either to impart knowledge of virtue to others, or to inspire them with the desire of practising it. Protagoras, one of the most celebrated of this class of philosophers, and who, in the course of the dialogue, is made to appear a model of ''charlatanerie'', had arrived at Athens. A certain Hippocrates, unwilling to lose so favourable an opportunity of receiving instruction, requests Socrates to present him to the sophist. Socrates consents, but first impresses Hippocrates with the propriety of his ascertaining the true nature of the science which this stranger has brought with him, before he ventures to become one of his pupils. They,",
+   "c1s2": "in consequence, pay a visit to Protagoras, and find him surrounded by a numerous and brilliant auditory. A colloquy thereupon begins between the sophist and Socrates, in which Prodicus and Hippias, friends of the former, also bear a part. The object of Protagoras is to show the possibility of learning virtue as one learns an art or exercise; but the questions put by Socrates embarrass him to such a degree, and the answers he makes from time to time involve him in so many contradictions, that the futility of the pretended science of the sophists becomes fully apparent. No little mistake has been caused by giving to the term “sophist” a wrong etymological signification. It does not mean what is denoted by the word in English, artful and illogical reasoners: the Sophists were the persons who professed ''to make others wise.'' They were the great instructers. Undoubtedly the office they assumed implied their own personal wisdom; and the necessity of maintaining appearances without any real stock of knowledge, coupled with the principle of pleasing with-",
+   "c1s3": "out any regard to truth, seduced them into the habits of ingenious trickery which have since been known by their name. But, as Protagoras himself states, it was as the original introducers of a wholly new scheme of education that they took their stand, made their money, and incurred, in no few instances, the odium of political innovators. In this light they were regarded by Plato. Nothing could be more tempting than the condition of the youth of Athens, for clever, conceited, ambitious men, by their own theory discumbered of a conscience, and obliged, by a sense of duty, to provide for their own indulgences, to undertake the task of fitting them for those public duties of life which in a Grecian democracy occupied the whole field of action. And rhetoric, as the main engine of political eminence, they were thoroughly capable of teaching. The habit of disputation, which sent Hippias every year to the Olympic games, to challenge a run upon his pantological budget, and to improvise on all possible questions; just as scholasticism, in the middle ages, sent scholars",
+   "c1s4": "up and down Europe, to post their themes and syllogisms at the gates of universities, had given them a thorough command, not over language alone, but over all the arts of concealing ignorance and misleading weakness which were necessary to a popular demagogue. Language, as the instrument of power over minds; language, as the imperfect medium of communicating ideas, and, therefore, the readiest means of mixing and embezzling them in the transfer; language, as the art of pleasing; language, as the never-failing subject for etymological ingenuity to anatomize; language, again, as the natural transcript of the human mind, and the human mind in that low, vulgar form, in which alone a popular leader or an expediency-philosopher can see it, or wish to see it; language, in all these lights, was to the sophists everything. It was their stock in trade; the nostrum they offered for sale, the ready, unblush-",
+   "c2s1": "ing witness to all their paradoxes. Hence the prominence given in so many of Plato’s dialogues to the subject of language; and especially the unvariable connexion between the practical abuse of rhetoric and metaphysical discussions on the nature of pleasure and of truth. This is also the key to the Cratylus, a dialogue which, by the most singular misconception, has been searched by Greek critics for etymologies, but which is, in reality, a serious extravaganza, to expose the Horne-Tookism of the day, and its connexion with the metaphysics of sophistry. (''British Critic and Quarterly Theological Review'', No 47, p. 31, ''seq.'')—The Protagoras shows that Plato, wholly engrossed with the philosophical topics which he makes Socrates and his interlocutors discuss, troubles himself but lit-",
+   "c2s2": "tle about guarding against anachronisms. In this dialogue Pericles and his two sons are still living, a circumstance which necessarily supposes the era of the piece to have been prior to B.C. 429; and yet, at the same time, we see, in the course of this same dialogue, that the rich Callias has already lost his father Hipponicus. Now we know, from a passage in the orator Andocides, that Hipponicus was killed in the battle of Delium, or B.C. 424. Thus Plato makes Pericles to have died five or six years too late, or Hipponicus five or six years too early. (''Journal des Savans'', 1820, p 678 )—2. Φαῖδρος, ἦ περὶ τοῦ καλοῦ, “''Phædrus, or concerning Beauty.''” This dialogue is a sort of continuation of the preceding. In the Protagoras, Plato shows that the sophists were bad guides to conduct one along the path to virtue, since they were unacquainted with it themselves; and now, in the Phædrus, he characterizes their rhetoric as a futile art. Hænisch,",
+   "c2s3": "however, gives a more general explanation of the object of this dialogue. (''Lysiæ Amatorius'', ''Græce'', ''ed. Hænisch. Præmissa est Commentatio de auctore orationis'', ''utrum Lysiæ sit an Platonis'', ''Lips.'', 1827.) This dialogue was composed, according to Stallbaum, in the fourth year of the 98th Olympiad. (''Stallb.'', ''Disputatio de Platonis vita'', &c., p. 25.) It may be regarded as consisting of two parts, the first of which has a practical, the other a theoretical tendency. In the first of these Plato proves his thesis by an example, namely, by a discourse on love or beauty, composed by Lysias, who had just left the school of the sophists, and to which Socrătes opposes one on the same subject: in the second part, the principles and rules of the sophists are examined. It is in this dialogue that we remark for the first time that blending of the Socratic philosophy with the dogmas of the schools of Ionia, Elea, and Italy, which characterizes the system of Plato. These dogmas are, that of a previous state of existence, the reminiscences of which are the source",
+   "c2s4": "of all our knowledge; that of the immortality of the soul; that of the three virtues, or energies of the soul (Λογιστικόν, Θυμικόν, Ἐπιθυμητικόν). The Phædrus is filled with poetry, and the discourse on Love, put in the mouth of Socrates, is almost a continual parody on Homer. Whether the discourse on Love or Beauty, mentioned in this dialogue, was actually a production of Lysias, is a question which Hænisch has made the subject of a separate dissertation, and for the affirmative of which he gives his suffrage. (Compare ''Böckh'', ''ad Plat. Minoem'', p. 182.—''Van Heusde'', ''Init. Platon.'', vol. 1, p. 101.)—3. Γοργίας, ἢ περὶ Ῥητορικῆς, “''Gorgias, or concerning Rhetoric.''” Rhetoric, which in the Phædrus has been considered as an art,",
+   "c2s5": "is regarded in the Gorgias in a political point of view. Socrates disputes with Gorgias, the rhetor Polus, and Callicles, on the utility of the science under this latter aspect: he represents it as dangerous, because, instead of proposing to itself, as its only object, the triumph of truth, it is mostly employed for the purpose of gaining the suffrages of the multitude.—In this dialogue Plato not only attacks the sophists, whose political influence is depicted as pernicious to the repub-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15299,
+    "output_tokens": 3989,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLATO.||PLATO.}}</noinclude>second class of titles are frequently apt to mislead the casual observer. (''Wolf'', ''ad Sympos.'', p. 35, ''seqq.''—''Ast'', ''ad Repub.'', p. 313.—''Morgenstern'', ''ad Repub.'', p. 29.)—The works of Plato, then, are as follows: 1. Πρωταγόρας, ἢ Σοφισταί, “''Protagoras, or the Sophists.''” This dialogue, a ''chef-d’œuvre'' of Plato, is directed against the sophists, who are described in it as exceedingly unfit either to impart knowledge of virtue to others, or to inspire them with the desire of practising it. Protagoras, one of the most celebrated of this class of philosophers, and who, in the course of the dialogue, is made to appear a model of ''charlatanerie'', had arrived at Athens. A certain Hippocrates, unwilling to lose so favourable an opportunity of receiving instruction, requests Socrates to present him to the sophist. Socrates consents, but first impresses Hippocrates with the propriety of his ascertaining the true nature of the science which this stranger has brought with him, before he ventures to become one of his pupils. They, in consequence, pay a visit to Protagoras, and find him surrounded by a numerous and brilliant auditory. A colloquy thereupon begins between the sophist and Socrates, in which Prodicus and Hippias, friends of the former, also bear a part. The object of Protagoras is to show the possibility of learning virtue as one learns an art or exercise; but the questions put by Socrates embarrass him to such a degree, and the answers he makes from time to time involve him in so many contradictions, that the futility of the pretended science of the sophists becomes fully apparent. No little mistake has been caused by giving to the term “sophist” a wrong etymological signification. It does not mean what is denoted by the word in English, artful and illogical reasoners: the Sophists were the persons who professed ''to make others wise.'' They were the great instructers. Undoubtedly the office they assumed implied their own personal wisdom; and the necessity of maintaining appearances without any real stock of knowledge, coupled with the principle of pleasing without any regard to truth, seduced them into the habits of ingenious trickery which have since been known by their name. But, as Protagoras himself states, it was as the original introducers of a wholly new scheme of education that they took their stand, made their money, and incurred, in no few instances, the odium of political innovators. In this light they were regarded by Plato. Nothing could be more tempting than the condition of the youth of Athens, for clever, conceited, ambitious men, by their own theory discumbered of a conscience, and obliged, by a sense of duty, to provide for their own indulgences, to undertake the task of fitting them for those public duties of life which in a Grecian democracy occupied the whole field of action. And rhetoric, as the main engine of political eminence, they were thoroughly capable of teaching. The habit of disputation, which sent Hippias every year to the Olympic games, to challenge a run upon his pantological budget, and to improvise on all possible questions; just as scholasticism, in the middle ages, sent scholars up and down Europe, to post their themes and syllogisms at the gates of universities, had given them a thorough command, not over language alone, but over all the arts of concealing ignorance and misleading weakness which were necessary to a popular demagogue. Language, as the instrument of power over minds; language, as the imperfect medium of communicating ideas, and, therefore, the readiest means of mixing and embezzling them in the transfer; language, as the art of pleasing; language, as the never-failing subject for etymological ingenuity to anatomize; language, again, as the natural transcript of the human mind, and the human mind in that low, vulgar form, in which alone a popular leader or an expediency-philosopher can see it, or wish to see it; language, in all these lights, was to the sophists everything. It was their stock in trade; the nostrum they offered for sale, the ready, unblushing witness to all their paradoxes. Hence the prominence given in so many of Plato’s dialogues to the subject of language; and especially the unvariable connexion between the practical abuse of rhetoric and metaphysical discussions on the nature of pleasure and of truth. This is also the key to the Cratylus, a dialogue which, by the most singular misconception, has been searched by Greek critics for etymologies, but which is, in reality, a serious extravaganza, to expose the Horne-Tookism of the day, and its connexion with the metaphysics of sophistry. (''British Critic and Quarterly Theological Review'', No 47, p. 31, ''seq.'')—The Protagoras shows that Plato, wholly engrossed with the philosophical topics which he makes Socrates and his interlocutors discuss, troubles himself but little about guarding against anachronisms. In this dialogue Pericles and his two sons are still living, a circumstance which necessarily supposes the era of the piece to have been prior to B.C. 429; and yet, at the same time, we see, in the course of this same dialogue, that the rich Callias has already lost his father Hipponicus. Now we know, from a passage in the orator Andocides, that Hipponicus was killed in the battle of Delium, or B.C. 424. Thus Plato makes Pericles to have died five or six years too late, or Hipponicus five or six years too early. (''Journal des Savans'', 1820, p 678 )—2. Φαῖδρος, ἦ περὶ τοῦ καλοῦ, “''Phædrus, or concerning Beauty.''” This dialogue is a sort of continuation of the preceding. In the Protagoras, Plato shows that the sophists were bad guides to conduct one along the path to virtue, since they were unacquainted with it themselves; and now, in the Phædrus, he characterizes their rhetoric as a futile art. Hænisch, however, gives a more general explanation of the object of this dialogue. (''Lysiæ Amatorius'', ''Græce'', ''ed. Hænisch. Præmissa est Commentatio de auctore orationis'', ''utrum Lysiæ sit an Platonis'', ''Lips.'', 1827.) This dialogue was composed, according to Stallbaum, in the fourth year of the 98th Olympiad. (''Stallb.'', ''Disputatio de Platonis vita'', &c., p. 25.) It may be regarded as consisting of two parts, the first of which has a practical, the other a theoretical tendency. In the first of these Plato proves his thesis by an example, namely, by a discourse on love or beauty, composed by Lysias, who had just left the school of the sophists, and to which Socrătes opposes one on the same subject: in the second part, the principles and rules of the sophists are examined. It is in this dialogue that we remark for the first time that blending of the Socratic philosophy with the dogmas of the schools of Ionia, Elea, and Italy, which characterizes the system of Plato. These dogmas are, that of a previous state of existence, the reminiscences of which are the source of all our knowledge; that of the immortality of the soul; that of the three virtues, or energies of the soul (Λογιστικόν, Θυμικόν, Ἐπιθυμητικόν). The Phædrus is filled with poetry, and the discourse on Love, put in the mouth of Socrates, is almost a continual parody on Homer. Whether the discourse on Love or Beauty, mentioned in this dialogue, was actually a production of Lysias, is a question which Hænisch has made the subject of a separate dissertation, and for the affirmative of which he gives his suffrage. (Compare ''Böckh'', ''ad Plat. Minoem'', p. 182.—''Van Heusde'', ''Init. Platon.'', vol. 1, p. 101.)—3. Γοργίας, ἢ περὶ Ῥητορικῆς, “''Gorgias, or concerning Rhetoric.''” Rhetoric, which in the Phædrus has been considered as an art, is regarded in the Gorgias in a political point of view. Socrates disputes with Gorgias, the rhetor Polus, and Callicles, on the utility of the science under this latter aspect: he represents it as dangerous, because, instead of proposing to itself, as its only object, the triumph of truth, it is mostly employed for the purpose of gaining the suffrages of the multitude.—In this dialogue Plato not only attacks the sophists, whose political influence is depicted as pernicious to the repub-<noinclude><references/></noinclude>"
+}

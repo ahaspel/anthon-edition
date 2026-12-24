@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 1160,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1159",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1159",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1232,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     217,
+     4,
+     2647,
+     182
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     217,
+     179,
+     1445,
+     1183
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     217,
+     1183,
+     1439,
+     1942
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     217,
+     1942,
+     1434,
+     3023
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     217,
+     3023,
+     1431,
+     3878
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     217,
+     3878,
+     1428,
+     4353
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     182,
+     2647,
+     757
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1427,
+     757,
+     2647,
+     1834
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1423,
+     1834,
+     2647,
+     2913
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     2913,
+     2647,
+     3984
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1420,
+     3984,
+     2647,
+     4353
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PTOLEMÆUS.||PTOLEMÆUS.}}",
+   "c1s1": "version into Latin. Another translation was made from the Arabic text into Latin by ''Gerard of Cremona'', an astronomer of the twelfth century, who established himself for some time at Toledo, in order to learn the Arabic language. He did not understand it perfectly, and was therefore unable to translate certain technical terms, which he was consequently compelled to leave in the original language. His classical erudition could not have been very profound, since he was unacquainted with Hipparchus, whom he everywhere calls ''Abrachir'', as the Arabic translator had done.—It was not until the fifteenth century that a manuscript of the original Greek was discovered, from which the astronomer, John Müller, better known by the name of Regiomontanus, made his Latin abridgment. About the same period, George of Trebisond made a Latin translation from this original, but a very unfaithful one.—The Alexandreans called the work of",
+   "c1s2": "Ptolemy which we have just been considering the ''Great Astronomer'', Μέγας ἀστρονόμος, in contradistinction to another collection which they called the ''Little Astronomer'', Μικρὸς ἀστρονόμος, and which was composed of the works of Theodosius of Tripolis; the ''Data'', ''Optics'', ''Catoptrics'', &c., of Euclid; the works of Autolycus, Aristarchus of Samos, Hypsicles, &c.—The best and most useful edition of the Almagest is that of Halma, ''Paris'', 1813–1828, 2 vols. 4to. It contains a new French version, and notes by Delambre.—2. The second work of Ptolemy, as we have arranged it, is the Πρόχειροι Κανόνες. This is a collection of ''Manual Tables'' intended for makers of almanacs, to facilitate their calculations, and which",
+   "c1s3": "are often only extracts from the Almagest. Halma gave the ''editio princeps'' of this work in the first volume of his edition of Theon’s Commentary, which he published in 1822.—3. Τετράβιβλος, ἢ Σύνταξις μαθηματική (“''Tetrabiblus, or Mathematical Syntaxis''”), in four books, consisting of astronomical predictions. It is commonly cited under the title of ''Quadripartitum.'' Some critics consider this work as unworthy of Ptolemy, and supposititious. Proclus has made a paraphrase of it. The latest edition is that of Melancthon, ''Basil'', 1553, 8vo.—4. Καρπός (“''Fruit''”), that is, one hundred astrological propositions collected from the works of Ptolemy. It is usually cited under the title of ''Centum Dicta.'' It is published with the ''Quadripartitum.''—5. Φάσεις ἀπλανῶν ἀστέρων καὶ συναγωγὴ ἐπισημασιῶν (“''Appearances of the fixed stars, and a collection of the things indicated by them''”). This is a species of almanac, giving the rising and setting of the stars, the prognostics of the principal changes of temperature, &c. The work is intended for all cli-",
+   "c1s4": "mates; and, to make it answer this end, and prove useful to all the Greeks spread over the surface of the globe, Ptolemy gives the appearance of the stars for five parallels at once, namely, Syene, Lower Egypt, Rhodes, the Hellespont, and the Pontus Euxinus. The best edition is that of Halma, ''Paris'', 1820, 4to. It was preceded by the edition of Ideler, ''Berol.'', 1819.—6. Περὶ Ἀναλήμματος (“''Of the Analemma''”). The Analemma was a species of sundial, and in this work we have an exposition of the whole gnomonic theory of the Greeks.—7. Ὑπόθεσις τῶν πλανωμένων (“''Hypothesis of the Planets''”). The latest edition is that of Halma, ''Paris'', 1820, 4to.—8. Ἅπλωσις ἐπιφανείας σφαίρας (“''Planisphere''”) This work exists only in an Arabic version, by ''Maslem'', and a Latin translation made from this. It is a treatise on what is called ste-",
+   "c1s5": "reographic projections. The work is probably one of Hipparchus’s. The latest edition is that of Commandinus, from the press of Paulus Manutius, ''Venet.'', 1558, 4to.—9. Ἁρμονικά (“''Elements of Harmony''”), in three books. Ptolemy has the merit of having reduced the thirteen or fifteen tones of the ancients to seven. It is generally supposed, also, that he determined the true relations of certain intervals, and thus ren-",
+   "c2s1": "dered the diatonic octave more conformable to harmony. Some critics, however, are inclined to ascribe this improvement rather to the New-Pythagorean Didymus, whom Ptolemy has frequently criticised, though he obtained from his writings a large portion of his own work. The best edition is that of Wallis, ''Oxon.'', 1682, 4to.—10. Ὀπτικὴ πραγματεία (“''A treatise on Optics''”), cited by Heliodorus of Larissa, and frequently also by the Arabians, but now lost. A Latin translation, from two Arabian MSS.,",
+   "c2s2": "exists in an unedited state in the Royal Library at Paris. It contains, however, only four books of the five which composed the original. In this work Ptolemy gives the most complete idea of astronomic refraction of any writer down to the time of Kepler.—11. Κανὼν Βασιλέων (“''Canon, or Table, of Kings''”), a part, properly, of the Πρόχειροι Κανόνες. This table contains fifty-five reigns, twenty of which belong to kings of Babylon subsequent to Nabonassar, ten to kings of Persia, thirteen to kings of Egypt of the line of the Ptolemies, and the remainder to Roman emperors after the time of Augustus. This canon was not prepared with an historical view, but was intended for astronomers, to facilitate the calculation of intervals of time that may have elapsed between different astronomical observations. As, however, the years of each monarch’s reign are indicated in it with great exactness, it becomes, consequently, of great value and interest in historical chronology. It must be remarked, at the same time, that all the dates of this canon",
+   "c2s3": "are given in Egyptian years, an arrangement very well adapted to the object in view, but productive of some inconvenience for chronology. Thus, for example, the reigns of the Babylonian, Persian, and Roman monarchs, calculated according to the method of their respective countries, ought to be in advance of, or behind, the years numbered in Ptolemy’s canon, by some days, or even months. In the case of the Roman emperors, the difference, in Ptolemy’s time, amounted to forty days, and the variation must have been still more marked as regarded the Babylonian and Persian reigns. The only exact part is that which relates to the line of the Ptolemies. Halma gave the latest edition of this work in 1820, ''Paris'', 4to.—12. Γεωγραφικὴ Ἀφήγησις (“''Geographical Narration'',” or “''System of Geography''”). This work is in eight books, and during nearly fourteen centuries was the only known manual of systematic geography. It still remains for us one of the principal sources whence we derive our information respecting the geography",
+   "c2s4": "of the ancients. Pursuing the plan traced out by Marinus of Tyre, Ptolemy undertook to perfect the labours of that geographer. The map of Marinus and Ptolemy was covered, as it were, with a species of network; the meridians were traced on it for every five degrees; the degrees of latitude were marked by lines running parallel to the equator, and passed through the principal cities, such as Syene, Alexandrea, Rhodes, Byzantium, and, consequently, were at unequal distances from each other. In this network were marked the points, the height of which had been taken according to their true latitude; but, in order to determine their longitude, and the positions, also, of other places, which were only known by the geometric distance, it was necessary to fix the length of a degree on one of the great circles of the globe. Marinus and Ptolemy, without themselves measuring any great distances, took the most accurate measurements existing in their day, and gave 500 stadia as the length of a degree. This was one sixth less than",
+   "c2s5": "the truth, and from this error must necessarily have resulted many faults and erroneous deductions. Ptolemy determined the length, from west to east, of all the known part of the globe, under the parallel of Rhodes, at 72,000 stadia, following geometrical measurements. These 72,000 stadia make, according to his"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14221,
+    "output_tokens": 4043,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PTOLEMÆUS.||PTOLEMÆUS.}}</noinclude>version into Latin. Another translation was made from the Arabic text into Latin by ''Gerard of Cremona'', an astronomer of the twelfth century, who established himself for some time at Toledo, in order to learn the Arabic language. He did not understand it perfectly, and was therefore unable to translate certain technical terms, which he was consequently compelled to leave in the original language. His classical erudition could not have been very profound, since he was unacquainted with Hipparchus, whom he everywhere calls ''Abrachir'', as the Arabic translator had done.—It was not until the fifteenth century that a manuscript of the original Greek was discovered, from which the astronomer, John Müller, better known by the name of Regiomontanus, made his Latin abridgment. About the same period, George of Trebisond made a Latin translation from this original, but a very unfaithful one.—The Alexandreans called the work of Ptolemy which we have just been considering the ''Great Astronomer'', Μέγας ἀστρονόμος, in contradistinction to another collection which they called the ''Little Astronomer'', Μικρὸς ἀστρονόμος, and which was composed of the works of Theodosius of Tripolis; the ''Data'', ''Optics'', ''Catoptrics'', &c., of Euclid; the works of Autolycus, Aristarchus of Samos, Hypsicles, &c.—The best and most useful edition of the Almagest is that of Halma, ''Paris'', 1813–1828, 2 vols. 4to. It contains a new French version, and notes by Delambre.—2. The second work of Ptolemy, as we have arranged it, is the Πρόχειροι Κανόνες. This is a collection of ''Manual Tables'' intended for makers of almanacs, to facilitate their calculations, and which are often only extracts from the Almagest. Halma gave the ''editio princeps'' of this work in the first volume of his edition of Theon’s Commentary, which he published in 1822.—3. Τετράβιβλος, ἢ Σύνταξις μαθηματική (“''Tetrabiblus, or Mathematical Syntaxis''”), in four books, consisting of astronomical predictions. It is commonly cited under the title of ''Quadripartitum.'' Some critics consider this work as unworthy of Ptolemy, and supposititious. Proclus has made a paraphrase of it. The latest edition is that of Melancthon, ''Basil'', 1553, 8vo.—4. Καρπός (“''Fruit''”), that is, one hundred astrological propositions collected from the works of Ptolemy. It is usually cited under the title of ''Centum Dicta.'' It is published with the ''Quadripartitum.''—5. Φάσεις ἀπλανῶν ἀστέρων καὶ συναγωγὴ ἐπισημασιῶν (“''Appearances of the fixed stars, and a collection of the things indicated by them''”). This is a species of almanac, giving the rising and setting of the stars, the prognostics of the principal changes of temperature, &c. The work is intended for all climates; and, to make it answer this end, and prove useful to all the Greeks spread over the surface of the globe, Ptolemy gives the appearance of the stars for five parallels at once, namely, Syene, Lower Egypt, Rhodes, the Hellespont, and the Pontus Euxinus. The best edition is that of Halma, ''Paris'', 1820, 4to. It was preceded by the edition of Ideler, ''Berol.'', 1819.—6. Περὶ Ἀναλήμματος (“''Of the Analemma''”). The Analemma was a species of sundial, and in this work we have an exposition of the whole gnomonic theory of the Greeks.—7. Ὑπόθεσις τῶν πλανωμένων (“''Hypothesis of the Planets''”). The latest edition is that of Halma, ''Paris'', 1820, 4to.—8. Ἅπλωσις ἐπιφανείας σφαίρας (“''Planisphere''”) This work exists only in an Arabic version, by ''Maslem'', and a Latin translation made from this. It is a treatise on what is called stereographic projections. The work is probably one of Hipparchus’s. The latest edition is that of Commandinus, from the press of Paulus Manutius, ''Venet.'', 1558, 4to.—9. Ἁρμονικά (“''Elements of Harmony''”), in three books. Ptolemy has the merit of having reduced the thirteen or fifteen tones of the ancients to seven. It is generally supposed, also, that he determined the true relations of certain intervals, and thus rendered the diatonic octave more conformable to harmony. Some critics, however, are inclined to ascribe this improvement rather to the New-Pythagorean Didymus, whom Ptolemy has frequently criticised, though he obtained from his writings a large portion of his own work. The best edition is that of Wallis, ''Oxon.'', 1682, 4to.—10. Ὀπτικὴ πραγματεία (“''A treatise on Optics''”), cited by Heliodorus of Larissa, and frequently also by the Arabians, but now lost. A Latin translation, from two Arabian MSS., exists in an unedited state in the Royal Library at Paris. It contains, however, only four books of the five which composed the original. In this work Ptolemy gives the most complete idea of astronomic refraction of any writer down to the time of Kepler.—11. Κανὼν Βασιλέων (“''Canon, or Table, of Kings''”), a part, properly, of the Πρόχειροι Κανόνες. This table contains fifty-five reigns, twenty of which belong to kings of Babylon subsequent to Nabonassar, ten to kings of Persia, thirteen to kings of Egypt of the line of the Ptolemies, and the remainder to Roman emperors after the time of Augustus. This canon was not prepared with an historical view, but was intended for astronomers, to facilitate the calculation of intervals of time that may have elapsed between different astronomical observations. As, however, the years of each monarch’s reign are indicated in it with great exactness, it becomes, consequently, of great value and interest in historical chronology. It must be remarked, at the same time, that all the dates of this canon are given in Egyptian years, an arrangement very well adapted to the object in view, but productive of some inconvenience for chronology. Thus, for example, the reigns of the Babylonian, Persian, and Roman monarchs, calculated according to the method of their respective countries, ought to be in advance of, or behind, the years numbered in Ptolemy’s canon, by some days, or even months. In the case of the Roman emperors, the difference, in Ptolemy’s time, amounted to forty days, and the variation must have been still more marked as regarded the Babylonian and Persian reigns. The only exact part is that which relates to the line of the Ptolemies. Halma gave the latest edition of this work in 1820, ''Paris'', 4to.—12. Γεωγραφικὴ Ἀφήγησις (“''Geographical Narration'',” or “''System of Geography''”). This work is in eight books, and during nearly fourteen centuries was the only known manual of systematic geography. It still remains for us one of the principal sources whence we derive our information respecting the geography of the ancients. Pursuing the plan traced out by Marinus of Tyre, Ptolemy undertook to perfect the labours of that geographer. The map of Marinus and Ptolemy was covered, as it were, with a species of network; the meridians were traced on it for every five degrees; the degrees of latitude were marked by lines running parallel to the equator, and passed through the principal cities, such as Syene, Alexandrea, Rhodes, Byzantium, and, consequently, were at unequal distances from each other. In this network were marked the points, the height of which had been taken according to their true latitude; but, in order to determine their longitude, and the positions, also, of other places, which were only known by the geometric distance, it was necessary to fix the length of a degree on one of the great circles of the globe. Marinus and Ptolemy, without themselves measuring any great distances, took the most accurate measurements existing in their day, and gave 500 stadia as the length of a degree. This was one sixth less than the truth, and from this error must necessarily have resulted many faults and erroneous deductions. Ptolemy determined the length, from west to east, of all the known part of the globe, under the parallel of Rhodes, at 72,000 stadia, following geometrical measurements. These 72,000 stadia make, according to his<noinclude><references/></noinclude>"
+}

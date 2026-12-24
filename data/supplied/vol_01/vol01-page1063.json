@@ -1,0 +1,159 @@
+{
+ "volume": 1,
+ "page_number": 1063,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1062",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1062",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1407,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2627,
+     199
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     199,
+     1429,
+     1245
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1245,
+     1426,
+     2329
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2329,
+     1424,
+     3349
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3349,
+     1422,
+     4348
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     197,
+     2627,
+     1297
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1416,
+     1297,
+     2627,
+     2378
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1414,
+     2378,
+     2627,
+     3297
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1413,
+     3297,
+     2627,
+     4348
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PHL||PHS}}",
+   "c1s1": "death of Agathocles. He was the founder of Phintias, a city of Sicily to the east of Gela. (''Vid.'' Phintias I.)\n\n{{sc|Phlegĕthon}}, a river of the lower world, which rolled in waves of fire. Hence its name Φλεγέθων, from φλέγω, “''to burn.''” The god of the stream was fabled by the poets to be the son of Cocytus. (''Stat.'', ''Theb.'', 4, 522.—''Senec.'', ''Thyest.'', 1018.—''Virg.'', ''Æn.'', 6, 264.)\n\n{{sc|Phlegon}}, I. a native of Tralles, in Lydia, one of the Emperor Hadrian’s freedmen. He wrote a species of universal chronicle, commencing with the first Olympiad, since he regarded all that preceded this period as fabulous. In this work he recounted all the events that had taken place in every quarter of the globe, during the four years of each Olympiad. Hence it bore the title of Ὀλυμπιονικῶν καὶ Χρονικῶν συναγωγή (“''A Collection of Olympic Conquerors, and of Events''”). Independently of a fragment, which appears to have formed the introduction to the work, we have",
+   "c1s2": "only remaining of it what relates to the 176th Olympiad. Photius has preserved this for us; and from this it would appear that Phlegon confined himself to a simple enumeration of facts, without taking any trouble about ornament of style, or without accompanying his work with any reflections. Photius, therefore, had good reason, no doubt, to consider its perusal as somewhat fatiguing. The loss of the work, however, is the more to be lamented, since ancient historians in general neglect chronology too much. It was in this work that Phlegon made mention of the famous eclipse of the sun in the eighteenth year of the reign of Tiberius, which, according to him, produced so great an obscurity that the stars were seen at the sixth hour of the day (12 o’clock at noon), and which was accompanied with an earthquake. It was the eclipse that occurred at our Saviour’s crucifixion. (''Euseb.'', ''ap. Syncell.'', p. 325.) Numerous works have appeared in England on this passage of Phlegon, where the eclipse is mentioned. Among these, the following may be",
+   "c1s3": "enumerated: “''Sykes, Dissertation upon the Eclipse mentioned by Phlegon'',” ''London'', 1732, 8vo.—“''The Testimony of Phlegon vindicated'', &c., ''by W. Whiston'',” ''London'', 1732, 8vo. To this work there was a reply by Sykes, to whom Whiston rejoined.—“''Phlegon examined critically and impartially, by John Chapman'',” ''London'', 1743, 8vo, &c.—We have remaining two small works of Phlegon: one, entitled Περὶ θαυμασίων, “''Of wonderful Things'',” containing a collection of most absurd stories, which could only have been made by a man equally destitute of critical acumen and sound judgment; the other treats “''of Persons who have attained to a very advanced old age'' (Περὶ Μακροβίων), and is a dry catalogue of individuals who had reached the age of 100 to 140 years. Phlegon was the author of several other works, which are now lost, such as, “''An Abridgment of the Work on the Olympiads'',” a “''Description of Sicily'',” a treatise “''on Roman Festivals'',” another “''on the most Re-''",
+   "c1s4": "''markable Points of the City of Rome'',” and “''a Life of Hadrian''.” Spartianus informs us, that this biography was believed to have been written by the emperor himself, who borrowed for the purpose the name of his freedman. (''Spart.'', ''Vit. Hadr.'', 15.) Phlegon is thought to have been the author also of a small work, on “''Females distinguished for Skill and Courage in War''” (Γυναῖκες ἐν πολεμικοῖς συνεταὶ καὶ ἀνδρεῖαι), containing short notices of Semiramis, Nitocris, &c. The best editions of Phlegon are, that of Meursius, ''Lugd. Bat.'', 1620, 4to, and that of Franz, ''Hal.'', 1822, 8vo, containing the critical observations of Bast. The latter, however, which is very negligently printed, does not comprehend the work on remarkable women. This last-mentioned production was published by Heeren, in the ''Bibliothek für alte Lit. und Kunst'', Nos. VI. and VII., after a MS. belonging to the Escurial, which was copied by Tychsen,",
+   "c2s1": "and after another copy which was in the Barberini library at Rome, and which Holstenius had made from a Florence MS. (''Schöll'', ''Hist. Lit.'', vol. 4, p. 201, ''seqq.'')—II. One of the four horses of the sun. The name means “the ''Burning'' one” (Φλέγων, from φλέγω, “''to burn''”). (''Ovid'', ''Met.'', 2, 154.) The names of the Sun-god’s steeds are differently given by different poets. (Consult ''Munker'', ''ad Hygin.'', ''fab.'', 183.—''Spanheim'', ''ad Callim.'', ''H. in Del.'', 169.)\n\n{{sc|Phlegra}}, I. the earlier name of the peninsula of Pallene in Thrace (afterward Macedonia). The appellation is derived from φλέγω, “''to burn'',” and the place was fabled to have witnessed the conflict between the gods and the earth-born Titans. The spot most probably had been volcanic at an early period. (''Pind.'', ''Nem.'', 1, 100.—''Schol. et Böckh'', ''ad loc.'')—II. More commonly Phlegræi Campi, a region of Italy, respecting which a tradition was related similar to that in the case of the peninsula of Pallene. (''Vid.'' Phlegra I.) The territory of Italy thus denominated formed part",
+   "c2s2": "of ancient Campania, and appears to have experienced in a very great degree the destructive effects of subterraneous fires. Here we find Mount Vesuvius; the ''Solfaterra'', still smoking, as the poets have pretended, from Jupiter’s thunder; the ''Monte Nuovo'', which was suddenly thrown up from the bowels of the earth on the day of St. Michael’s feast, in the year 1538; the ''Monte Barbara'', formerly Mons Gaurus; the grotto of the Sybil; the noxious and gloomy lakes of Avernus and Acheron, &c. It is not improbable that these objects terrified the Greeks in their first voyages to the coast, and that they were afterward embellished and exaggerated by the fancy and fiction of the poets. (''Plin.'', 3, 5.—''Sil. Ital.'', 8, 540.—''Propert.'', 1, 20, 8.)\n\n{{sc|Phlegy̆æ}} (Φλεγύαι), the followers of Phlegyas, in Bœotia. (''Vid.'' Phlegyas.)\n\n{{sc|Phlegy̆as}}, son of Mars and Chrysogenea, the daughter of Halmus. Pausanias relates (9, 34), that the country about Orchomenus in Bœotia was first possessed by Andreus, the son of the river Peneus,",
+   "c2s3": "who named it from himself Andreïs. He was succeeded by his son Eteocles, who is said to have been the first that sacrificed to the Graces. Eteocles gave a portion of his territory to Halmus, the son of Sisyphus of Corinth, to whose posterity, on Eteocles dying childless, the kingdom came: for Halmus had two daughters, Chrysogenea and Chryse, the former of whom, as we have already said, became by Mars the mother of Phlegyas; the latter bore to Neptune a son named Minyas. Phlegyas obtained the dominion after Eteocles, and named the country Phlegyonitis. He also built a city called Phlegya, into which he collected the bravest warriors of Greece. These separated themselves from the other people of the country, and took to robbing and plundering. They even ventured to assail and burn the temple of Delphi; and Jupiter, on account of their impiety, finally destroyed",
+   "c2s4": "them with lightning and pestilence. A few only escaped to Phocis. (''Keightley’s Mythology'', p. 346.)—The Phlegyans are regarded by Buttmann as belonging to the universal tradition of an impious people being destroyed by fire from heaven. Müller regards the Phlegyans as being the same with the Lapithæ and the military class of the Minyans. Their name probably (Φλεγύαι, from φλέγω, “''to burn''”) gave occasion to the legend of their destruction. (''Keightley'', ''l. c.'')\n\n{{sc|Phlius}}, a small independent republic of the Peloponnesus, adjoining Corinth and Sicyon on the north, Arcadia on the west, and the Nemean and Cleonæan districts of Argolis on the south and southeast. (''Strabo'', 382.) It is sometimes, however, referred to Argolis, since Homer represents it, under the early name of Aræthyrea, as dependant on the kingdom of Mycenæ. (''Il.'', 2, 569.) The remains of the city of Phlius are to be seen not far from ''Agios Giorgios'', on the road"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 15162,
+    "output_tokens": 4664,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PHL||PHS}}</noinclude>death of Agathocles. He was the founder of Phintias, a city of Sicily to the east of Gela. (''Vid.'' Phintias I.)\n\n{{sc|Phlegĕthon}}, a river of the lower world, which rolled in waves of fire. Hence its name Φλεγέθων, from φλέγω, “''to burn.''” The god of the stream was fabled by the poets to be the son of Cocytus. (''Stat.'', ''Theb.'', 4, 522.—''Senec.'', ''Thyest.'', 1018.—''Virg.'', ''Æn.'', 6, 264.)\n\n{{sc|Phlegon}}, I. a native of Tralles, in Lydia, one of the Emperor Hadrian’s freedmen. He wrote a species of universal chronicle, commencing with the first Olympiad, since he regarded all that preceded this period as fabulous. In this work he recounted all the events that had taken place in every quarter of the globe, during the four years of each Olympiad. Hence it bore the title of Ὀλυμπιονικῶν καὶ Χρονικῶν συναγωγή (“''A Collection of Olympic Conquerors, and of Events''”). Independently of a fragment, which appears to have formed the introduction to the work, we have only remaining of it what relates to the 176th Olympiad. Photius has preserved this for us; and from this it would appear that Phlegon confined himself to a simple enumeration of facts, without taking any trouble about ornament of style, or without accompanying his work with any reflections. Photius, therefore, had good reason, no doubt, to consider its perusal as somewhat fatiguing. The loss of the work, however, is the more to be lamented, since ancient historians in general neglect chronology too much. It was in this work that Phlegon made mention of the famous eclipse of the sun in the eighteenth year of the reign of Tiberius, which, according to him, produced so great an obscurity that the stars were seen at the sixth hour of the day (12 o’clock at noon), and which was accompanied with an earthquake. It was the eclipse that occurred at our Saviour’s crucifixion. (''Euseb.'', ''ap. Syncell.'', p. 325.) Numerous works have appeared in England on this passage of Phlegon, where the eclipse is mentioned. Among these, the following may be enumerated: “''Sykes, Dissertation upon the Eclipse mentioned by Phlegon'',” ''London'', 1732, 8vo.—“''The Testimony of Phlegon vindicated'', &c., ''by W. Whiston'',” ''London'', 1732, 8vo. To this work there was a reply by Sykes, to whom Whiston rejoined.—“''Phlegon examined critically and impartially, by John Chapman'',” ''London'', 1743, 8vo, &c.—We have remaining two small works of Phlegon: one, entitled Περὶ θαυμασίων, “''Of wonderful Things'',” containing a collection of most absurd stories, which could only have been made by a man equally destitute of critical acumen and sound judgment; the other treats “''of Persons who have attained to a very advanced old age'' (Περὶ Μακροβίων), and is a dry catalogue of individuals who had reached the age of 100 to 140 years. Phlegon was the author of several other works, which are now lost, such as, “''An Abridgment of the Work on the Olympiads'',” a “''Description of Sicily'',” a treatise “''on Roman Festivals'',” another “''on the most Remarkable Points of the City of Rome'',” and “''a Life of Hadrian''.” Spartianus informs us, that this biography was believed to have been written by the emperor himself, who borrowed for the purpose the name of his freedman. (''Spart.'', ''Vit. Hadr.'', 15.) Phlegon is thought to have been the author also of a small work, on “''Females distinguished for Skill and Courage in War''” (Γυναῖκες ἐν πολεμικοῖς συνεταὶ καὶ ἀνδρεῖαι), containing short notices of Semiramis, Nitocris, &c. The best editions of Phlegon are, that of Meursius, ''Lugd. Bat.'', 1620, 4to, and that of Franz, ''Hal.'', 1822, 8vo, containing the critical observations of Bast. The latter, however, which is very negligently printed, does not comprehend the work on remarkable women. This last-mentioned production was published by Heeren, in the ''Bibliothek für alte Lit. und Kunst'', Nos. VI. and VII., after a MS. belonging to the Escurial, which was copied by Tychsen, and after another copy which was in the Barberini library at Rome, and which Holstenius had made from a Florence MS. (''Schöll'', ''Hist. Lit.'', vol. 4, p. 201, ''seqq.'')—II. One of the four horses of the sun. The name means “the ''Burning'' one” (Φλέγων, from φλέγω, “''to burn''”). (''Ovid'', ''Met.'', 2, 154.) The names of the Sun-god’s steeds are differently given by different poets. (Consult ''Munker'', ''ad Hygin.'', ''fab.'', 183.—''Spanheim'', ''ad Callim.'', ''H. in Del.'', 169.)\n\n{{sc|Phlegra}}, I. the earlier name of the peninsula of Pallene in Thrace (afterward Macedonia). The appellation is derived from φλέγω, “''to burn'',” and the place was fabled to have witnessed the conflict between the gods and the earth-born Titans. The spot most probably had been volcanic at an early period. (''Pind.'', ''Nem.'', 1, 100.—''Schol. et Böckh'', ''ad loc.'')—II. More commonly Phlegræi Campi, a region of Italy, respecting which a tradition was related similar to that in the case of the peninsula of Pallene. (''Vid.'' Phlegra I.) The territory of Italy thus denominated formed part of ancient Campania, and appears to have experienced in a very great degree the destructive effects of subterraneous fires. Here we find Mount Vesuvius; the ''Solfaterra'', still smoking, as the poets have pretended, from Jupiter’s thunder; the ''Monte Nuovo'', which was suddenly thrown up from the bowels of the earth on the day of St. Michael’s feast, in the year 1538; the ''Monte Barbara'', formerly Mons Gaurus; the grotto of the Sybil; the noxious and gloomy lakes of Avernus and Acheron, &c. It is not improbable that these objects terrified the Greeks in their first voyages to the coast, and that they were afterward embellished and exaggerated by the fancy and fiction of the poets. (''Plin.'', 3, 5.—''Sil. Ital.'', 8, 540.—''Propert.'', 1, 20, 8.)\n\n{{sc|Phlegy̆æ}} (Φλεγύαι), the followers of Phlegyas, in Bœotia. (''Vid.'' Phlegyas.)\n\n{{sc|Phlegy̆as}}, son of Mars and Chrysogenea, the daughter of Halmus. Pausanias relates (9, 34), that the country about Orchomenus in Bœotia was first possessed by Andreus, the son of the river Peneus, who named it from himself Andreïs. He was succeeded by his son Eteocles, who is said to have been the first that sacrificed to the Graces. Eteocles gave a portion of his territory to Halmus, the son of Sisyphus of Corinth, to whose posterity, on Eteocles dying childless, the kingdom came: for Halmus had two daughters, Chrysogenea and Chryse, the former of whom, as we have already said, became by Mars the mother of Phlegyas; the latter bore to Neptune a son named Minyas. Phlegyas obtained the dominion after Eteocles, and named the country Phlegyonitis. He also built a city called Phlegya, into which he collected the bravest warriors of Greece. These separated themselves from the other people of the country, and took to robbing and plundering. They even ventured to assail and burn the temple of Delphi; and Jupiter, on account of their impiety, finally destroyed them with lightning and pestilence. A few only escaped to Phocis. (''Keightley’s Mythology'', p. 346.)—The Phlegyans are regarded by Buttmann as belonging to the universal tradition of an impious people being destroyed by fire from heaven. Müller regards the Phlegyans as being the same with the Lapithæ and the military class of the Minyans. Their name probably (Φλεγύαι, from φλέγω, “''to burn''”) gave occasion to the legend of their destruction. (''Keightley'', ''l. c.'')\n\n{{sc|Phlius}}, a small independent republic of the Peloponnesus, adjoining Corinth and Sicyon on the north, Arcadia on the west, and the Nemean and Cleonæan districts of Argolis on the south and southeast. (''Strabo'', 382.) It is sometimes, however, referred to Argolis, since Homer represents it, under the early name of Aræthyrea, as dependant on the kingdom of Mycenæ. (''Il.'', 2, 569.) The remains of the city of Phlius are to be seen not far from ''Agios Giorgios'', on the road<noinclude><references/></noinclude>"
+}

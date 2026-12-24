@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1447,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1446",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1446",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1361,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2552,
+     220
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     213,
+     1354,
+     1311
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1311,
+     1355,
+     2171
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2171,
+     1351,
+     3185
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3185,
+     1343,
+     3453
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3453,
+     1340,
+     4306
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1342,
+     220,
+     2552,
+     1310
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1341,
+     1310,
+     2552,
+     2380
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     2380,
+     2552,
+     3389
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     3389,
+     2552,
+     4306
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||SUPPLEMENT.|1429}}",
+   "c1s1": "Jason in the sanctuary of Juno, at Corinth. (''Diod.'', 4, 54, 55.)—III. An Athenian comic poet, apparently a contemporary of Æschylus. One of his pieces is supposed to have been the Κολυμβῶσαι (the Female Swimmers). His works were greatly admired by Tynnichus, a younger contemporary of Æschylus. There was a tragic writer of the same name, a native of Megara, mentioned by Suidas. (''Meineke'', ''Hist. Crit. Comicorum Græc.'', p. 481.—''Suid.'', ''s. v.'' Ἀλκιμένης and Ἀλκμάν.)\n\n{{sc|Alcĭmus}} (Ἄλκιμος), I. also called Jacimus, or Joachim (Ἰάκειμος), one of the Jewish priests who espoused the Syrian cause. He was made high-priest by Demetrius, about B.C. 161, and was installed in his office by the help of a Syrian army. In consequence of his cruelties he was expelled by the Jews, and obliged to fly to Antioch, but was restored by the help of another Syrian army. He continued in his office, under the protection of the Syrians, till his death, which happened suddenly (B.C. 159), while",
+   "c1s2": "he was pulling down the wall of the temple that divided the court of the Gentiles from that of the Israelites. (''Joseph.'', ''Ant. Jud.'', 12, 9, § 7.—1 ''Maccab.'', 7, 9.)—II. A Greek rhetorician, whom Diogenes Laertius (2, 114) calls the most distinguished of all Greek rhetoricians, flourished about B.C. 300. It is not certain whether he is the same as the Alcimus to whom Diogenes, in another passage (3, 9), ascribes a work πρὸς Ἀμύνταν. Athenæus in several places speaks of a Sicilian Alcimus, who appears to have been the author of a great historical work, parts of which are referred to under the names of Ἰταλικά and Σικελικά. But whether he was the same as the rhetorician Alcimus, cannot be determined. (''Athen.'', 10, p. 441; 12, p. 519; 7, p. 322.)—III. ({{sc|Avitus}}) {{sc|Alethius}}, the writer of seven short poems in",
+   "c1s3": "the Latin Anthology, whom Wernsdorf has shown (''Poët. Lat. Min.'', vol. 6, p. 26, &c.) to be the same person as Alcimus, the rhetorician in Aquitania in Gaul, who is spoken of in terms of high praise by Sidonius Apollinaris (''Epist.'', 8, 11; 5, 10) and Ausonius (''Profess. Burdigal.'', 2). His date is determined by Hieronymus in his Chronicon, who says that Alcimus and Delphidius taught in Aquitania in A.D. 360. His poems are superior to most of his time. They are printed by Meier in his “Anthologia Latina,” ep. 254–260, and by Wernsdorf, vol. 6, p. 194, &c.\n\n{{sc|Alcīnŏus}} (Ἀλκίνους), II. a Platonic philosopher, who probably lived under the Cæsars. Nothing is known of his personal history, but a work entitled Ἐπιτομὴ τῶν Πλάτωνος δογμάτων, containing an analysis of the Platonic philosophy, as it was set forth by late writers, has been preserved. The treatise is written rather in the manner of Aristo-",
+   "c1s4": "tle than of Plato, and the author has not hesitated to introduce any of the views of other philosophers which seemed to add to the completeness of the system. Thus the parts of the syllogism (c. 6), the doctrine of the mean and of the ἕξεις and ἐνεργεῖαι",
+   "c1s5": "(c. 2, 8), are attributed to Plato, as well as the division of philosophy which was common to the Peripatetics and Stoics. It was impossible from the writings of Plato to get a system complete in its parts, and hence the temptation of later writers, who sought for system, to join Plato and Aristotle, without perceiving the inconsistency of the union, while everything which suited their purpose was fearlessly ascribed to the founder of their own sect. In the treatise of Alcinous, however, there are still traces of the spirit of Plato, however low an idea he gives of his own philosophical talent. He held the world and its animating soul to be eternal. This soul of the universe (ἡ ψυχὴ τοῦ κόσμου) was not created by God, but, to use the image of Alcinous, it was awakened by him as from a profound sleep,",
+   "c2s1": "and turned towards himself, “that it might look out upon intellectual things (c. 14), and receive forms and ideas from the divine mind.” It was the first of a succession of intermediate beings between God and man. The ἰδέαι proceeded immediately from the mind of God, and were the highest object of our intellect; the “form” of matter, the types of sensible things, having a real being in themselves (c. 9). He differed from the earlier Platonists in confining the ἰδέαι to general laws: it seemed an unworthy notion that God could conceive an ἰδέα of things artificial or unnatural, or of individuals or particulars, or of anything relative. He seems to have aimed at harmonizing the views of Plato and Aristotle on the ἰδέαι, as he distinguished them from the εἴδη, forms of things which, he allowed, were inseparable: a view which seems necessarily connected with the doctrine of the eternity and self-existence of matter. God, the first founder of the ἰδέαι, could not be known as he is: it is but a faint notion of",
+   "c2s2": "him we obtain from negations and analogies: his nature is equally beyond our power of expression or conception. Below him are a series of beings (δαίμονες), who superintend the production of all living things, and hold intercourse with men. The human soul passes through various transmigrations, thus connecting the series with the lower classes of being, until it is finally purified and rendered acceptable to God. It will be seen that his system was a compound of Plato and Aristotle, with some parts borrowed from the East, and perhaps derived from a study of the Pythagorean system. (''Ritter'', ''Geschichte der Philosophie'', 4, p. 243.) Alcinous first appeared in the Latin version of Pietro Balbi, which was published at Rome, with Apuleius, 1469, fol. The Greek text was printed in the Aldine edition of Apuleius, 1521, 8vo. Another edition is that of Fell, Oxford, 1667. The best, however, is that of J. H. Fischer, Leipzig, 1783, 8vo. It was translated into French by J. J. Combes-Dounous, Paris,",
+   "c2s3": "1800, 8vo, and into English by Stanley, in his History of Philosophy.\n\n¶\n\n{{sc|Alcis}} (Ἄλκις), that is, the Strong, I. a surname of Athena, under which she was worshipped in Macedonia. (''Liv.'', 42, 51.)—II. A deity among the Naharvali, an ancient German tribe. (''Tacit.'', ''Germ.'', 43.) Grimm (''Deutsche Mythol.'', p. 39) considers Alcis in the passage of Tacitus to be the genitive of Alx, which, according to him, signifies a sacred grove, and is connected with the Greek ἄλσος. Another Alcis occurs in Apollodorus, 2, 1, § 5.\n\n{{sc|Alcmæon}} (Ἀλκμαίων) V. one of the most eminent natural philosophers of antiquity, was a native of Crotona, in Magna Græcia. His father’s name was Pirithus, and he is said to have been a pupil of Pythagoras, and must, therefore, have lived in the latter half of the sixth century before Christ. (''Diog. Laërt.'', 8, 83.) Nothing more is known of the events of his life. His most celebrated anatomical discov-",
+   "c2s4": "ery has been noticed in the ''Dict. of Ant.'', p. 772, a; but whether his knowledge in this branch of science was derived from the dissection of animals or of human bodies is a disputed question, which it is difficult to decide. Chalcidius, on whose authority the fact rests, merely says (''Comment. in Plat.'', “''Tim.'',” p. 368, ''ed. Fabr.''), “qui primus exsectionem aggredi est ausus,” and the word ''exsectio'' would apply equally well to either case. He is said also (''Diog. Laërt.'', ''l. c.''—''Clemens Alexandr.'', ''Strom.'', 1, p. 308) to have been the first person who wrote on natural philosophy (φυσικὸν λόγον), and to have invented fables (''fabulas: Isid.'', ''Orig.'', 1, 39). He also wrote several other medical and philosophical works, of which nothing but the titles and a few fragments have been preserved by Stobæus (''Eclog. Phys.''), Plutarch (''De Phys. Philos. Decr.''), and Galen (''His-''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14763,
+    "output_tokens": 4622,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||SUPPLEMENT.|1429}}</noinclude>Jason in the sanctuary of Juno, at Corinth. (''Diod.'', 4, 54, 55.)—III. An Athenian comic poet, apparently a contemporary of Æschylus. One of his pieces is supposed to have been the Κολυμβῶσαι (the Female Swimmers). His works were greatly admired by Tynnichus, a younger contemporary of Æschylus. There was a tragic writer of the same name, a native of Megara, mentioned by Suidas. (''Meineke'', ''Hist. Crit. Comicorum Græc.'', p. 481.—''Suid.'', ''s. v.'' Ἀλκιμένης and Ἀλκμάν.)\n\n{{sc|Alcĭmus}} (Ἄλκιμος), I. also called Jacimus, or Joachim (Ἰάκειμος), one of the Jewish priests who espoused the Syrian cause. He was made high-priest by Demetrius, about B.C. 161, and was installed in his office by the help of a Syrian army. In consequence of his cruelties he was expelled by the Jews, and obliged to fly to Antioch, but was restored by the help of another Syrian army. He continued in his office, under the protection of the Syrians, till his death, which happened suddenly (B.C. 159), while he was pulling down the wall of the temple that divided the court of the Gentiles from that of the Israelites. (''Joseph.'', ''Ant. Jud.'', 12, 9, § 7.—1 ''Maccab.'', 7, 9.)—II. A Greek rhetorician, whom Diogenes Laertius (2, 114) calls the most distinguished of all Greek rhetoricians, flourished about B.C. 300. It is not certain whether he is the same as the Alcimus to whom Diogenes, in another passage (3, 9), ascribes a work πρὸς Ἀμύνταν. Athenæus in several places speaks of a Sicilian Alcimus, who appears to have been the author of a great historical work, parts of which are referred to under the names of Ἰταλικά and Σικελικά. But whether he was the same as the rhetorician Alcimus, cannot be determined. (''Athen.'', 10, p. 441; 12, p. 519; 7, p. 322.)—III. ({{sc|Avitus}}) {{sc|Alethius}}, the writer of seven short poems in the Latin Anthology, whom Wernsdorf has shown (''Poët. Lat. Min.'', vol. 6, p. 26, &c.) to be the same person as Alcimus, the rhetorician in Aquitania in Gaul, who is spoken of in terms of high praise by Sidonius Apollinaris (''Epist.'', 8, 11; 5, 10) and Ausonius (''Profess. Burdigal.'', 2). His date is determined by Hieronymus in his Chronicon, who says that Alcimus and Delphidius taught in Aquitania in A.D. 360. His poems are superior to most of his time. They are printed by Meier in his “Anthologia Latina,” ep. 254–260, and by Wernsdorf, vol. 6, p. 194, &c.\n\n{{sc|Alcīnŏus}} (Ἀλκίνους), II. a Platonic philosopher, who probably lived under the Cæsars. Nothing is known of his personal history, but a work entitled Ἐπιτομὴ τῶν Πλάτωνος δογμάτων, containing an analysis of the Platonic philosophy, as it was set forth by late writers, has been preserved. The treatise is written rather in the manner of Aristotle than of Plato, and the author has not hesitated to introduce any of the views of other philosophers which seemed to add to the completeness of the system. Thus the parts of the syllogism (c. 6), the doctrine of the mean and of the ἕξεις and ἐνεργεῖαι (c. 2, 8), are attributed to Plato, as well as the division of philosophy which was common to the Peripatetics and Stoics. It was impossible from the writings of Plato to get a system complete in its parts, and hence the temptation of later writers, who sought for system, to join Plato and Aristotle, without perceiving the inconsistency of the union, while everything which suited their purpose was fearlessly ascribed to the founder of their own sect. In the treatise of Alcinous, however, there are still traces of the spirit of Plato, however low an idea he gives of his own philosophical talent. He held the world and its animating soul to be eternal. This soul of the universe (ἡ ψυχὴ τοῦ κόσμου) was not created by God, but, to use the image of Alcinous, it was awakened by him as from a profound sleep, and turned towards himself, “that it might look out upon intellectual things (c. 14), and receive forms and ideas from the divine mind.” It was the first of a succession of intermediate beings between God and man. The ἰδέαι proceeded immediately from the mind of God, and were the highest object of our intellect; the “form” of matter, the types of sensible things, having a real being in themselves (c. 9). He differed from the earlier Platonists in confining the ἰδέαι to general laws: it seemed an unworthy notion that God could conceive an ἰδέα of things artificial or unnatural, or of individuals or particulars, or of anything relative. He seems to have aimed at harmonizing the views of Plato and Aristotle on the ἰδέαι, as he distinguished them from the εἴδη, forms of things which, he allowed, were inseparable: a view which seems necessarily connected with the doctrine of the eternity and self-existence of matter. God, the first founder of the ἰδέαι, could not be known as he is: it is but a faint notion of him we obtain from negations and analogies: his nature is equally beyond our power of expression or conception. Below him are a series of beings (δαίμονες), who superintend the production of all living things, and hold intercourse with men. The human soul passes through various transmigrations, thus connecting the series with the lower classes of being, until it is finally purified and rendered acceptable to God. It will be seen that his system was a compound of Plato and Aristotle, with some parts borrowed from the East, and perhaps derived from a study of the Pythagorean system. (''Ritter'', ''Geschichte der Philosophie'', 4, p. 243.) Alcinous first appeared in the Latin version of Pietro Balbi, which was published at Rome, with Apuleius, 1469, fol. The Greek text was printed in the Aldine edition of Apuleius, 1521, 8vo. Another edition is that of Fell, Oxford, 1667. The best, however, is that of J. H. Fischer, Leipzig, 1783, 8vo. It was translated into French by J. J. Combes-Dounous, Paris, 1800, 8vo, and into English by Stanley, in his History of Philosophy.\n\n{{sc|Alcis}} (Ἄλκις), that is, the Strong, I. a surname of Athena, under which she was worshipped in Macedonia. (''Liv.'', 42, 51.)—II. A deity among the Naharvali, an ancient German tribe. (''Tacit.'', ''Germ.'', 43.) Grimm (''Deutsche Mythol.'', p. 39) considers Alcis in the passage of Tacitus to be the genitive of Alx, which, according to him, signifies a sacred grove, and is connected with the Greek ἄλσος. Another Alcis occurs in Apollodorus, 2, 1, § 5.\n\n{{sc|Alcmæon}} (Ἀλκμαίων) V. one of the most eminent natural philosophers of antiquity, was a native of Crotona, in Magna Græcia. His father’s name was Pirithus, and he is said to have been a pupil of Pythagoras, and must, therefore, have lived in the latter half of the sixth century before Christ. (''Diog. Laërt.'', 8, 83.) Nothing more is known of the events of his life. His most celebrated anatomical discovery has been noticed in the ''Dict. of Ant.'', p. 772, a; but whether his knowledge in this branch of science was derived from the dissection of animals or of human bodies is a disputed question, which it is difficult to decide. Chalcidius, on whose authority the fact rests, merely says (''Comment. in Plat.'', “''Tim.'',” p. 368, ''ed. Fabr.''), “qui primus exsectionem aggredi est ausus,” and the word ''exsectio'' would apply equally well to either case. He is said also (''Diog. Laërt.'', ''l. c.''—''Clemens Alexandr.'', ''Strom.'', 1, p. 308) to have been the first person who wrote on natural philosophy (φυσικὸν λόγον), and to have invented fables (''fabulas: Isid.'', ''Orig.'', 1, 39). He also wrote several other medical and philosophical works, of which nothing but the titles and a few fragments have been preserved by Stobæus (''Eclog. Phys.''), Plutarch (''De Phys. Philos. Decr.''), and Galen (''His-''<noinclude><references/></noinclude>"
+}

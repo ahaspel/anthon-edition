@@ -1,0 +1,216 @@
+{
+ "volume": 1,
+ "page_number": 11,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n10",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n10",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1428,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2660,
+     407
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     403,
+     992,
+     581
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     992,
+     407,
+     2660,
+     581
+    ]
+   },
+   {
+    "name": "c0s1",
+    "kind": "text",
+    "column": 0,
+    "box": [
+     0,
+     581,
+     2660,
+     706
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     706,
+     1449,
+     1741
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1741,
+     1448,
+     2690
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2690,
+     1446,
+     3683
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3683,
+     1445,
+     4303
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1441,
+     706,
+     2660,
+     1449
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1438,
+     1449,
+     2660,
+     2451
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     2451,
+     2660,
+     3405
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1435,
+     3405,
+     2660,
+     4303
+    ]
+   }
+  ],
+  "readings": {
+   "head": "",
+   "c1s1": "{{c|LIST OF WORKS,}}",
+   "c2s1": "{{c|EXCLUSIVE OF THE CLASSICS,}}",
+   "c0s1": "{{c|'''FORMING PART OF THE AUTHOR’S PRIVATE COLLECTION, AND WHICH HAVE BEEN CONSULTED FOR THE PURPOSES OF THE PRESENT EDITION.'''}}",
+   "c1s2": "¶\n{{c|A.}}\n\nAbulfedæ Descriptio Ægypti, Arabice et Latine, ed. Michaelis, Götting., 1776, 8vo.\n\nAckerman, Numismatic Manual, Lond., 1840, 8vo.\n\nAdagia Veterum, Antv., 1629, fol.\n\nAdelon, Physiologie de l’Homme, 3 vols. 8vo, Paris, 1829.\n\nAdelung, Glossarium mediæ et infimæ Latinitatis, 6 vols. 8vo, Halæ, 1772–84.\n\n———, Mithridates, oder allgemeine Sprachenkunde, 4 vols. 8vo, Berlin, 1806–17.\n\nAdrichomius, Theatrum Terræ Sanctæ, Col. Agripp., 1628, fol.\n\nAhmedis Arabsiadæ Vitæ et rerum gestarum Timuri, &c., Historia, Lugd. Bat., 1636.\n\nAlphabetum Brammhanicum, seu Indostanum, Universitatis Kasi, 12mo, Romæ, Congr. de Propag. Fid., 1771.\n\nAlphabeta Indica, id est, Granthamicum seu Samscrdamico-Malabaricum, Indostanum sive Vanarense, Na-",
+   "c1s3": "garicum Vulgare et Talinganicum, 12mo, Romæ, Congr. de Propag. Fid., 1791.\n\nAlphabetum Barmanorum, seu regni Avensis, 12mo, Romæ, Congr. de Propag. Fid., 1787.\n\nAlphabetum Tangutanum sive Tibetanum, 12mo, Romæ, Congr. de Propag. Fid., 1773.\n\nAlphabetum Æthiopicum, sive Gheer et Ampharicum, 12mo, Romæ, Congr. de Propag. Fid., 1789.\n\nAlphabetum Coptum, 12mo, Romæ, Congr. de Propag. Fid.\n\nAlphabetum Persicum, 12mo, Romæ, Congr. de Propag. Fid., 1783.\n\nAmerican Quarterly Review.\n\nArndt, Ueber den Ursprung der Europäischen Sprachen, 8vo, Frankfurt, 1827.\n\nArnold’s History of Rome, Lond., 1838, 1st vol. 8vo.\n\nArundell, Visit to the Seven Churches of Asia, 8vo, London, 1828.\n\n———, Discoveries in Asia Minor, Lond., 1834, 2 vols. 8vo.",
+   "c1s4": "¶\nAsiatic Researches, 5 vols. 4to, London, 1799.\n\nAst, Grundriss der Philologie, 8vo, Landshut, 1808.\n\n—, Platon’s Leben und Schriften, 8vo, Lips., 1816.\n\nAttisches Museum, 7 vols. 8vo, Zurich (Neues Att. Mus., 3 vols.).\n\nAurelius, De Cognominibus Deorum, 12mo, Franq., 1696.\n\n{{c|B.}}\n\nBähr, Geschichte der Römischen Literatur, 2 vols. 8vo, Carlsruhe, 1832–6.\n\nBailly, Lettres sur l’Atlantide de Platon, &c., 8vo, Paris, 1779.\n\n——, Lettres sur l’Origine des Sciences, 8vo, Paris, 1777.\n\nBalbi, Atlas Ethnographique du Globe, fol., Paris, 1826.\n\n——, Introduction a l’Atlas Ethnographique, 8vo, Paris, 1826.\n\n——, Abrégé de Géographie, 8vo, Paris, 1833.\n\nBalduinus de Calceo Antiquo, 12mo, Lips., 1733.\n\nBanier, Mythology of the Ancients, 4 vols. 8vo, London, 1739.",
+   "c1s5": "¶\nBarailon, Recherches sur plusieurs Monumens Celtiques et Romains, Paris, 1808, 8vo.\n\nBarth, Ueber die Druiden der Kelten, 8vo, Erlang., 1816.\n\nBarthelemy, Voyage du jeune Anacharsis, 7 vols. 8vo, Paris, 1810.\n\nBayle, Historical and Critical Dictionary (Eng. trans.), fol., 10 vols., 1734–41.\n\nBeaufort, Uncertainty of early Roman History, 12mo, London, 1740.\n\nBeck, Allgemeines Repertorium, 8vo, 15 vols., 1828–33.\n\nBeckmann, History of Inventions and Discoveries, 4 vols. 8vo, London, 1814.\n\nBell, Pantheon, 4to, 2 vols., London, 1790.",
+   "c2s2": "¶\nBeloe, Anecdotes of Literature, 6 vols. 8vo, Lond., 1814\n\nBentley, Dissertation on the Epistles of Phalaris, &c., edited by Dyce, 2 vols. 8vo, London, 1836.\n\n———, Life of, by Monk, 4to, London, 1830.\n\nBerlier, Precis Historique de l’ancienne Gaul, 8vo, Bruxelles, 1822.\n\nBerwick, Life of Scipio Africanus, 12mo, London, 1817.\n\nBibliotheca Critica, 3 vols. 8vo, Amstelod., 1779–1808.\n\nBibliotheca Critica Nova, 5 vols. 8vo, Lugd. Bat., 1825-30.\n\nBilhon, Du Gouvernement des Romaines, 8vo, Paris, 1807.",
+   "c2s3": "¶\n——, Principes D’Administration et D’Economie Politique, des Anciens Peuples, 8vo, Paris, 1819.\n\nBiographie Universelle, Ancienne et Moderne, 52 vols. 8vo, 1811–28.\n\nBischoff und Möller, Wörterbuch der Geographie, 8vo, Gotha, 1829.\n\nBlair, Enquiry into the State of Slavery among the Romans, 12mo, Edinburgh, 1833.\n\nBlondell, Des Sibylles, &c., 4to, Charenton, 1649.\n\nBlum, Einleitung in Rom’s alte Geschichte, 12mo, Berlin, 1828.\n\nBlume, Iter Italicum, 12mo, 2 vols., Berlin, 1824.\n\nBobrik, Geographie des Herodot, 8vo, Königsberg, 1838, nebst einem Atlasse von zehn Karten, fol.\n\nBochart, Opera Omnia, fol., 2 vols., Lugd. Bat., 1692.\n\nBöckh, Corpus Inscriptionum Græcarum, fol., Berol., 1825.\n\n——, Die Staatshaushaltung der Athener, 2 vols. 8vo, Berlin, 1817.\n\n——, Public Economy of Athens, 2 vols. 8vo, London, 1828.",
+   "c2s4": "¶\n——, Metrologische Untersuchungen über Gewichte, Münzfüsse, und Masse des Alterthums, 8vo, Berlin, 1838.\n\nBode, G. H., Geschichte der Hellenischen Dichtkunst, 3 vols. 8vo, Leipzig, 1838–9.\n\n——, Quæstiones de antiquissima carminum Orphicorum ætate, &c., 4to, Gottingæ, 1838, 2d edit.\n\nBöhmen, Heidnische Opferplätze, 8vo, Prague, 1836.\n\nBöttiger, C. A., Archæologie und Kunst, vol. 1, 8vo, Breslau, 1828.\n\n———, ——, Andeutungen, &c., über Archæologie, 8vo, Dresden, 1806.\n\n———, ——, Sabina, oder Morgenszenen im Putzzimmer einer reichen Römerin, 12mo, 2 vols., 1806.\n\n———, ——, Amalthea, oder Museum der Kunst mythologie, &c., 8vo, 3 vols., Lips., 1820–5.\n\n———, ——, Ideen zur Kunst-mythologie, 8vo, Dresden, 1826.\n\n———, W., Geschichte der Carthager, 8vo, Berlin, 1827.\n\nBohlen, Das alte Indien, mit besonderer Rücksicht auf",
+   "c2s5": "Ægypten, 8vo, 2 vols., Königsb., 1830.\n\nBondelmonti, Insulæ Archipelagi, ed. De Sinner, 8vo, Lips., 1824.\n\nBonucci, Pompei descritta, 8vo, Napoli, 1827.\n\nBopp, Vergleichende Grammatik des Sanskrit, Zend, Griech., Latein., Litthau., Altslawisch., Gothischen, und Deutschen, 3 pts., 4to, Berlin, 1833–7.\n\nBouillet, Dictionnaire Classique de l’Antiquité, 2 vols. 8vo, 1826.\n\nBraunschweig, Geschichte des politischen Lebens im Alterthume, &c., vol. 1, 8vo, Hamburg, 1830.\n\nBredow, Handbuch der alten Geschichte, 8vo, Altona, 1816.\n\nBrouerius, De Adorationibus, Amstelod., 1713.\n\nBrucker, Historia Critica Philosophiæ, 4to, 6 vols., Lips., 1767.\n\nBrunet, Manuel du Libraire, 4 vols. 8vo, Bruxelles, 1838.\n\nBryant, Dissertation concerning the War of Troy, 4to, London, 1799."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    726,
+    281,
+    1967,
+    511
+   ],
+   [
+    233,
+    583,
+    2665,
+    709
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    2,
+    3
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 50,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15249,
+    "output_tokens": 6040,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" /></noinclude>{{c|LIST OF WORKS, EXCLUSIVE OF THE CLASSICS,}}\n\n{{c|'''FORMING PART OF THE AUTHOR’S PRIVATE COLLECTION, AND WHICH HAVE BEEN CONSULTED FOR THE PURPOSES OF THE PRESENT EDITION.'''}}\n\n{{c|A.}}\n\nAbulfedæ Descriptio Ægypti, Arabice et Latine, ed. Michaelis, Götting., 1776, 8vo.\n\nAckerman, Numismatic Manual, Lond., 1840, 8vo.\n\nAdagia Veterum, Antv., 1629, fol.\n\nAdelon, Physiologie de l’Homme, 3 vols. 8vo, Paris, 1829.\n\nAdelung, Glossarium mediæ et infimæ Latinitatis, 6 vols. 8vo, Halæ, 1772–84.\n\n———, Mithridates, oder allgemeine Sprachenkunde, 4 vols. 8vo, Berlin, 1806–17.\n\nAdrichomius, Theatrum Terræ Sanctæ, Col. Agripp., 1628, fol.\n\nAhmedis Arabsiadæ Vitæ et rerum gestarum Timuri, &c., Historia, Lugd. Bat., 1636.\n\nAlphabetum Brammhanicum, seu Indostanum, Universitatis Kasi, 12mo, Romæ, Congr. de Propag. Fid., 1771.\n\nAlphabeta Indica, id est, Granthamicum seu Samscrdamico-Malabaricum, Indostanum sive Vanarense, Nagaricum Vulgare et Talinganicum, 12mo, Romæ, Congr. de Propag. Fid., 1791.\n\nAlphabetum Barmanorum, seu regni Avensis, 12mo, Romæ, Congr. de Propag. Fid., 1787.\n\nAlphabetum Tangutanum sive Tibetanum, 12mo, Romæ, Congr. de Propag. Fid., 1773.\n\nAlphabetum Æthiopicum, sive Gheer et Ampharicum, 12mo, Romæ, Congr. de Propag. Fid., 1789.\n\nAlphabetum Coptum, 12mo, Romæ, Congr. de Propag. Fid.\n\nAlphabetum Persicum, 12mo, Romæ, Congr. de Propag. Fid., 1783.\n\nAmerican Quarterly Review.\n\nArndt, Ueber den Ursprung der Europäischen Sprachen, 8vo, Frankfurt, 1827.\n\nArnold’s History of Rome, Lond., 1838, 1st vol. 8vo.\n\nArundell, Visit to the Seven Churches of Asia, 8vo, London, 1828.\n\n———, Discoveries in Asia Minor, Lond., 1834, 2 vols. 8vo.\n\nAsiatic Researches, 5 vols. 4to, London, 1799.\n\nAst, Grundriss der Philologie, 8vo, Landshut, 1808.\n\n—, Platon’s Leben und Schriften, 8vo, Lips., 1816.\n\nAttisches Museum, 7 vols. 8vo, Zurich (Neues Att. Mus., 3 vols.).\n\nAurelius, De Cognominibus Deorum, 12mo, Franq., 1696.\n\n{{c|B.}}\n\nBähr, Geschichte der Römischen Literatur, 2 vols. 8vo, Carlsruhe, 1832–6.\n\nBailly, Lettres sur l’Atlantide de Platon, &c., 8vo, Paris, 1779.\n\n——, Lettres sur l’Origine des Sciences, 8vo, Paris, 1777.\n\nBalbi, Atlas Ethnographique du Globe, fol., Paris, 1826.\n\n——, Introduction a l’Atlas Ethnographique, 8vo, Paris, 1826.\n\n——, Abrégé de Géographie, 8vo, Paris, 1833.\n\nBalduinus de Calceo Antiquo, 12mo, Lips., 1733.\n\nBanier, Mythology of the Ancients, 4 vols. 8vo, London, 1739.\n\nBarailon, Recherches sur plusieurs Monumens Celtiques et Romains, Paris, 1808, 8vo.\n\nBarth, Ueber die Druiden der Kelten, 8vo, Erlang., 1816.\n\nBarthelemy, Voyage du jeune Anacharsis, 7 vols. 8vo, Paris, 1810.\n\nBayle, Historical and Critical Dictionary (Eng. trans.), fol., 10 vols., 1734–41.\n\nBeaufort, Uncertainty of early Roman History, 12mo, London, 1740.\n\nBeck, Allgemeines Repertorium, 8vo, 15 vols., 1828–33.\n\nBeckmann, History of Inventions and Discoveries, 4 vols. 8vo, London, 1814.\n\nBell, Pantheon, 4to, 2 vols., London, 1790.\n\nBeloe, Anecdotes of Literature, 6 vols. 8vo, Lond., 1814\n\nBentley, Dissertation on the Epistles of Phalaris, &c., edited by Dyce, 2 vols. 8vo, London, 1836.\n\n———, Life of, by Monk, 4to, London, 1830.\n\nBerlier, Precis Historique de l’ancienne Gaul, 8vo, Bruxelles, 1822.\n\nBerwick, Life of Scipio Africanus, 12mo, London, 1817.\n\nBibliotheca Critica, 3 vols. 8vo, Amstelod., 1779–1808.\n\nBibliotheca Critica Nova, 5 vols. 8vo, Lugd. Bat., 1825-30.\n\nBilhon, Du Gouvernement des Romaines, 8vo, Paris, 1807.\n\n——, Principes D’Administration et D’Economie Politique, des Anciens Peuples, 8vo, Paris, 1819.\n\nBiographie Universelle, Ancienne et Moderne, 52 vols. 8vo, 1811–28.\n\nBischoff und Möller, Wörterbuch der Geographie, 8vo, Gotha, 1829.\n\nBlair, Enquiry into the State of Slavery among the Romans, 12mo, Edinburgh, 1833.\n\nBlondell, Des Sibylles, &c., 4to, Charenton, 1649.\n\nBlum, Einleitung in Rom’s alte Geschichte, 12mo, Berlin, 1828.\n\nBlume, Iter Italicum, 12mo, 2 vols., Berlin, 1824.\n\nBobrik, Geographie des Herodot, 8vo, Königsberg, 1838, nebst einem Atlasse von zehn Karten, fol.\n\nBochart, Opera Omnia, fol., 2 vols., Lugd. Bat., 1692.\n\nBöckh, Corpus Inscriptionum Græcarum, fol., Berol., 1825.\n\n——, Die Staatshaushaltung der Athener, 2 vols. 8vo, Berlin, 1817.\n\n——, Public Economy of Athens, 2 vols. 8vo, London, 1828.\n\n——, Metrologische Untersuchungen über Gewichte, Münzfüsse, und Masse des Alterthums, 8vo, Berlin, 1838.\n\nBode, G. H., Geschichte der Hellenischen Dichtkunst, 3 vols. 8vo, Leipzig, 1838–9.\n\n——, Quæstiones de antiquissima carminum Orphicorum ætate, &c., 4to, Gottingæ, 1838, 2d edit.\n\nBöhmen, Heidnische Opferplätze, 8vo, Prague, 1836.\n\nBöttiger, C. A., Archæologie und Kunst, vol. 1, 8vo, Breslau, 1828.\n\n———, ——, Andeutungen, &c., über Archæologie, 8vo, Dresden, 1806.\n\n———, ——, Sabina, oder Morgenszenen im Putzzimmer einer reichen Römerin, 12mo, 2 vols., 1806.\n\n———, ——, Amalthea, oder Museum der Kunst mythologie, &c., 8vo, 3 vols., Lips., 1820–5.\n\n———, ——, Ideen zur Kunst-mythologie, 8vo, Dresden, 1826.\n\n———, W., Geschichte der Carthager, 8vo, Berlin, 1827.\n\nBohlen, Das alte Indien, mit besonderer Rücksicht auf Ægypten, 8vo, 2 vols., Königsb., 1830.\n\nBondelmonti, Insulæ Archipelagi, ed. De Sinner, 8vo, Lips., 1824.\n\nBonucci, Pompei descritta, 8vo, Napoli, 1827.\n\nBopp, Vergleichende Grammatik des Sanskrit, Zend, Griech., Latein., Litthau., Altslawisch., Gothischen, und Deutschen, 3 pts., 4to, Berlin, 1833–7.\n\nBouillet, Dictionnaire Classique de l’Antiquité, 2 vols. 8vo, 1826.\n\nBraunschweig, Geschichte des politischen Lebens im Alterthume, &c., vol. 1, 8vo, Hamburg, 1830.\n\nBredow, Handbuch der alten Geschichte, 8vo, Altona, 1816.\n\nBrouerius, De Adorationibus, Amstelod., 1713.\n\nBrucker, Historia Critica Philosophiæ, 4to, 6 vols., Lips., 1767.\n\nBrunet, Manuel du Libraire, 4 vols. 8vo, Bruxelles, 1838.\n\nBryant, Dissertation concerning the War of Troy, 4to, London, 1799.<noinclude><references/></noinclude>"
+}

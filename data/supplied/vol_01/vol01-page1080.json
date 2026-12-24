@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1080,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1079",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1079",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1319,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     151,
+     0,
+     2694,
+     194
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     192,
+     1367,
+     763
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     763,
+     1368,
+     1794
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     1794,
+     1366,
+     2874
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     2874,
+     1365,
+     3836
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     151,
+     3836,
+     1365,
+     4366
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1358,
+     194,
+     2694,
+     926
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     926,
+     2694,
+     1952
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     1952,
+     2694,
+     3026
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3026,
+     2694,
+     3994
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1357,
+     3994,
+     2694,
+     4366
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PINDARUS.||PINDARUS.}}",
+   "c1s1": "ded with the merry and boisterous revel called by the Greeks κῶμος. At this sacred and, at the same time, joyous solemnity (a mingled character frequent among the Greeks), appeared the chorus, trained by the poet or some other skilled person, for the purpose of reciting the triumphal hymn, which was considered the fairest ornament of the festival. It was during either the procession or the banquet that the hymn was recited, as it was not properly a religious hymn, which could be combined with the sacrifice. The form of",
+   "c1s2": "the poem must, to a certain extent, have been determined by the occasion on which it was to be recited. From expressions which occur in several epinikian odes, it is probable that all odes consisting of strophes without epodes were sung during a procession to a temple or to the house of the victor; although there are others which contain expressions denoting movement, and which yet have epodes. It is possible that the epodes in the latter odes may have been sung at certain intervals when the procession was not advancing; for an epode, according to the statements of the ancients, always required that the chorus should be at rest. But by far the greater number of the odes of Pindar were sung at the Comus, at the jovial termination of the feast: and hence Pindar himself more frequently names his odes from the Comus than from the victory. The occasion of the epinikian ode—a victory in the sacred games—and its end—the ennobling of a solemnity connected with the worship of the",
+   "c1s3": "gods—required that it should be composed in a lofty and dignified style. But, on the other hand, the boisterous mirth of the feast did not admit the severity of the antique poetic style, like that of the hymns and nomes; it demanded a free and lively expression of feeling, in harmony with the occasion of the festival, and suggesting the noblest ideas connected with the victor. Pindar, however, gives no detailed description of the victory, as this would have been only a repetition of the spectacle which had already been beheld with enthusiasm by the assembled Greeks; nay, he often bestows only a few words on the victory, recording its place, and the sort of contest in which it was won. On the other hand, we often find a precise enumeration of all the victories, not only of the actual victor, but of his entire family: this must evidently have been required of the poet. Nevertheless, he does not (as many writers have supposed) treat the victory as a merely secondary object; which he despatches quickly, in order to pass on to objects of greater inter-",
+   "c1s4": "est. The victory, in truth, is always the point upon which the whole of the ode turns; only he regards it, not simply as an incident, but as connected with the whole life of the victor. Pindar establishes this connexion by forming a high conception of the fortunes and character of the victor, and by representing the victory as the result of them. And as the Greeks were less accustomed to consider a man in his individual capacity than as a member of his state and his family, so Pindar considers the renown of the victor in connexion with the past and the present condition of the race and state to which he belongs. Even, however, when the skill of the victor is put in the foreground, Pindar, in general, does not content himself with celebrating this bodily prowess alone, but he usually adds some moral virtue which the victor has shown, or which he recommends and extols. This virtue is sometimes moderation, sometimes wisdom,",
+   "c1s5": "sometimes filial love, sometimes piety to the gods. The latter is frequently represented as the main cause of the victory; the victor having thereby obtained the protection of the deities who preside over gymnastic contests, as Mercury or the Dioscuri.—Whatever might be the theme of one of Pindar’s epinikian odes, it would naturally not be developed with the systematic completeness of a philosophical treatise. Pindar, however, has undoubtedly much of that sententious",
+   "c2s1": "wisdom, which began to show itself among the Greeks at the time of the Seven Wise Men, and which formed an important element of elegiac and choral lyric poetry before the time of Pindar.—The other element of his poetry, his mythical narratives, occupies, however, far more space in most of his odes. That these are not mere digressions for the sake of ornament has been fully proved by modern commentators.—This admixture of apophthegmatic maxims and typical narratives would alone render it difficult to follow the thread of Pindar’s meaning; but, in addition to this cause of obscurity, the entire plan of his poetry is so intricate, that a modern reader often fails to under-",
+   "c2s2": "stand the connexion of the parts, even where he thinks he has found a clew. Pindar begins an ode full of the lofty conception which he has formed of the glorious destiny of the victor; and he seems, as it were, carried away by the flood of images which this conception pours forth. He does not attempt to express directly the general idea, but follows the strain of thought which it suggests into its details, though without losing sight of their reference to the main object. Accordingly, when he has pursued a train of thought, either in an apophthegmatic or mythical form, up to a certain point, he breaks off, before he has gone far enough to make the application to the victor sufficiently clear; he then takes up another thread, which is, perhaps, soon dropped for a fresh one; and at the end of the ode he gathers up all these different threads, and weaves them together into one web, in which the general idea predominates. By reserving the explanations of his allusions until the end, Pindar con-",
+   "c2s3": "trives that his odes should consist of parts which are not complete or intelligible in themselves; and thus the curiosity of the reader is kept on the stretch throughout the entire ode.—The characteristics of Pindar’s poetry, which have just been explained, may be discovered in all his epinikian odes. Their agreement, however, in this respect, is quite consistent with the extraordinary variety of style and expression which belongs to this class of poems. Every epinikian ode of Pindar has its peculiar tone, depending upon the course of the ideas and the consequent choice of the expressions. The principal differences are connected with the choice of the rhythms, which again is regulated by the musical style. According to the last distinction, the epinikia of Pindar are of three sorts, Doric, Æolic, and Lydian; which can be easily distinguished, although each admits of innumerable varieties. In respect of metre, every ode of Pindar has an individual character, no two odes being of the same metrical structure. In the Doric ode the",
+   "c2s4": "same metrical forms occur as those which prevailed in the choral lyric poetry of Stesichorus, namely, systems of dactyls and trochaic dipodies, which most nearly approach the stateliness of the hexameter. Accordingly, a severe dignity pervades these odes; the mythical narrations are developed with greater fulness, and the ideas are limited to the subject, and are free from personal feeling; in short, their general character is that of calmness and elevation. The language is epic, with a slight Doric tinge, which adds to its brilliancy and dignity. The rhythms of the Æolic odes resemble those of the Lesbian poetry, in which light dactylic, trochaic, or logaœdic metres prevailed: these rhythms, however, when applied to choral lyric poetry, were rendered far more various, and thus often acquired a character of greater volubility and liveliness. The Æolic odes, from the rapidity and variety of their movement, have a less uniform character than the Do-",
+   "c2s5": "ric odes; for example, the first Olympic, with its joyous and glowing images, is very different from the second, in which a lofty melancholy is expressed, and from the ninth, which has an air of proud and complacent self-reliance. The language of the Æolic epinikia is also bolder, more difficult in its syn-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14857,
+    "output_tokens": 2632,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PINDARUS.||PINDARUS.}}</noinclude>ded with the merry and boisterous revel called by the Greeks κῶμος. At this sacred and, at the same time, joyous solemnity (a mingled character frequent among the Greeks), appeared the chorus, trained by the poet or some other skilled person, for the purpose of reciting the triumphal hymn, which was considered the fairest ornament of the festival. It was during either the procession or the banquet that the hymn was recited, as it was not properly a religious hymn, which could be combined with the sacrifice. The form of the poem must, to a certain extent, have been determined by the occasion on which it was to be recited. From expressions which occur in several epinikian odes, it is probable that all odes consisting of strophes without epodes were sung during a procession to a temple or to the house of the victor; although there are others which contain expressions denoting movement, and which yet have epodes. It is possible that the epodes in the latter odes may have been sung at certain intervals when the procession was not advancing; for an epode, according to the statements of the ancients, always required that the chorus should be at rest. But by far the greater number of the odes of Pindar were sung at the Comus, at the jovial termination of the feast: and hence Pindar himself more frequently names his odes from the Comus than from the victory. The occasion of the epinikian ode—a victory in the sacred games—and its end—the ennobling of a solemnity connected with the worship of the gods—required that it should be composed in a lofty and dignified style. But, on the other hand, the boisterous mirth of the feast did not admit the severity of the antique poetic style, like that of the hymns and nomes; it demanded a free and lively expression of feeling, in harmony with the occasion of the festival, and suggesting the noblest ideas connected with the victor. Pindar, however, gives no detailed description of the victory, as this would have been only a repetition of the spectacle which had already been beheld with enthusiasm by the assembled Greeks; nay, he often bestows only a few words on the victory, recording its place, and the sort of contest in which it was won. On the other hand, we often find a precise enumeration of all the victories, not only of the actual victor, but of his entire family: this must evidently have been required of the poet. Nevertheless, he does not (as many writers have supposed) treat the victory as a merely secondary object; which he despatches quickly, in order to pass on to objects of greater interest. The victory, in truth, is always the point upon which the whole of the ode turns; only he regards it, not simply as an incident, but as connected with the whole life of the victor. Pindar establishes this connexion by forming a high conception of the fortunes and character of the victor, and by representing the victory as the result of them. And as the Greeks were less accustomed to consider a man in his individual capacity than as a member of his state and his family, so Pindar considers the renown of the victor in connexion with the past and the present condition of the race and state to which he belongs. Even, however, when the skill of the victor is put in the foreground, Pindar, in general, does not content himself with celebrating this bodily prowess alone, but he usually adds some moral virtue which the victor has shown, or which he recommends and extols. This virtue is sometimes moderation, sometimes wisdom, sometimes filial love, sometimes piety to the gods. The latter is frequently represented as the main cause of the victory; the victor having thereby obtained the protection of the deities who preside over gymnastic contests, as Mercury or the Dioscuri.—Whatever might be the theme of one of Pindar’s epinikian odes, it would naturally not be developed with the systematic completeness of a philosophical treatise. Pindar, however, has undoubtedly much of that sententious wisdom, which began to show itself among the Greeks at the time of the Seven Wise Men, and which formed an important element of elegiac and choral lyric poetry before the time of Pindar.—The other element of his poetry, his mythical narratives, occupies, however, far more space in most of his odes. That these are not mere digressions for the sake of ornament has been fully proved by modern commentators.—This admixture of apophthegmatic maxims and typical narratives would alone render it difficult to follow the thread of Pindar’s meaning; but, in addition to this cause of obscurity, the entire plan of his poetry is so intricate, that a modern reader often fails to understand the connexion of the parts, even where he thinks he has found a clew. Pindar begins an ode full of the lofty conception which he has formed of the glorious destiny of the victor; and he seems, as it were, carried away by the flood of images which this conception pours forth. He does not attempt to express directly the general idea, but follows the strain of thought which it suggests into its details, though without losing sight of their reference to the main object. Accordingly, when he has pursued a train of thought, either in an apophthegmatic or mythical form, up to a certain point, he breaks off, before he has gone far enough to make the application to the victor sufficiently clear; he then takes up another thread, which is, perhaps, soon dropped for a fresh one; and at the end of the ode he gathers up all these different threads, and weaves them together into one web, in which the general idea predominates. By reserving the explanations of his allusions until the end, Pindar contrives that his odes should consist of parts which are not complete or intelligible in themselves; and thus the curiosity of the reader is kept on the stretch throughout the entire ode.—The characteristics of Pindar’s poetry, which have just been explained, may be discovered in all his epinikian odes. Their agreement, however, in this respect, is quite consistent with the extraordinary variety of style and expression which belongs to this class of poems. Every epinikian ode of Pindar has its peculiar tone, depending upon the course of the ideas and the consequent choice of the expressions. The principal differences are connected with the choice of the rhythms, which again is regulated by the musical style. According to the last distinction, the epinikia of Pindar are of three sorts, Doric, Æolic, and Lydian; which can be easily distinguished, although each admits of innumerable varieties. In respect of metre, every ode of Pindar has an individual character, no two odes being of the same metrical structure. In the Doric ode the same metrical forms occur as those which prevailed in the choral lyric poetry of Stesichorus, namely, systems of dactyls and trochaic dipodies, which most nearly approach the stateliness of the hexameter. Accordingly, a severe dignity pervades these odes; the mythical narrations are developed with greater fulness, and the ideas are limited to the subject, and are free from personal feeling; in short, their general character is that of calmness and elevation. The language is epic, with a slight Doric tinge, which adds to its brilliancy and dignity. The rhythms of the Æolic odes resemble those of the Lesbian poetry, in which light dactylic, trochaic, or logaœdic metres prevailed: these rhythms, however, when applied to choral lyric poetry, were rendered far more various, and thus often acquired a character of greater volubility and liveliness. The Æolic odes, from the rapidity and variety of their movement, have a less uniform character than the Doric odes; for example, the first Olympic, with its joyous and glowing images, is very different from the second, in which a lofty melancholy is expressed, and from the ninth, which has an air of proud and complacent self-reliance. The language of the Æolic epinikia is also bolder, more difficult in its syn-<noinclude><references/></noinclude>"
+}

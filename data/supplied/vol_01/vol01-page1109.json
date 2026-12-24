@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1109,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1108",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1108",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1363,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2577,
+     230
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     228,
+     1379,
+     1230
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1230,
+     1379,
+     2251
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2251,
+     1382,
+     3265
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3265,
+     1383,
+     4359
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     230,
+     2577,
+     1230
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1230,
+     2577,
+     1552
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1370,
+     1552,
+     2577,
+     2463
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     2463,
+     2577,
+     2945
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     2945,
+     2577,
+     3694
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3694,
+     2577,
+     4374
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLA||PLAUTUS.}}",
+   "c1s1": "charged with having made use of his exorbitant power to oppress the people, and to excite the vindictive passions of his master. By the marriage of his daughter Plautilla with Caracalla, who had already, for some years, enjoyed the rank of Augustus, he obtained admittance into the imperial household; where his pride, and the influence which he possessed over the emperor, rendered him an object of suspicion and dislike. Being at last accused privately to the emperor of aiming at the succession, he was slain by a soldier, at the order of Caracalla, in the presence of Severus. Plautilla was banished by Severus, along with her brother Plautus, to the island of Lipara, where, seven years after, she was put to death by order of Caracalla, A.D. 211. (''Herodian'', 3, 10.—''Dio Cass.'', 75, 14, ''seqq.''—''Spartian.'', ''Vit. Sev.'')\n\n{{sc|Plautus}}, M. {{sc|Accĭus}}, a celebrated comic poet, the son of a freedman, and born at Sarsina, a town of Um-",
+   "c1s2": "bria, about 525 A.U.C. He was called Plautus from his splay-feet, a defect common to the Umbrians. Having turned his attention to the stage, he soon realized a considerable fortune by the popularity of his dramas; but, by risking it in trade, or spending it, according to others, on the splendid theatrical dresses which he wore as an actor, and theatrical amusements being little resorted to on account of the famine then prevailing at Rome, he was quickly reduced to such necessity as forced him to labour in a mill for his daily support. (''Aulus Gellius'', ''N. A.'', 3, 3.) Many of his plays were written in these unfavourable circumstances, and, of course, have not obtained all the perfection which might otherwise have resulted from his increased knowledge of life and his long practice in the dramatic art. Twenty plays of this writer have come down to us. But, besides these, a number of comedies now lost have been attributed to him. Aulus Gellius (''N. A.'', 3, 3) mentions that there were",
+   "c1s3": "about a hundred and thirty plays which, in his age, passed under the name of Plautus; and of these nearly forty titles, with a few scattered fragments, still remain. From the time of Varro to that of Aulus Gellius, it seems to have been a subject of considerable discussion what plays were genuine; and it appears that the best-informed critics had come to the conclusion that a great proportion of those comedies which vulgarly passed for the productions of Plautus were spurious. Such a vast number were probably ascribed to him from his being the head and founder of a great dramatic school; so that those pieces which he had, perhaps, merely retouched, came to be wholly attributed to his pen. “There is no doubt,” says Aulus Gellius, “but that those plays, which seem not to have been written by Plautus, but were ascribed to him, were by certain ancient poets, and afterward retouched and polished by him.” Even those comedies written in the same taste with his came to be termed ''Fabulæ Plautinæ'' or",
+   "c1s4": "''Plautianæ'', in the same way as we still speak of Æsopian fable and Homeric verse. “''Plautus quidem'',” says Macrobius, “''ea re clarus fuit, ut post mortem ejus comœdiæ, quæ incertæ ferebantur, Plautinæ tamen esse, de jocorum copia, agnoscerentur.''” (''Sat.'', 2, 1.) It is thus evident, that a sufficient number of jests stamped a dramatic piece as a production of Plautus in the opinion of the multitude. But Gellius farther mentions, that there was a certain writer of comedies whose name was Plautius, and whose plays, having the inscription ''Plauti'', were considered as by Plautus, when they were, in fact, named not ''Plautinæ'' from ''Plautus'', but ''Plautianæ'' from ''Plautius''. All this sufficiently accounts for the vast number of plays ascribed to Plautus, and which the most learned and intelligent critics have greatly restricted. They have differed, however, very widely as to the number which they have admitted to be genuine. Some, says Servius, maintain that Plautus wrote twenty-one comedies, others forty, others a hundred (''ad Virg.'', ''Æn.'', ''init.'').",
+   "c2s1": "Gellius informs us that Lucius Ælius, a most learned man, was of opinion that not more than twenty-five were his. Varro wrote a work entitled ''Quæstiones Plautinæ'', a considerable portion of which was devoted to a discussion concerning the authenticity of the plays commonly assigned to Plautus; and the result of his investigations was, that twenty-one were unquestionably to be admitted as genuine. These were subsequently termed Varronian, in consequence of having been separated by Varro from the remainder, as no way doubtful, and universally allowed to be by Plautus. The twenty-one Varronian plays are the twenty still extant, and the Vidularia. This comedy appears to have been originally subjoined to the Palatine MS. of the still existing plays of Plautus, but to have been torn off, since, at the conclusion of the Truculentus, we find the words “''Vidularia incipit.''” (''Fabr.'', ''Bib. Lat.'', 1, 1.—''Osann.'', ''Analect. Crit.'', c. 8.) And Mai",
+   "c2s2": "has recently published some fragments of it, which he found in the Ambrosian MS. Such, it would appear, had been the high authority of Varro, that only those plays which had received his indubitable sanction were transcribed in the MSS. as the genuine works of Plautus: yet it would seem that Varro himself had, on",
+   "c2s3": "some occasion, assented to the authenticity of several others, induced by their style of humour corresponding to that of Plautus.—The following remarks may throw some light on the general scope and tenour of the comedies of Plautus. In each plot there is sufficient action, movement, and spirit. The incidents never flag, but rapidly accelerate the catastrophe. But, if we regard his plays in the mass, there is a considerable, and, perhaps, too great, uniformity in his fables. They hinge, for the most part, on the love of some dissolute youth for a courtesan, his employment of a slave to defraud a father of a sum sufficient for his expensive pleasures, and the final discovery that his mistress is a free-born citizen. The charge against Plautus of uniformity in his characters as well as in his fables has been echoed without much consideration. The portraits of Plautus, it must be remembered, were drawn",
+   "c2s4": "or copied at the time when the division of labour and progress of refinement had not yet given existence to those various descriptions of professions and artists, the doctor, author, attorney—in short, all those characters, whose habits, singularities, and whims have supplied the modern Thalia with such diversified materials, and whose contrasts give to each other such relief, that no caricature is required in any individual representation. The characters of Alcmena, Euclio, and",
+   "c2s5": "Periplectomenes are sufficiently novel, and are not repeated in any of the other dramas; but there is ample range and variety even in those which he most frequently employed, the avaricious old man, the debauched young fellow, the knavish slave, the braggart captain, the rapacious courtesan, the obsequious parasite, and the shameless pander. The severe father and thoughtless youth are those in which he has best succeeded. The captain is exaggerated, and the change which has taken place in society and manners prevents us, perhaps, from entering fully into the character of the slave, the parasite, and the pander; but in the fathers and sons he has shown his knowledge of our common nature, and delineated them with the",
+   "c2s6": "truest and liveliest touches.—The Latin style of Plautus excels in briskness of dialogue as well as purity of expression, and has been extolled by the learned Roman grammarians, particularly Varro, who declares that if the Muses were to speak Latin, they would employ his diction (''ap. Quinct.'', ''Inst. Or.'', 10, 1); but, as Schlegel has remarked, it is necessary to distinguish between the opinion of philologers and that of critics and poets. Plautus wrote at a period when his country as yet possessed no written or literary language. Every phrase was drawn from the living source of conversation. This early simplicity seems"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15227,
+    "output_tokens": 3307,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLA||PLAUTUS.}}</noinclude>charged with having made use of his exorbitant power to oppress the people, and to excite the vindictive passions of his master. By the marriage of his daughter Plautilla with Caracalla, who had already, for some years, enjoyed the rank of Augustus, he obtained admittance into the imperial household; where his pride, and the influence which he possessed over the emperor, rendered him an object of suspicion and dislike. Being at last accused privately to the emperor of aiming at the succession, he was slain by a soldier, at the order of Caracalla, in the presence of Severus. Plautilla was banished by Severus, along with her brother Plautus, to the island of Lipara, where, seven years after, she was put to death by order of Caracalla, A.D. 211. (''Herodian'', 3, 10.—''Dio Cass.'', 75, 14, ''seqq.''—''Spartian.'', ''Vit. Sev.'')\n\n{{sc|Plautus}}, M. {{sc|Accĭus}}, a celebrated comic poet, the son of a freedman, and born at Sarsina, a town of Umbria, about 525 A.U.C. He was called Plautus from his splay-feet, a defect common to the Umbrians. Having turned his attention to the stage, he soon realized a considerable fortune by the popularity of his dramas; but, by risking it in trade, or spending it, according to others, on the splendid theatrical dresses which he wore as an actor, and theatrical amusements being little resorted to on account of the famine then prevailing at Rome, he was quickly reduced to such necessity as forced him to labour in a mill for his daily support. (''Aulus Gellius'', ''N. A.'', 3, 3.) Many of his plays were written in these unfavourable circumstances, and, of course, have not obtained all the perfection which might otherwise have resulted from his increased knowledge of life and his long practice in the dramatic art. Twenty plays of this writer have come down to us. But, besides these, a number of comedies now lost have been attributed to him. Aulus Gellius (''N. A.'', 3, 3) mentions that there were about a hundred and thirty plays which, in his age, passed under the name of Plautus; and of these nearly forty titles, with a few scattered fragments, still remain. From the time of Varro to that of Aulus Gellius, it seems to have been a subject of considerable discussion what plays were genuine; and it appears that the best-informed critics had come to the conclusion that a great proportion of those comedies which vulgarly passed for the productions of Plautus were spurious. Such a vast number were probably ascribed to him from his being the head and founder of a great dramatic school; so that those pieces which he had, perhaps, merely retouched, came to be wholly attributed to his pen. “There is no doubt,” says Aulus Gellius, “but that those plays, which seem not to have been written by Plautus, but were ascribed to him, were by certain ancient poets, and afterward retouched and polished by him.” Even those comedies written in the same taste with his came to be termed ''Fabulæ Plautinæ'' or ''Plautianæ'', in the same way as we still speak of Æsopian fable and Homeric verse. “''Plautus quidem'',” says Macrobius, “''ea re clarus fuit, ut post mortem ejus comœdiæ, quæ incertæ ferebantur, Plautinæ tamen esse, de jocorum copia, agnoscerentur.''” (''Sat.'', 2, 1.) It is thus evident, that a sufficient number of jests stamped a dramatic piece as a production of Plautus in the opinion of the multitude. But Gellius farther mentions, that there was a certain writer of comedies whose name was Plautius, and whose plays, having the inscription ''Plauti'', were considered as by Plautus, when they were, in fact, named not ''Plautinæ'' from ''Plautus'', but ''Plautianæ'' from ''Plautius''. All this sufficiently accounts for the vast number of plays ascribed to Plautus, and which the most learned and intelligent critics have greatly restricted. They have differed, however, very widely as to the number which they have admitted to be genuine. Some, says Servius, maintain that Plautus wrote twenty-one comedies, others forty, others a hundred (''ad Virg.'', ''Æn.'', ''init.''). Gellius informs us that Lucius Ælius, a most learned man, was of opinion that not more than twenty-five were his. Varro wrote a work entitled ''Quæstiones Plautinæ'', a considerable portion of which was devoted to a discussion concerning the authenticity of the plays commonly assigned to Plautus; and the result of his investigations was, that twenty-one were unquestionably to be admitted as genuine. These were subsequently termed Varronian, in consequence of having been separated by Varro from the remainder, as no way doubtful, and universally allowed to be by Plautus. The twenty-one Varronian plays are the twenty still extant, and the Vidularia. This comedy appears to have been originally subjoined to the Palatine MS. of the still existing plays of Plautus, but to have been torn off, since, at the conclusion of the Truculentus, we find the words “''Vidularia incipit.''” (''Fabr.'', ''Bib. Lat.'', 1, 1.—''Osann.'', ''Analect. Crit.'', c. 8.) And Mai has recently published some fragments of it, which he found in the Ambrosian MS. Such, it would appear, had been the high authority of Varro, that only those plays which had received his indubitable sanction were transcribed in the MSS. as the genuine works of Plautus: yet it would seem that Varro himself had, on some occasion, assented to the authenticity of several others, induced by their style of humour corresponding to that of Plautus.—The following remarks may throw some light on the general scope and tenour of the comedies of Plautus. In each plot there is sufficient action, movement, and spirit. The incidents never flag, but rapidly accelerate the catastrophe. But, if we regard his plays in the mass, there is a considerable, and, perhaps, too great, uniformity in his fables. They hinge, for the most part, on the love of some dissolute youth for a courtesan, his employment of a slave to defraud a father of a sum sufficient for his expensive pleasures, and the final discovery that his mistress is a free-born citizen. The charge against Plautus of uniformity in his characters as well as in his fables has been echoed without much consideration. The portraits of Plautus, it must be remembered, were drawn or copied at the time when the division of labour and progress of refinement had not yet given existence to those various descriptions of professions and artists, the doctor, author, attorney—in short, all those characters, whose habits, singularities, and whims have supplied the modern Thalia with such diversified materials, and whose contrasts give to each other such relief, that no caricature is required in any individual representation. The characters of Alcmena, Euclio, and Periplectomenes are sufficiently novel, and are not repeated in any of the other dramas; but there is ample range and variety even in those which he most frequently employed, the avaricious old man, the debauched young fellow, the knavish slave, the braggart captain, the rapacious courtesan, the obsequious parasite, and the shameless pander. The severe father and thoughtless youth are those in which he has best succeeded. The captain is exaggerated, and the change which has taken place in society and manners prevents us, perhaps, from entering fully into the character of the slave, the parasite, and the pander; but in the fathers and sons he has shown his knowledge of our common nature, and delineated them with the truest and liveliest touches.—The Latin style of Plautus excels in briskness of dialogue as well as purity of expression, and has been extolled by the learned Roman grammarians, particularly Varro, who declares that if the Muses were to speak Latin, they would employ his diction (''ap. Quinct.'', ''Inst. Or.'', 10, 1); but, as Schlegel has remarked, it is necessary to distinguish between the opinion of philologers and that of critics and poets. Plautus wrote at a period when his country as yet possessed no written or literary language. Every phrase was drawn from the living source of conversation. This early simplicity seems<noinclude><references/></noinclude>"
+}

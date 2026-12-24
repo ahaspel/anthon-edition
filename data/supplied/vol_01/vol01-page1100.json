@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 1100,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1099",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1099",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1326,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     130,
+     25,
+     2650,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     179,
+     1362,
+     1128
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     1128,
+     1353,
+     1774
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     1774,
+     1349,
+     2801
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     2801,
+     1339,
+     3607
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     130,
+     3607,
+     1340,
+     4352
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     186,
+     2650,
+     805
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     805,
+     2650,
+     1290
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     1290,
+     2650,
+     1992
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1330,
+     1992,
+     2650,
+     3074
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     3074,
+     2650,
+     4149
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     4149,
+     2650,
+     4352
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLATO.||PLATO.}}",
+   "c1s1": "the Lysis, or of Friendship; the Euthyphron, or of Piety, &c.—It will appear from this classification, that the same dialogue may thus belong to different categories at the same time, according to the point of view in which we regard it; which destroys, of course, all the utility of the arrangement.—We come now to another question of much greater importance. Independently of the thirty-five dialogues commonly attributed to Plato, there are eight which the unanimous opinions of the grammarians, at the commencement of our era, has rejected as spurious. In the number, however, of the thirty-five, there are several, of the authenticity of which doubts have been entertained from time to time, until, in our own days, the rigid criticism of Germany has undertaken to eliminate a large number of these dialogues from the list of the works of Plato. Four writers, in particular, have turned their",
+   "c1s2": "attention to this subject: Tennemann, Schleiermacher, Ast, and Socher. (''Tennemann, System der Platonischen Philosophie'', 4 vols. 8vo, 1792.—''Schleiermacher'', ''Platons Werke'', 8 vols. 8vo, ''Berlin'', 1817–26.—''Ast'', ''Platons Leben und Schriften'', ''Leipzig'', 1816, 8vo.—''Socher'', ''über Platons Schriften'', ''München'', 1820, 8vo.) To these may be added Thiersch, the author of an able criticism on the work of Ast (''Jahrbuch der Literatur''., ''Wien''., 1818, vol. 3, p. 59, ''seqq''.). What renders the decision of this question peculiarly difficult is, that, of the writers contemporary with Plato, Xenophon alone remains to us, and he makes no mention of him. Ar-",
+   "c1s3": "istotle, his disciple, refers but seldom to his master’s dialogues: sometimes he mentions his opinions, but always under the name of Socrates, and that, too, when he even refers to dialogues in which the last-mentioned philosopher is not one of the interlocutors, as in the Laws. All the works of the philosophers of the three following centuries are lost, down to Dionysius of Halicarnassus, who is one of the principal authorities in this inquiry. The number of witnesses increases very considerably after this; but they lived at a period when that species of criticism which is able to separate the false from the true was as yet completely unknown. The classification of Thrasyllus makes us acquainted with the opinion of the grammarians of his time, relative to the authenticity of the dialogues of Plato: those which he excludes from his categories were regarded as supposititious, but we are unacquainted with the grounds on which the claim of legitimacy was allowed to the rest, unless it be that the claim in",
+   "c1s4": "their case was never contested. Amid this array of negative authorities, Ast, who of all the moderns has pushed his scepticism on this head the farthest, thinks that the only one deserving of being combated is that of Aristotle, and he endeavours to destroy the weight of his testimony by denying Aristotle any authority in matters of criticism. But can any one for a moment imagine that a man of high intellectual endowments, after having passed twenty years of his life with Plato, could be so grossly deceived respecting the works of his master? Admitting, too, the possibility that one so eminently gifted with discernment and taste could mistake to such a degree the style of his master, is it at all probable that he could have been deceived also as to the fact whether Plato did com-",
+   "c1s5": "pose such or such a work? After having rid himself in this unsatisfactory manner of the testimony of Aristotle, Ast, acknowledging the authority of fourteen dialogues, attacks at the same time the remaining twenty-one by arguments deduced from the style in which they are written. He finds them inferior in this point of view to the others, and against some no doubt the charge will hold good; but the question may fairly be asked in reply, whether a writer, in other respects classic, ought, in all his productions, to attain to that perfection which he appears to have reached in some? Most of the arguments advanced by Ast have been refuted by Thiersch and Socher. The latter writer, however,",
+   "c2s1": "in assigning to Plato the greater part of the dialogues which Schleiermacher and Ast consider spurious, is unwilling himself to acknowledge the legitimacy of the Sophists, Politicus, and Parmenides.—Another interesting question is that which has reference to the chronological order of the dialogues. This question has a double aspect: it regards both the time when the dialogue is supposed to have taken place, and that when the author is thought to have composed it. It is often impossible to fix the former of these periods, by reason of the numerous anachronisms with which",
+   "c2s2": "Plato is justly chargeable. So numerous, indeed, are they, that we are tempted to believe that Plato attached no importance whatever to the giving an air of historic probability to his dialogues. The second period, that of their composition, is important in a different point of view; for, were it possible to fix with certainty the time when each dialogue was written, and thus to determine the chronological order of the whole collection, we would be much better able to mark the",
+   "c2s3": "development of his system. We must bear in mind, however, that the historical data afforded by any one dialogue is often insufficient for fixing the period when it was written, because Plato is very negligent in point of chronology.—The literary life of Plato has been divided into four periods: the first ends with the death of Socrates, and reaches to the thirtieth year of Plato’s life; the second extends to the founding of the Academy, or Plato’s fortieth year; the third embraces the maturity of his life, or about twenty years; the fourth his old age, also of twenty years.—To the first of these periods belong the four dialogues in which reference is made to the trial and death of Socrates,",
+   "c2s4": "such as the Euthyphron, Crito, Defence of Socrates, and Phædo. Socher is undoubtedly right in conjecturing that this latter was written immediately after the death of Socrates. The reasons urged by Schleiermacher for placing it in a later period are purely speculative, and advanced merely for the purpose of supporting his system.—In the same period, and even prior to the four dialogues just named, are ranged the Theages, one of the first of Plato’s productions, the Laches, first Alcibiades, Hipparchus, Minos, Rivals, Charmides, Lysis, second Hippias, Clitophon, Cratylus, and Meno, supposing all these to be the compositions of Plato.—Ten dialogues are placed in the second period, either because they contain some chronological particular which enables us to assign them to the time that intervened between the death of Socrates and the founding of the Academy; or because, though wanting such an index of their age, they still evidently belong to this period. In all these productions, Plato appears to have had for his object the con-",
+   "c2s5": "tinuation of the enterprise which had been interrupted by the death of Socrates, namely, the war against the Sophists. These dialogues are the Ion, Euthydemus, the first Hippias, the Protagoras, Gorgias, Theætetus, Sophist, Politicus, Parmenides, and Philebus.—All the other dialogues of Plato, excepting the Timæus and Critias, namely, the Phædrus, Menexenus, Banquet, Republic, were written by him in the prime of his life, and before age had impaired his mental powers, or during the twenty years in which he directed the Academy. In the fourth period, Plato wrote the letters that have come down to us (supposing that these are actually his), his great work on the laws, and the two dialogues entitled Timæus and Critias.—We will now proceed to give a brief sketch of the individual productions of the philosopher, premising that most of the Platonic dialogues have, as will presently be perceived, a double title. The former of these is commonly the name of the individual who bears the most prominent part in the dialogue; the second is the addition of",
+   "c2s6": "some later hand, and has reference to the contents of the dialogue itself. As these contents, however, are, for the most part, very diversified in their nature, this"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14766,
+    "output_tokens": 2806,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLATO.||PLATO.}}</noinclude>the Lysis, or of Friendship; the Euthyphron, or of Piety, &c.—It will appear from this classification, that the same dialogue may thus belong to different categories at the same time, according to the point of view in which we regard it; which destroys, of course, all the utility of the arrangement.—We come now to another question of much greater importance. Independently of the thirty-five dialogues commonly attributed to Plato, there are eight which the unanimous opinions of the grammarians, at the commencement of our era, has rejected as spurious. In the number, however, of the thirty-five, there are several, of the authenticity of which doubts have been entertained from time to time, until, in our own days, the rigid criticism of Germany has undertaken to eliminate a large number of these dialogues from the list of the works of Plato. Four writers, in particular, have turned their attention to this subject: Tennemann, Schleiermacher, Ast, and Socher. (''Tennemann, System der Platonischen Philosophie'', 4 vols. 8vo, 1792.—''Schleiermacher'', ''Platons Werke'', 8 vols. 8vo, ''Berlin'', 1817–26.—''Ast'', ''Platons Leben und Schriften'', ''Leipzig'', 1816, 8vo.—''Socher'', ''über Platons Schriften'', ''München'', 1820, 8vo.) To these may be added Thiersch, the author of an able criticism on the work of Ast (''Jahrbuch der Literatur''., ''Wien''., 1818, vol. 3, p. 59, ''seqq''.). What renders the decision of this question peculiarly difficult is, that, of the writers contemporary with Plato, Xenophon alone remains to us, and he makes no mention of him. Aristotle, his disciple, refers but seldom to his master’s dialogues: sometimes he mentions his opinions, but always under the name of Socrates, and that, too, when he even refers to dialogues in which the last-mentioned philosopher is not one of the interlocutors, as in the Laws. All the works of the philosophers of the three following centuries are lost, down to Dionysius of Halicarnassus, who is one of the principal authorities in this inquiry. The number of witnesses increases very considerably after this; but they lived at a period when that species of criticism which is able to separate the false from the true was as yet completely unknown. The classification of Thrasyllus makes us acquainted with the opinion of the grammarians of his time, relative to the authenticity of the dialogues of Plato: those which he excludes from his categories were regarded as supposititious, but we are unacquainted with the grounds on which the claim of legitimacy was allowed to the rest, unless it be that the claim in their case was never contested. Amid this array of negative authorities, Ast, who of all the moderns has pushed his scepticism on this head the farthest, thinks that the only one deserving of being combated is that of Aristotle, and he endeavours to destroy the weight of his testimony by denying Aristotle any authority in matters of criticism. But can any one for a moment imagine that a man of high intellectual endowments, after having passed twenty years of his life with Plato, could be so grossly deceived respecting the works of his master? Admitting, too, the possibility that one so eminently gifted with discernment and taste could mistake to such a degree the style of his master, is it at all probable that he could have been deceived also as to the fact whether Plato did compose such or such a work? After having rid himself in this unsatisfactory manner of the testimony of Aristotle, Ast, acknowledging the authority of fourteen dialogues, attacks at the same time the remaining twenty-one by arguments deduced from the style in which they are written. He finds them inferior in this point of view to the others, and against some no doubt the charge will hold good; but the question may fairly be asked in reply, whether a writer, in other respects classic, ought, in all his productions, to attain to that perfection which he appears to have reached in some? Most of the arguments advanced by Ast have been refuted by Thiersch and Socher. The latter writer, however, in assigning to Plato the greater part of the dialogues which Schleiermacher and Ast consider spurious, is unwilling himself to acknowledge the legitimacy of the Sophists, Politicus, and Parmenides.—Another interesting question is that which has reference to the chronological order of the dialogues. This question has a double aspect: it regards both the time when the dialogue is supposed to have taken place, and that when the author is thought to have composed it. It is often impossible to fix the former of these periods, by reason of the numerous anachronisms with which Plato is justly chargeable. So numerous, indeed, are they, that we are tempted to believe that Plato attached no importance whatever to the giving an air of historic probability to his dialogues. The second period, that of their composition, is important in a different point of view; for, were it possible to fix with certainty the time when each dialogue was written, and thus to determine the chronological order of the whole collection, we would be much better able to mark the development of his system. We must bear in mind, however, that the historical data afforded by any one dialogue is often insufficient for fixing the period when it was written, because Plato is very negligent in point of chronology.—The literary life of Plato has been divided into four periods: the first ends with the death of Socrates, and reaches to the thirtieth year of Plato’s life; the second extends to the founding of the Academy, or Plato’s fortieth year; the third embraces the maturity of his life, or about twenty years; the fourth his old age, also of twenty years.—To the first of these periods belong the four dialogues in which reference is made to the trial and death of Socrates, such as the Euthyphron, Crito, Defence of Socrates, and Phædo. Socher is undoubtedly right in conjecturing that this latter was written immediately after the death of Socrates. The reasons urged by Schleiermacher for placing it in a later period are purely speculative, and advanced merely for the purpose of supporting his system.—In the same period, and even prior to the four dialogues just named, are ranged the Theages, one of the first of Plato’s productions, the Laches, first Alcibiades, Hipparchus, Minos, Rivals, Charmides, Lysis, second Hippias, Clitophon, Cratylus, and Meno, supposing all these to be the compositions of Plato.—Ten dialogues are placed in the second period, either because they contain some chronological particular which enables us to assign them to the time that intervened between the death of Socrates and the founding of the Academy; or because, though wanting such an index of their age, they still evidently belong to this period. In all these productions, Plato appears to have had for his object the continuation of the enterprise which had been interrupted by the death of Socrates, namely, the war against the Sophists. These dialogues are the Ion, Euthydemus, the first Hippias, the Protagoras, Gorgias, Theætetus, Sophist, Politicus, Parmenides, and Philebus.—All the other dialogues of Plato, excepting the Timæus and Critias, namely, the Phædrus, Menexenus, Banquet, Republic, were written by him in the prime of his life, and before age had impaired his mental powers, or during the twenty years in which he directed the Academy. In the fourth period, Plato wrote the letters that have come down to us (supposing that these are actually his), his great work on the laws, and the two dialogues entitled Timæus and Critias.—We will now proceed to give a brief sketch of the individual productions of the philosopher, premising that most of the Platonic dialogues have, as will presently be perceived, a double title. The former of these is commonly the name of the individual who bears the most prominent part in the dialogue; the second is the addition of some later hand, and has reference to the contents of the dialogue itself. As these contents, however, are, for the most part, very diversified in their nature, this<noinclude><references/></noinclude>"
+}

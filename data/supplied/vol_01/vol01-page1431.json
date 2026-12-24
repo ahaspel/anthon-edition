@@ -1,0 +1,167 @@
+{
+ "volume": 1,
+ "page_number": 1431,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1430",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1430",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2548,
+     239
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     232,
+     1346,
+     1277
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1277,
+     1353,
+     2298
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2298,
+     1355,
+     3311
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3311,
+     1353,
+     4321
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     239,
+     2548,
+     1227
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1337,
+     1227,
+     2548,
+     2296
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1345,
+     2296,
+     2548,
+     3255
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1344,
+     3255,
+     2548,
+     4321
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||SUPPLEMENT.|1413}}",
+   "c1s1": "tinople by the Latins in 1204, down to the year 1261, when Michael Palæologus delivered the city from the foreign yoke. The MS. of this work was found in the library of Georgius Cantacuzenus at Constantinople, and afterward brought to Europe. (''Fabricius'', ''Bibl. Græc.'', vol. 7, p. 768.) The first edition of this work, with a Latin translation and notes, was published by Theodorus Douza, Lugd. Batav., 1614, 8vo; but a more critical one by Leo Allatius, who used a Vatican MS., and divided the text into chapters. It has the title Γεωργίου τοῦ Ἀκροπολίτου τοῦ μεγάλου λογοθέτου χρονικὴ συγγραφή, ''Georgii Acropolitæ, magni Logothetæ, Historia'', &c., Paris, 1651, fol. This edition is reprinted in the “Corpus Byzantinorum Scriptorum,” Venice, 1729, vol. 12. This chronicle contains one of the most remarkable periods of Byzantine history, but it is so short that it seems to be only an abridgment of another work of the same author, which is lost.",
+   "c1s2": "Acropolita perhaps composed it with the view of giving it as a compendium to those young men whose scientific education he superintended, after his return from his first embassy to Bulgaria. The history of Michael Palæologus by Pachymeres may be considered as a continuation of the work of Acropolita. Besides this work, Acropolita wrote several orations, which he delivered in his capacity as great logotheta, and as director of the negotiations with the pope; but these orations have not been published. Fabricius (vol. 7, p. 471) speaks of a MS. which has the title Περὶ τῶν ἀπὸ κτίσεως κόσμου ἐτῶν καὶ περὶ τῶν βασιλευσάντων μέχρι ἁλώσεως Κωνσταντινουπόλεως. Georgius, or Gregorius Cyprius, who has written a short encomium of Acropolita, calls him the Plato and the Aristotle of his time. This “encomium” is printed, with a Latin translation, at the head of the edition of Acropolita by Th. Douza: it contains useful information concerning Acropolita,",
+   "c1s3": "although it is full of adulation. Farther information is contained in Acropolita’s history, especially in the latter part of it, and in Pachymeres, 4, 28; 6, 26, 34, seq.\n\n{{sc|Actōrius Naso}}, M., seems to have written a life of Julius Cæsar, or a history of his times, which is quoted by Suetonius (''Jul.'', 9, 52). The time at which he lived is uncertain, but from the way in which he is referred to by Suetonius, he would almost seem to have been a contemporary of Cæsar.\n\n{{sc|Actuārius}} (Ἀκτουάριος), the surname by which an ancient Greek physician, whose real name was Joannes, is commonly known. His father’s name was Zacharias; he himself practised at Constantinople, and, as it appears, with some degree of credit, as he was honoured with the title of ''Actuarius'', a dignity frequently conferred at that court upon physicians. (''Dict. of Ant.'', p. 631, b.) Very little is known of the events of his life, and his date",
+   "c1s4": "is rather uncertain, as some persons reckon him to have lived in the eleventh century, and others bring him down as low as the beginning of the fourteenth. He probably lived towards the end of the thirteenth century, as one of his works is dedicated to his tutor, Joseph Racendytes, who lived in the reign of Andronicus II. Palæologus, A.D. 1281–1328. One of his schoolfellows is supposed to have been Apocauchus, whom he describes (though without naming him) as going upon an embassy to the north. (''De Meth. Med.'', ''Præf.'' in 1, 2, p. 139, 169.)\n\nOne of his works is entitled Περὶ Ἐνεργειῶν καὶ Παθῶν τοῦ Ψυχικοῦ Πνεύματος, καὶ τῆς κατ’ αὐτὸ Διαίτης, “De Actionibus et Affectibus Spiritus Animalis, ejusque Nutritione.” This is a psychological and physiological work in two books, in which all his reasoning, says Freind, seems to be founded upon the principles laid down by Aristotle, Galen, and others, with relation to the same subject. The style",
+   "c2s1": "of this tract is by no means impure, and has a great mixture of the old Attic in it, which is very rarely to be met with in the later Greek writers. A tolerably full abstract of it is given by Barchusen, ''Hist. Medic.'', Dial. 14, p. 338, &c. It was first published, Venet., 1547, 8vo, in a Latin translation by Jul. Alexandrinus de Neustain. The first edition of the original was published, Paris, 1557, 8vo, edited, without notes or preface, by Jac. Goupyl. A second Greek edition appeared in 1774, 8vo, Lips., under the care of J. F. Fischer. Ideler has also inserted it in the first volume of his ''Physici et Medici Græci Minores'', Berol., 8vo, 1841; and the first part of J. S. Bernardi ''Reliquiæ Medico-Criticæ'', ed. Gruner, Jenæ, 1795, 8vo, contains some Greek scholia on the work.\n\nAnother of his extant works is entitled Θεραπευτικὴ Μέθοδος, “De Methodo Medendi,” in six",
+   "c2s2": "books, which have hitherto appeared complete only in a Latin translation, though Dietz had, before his death, collected materials for a Greek edition of this and his other works. (See his preface to Galen, ''De Dissect. Musc.'') In these books, says Freind, though he chiefly follows Galen, and very often Aëtius and Paulus Ægineta without naming him, yet he makes use of whatever he finds to his purpose, both in the old and modern writers, as well barbarians as Greeks; and, indeed, we find in him several things that are not to be met with elsewhere. The work was written extempore, and designed for the use of Apocauchus during his embassy to the north. (''Præf.'', 1, p. 139.) A Latin translation of this work by Corn. H. Mathisius was first published, Venet., 1554, 4to. The first four books appear sometimes to have been considered to form a complete work, of which the first and second have been inserted by Ideler in the second volume of his ''Phys. et Med. Gr. Min.'', Berol., 1842, under the title Περὶ",
+   "c2s3": "Διαγνώσεως Παθῶν, “De Morborum Dignotione,” and from which the Greek extracts in H. Stephens’s ''Dictionarium Medicum'', Par., 1564, 8vo, are probably taken. The fifth and sixth books have also been taken for a separate work, and were published by themselves, Par., 1539, 8vo, and Basil., 1540, 8vo, in a Latin translation by J. Ruellius, with the title “De Medicamentorum Compositione.” An extract from this work is inserted in Fernel’s collection of writers, ''De Febribus'', Venet., 1576, fol.\n\nHis other extant work is Περὶ Οὐρῶν, “De Urinis,” in seven books. He has treated of this subject very fully and distinctly, and, though he goes upon the plan which Theophilus Protospatharius had marked out, yet he has added a great deal of original matter. It is the most complete and systematic work on the subject that remains from antiquity; so much so that, till the chemical improvements of the",
+   "c2s4": "last hundred years, he had left hardly anything new to be said by the moderns, many of whom, says Freind, transcribed it almost word for word. This work was first published in a Latin translation by Ambrose Leo, which appeared in 1519, Venet., 4to, and has been several times reprinted; the Greek original has been published for the first time in the second volume of Ideler’s work quoted above. Two Latin editions of his collected works are said by Choulant (''Handbuch der Bücherkunde für die Æltere Medicin'', Leipzig, 1841) to have been published in the same year, 1556, one at Paris, and the other at Lyons, both in 8vo. His three works are also inserted in the ''Medicæ Artis Principes'' of H. Stephens, Par., 1567, fol. (''Freind’s Hist. of Physic.''—''Sprengel'', ''Hist. de la Méd.''—''Haller'', ''Biblioth. Medic. Pract.''—''Barchusen'', ''Hist. Medic.'')\n\n{{sc|Aculĕo}} occurs as a surname of C. Furius, who was quæstor of L. Scipio, and was condemned of peculatus. (''Liv.'', 38, 55.) Aculeo, however, seems"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 9,
+    "input_tokens": 14832,
+    "output_tokens": 4276,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 28503
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||SUPPLEMENT.|1413}}</noinclude>tinople by the Latins in 1204, down to the year 1261, when Michael Palæologus delivered the city from the foreign yoke. The MS. of this work was found in the library of Georgius Cantacuzenus at Constantinople, and afterward brought to Europe. (''Fabricius'', ''Bibl. Græc.'', vol. 7, p. 768.) The first edition of this work, with a Latin translation and notes, was published by Theodorus Douza, Lugd. Batav., 1614, 8vo; but a more critical one by Leo Allatius, who used a Vatican MS., and divided the text into chapters. It has the title Γεωργίου τοῦ Ἀκροπολίτου τοῦ μεγάλου λογοθέτου χρονικὴ συγγραφή, ''Georgii Acropolitæ, magni Logothetæ, Historia'', &c., Paris, 1651, fol. This edition is reprinted in the “Corpus Byzantinorum Scriptorum,” Venice, 1729, vol. 12. This chronicle contains one of the most remarkable periods of Byzantine history, but it is so short that it seems to be only an abridgment of another work of the same author, which is lost. Acropolita perhaps composed it with the view of giving it as a compendium to those young men whose scientific education he superintended, after his return from his first embassy to Bulgaria. The history of Michael Palæologus by Pachymeres may be considered as a continuation of the work of Acropolita. Besides this work, Acropolita wrote several orations, which he delivered in his capacity as great logotheta, and as director of the negotiations with the pope; but these orations have not been published. Fabricius (vol. 7, p. 471) speaks of a MS. which has the title Περὶ τῶν ἀπὸ κτίσεως κόσμου ἐτῶν καὶ περὶ τῶν βασιλευσάντων μέχρι ἁλώσεως Κωνσταντινουπόλεως. Georgius, or Gregorius Cyprius, who has written a short encomium of Acropolita, calls him the Plato and the Aristotle of his time. This “encomium” is printed, with a Latin translation, at the head of the edition of Acropolita by Th. Douza: it contains useful information concerning Acropolita, although it is full of adulation. Farther information is contained in Acropolita’s history, especially in the latter part of it, and in Pachymeres, 4, 28; 6, 26, 34, seq.\n\n{{sc|Actōrius Naso}}, M., seems to have written a life of Julius Cæsar, or a history of his times, which is quoted by Suetonius (''Jul.'', 9, 52). The time at which he lived is uncertain, but from the way in which he is referred to by Suetonius, he would almost seem to have been a contemporary of Cæsar.\n\n{{sc|Actuārius}} (Ἀκτουάριος), the surname by which an ancient Greek physician, whose real name was Joannes, is commonly known. His father’s name was Zacharias; he himself practised at Constantinople, and, as it appears, with some degree of credit, as he was honoured with the title of ''Actuarius'', a dignity frequently conferred at that court upon physicians. (''Dict. of Ant.'', p. 631, b.) Very little is known of the events of his life, and his date is rather uncertain, as some persons reckon him to have lived in the eleventh century, and others bring him down as low as the beginning of the fourteenth. He probably lived towards the end of the thirteenth century, as one of his works is dedicated to his tutor, Joseph Racendytes, who lived in the reign of Andronicus II. Palæologus, A.D. 1281–1328. One of his schoolfellows is supposed to have been Apocauchus, whom he describes (though without naming him) as going upon an embassy to the north. (''De Meth. Med.'', ''Præf.'' in 1, 2, p. 139, 169.)\n\nOne of his works is entitled Περὶ Ἐνεργειῶν καὶ Παθῶν τοῦ Ψυχικοῦ Πνεύματος, καὶ τῆς κατ’ αὐτὸ Διαίτης, “De Actionibus et Affectibus Spiritus Animalis, ejusque Nutritione.” This is a psychological and physiological work in two books, in which all his reasoning, says Freind, seems to be founded upon the principles laid down by Aristotle, Galen, and others, with relation to the same subject. The style of this tract is by no means impure, and has a great mixture of the old Attic in it, which is very rarely to be met with in the later Greek writers. A tolerably full abstract of it is given by Barchusen, ''Hist. Medic.'', Dial. 14, p. 338, &c. It was first published, Venet., 1547, 8vo, in a Latin translation by Jul. Alexandrinus de Neustain. The first edition of the original was published, Paris, 1557, 8vo, edited, without notes or preface, by Jac. Goupyl. A second Greek edition appeared in 1774, 8vo, Lips., under the care of J. F. Fischer. Ideler has also inserted it in the first volume of his ''Physici et Medici Græci Minores'', Berol., 8vo, 1841; and the first part of J. S. Bernardi ''Reliquiæ Medico-Criticæ'', ed. Gruner, Jenæ, 1795, 8vo, contains some Greek scholia on the work.\n\nAnother of his extant works is entitled Θεραπευτικὴ Μέθοδος, “De Methodo Medendi,” in six books, which have hitherto appeared complete only in a Latin translation, though Dietz had, before his death, collected materials for a Greek edition of this and his other works. (See his preface to Galen, ''De Dissect. Musc.'') In these books, says Freind, though he chiefly follows Galen, and very often Aëtius and Paulus Ægineta without naming him, yet he makes use of whatever he finds to his purpose, both in the old and modern writers, as well barbarians as Greeks; and, indeed, we find in him several things that are not to be met with elsewhere. The work was written extempore, and designed for the use of Apocauchus during his embassy to the north. (''Præf.'', 1, p. 139.) A Latin translation of this work by Corn. H. Mathisius was first published, Venet., 1554, 4to. The first four books appear sometimes to have been considered to form a complete work, of which the first and second have been inserted by Ideler in the second volume of his ''Phys. et Med. Gr. Min.'', Berol., 1842, under the title Περὶ Διαγνώσεως Παθῶν, “De Morborum Dignotione,” and from which the Greek extracts in H. Stephens’s ''Dictionarium Medicum'', Par., 1564, 8vo, are probably taken. The fifth and sixth books have also been taken for a separate work, and were published by themselves, Par., 1539, 8vo, and Basil., 1540, 8vo, in a Latin translation by J. Ruellius, with the title “De Medicamentorum Compositione.” An extract from this work is inserted in Fernel’s collection of writers, ''De Febribus'', Venet., 1576, fol.\n\nHis other extant work is Περὶ Οὐρῶν, “De Urinis,” in seven books. He has treated of this subject very fully and distinctly, and, though he goes upon the plan which Theophilus Protospatharius had marked out, yet he has added a great deal of original matter. It is the most complete and systematic work on the subject that remains from antiquity; so much so that, till the chemical improvements of the last hundred years, he had left hardly anything new to be said by the moderns, many of whom, says Freind, transcribed it almost word for word. This work was first published in a Latin translation by Ambrose Leo, which appeared in 1519, Venet., 4to, and has been several times reprinted; the Greek original has been published for the first time in the second volume of Ideler’s work quoted above. Two Latin editions of his collected works are said by Choulant (''Handbuch der Bücherkunde für die Æltere Medicin'', Leipzig, 1841) to have been published in the same year, 1556, one at Paris, and the other at Lyons, both in 8vo. His three works are also inserted in the ''Medicæ Artis Principes'' of H. Stephens, Par., 1567, fol. (''Freind’s Hist. of Physic.''—''Sprengel'', ''Hist. de la Méd.''—''Haller'', ''Biblioth. Medic. Pract.''—''Barchusen'', ''Hist. Medic.'')\n\n{{sc|Aculĕo}} occurs as a surname of C. Furius, who was quæstor of L. Scipio, and was condemned of peculatus. (''Liv.'', 38, 55.) Aculeo, however, seems<noinclude><references/></noinclude>"
+}

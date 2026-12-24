@@ -12,6 +12,7 @@ import re
 import sys
 from pathlib import Path
 
+from anthon import printed_page
 from anthon.scans import scan
 from wikikit.scan import supplied
 from wikikit.scan.desk_site import DeskBook, main
@@ -23,30 +24,21 @@ TEXT_STARTS = {1: 19}
 _HEAD = re.compile(r"^\{\{RunningHeader\|([^|{}]*)\|([^|{}]*)\|([^|{}]*)\}\}$")
 
 
-def _head(volume: int, leaf: int):
-    """The running head's number and guide words, or None."""
+def _guide_words(volume: int, leaf: int) -> list[str]:
+    """The running head's words, its number aside."""
     if not supplied.path_for(volume, leaf).exists():
-        return None
+        return []
     m = _HEAD.match(supplied.page_parts(supplied.read(volume, leaf)["raw_text"])[0].strip())
-    if not m:
-        return None
-    fields = [f.strip() for f in m.groups()]
-    number = next((f for f in fields if f.isdigit()), None)
-    return number, [f.rstrip(".") for f in fields if f and not f.isdigit()]
+    fields = [f.strip() for f in m.groups()] if m else []
+    return [f.rstrip(".") for f in fields if f and not f.rstrip("*").isdigit()]
 
 
 def label(volume: int, leaf: int) -> str:
-    """The page as the book numbers it, from its running head (the Supplement
-    and the Essay print the number at the head; the dictionary at the foot,
-    which the head takes too), with the head's guide words — or, on a page
-    whose head holds no number (the dictionary's first, under its title), from
-    the next leaf's; else the leaf, how this book's scans are addressed."""
-    head = _head(volume, leaf)
-    number, words = head or (None, [])
-    if number is None and (after := _head(volume, leaf + 1)) and after[0]:
-        number = str(int(after[0]) - 1)
+    """The page as the book numbers it, with its running head's guide words;
+    the leaf, how this book's scans are addressed, where it has no number."""
+    number = printed_page(leaf)
     where = f"p. {number}" if number else f"Leaf {leaf}"
-    words = " – ".join(dict.fromkeys(words))
+    words = " – ".join(dict.fromkeys(_guide_words(volume, leaf)))
     return f"{where} ({words})" if words else where
 
 
@@ -72,7 +64,7 @@ HELP = """\
       is not printed.</p>
       <p><b>Greek</b> is in Greek letters, with every accent and breathing as printed, and never in italic. If you do
       not read Greek, compare it letter by letter; zoom the scan in for the marks.</p>
-      <p><b>The page number</b> printed at the foot goes in the middle of the running head: {{RunningHeader|CRA|152|CRA}}.
+      <p><b>The page number</b> printed at the foot need not be typed: the desk knows it and shows it above the page.
       A single capital printed at the foot (B, C, D) is the binder's: leave it out.</p>
 """
 

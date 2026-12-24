@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1229,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1228",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1228",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1300,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2517,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     209,
+     1315,
+     835
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     835,
+     1316,
+     1640
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1640,
+     1317,
+     2721
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2721,
+     1317,
+     3797
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3797,
+     1320,
+     4357
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     213,
+     2517,
+     1263
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1306,
+     1263,
+     2517,
+     2283
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1308,
+     2283,
+     2517,
+     3354
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1309,
+     3354,
+     2517,
+     4357
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SENECA.||SENECA.}}",
+   "c1s1": "printed along with the works of Seneca the philosopher, and the best of the editions thus given is that of Heinsius, ''Amst.'', 1620, 8vo. A separate edition appeared from the Bipont press in 1783, 8vo; and in 1831, from the Paris press, by Bouillet, forming part of the collection of Lemaire. From some researches of Niebuhr, he would seem to have been the author also of a history. (''Niebuhr, ad Cic.'', ''Liv. et Senecæ, fragm.'', p. 104, ''Rom.'', 1820.)—II. L., A celebrated Roman writer, son of M. Annæus Seneca, the rhetorician, and Helvia, born at Corduba, in the second or",
+   "c1s2": "third year of the Christian era. He was still very young when his father removed to Rome, where the son received his education. The oratorical profession became his choice when he attained to years of maturity, and he plead in several causes before the public tribunals. The frantic Caligula, who was jealous of every species of talents, sought to destroy him, but spared his life, it is said, when it was represented to him that Seneca’s health was feeble, and that he would, in all probability, be only short lived. He afterward attained to the quæstorship. In the first year of the reign of Claudius, Messalina, who hated him, had Seneca implicated in the accusation of adultery which was brought against the paramours of Julia, daughter of Germanicus, and caused him to be banished to the",
+   "c1s3": "island of Corsica, where he passed eight years of seclusion. Agrippina, the second wife of Claudius, recalled him from banishment, and appointed him tutor to Nero, in conjunction with Burrhus. The latter was the young prince’s instructer in military science, and endeavoured to communicate his own sedateness and gravity of manners. Elegant accomplishments, taste for the arts, and polite address were Seneca’s province. Among other tutorial employment, he composed Nero’s speeches. The first, a funeral oration for Claudius, was unfortunate in its effect, according to Tacitus. (''Ann.'', 13, 3.) Nero’s next harangue, probably also written by Seneca, though Tacitus does not say so, gave universal satisfaction. It was delivered on his first appearance in the senate, and promised a reign of moderation. Dio Cassius says that this address was ordered to be engraven on a pillar of solid silver, and to be publicly read every year when the consuls entered on their office.—Seneca soon obtained an exclusive influence over his pupil, and en-",
+   "c1s4": "gaged Annæus Serenus, who stood high in his esteem and friendship, to assist him in the means, not very creditable, of preserving his ascendancy, by supplying Nero with a mistress, and persecuting his patroness Agrippina, whose indignation rose above all restraint. Tacitus puts into her mouth a few emphatic words, said to have been uttered in the emperor’s hearing. They have been finely imitated and expanded by Racine, in his tragedy of Britannicus; and Gray, in his short fragment of Agrippina, has done little more than translate Racine. Agrippina regained a temporary influence, and succeeded in punishing some of her accusers and rewarding her friends. Among the promotions obtained by her was that of Balbillus to the province of Egypt. It seems strange that a person so highly spoken of by Seneca should have been patronised by Agrippina at this juncture.—It was not till Suillius had too justly upbraided, but, at the same time, coarsely reviled Seneca, that the latter incurred any large portion of popular censure. Among the grounds",
+   "c1s5": "on which Suillius attacked him were those of usury, avarice, and rapacity. That he was avaricious is beyond all question; but his practices must have been exorbitant to justify so violent an invective as that recorded by Tacitus, and where Suillius charges him with having amassed 300,000,000 sesterces. (''Ann.'', 13, 42.) The only historical authority on which Seneca’s memory is loaded with the charge of usury, is that of Dio, who says that the philosopher had placed very large sums out at interest in Britain, and that his",
+   "c2s1": "vexatious and unrelenting demands of payment had been the cause of insurrections among the Britons. But Dio’s veracity has been suspected on some occasions; and as for the colour given to the imputation by the passage quoted from Tacitus, it must be remembered that it occurs as proceeding from the mouth of an enraged enemy. These imputed faults could scarcely escape a hint from Juvenal, although he had made use of him before as a contrast to Nero, and seems generally favourable to his character.—Seneca’s share in the death inflicted on Agrippina by her son, and a strong suspicion that he drew up the palliative account of it, bears still harder on his fame. The savage mode of the assassination, and the meanness of the posthumous honours paid to her, a circumstance of infinitely more importance than modern ideas attach to it, as affecting the future happiness and condition of the departed spirit, reflect incredible disgrace on all concerned. Retribution soon overtook these",
+   "c2s2": "unworthy compliances with the will of a wicked master. Nero, to whom, in the usual descent from bad to worse, the slightest infusion of virtue was an offence, listened to evil counsellors, and with complacency allowed the most respectable of his adherents to be traduced, and among them, in particular, Seneca. He was charged with having exorbitant wealth, above the condition of a private citizen, and yet, with unappeasable avarice, grasping after more: his rage for popularity was represented as no less violent; he was accused of courting the affections of the people, and, by the grandeur of his villas and the beauty of his gardens, hoping to vie with imperial splendour. In matters of taste and genius, too. and especially in poetic composition, he had the hardihood to become the rival of his imperial master. The skill of the prince, moreover, in the management of chariots, was reported to be with him a matter of raillery. (''Ann.'', 14, 52.) There is too much reason to believe that his numerous",
+   "c2s3": "villas, his extensive gardens and great riches, whetted the edge of these accusations. His speech to the emperor, in which he offers to resign all his wealth and power, and asks permission to retire, is a fine specimen of apologetic eloquence. His admissions confirm Dio’s account of his immoderate riches; but the historian probably exaggerates when he imputes the insurrection in Britain to his exactions. From this time he avoided the court, and lived an abstemious life in constant danger. His works, however, show that he was more useful in retirement than while filling high offices. He devoted himself to philosophy, natural and moral. Nero now sought his destruction; and Piso’s conspiracy, to which he was supposed to be a party, gave an opportunity. (''Tac.'', ''Ann.'', 15, 60, ''seqq.'') His death took place in the following manner: Sylvanus the tribune, by order of Nero, surrounded Seneca’s magnificent villa, near Rome, with a troop of soldiers, and then sent in a centurion to acquaint him with the emperor’s orders, that he should",
+   "c2s4": "put himself to death. On the receipt of this command, he opened the veins of his arms and legs, and then was put into a hot bath: this was found ineffectual; at his time of life, says Tacitus, the blood was slow and languid. The decay of nature, and the impoverishing diet to which he had used himself, left him in a feeble condition. He ordered the vessels of his legs and joints to be punctured. After that operation he began to labour with excruciating pains. Lest his sufferings should overpower the constancy of his wife, or the sight of her afflictions prove too much for his sensibility, he persuaded her to retire into another room. He called for his secretaries, and, as life was ebbing away, dictated his final discourse. Fatigued at last with pain, worn out, and exhausted, he requested his friend Statius Annæus, whose fidelity and medical skill he had often experienced, to administer a draught of hemlock. The potion was swallowed, but without any immediate"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14723,
+    "output_tokens": 2936,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SENECA.||SENECA.}}</noinclude>printed along with the works of Seneca the philosopher, and the best of the editions thus given is that of Heinsius, ''Amst.'', 1620, 8vo. A separate edition appeared from the Bipont press in 1783, 8vo; and in 1831, from the Paris press, by Bouillet, forming part of the collection of Lemaire. From some researches of Niebuhr, he would seem to have been the author also of a history. (''Niebuhr, ad Cic.'', ''Liv. et Senecæ, fragm.'', p. 104, ''Rom.'', 1820.)—II. L., A celebrated Roman writer, son of M. Annæus Seneca, the rhetorician, and Helvia, born at Corduba, in the second or third year of the Christian era. He was still very young when his father removed to Rome, where the son received his education. The oratorical profession became his choice when he attained to years of maturity, and he plead in several causes before the public tribunals. The frantic Caligula, who was jealous of every species of talents, sought to destroy him, but spared his life, it is said, when it was represented to him that Seneca’s health was feeble, and that he would, in all probability, be only short lived. He afterward attained to the quæstorship. In the first year of the reign of Claudius, Messalina, who hated him, had Seneca implicated in the accusation of adultery which was brought against the paramours of Julia, daughter of Germanicus, and caused him to be banished to the island of Corsica, where he passed eight years of seclusion. Agrippina, the second wife of Claudius, recalled him from banishment, and appointed him tutor to Nero, in conjunction with Burrhus. The latter was the young prince’s instructer in military science, and endeavoured to communicate his own sedateness and gravity of manners. Elegant accomplishments, taste for the arts, and polite address were Seneca’s province. Among other tutorial employment, he composed Nero’s speeches. The first, a funeral oration for Claudius, was unfortunate in its effect, according to Tacitus. (''Ann.'', 13, 3.) Nero’s next harangue, probably also written by Seneca, though Tacitus does not say so, gave universal satisfaction. It was delivered on his first appearance in the senate, and promised a reign of moderation. Dio Cassius says that this address was ordered to be engraven on a pillar of solid silver, and to be publicly read every year when the consuls entered on their office.—Seneca soon obtained an exclusive influence over his pupil, and engaged Annæus Serenus, who stood high in his esteem and friendship, to assist him in the means, not very creditable, of preserving his ascendancy, by supplying Nero with a mistress, and persecuting his patroness Agrippina, whose indignation rose above all restraint. Tacitus puts into her mouth a few emphatic words, said to have been uttered in the emperor’s hearing. They have been finely imitated and expanded by Racine, in his tragedy of Britannicus; and Gray, in his short fragment of Agrippina, has done little more than translate Racine. Agrippina regained a temporary influence, and succeeded in punishing some of her accusers and rewarding her friends. Among the promotions obtained by her was that of Balbillus to the province of Egypt. It seems strange that a person so highly spoken of by Seneca should have been patronised by Agrippina at this juncture.—It was not till Suillius had too justly upbraided, but, at the same time, coarsely reviled Seneca, that the latter incurred any large portion of popular censure. Among the grounds on which Suillius attacked him were those of usury, avarice, and rapacity. That he was avaricious is beyond all question; but his practices must have been exorbitant to justify so violent an invective as that recorded by Tacitus, and where Suillius charges him with having amassed 300,000,000 sesterces. (''Ann.'', 13, 42.) The only historical authority on which Seneca’s memory is loaded with the charge of usury, is that of Dio, who says that the philosopher had placed very large sums out at interest in Britain, and that his vexatious and unrelenting demands of payment had been the cause of insurrections among the Britons. But Dio’s veracity has been suspected on some occasions; and as for the colour given to the imputation by the passage quoted from Tacitus, it must be remembered that it occurs as proceeding from the mouth of an enraged enemy. These imputed faults could scarcely escape a hint from Juvenal, although he had made use of him before as a contrast to Nero, and seems generally favourable to his character.—Seneca’s share in the death inflicted on Agrippina by her son, and a strong suspicion that he drew up the palliative account of it, bears still harder on his fame. The savage mode of the assassination, and the meanness of the posthumous honours paid to her, a circumstance of infinitely more importance than modern ideas attach to it, as affecting the future happiness and condition of the departed spirit, reflect incredible disgrace on all concerned. Retribution soon overtook these unworthy compliances with the will of a wicked master. Nero, to whom, in the usual descent from bad to worse, the slightest infusion of virtue was an offence, listened to evil counsellors, and with complacency allowed the most respectable of his adherents to be traduced, and among them, in particular, Seneca. He was charged with having exorbitant wealth, above the condition of a private citizen, and yet, with unappeasable avarice, grasping after more: his rage for popularity was represented as no less violent; he was accused of courting the affections of the people, and, by the grandeur of his villas and the beauty of his gardens, hoping to vie with imperial splendour. In matters of taste and genius, too. and especially in poetic composition, he had the hardihood to become the rival of his imperial master. The skill of the prince, moreover, in the management of chariots, was reported to be with him a matter of raillery. (''Ann.'', 14, 52.) There is too much reason to believe that his numerous villas, his extensive gardens and great riches, whetted the edge of these accusations. His speech to the emperor, in which he offers to resign all his wealth and power, and asks permission to retire, is a fine specimen of apologetic eloquence. His admissions confirm Dio’s account of his immoderate riches; but the historian probably exaggerates when he imputes the insurrection in Britain to his exactions. From this time he avoided the court, and lived an abstemious life in constant danger. His works, however, show that he was more useful in retirement than while filling high offices. He devoted himself to philosophy, natural and moral. Nero now sought his destruction; and Piso’s conspiracy, to which he was supposed to be a party, gave an opportunity. (''Tac.'', ''Ann.'', 15, 60, ''seqq.'') His death took place in the following manner: Sylvanus the tribune, by order of Nero, surrounded Seneca’s magnificent villa, near Rome, with a troop of soldiers, and then sent in a centurion to acquaint him with the emperor’s orders, that he should put himself to death. On the receipt of this command, he opened the veins of his arms and legs, and then was put into a hot bath: this was found ineffectual; at his time of life, says Tacitus, the blood was slow and languid. The decay of nature, and the impoverishing diet to which he had used himself, left him in a feeble condition. He ordered the vessels of his legs and joints to be punctured. After that operation he began to labour with excruciating pains. Lest his sufferings should overpower the constancy of his wife, or the sight of her afflictions prove too much for his sensibility, he persuaded her to retire into another room. He called for his secretaries, and, as life was ebbing away, dictated his final discourse. Fatigued at last with pain, worn out, and exhausted, he requested his friend Statius Annæus, whose fidelity and medical skill he had often experienced, to administer a draught of hemlock. The potion was swallowed, but without any immediate<noinclude><references/></noinclude>"
+}

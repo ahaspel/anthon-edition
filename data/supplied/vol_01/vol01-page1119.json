@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1119,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1118",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1118",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.15,
+  "column_width": 1415,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2703,
+     206
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     206,
+     1434,
+     1255
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1255,
+     1430,
+     2328
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2328,
+     1430,
+     3399
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3399,
+     1430,
+     4342
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     205,
+     2703,
+     1303
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1421,
+     1303,
+     2703,
+     2218
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1421,
+     2218,
+     2703,
+     3024
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1421,
+     3024,
+     2703,
+     4033
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1422,
+     4033,
+     2703,
+     4342
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PLUTO.||PLU}}",
+   "c1s1": "plant which bears her name. (''Schol. ad Nicand.'', ''Alex'', 374.—''Oppian'', ''Hal.'', 3, 486.—''Ovid'', ''Met.'', 10, 730.)—Pluto, Homer tells us, was once wounded in the shoulder by the arrows of Hercules; but, from the ambiguity of the phrase used by the poet (ἐν πύλῳ, ''Il.'', 5, 395), it is difficult to determine the scene of the conflict. Some say that it was at the gate of the nether world, when the hero was sent to drag the dog of Hades to the realms of day. (''Schol. ad Il.'', ''l. c.''—''Heyne ad Il.'', ''l. c.''—''Schol. ad Od.'', 11, 605.) Others maintain that it was in Pylos, where the god was aiding his worshippers against the son of Jupiter. (''Apollod.'', 2, 7, 3.—''Pausan.'', 6, 25.—''Pind.'', ''Ol.'', 9, 50.—''Schol. ad Pind.'', ''l. c.'') Heyne, Müller, and Buttmann are in favour of this sense of the phrase.—The region over which Pluto presided is represented in the Iliad and in the Theogony as being within the earth. (''Il.'', 3, 278.—''Ib.'', 9, 568.—''Ib.'', 20, 61.—''Ib.'', 23, 100.—''Theog.'', 455, 767.) In the Odyssey it is placed in",
+   "c1s2": "the dark region beyond the stream of Ocean. (''Od.'', 10, 508.—''Ib.'', 11, 1.) Its name is Erebus, with which the appellation Hades became afterward synonymous. The poets everywhere describe it as dreary, dark, and cheerless. The dead, without distinction of good or evil, age or rank, wander there, conversing about their former state on earth: they are unhappy, and they feel their wretched state acutely. They have no strength, or power of mind or body. Some few, enemies of the gods, such as Sisyphus, Tityus, Tantalus, are punished for their crimes, but not apart from the rest of the dead. Nothing can be more gloomy and comfortless than the whole aspect of the realm of Hades as pictured by Homer.—In process of time, when communication with Egypt and Asia had enlarged the sphere of the ideas of the Greeks, the nether world underwent a total change. It was now divided into two separate regions: Tartarus, which, in the time of Homer and Hesiod, was thought to lie far beneath it, and to be the prison of the Titans, became one of",
+   "c1s3": "these regions, and the place of punishment for wicked men; and Elysium, which lay on the shore of the stream of Ocean, the retreat of the children and relatives of the king of the gods, was moved down thither to form the place of reward for good men. A stream encompassed the domains of Hades, over which the dead, on paying their passage-money (ναῦλον), were ferried by Charon. The three-headed dog Cerberus guarded the entrance; and the three judges, Minos, Æacus, and Rhadamanthus, allotted his place of bliss or of pain to each of the dead who was brought before their tribunal. This idea is probably founded on the passage in the Odyssey (11, 568) where the hero says he saw Minos judging in Erebus; but, according to the earlier belief, he only judged there as Orion hunted; in other words, he pursued the same occupation as on earth. According to the fine myth in Plato (''Gorgias'', p. 523), Æacus and Rhadamanthus sit at the point in the mead where the path branches off to the Islands of the Blessed and to Tartarus (com-",
+   "c1s4": "pare ''Virg.'', ''Æn.'', 6, 540); the former judging the dead from Europe, the latter those from Asia. If any case proves too difficult for them, it is reserved for the decision of Minos.—The ''River of Oblivion'' (ὁ τῆς λήθης ποταμός) was added to those of Homer’s trans-Oceanic region (Acheron, Pyriphlegethon, and Cocytus), and the dead were led to drink of its waters previous to their returning to animate other bodies on earth. In the sixth book of Virgil’s Æneid will be found the richest and fullest description of the new-modified under-world, and for those who love to trace the progress and change of ideas, it will not be an uninteresting employment to compare it with that in the seventh book of Homer’s Odyssey.—In reading the “portentous falsehoods” (''Lobeck'', ''Aglaoph.'', p. 811) of the Egyptian priests on this subject, one is at a loss which most to wonder at, ''their'' audacity, or the credu-",
+   "c2s1": "lity of the Greeks. For the former asserted, and the latter believed, that Orpheus and Homer had both learned wisdom on the banks of the Nile; and that the Erebus of Greece, and all its parts, personages, and usages, were but transcripts of the mode of burial in Egypt. Here the corpse was, on payment of a piece of money, conveyed by a ferryman (named Charon in the language of Egypt) over the Acherusian lake, after it had received its sentence from the judges appointed for that purpose. Oceanus was but the Egyptian name for the Nile; the Gates of the Sun were merely those of Heliopolis; and Hermes, the conductor of souls, was familiar to the Egyptians; and thus they boldly and falsely appropriated to themselves all the mythic ideas of Greece!—It is worthy of notice, with what unanimity the early races of men placed the abode of departed souls either beneath the earth or in the remote regions of the West. The former notion owes its origin, in all probability, to the simple circumstance of the mortal remains of man being depos-",
+   "c2s2": "ited by most nations in the bosom of the earth; and the habits of thinking and speaking which thence arose, led to the notion of the soul also being placed in a region within the earth. The calmness and stillness of evening succeeding the toils of the day, the majesty of the sun sinking, as it were, to rest amid the glories of the western sky, exert a powerful influence over the human mind, and lead us almost insensibly to picture the West as a region of bliss and tranquillity. The idea of its being the abode of the departed good was therefore an obvious one. Finally, the analogy of the conclusion of the day and the setting of the sun with the close of life, may have led the Greeks, or, it may be, the Phœnicians, to place the dwelling of the dead in general in the dark land on the western shore of Ocean.—Hades, we are told by Homer, possessed a helmet which rendered its wearer invisible; it was",
+   "c2s3": "forged for him by Vulcan, the later writers say, in the time of the war against the Titans. Minerva wore it when aiding Diomede against Mars (''Il.'', 5, 845). When Perseus went on his expedition against the Gorgons, the helm of invisibility covered his brow. (''Apollod.'', 1, 6, 2.)—By artists the god of the lower world was represented similar to his brothers, but he was distinguished from them by his gloomy and rigid mien. (''Keightley’s Mythology'', p. 89, ''seqq.'') Pluto had a temple at Rome under the title of ''Summanus'', dedicated to him during the war with Pyrrhus. (''Ovid'', ''Fast.'', 6, 731.) The cypress, the narcissus, the adianthus, and the thighs of victims, were sacred to him; black animals were sacrificed to him, such as black oxen and sheep. (''Tibull.'', 3, 5, 33.) His title ''Sum-''",
+   "c2s4": "''manus'' was given to him as being ''summus manium''; but Ovid questions whether this deity was the same as Pluto. (''Fuss'', ''Rom. Ant.'', p. 360.)\n\n{{sc|Plutus}}, son of Iasion or Iasius, by Ceres, the goddess of corn, has been confounded by many of the mythologists with Pluto, though plainly distinguished from him as being the god of riches. He was brought up by the goddess of peace, and, on that account, Pax was represented at Athens as holding the god of wealth in her lap. The ancients represented him as blind, and bestowing his favours indiscriminately on the good and bad. He appears as an actor in the comedy of Aristophanes called after his name, and also bears a part in the Timon of Lucian. The Greek form Πλοῦτος means “''wealth''.” The popular belief among the ancients assigned him a dwelling-place in the subterranean regions of Spain, a country famed for its precious metals. Phædrus relates, in one of his fables, that when Hercules was received into heaven, and was",
+   "c2s5": "saluting the gods who thronged around with their congratulations, he turned away his look when Plutus drew near, assigning as a reason for this to Jupiter, who inquired the cause of his strange conduct, that he hated Plutus because he was the friend of the bad,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15645,
+    "output_tokens": 3153,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PLUTO.||PLU}}</noinclude>plant which bears her name. (''Schol. ad Nicand.'', ''Alex'', 374.—''Oppian'', ''Hal.'', 3, 486.—''Ovid'', ''Met.'', 10, 730.)—Pluto, Homer tells us, was once wounded in the shoulder by the arrows of Hercules; but, from the ambiguity of the phrase used by the poet (ἐν πύλῳ, ''Il.'', 5, 395), it is difficult to determine the scene of the conflict. Some say that it was at the gate of the nether world, when the hero was sent to drag the dog of Hades to the realms of day. (''Schol. ad Il.'', ''l. c.''—''Heyne ad Il.'', ''l. c.''—''Schol. ad Od.'', 11, 605.) Others maintain that it was in Pylos, where the god was aiding his worshippers against the son of Jupiter. (''Apollod.'', 2, 7, 3.—''Pausan.'', 6, 25.—''Pind.'', ''Ol.'', 9, 50.—''Schol. ad Pind.'', ''l. c.'') Heyne, Müller, and Buttmann are in favour of this sense of the phrase.—The region over which Pluto presided is represented in the Iliad and in the Theogony as being within the earth. (''Il.'', 3, 278.—''Ib.'', 9, 568.—''Ib.'', 20, 61.—''Ib.'', 23, 100.—''Theog.'', 455, 767.) In the Odyssey it is placed in the dark region beyond the stream of Ocean. (''Od.'', 10, 508.—''Ib.'', 11, 1.) Its name is Erebus, with which the appellation Hades became afterward synonymous. The poets everywhere describe it as dreary, dark, and cheerless. The dead, without distinction of good or evil, age or rank, wander there, conversing about their former state on earth: they are unhappy, and they feel their wretched state acutely. They have no strength, or power of mind or body. Some few, enemies of the gods, such as Sisyphus, Tityus, Tantalus, are punished for their crimes, but not apart from the rest of the dead. Nothing can be more gloomy and comfortless than the whole aspect of the realm of Hades as pictured by Homer.—In process of time, when communication with Egypt and Asia had enlarged the sphere of the ideas of the Greeks, the nether world underwent a total change. It was now divided into two separate regions: Tartarus, which, in the time of Homer and Hesiod, was thought to lie far beneath it, and to be the prison of the Titans, became one of these regions, and the place of punishment for wicked men; and Elysium, which lay on the shore of the stream of Ocean, the retreat of the children and relatives of the king of the gods, was moved down thither to form the place of reward for good men. A stream encompassed the domains of Hades, over which the dead, on paying their passage-money (ναῦλον), were ferried by Charon. The three-headed dog Cerberus guarded the entrance; and the three judges, Minos, Æacus, and Rhadamanthus, allotted his place of bliss or of pain to each of the dead who was brought before their tribunal. This idea is probably founded on the passage in the Odyssey (11, 568) where the hero says he saw Minos judging in Erebus; but, according to the earlier belief, he only judged there as Orion hunted; in other words, he pursued the same occupation as on earth. According to the fine myth in Plato (''Gorgias'', p. 523), Æacus and Rhadamanthus sit at the point in the mead where the path branches off to the Islands of the Blessed and to Tartarus (compare ''Virg.'', ''Æn.'', 6, 540); the former judging the dead from Europe, the latter those from Asia. If any case proves too difficult for them, it is reserved for the decision of Minos.—The ''River of Oblivion'' (ὁ τῆς λήθης ποταμός) was added to those of Homer’s trans-Oceanic region (Acheron, Pyriphlegethon, and Cocytus), and the dead were led to drink of its waters previous to their returning to animate other bodies on earth. In the sixth book of Virgil’s Æneid will be found the richest and fullest description of the new-modified under-world, and for those who love to trace the progress and change of ideas, it will not be an uninteresting employment to compare it with that in the seventh book of Homer’s Odyssey.—In reading the “portentous falsehoods” (''Lobeck'', ''Aglaoph.'', p. 811) of the Egyptian priests on this subject, one is at a loss which most to wonder at, ''their'' audacity, or the credulity of the Greeks. For the former asserted, and the latter believed, that Orpheus and Homer had both learned wisdom on the banks of the Nile; and that the Erebus of Greece, and all its parts, personages, and usages, were but transcripts of the mode of burial in Egypt. Here the corpse was, on payment of a piece of money, conveyed by a ferryman (named Charon in the language of Egypt) over the Acherusian lake, after it had received its sentence from the judges appointed for that purpose. Oceanus was but the Egyptian name for the Nile; the Gates of the Sun were merely those of Heliopolis; and Hermes, the conductor of souls, was familiar to the Egyptians; and thus they boldly and falsely appropriated to themselves all the mythic ideas of Greece!—It is worthy of notice, with what unanimity the early races of men placed the abode of departed souls either beneath the earth or in the remote regions of the West. The former notion owes its origin, in all probability, to the simple circumstance of the mortal remains of man being deposited by most nations in the bosom of the earth; and the habits of thinking and speaking which thence arose, led to the notion of the soul also being placed in a region within the earth. The calmness and stillness of evening succeeding the toils of the day, the majesty of the sun sinking, as it were, to rest amid the glories of the western sky, exert a powerful influence over the human mind, and lead us almost insensibly to picture the West as a region of bliss and tranquillity. The idea of its being the abode of the departed good was therefore an obvious one. Finally, the analogy of the conclusion of the day and the setting of the sun with the close of life, may have led the Greeks, or, it may be, the Phœnicians, to place the dwelling of the dead in general in the dark land on the western shore of Ocean.—Hades, we are told by Homer, possessed a helmet which rendered its wearer invisible; it was forged for him by Vulcan, the later writers say, in the time of the war against the Titans. Minerva wore it when aiding Diomede against Mars (''Il.'', 5, 845). When Perseus went on his expedition against the Gorgons, the helm of invisibility covered his brow. (''Apollod.'', 1, 6, 2.)—By artists the god of the lower world was represented similar to his brothers, but he was distinguished from them by his gloomy and rigid mien. (''Keightley’s Mythology'', p. 89, ''seqq.'') Pluto had a temple at Rome under the title of ''Summanus'', dedicated to him during the war with Pyrrhus. (''Ovid'', ''Fast.'', 6, 731.) The cypress, the narcissus, the adianthus, and the thighs of victims, were sacred to him; black animals were sacrificed to him, such as black oxen and sheep. (''Tibull.'', 3, 5, 33.) His title ''Summanus'' was given to him as being ''summus manium''; but Ovid questions whether this deity was the same as Pluto. (''Fuss'', ''Rom. Ant.'', p. 360.)\n\n{{sc|Plutus}}, son of Iasion or Iasius, by Ceres, the goddess of corn, has been confounded by many of the mythologists with Pluto, though plainly distinguished from him as being the god of riches. He was brought up by the goddess of peace, and, on that account, Pax was represented at Athens as holding the god of wealth in her lap. The ancients represented him as blind, and bestowing his favours indiscriminately on the good and bad. He appears as an actor in the comedy of Aristophanes called after his name, and also bears a part in the Timon of Lucian. The Greek form Πλοῦτος means “''wealth''.” The popular belief among the ancients assigned him a dwelling-place in the subterranean regions of Spain, a country famed for its precious metals. Phædrus relates, in one of his fables, that when Hercules was received into heaven, and was saluting the gods who thronged around with their congratulations, he turned away his look when Plutus drew near, assigning as a reason for this to Jupiter, who inquired the cause of his strange conduct, that he hated Plutus because he was the friend of the bad,<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1084,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1083",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1083",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1376,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     117,
+     1,
+     2696,
+     201
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     195,
+     1342,
+     1294
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     1294,
+     1336,
+     2274
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     2274,
+     1336,
+     2816
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     2816,
+     1336,
+     3785
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     117,
+     3785,
+     1338,
+     4367
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     201,
+     2696,
+     1087
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     1087,
+     2696,
+     2002
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     2002,
+     2696,
+     2650
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1326,
+     2650,
+     2696,
+     3408
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     3408,
+     2696,
+     4367
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PIS||PIS}}",
+   "c1s1": "mit to this injury on the part of their more powerful neighbours, and, having procured the assistance of Phidon, tyrant of Argos, recovered Olympia, where, in the eighth Olympiad, they again celebrated the festival; but the Eleans, in their turn, obtaining succour from Sparta, defeated Phidon, and once more expelled the Pisatæ from Olympia. (''Ephor.'', ''ap. Strab.'', 358.—''Pausan.'', 6, 22.) These, during the 34th Olympiad, being at that time under the authority of Pantaleon, who had possessed himself of the sovereign power, made another effort to regain their ancient prerogative, and, having succeeded in vanquishing their opponents, retained possession of the disputed ground for several years. The final struggle took place in the forty-eighth Olympiad, when the people of Pisa, as Pausanias affirms, supported by the Triphylians, and other neighbouring towns which had revolted from Elis, made war upon that state. The Eleans, however, aided by Sparta, proved victorious, and put an end for ever to this contest by the destruction of Pisa",
+   "c1s2": "and the other confederate towns. (''Pausan'', 6, 22.—''Strabo'', 355.) According to the scholiast on Pindar, the city of Pisa was distant only six stadia from Olympia, in which case we might fix its site near that of ''Miracca'', a little to the east of the celebrated spot now called ''Antilalla''; but Pausanias evidently leads us to suppose it stood on the opposite bank of the river. (''Cramer’s Anc. Greece'', vol. 3, p. 93, ''seqq.'')\n\n{{sc|Pisæ}} (or Pisa, as it is sometimes written), a city of Etruria, on the river Arnus or ''Arno'', about a league from its mouth. We learn from Strabo (222), that formerly it stood at the junction of the Ausar (''Serchio'') and Arnus, but now they both flow into the sea by separate channels. The origin of Pisæ is lost amid the fables to which the Trojan war gave rise, and which are common to so many Italian cities. If we are to believe a tradition recorded by Strabo (''l. c.''), it owed its foundation to some of the followers of Nestor, in",
+   "c1s3": "their wanderings after the fall of Troy. The poets have not failed to adopt this idea. (''Virg.'', ''Æn.'', 10, 179.—''Rutil.'', ''Itin.'', 1, 565.) Lycophron says it was taken by Tyrrhenus from the Ligurians (v. 1241). Servius reports, that Cato had not been able to discover who occupied Pisæ before the Tyrrheni under Tarcho, with the exception of the Teutones, from which account it might be inferred that the most ancient possessors of Pisæ were of northern origin. (''Serv. ad. Æn.'', 10, 179.) Dionysius of Halicarnassus names",
+   "c1s4": "it among the towns occupied by the Pelasgi in the territory of the Siculi. The earliest mention we have of this city in Roman history is in Polybius (2, 16, and 27), from whom we collect, as well as from Livy (21, 39), that its harbour was much frequented by the Romans, in their communication with Sardinia, Gaul, and Spain. It was here that Scipio landed his army when returning from the mouths of the Rhone to oppose Hannibal in Italy. It became a colony 572 A.U.C. (''Liv.'', 41, 43.) Strabo speaks of it as having been formerly an important naval station: in his day it was still a very flourishing commercial town, from the supplies of timber which it furnished to the fleets, and the costly marbles which the neighbouring quarries afforded for the splendid palaces and villas of Rome. (Consult ''Plin.'', 3, 5.—''Ptol.'', p. 64.) Its territory produced wine, and the species of wheat called ''siligo''. (''Plin.'', 14, 3.—''Id.'', 18, 9.) The Portus Pisanus was",
+   "c1s5": "at the mouth of the river, and is described by Rutilius. (''Itin.'', 1, 531.—''Cramer'', ''Anc. It.'', vol. 1, p. 173.) The modern ''Pisa'' occupies the site of the ancient city.\n\n{{sc|Pisander}}, I. an early Greek poet, born at Camirus, in the island of Rhodes, and supposed to have flourished about 650 B.C., although some made him earlier than Hesiod, and contemporary with Eumolpus. He wrote a poem, entitled “Heraclea,” on the labours and exploits of Hercules, of which frequent mention is made by the grammarians. The Alexandrean critics",
+   "c2s1": "assigned him a rank among epic poets after Homer, Hesiod, Panyasis, and Antimachus. We have an epigram in his praise, among those ascribed to Theocritus (''ep.'' 20), and Strabo likewise mentions him among the eminent natives of Rhodes. (''Strab.'', 655.—''Id.'', 688.—Compare ''Quintilian'', 10, 1, 56.) Reiske has advanced the opinion, that the 24th and 25th Idyls of Theocritus are portions of the poem of Pisander. Both these Idyls, though of considerable length, are imperfect. One is entitled Ἡρακλίσκος, “''The Young Hercules'';” the other Ἡρακλῆς Λεοντοφόνος, “''Hercules, the lion-slayer''.” There is also an Idyl of Moschus, the 4th, entitled Μεγάρα, γυνὴ Ἡρακλέους, “''Megara, wife of Hercules'',” which Reiske assigns to the same source with the two other pieces just mentioned. (Consult ''Harles'', ''ad Theocrit.'', ''Id.'', 25.—",
+   "c2s2": "''Heyne'', ''Excurs.'', 1, ''ad Æn.'', 2, p. 285.)—II. A Greek poet, born at Laranda, a city of Lycaonia, in Asia Minor, and who lived during the reign of Alexander Severus. He composed a long poem, entitled Ἡρωϊκαὶ Θεογαμίαι, in which he sang of the nuptials of gods and heroes. The 16th book of this poem is cited, and Suidas calls the whole production a history varied after the epic manner. One of the interlocutors in the Saturnalia of Macrobius (5, 2) accuses Virgil of having translated from Pisander almost all the second book of the Æneid, and particularly the story of the wooden horse. It is evident that Macrobius refers in this to Pisander of Camirus; but he is altogether wrong. We know, from the Chrestomathy of Proclus, that Virgil borrowed from Arctinus and Lesches the history of the horse; and, in fact, the later Pisander, who lived in the time of Severus, borrowed",
+   "c2s3": "from Virgil himself. (''Heyne'', ''Excurs.'', 1, ''ad Æn.'', 2, p. 287.—''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 381.)—III. An epigrammatic poet, supposed by Jacobs to be the same with the native of Camirus above mentioned. (''Catal. Poët Epigr.'', p. 939.) Heyne, however, thinks that he was identical with the younger Pisander. (''Excurs.'', 1, ''ad Æn.'', 2, p. 288.)—IV. An Athenian, one of the leaders of the oligarchical party, and instrumental in bringing about the establishment of the Council of Four Hundred. (''Plut.'', ''Vit. Alcib.'')—V. A Spartan admiral, in the time of Agesilaus, slain in a naval battle with Conon near Cnidus, B.C. 394.",
+   "c2s4": "(''Corn. Nep'', ''Vit. Con.''—''Justin'', 6, 3.)\n\n{{sc|Pisaurum}}, a city of Umbria, on the seacoast, below Ariminum, and near the river Pisaurus. Its origin is uncertain. It became a Roman colony A.U.C. 568 (''Liv.'', 39, 44), but whether it was colonized again by Julius Cæsar or Augustus is uncertain. Inscriptions, however, give it the title of ''Col. Julia.'' The climate of Pisaurum seems to have been in bad repute, according to the opinion of Catullus (81, 3). The modern name of the place is ''Pesaro.'' (''Cramer’s Anc. Italy'', vol. 1, p. 256.)\n\n{{sc|Pisaurus}}, a river of Umbria, running into the Adriatic near Pisaurum. Lucan (2, 406) writes the name Isaurus. (Consult ''Corte'', ''ad loc.'') The modern ap-",
+   "c2s5": "pellation is ''la Foglia''.\n\n{{sc|Pisidĭa}}, a country of Asia Minor, bounded on the west and north by Phrygia, on the east by Isauria, and on the south by Pamphylia. It was a mountainous country, inhabited by a race of the same origin probably as the rude inhabitants of Cicilia Trachea. They seldom paid obedience to the Persian kings; and Alexander the Great found them divided into a number of small independent republics. After the time of Alexander, this country was frequently the lurking-place of the inferior party. In the time of the Seleucidæ, several Pisidian dynasties arose on the frontiers of Phrygia: they enlarged their territories by conquest, so that several of the towns founded by the kings of Syria came to be called Pisidian cities, such as Antiochia, Laodicea, &c. In the time of the Romans, the number of these states of freebooters seems to have"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15108,
+    "output_tokens": 4670,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PIS||PIS}}</noinclude>mit to this injury on the part of their more powerful neighbours, and, having procured the assistance of Phidon, tyrant of Argos, recovered Olympia, where, in the eighth Olympiad, they again celebrated the festival; but the Eleans, in their turn, obtaining succour from Sparta, defeated Phidon, and once more expelled the Pisatæ from Olympia. (''Ephor.'', ''ap. Strab.'', 358.—''Pausan.'', 6, 22.) These, during the 34th Olympiad, being at that time under the authority of Pantaleon, who had possessed himself of the sovereign power, made another effort to regain their ancient prerogative, and, having succeeded in vanquishing their opponents, retained possession of the disputed ground for several years. The final struggle took place in the forty-eighth Olympiad, when the people of Pisa, as Pausanias affirms, supported by the Triphylians, and other neighbouring towns which had revolted from Elis, made war upon that state. The Eleans, however, aided by Sparta, proved victorious, and put an end for ever to this contest by the destruction of Pisa and the other confederate towns. (''Pausan'', 6, 22.—''Strabo'', 355.) According to the scholiast on Pindar, the city of Pisa was distant only six stadia from Olympia, in which case we might fix its site near that of ''Miracca'', a little to the east of the celebrated spot now called ''Antilalla''; but Pausanias evidently leads us to suppose it stood on the opposite bank of the river. (''Cramer’s Anc. Greece'', vol. 3, p. 93, ''seqq.'')\n\n{{sc|Pisæ}} (or Pisa, as it is sometimes written), a city of Etruria, on the river Arnus or ''Arno'', about a league from its mouth. We learn from Strabo (222), that formerly it stood at the junction of the Ausar (''Serchio'') and Arnus, but now they both flow into the sea by separate channels. The origin of Pisæ is lost amid the fables to which the Trojan war gave rise, and which are common to so many Italian cities. If we are to believe a tradition recorded by Strabo (''l. c.''), it owed its foundation to some of the followers of Nestor, in their wanderings after the fall of Troy. The poets have not failed to adopt this idea. (''Virg.'', ''Æn.'', 10, 179.—''Rutil.'', ''Itin.'', 1, 565.) Lycophron says it was taken by Tyrrhenus from the Ligurians (v. 1241). Servius reports, that Cato had not been able to discover who occupied Pisæ before the Tyrrheni under Tarcho, with the exception of the Teutones, from which account it might be inferred that the most ancient possessors of Pisæ were of northern origin. (''Serv. ad. Æn.'', 10, 179.) Dionysius of Halicarnassus names it among the towns occupied by the Pelasgi in the territory of the Siculi. The earliest mention we have of this city in Roman history is in Polybius (2, 16, and 27), from whom we collect, as well as from Livy (21, 39), that its harbour was much frequented by the Romans, in their communication with Sardinia, Gaul, and Spain. It was here that Scipio landed his army when returning from the mouths of the Rhone to oppose Hannibal in Italy. It became a colony 572 A.U.C. (''Liv.'', 41, 43.) Strabo speaks of it as having been formerly an important naval station: in his day it was still a very flourishing commercial town, from the supplies of timber which it furnished to the fleets, and the costly marbles which the neighbouring quarries afforded for the splendid palaces and villas of Rome. (Consult ''Plin.'', 3, 5.—''Ptol.'', p. 64.) Its territory produced wine, and the species of wheat called ''siligo''. (''Plin.'', 14, 3.—''Id.'', 18, 9.) The Portus Pisanus was at the mouth of the river, and is described by Rutilius. (''Itin.'', 1, 531.—''Cramer'', ''Anc. It.'', vol. 1, p. 173.) The modern ''Pisa'' occupies the site of the ancient city.\n\n{{sc|Pisander}}, I. an early Greek poet, born at Camirus, in the island of Rhodes, and supposed to have flourished about 650 B.C., although some made him earlier than Hesiod, and contemporary with Eumolpus. He wrote a poem, entitled “Heraclea,” on the labours and exploits of Hercules, of which frequent mention is made by the grammarians. The Alexandrean critics assigned him a rank among epic poets after Homer, Hesiod, Panyasis, and Antimachus. We have an epigram in his praise, among those ascribed to Theocritus (''ep.'' 20), and Strabo likewise mentions him among the eminent natives of Rhodes. (''Strab.'', 655.—''Id.'', 688.—Compare ''Quintilian'', 10, 1, 56.) Reiske has advanced the opinion, that the 24th and 25th Idyls of Theocritus are portions of the poem of Pisander. Both these Idyls, though of considerable length, are imperfect. One is entitled Ἡρακλίσκος, “''The Young Hercules'';” the other Ἡρακλῆς Λεοντοφόνος, “''Hercules, the lion-slayer''.” There is also an Idyl of Moschus, the 4th, entitled Μεγάρα, γυνὴ Ἡρακλέους, “''Megara, wife of Hercules'',” which Reiske assigns to the same source with the two other pieces just mentioned. (Consult ''Harles'', ''ad Theocrit.'', ''Id.'', 25.— ''Heyne'', ''Excurs.'', 1, ''ad Æn.'', 2, p. 285.)—II. A Greek poet, born at Laranda, a city of Lycaonia, in Asia Minor, and who lived during the reign of Alexander Severus. He composed a long poem, entitled Ἡρωϊκαὶ Θεογαμίαι, in which he sang of the nuptials of gods and heroes. The 16th book of this poem is cited, and Suidas calls the whole production a history varied after the epic manner. One of the interlocutors in the Saturnalia of Macrobius (5, 2) accuses Virgil of having translated from Pisander almost all the second book of the Æneid, and particularly the story of the wooden horse. It is evident that Macrobius refers in this to Pisander of Camirus; but he is altogether wrong. We know, from the Chrestomathy of Proclus, that Virgil borrowed from Arctinus and Lesches the history of the horse; and, in fact, the later Pisander, who lived in the time of Severus, borrowed from Virgil himself. (''Heyne'', ''Excurs.'', 1, ''ad Æn.'', 2, p. 287.—''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 381.)—III. An epigrammatic poet, supposed by Jacobs to be the same with the native of Camirus above mentioned. (''Catal. Poët Epigr.'', p. 939.) Heyne, however, thinks that he was identical with the younger Pisander. (''Excurs.'', 1, ''ad Æn.'', 2, p. 288.)—IV. An Athenian, one of the leaders of the oligarchical party, and instrumental in bringing about the establishment of the Council of Four Hundred. (''Plut.'', ''Vit. Alcib.'')—V. A Spartan admiral, in the time of Agesilaus, slain in a naval battle with Conon near Cnidus, B.C. 394. (''Corn. Nep'', ''Vit. Con.''—''Justin'', 6, 3.)\n\n{{sc|Pisaurum}}, a city of Umbria, on the seacoast, below Ariminum, and near the river Pisaurus. Its origin is uncertain. It became a Roman colony A.U.C. 568 (''Liv.'', 39, 44), but whether it was colonized again by Julius Cæsar or Augustus is uncertain. Inscriptions, however, give it the title of ''Col. Julia.'' The climate of Pisaurum seems to have been in bad repute, according to the opinion of Catullus (81, 3). The modern name of the place is ''Pesaro.'' (''Cramer’s Anc. Italy'', vol. 1, p. 256.)\n\n{{sc|Pisaurus}}, a river of Umbria, running into the Adriatic near Pisaurum. Lucan (2, 406) writes the name Isaurus. (Consult ''Corte'', ''ad loc.'') The modern appellation is ''la Foglia''.\n\n{{sc|Pisidĭa}}, a country of Asia Minor, bounded on the west and north by Phrygia, on the east by Isauria, and on the south by Pamphylia. It was a mountainous country, inhabited by a race of the same origin probably as the rude inhabitants of Cicilia Trachea. They seldom paid obedience to the Persian kings; and Alexander the Great found them divided into a number of small independent republics. After the time of Alexander, this country was frequently the lurking-place of the inferior party. In the time of the Seleucidæ, several Pisidian dynasties arose on the frontiers of Phrygia: they enlarged their territories by conquest, so that several of the towns founded by the kings of Syria came to be called Pisidian cities, such as Antiochia, Laodicea, &c. In the time of the Romans, the number of these states of freebooters seems to have<noinclude><references/></noinclude>"
+}

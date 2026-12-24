@@ -1,0 +1,183 @@
+{
+ "volume": 1,
+ "page_number": 15,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n14",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n14",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1394,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     3,
+     0,
+     2708,
+     224
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     214,
+     1451,
+     1238
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     1238,
+     1441,
+     2141
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2141,
+     1431,
+     2999
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     2999,
+     1421,
+     4080
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     3,
+     4080,
+     1412,
+     4321
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1433,
+     224,
+     2708,
+     1241
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     1241,
+     2708,
+     1571
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1418,
+     1571,
+     2708,
+     2535
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1406,
+     2535,
+     2708,
+     3568
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3568,
+     2708,
+     4321
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||LIST OF WORKS, ETC.|5}}",
+   "c1s1": "¶\nMaurice, Indian Antiquities, 7 vols. 8vo, London, 1806.\n\nMayo, System of Mythology, 8vo, 4 vols., Philadelphia, 1815.\n\nM‘Culloch, Researches concerning the Aboriginal History of America, 8vo, Baltimore, 1829.\n\nMenard, Antiquités de la ville de Nismes, 8vo, Nismes, 1829.\n\nMenzel, Geschichte der Teutschen, 4to, Stuttgard, 1837.\n\nMercy, Traités d’Hippocrate, &c., 12mo, Paris, 1818.\n\nMerian, L’Etude comparative des Langues, 8vo, Paris, 1828.\n\nMicali, L’Italia avanti il dominio dei Romani, 8vo, 4 vols., Firenze, 1821.\n\n——, Storia degli antichi Popoli Italiani, 3 vols. 8vo, Firenze, 1832.\n\nMichaelis, Spicilegium Geographiæ Hebræorum exteræ, 4to, 2 vols., Gottingæ, 1769.\n\nMichelet, Histoire Romaine, 3 vols. 12mo, Brux., 1835.\n\nMiddleton’s Life of Cicero, 2 vols. 8vo, London, 1823.\n\nMilman, History of the Jews, 12mo, 3 vols., New-York, 1831.",
+   "c1s2": "¶\nMilner, History of the Seven Churches of Asia, 8vo, London, 1832.\n\nMiscellanea Dramatica, 8vo, Cambridge, 1828.\n\nMitchell, Comedies of Aristophanes, 8vo, 2 vols., London, 1820–22.\n\nMitford, History of Greece, 8 vols. 8vo, Boston, 1823.\n\nMohnike, Geschichte der Literatur der Griechen und Römer, 8vo, vol. 1, Greifswald, 1813.\n\nMone, Geschichte des Heidenthums in Nordlichen Europa, 2 vols. 8vo, Leipzig, 1823.\n\nMontesquieu, Œuvres de, 8vo, 8 vols., Paris, 1822.\n\nMonumenta Paderbornensia, 4to, Francof., 1713.\n\nMoore, Lectures on the Greek Language and Literature, 12mo, New-York, 1835.\n\n——, Ancient Mineralogy, 12mo, New-York, 1834.\n\nMoreri, Grand Dictionnaire Historique, fol., 6 vols., 1724.\n\nMoritz, Götterlehre, 12mo, Berlin, 1825.\n\nMoss, Manual of Classical Biography, 2 vols. 8vo, 1837, 2d edit.",
+   "c1s3": "¶\nMüller, C. O., Die Etrusker, 2 vols. 8vo, Breslau, 1828.\n\n————, Geschichte hellenischer Stämme, &c., 8vo, 3 vols., Breslau, 1828.\n{|\n|rowspan=2|{{brace2|2|l}}||Vol. 1, Orchomenos und die Minyer;\n|-\n|vols. 2 and 3, Die Dorier.\n|}\n\n————, De Phidiæ Vita et Operibus, 4to, Gottingæ, 1827.\n\n————, Prolegomena zu einer wissenschaftlichen Mythologie, 8vo, Götting., 1835.\n\n————, Dorians, translated by Tuffnell and Lewis, 2 vols. 8vo, Oxford, 1830.\n\n————, Archæologie der Kunst, 8vo, Breslau, 1835.\n\n————, History of Greek Literature, prepared for the Library of Useful Knowledge, vol. 1, London, 8vo, 1835–40.\n\n——, C., Ægineticorum Liber, 12mo, Berol., 1817.\n\n——, P. E., Sagaenbibliothek des Scandinavischen Alterthums, 8vo, Berlin, 1816.",
+   "c1s4": "¶\n———, Ueber die ächtheit der Asalehre, 12mo, Kopenhagen, 1811.\n\n———, J. G., Allgemeine Geschichte, 3 vols. 8vo, Tübingen, 1817.\n\n———, W., Homerische Vorschule, 8vo, Leipzig, 1836.\n\nMunter, Religion der Karthager, 8vo, Copenhagen, 1816.\n\nMuratori, Storia d’Italia, 4to, 12 vols., Monaco, 1761–4.\n\nMurray, A., History of European Languages, 2 vols. 8vo, Edinburgh, 1823.\n\n———, H., Historical Account of Discoveries and Travels in Africa, 8vo, 2 vols., Edinburgh, 1818.\n\nMuseum Criticum, or Cambridge Classical Researches, 8vo, 2 vols., 1814.\n\nMuseum der Alterthumswissenschaft, 8vo, 2 vols., Berlin, 1807.\n\nMuseum Antiquitatis Studiorum, 8vo, Berol., 1808.\n\n{{c|N.}}\n\nNeapels Antike Bildwerke, 8vo, vol. 1, Stuttgart, 1828.\n\nNibby, Viaggio Antiquario ne’ contorni di Roma, 2 vols. 8vo, Rom., 1819.\n\nNiebuhr, Römische Geschichte, 3 vols. 8vo, Berlin, 1828–32.",
+   "c1s5": "¶\n———, Kleine Schriften, 8vo, Bonn., 1828.\n\n———, Brief an einen jungen Philologen, 8vo, Leipzig, 1839.\n\n———, History of Rome, abridged by Twiss, 8vo, Oxford, 1836.",
+   "c2s1": "¶\nNiebuhr, Roman History (Cambridge trans.), 2 vols. 8vo, 1828–32.\n\n———, ——.— ——— (Walter’s trans.), 2 vols. 8vo, London, 1827.\n\n———, Dissertation on the Geography of Herodotus, 8vo, Oxford, 1830.\n\nNeugriechische, oder sogenannte Reuchlinische Aussprache der Hellenischen Sprache; aus dem Dänischen übersetzt von P. Friedrichsen, 8vo, Parchim, 1839.\n\nNieupoort, Historia Romana, 12mo, 2 vols., Traj., 1723.\n\n———, Rituum Romanorum Explicatio, 12mo, Traj., 1734.\n\nNitzsch, Beschreibung des Zustandes, &c., der Griechen, 12mo, 4 vols., Erfurt, 1806.\n\n———, Beschreibung des Zustandes, &c., der Römer, vol. 1, 12mo, Erfurt, 1807.\n\n———, Entwurf der alten Geographie, ed. Mannert, 12mo, Leipzig, 1829.\n\n———, G. W., De Historia Homeri, 4to, fasc. 1, 2, Han., 1830-7.",
+   "c2s2": "¶\n————————, Anmerkungen zu Homer’s Odyssee, 8vo, 2 vols., Hannov., 1826–31.\n\nNoel, Dictionnaire de la Fable, 2 vols. 8vo, Paris, 1803.\n\nNotitia Utraque Dignitatum, cum Orientis, tum Occidentis, fol., Lugd., 1608.\n\nNotitia Dignitatum, cura Ed. Böcking, 3 vols. 8vo, Bonn, 1839.",
+   "c2s3": "¶\nNumismatique Ancienne, Grecque et Romaine, 2 vols. 8vo, Paris, 1825.\n\nNumismatique du Voyage du Jeune Anacharsis, 8vo, Paris, 1823.\n\nNumismata Regum et Imperatorum Romanorum, fol., Col. Brandenb., 1700.\n\nNyerup, Wörterbuch und Sprache der Scandinavischen Mythologie, 12mo, Copenhagen, 1816.\n\n{{c|O.}}\n\nOracula Sibyllina, ed. Gallæus, 4to, 2 vols., Amstelod., 1689.\n\nOrellius, Inscriptiones Latinæ Selectæ, 2 vols. 8vo, Turici, 1828.\n\nOrigenis Hexaplorum quæ supersunt, ed. Bahrdt, 8vo, 2 vols., Lips., 1769.\n\nOsiander, De Asylis Hebræorum, Gentilium, Christianorum, 12mo, Tubing., 1673.\n\nOuvaroff, Essai sur les Mysteres d’Eleusis, 8vo, Paris, 1816.",
+   "c2s4": "¶\n{{c|P.}}\n\nPacho, Voyage dans la Marmarique, &c., 4to, Paris, 1828.\n\nPancirolius, Res Memorabiles, 2 pts. 4to, Francof., 1629–31.\n\nPanckoucke, La Germanie de Tacite, 8vo, Paris, 1824\n\nParallèle des Religions, 4to, 6 vols., Paris, 1792.\n\nPaschalius, De Coronis, 8vo, Lugd. Bat., 1681.\n\nPasserii Paralipomena, fol., Lucæ, 1767.\n\nPatterson, National Character of the Athenians, Edinb., 8vo, 1828.\n\nPauly, Real-Encyclopädie der Classischen Alterthums wissenschaft, vols. 1, 2, 8vo, Stuttgart, 1839–40.\n\nPelloutier, Histoire des Celtes, 2 vols. 4to, Paris, 1771.\n\nPenn, Primary argument of the Iliad, 8vo, Lond., 1821.\n\nPeritsol, Cosmographia, ed. Hyde, Oxon, 1691.\n\nPerizonius, Origines Babylonicæ et Ægyptiacæ, 12mo, 2 vols., Lugd. Bat., 1711.\n\nPeyrard, Les Œuvres d’Euclide, 3 vols. 4to, Paris, 1814.\n\nPezron, Antiquities of Nations (Eng. trans.), 8vo, Lon don, 1706.\n\nPfister, Geschichte der Teutschen, 8vo, 2 vols., Ham-",
+   "c2s5": "burg, 1829.\n\nPhilological Museum, 8vo, Cambridge, 1831–33, 5 Nos.\n\nPicot, Tablettes Chronologiques, &c., 8vo, 2 vols., Geneve, 1808.\n\nPictet, De l’affinité des langues Celtiques avec le Sanscrit, 8vo, Paris, 1837.\n\nPierer, Universal-Lexikon, 26 vols. 8vo, Altenburg, 1835–6.\n\nPinkerton, Dissertation on the Scythians or Goths, 8vo, London, 1787.\n\nPlass, Vor-und Ur-Geschichte der Helener, 2 vols. 8vo, Leipz., 1832.\n\nPlatonische Æsthetik von A. Ruge, 8vo, Halle, 1832.\n\nPline, Histoire Naturelle, annotée par plusieurs savans, 20 vols. 8vo, Paris, 1829–33.\n\nPott, Etymologische Forschungen, 8vo, Lemgo, 1833."
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2456,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15592,
+    "output_tokens": 6332,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||LIST OF WORKS, ETC.|5}}</noinclude>{{nop}}Maurice, Indian Antiquities, 7 vols. 8vo, London, 1806.\n\nMayo, System of Mythology, 8vo, 4 vols., Philadelphia, 1815.\n\nM‘Culloch, Researches concerning the Aboriginal History of America, 8vo, Baltimore, 1829.\n\nMenard, Antiquités de la ville de Nismes, 8vo, Nismes, 1829.\n\nMenzel, Geschichte der Teutschen, 4to, Stuttgard, 1837.\n\nMercy, Traités d’Hippocrate, &c., 12mo, Paris, 1818.\n\nMerian, L’Etude comparative des Langues, 8vo, Paris, 1828.\n\nMicali, L’Italia avanti il dominio dei Romani, 8vo, 4 vols., Firenze, 1821.\n\n——, Storia degli antichi Popoli Italiani, 3 vols. 8vo, Firenze, 1832.\n\nMichaelis, Spicilegium Geographiæ Hebræorum exteræ, 4to, 2 vols., Gottingæ, 1769.\n\nMichelet, Histoire Romaine, 3 vols. 12mo, Brux., 1835.\n\nMiddleton’s Life of Cicero, 2 vols. 8vo, London, 1823.\n\nMilman, History of the Jews, 12mo, 3 vols., New-York, 1831.\n\nMilner, History of the Seven Churches of Asia, 8vo, London, 1832.\n\nMiscellanea Dramatica, 8vo, Cambridge, 1828.\n\nMitchell, Comedies of Aristophanes, 8vo, 2 vols., London, 1820–22.\n\nMitford, History of Greece, 8 vols. 8vo, Boston, 1823.\n\nMohnike, Geschichte der Literatur der Griechen und Römer, 8vo, vol. 1, Greifswald, 1813.\n\nMone, Geschichte des Heidenthums in Nordlichen Europa, 2 vols. 8vo, Leipzig, 1823.\n\nMontesquieu, Œuvres de, 8vo, 8 vols., Paris, 1822.\n\nMonumenta Paderbornensia, 4to, Francof., 1713.\n\nMoore, Lectures on the Greek Language and Literature, 12mo, New-York, 1835.\n\n——, Ancient Mineralogy, 12mo, New-York, 1834.\n\nMoreri, Grand Dictionnaire Historique, fol., 6 vols., 1724.\n\nMoritz, Götterlehre, 12mo, Berlin, 1825.\n\nMoss, Manual of Classical Biography, 2 vols. 8vo, 1837, 2d edit.\n\nMüller, C. O., Die Etrusker, 2 vols. 8vo, Breslau, 1828.\n\n————, Geschichte hellenischer Stämme, &c., 8vo, 3 vols., Breslau, 1828.\n{| style=\"margin:auto\"\n|rowspan=2|{{brace2|2|l}}||Vol. 1, Orchomenos und die Minyer;\n|-\n|vols. 2 and 3, Die Dorier.\n|}\n\n————, De Phidiæ Vita et Operibus, 4to, Gottingæ, 1827.\n\n————, Prolegomena zu einer wissenschaftlichen Mythologie, 8vo, Götting., 1835.\n\n————, Dorians, translated by Tuffnell and Lewis, 2 vols. 8vo, Oxford, 1830.\n\n————, Archæologie der Kunst, 8vo, Breslau, 1835.\n\n————, History of Greek Literature, prepared for the Library of Useful Knowledge, vol. 1, London, 8vo, 1835–40.\n\n——, C., Ægineticorum Liber, 12mo, Berol., 1817.\n\n——, P. E., Sagaenbibliothek des Scandinavischen Alterthums, 8vo, Berlin, 1816.\n\n———, Ueber die ächtheit der Asalehre, 12mo, Kopenhagen, 1811.\n\n———, J. G., Allgemeine Geschichte, 3 vols. 8vo, Tübingen, 1817.\n\n———, W., Homerische Vorschule, 8vo, Leipzig, 1836.\n\nMunter, Religion der Karthager, 8vo, Copenhagen, 1816.\n\nMuratori, Storia d’Italia, 4to, 12 vols., Monaco, 1761–4.\n\nMurray, A., History of European Languages, 2 vols. 8vo, Edinburgh, 1823.\n\n———, H., Historical Account of Discoveries and Travels in Africa, 8vo, 2 vols., Edinburgh, 1818.\n\nMuseum Criticum, or Cambridge Classical Researches, 8vo, 2 vols., 1814.\n\nMuseum der Alterthumswissenschaft, 8vo, 2 vols., Berlin, 1807.\n\nMuseum Antiquitatis Studiorum, 8vo, Berol., 1808.\n\n{{c|N.}}\n\nNeapels Antike Bildwerke, 8vo, vol. 1, Stuttgart, 1828.\n\nNibby, Viaggio Antiquario ne’ contorni di Roma, 2 vols. 8vo, Rom., 1819.\n\nNiebuhr, Römische Geschichte, 3 vols. 8vo, Berlin, 1828–32.\n\n———, Kleine Schriften, 8vo, Bonn., 1828.\n\n———, Brief an einen jungen Philologen, 8vo, Leipzig, 1839.\n\n———, History of Rome, abridged by Twiss, 8vo, Oxford, 1836.\n\nNiebuhr, Roman History (Cambridge trans.), 2 vols. 8vo, 1828–32.\n\n———, ——.— ——— (Walter’s trans.), 2 vols. 8vo, London, 1827.\n\n———, Dissertation on the Geography of Herodotus, 8vo, Oxford, 1830.\n\nNeugriechische, oder sogenannte Reuchlinische Aussprache der Hellenischen Sprache; aus dem Dänischen übersetzt von P. Friedrichsen, 8vo, Parchim, 1839.\n\nNieupoort, Historia Romana, 12mo, 2 vols., Traj., 1723.\n\n———, Rituum Romanorum Explicatio, 12mo, Traj., 1734.\n\nNitzsch, Beschreibung des Zustandes, &c., der Griechen, 12mo, 4 vols., Erfurt, 1806.\n\n———, Beschreibung des Zustandes, &c., der Römer, vol. 1, 12mo, Erfurt, 1807.\n\n———, Entwurf der alten Geographie, ed. Mannert, 12mo, Leipzig, 1829.\n\n———, G. W., De Historia Homeri, 4to, fasc. 1, 2, Han., 1830-7.\n\n————————, Anmerkungen zu Homer’s Odyssee, 8vo, 2 vols., Hannov., 1826–31.\n\nNoel, Dictionnaire de la Fable, 2 vols. 8vo, Paris, 1803.\n\nNotitia Utraque Dignitatum, cum Orientis, tum Occidentis, fol., Lugd., 1608.\n\nNotitia Dignitatum, cura Ed. Böcking, 3 vols. 8vo, Bonn, 1839.\n\nNumismatique Ancienne, Grecque et Romaine, 2 vols. 8vo, Paris, 1825.\n\nNumismatique du Voyage du Jeune Anacharsis, 8vo, Paris, 1823.\n\nNumismata Regum et Imperatorum Romanorum, fol., Col. Brandenb., 1700.\n\nNyerup, Wörterbuch und Sprache der Scandinavischen Mythologie, 12mo, Copenhagen, 1816.\n\n{{c|O.}}\n\nOracula Sibyllina, ed. Gallæus, 4to, 2 vols., Amstelod., 1689.\n\nOrellius, Inscriptiones Latinæ Selectæ, 2 vols. 8vo, Turici, 1828.\n\nOrigenis Hexaplorum quæ supersunt, ed. Bahrdt, 8vo, 2 vols., Lips., 1769.\n\nOsiander, De Asylis Hebræorum, Gentilium, Christianorum, 12mo, Tubing., 1673.\n\nOuvaroff, Essai sur les Mysteres d’Eleusis, 8vo, Paris, 1816.\n\n{{c|P.}}\n\nPacho, Voyage dans la Marmarique, &c., 4to, Paris, 1828.\n\nPancirolius, Res Memorabiles, 2 pts. 4to, Francof., 1629–31.\n\nPanckoucke, La Germanie de Tacite, 8vo, Paris, 1824\n\nParallèle des Religions, 4to, 6 vols., Paris, 1792.\n\nPaschalius, De Coronis, 8vo, Lugd. Bat., 1681.\n\nPasserii Paralipomena, fol., Lucæ, 1767.\n\nPatterson, National Character of the Athenians, Edinb., 8vo, 1828.\n\nPauly, Real-Encyclopädie der Classischen Alterthums wissenschaft, vols. 1, 2, 8vo, Stuttgart, 1839–40.\n\nPelloutier, Histoire des Celtes, 2 vols. 4to, Paris, 1771.\n\nPenn, Primary argument of the Iliad, 8vo, Lond., 1821.\n\nPeritsol, Cosmographia, ed. Hyde, Oxon, 1691.\n\nPerizonius, Origines Babylonicæ et Ægyptiacæ, 12mo, 2 vols., Lugd. Bat., 1711.\n\nPeyrard, Les Œuvres d’Euclide, 3 vols. 4to, Paris, 1814.\n\nPezron, Antiquities of Nations (Eng. trans.), 8vo, Lon don, 1706.\n\nPfister, Geschichte der Teutschen, 8vo, 2 vols., Hamburg, 1829.\n\nPhilological Museum, 8vo, Cambridge, 1831–33, 5 Nos.\n\nPicot, Tablettes Chronologiques, &c., 8vo, 2 vols., Geneve, 1808.\n\nPictet, De l’affinité des langues Celtiques avec le Sanscrit, 8vo, Paris, 1837.\n\nPierer, Universal-Lexikon, 26 vols. 8vo, Altenburg, 1835–6.\n\nPinkerton, Dissertation on the Scythians or Goths, 8vo, London, 1787.\n\nPlass, Vor-und Ur-Geschichte der Helener, 2 vols. 8vo, Leipz., 1832.\n\nPlatonische Æsthetik von A. Ruge, 8vo, Halle, 1832.\n\nPline, Histoire Naturelle, annotée par plusieurs savans, 20 vols. 8vo, Paris, 1829–33.\n\nPott, Etymologische Forschungen, 8vo, Lemgo, 1833.<noinclude><references/></noinclude>"
+}

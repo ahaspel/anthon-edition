@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1053,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1052",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1052",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 2601,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2601,
+     213
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     204,
+     1405,
+     935
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     935,
+     1398,
+     1792
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1792,
+     1389,
+     2873
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2873,
+     1379,
+     3781
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3781,
+     1375,
+     4348
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     213,
+     2601,
+     1262
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     1262,
+     2601,
+     2118
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1371,
+     2118,
+     2601,
+     2870
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     2870,
+     2601,
+     3883
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1367,
+     3883,
+     2601,
+     4348
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PHILIPPUS.||PHILIPPUS.}}",
+   "c1s1": "aced the security of his dominions, gave up the town to plunder, and reduced the inhabitants to slavery. Intimidated by these reverses, the Athenians, not long after, sought a reconciliation with Philip, and sent a deputation, consisting of eleven of their most distinguished orators and statesmen, among whom were Æschines, Demosthenes, and Ctesiphon, to negotiate a treaty. (''Æschin.'', ''de Fals. Leg.'', p. 30.) These ambassadors were most graciously received by Philip, and on his sending envoys to Athens, with full power to settle the preliminaries, peace was concluded. (''Demosth.'', ''de Leg.'', p. 414.) Philip was now enabled to terminate the Sacred War, of which he had been in-",
+   "c1s2": "vited to take the command, by the general voice of the Amphictyonic assembly. (''Vid.'' Phocis.) Having passed Thermopylæ without opposition, he entered Phocis at the head of a considerable army, and was enabled to put an end at once to this obstinate struggle without farther bloodshed. He was now unanimously elected a member of the Amphictyonic council, after which he returned to Macedon, having reaped in this expedition a vast accession of fame and popularity, as the defender and supporter of religion. The success of Philip in this quarter was calculated, however, to awaken the jealousy and fears of Athens, and the party which was adverse to his interests in that city took advantage of this circumstance to urge the people to measures that could end only in a renewal of hostilities with Macedon. The Athenian com-",
+   "c1s3": "manders in Thrace were encouraged to thwart and oppose Philip in all his undertakings, and secretly to favour those towns which might revolt from him. Accordingly, when that monarch was engaged in besieging the cities of Perinthus and Selymbria, near the Hellespont, the Athenians on several occasions assisted them with supplies, and did not scruple even to make incursions into the Macedonian territory from the Chersonese. These measures could not fail to rouse the indignation of Philip, who, finally abandoning his projects on the Hellespont, turned his thoughts entirely to the overthrow of the Athenian power. Meanwhile another Sacred War had arisen, which, though of trifling magnitude in itself, produced very important results to two of the leading states of Greece. The Amphissians, who belonged to the Locri Ozolæ, had occupied by force, and cultivated a portion of the territory of Cirrha, which had been declared accursed by the Amphictyones, and unfit for culture. This act of defiance necessarily called for the interference of that",
+   "c1s4": "assembly; and as it was to be feared that the people of Amphissa would be supported by Athens and other states, it was determined to elect Philip general of the Amphictyonic council, and to commit to him the sole direction of the measures to be pursued. (''Æschin. in Ctes.'', p. 71.—''Dem.'', ''de Cor.'') The Amphissians were, of course, easily reduced and punished; but the Athenians, who had avowedly favoured their cause, found themselves too far implicated to recede with honour upon the near approach of Philip. Finding, therefore, that he had already occupied Elatea, which commanded the principal pass into Phocis, the council was summoned, and it was determined to muster all the forces of the republic, and, if possible, to induce the Thebans to espouse their interests. An embassy was accordingly despatched to Thebes, at the head of which was Demosthenes; and such was the",
+   "c1s5": "effect of their great orator’s eloquence, that he succeeded in persuading the Bœotians to join the Athenians, notwithstanding all the arguments urged against this step by the deputy of Philip, who was present at the debate. The combined forces of the two republics took the field, and, marching towards the Phocian frontier, encamped at Chæronea, in Bœotia. Here, after some partial and indecisive actions, a general engagement at length took place, which was obstinately contested on both sides, but finally terminated in the",
+   "c2s1": "total discomfiture of the Athenians and their allies. This result might easily have been foreseen. Thebes possessed at the time no general of sufficient note to be even mentioned, except Theagenes, who is named only to be branded as a traitor (''Dinarchus in Dem.'', § 75), and the names of Chares, Lysicles, and Stratocles, who commanded the Athenians, could inspire little confidence. In numbers, the confederates appear to have at least equalled the enemy; but though the Sacred Band still preserved its excellent discipline and spirit, the Athenians, who had now for many years been little used to military service, were ill-matched with the Macedonian veterans led by their king, and by the able officers formed in his school, and animated by the presence of the young prince Alexander, whom his father intrusted with the command of one wing, where, however, some of his best generals were stationed at his side. We know very little more of the causes which determined the event of the battle, and",
+   "c2s2": "these are amply sufficient to account for it. If we may believe Polyænus, Philip at first restrained the ardour of his troops, until the Athenians had spent much of the vigour and fury with which they made their onset (4, 2, 7). Then it appears Alexander made a charge, which broke the enemy’s ranks, and decided the fortune of the day. (''Diod.'', 16, 86.) Alexander was in the wing opposed to the Thebans, and first charged the Sacred Band. The Thebans seem to have kept their ground longest, and probably suffered most. The Sacred Band was cut off to a man, but fighting where it stood. Demosthenes was not a hero of this kind: but he was certainly reproached with cowardice, because he escaped in the general flight, only by those who wished that he had been left on the field. Of the Athenians not more than 1000",
+   "c2s3": "were slain, but 2000 were taken prisoners: among these, Demades fell into the enemy’s hands. The loss of the Thebans is not reported in numbers, but the prisoners were probably fewer than the slain. It was not the amount of these losses, however, that gave such importance to the battle of Chæronea, that it has been generally considered as the blow which put an end to the independence of Greece, any more than it was the loss sustained by Sparta at Leuctra that deprived her of her supremacy. But the event of this day broke up the confederacy which had been formed against Philip, as it proved that its utmost efforts could not raise a force sufficient to meet him, with any chance of success, in the field. Each of the allied states was",
+   "c2s4": "therefore left at his mercy. The consternation which the tidings of this disaster caused at Athens was probably greater than had ever been known there, except after the loss at Ægos Potamos. As long as it remained uncertain what use Philip would make of his victory, there was certainly reason to fear the worst: and if it be true that at first he rejected the application of the heralds, who came from Lebadea to ask leave to bury the slain (''Plut.'', ''Vit. X.'', ''Orat. Hyperid'', p. 849, ''a.''), we might suppose that he wished to keep the vanquished a while in suspense as to their fate. That he should even have forgotten himself for a time on the scene of his triumph, intoxicated by the complete success which had suddenly crowned the plans and labours of so many years, would not be at all inconsistent with his character. He is said to have risen from the banquet to visit the field of battle, and, as he moved in dance among the bodies of the slain, though the sight of the Sacred Band drew from him an exclamation of sym-",
+   "c2s5": "pathy, to have parodied and sung the commencement of one of the decrees of Demosthenes. (''Plut.'', ''Vit. Demosth.'', 20.) This anecdote is more credible than that he exposed himself to the rebuke of Demades by his behaviour to his prisoners. (''Diod. Sic.'', 16, 87.) It would be absurd to suppose, with Diodorus, that such a man as Demades, however the king might be pleased at such a moment with his freedom and wit,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15247,
+    "output_tokens": 2824,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PHILIPPUS.||PHILIPPUS.}}</noinclude>aced the security of his dominions, gave up the town to plunder, and reduced the inhabitants to slavery. Intimidated by these reverses, the Athenians, not long after, sought a reconciliation with Philip, and sent a deputation, consisting of eleven of their most distinguished orators and statesmen, among whom were Æschines, Demosthenes, and Ctesiphon, to negotiate a treaty. (''Æschin.'', ''de Fals. Leg.'', p. 30.) These ambassadors were most graciously received by Philip, and on his sending envoys to Athens, with full power to settle the preliminaries, peace was concluded. (''Demosth.'', ''de Leg.'', p. 414.) Philip was now enabled to terminate the Sacred War, of which he had been invited to take the command, by the general voice of the Amphictyonic assembly. (''Vid.'' Phocis.) Having passed Thermopylæ without opposition, he entered Phocis at the head of a considerable army, and was enabled to put an end at once to this obstinate struggle without farther bloodshed. He was now unanimously elected a member of the Amphictyonic council, after which he returned to Macedon, having reaped in this expedition a vast accession of fame and popularity, as the defender and supporter of religion. The success of Philip in this quarter was calculated, however, to awaken the jealousy and fears of Athens, and the party which was adverse to his interests in that city took advantage of this circumstance to urge the people to measures that could end only in a renewal of hostilities with Macedon. The Athenian commanders in Thrace were encouraged to thwart and oppose Philip in all his undertakings, and secretly to favour those towns which might revolt from him. Accordingly, when that monarch was engaged in besieging the cities of Perinthus and Selymbria, near the Hellespont, the Athenians on several occasions assisted them with supplies, and did not scruple even to make incursions into the Macedonian territory from the Chersonese. These measures could not fail to rouse the indignation of Philip, who, finally abandoning his projects on the Hellespont, turned his thoughts entirely to the overthrow of the Athenian power. Meanwhile another Sacred War had arisen, which, though of trifling magnitude in itself, produced very important results to two of the leading states of Greece. The Amphissians, who belonged to the Locri Ozolæ, had occupied by force, and cultivated a portion of the territory of Cirrha, which had been declared accursed by the Amphictyones, and unfit for culture. This act of defiance necessarily called for the interference of that assembly; and as it was to be feared that the people of Amphissa would be supported by Athens and other states, it was determined to elect Philip general of the Amphictyonic council, and to commit to him the sole direction of the measures to be pursued. (''Æschin. in Ctes.'', p. 71.—''Dem.'', ''de Cor.'') The Amphissians were, of course, easily reduced and punished; but the Athenians, who had avowedly favoured their cause, found themselves too far implicated to recede with honour upon the near approach of Philip. Finding, therefore, that he had already occupied Elatea, which commanded the principal pass into Phocis, the council was summoned, and it was determined to muster all the forces of the republic, and, if possible, to induce the Thebans to espouse their interests. An embassy was accordingly despatched to Thebes, at the head of which was Demosthenes; and such was the effect of their great orator’s eloquence, that he succeeded in persuading the Bœotians to join the Athenians, notwithstanding all the arguments urged against this step by the deputy of Philip, who was present at the debate. The combined forces of the two republics took the field, and, marching towards the Phocian frontier, encamped at Chæronea, in Bœotia. Here, after some partial and indecisive actions, a general engagement at length took place, which was obstinately contested on both sides, but finally terminated in the total discomfiture of the Athenians and their allies. This result might easily have been foreseen. Thebes possessed at the time no general of sufficient note to be even mentioned, except Theagenes, who is named only to be branded as a traitor (''Dinarchus in Dem.'', § 75), and the names of Chares, Lysicles, and Stratocles, who commanded the Athenians, could inspire little confidence. In numbers, the confederates appear to have at least equalled the enemy; but though the Sacred Band still preserved its excellent discipline and spirit, the Athenians, who had now for many years been little used to military service, were ill-matched with the Macedonian veterans led by their king, and by the able officers formed in his school, and animated by the presence of the young prince Alexander, whom his father intrusted with the command of one wing, where, however, some of his best generals were stationed at his side. We know very little more of the causes which determined the event of the battle, and these are amply sufficient to account for it. If we may believe Polyænus, Philip at first restrained the ardour of his troops, until the Athenians had spent much of the vigour and fury with which they made their onset (4, 2, 7). Then it appears Alexander made a charge, which broke the enemy’s ranks, and decided the fortune of the day. (''Diod.'', 16, 86.) Alexander was in the wing opposed to the Thebans, and first charged the Sacred Band. The Thebans seem to have kept their ground longest, and probably suffered most. The Sacred Band was cut off to a man, but fighting where it stood. Demosthenes was not a hero of this kind: but he was certainly reproached with cowardice, because he escaped in the general flight, only by those who wished that he had been left on the field. Of the Athenians not more than 1000 were slain, but 2000 were taken prisoners: among these, Demades fell into the enemy’s hands. The loss of the Thebans is not reported in numbers, but the prisoners were probably fewer than the slain. It was not the amount of these losses, however, that gave such importance to the battle of Chæronea, that it has been generally considered as the blow which put an end to the independence of Greece, any more than it was the loss sustained by Sparta at Leuctra that deprived her of her supremacy. But the event of this day broke up the confederacy which had been formed against Philip, as it proved that its utmost efforts could not raise a force sufficient to meet him, with any chance of success, in the field. Each of the allied states was therefore left at his mercy. The consternation which the tidings of this disaster caused at Athens was probably greater than had ever been known there, except after the loss at Ægos Potamos. As long as it remained uncertain what use Philip would make of his victory, there was certainly reason to fear the worst: and if it be true that at first he rejected the application of the heralds, who came from Lebadea to ask leave to bury the slain (''Plut.'', ''Vit. X.'', ''Orat. Hyperid'', p. 849, ''a.''), we might suppose that he wished to keep the vanquished a while in suspense as to their fate. That he should even have forgotten himself for a time on the scene of his triumph, intoxicated by the complete success which had suddenly crowned the plans and labours of so many years, would not be at all inconsistent with his character. He is said to have risen from the banquet to visit the field of battle, and, as he moved in dance among the bodies of the slain, though the sight of the Sacred Band drew from him an exclamation of sympathy, to have parodied and sung the commencement of one of the decrees of Demosthenes. (''Plut.'', ''Vit. Demosth.'', 20.) This anecdote is more credible than that he exposed himself to the rebuke of Demades by his behaviour to his prisoners. (''Diod. Sic.'', 16, 87.) It would be absurd to suppose, with Diodorus, that such a man as Demades, however the king might be pleased at such a moment with his freedom and wit,<noinclude><references/></noinclude>"
+}

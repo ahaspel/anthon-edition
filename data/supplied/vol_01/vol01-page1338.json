@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1338,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1337",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1337",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1350,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     19,
+     0,
+     2716,
+     176
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     172,
+     1381,
+     1223
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     1223,
+     1383,
+     2142
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     2142,
+     1385,
+     3222
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     3222,
+     1394,
+     4239
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     19,
+     4239,
+     1394,
+     4341
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     176,
+     2716,
+     1231
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     1231,
+     2716,
+     2307
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1375,
+     2307,
+     2716,
+     3003
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1375,
+     3003,
+     2716,
+     4076
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1386,
+     4076,
+     2716,
+     4341
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THE||THE}}",
+   "c1s1": "cheria, in fact, though arrayed in female attire, was the only individual among the descendants of Theodosius who exhibited any tokens of his manly spirit. She superintended at the same time the education of her brother, whose mind she soon discovered to be incapable of rising above the mere forms of polished life; and for this reason alone, it has been candidly supposed, she limited her instructions to those external observances which might qualify him to represent the majesty of the East, while the real authority and patronage of office might still be retained in her own hands. She even chose a wife for him in the person of Eudocia, an Athenian maid, who first presented herself at court as a suppliant, and who, as the consort of Theodosius, was destined to experience a great variety of fortune. (''Vid.'' Eudocia I.) The reign of Theodosius, therefore, was virtually that of Anthemius and Pulcheria. The principal event during its continuance was the invasion of the Huns under the cele-",
+   "c1s2": "brated Attila, who carried fire and sword to the very gates of Constantinople, and only granted peace on conditions most favourable to himself and humiliating to the empire.—Theodosius met his death by a fall from his horse in hunting, A.D. 450. In the reign of this emperor was compiled the ''Theodosian Code'', consisting of all the constitutions of the Christian emperors, from Constantine the Great to his own time. (''Heinecc.'', ''Antiq. Rom.'', ''proœm.'' 22.)—IV. A mathematician of Tripolis, in Lydia, who flourished probably under the Emperor Trajan, about A.D. 100. He wrote three books on the doctrine of the sphere, of which Ptolemy and succeeding writers availed themselves. They were translated by the Arabians into their language from the Greek, and afterward translated from the Arabic into Latin. The best edition is that of Hunt, 8vo, ''Oxon.'', 1707.",
+   "c1s3": "¶\n{{sc|Theognis}}, a native of Megara, in Greece, born B.C. 583, and who attained to the age of eighty-eight years. He is one of the Greek Gnomic poets. Theognis was exiled from Megara for his political sentiments, and retired in consequence to Thebes, where he took up his abode. He was a considerable traveller for those days, a warm politician, a man of the world, and, as it should seem, of pleasure too; and his pithy maxims upon public factions and private quarrels, debtors and creditors, drinking, dressing, and spending, seem the fruits of personal experience, the details of which other parts of his poetry very sufficiently celebrate. If we understand Suidas correctly, there existed in his time three collections of Theognidean verse: 1. Miscellaneous Gnomic elegies, to the number of 2800 lines. 2. A Gnomology of the same sort, addressed to Cyrnus. 3. Other didactic and admonitory poems.—The total number of lines constituting the mixed mass which we now have under the name of Theognis, inclusive of the 159 new verses discovered by Bekker, in 1815, in",
+   "c1s4": "a Modena manuscript, amounts to 1392 or thereabout. They are all exclusively in elegiac metre, but are evidently a farrago huddled together from the voluminous originals anciently existing, and also, in numerous instances, ignorantly interpolated with passages from the elegies of Solon and Mimnermus. It must, indeed, be immediately obvious to the reader, that poems, or, rather, verses consisting of so many hundreds of gnomic couplets like these, could no more be expected to go down the stream of time entire than a ship without bolts; quotation alone would infallibly break the continuity, or, rather, collocation of the lines; and intentional compilations of passages, having a generally similar tendency, would almost ensure the loss of such parts as were not included in any of the larger selections. In the now existing Theognis, Cyrnus is certainly the person principally addressed; but Polypædes is also not unfrequently named, and Simonides, Onomacritus, Clearistus, Democles, Academus, and",
+   "c1s5": "Timagoras are mentioned; it is clear, therefore, that",
+   "c2s1": "there has been an utter confusion, and we must now take it as it is, without vainly endeavouring to pick out and sort the different ingredients which enter into its composition. (''Quarterly Review, No.'' 95, p. 89, ''seqq.'')—Some ancient authors accuse Theognis of disseminating immoral voluptuousness in the guise of moral precept. Nothing of this kind appears in those relics of his poetry which have reached us, though little can be said for many of his notions of morality. His verses, indeed, like those of Hesiod, were learned by rote in the schools; but with this application of them a modern moralist would readily dispense. The versification of Theognis is marked in general by rhythmical fluency and metrical neatness.—The best editions of Theognis are, that of Brunck, in the ''Poetæ Gnomici;'' that of Bekker, ''Lips.'', 1815, 8vo; and especially that of Welcker, ''Francof.'', 1826, 8vo. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 705.)\n\n{{sc|Theon}}, I. a native of Smyrna, who probably lived",
+   "c2s2": "about the commencement of the second century of our era. He was a Platonist in his tenets, and wrote a treatise on the works of Plato, so far as they related to four branches of mathematical science; namely, geometry, arithmetic, music, and astronomy. We have only remaining the part that relates to arithmetic and music. It was first published in 1644, with notes by Bouillaud, ''Paris'', 4to. Another edition appeared in 1827, with annotations by De Gelder, ''Lugd. Bat.'', 8vo.—II. A native of Alexandrea, contemporary with Pappus, taught mathematics in the capital of Egypt, and flourished towards the end of the fourth century of our era. Theon observed a solar and lunar eclipse A.D. 365. We have from his pen a “Commentary on the Elements of Euclid,” under the title of Συνουσίαι (''Conferences''), unless, indeed, this work is by Euclid himself, in which case Theon will only have given a revised edition of it. He afterward composed Commentaries (Ἐξηγήσεις) on the manual tables of Ptolemy, on the Almagest of the same writer, and on",
+   "c2s3": "the poems of Aratus. As to the Commentary on the Almagest, it must be remarked that the labours of Theon do not extend farther than the first two books, on the fourth, on a part of the fifth, on books 6, 7, 8, 9, and 10, and on the 13th. The commentary on the third book is by Nilus Cabasilas; the commencement of that on the fifth by Pappus. The commentary of Theon on Euclid is found in the editions of the latter. That on the Almagest has only been printed twice; namely, in the edition of the latter work by Grynæus and Camerarius, ''Basil.'', 1538, fol., and separately, with a French translation, by the Abbé Halma, ''Paris'', 1821, 4to. The scholia on Aratus, which have come",
+   "c2s4": "down to us in a very interpolated state, are found in the editions of that poet. The commentary on the tables of Ptolemy was first given entire by Halma, ''Paris'', 1821. Before this only two fragments had been published. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 49.)\n\n{{sc|Theophănes}}, I. a Greek historian, born at Mytilene. He was very intimate with Pompey, and from his friendship with the Roman general his countrymen derived many advantages. Theophanes wrote a “History of the wars of the Romans in various countries, under the command of Pompey.” Of this work there remain only a few fragments, quoted by Strabo, Plutarch, and Stobæus. Plutarch gives him a very unfavourable character for historic veracity. (''Plut.'', ''Vit. Pomp.'')—II. A Byzantine historian. He was of a rich and noble family, and turned monk. When Nicephorus, patriarch of Constantinople, was exiled by the Emperor Leo the Arminian, Theophanes paid him extraordinary honours, and was himself banished to the isle of Samothrace, where he died in 818. His Chronicle,",
+   "c2s5": "beginning where that of Syncellus terminated, was extended to the reign of Michael Curopalata. It is valuable for its facts, but displays the credulity and weak judgment of a superstitious mind. It was printed at"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15520,
+    "output_tokens": 3515,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THE||THE}}</noinclude>cheria, in fact, though arrayed in female attire, was the only individual among the descendants of Theodosius who exhibited any tokens of his manly spirit. She superintended at the same time the education of her brother, whose mind she soon discovered to be incapable of rising above the mere forms of polished life; and for this reason alone, it has been candidly supposed, she limited her instructions to those external observances which might qualify him to represent the majesty of the East, while the real authority and patronage of office might still be retained in her own hands. She even chose a wife for him in the person of Eudocia, an Athenian maid, who first presented herself at court as a suppliant, and who, as the consort of Theodosius, was destined to experience a great variety of fortune. (''Vid.'' Eudocia I.) The reign of Theodosius, therefore, was virtually that of Anthemius and Pulcheria. The principal event during its continuance was the invasion of the Huns under the celebrated Attila, who carried fire and sword to the very gates of Constantinople, and only granted peace on conditions most favourable to himself and humiliating to the empire.—Theodosius met his death by a fall from his horse in hunting, A.D. 450. In the reign of this emperor was compiled the ''Theodosian Code'', consisting of all the constitutions of the Christian emperors, from Constantine the Great to his own time. (''Heinecc.'', ''Antiq. Rom.'', ''proœm.'' 22.)—IV. A mathematician of Tripolis, in Lydia, who flourished probably under the Emperor Trajan, about A.D. 100. He wrote three books on the doctrine of the sphere, of which Ptolemy and succeeding writers availed themselves. They were translated by the Arabians into their language from the Greek, and afterward translated from the Arabic into Latin. The best edition is that of Hunt, 8vo, ''Oxon.'', 1707.\n\n{{sc|Theognis}}, a native of Megara, in Greece, born B.C. 583, and who attained to the age of eighty-eight years. He is one of the Greek Gnomic poets. Theognis was exiled from Megara for his political sentiments, and retired in consequence to Thebes, where he took up his abode. He was a considerable traveller for those days, a warm politician, a man of the world, and, as it should seem, of pleasure too; and his pithy maxims upon public factions and private quarrels, debtors and creditors, drinking, dressing, and spending, seem the fruits of personal experience, the details of which other parts of his poetry very sufficiently celebrate. If we understand Suidas correctly, there existed in his time three collections of Theognidean verse: 1. Miscellaneous Gnomic elegies, to the number of 2800 lines. 2. A Gnomology of the same sort, addressed to Cyrnus. 3. Other didactic and admonitory poems.—The total number of lines constituting the mixed mass which we now have under the name of Theognis, inclusive of the 159 new verses discovered by Bekker, in 1815, in a Modena manuscript, amounts to 1392 or thereabout. They are all exclusively in elegiac metre, but are evidently a farrago huddled together from the voluminous originals anciently existing, and also, in numerous instances, ignorantly interpolated with passages from the elegies of Solon and Mimnermus. It must, indeed, be immediately obvious to the reader, that poems, or, rather, verses consisting of so many hundreds of gnomic couplets like these, could no more be expected to go down the stream of time entire than a ship without bolts; quotation alone would infallibly break the continuity, or, rather, collocation of the lines; and intentional compilations of passages, having a generally similar tendency, would almost ensure the loss of such parts as were not included in any of the larger selections. In the now existing Theognis, Cyrnus is certainly the person principally addressed; but Polypædes is also not unfrequently named, and Simonides, Onomacritus, Clearistus, Democles, Academus, and Timagoras are mentioned; it is clear, therefore, that there has been an utter confusion, and we must now take it as it is, without vainly endeavouring to pick out and sort the different ingredients which enter into its composition. (''Quarterly Review, No.'' 95, p. 89, ''seqq.'')—Some ancient authors accuse Theognis of disseminating immoral voluptuousness in the guise of moral precept. Nothing of this kind appears in those relics of his poetry which have reached us, though little can be said for many of his notions of morality. His verses, indeed, like those of Hesiod, were learned by rote in the schools; but with this application of them a modern moralist would readily dispense. The versification of Theognis is marked in general by rhythmical fluency and metrical neatness.—The best editions of Theognis are, that of Brunck, in the ''Poetæ Gnomici;'' that of Bekker, ''Lips.'', 1815, 8vo; and especially that of Welcker, ''Francof.'', 1826, 8vo. (''Hoffmann'', ''Lex. Bibliogr.'', vol. 3, p. 705.)\n\n{{sc|Theon}}, I. a native of Smyrna, who probably lived about the commencement of the second century of our era. He was a Platonist in his tenets, and wrote a treatise on the works of Plato, so far as they related to four branches of mathematical science; namely, geometry, arithmetic, music, and astronomy. We have only remaining the part that relates to arithmetic and music. It was first published in 1644, with notes by Bouillaud, ''Paris'', 4to. Another edition appeared in 1827, with annotations by De Gelder, ''Lugd. Bat.'', 8vo.—II. A native of Alexandrea, contemporary with Pappus, taught mathematics in the capital of Egypt, and flourished towards the end of the fourth century of our era. Theon observed a solar and lunar eclipse A.D. 365. We have from his pen a “Commentary on the Elements of Euclid,” under the title of Συνουσίαι (''Conferences''), unless, indeed, this work is by Euclid himself, in which case Theon will only have given a revised edition of it. He afterward composed Commentaries (Ἐξηγήσεις) on the manual tables of Ptolemy, on the Almagest of the same writer, and on the poems of Aratus. As to the Commentary on the Almagest, it must be remarked that the labours of Theon do not extend farther than the first two books, on the fourth, on a part of the fifth, on books 6, 7, 8, 9, and 10, and on the 13th. The commentary on the third book is by Nilus Cabasilas; the commencement of that on the fifth by Pappus. The commentary of Theon on Euclid is found in the editions of the latter. That on the Almagest has only been printed twice; namely, in the edition of the latter work by Grynæus and Camerarius, ''Basil.'', 1538, fol., and separately, with a French translation, by the Abbé Halma, ''Paris'', 1821, 4to. The scholia on Aratus, which have come down to us in a very interpolated state, are found in the editions of that poet. The commentary on the tables of Ptolemy was first given entire by Halma, ''Paris'', 1821. Before this only two fragments had been published. (''Schöll'', ''Hist. Lit. Gr.'', vol. 7, p. 49.)\n\n{{sc|Theophănes}}, I. a Greek historian, born at Mytilene. He was very intimate with Pompey, and from his friendship with the Roman general his countrymen derived many advantages. Theophanes wrote a “History of the wars of the Romans in various countries, under the command of Pompey.” Of this work there remain only a few fragments, quoted by Strabo, Plutarch, and Stobæus. Plutarch gives him a very unfavourable character for historic veracity. (''Plut.'', ''Vit. Pomp.'')—II. A Byzantine historian. He was of a rich and noble family, and turned monk. When Nicephorus, patriarch of Constantinople, was exiled by the Emperor Leo the Arminian, Theophanes paid him extraordinary honours, and was himself banished to the isle of Samothrace, where he died in 818. His Chronicle, beginning where that of Syncellus terminated, was extended to the reign of Michael Curopalata. It is valuable for its facts, but displays the credulity and weak judgment of a superstitious mind. It was printed at<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,198 @@
+{
+ "volume": 1,
+ "page_number": 1362,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1361",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1361",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1295,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     218,
+     145,
+     2716,
+     211
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     211,
+     1435,
+     1112
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     1112,
+     1436,
+     2035
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     2035,
+     1438,
+     3119
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     3119,
+     1445,
+     4196
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     4196,
+     1445,
+     4459
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     211,
+     2716,
+     1277
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     1277,
+     2716,
+     2353
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     2353,
+     2716,
+     3006
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1430,
+     3006,
+     2716,
+     3602
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1431,
+     3602,
+     2716,
+     4459
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TIM||TIM}}",
+   "c1s1": "humble employment, he set up as a teacher of rhetoric, and met with brilliant success. His society was much sought after on account of his agreeable manners and intellectual qualities; but his passion for uttering ''bons mots'' ruined all his prospects. Augustus, it seems, had appointed him his historiographer, and extended his favour to him in a marked degree, until, offended by a witty speech of Timagenes, he forbade him his presence. In the resentment of the moment, Timagenes burned the history which he had composed of the reign of Augustus, and retired to Tusculum, where he enjoyed the patronage and protection of Asinius Pollio. In this retreat he wrote a History of Alexander and his successors, entitled περὶ βασιλέων (“''Of Kings''”). This work formed one of the principal sources whence Quintus Curtius drew the materials",
+   "c1s2": "of his historical romance. Timagenes, after this, fixed his residence at the very extremity of the empire, in Drapanum, a city of Osrhoene, where he ended his days. It is on account of his residence in this part of the East that some authors give him the epithet of “the Syrian.” Besides his History of Alexander, Timagenes also published a work on the Gauls, which is cited by Ammianus Marcellinus and Plutarch. (''Bonamy'', ''Recherches sur l’historien Timagène.''—''Mem. de l’Acad. des Inscr.'', &c., vol. 13, p. 35.) Vossius distinguishes between Timagenes the Alexandrean and Timagenes the Syrian, but in this he is wrong. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 75.)\n\n{{sc|Timanthes}}, I. a painter, said by Eustathius (''ad Il.'', 24, 163) to have been a native of Sicyon, but by Quintilian (2, 13), of Cythnus. He was a contemporary of Zeuxis and Parrhasius (''Plin.'', 35, 9, 36), and must,",
+   "c1s3": "consequently, have lived about Olymp. 96. The most important passage relating to him is in Pliny (35, 10, 36).—Timanthes has not been so much brought forward in the annals of art as Zeuxis and Parrhasius; but, as far as we have means given us of judging, he was, at least, inferior to neither in genius. He seems to have thrown a large share of intellect and thought into his productions. He appears to have been unequalled both in ingenuity and feeling, of which we have some remarkable examples. One of these was displayed in the picture on the noble subject of the sacrifice of Iphigenia, in which he represented the tender and beautiful virgin standing before the altar awaiting her doom, and surrounded by her afflicted relatives. All these last he depicted as moved by various degrees of sorrow, and grief seemed to have reached its utmost expression in the face of Menelaus; but that of Agamemnon was left; and the painter, heightening the interest of the piece by a forbearance of judgment, often erroneously regarded as a confess-",
+   "c1s4": "ion of the inadequacy of his art, covered the head of the father with his mantle, and left his agony to the imagination of the spectators.—In Fuseli’s ''Lecture on Ancient Art'', this painting of Timanthes is made the subject of a full and very able criticism, in the course of which he dissents expressly from the opinion of Sir Joshua Reynolds, who agreed with M. Falconet in regarding the circumstance of the mantle-enveloped face of Agamemnon as little better than a mere trick on the part of the artist. The remarks of Fuseli, in answer to this and similar animadversions, are worthy of being quoted: “Neither the French nor the English critic appears to me to have comprehended the real motive of Timanthes; they ascribe to impotence what was the forbearance of judgment. Timanthes felt like a father; he did not hide the face of Agamemnon because it was beyond the power of his art, nor because it was beyond the ''possibility'', but because it was beyond the ''dignity'' of expression; because the inspiring feature of paternal affection at that moment,",
+   "c1s5": "and the action which, of necessity, must have accompanied it, would either have destroyed the grandeur of the character and the solemnity of the scene, or sub-",
+   "c2s1": "jected the painter, with the majority of his judges, tc the imputation of insensibility. He must either have represented him in tears, or convulsed at the flash of the uplifted steel, forgetting the chief in the father, and in that state of stupefaction which levels all features and deadens expression. He might, indeed, have chosen a fourth mode; he might have exhibited him fainting and palsied in the arms of his attendants, and, by this confusion of male and female character, merited the applause of every theatre in Paris. But Timanthes had too true a sense of nature to expose a father’s feelings or to tear a passion to rags; nor had the Greeks yet learned of Rome to steel the face. If he made Agamemnon bear his calamity as a man, he made him also feel it as a man. It became the leader of Greece to sanction the ceremony with his presence; it did not become the father to see the daughter beneath the dagger’s point: the same nature that threw a real mantle over the face of Timoleon, when he as-",
+   "c2s2": "sisted at the punishment of his brother, taught Timanthes to throw an imaginary one over the face of Agamemnon; neither height nor depth, but ''propriety'' of expression, was his aim.” (''Fuseli'', ''Lecture on Anc. Art.''—''Works'', vol. 2, p. 49.)—This celebrated piece was painted, as Quintilian informs us, in contest with Colotes of Teos, a painter and sculptor from the school of Phidias, and it was crowned with victory at the rival exhibition. (''Quintil.'', 2, 13.—''Cic.'', ''Orat.'', 22, § 74.—''Eustath.'', ''l. c.'')—On another occasion, having painted a sleeping Cyclops in an exceedingly small compass, yet wishing to convey the idea of his gigantic size, he introduced a group of Satyrs, measuring his thumb with a thyrsus. A deep meaning was to be discovered in every work of his pencil: yet the tendency to expression and significant delineation did not detract from the beauty of the forms which he created; for his figure of a prince was so perfect in its proportion and so majestic in its air, that it appears to have reached the utmost height of the ideal. This",
+   "c2s3": "picture was preserved in the temple of Peace at Rome. (''Encyclop. Metropol.'', div. 2, vol. 1, p. 407.—''Sillig'', ''Dict. Art.'', ''s. v.'')—II. A painter, who flourished in the age of Aratus, and made a picture representing the battle between this general and the Ætolians, near Pellene. (''Plut.'', ''Vit. Arat.'', c. 32—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Timāvus}}, a celebrated stream of Italy, in the territory of Venetia, northeast of Aquileia, and falling into the Hadriatic. Few streams have been more celebrated in antiquity or more sung by the poets than the Timavus. Its numerous sources, its lake and subter-",
+   "c2s4": "ranean passage, which have been the theme of the Latin muse from Virgil to Claudian and Ausonius, are now so little known, that their existence has even been questioned, and ascribed to poetical invention. It has, however, been well ascertained, that the name of ''Timao'' is still preserved by some springs which rise near ''S. Giovano di Carso'' and the castle of ''Duino'', and form a river, which, after a course of little more than a mile, falls into the Hadriatic. The number of these sources seems to vary according to the difference of the seasons, which circumstance will account",
+   "c2s5": "for the various statements made by ancient writers respecting them. Strabo, who appears to derive his information from Polybius, reckoned seven, all of which, with the exception of one, were salt. According to Posidonius, the river really rose in the mountains at some distance from the sea, and disappeared under ground for the space of fourteen miles, when it issued forth again near the sea at the springs above mentioned. (''Strabo'', 215.—''Pliny'', 2, 106.) This account seems also verified by actual observation. (''Cramer’s Anc. Italy'', vol. 1, p. 130.)\n\n{{sc|Timolĕon}}, a Corinthian of noble birth and distinguished ability as a warrior and statesman. His brother Timophanes having, partly by popularity and partly"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    455,
+    4348,
+    572,
+    4405
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 110,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14534,
+    "output_tokens": 2904,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TIM||TIM}}</noinclude>humble employment, he set up as a teacher of rhetoric, and met with brilliant success. His society was much sought after on account of his agreeable manners and intellectual qualities; but his passion for uttering ''bons mots'' ruined all his prospects. Augustus, it seems, had appointed him his historiographer, and extended his favour to him in a marked degree, until, offended by a witty speech of Timagenes, he forbade him his presence. In the resentment of the moment, Timagenes burned the history which he had composed of the reign of Augustus, and retired to Tusculum, where he enjoyed the patronage and protection of Asinius Pollio. In this retreat he wrote a History of Alexander and his successors, entitled περὶ βασιλέων (“''Of Kings''”). This work formed one of the principal sources whence Quintus Curtius drew the materials of his historical romance. Timagenes, after this, fixed his residence at the very extremity of the empire, in Drapanum, a city of Osrhoene, where he ended his days. It is on account of his residence in this part of the East that some authors give him the epithet of “the Syrian.” Besides his History of Alexander, Timagenes also published a work on the Gauls, which is cited by Ammianus Marcellinus and Plutarch. (''Bonamy'', ''Recherches sur l’historien Timagène.''—''Mem. de l’Acad. des Inscr.'', &c., vol. 13, p. 35.) Vossius distinguishes between Timagenes the Alexandrean and Timagenes the Syrian, but in this he is wrong. (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 75.)\n\n{{sc|Timanthes}}, I. a painter, said by Eustathius (''ad Il.'', 24, 163) to have been a native of Sicyon, but by Quintilian (2, 13), of Cythnus. He was a contemporary of Zeuxis and Parrhasius (''Plin.'', 35, 9, 36), and must, consequently, have lived about Olymp. 96. The most important passage relating to him is in Pliny (35, 10, 36).—Timanthes has not been so much brought forward in the annals of art as Zeuxis and Parrhasius; but, as far as we have means given us of judging, he was, at least, inferior to neither in genius. He seems to have thrown a large share of intellect and thought into his productions. He appears to have been unequalled both in ingenuity and feeling, of which we have some remarkable examples. One of these was displayed in the picture on the noble subject of the sacrifice of Iphigenia, in which he represented the tender and beautiful virgin standing before the altar awaiting her doom, and surrounded by her afflicted relatives. All these last he depicted as moved by various degrees of sorrow, and grief seemed to have reached its utmost expression in the face of Menelaus; but that of Agamemnon was left; and the painter, heightening the interest of the piece by a forbearance of judgment, often erroneously regarded as a confession of the inadequacy of his art, covered the head of the father with his mantle, and left his agony to the imagination of the spectators.—In Fuseli’s ''Lecture on Ancient Art'', this painting of Timanthes is made the subject of a full and very able criticism, in the course of which he dissents expressly from the opinion of Sir Joshua Reynolds, who agreed with M. Falconet in regarding the circumstance of the mantle-enveloped face of Agamemnon as little better than a mere trick on the part of the artist. The remarks of Fuseli, in answer to this and similar animadversions, are worthy of being quoted: “Neither the French nor the English critic appears to me to have comprehended the real motive of Timanthes; they ascribe to impotence what was the forbearance of judgment. Timanthes felt like a father; he did not hide the face of Agamemnon because it was beyond the power of his art, nor because it was beyond the ''possibility'', but because it was beyond the ''dignity'' of expression; because the inspiring feature of paternal affection at that moment, and the action which, of necessity, must have accompanied it, would either have destroyed the grandeur of the character and the solemnity of the scene, or subjected the painter, with the majority of his judges, tc the imputation of insensibility. He must either have represented him in tears, or convulsed at the flash of the uplifted steel, forgetting the chief in the father, and in that state of stupefaction which levels all features and deadens expression. He might, indeed, have chosen a fourth mode; he might have exhibited him fainting and palsied in the arms of his attendants, and, by this confusion of male and female character, merited the applause of every theatre in Paris. But Timanthes had too true a sense of nature to expose a father’s feelings or to tear a passion to rags; nor had the Greeks yet learned of Rome to steel the face. If he made Agamemnon bear his calamity as a man, he made him also feel it as a man. It became the leader of Greece to sanction the ceremony with his presence; it did not become the father to see the daughter beneath the dagger’s point: the same nature that threw a real mantle over the face of Timoleon, when he assisted at the punishment of his brother, taught Timanthes to throw an imaginary one over the face of Agamemnon; neither height nor depth, but ''propriety'' of expression, was his aim.” (''Fuseli'', ''Lecture on Anc. Art.''—''Works'', vol. 2, p. 49.)—This celebrated piece was painted, as Quintilian informs us, in contest with Colotes of Teos, a painter and sculptor from the school of Phidias, and it was crowned with victory at the rival exhibition. (''Quintil.'', 2, 13.—''Cic.'', ''Orat.'', 22, § 74.—''Eustath.'', ''l. c.'')—On another occasion, having painted a sleeping Cyclops in an exceedingly small compass, yet wishing to convey the idea of his gigantic size, he introduced a group of Satyrs, measuring his thumb with a thyrsus. A deep meaning was to be discovered in every work of his pencil: yet the tendency to expression and significant delineation did not detract from the beauty of the forms which he created; for his figure of a prince was so perfect in its proportion and so majestic in its air, that it appears to have reached the utmost height of the ideal. This picture was preserved in the temple of Peace at Rome. (''Encyclop. Metropol.'', div. 2, vol. 1, p. 407.—''Sillig'', ''Dict. Art.'', ''s. v.'')—II. A painter, who flourished in the age of Aratus, and made a picture representing the battle between this general and the Ætolians, near Pellene. (''Plut.'', ''Vit. Arat.'', c. 32—''Sillig'', ''Dict. Art.'', ''s. v.'')\n\n{{sc|Timāvus}}, a celebrated stream of Italy, in the territory of Venetia, northeast of Aquileia, and falling into the Hadriatic. Few streams have been more celebrated in antiquity or more sung by the poets than the Timavus. Its numerous sources, its lake and subterranean passage, which have been the theme of the Latin muse from Virgil to Claudian and Ausonius, are now so little known, that their existence has even been questioned, and ascribed to poetical invention. It has, however, been well ascertained, that the name of ''Timao'' is still preserved by some springs which rise near ''S. Giovano di Carso'' and the castle of ''Duino'', and form a river, which, after a course of little more than a mile, falls into the Hadriatic. The number of these sources seems to vary according to the difference of the seasons, which circumstance will account for the various statements made by ancient writers respecting them. Strabo, who appears to derive his information from Polybius, reckoned seven, all of which, with the exception of one, were salt. According to Posidonius, the river really rose in the mountains at some distance from the sea, and disappeared under ground for the space of fourteen miles, when it issued forth again near the sea at the springs above mentioned. (''Strabo'', 215.—''Pliny'', 2, 106.) This account seems also verified by actual observation. (''Cramer’s Anc. Italy'', vol. 1, p. 130.)\n\n{{sc|Timolĕon}}, a Corinthian of noble birth and distinguished ability as a warrior and statesman. His brother Timophanes having, partly by popularity and partly<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,195 @@
+{
+ "volume": 1,
+ "page_number": 1176,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1175",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1175",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1315,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     29,
+     27,
+     2586,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     187,
+     1365,
+     384
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     384,
+     1365,
+     1464
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     1464,
+     1361,
+     2547
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     2547,
+     1358,
+     2813
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     2813,
+     1359,
+     3679
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     29,
+     3679,
+     1360,
+     4365
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     189,
+     2586,
+     1195
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1352,
+     1195,
+     2586,
+     1788
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     1788,
+     2586,
+     2813
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     2813,
+     2586,
+     3460
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1350,
+     3460,
+     2586,
+     4365
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PYTHAGORAS.||PYT}}",
+   "c1s1": "Hercules from the length of the Olympic course, which measured six hundred of his feet. Observing how much shorter a course six hundred times the",
+   "c1s2": "length of an ordinary sized man was than the Olympic course, he inferred, by the law of proportion, the length of Hercules' foot; whence the usual proportion of the length of the foot to the height of a man enabled him to determine the problem.—On Astronomy, the doctrine of Pythagoras, or, at least, of the ancient Pythagoreans, was as follows: The term Heaven either denotes the sphere of the fixed stars, or the whole space between the fixed stars and the moon, or the whole world, including both the celestial sphere and the earth. There are ten celestial spheres, nine of which are visible to us; namely, that of the fixed stars, those of the seven planets, and those of the earth. The tenth is the Antichthon, or an invisible sphere opposite to the earth, which is necessary to complete the harmony of nature, as the Decad is the completion of the numerical harmony. Fire holds the middle place in the universe; or in the midst of the four elements is placed the fiery globe of unity; the earth is not without motion, nor situated in the centre of the",
+   "c1s3": "spheres, but is one of those planets which make their revolutions about the sphere of fire. The distance of the several celestial spheres from the earth corresponds to the proportion of notes in a musical scale. The moon and other planetary globes are habitable. The earth is a globe, which admits of Antipodes. From several of these particulars respecting the astronomical doctrine of Pythagoras, it has been inferred that he was possessed of the true idea of the solar system, which was revived by Copernicus, and fully established by Newton. With respect to God, Pythagoras appears to have taught, that he is the universal mind, diffused through all things, the source of all animal life, the proper and intrinsic cause of all motion, in substance similar to light, in nature like truth, the first principle of the universe, incapable of pain, invisible, incorruptible, and only to be comprehended by the mind. Cicero also remarks, that Pythagoras conceived God to be a soul pervading all nature, of which every human soul is a portion, which is nothing more than",
+   "c1s4": "the modern system of Pantheism. The doctrine of the Pythagoreans respecting the nature of brute animals, and μετεμψύχωσις, the ''Transmigration of Souls'', was the foundation of their abstinence from animal food, and of the exclusion of animal sacrifices from",
+   "c1s5": "their religious ceremonies. This doctrine Pythagoras probably learned in Egypt, where it was commonly taught. Nor is there any sufficient reason for understanding it, as some have done, symbolically.—We will end this article with a few specimens of his ''Symbols'', which, though they were at first made use of for the purpose of concealment, and though their meaning has always been religiously kept secret by the Pythagoreans themselves, have awakened much curiosity, and given occasion to many ingenious conjectures, which, however, unless they were more satisfactory, it would answer no purpose to repeat. Among the Symbols of Pythagoras, recited by Iamblichus and others, are the following: Adore the sound of the whispering wind. Stir not the fire with a sword. Turn aside from an edged tool. Pass not over a bal-",
+   "c1s6": "ance. Setting out on a journey, turn not back, for the Furies will return with you. Breed nothing that has crooked talons. Receive not a swallow into your house. Look not in a mirror by the light of a candle. At a sacrifice pare not your nails. Eat not the heart or brain. Taste not that which has fallen from the table Break not bread. Sleep not at noon. When it thunders, touch the earth. Pluck not a crown. Roast not that which has been boiled. Sail not on the ground. Plant not a palm. Breed a cock, but do not sacrifice it, for it is sacred to the sun and moon. Plant melons in thy garden, but eat them not. Ab-",
+   "c2s1": "stain from beans.—The precept prohibiting the use of beans is one of those mysteries which the ancient Pythagoreans never disclosed, and which modern ingenuity has in vain attempted to discover. Its meaning was probably rather dietetic than physical or moral. The prohibition from beans was an Egyptian custom, according to Herodotus (2, 37). Aristoxenus, on the other hand, says that Pythagoras recommended beans before all other food. (''Aul. Gell.'', 4, 4.) The abstinence from fish is another resemblance to Egyptian customs; but the tradition on this point is not very extensive, and rests on fables. On abstinence from flesh there is a variety of traditions. (''Eudox.'', ''ap. Porph.'', ''V. P.'', 7.—''Iambl.'', ''V. P.'', 85, 108.—''Diog. Laert.'', 8, 20.) It is safest to follow Aristotle, according to whom, the Pythagoreans only abstained from particular kinds of fish. (''Aul. Gell.'', ''l. c''—''Diog. Laert.'', 8, 19.) The statement of Aristoxenus, that",
+   "c2s2": "they only abstained from the ploughing ox and the wether, evidently on account of their usefulness, appears to be a later version. (''Diog. Laert.'', 8, 20.—Compare ''Athenæus'', 10, p. 418.) Pythagorean precepts of more value are these. Above all things, govern your tongue. Engrave not the image of God in a ring. Quit not your station without the command of your general. (''Enfield’s History of Philosophy'', vol. 1, p. 365, ''seqq.''—''Ritter'', ''Hist. Philos.'', vol. 1, p. 326, ''seqq.'')\n\n{{sc|Pythĕas}}, a native of Massilia (''Marseille''). His era",
+   "c2s3": "is uncertain; some writers place him under the reign of Ptolemy Philadelphus, but Bougainville (''Mem. de l’Acad. des Inscr.'', vol. 19, p. 148) has undertaken to show that he was anterior to Aristotle. Pytheas is numbered among the Greek geographical writers. He made many important discoveries in a voyage which he undertook to the north of Europe, and was the first geographer who could call astronomical knowledge to his aid. Leaving the harbour of Massilia, and sailing from cape to cape, he coasted along all the eastern shore of Spain, passed the Straits of Gibraltar, navigated the coasts of Lusitania, Aquitania, and Armorica, entered the English Channel, followed the eastern shore of Britain, and, on reaching its northern extremity, advanced six days’ sail farther to the north, until he reached a country which the inhabitants called Thule, and where the length of the Solstitial day was 24 hours, which corresponds to 66° 30′ N. L., or mod ern Iceland. D’Anville (''Mem. de l’Acad.'', &c., vol",
+   "c2s4": "37, p. 436) maintains that Pytheas did not go farther than the ''Shetland Isles.'' Schœning, on the other hand, makes the Thule of this navigator to be a country of ''Norway'', which still bears the name of ''Thile'' or ''Thilemark.'' In a second voyage, Pytheas passed through the English Channel into the German Ocean, and thence into the Baltic, where he reached the mouth of a river which he calls the Tanaïs, but which is, perhaps, the Vistula or Rodaun. In this vicinity the amber of commerce was obtained. Pytheas wrote in Greek two works, one entitled “''A Description of the Ocean'',” of which Geminus Rhodius makes men-",
+   "c2s5": "tion (''Elem. Astron.'', c. 5.—''Uranolog. Petav.'', p. 22, ''ed. Paris'', 1630), and the other a “''Periplus''” or “''Periodus of the Earth'',” mentioned by Marcianus, the scholiast on Apollonius Rhodius. The little that we know of these two productions is obtained from the pages of Strabo and Pliny, but it is so altered and disfigured as to be almost unintelligible. Pytheas has been generally regarded as very mendacious in his narratives. His memory, however, has been successfully vindicated by several modern writers. (''Bougainville, loc. cit.''—''Schœning, Abhandlung. in Allg. Weltgesch.'', ''Halle'', vol. 31.—''Adelung'', ''Aelteste Geschichte der Deutschen'', ''Leipz.'', 1806, 8vo.—''Mannert'', ''Geogr.'', vol. 1, p. 73, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 198.)\n\n{{sc|Pythĭa}}, I. the priestess of Apollo at Delphi. (''Vid''"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 14993,
+    "output_tokens": 3472,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PYTHAGORAS.||PYT}}</noinclude>Hercules from the length of the Olympic course, which measured six hundred of his feet. Observing how much shorter a course six hundred times the length of an ordinary sized man was than the Olympic course, he inferred, by the law of proportion, the length of Hercules' foot; whence the usual proportion of the length of the foot to the height of a man enabled him to determine the problem.—On Astronomy, the doctrine of Pythagoras, or, at least, of the ancient Pythagoreans, was as follows: The term Heaven either denotes the sphere of the fixed stars, or the whole space between the fixed stars and the moon, or the whole world, including both the celestial sphere and the earth. There are ten celestial spheres, nine of which are visible to us; namely, that of the fixed stars, those of the seven planets, and those of the earth. The tenth is the Antichthon, or an invisible sphere opposite to the earth, which is necessary to complete the harmony of nature, as the Decad is the completion of the numerical harmony. Fire holds the middle place in the universe; or in the midst of the four elements is placed the fiery globe of unity; the earth is not without motion, nor situated in the centre of the spheres, but is one of those planets which make their revolutions about the sphere of fire. The distance of the several celestial spheres from the earth corresponds to the proportion of notes in a musical scale. The moon and other planetary globes are habitable. The earth is a globe, which admits of Antipodes. From several of these particulars respecting the astronomical doctrine of Pythagoras, it has been inferred that he was possessed of the true idea of the solar system, which was revived by Copernicus, and fully established by Newton. With respect to God, Pythagoras appears to have taught, that he is the universal mind, diffused through all things, the source of all animal life, the proper and intrinsic cause of all motion, in substance similar to light, in nature like truth, the first principle of the universe, incapable of pain, invisible, incorruptible, and only to be comprehended by the mind. Cicero also remarks, that Pythagoras conceived God to be a soul pervading all nature, of which every human soul is a portion, which is nothing more than the modern system of Pantheism. The doctrine of the Pythagoreans respecting the nature of brute animals, and μετεμψύχωσις, the ''Transmigration of Souls'', was the foundation of their abstinence from animal food, and of the exclusion of animal sacrifices from their religious ceremonies. This doctrine Pythagoras probably learned in Egypt, where it was commonly taught. Nor is there any sufficient reason for understanding it, as some have done, symbolically.—We will end this article with a few specimens of his ''Symbols'', which, though they were at first made use of for the purpose of concealment, and though their meaning has always been religiously kept secret by the Pythagoreans themselves, have awakened much curiosity, and given occasion to many ingenious conjectures, which, however, unless they were more satisfactory, it would answer no purpose to repeat. Among the Symbols of Pythagoras, recited by Iamblichus and others, are the following: Adore the sound of the whispering wind. Stir not the fire with a sword. Turn aside from an edged tool. Pass not over a balance. Setting out on a journey, turn not back, for the Furies will return with you. Breed nothing that has crooked talons. Receive not a swallow into your house. Look not in a mirror by the light of a candle. At a sacrifice pare not your nails. Eat not the heart or brain. Taste not that which has fallen from the table Break not bread. Sleep not at noon. When it thunders, touch the earth. Pluck not a crown. Roast not that which has been boiled. Sail not on the ground. Plant not a palm. Breed a cock, but do not sacrifice it, for it is sacred to the sun and moon. Plant melons in thy garden, but eat them not. Abstain from beans.—The precept prohibiting the use of beans is one of those mysteries which the ancient Pythagoreans never disclosed, and which modern ingenuity has in vain attempted to discover. Its meaning was probably rather dietetic than physical or moral. The prohibition from beans was an Egyptian custom, according to Herodotus (2, 37). Aristoxenus, on the other hand, says that Pythagoras recommended beans before all other food. (''Aul. Gell.'', 4, 4.) The abstinence from fish is another resemblance to Egyptian customs; but the tradition on this point is not very extensive, and rests on fables. On abstinence from flesh there is a variety of traditions. (''Eudox.'', ''ap. Porph.'', ''V. P.'', 7.—''Iambl.'', ''V. P.'', 85, 108.—''Diog. Laert.'', 8, 20.) It is safest to follow Aristotle, according to whom, the Pythagoreans only abstained from particular kinds of fish. (''Aul. Gell.'', ''l. c''—''Diog. Laert.'', 8, 19.) The statement of Aristoxenus, that they only abstained from the ploughing ox and the wether, evidently on account of their usefulness, appears to be a later version. (''Diog. Laert.'', 8, 20.—Compare ''Athenæus'', 10, p. 418.) Pythagorean precepts of more value are these. Above all things, govern your tongue. Engrave not the image of God in a ring. Quit not your station without the command of your general. (''Enfield’s History of Philosophy'', vol. 1, p. 365, ''seqq.''—''Ritter'', ''Hist. Philos.'', vol. 1, p. 326, ''seqq.'')\n\n{{sc|Pythĕas}}, a native of Massilia (''Marseille''). His era is uncertain; some writers place him under the reign of Ptolemy Philadelphus, but Bougainville (''Mem. de l’Acad. des Inscr.'', vol. 19, p. 148) has undertaken to show that he was anterior to Aristotle. Pytheas is numbered among the Greek geographical writers. He made many important discoveries in a voyage which he undertook to the north of Europe, and was the first geographer who could call astronomical knowledge to his aid. Leaving the harbour of Massilia, and sailing from cape to cape, he coasted along all the eastern shore of Spain, passed the Straits of Gibraltar, navigated the coasts of Lusitania, Aquitania, and Armorica, entered the English Channel, followed the eastern shore of Britain, and, on reaching its northern extremity, advanced six days’ sail farther to the north, until he reached a country which the inhabitants called Thule, and where the length of the Solstitial day was 24 hours, which corresponds to 66° 30′ N. L., or mod ern Iceland. D’Anville (''Mem. de l’Acad.'', &c., vol 37, p. 436) maintains that Pytheas did not go farther than the ''Shetland Isles.'' Schœning, on the other hand, makes the Thule of this navigator to be a country of ''Norway'', which still bears the name of ''Thile'' or ''Thilemark.'' In a second voyage, Pytheas passed through the English Channel into the German Ocean, and thence into the Baltic, where he reached the mouth of a river which he calls the Tanaïs, but which is, perhaps, the Vistula or Rodaun. In this vicinity the amber of commerce was obtained. Pytheas wrote in Greek two works, one entitled “''A Description of the Ocean'',” of which Geminus Rhodius makes mention (''Elem. Astron.'', c. 5.—''Uranolog. Petav.'', p. 22, ''ed. Paris'', 1630), and the other a “''Periplus''” or “''Periodus of the Earth'',” mentioned by Marcianus, the scholiast on Apollonius Rhodius. The little that we know of these two productions is obtained from the pages of Strabo and Pliny, but it is so altered and disfigured as to be almost unintelligible. Pytheas has been generally regarded as very mendacious in his narratives. His memory, however, has been successfully vindicated by several modern writers. (''Bougainville, loc. cit.''—''Schœning, Abhandlung. in Allg. Weltgesch.'', ''Halle'', vol. 31.—''Adelung'', ''Aelteste Geschichte der Deutschen'', ''Leipz.'', 1806, 8vo.—''Mannert'', ''Geogr.'', vol. 1, p. 73, ''seqq.''—''Schöll'', ''Hist. Lit. Gr.'', vol. 2, p. 198.)\n\n{{sc|Pythĭa}}, I. the priestess of Apollo at Delphi. (''Vid''<noinclude><references/></noinclude>"
+}

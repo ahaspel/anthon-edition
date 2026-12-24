@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1417,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1416",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1416",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1205,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     121,
+     159,
+     2526,
+     237
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     229,
+     1336,
+     1286
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     1286,
+     1338,
+     2360
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     2360,
+     1337,
+     3427
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     121,
+     3427,
+     1340,
+     4372
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     237,
+     2526,
+     1182
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     1182,
+     2526,
+     1824
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     1824,
+     2526,
+     2464
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     2464,
+     2526,
+     3480
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     3480,
+     2526,
+     4372
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|XENOPHON.||XER}}",
+   "c1s1": "indicates, a pleading delivered in the presence of his judges; neither is it a defence of himself, on the part of Socrates, against the vices and crimes laid to his charge; it is rather a development of the motives which induced the sage to prefer death to the humiliation of addressing entreaties and supplications to prejudiced judges. Valckenaer and Schneider consider the work unworthy of Xenophon. The former of these critics sees in this the production of the same individual who fabricated the latter part of the Cyropædia; while Schneider thinks that it once formed a portion of the Memoirs of Socrates, and that the grammarians, after detaching it from this work, falsified and corrupted it in many places.—7. Συμπόσιον φιλοσόφων (“''Banquet of Philosophers''”). The object which Xenophon had in view in writing this piece, which is a ''chef d’œuvre'' in point of style, was to place in the clearest light the purity of his master’s principles relative to friendship and love, and to render a just hom-",
+   "c1s2": "age to the innocence of his moral character. Some of the ancients were persuaded that Xenophon had another and secondary object, that of opposing his “Banquet” to Plato’s dialogue which bears the same title, and in which Socrates had not been depicted, as Xenophon thought, with all the simplicity that marked his character. Schneider and Weiske, two celebrated commentators on Xenophon, as well as an excellent judge in matters of taste, the distinguished Wieland (''Attische Museum'', vol. 4, p. 76), have adopted this same opinion; but it has been attacked by two other scholars, Boeckh and Ast. The former believes that Plato wrote his dialogue after having read the Banquet of Xenophon, and that, in place of Socrates as he really was, the founder of the Academy wished to trace, under the name of this philosopher, the beau ideal of a true sage, such as he had conceived the character to be. (''Commentatio Academica de simultate quæ Platoni cum Xenophonte intercessisse fertur'', ''Berol.'', 1811, 4to.) Ast goes still farther, and pretends to",
+   "c1s3": "find in the Banquet of Xenophon sure indications of its having been one of the works of his youth. (''Ast'', ''Platons Leben und Schriften'', p. 314.)—8. Ἱέρων ἢ Τύραννος (“''Hiero''”), a dialogue between the Syracusan monarch and Simonides, in which Xenophon compares the troublesome life of a prince with the tranquil existence of a private individual, intermingling from time to time observations on the art of governing.—9. Οἰκονομικὸς λόγος (“''Discourse on Economy''”). This piece is in the form of a dialogue between Socrates and Critobulus, son of Crito, and one of his disciples. Some critics have regarded it as the fifth book of the Memoirs. It is less a theory of, than a eulogium on, rural economy, or, in other words, a treatise on morality as applied to rural and domestic life. It contains also some interesting and instructive details relative to the state of agriculture among the Greeks: we find in it, likewise, some anecdotes respecting the younger Cyrus. Cicero translated this work into Latin, and Virgil has drawn from it the ma-",
+   "c1s4": "terials for some passages in his Georgics.—11. Περὶ ἱππικῆς (“''On the Knowledge of Horses''”). A very useful treatise, in which Xenophon makes known the marks by which a good horse may be discovered. He cites, abridges, and completes the work of a certain Simon, who had written on this subject before him.—11. Ἱππαρχικός (“''Hipparchicus, or the duties of an officer of cavalry''”). After having said something respecting the knowledge of horses necessary for an officer of cavalry to have, Xenophon lays down the rules that ought to guide in the selection of the officer himself, and then traces the general duties appertaining to the station.—12. Κυνηγετικός (“''Of the chase''”). A eulogium on the exercise of hunting, after which Xenophon unfolds the theory of the sport.—13. Πόροι ἢ περὶ προσόδων (“''On the revenues of Attica''”). The object of this treatise is to show that",
+   "c2s1": "the revenues of Attica, if well regulated, are sufficient for its population, without the need of the Athenians rendering themselves odious by exactions from their allies or subjects.—14. ''Λακεδαιμονίων πολιτεία'' (“''Government of the Lacedæmonians''”).—15. ''Ἀθηναίων πολιτεία'' (“''Government of the Athenians''”). These two small works are very probably not Xenophon’s.—We have also seven letters of this same writer.—The best editions of the works of Xenophon are, that of Schneider, ''Lips.'', 1800, reprinted at Oxford, 1812, 6 vols. 8vo, and that of Weiske, ''Lips.'', 1798–1802, 5 vols. 8vo. There are numerous editions also of the separate works, some very useful.—II. A Greek romance writer, a native of Ephesus, whose era and history are equally unknown. With the exception of Suidas, no ancient writer makes any mention of him, not even Photius, who has recorded the names of so",
+   "c2s2": "many writers of the middling class. The Baron di Lacella places him in the age of the Antonines, and others in the fourth and fifth centuries. Peerlkamp, on the other hand, one of his editors, considers him to be the earliest of the Greek romancers, and fancies that he is able to detect the imitations of the rest. The same author affirms that Xenophon is an assumed name, and, farther, that no Greek romancer, with the exception of Heliodorus, has written in his real name. Mr. Dunlop, in his History of Fiction, mentions three Xenophons, who lived about the time of Chariton; but Chariton must have lived in or after the fifth cen-",
+   "c2s3": "tury, at a distance of no less than 300 years from the time in which we have placed Xenophon, on the best authorities we can find. The three Xenophons, according to Mr. Dunlop, were Antiochus, Cyprius, and Ephesius, and their works, “Babylonica,” “Cypriaca,” and “Ephesiaca.” Of these, only the last has been published. It is entitled Ἐφεσιακὰ τὰ κατὰ Ἀνθίαν καὶ Ἀβροκόμην (“''Ephesiacs, or the Loves of Abrocomes and Anthia''”). The story is commonplace, and yet improbable; but the style is simple, and the action busy without confusion. For a long time the existence of this work was denied. In the fifteenth",
+   "c2s4": "century, Angelo Poliziano quoted a passage from this romance; but the incredulity of the learned was still manifested two centuries after. At length, in 1726, an Italian translation was published by Antonio Maria Salvini, and in the same year the Greek text appeared in print. Even this, however, was insufficient; for, eight years after, we find Lenglet du Fresnoy, in his pseudonymous work on the customs of the Romans, asserting that “neither the original Greek, nor any other version,” was known. The best edition of Xenophon of Ephesus is that of Peerlkamp, ''Harlem'', 1818, 4to. There is also a good edition by Passow, ''Lips.'', 1833, 12mo. (''Foreign Quarterly Review'', vol. 5, p. 124, ''seqq''.)\n\n{{sc|Xerxes}}, I. son and successor of Darius Hystaspis on the throne of Persia. He was, in fact, the second son of that monarch, but the first born unto him of Atossa, the daughter of Cyrus, whom Darius had married after he came to the throne. The elder son was Artabanus,",
+   "c2s5": "born unto Darius while yet in a private station. The two princes contended for the empire, Artabanus grounding his claim on the common law of inheritance, Xerxes, the younger, on his descent from the founder of the monarchy. Demaratus, the exiled king of Sparta, aided Xerxes with his counsels, and suggested to him another argument, drawn from the Spartan rule of succession, by which a son born after the accession of a king was preferred to his elder brother. Darius decided in his favour, and declared him his heir; swayed, perhaps, much more by the influence of Atossa, which was always great with him, than by reason or usage. In the following year (B.C. 485), before he had ended his preparations against Egypt and Attica, he died, and Xerxes ascended the throne. Thus the Persian sceptre passed from the hands of a"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 13520,
+    "output_tokens": 3918,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|XENOPHON.||XER}}</noinclude>indicates, a pleading delivered in the presence of his judges; neither is it a defence of himself, on the part of Socrates, against the vices and crimes laid to his charge; it is rather a development of the motives which induced the sage to prefer death to the humiliation of addressing entreaties and supplications to prejudiced judges. Valckenaer and Schneider consider the work unworthy of Xenophon. The former of these critics sees in this the production of the same individual who fabricated the latter part of the Cyropædia; while Schneider thinks that it once formed a portion of the Memoirs of Socrates, and that the grammarians, after detaching it from this work, falsified and corrupted it in many places.—7. Συμπόσιον φιλοσόφων (“''Banquet of Philosophers''”). The object which Xenophon had in view in writing this piece, which is a ''chef d’œuvre'' in point of style, was to place in the clearest light the purity of his master’s principles relative to friendship and love, and to render a just homage to the innocence of his moral character. Some of the ancients were persuaded that Xenophon had another and secondary object, that of opposing his “Banquet” to Plato’s dialogue which bears the same title, and in which Socrates had not been depicted, as Xenophon thought, with all the simplicity that marked his character. Schneider and Weiske, two celebrated commentators on Xenophon, as well as an excellent judge in matters of taste, the distinguished Wieland (''Attische Museum'', vol. 4, p. 76), have adopted this same opinion; but it has been attacked by two other scholars, Boeckh and Ast. The former believes that Plato wrote his dialogue after having read the Banquet of Xenophon, and that, in place of Socrates as he really was, the founder of the Academy wished to trace, under the name of this philosopher, the beau ideal of a true sage, such as he had conceived the character to be. (''Commentatio Academica de simultate quæ Platoni cum Xenophonte intercessisse fertur'', ''Berol.'', 1811, 4to.) Ast goes still farther, and pretends to find in the Banquet of Xenophon sure indications of its having been one of the works of his youth. (''Ast'', ''Platons Leben und Schriften'', p. 314.)—8. Ἱέρων ἢ Τύραννος (“''Hiero''”), a dialogue between the Syracusan monarch and Simonides, in which Xenophon compares the troublesome life of a prince with the tranquil existence of a private individual, intermingling from time to time observations on the art of governing.—9. Οἰκονομικὸς λόγος (“''Discourse on Economy''”). This piece is in the form of a dialogue between Socrates and Critobulus, son of Crito, and one of his disciples. Some critics have regarded it as the fifth book of the Memoirs. It is less a theory of, than a eulogium on, rural economy, or, in other words, a treatise on morality as applied to rural and domestic life. It contains also some interesting and instructive details relative to the state of agriculture among the Greeks: we find in it, likewise, some anecdotes respecting the younger Cyrus. Cicero translated this work into Latin, and Virgil has drawn from it the materials for some passages in his Georgics.—11. Περὶ ἱππικῆς (“''On the Knowledge of Horses''”). A very useful treatise, in which Xenophon makes known the marks by which a good horse may be discovered. He cites, abridges, and completes the work of a certain Simon, who had written on this subject before him.—11. Ἱππαρχικός (“''Hipparchicus, or the duties of an officer of cavalry''”). After having said something respecting the knowledge of horses necessary for an officer of cavalry to have, Xenophon lays down the rules that ought to guide in the selection of the officer himself, and then traces the general duties appertaining to the station.—12. Κυνηγετικός (“''Of the chase''”). A eulogium on the exercise of hunting, after which Xenophon unfolds the theory of the sport.—13. Πόροι ἢ περὶ προσόδων (“''On the revenues of Attica''”). The object of this treatise is to show that the revenues of Attica, if well regulated, are sufficient for its population, without the need of the Athenians rendering themselves odious by exactions from their allies or subjects.—14. ''Λακεδαιμονίων πολιτεία'' (“''Government of the Lacedæmonians''”).—15. ''Ἀθηναίων πολιτεία'' (“''Government of the Athenians''”). These two small works are very probably not Xenophon’s.—We have also seven letters of this same writer.—The best editions of the works of Xenophon are, that of Schneider, ''Lips.'', 1800, reprinted at Oxford, 1812, 6 vols. 8vo, and that of Weiske, ''Lips.'', 1798–1802, 5 vols. 8vo. There are numerous editions also of the separate works, some very useful.—II. A Greek romance writer, a native of Ephesus, whose era and history are equally unknown. With the exception of Suidas, no ancient writer makes any mention of him, not even Photius, who has recorded the names of so many writers of the middling class. The Baron di Lacella places him in the age of the Antonines, and others in the fourth and fifth centuries. Peerlkamp, on the other hand, one of his editors, considers him to be the earliest of the Greek romancers, and fancies that he is able to detect the imitations of the rest. The same author affirms that Xenophon is an assumed name, and, farther, that no Greek romancer, with the exception of Heliodorus, has written in his real name. Mr. Dunlop, in his History of Fiction, mentions three Xenophons, who lived about the time of Chariton; but Chariton must have lived in or after the fifth century, at a distance of no less than 300 years from the time in which we have placed Xenophon, on the best authorities we can find. The three Xenophons, according to Mr. Dunlop, were Antiochus, Cyprius, and Ephesius, and their works, “Babylonica,” “Cypriaca,” and “Ephesiaca.” Of these, only the last has been published. It is entitled Ἐφεσιακὰ τὰ κατὰ Ἀνθίαν καὶ Ἀβροκόμην (“''Ephesiacs, or the Loves of Abrocomes and Anthia''”). The story is commonplace, and yet improbable; but the style is simple, and the action busy without confusion. For a long time the existence of this work was denied. In the fifteenth century, Angelo Poliziano quoted a passage from this romance; but the incredulity of the learned was still manifested two centuries after. At length, in 1726, an Italian translation was published by Antonio Maria Salvini, and in the same year the Greek text appeared in print. Even this, however, was insufficient; for, eight years after, we find Lenglet du Fresnoy, in his pseudonymous work on the customs of the Romans, asserting that “neither the original Greek, nor any other version,” was known. The best edition of Xenophon of Ephesus is that of Peerlkamp, ''Harlem'', 1818, 4to. There is also a good edition by Passow, ''Lips.'', 1833, 12mo. (''Foreign Quarterly Review'', vol. 5, p. 124, ''seqq''.)\n\n{{sc|Xerxes}}, I. son and successor of Darius Hystaspis on the throne of Persia. He was, in fact, the second son of that monarch, but the first born unto him of Atossa, the daughter of Cyrus, whom Darius had married after he came to the throne. The elder son was Artabanus, born unto Darius while yet in a private station. The two princes contended for the empire, Artabanus grounding his claim on the common law of inheritance, Xerxes, the younger, on his descent from the founder of the monarchy. Demaratus, the exiled king of Sparta, aided Xerxes with his counsels, and suggested to him another argument, drawn from the Spartan rule of succession, by which a son born after the accession of a king was preferred to his elder brother. Darius decided in his favour, and declared him his heir; swayed, perhaps, much more by the influence of Atossa, which was always great with him, than by reason or usage. In the following year (B.C. 485), before he had ended his preparations against Egypt and Attica, he died, and Xerxes ascended the throne. Thus the Persian sceptre passed from the hands of a<noinclude><references/></noinclude>"
+}

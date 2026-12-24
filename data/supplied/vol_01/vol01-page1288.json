@@ -1,0 +1,203 @@
+{
+ "volume": 1,
+ "page_number": 1288,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1287",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1287",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1406,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     115,
+     41,
+     2716,
+     173
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     165,
+     1346,
+     626
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     626,
+     1343,
+     1597
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     1597,
+     1335,
+     2353
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     2353,
+     1332,
+     3105
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     3105,
+     1326,
+     4124
+    ]
+   },
+   {
+    "name": "c1s6",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     115,
+     4124,
+     1324,
+     4342
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     173,
+     2716,
+     786
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1326,
+     786,
+     2716,
+     1867
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     1867,
+     2716,
+     2940
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1315,
+     2940,
+     2716,
+     4015
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1315,
+     4015,
+     2716,
+     4342
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SUE||SUL}}",
+   "c1s1": "rica.—II. Tranquillus, a Roman historian, born about the beginning of the reign of Vespasian. His father, Suetonius Lenis, was tribune of the thirteenth legion in the war of Otho. The son followed at Rome the profession of a grammarian and rhetorician. He became intimately acquainted with the younger Pliny, who recommended him to Trajan, and procured for him the office of tribune, and the ''Jus trium liberorum'',",
+   "c1s2": "though he had, in fact, no issue. Under the Emperor Hadrian he was appointed private secretary (''Magister Epistolarum''), but was degraded from this post for having been wanting in respect to the Empress Sabina. The year of his death is not known.—The principal work that remains to us of Suetonius is his Biography of the first twelve Cæsars. In some manuscripts these lives are divided into eight books, an arrangement most probably made by the copyists. The object of Suetonius was not so much to give a history of the political and military events that occurred during the reign of each of these princes, as to delineate their private characters, their virtues and vices, in a word, the whole of their private life. His narratives do not follow a chronological order: the division is rather one resulting directly from the subject matter; as, for example, the birth of each emperor, his manner of life, occupations, amusements, &c. Suetonius traces his",
+   "c1s3": "characters with remarkable fidelity, and, according to St. Jerome, with the same freedom with which they lived; “''pari libertate ac ipsi vixerunt.''” Like Plutarch, he seems to have collected his materials from several very different authorities; but he had one great advantage over the Greek biographer in the superior knowledge which he naturally possessed of the laws and usages of the Romans; so that on those subjects his testimony is much more trustworthy. We do not see any grounds for the charge of malignity which has been sometimes brought against him; on the contrary, he appears to have recorded the virtues and vices of the Cæsars with great impartiality; and certainly it is not the fault of Suetonius if their vices",
+   "c1s4": "seem to preponderate. He merely gives a plain and candid account of facts, many of them otherwise unknown, but of the greatest importance for history. His style is simple, concise, and correct, without either ornament or affectation.—Besides these biographies, we have from the pen of Suetonius an account of distinguished grammarians, and a fragment of a similar work on celebrated rhetoricians. To him also are ascribed lives of Terence, Horace, Lucan, Pliny the elder, Juvenal, and Persius. These are probably supposititious. Suetonius wrote also other works, on the Schools of the Greeks, on Rome and its institutions, a genealogy of Roman families, &c., but these are all lost.—The best editions of Suetonius are, that of Pi-",
+   "c1s5": "iscus, ''Leovard.'', 1714, 2 vols. 8vo; that of Oudendorp, ''L. Bat.'', 1751, 2 vols. 8vo; that of Ernesti, ''Lips.'', 1775, 2 vols. 8vo; but particularly that of Crusius, ''Lips.'', 1816–18, 3 vols. 8vo. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 387.)\n\n{{sc|Suēvi}}, a powerful people of Germany, consisting of many tribes, and inhabiting the eastern section of the country, from the Danube to the Sinus Codanus. Among the separate tribes composing this nation, Ptolemy enumerates the Langobardi, Semnones, and Angli. The Catti, Marcomanni, Ubii, Sygambri, &c., were often included under the same general appellation. In process of time, the names of the several tribes became gradually more prevalent, that of Suevi less and less frequent, until the term became fixed as a designation of those that had settled in what, at the present day, is denominated ''Suabia.'' (''Cæs.'', ''B. G.'', 4, 1, ''seqq.''—''Tac.'', ''Germ.'', 38, 45.—''Pliny'', 4, 14.—''Pertz.'', ''Mon. Germ. Hist.'', 1, 100, 283, 519.) Lu-",
+   "c1s6": "can calls them ''Flavi'', from their having, in general, ''reddish'' hair, which their name is likewise said to signify. (''Lucan'', 2, 51.)",
+   "c2s1": "¶\n{{sc|Suidas}}, a Greek lexicographer, of whom so little is known that some have doubted whether a person of this name ever existed. His name, however, is found in all the MSS. of his Lexicon, and is often mentioned by Eustathius in his commentary on Homer. He seems to have flourished between 900 and 1025 A.D. He is the author of a Lexicon compiled from various authors. It differs essentially from other works of this kind, in giving not only the explanation of words, but, at the same time, an historical notice of the most celebrated authors, and extracts from their works.",
+   "c2s2": "On account of the peculiar uniformity of style which prevails in the biographical notices, it has been conjectured that Suidas borrowed them all from some Onomasticon; and, from an expression which he himself uses in the article Hesychius, some have been led to believe that a work of the latter furnished him with his chief materials. In making his compilation, however, Suidas has shown great negligence, and a total want of judgment and critical talent. He cites from vitiated and corrupt readings; he confounds individuals and authors; and oftentimes his citations do not prove what he intends. It is uncertain whether the carelessness of copyists may not have been the cause of many of these errors. Notwithstanding its errors and imperfections, it is a very useful book, and a storehouse of all sorts of erudition. It furnishes an account of poets, orators, historians, &c., with many passages from ancient authors whose works are lost. The best edition, until of late, used to be that of Kuster, ''Cantab.'', 1705, 3 vols. fol. In 1834, however,",
+   "c2s3": "a new edition of Kuster’s work appeared from the Clarendon press, ''Oxford'', in 2 vols. fol., by Gaisford, which is in every respect far superior to the former. In the same year, Bernhardy, a German scholar, commenced re-editing Gaisford’s labours, in the 4to form, at the Halle press. This latter work is still in a course of publication. (''Hoffmann'', ''Lex. Bibliograph.'', vol. 3, p. 650.—''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 289.)\n\n{{sc|Suiōnes}}, a people of Scandinavia, famed for their skill in navigation as early as the days of Tacitus (''Germ.'', 44). They were the earliest inhabitants of what is now called ''Sweden'', which country in early times was called ''Sviar''. From them Sweden, in the middle ages, received the appellation of Sveonland and Sueonia. (''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 935.)\n\n{{sc|Sulla}}. ''Vid.'' Sylla.\n\n{{sc|Sulmo}}, I. a city of Latium, which stood on the site of the modern ''Sermonetta Vecchia''. It must not be confounded with the place of the same name situ-",
+   "c2s4": "ated among the Peligni. Virgil probably alludes to it when he gives the name of Sulmo to a Latin warrior. (''Æn.'', 10, 517.) In Pliny’s time no vestige of it remained.—II. A city of the Peligni, about seven miles southeast of Corfinium, now ''Sulmone.'' It was the birthplace of Ovid, who has made us acquainted with that fact in more than one passage. The improbable story of its having been founded by Solymus, a Phrygian, one of the companions of Æneas, which we find in the same poet (''Fast.'', 4, 79), is re-echoed by Silius Italicus (9, 76). We learn from Florus (3, 21) that this city was exposed to all the vengeance of Sylla for having been attached to the cause of Marius. It was not, however, destroyed by that general, since we soon after hear of its having fallen into the hands of Cæsar, together with Corfinium. (''Bell. Civ.'', 1, 16.) Frontinus states that it was a Roman colony. (''Cramer’s Anc. Italy'', vol. 1, p. 334.)\n\n{{sc|Sulpitĭa}}, a poetess in the time of Domitian, who wrote a poem on the banishment of the philosophers",
+   "c2s5": "by that emperor. We have remaining a Satire in seventy verses, entitled “''De edicto Domitiani, quo Philosophos urbe ejecerit.''” It is found in many editions of Persius and Juvenal, and even of Ausonius. This is supposed to be, in fact, the production of Sul-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 12,
+    "input_tokens": 15010,
+    "output_tokens": 3162,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 38004
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SUE||SUL}}</noinclude>rica.—II. Tranquillus, a Roman historian, born about the beginning of the reign of Vespasian. His father, Suetonius Lenis, was tribune of the thirteenth legion in the war of Otho. The son followed at Rome the profession of a grammarian and rhetorician. He became intimately acquainted with the younger Pliny, who recommended him to Trajan, and procured for him the office of tribune, and the ''Jus trium liberorum'', though he had, in fact, no issue. Under the Emperor Hadrian he was appointed private secretary (''Magister Epistolarum''), but was degraded from this post for having been wanting in respect to the Empress Sabina. The year of his death is not known.—The principal work that remains to us of Suetonius is his Biography of the first twelve Cæsars. In some manuscripts these lives are divided into eight books, an arrangement most probably made by the copyists. The object of Suetonius was not so much to give a history of the political and military events that occurred during the reign of each of these princes, as to delineate their private characters, their virtues and vices, in a word, the whole of their private life. His narratives do not follow a chronological order: the division is rather one resulting directly from the subject matter; as, for example, the birth of each emperor, his manner of life, occupations, amusements, &c. Suetonius traces his characters with remarkable fidelity, and, according to St. Jerome, with the same freedom with which they lived; “''pari libertate ac ipsi vixerunt.''” Like Plutarch, he seems to have collected his materials from several very different authorities; but he had one great advantage over the Greek biographer in the superior knowledge which he naturally possessed of the laws and usages of the Romans; so that on those subjects his testimony is much more trustworthy. We do not see any grounds for the charge of malignity which has been sometimes brought against him; on the contrary, he appears to have recorded the virtues and vices of the Cæsars with great impartiality; and certainly it is not the fault of Suetonius if their vices seem to preponderate. He merely gives a plain and candid account of facts, many of them otherwise unknown, but of the greatest importance for history. His style is simple, concise, and correct, without either ornament or affectation.—Besides these biographies, we have from the pen of Suetonius an account of distinguished grammarians, and a fragment of a similar work on celebrated rhetoricians. To him also are ascribed lives of Terence, Horace, Lucan, Pliny the elder, Juvenal, and Persius. These are probably supposititious. Suetonius wrote also other works, on the Schools of the Greeks, on Rome and its institutions, a genealogy of Roman families, &c., but these are all lost.—The best editions of Suetonius are, that of Piiscus, ''Leovard.'', 1714, 2 vols. 8vo; that of Oudendorp, ''L. Bat.'', 1751, 2 vols. 8vo; that of Ernesti, ''Lips.'', 1775, 2 vols. 8vo; but particularly that of Crusius, ''Lips.'', 1816–18, 3 vols. 8vo. (''Schöll'', ''Hist. Lit. Rom.'', vol. 2, p. 387.)\n\n{{sc|Suēvi}}, a powerful people of Germany, consisting of many tribes, and inhabiting the eastern section of the country, from the Danube to the Sinus Codanus. Among the separate tribes composing this nation, Ptolemy enumerates the Langobardi, Semnones, and Angli. The Catti, Marcomanni, Ubii, Sygambri, &c., were often included under the same general appellation. In process of time, the names of the several tribes became gradually more prevalent, that of Suevi less and less frequent, until the term became fixed as a designation of those that had settled in what, at the present day, is denominated ''Suabia.'' (''Cæs.'', ''B. G.'', 4, 1, ''seqq.''—''Tac.'', ''Germ.'', 38, 45.—''Pliny'', 4, 14.—''Pertz.'', ''Mon. Germ. Hist.'', 1, 100, 283, 519.) Lucan calls them ''Flavi'', from their having, in general, ''reddish'' hair, which their name is likewise said to signify. (''Lucan'', 2, 51.)\n\n{{sc|Suidas}}, a Greek lexicographer, of whom so little is known that some have doubted whether a person of this name ever existed. His name, however, is found in all the MSS. of his Lexicon, and is often mentioned by Eustathius in his commentary on Homer. He seems to have flourished between 900 and 1025 A.D. He is the author of a Lexicon compiled from various authors. It differs essentially from other works of this kind, in giving not only the explanation of words, but, at the same time, an historical notice of the most celebrated authors, and extracts from their works. On account of the peculiar uniformity of style which prevails in the biographical notices, it has been conjectured that Suidas borrowed them all from some Onomasticon; and, from an expression which he himself uses in the article Hesychius, some have been led to believe that a work of the latter furnished him with his chief materials. In making his compilation, however, Suidas has shown great negligence, and a total want of judgment and critical talent. He cites from vitiated and corrupt readings; he confounds individuals and authors; and oftentimes his citations do not prove what he intends. It is uncertain whether the carelessness of copyists may not have been the cause of many of these errors. Notwithstanding its errors and imperfections, it is a very useful book, and a storehouse of all sorts of erudition. It furnishes an account of poets, orators, historians, &c., with many passages from ancient authors whose works are lost. The best edition, until of late, used to be that of Kuster, ''Cantab.'', 1705, 3 vols. fol. In 1834, however, a new edition of Kuster’s work appeared from the Clarendon press, ''Oxford'', in 2 vols. fol., by Gaisford, which is in every respect far superior to the former. In the same year, Bernhardy, a German scholar, commenced re-editing Gaisford’s labours, in the 4to form, at the Halle press. This latter work is still in a course of publication. (''Hoffmann'', ''Lex. Bibliograph.'', vol. 3, p. 650.—''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 289.)\n\n{{sc|Suiōnes}}, a people of Scandinavia, famed for their skill in navigation as early as the days of Tacitus (''Germ.'', 44). They were the earliest inhabitants of what is now called ''Sweden'', which country in early times was called ''Sviar''. From them Sweden, in the middle ages, received the appellation of Sveonland and Sueonia. (''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 935.)\n\n{{sc|Sulla}}. ''Vid.'' Sylla.\n\n{{sc|Sulmo}}, I. a city of Latium, which stood on the site of the modern ''Sermonetta Vecchia''. It must not be confounded with the place of the same name situated among the Peligni. Virgil probably alludes to it when he gives the name of Sulmo to a Latin warrior. (''Æn.'', 10, 517.) In Pliny’s time no vestige of it remained.—II. A city of the Peligni, about seven miles southeast of Corfinium, now ''Sulmone.'' It was the birthplace of Ovid, who has made us acquainted with that fact in more than one passage. The improbable story of its having been founded by Solymus, a Phrygian, one of the companions of Æneas, which we find in the same poet (''Fast.'', 4, 79), is re-echoed by Silius Italicus (9, 76). We learn from Florus (3, 21) that this city was exposed to all the vengeance of Sylla for having been attached to the cause of Marius. It was not, however, destroyed by that general, since we soon after hear of its having fallen into the hands of Cæsar, together with Corfinium. (''Bell. Civ.'', 1, 16.) Frontinus states that it was a Roman colony. (''Cramer’s Anc. Italy'', vol. 1, p. 334.)\n\n{{sc|Sulpitĭa}}, a poetess in the time of Domitian, who wrote a poem on the banishment of the philosophers by that emperor. We have remaining a Satire in seventy verses, entitled “''De edicto Domitiani, quo Philosophos urbe ejecerit.''” It is found in many editions of Persius and Juvenal, and even of Ausonius. This is supposed to be, in fact, the production of Sul-<noinclude><references/></noinclude>"
+}

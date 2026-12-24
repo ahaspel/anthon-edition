@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1207,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1206",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1206",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 2526,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2526,
+     210
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     208,
+     1340,
+     933
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     933,
+     1333,
+     1791
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1791,
+     1325,
+     2810
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2810,
+     1316,
+     3878
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3878,
+     1309,
+     4465
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1327,
+     210,
+     2526,
+     828
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1317,
+     828,
+     2526,
+     1737
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1311,
+     1737,
+     2526,
+     2537
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1301,
+     2537,
+     2526,
+     3609
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1300,
+     3609,
+     2526,
+     4465
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SAMOS.||SAM}}",
+   "c1s1": "Polycrates.) After the death of this ruler, the government was held for some time by Mæandrius, his secretary; but he was expelled by the troops of Darius, who placed on the throne Syloson, the brother of Polycrates, on account of some service he had rendered him in Egypt, when as yet he was but a private person. (''Herod.'', 3, 140.) Strabo reports, that the yoke of this new tyrant pressed more heavily on the Samians than that of Polycrates, and that, in consequence, the island became nearly deserted; whence arose the proverb, Ἕκητι Συλοσῶντος εὐρυχωρίη. (''Strab.'', 638.—Compare ''Heraclid.'', ''Pont.'', p. 211.) From Herodotus, however, we learn, that the Samians took an ac-",
+   "c1s2": "tive part in the Ionian revolt, and furnished sixty ships to the fleet assembled at Lade; but, by the intrigues of Æaces, son of Syloson, who had been deposed by Aristagoras, and consequently favoured the Persian arms, the greater part of their squadron deserted the confederacy in the battle that ensued, and thus contributed greatly to the defeat of the allies. (''Herod.'', 6, 8, ''seqq.'') On learning the result of the battle, many of the Samians determined to quit the island rather than submit to the Persian yoke, or that of a tyrant imposed by them. They accordingly embarked on board their ships, and sailed for Sicily, where they first occupied Calacte, and soon after, with the assistance of Anaxilas, tyrant of Rhegium, the important town and harbour of Zancle. Æaces was replaced on the throne of Samos, and, out of consideration for his",
+   "c1s3": "services, the town and its temples were spared. After the battle of Salamis, the Samians secretly sent a deputation to the Greek fleet stationed at Delos, to urge them to liberate Ionia, they being at that time governed by a tyrant named Theomestor, appointed by the Persian king. (''Herod.'', 9, 90.) In consequence of this invitation, Leotychidas, the Spartan commander, advanced with his fleet to the coast of Ionia, and gained the important victory of Mycale. The Samians having regained their independence, joined, together with the other Ionian states, the Grecian confederacy, and with them passed under the protection, or, rather, the dominion of Athens. The latter power, however, having attempted to change the constitution of the island to a democracy, had nearly been expelled by the oligarchical party, aided by Pissuthnes, satrap of Sardis. Being overpowered, however, finally by the overwhelming force brought against them by the Athenians under Pericles, the Samians were com-",
+   "c1s4": "pelled to destroy their fortifications, give up their ships, deliver hostages, and pay the expense of the war by instalments. This occurred a few years before the breaking out of the Peloponnesian war. (''Thucyd.'', 1, 115, ''seqq.'') After this we hear little of Samos till the end of the Sicilian expedition, when the maritime war was transferred to the Ionian coast and islands. At this time Samos became the great ''point d’appui'' of the Athenian fleet, which was stationed there for the defence of the colonies and subject states; and there is little doubt that the power of Athens was alone preserved at this time by means of that island. We learn from Polybius (5, 35, 11), that, after the death of Alexander, Samos became for a time subject to the kings of Egypt. Subsequently it fell into the hands of Antiochus, and, on his defeat, into those of the Romans. It lost the last shadow of republican freedom under the Emperor Vespasian, A.C. 70.—The temple and worship of Juno contributed not a little to the fame and affluence of Samos. Pausanias asserts that",
+   "c1s5": "this edifice was of very great antiquity; this, he says, was apparent from the statue of the goddess, which was of wood, and the work of Smilis, an artist contemporary with Dædalus. (''Pausan.'', 7, 4.—''Callim.'', ''Epigr.'', ''ap. Euseb.'', ''Præp. Evang.'', 3, 8.—''Clem. Alex.'', ''Protr.'', p. 30.) In Strabo’s time, this temple was adorned with a profusion of the finest works of art, especially paintings, both in the nave of the building and",
+   "c2s1": "the several chapels adjoining. The outside was equally decorated with beautiful statues by the most celebrated sculptors. Besides this great temple, Herodotus describes two other works of the Samians which were most worthy of admiration: one was a tunnel carried through a mountain for the length of seven stadia, for the purpose of conveying water to the city from a distant fountain. Another was a mole, made to add security to the harbour; its depth was twenty fathoms, and its length more than two stadia. (''Herod.'', 3, 60.)—The circuit of this celebrated island,",
+   "c2s2": "which retains its ancient name, is 600 stadia, according to Strabo. Agathemerus reckons 630. Pliny, however, 87 miles, which make upward of 700 stadia. (''Plin.'', 5, 31.) It yielded almost every kind of produce, with the exception of wine, in such abundance, that a proverbial expression, used by Menander, was applied to it, φέρει καὶ ὀρνίθων γάλα. (''Strab.'', 637.)—The city of Samos was situate exactly opposite the Trogilian Promontory and Mount Mycale. The port was secure and convenient for ships, and the town, for the most part, stood in a plain, rising gradually from the sea towards a hill situate at some distance from it. The citadel, built by Polycrates, was called Astypalæa. (''Steph. Byz.'', ''s. v.'' Ἀστυπάλαια.—''Cramer’s Asia Minor'', vol. 1, p. 402, ''seqq.'') Dr. Clarke has the following remarks concerning this island: “As we sailed to the northward of the island of Patmos,",
+   "c2s3": "we were surprised to see Samos so distinctly in view. It is hardly possible that the relative situation of Samos and Patmos can be accurately laid down in D’Anville’s, or any more recent chart; for, keeping up to windward, we found ourselves to be so close under Samos, that we had a clear view both of the island and of the town. This island, the most conspicuous object, not only of the Ionian Sea, but of all the Ægean, is less visited, and, of course, less known than any other; it is one of the largest and most considerable of them all; and so near to the mainland, that it has been affirmed persons upon the opposite coasts may hear each other speak. Its surprising elevation and relative position with regard to the lower islands of ''Fuorni'' and ''Nicaria'' make it a landmark all",
+   "c2s4": "over the Archipelago. According to Constantine Porphyrogenitus, any very lofty place was called Samos. The name of Καταβάτη was anciently given to that terrible rock which forms the cape and precipice upon its western side, as collecting the clouds and generating thunder.” (''Travels'', vol. 6, p 67, ''Lond. ed.'')\n\n{{sc|Samosăta}} (Τὰ Σαμόσατα, but in Ammianus Marcellinus, 14, 8, ''Samosata'', ''-æ''), a city of Syria, the capital of the province of Commagene, and the residence of a petty dynasty. (''Amm. Marcell.'', 18, 4.) It was not only a strong city itself, but had also a strong citadel, and in its neighbourhood was one of the ordinary passages of the Euphrates, on the western bank of which river Samosata was situated. Samosata was the birthplace of Lucian. The modern name is ''Somaisath'' or ''Seempsat''. (''Abulfeda'', ''Tab. Syr.'', p. 244.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 491.)\n\n{{sc|Samothrāce}}, an island in the Ægean, off the coast of Thrace. According to Pliny (4, 12), it lay opposite to the mouth of the Hebrus, and was twenty-eight",
+   "c2s5": "miles from the coast of Thrace, and sixty-two from Thasos. The same authority makes it thirty-two miles in circuit. Though insignificant in itself, considerable celebrity attaches to it from the mysteries of Cybele and her Corybantes, which are said by some to have originated there, and to have been disseminated thence over Asia Minor and different parts of Greece.—It was said that Dardanus, the son of Jupiter and Electra, who was the imputed founder of Troy, had long dwelt in Samothrace before he passed over into Asia; and it is affirmed, that he first introduced into his new kingdom the mysteries practised in the island from which he had migrated (''Strabo'', 331),"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15137,
+    "output_tokens": 4164,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SAMOS.||SAM}}</noinclude>Polycrates.) After the death of this ruler, the government was held for some time by Mæandrius, his secretary; but he was expelled by the troops of Darius, who placed on the throne Syloson, the brother of Polycrates, on account of some service he had rendered him in Egypt, when as yet he was but a private person. (''Herod.'', 3, 140.) Strabo reports, that the yoke of this new tyrant pressed more heavily on the Samians than that of Polycrates, and that, in consequence, the island became nearly deserted; whence arose the proverb, Ἕκητι Συλοσῶντος εὐρυχωρίη. (''Strab.'', 638.—Compare ''Heraclid.'', ''Pont.'', p. 211.) From Herodotus, however, we learn, that the Samians took an active part in the Ionian revolt, and furnished sixty ships to the fleet assembled at Lade; but, by the intrigues of Æaces, son of Syloson, who had been deposed by Aristagoras, and consequently favoured the Persian arms, the greater part of their squadron deserted the confederacy in the battle that ensued, and thus contributed greatly to the defeat of the allies. (''Herod.'', 6, 8, ''seqq.'') On learning the result of the battle, many of the Samians determined to quit the island rather than submit to the Persian yoke, or that of a tyrant imposed by them. They accordingly embarked on board their ships, and sailed for Sicily, where they first occupied Calacte, and soon after, with the assistance of Anaxilas, tyrant of Rhegium, the important town and harbour of Zancle. Æaces was replaced on the throne of Samos, and, out of consideration for his services, the town and its temples were spared. After the battle of Salamis, the Samians secretly sent a deputation to the Greek fleet stationed at Delos, to urge them to liberate Ionia, they being at that time governed by a tyrant named Theomestor, appointed by the Persian king. (''Herod.'', 9, 90.) In consequence of this invitation, Leotychidas, the Spartan commander, advanced with his fleet to the coast of Ionia, and gained the important victory of Mycale. The Samians having regained their independence, joined, together with the other Ionian states, the Grecian confederacy, and with them passed under the protection, or, rather, the dominion of Athens. The latter power, however, having attempted to change the constitution of the island to a democracy, had nearly been expelled by the oligarchical party, aided by Pissuthnes, satrap of Sardis. Being overpowered, however, finally by the overwhelming force brought against them by the Athenians under Pericles, the Samians were compelled to destroy their fortifications, give up their ships, deliver hostages, and pay the expense of the war by instalments. This occurred a few years before the breaking out of the Peloponnesian war. (''Thucyd.'', 1, 115, ''seqq.'') After this we hear little of Samos till the end of the Sicilian expedition, when the maritime war was transferred to the Ionian coast and islands. At this time Samos became the great ''point d’appui'' of the Athenian fleet, which was stationed there for the defence of the colonies and subject states; and there is little doubt that the power of Athens was alone preserved at this time by means of that island. We learn from Polybius (5, 35, 11), that, after the death of Alexander, Samos became for a time subject to the kings of Egypt. Subsequently it fell into the hands of Antiochus, and, on his defeat, into those of the Romans. It lost the last shadow of republican freedom under the Emperor Vespasian, A.C. 70.—The temple and worship of Juno contributed not a little to the fame and affluence of Samos. Pausanias asserts that this edifice was of very great antiquity; this, he says, was apparent from the statue of the goddess, which was of wood, and the work of Smilis, an artist contemporary with Dædalus. (''Pausan.'', 7, 4.—''Callim.'', ''Epigr.'', ''ap. Euseb.'', ''Præp. Evang.'', 3, 8.—''Clem. Alex.'', ''Protr.'', p. 30.) In Strabo’s time, this temple was adorned with a profusion of the finest works of art, especially paintings, both in the nave of the building and the several chapels adjoining. The outside was equally decorated with beautiful statues by the most celebrated sculptors. Besides this great temple, Herodotus describes two other works of the Samians which were most worthy of admiration: one was a tunnel carried through a mountain for the length of seven stadia, for the purpose of conveying water to the city from a distant fountain. Another was a mole, made to add security to the harbour; its depth was twenty fathoms, and its length more than two stadia. (''Herod.'', 3, 60.)—The circuit of this celebrated island, which retains its ancient name, is 600 stadia, according to Strabo. Agathemerus reckons 630. Pliny, however, 87 miles, which make upward of 700 stadia. (''Plin.'', 5, 31.) It yielded almost every kind of produce, with the exception of wine, in such abundance, that a proverbial expression, used by Menander, was applied to it, φέρει καὶ ὀρνίθων γάλα. (''Strab.'', 637.)—The city of Samos was situate exactly opposite the Trogilian Promontory and Mount Mycale. The port was secure and convenient for ships, and the town, for the most part, stood in a plain, rising gradually from the sea towards a hill situate at some distance from it. The citadel, built by Polycrates, was called Astypalæa. (''Steph. Byz.'', ''s. v.'' Ἀστυπάλαια.—''Cramer’s Asia Minor'', vol. 1, p. 402, ''seqq.'') Dr. Clarke has the following remarks concerning this island: “As we sailed to the northward of the island of Patmos, we were surprised to see Samos so distinctly in view. It is hardly possible that the relative situation of Samos and Patmos can be accurately laid down in D’Anville’s, or any more recent chart; for, keeping up to windward, we found ourselves to be so close under Samos, that we had a clear view both of the island and of the town. This island, the most conspicuous object, not only of the Ionian Sea, but of all the Ægean, is less visited, and, of course, less known than any other; it is one of the largest and most considerable of them all; and so near to the mainland, that it has been affirmed persons upon the opposite coasts may hear each other speak. Its surprising elevation and relative position with regard to the lower islands of ''Fuorni'' and ''Nicaria'' make it a landmark all over the Archipelago. According to Constantine Porphyrogenitus, any very lofty place was called Samos. The name of Καταβάτη was anciently given to that terrible rock which forms the cape and precipice upon its western side, as collecting the clouds and generating thunder.” (''Travels'', vol. 6, p 67, ''Lond. ed.'')\n\n{{sc|Samosăta}} (Τὰ Σαμόσατα, but in Ammianus Marcellinus, 14, 8, ''Samosata'', ''-æ''), a city of Syria, the capital of the province of Commagene, and the residence of a petty dynasty. (''Amm. Marcell.'', 18, 4.) It was not only a strong city itself, but had also a strong citadel, and in its neighbourhood was one of the ordinary passages of the Euphrates, on the western bank of which river Samosata was situated. Samosata was the birthplace of Lucian. The modern name is ''Somaisath'' or ''Seempsat''. (''Abulfeda'', ''Tab. Syr.'', p. 244.—''Mannert'', ''Geogr.'', vol. 6, pt. 1, p. 491.)\n\n{{sc|Samothrāce}}, an island in the Ægean, off the coast of Thrace. According to Pliny (4, 12), it lay opposite to the mouth of the Hebrus, and was twenty-eight miles from the coast of Thrace, and sixty-two from Thasos. The same authority makes it thirty-two miles in circuit. Though insignificant in itself, considerable celebrity attaches to it from the mysteries of Cybele and her Corybantes, which are said by some to have originated there, and to have been disseminated thence over Asia Minor and different parts of Greece.—It was said that Dardanus, the son of Jupiter and Electra, who was the imputed founder of Troy, had long dwelt in Samothrace before he passed over into Asia; and it is affirmed, that he first introduced into his new kingdom the mysteries practised in the island from which he had migrated (''Strabo'', 331),<noinclude><references/></noinclude>"
+}

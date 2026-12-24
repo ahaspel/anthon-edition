@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1326,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1325",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1325",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1300,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     218,
+     1,
+     2716,
+     172
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     170,
+     1432,
+     1232
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     1232,
+     1433,
+     2315
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     2315,
+     1434,
+     3395
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     218,
+     3395,
+     1439,
+     4423
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1421,
+     172,
+     2716,
+     1236
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1421,
+     1236,
+     2716,
+     2317
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1425,
+     2317,
+     2716,
+     2853
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1425,
+     2853,
+     2716,
+     3550
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1426,
+     3550,
+     2716,
+     4423
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THEATRUM.||THEATRUM.}}",
+   "c1s1": "of Berlin, has drawn up a statement, in the main satisfactory. (''Genelli'', ''Das Theater zu Athen'', ''Berlin'', 1818.)—The theatre of Bacchus at Athens stood on the south-eastern side of the eminence crowned by the noble buildings of the Acropolis. From the level of the plain a semicircular excavation gradually ascended up the slope of a hill to a considerable height. Round the concavity, seats for an audience of thirty thousand persons arose range above range; and the whole was topped and enclosed by a lofty portico, adorned with statues and surmounted by a balustraded terrace. The tiers of benches were divided into two or three broad belts, by passages termed διαζώματα (called in the Roman theatres ''præcinctiones''), and again transversely into wedge-like masses, called κέρκιδες (in Latin ''cunei''), by several flights of steps, radiating upward from the level below to the portico above. The lower seats, as being the better adapted for hearing and seeing, were considered the most honourable, and there-",
+   "c1s2": "fore appropriated to the high magistrates, the priests, and the senate. This space was named Βουλευτικόν. (''Aristoph.'', ''Av.'', 294.—''Eq.'', 669.) The body of the citizens were probably arranged according to their tribes. The young men sat apart in a division, entitled Ἐφηβικόν. The sojourners and strangers had also their places allotted them.—Twelve feet beneath the lowest range of seats lay a level space, partly enclosed by the sweep of the excavation, and partly extending outward right and left in a long parallelogram. This was the Ὀρχηστρα. In the middle of this open flat stood a small platform, square and slightly elevated, called Θυμελή, which served both as an altar for the sacrifices, that preceded the exhibition, and as the central point to which the choral movements were all referred. That part of the orchestra which lay without the concavity of the seats, and ran along on either hand to the boundary wall of the theatre, was called Δρόμος (the Roman ''Iter''). The wings, as they might be termed, of this Δρόμος, were named Παρόδοι,",
+   "c1s3": "and the entrances which led into them through the boundary wall, were entitled Εἰσόδοι (the Roman ''Aditus'').—On the side of the orchestra opposite the amphitheatre of benches, and exactly on a level with the lowest range, stood the platform of the Σκηνή or stage, in breadth nearly equal to the diameter of the semicircular part of the orchestra, and communicating with the Δρόμος by a double flight of steps. The stage was cut breadthwise into two divisions. The one in front, called Λογεῖον (the Latin ''pulpitum''), was a narrow parallelogram projecting into the orchestra. This was generally the station of the actors when speaking, and therefore was constructed of wood, the better to reverberate the voice. The front and sides of the Λογεῖον, twelve feet in height, adorned with columns and statues between them, were called τὰ ὑποσκήνια.—The part of the platform behind the Λογεῖον was called the Προσκήνιον, and was built of stone, in order to support the heavy scenery and decorations, which there were placed. The proscenium",
+   "c1s4": "was backed and flanked by lofty buildings of stonework, representing externally a palace-like mansion, and containing within, withdrawing-rooms for the actors and receptacles for the stage machinery. In the central edifice were three entrances upon the proscenium, which, by established practice, were made to designate the rank of the characters as they came on; the highly ornamented portal in the middle, with the altar of Apollo on the right, being assigned to royalty, the two side entrances to inferior personages. (''Pollux'', 4, 9.) In a similar way, all the personages who made their appearance by the Εἴσοδος on the right of the stage, were understood to come from the country; while such as came in from the left were supposed to approach from the town.—On each side of the proscenium and its erections ran the Παρασκήνια, high lines of building with architectural front, which contained",
+   "c2s1": "spacious passages into the theatre from without, communicating on the one hand with the stage and its contiguous apartments; on the other, through two halls, with the Παρόδοι of the orchestra, and with the portico which ran round the topmost range of the seats.—Behind the whole mass of stage buildings was an open space, covered with turf and planted with trees. Around this ran a portico, called the eumenic, which was the place of rehearsal for the chorus, and, with the upper portico, afforded a ready shelter to the audience during a sudden storm. There, too, the servants of the wealthier spectators awaited the departure of their masters.—Such was the construction and arrangement of the great Athenian theatre. Its dimensions must have been immense. If, as we are assured, 30,000 persons could be seated on its benches, the length of the Δρόμος could not have been less than 400 feet, and a spectator in the central point of the topmost range must have been 300 feet from the ac-",
+   "c2s2": "tor in the Λογεῖον. (''Genelli'', p. 52.)—The scenery of the Athenian stage was doubtless corresponding to the magnificence of the theatre. The catalogue which Julius Pollux has left us bespeaks great variety of devices and much ingenuity of contrivance, although we may not altogether be able to comprehend his obscure descriptions. We may, however, safely conclude that the age and city which witnessed the dramas of a Sophocles, the statues of a Phidias, and the paintings of a Zeuxis, possessed too much taste and too much talent to allow of aught mean and clumsy in the scenery of an exhibition, which national pride, individual wealth, and the sanctity of religion conspired to exalt into the most splendid of solemnities.—The massive buildings of the proscenium were well adapted for the generality of tragic dramas, where the chief characters were usually princes, and the front of their palace the place of action. But not unfrequently the locality of the play was very different. Out of the seven extant pieces of Sophocles, there are but four which",
+   "c2s3": "could be performed without a change of proscenium. The Œdipus Coloneus requires a grove, the Ajax a camp, and the Philoctetes an island solitude. In comedy, which was exhibited on the same stage, the necessity of alteration was still more common. To produce the requisite transformations various means were employed. Decorations were introduced before the proscenic buildings, which masked them from the view, and substituted a prospect suitable to the play. These decorations were formed of woodwork below;",
+   "c2s4": "above were paintings on canvass, resembling our scenes, and, like them, so arranged on perspective principles as to produce the proper illusion. (''Pollux'', 4, 19.) No expense or skill seems to have been spared in the preparation of these scenic representations; nay, it is not improbable that even living trees were occasionally introduced, to produce the better effect. The stage-machinery appears to have comprehended all that modern ingenuity has devised. As the intercourse between earth and heaven is very frequent in the mythologic dramas of the Greeks, the number of aërial contrivances was proportionably great. Were the deities to be shown in converse aloft? there was",
+   "c2s5": "the Θεολογεῖνο, a platform surrounded and concealed by clouds. Were gods or heroes to be seen passing through the void of the sky, there were the Αἴωραι, a set of ropes, which, suspended from the upper part of the proscenic building, served to support and convey the celestial being along.—The Μηχανή, again, was a sort of crane turning on a pivot, with a suspender at tached, placed on the right, or country side of the stage, and employed suddenly to dart out a god or hero before the eyes of the spectators, and there keep him hovering in air till his part was performed, and then as suddenly withdraw him. The Γέρανος (''Pollux'', 4, 19) was something of the same sort, with a grapple hanging from it, used to catch up persons from the"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14855,
+    "output_tokens": 3674,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THEATRUM.||THEATRUM.}}</noinclude>of Berlin, has drawn up a statement, in the main satisfactory. (''Genelli'', ''Das Theater zu Athen'', ''Berlin'', 1818.)—The theatre of Bacchus at Athens stood on the south-eastern side of the eminence crowned by the noble buildings of the Acropolis. From the level of the plain a semicircular excavation gradually ascended up the slope of a hill to a considerable height. Round the concavity, seats for an audience of thirty thousand persons arose range above range; and the whole was topped and enclosed by a lofty portico, adorned with statues and surmounted by a balustraded terrace. The tiers of benches were divided into two or three broad belts, by passages termed διαζώματα (called in the Roman theatres ''præcinctiones''), and again transversely into wedge-like masses, called κέρκιδες (in Latin ''cunei''), by several flights of steps, radiating upward from the level below to the portico above. The lower seats, as being the better adapted for hearing and seeing, were considered the most honourable, and therefore appropriated to the high magistrates, the priests, and the senate. This space was named Βουλευτικόν. (''Aristoph.'', ''Av.'', 294.—''Eq.'', 669.) The body of the citizens were probably arranged according to their tribes. The young men sat apart in a division, entitled Ἐφηβικόν. The sojourners and strangers had also their places allotted them.—Twelve feet beneath the lowest range of seats lay a level space, partly enclosed by the sweep of the excavation, and partly extending outward right and left in a long parallelogram. This was the Ὀρχηστρα. In the middle of this open flat stood a small platform, square and slightly elevated, called Θυμελή, which served both as an altar for the sacrifices, that preceded the exhibition, and as the central point to which the choral movements were all referred. That part of the orchestra which lay without the concavity of the seats, and ran along on either hand to the boundary wall of the theatre, was called Δρόμος (the Roman ''Iter''). The wings, as they might be termed, of this Δρόμος, were named Παρόδοι, and the entrances which led into them through the boundary wall, were entitled Εἰσόδοι (the Roman ''Aditus'').—On the side of the orchestra opposite the amphitheatre of benches, and exactly on a level with the lowest range, stood the platform of the Σκηνή or stage, in breadth nearly equal to the diameter of the semicircular part of the orchestra, and communicating with the Δρόμος by a double flight of steps. The stage was cut breadthwise into two divisions. The one in front, called Λογεῖον (the Latin ''pulpitum''), was a narrow parallelogram projecting into the orchestra. This was generally the station of the actors when speaking, and therefore was constructed of wood, the better to reverberate the voice. The front and sides of the Λογεῖον, twelve feet in height, adorned with columns and statues between them, were called τὰ ὑποσκήνια.—The part of the platform behind the Λογεῖον was called the Προσκήνιον, and was built of stone, in order to support the heavy scenery and decorations, which there were placed. The proscenium was backed and flanked by lofty buildings of stonework, representing externally a palace-like mansion, and containing within, withdrawing-rooms for the actors and receptacles for the stage machinery. In the central edifice were three entrances upon the proscenium, which, by established practice, were made to designate the rank of the characters as they came on; the highly ornamented portal in the middle, with the altar of Apollo on the right, being assigned to royalty, the two side entrances to inferior personages. (''Pollux'', 4, 9.) In a similar way, all the personages who made their appearance by the Εἴσοδος on the right of the stage, were understood to come from the country; while such as came in from the left were supposed to approach from the town.—On each side of the proscenium and its erections ran the Παρασκήνια, high lines of building with architectural front, which contained spacious passages into the theatre from without, communicating on the one hand with the stage and its contiguous apartments; on the other, through two halls, with the Παρόδοι of the orchestra, and with the portico which ran round the topmost range of the seats.—Behind the whole mass of stage buildings was an open space, covered with turf and planted with trees. Around this ran a portico, called the eumenic, which was the place of rehearsal for the chorus, and, with the upper portico, afforded a ready shelter to the audience during a sudden storm. There, too, the servants of the wealthier spectators awaited the departure of their masters.—Such was the construction and arrangement of the great Athenian theatre. Its dimensions must have been immense. If, as we are assured, 30,000 persons could be seated on its benches, the length of the Δρόμος could not have been less than 400 feet, and a spectator in the central point of the topmost range must have been 300 feet from the actor in the Λογεῖον. (''Genelli'', p. 52.)—The scenery of the Athenian stage was doubtless corresponding to the magnificence of the theatre. The catalogue which Julius Pollux has left us bespeaks great variety of devices and much ingenuity of contrivance, although we may not altogether be able to comprehend his obscure descriptions. We may, however, safely conclude that the age and city which witnessed the dramas of a Sophocles, the statues of a Phidias, and the paintings of a Zeuxis, possessed too much taste and too much talent to allow of aught mean and clumsy in the scenery of an exhibition, which national pride, individual wealth, and the sanctity of religion conspired to exalt into the most splendid of solemnities.—The massive buildings of the proscenium were well adapted for the generality of tragic dramas, where the chief characters were usually princes, and the front of their palace the place of action. But not unfrequently the locality of the play was very different. Out of the seven extant pieces of Sophocles, there are but four which could be performed without a change of proscenium. The Œdipus Coloneus requires a grove, the Ajax a camp, and the Philoctetes an island solitude. In comedy, which was exhibited on the same stage, the necessity of alteration was still more common. To produce the requisite transformations various means were employed. Decorations were introduced before the proscenic buildings, which masked them from the view, and substituted a prospect suitable to the play. These decorations were formed of woodwork below; above were paintings on canvass, resembling our scenes, and, like them, so arranged on perspective principles as to produce the proper illusion. (''Pollux'', 4, 19.) No expense or skill seems to have been spared in the preparation of these scenic representations; nay, it is not improbable that even living trees were occasionally introduced, to produce the better effect. The stage-machinery appears to have comprehended all that modern ingenuity has devised. As the intercourse between earth and heaven is very frequent in the mythologic dramas of the Greeks, the number of aërial contrivances was proportionably great. Were the deities to be shown in converse aloft? there was the Θεολογεῖνο, a platform surrounded and concealed by clouds. Were gods or heroes to be seen passing through the void of the sky, there were the Αἴωραι, a set of ropes, which, suspended from the upper part of the proscenic building, served to support and convey the celestial being along.—The Μηχανή, again, was a sort of crane turning on a pivot, with a suspender at tached, placed on the right, or country side of the stage, and employed suddenly to dart out a god or hero before the eyes of the spectators, and there keep him hovering in air till his part was performed, and then as suddenly withdraw him. The Γέρανος (''Pollux'', 4, 19) was something of the same sort, with a grapple hanging from it, used to catch up persons from the<noinclude><references/></noinclude>"
+}

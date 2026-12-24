@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1377,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1376",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1376",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1322,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     2,
+     2590,
+     225
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     211,
+     1262,
+     768
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     768,
+     1261,
+     1848
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1848,
+     1259,
+     2653
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2653,
+     1256,
+     3717
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3717,
+     1254,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1253,
+     225,
+     2590,
+     1279
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1249,
+     1279,
+     2590,
+     2332
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1245,
+     2332,
+     2590,
+     3184
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1244,
+     3184,
+     2590,
+     4018
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1245,
+     4018,
+     2590,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TRŌJA.||TRŌJA.}}",
+   "c1s1": "Such is the narrative of the Trojan war as it appeared in the ''Iliad of Homer'', in the ''Little Iliad'', and in the ''Destruction of Troy'', by the bard Arctinus. It was a subject, however, of all others open to variation and addition, as may be seen, in particular, from the Æneid of Virgil, and also in the other form of the story, which made Æneas and Antenor to have betrayed Troy to the Greeks. (''Keightley’s Mythology'', p. 485, ''seqq.'')\n\n2. ''How far the story of the Trojan War is credible.''",
+   "c1s2": "¶\nThe poems of Homer have made the story of the Trojan war familiar to most readers long before they are tempted to inquire into its historical basis. It is, consequently, difficult to enter upon the present inquiry without some prepossessions unfavourable to an impartial judgment. Here, however, we must not be deterred from stating our view of the subject, by the certainty that it will appear to some paradoxical, while others will think that it savours of excessive credulity. The reality of the siege of Troy has sometimes been questioned, we conceive, without sufficient ground, and against some strong evidence. According to the rules of sound criticism, very cogent arguments ought to be required to induce us to reject as a mere fiction a tradition so ancient, so universally received, so definite, and so interwoven with the whole mass of the national recollections as that of the Trojan war. Even if unfounded, it must still have had some adequate occasion and motive; and it is difficult to imagine what this could have been, unless it arose out of the Greek",
+   "c1s3": "colonies in Asia; and in this case, its universal reception in Greece itself is not easily explained. The leaders of the earliest among these colonies, which were planted in the neighbourhood of Troy, claimed Agamemnon as their ancestor; but if this had suggested the story of his victories in Asia, their scene would probably have been fixed in the very region occupied by his descendants, not in an adjacent land. On the other hand, the course taken by this first (Æolian) migration falls in naturally with a previous tradition of a conquest achieved by Greeks in this part of Asia. We therefore conceive it necessary to admit the reality of the Trojan war as a general fact, but beyond this we scarcely venture to proceed a single step. Its cause and its issue, the manner in which it was con-",
+   "c1s4": "ducted, and the parties engaged in it, are all involved in an obscurity which we cannot pretend to penetrate. We find it impossible to adopt the poetical story of Helen, partly on account of its inherent improbability, and partly because we are convinced that Helen is a merely mythological person. (''Vid.'' Helena.) The common account of the origin of the war has indeed been defended, on the ground that it is perfectly consistent with the manners of the age; just as if a popular tale, whether true or false, could be at variance with them. The feature in the narrative which appears in the highest degree improbable, setting the character of the persons out of the question, is the intercourse implied in it between Troy and Sparta. As to the heroine, it would be sufficient to raise a strong suspicion of her fabulous nature to observe that she is classed by Herodotus with Io, and Europa, and Medea, all of them persons who, on distinct grounds, must clearly be referred to the domain of mythology. This suspicion is confirmed by all the particulars of her",
+   "c1s5": "legend; by her birth; by her relation to the Divine Twins, whose worship seems to have been one of the most ancient forms of religion in Peloponnesus, and especially in Laconia; and by the divine honours paid to her at Sparta and elsewhere. (''Herod.'', 6, 61.—''Pausan.'', 3, 19, 10.—''Id.'', 2, 22, 6.—''Id.'', 2, 32, 7.—''Plut.'', ''Vit. Thes.'', c. 20, ''seq.'') But a still stronger reason for doubting the reality of the motive assigned by Homer for the Trojan war is, that the same incident recurs in another circle of fictions, and that, in the abduction of Helen, Paris only repeats an exploit also at-",
+   "c2s1": "tributed to Theseus. This adventure of the Attic hero seems to have been known to Homer; for he introduces Æthra, the mother of Theseus, whom the Dioscuri were said to have carried off from Attica when they invaded it to recover their sister, in Helen’s company at Troy. Theseus, when he came to bear her away, is said to have found her dancing in the temple of the goddess, whose image Iphigenia was believed to have brought home subsequently from Scythia; a feature of the legend which perhaps marks the branch of the Lacedæmonian worship to which she belonged. According to another tradition, Helen was carried off by Idas and Lynceus, the Messenian pair of heroes who answer to the Spartan twins; variations which seem to show that her abduction was a theme for poetry originally independent of the Trojan war, but which might easily and naturally be associated with that event. (''Thirlwall’s History of Greece'', vol. 1, p. 151, ''seqq''.)",
+   "c2s2": "¶\n3. ''Connexion between the Trojan War and the Argonautic Expedition.''\n\nIf we reject the traditional occasion of the Trojan war, we are driven to conjecture in order to explain the real connexion of the events; yet not so as to be wholly without traces to direct us. It has been elsewhere observed (''vid.'' Argonautæ, p. 188, col. 2), that the Argonautic expedition was sometimes represented as connected with the first conflict between Greece and Troy. This was according to the legend which numbered Hercules among the Argonauts, and supposed him, on the voyage, to have rendered a service to the Trojan king Laomedon, who afterward defrauded him of his recompense. The main fact, however, that Troy was taken and sacked by Hercules, is recognised by Homer; and thus we see it already provoking the enmity, or tempting the cupidity of the Greeks in the generation before the celebrated war; and it may easily be conceived, that if its power and opulence re-",
+   "c2s3": "vived after this blow, it might again excite the same feelings. The expedition of Hercules may indeed suggest a doubt whether it was not an earlier and simpler form of the same tradition, which grew, at length, into the argument of the Iliad; for there is a striking resemblance between the two wars, not only in the events, but in the principal actors. As the prominent figures in the second siege are Agamemnon and Achilles, who represent the royal house of Mycenæ and that of the Æacidæ, so, in the first, the Argive Hercules is accompanied by the Æacid Telamon; and even the quarrel and reconciliation of the allied chiefs are features common to both traditions. Nor perhaps should it be overlooked, that, according to a legend which was early celebrated in the epic poetry of Greece, the Greek fleet sailed twice from Aulis to",
+   "c2s4": "the coast of Asia. In the first voyage it reached the mouth of the Caïcus, where the army landed, and gained a victory over Telephus, king of Mysia; but, on leaving the Mysian coast, the fleet was dispersed by a storm, and compelled to reassemble at Aulis. There seems to be no reason for treating this either as a fictitious episode, or as a fact really belonging to the history of the Trojan war. It may have been originally a distinct legend, grounded, like that of Hercules, on a series of attacks made by the Greeks on the coast of Asia, whether merely for the sake of plunder, or with a view to permanent settlements. (''Thirlwall’s History of Greece'', vol. 1, p. 153, ''seq.'')\n\n{{c|4. ''Historical View, and Consequences, of the Trojan War.''}}",
+   "c2s5": "¶\nAs to the expedition which ended in the fall of Ilium, while the leading facts are so uncertain, it must clearly be hopeless to form any distinct conception of its details. It seems scarcely necessary to observe, that no more reliance can be placed on the enumera-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15475,
+    "output_tokens": 3207,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TRŌJA.||TRŌJA.}}</noinclude>Such is the narrative of the Trojan war as it appeared in the ''Iliad of Homer'', in the ''Little Iliad'', and in the ''Destruction of Troy'', by the bard Arctinus. It was a subject, however, of all others open to variation and addition, as may be seen, in particular, from the Æneid of Virgil, and also in the other form of the story, which made Æneas and Antenor to have betrayed Troy to the Greeks. (''Keightley’s Mythology'', p. 485, ''seqq.'')\n\n2. ''How far the story of the Trojan War is credible.''\n\nThe poems of Homer have made the story of the Trojan war familiar to most readers long before they are tempted to inquire into its historical basis. It is, consequently, difficult to enter upon the present inquiry without some prepossessions unfavourable to an impartial judgment. Here, however, we must not be deterred from stating our view of the subject, by the certainty that it will appear to some paradoxical, while others will think that it savours of excessive credulity. The reality of the siege of Troy has sometimes been questioned, we conceive, without sufficient ground, and against some strong evidence. According to the rules of sound criticism, very cogent arguments ought to be required to induce us to reject as a mere fiction a tradition so ancient, so universally received, so definite, and so interwoven with the whole mass of the national recollections as that of the Trojan war. Even if unfounded, it must still have had some adequate occasion and motive; and it is difficult to imagine what this could have been, unless it arose out of the Greek colonies in Asia; and in this case, its universal reception in Greece itself is not easily explained. The leaders of the earliest among these colonies, which were planted in the neighbourhood of Troy, claimed Agamemnon as their ancestor; but if this had suggested the story of his victories in Asia, their scene would probably have been fixed in the very region occupied by his descendants, not in an adjacent land. On the other hand, the course taken by this first (Æolian) migration falls in naturally with a previous tradition of a conquest achieved by Greeks in this part of Asia. We therefore conceive it necessary to admit the reality of the Trojan war as a general fact, but beyond this we scarcely venture to proceed a single step. Its cause and its issue, the manner in which it was conducted, and the parties engaged in it, are all involved in an obscurity which we cannot pretend to penetrate. We find it impossible to adopt the poetical story of Helen, partly on account of its inherent improbability, and partly because we are convinced that Helen is a merely mythological person. (''Vid.'' Helena.) The common account of the origin of the war has indeed been defended, on the ground that it is perfectly consistent with the manners of the age; just as if a popular tale, whether true or false, could be at variance with them. The feature in the narrative which appears in the highest degree improbable, setting the character of the persons out of the question, is the intercourse implied in it between Troy and Sparta. As to the heroine, it would be sufficient to raise a strong suspicion of her fabulous nature to observe that she is classed by Herodotus with Io, and Europa, and Medea, all of them persons who, on distinct grounds, must clearly be referred to the domain of mythology. This suspicion is confirmed by all the particulars of her legend; by her birth; by her relation to the Divine Twins, whose worship seems to have been one of the most ancient forms of religion in Peloponnesus, and especially in Laconia; and by the divine honours paid to her at Sparta and elsewhere. (''Herod.'', 6, 61.—''Pausan.'', 3, 19, 10.—''Id.'', 2, 22, 6.—''Id.'', 2, 32, 7.—''Plut.'', ''Vit. Thes.'', c. 20, ''seq.'') But a still stronger reason for doubting the reality of the motive assigned by Homer for the Trojan war is, that the same incident recurs in another circle of fictions, and that, in the abduction of Helen, Paris only repeats an exploit also attributed to Theseus. This adventure of the Attic hero seems to have been known to Homer; for he introduces Æthra, the mother of Theseus, whom the Dioscuri were said to have carried off from Attica when they invaded it to recover their sister, in Helen’s company at Troy. Theseus, when he came to bear her away, is said to have found her dancing in the temple of the goddess, whose image Iphigenia was believed to have brought home subsequently from Scythia; a feature of the legend which perhaps marks the branch of the Lacedæmonian worship to which she belonged. According to another tradition, Helen was carried off by Idas and Lynceus, the Messenian pair of heroes who answer to the Spartan twins; variations which seem to show that her abduction was a theme for poetry originally independent of the Trojan war, but which might easily and naturally be associated with that event. (''Thirlwall’s History of Greece'', vol. 1, p. 151, ''seqq''.)\n\n3. ''Connexion between the Trojan War and the Argonautic Expedition.''\n\nIf we reject the traditional occasion of the Trojan war, we are driven to conjecture in order to explain the real connexion of the events; yet not so as to be wholly without traces to direct us. It has been elsewhere observed (''vid.'' Argonautæ, p. 188, col. 2), that the Argonautic expedition was sometimes represented as connected with the first conflict between Greece and Troy. This was according to the legend which numbered Hercules among the Argonauts, and supposed him, on the voyage, to have rendered a service to the Trojan king Laomedon, who afterward defrauded him of his recompense. The main fact, however, that Troy was taken and sacked by Hercules, is recognised by Homer; and thus we see it already provoking the enmity, or tempting the cupidity of the Greeks in the generation before the celebrated war; and it may easily be conceived, that if its power and opulence revived after this blow, it might again excite the same feelings. The expedition of Hercules may indeed suggest a doubt whether it was not an earlier and simpler form of the same tradition, which grew, at length, into the argument of the Iliad; for there is a striking resemblance between the two wars, not only in the events, but in the principal actors. As the prominent figures in the second siege are Agamemnon and Achilles, who represent the royal house of Mycenæ and that of the Æacidæ, so, in the first, the Argive Hercules is accompanied by the Æacid Telamon; and even the quarrel and reconciliation of the allied chiefs are features common to both traditions. Nor perhaps should it be overlooked, that, according to a legend which was early celebrated in the epic poetry of Greece, the Greek fleet sailed twice from Aulis to the coast of Asia. In the first voyage it reached the mouth of the Caïcus, where the army landed, and gained a victory over Telephus, king of Mysia; but, on leaving the Mysian coast, the fleet was dispersed by a storm, and compelled to reassemble at Aulis. There seems to be no reason for treating this either as a fictitious episode, or as a fact really belonging to the history of the Trojan war. It may have been originally a distinct legend, grounded, like that of Hercules, on a series of attacks made by the Greeks on the coast of Asia, whether merely for the sake of plunder, or with a view to permanent settlements. (''Thirlwall’s History of Greece'', vol. 1, p. 153, ''seq.'')\n\n{{c|4. ''Historical View, and Consequences, of the Trojan War.''}}\n\nAs to the expedition which ended in the fall of Ilium, while the leading facts are so uncertain, it must clearly be hopeless to form any distinct conception of its details. It seems scarcely necessary to observe, that no more reliance can be placed on the enumera-<noinclude><references/></noinclude>"
+}

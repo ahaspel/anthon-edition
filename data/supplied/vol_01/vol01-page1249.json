@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1249,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1248",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1248",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1340,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     1,
+     2561,
+     195
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     194,
+     1356,
+     1201
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1201,
+     1358,
+     2286
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2286,
+     1362,
+     3094
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3094,
+     1368,
+     3905
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3905,
+     1369,
+     4363
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     195,
+     2561,
+     1258
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     1258,
+     2561,
+     2338
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1351,
+     2338,
+     2561,
+     3410
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     3410,
+     2561,
+     4363
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SIC||SICILIA.}}",
+   "c1s1": "¶\n{{sc|Sicanĭa}}, an ancient name of Sicily. (''Vid.'' Sicilia.)\n\n{{sc|Sicca Venerĕa}}, a city of Numidia, on the banks of the river Bagradas, and at some distance from the coast. We are first made acquainted with the existance of this place in the history of the Jugurthine war. (''Sall.'', ''Bell. Jug.'', 3, 56.) Pliny styles it a colony (5, 3); and, though no other writer gives it this title, yet, from the way in which it is represented on the Peutinger table, as well as from Ptolemy’s having selected it for one of his places of astronomical calculation, we see plainly that it must have been an important city. It received the appellation of ''Venerea'' from a temple of Venus which it contained, and where, in accordance with a well-known Oriental custom, the young maidens of the place were accustomed to prostitute their persons, and thus obtain a dowry for marriage. (''Val. Max.'', 2, 6.) Bochart and De Brosses derive the name of Sicca from the Punic ''Succoth''",
+   "c1s2": "Benoth'' (“tabernacula puellarum”), and make ''Benoth'' (“puella”) the origin of the name Venus among the Romans.—Shaw regarded the modern ''Kaff'' as near the site of the ancient city, having found an inscription there with the ''Ordo Siccensium'' on it. But Mannert thinks the stone was brought to ''Kaff'' from some other quarter, a circumstance by no means uncommon in these parts. (''Mannert'', ''Geogr.'', vol. 10, pt. 2, p. 322, ''seqq''.)\n\n{{sc|Sichæus}}. ''Vid.'' Acerbas.\n\n{{sc|Sicilĭa}}, the largest, most fruitful, and populous island of the Mediterranean, lying to the south of Italy, from which it is separated by the Fretum Siculum, the strait or ''faro'' of ''Messina'', which, in the narrowest part, is only two miles wide. Its short distance from the mainland of Italy gave rise to an hypothesis, among the ancient writers, that it once formed part of that country, and was separated from it by a powerful flood. (Compare the authorities cited by ''Cluver'', ''Sicil.'', 1, 1.) This theory, however, is a very",
+   "c1s3": "improbable one, the more particularly as the point where the mountains commence on the island by no means corresponds with the termination of the chain of the Apennines at the promontory of Leucopetra, now ''Capo dell' armi'', but is many miles to the north. It is more natural to suppose, therefore, that, in the first formation of our globe, the waters, finding a hollow here, poured themselves into it.—The island is a three-cornered one, and this shape obtained for it its earliest name among the Grecian mariners, Τρινακία (''Trinakia'', i. e., “three-cornered”). This name, and, consequently, the acquaintance which the Greeks had with the island, must have been of a very early date, since Homer was already acquainted with the “island Thrinakia” (Θρινακίη νῆσος—''Od.'', 12, 135), with the",
+   "c1s4": "herds of Helios that pastured upon it, and places in its vicinity the wonders of Scylla and Charybdis, together with the islands which he terms ''Plangktæ'' (Πλαγκταί), or “the Wanderers.” The later Greek writers, and almost all the Latin authors, make a slight alteration in the name, calling it ''Trinacria'', and Pliny (3, 8) translates the term in question by ''Triquetra'', a form which frequently appears in the poets. The name Trinacria very probably underwent the change just alluded to, in order to favour its derivation from the Greek τρεῖς (''three''), and ἄκρα (''a promontory''), in allusion to its three promontories; though, in fact, only one of them, that of Pachynus namely, is deserving of the appellation. Homer’s name Θρινακία, on the other hand, or rather that of Τρινακία, is much",
+   "c1s5": "more appropriate, since the root is ἀκή, “a point.”—The island of Sicily is indebted for its existence to a chain of mountains, which commences in the vicinity of the Fretum Siculum, runs towards the west, keeping constantly at only a small distance from the northern coast, and terminating on the northwestern coast, near the modern ''Capo di St. Vito''. The name of this range is Montes Nebrodes. A side chain issues",
+   "c2s1": "from it and pursues a southern direction, and out of this Ætna rears its lofty head. From the same Montes Nebrodes another chain runs through the middle of the island, called Montes Heræi (Ἡραῖα ὄρη), and dividing at one time the territories of the Siculi from those of the Sicani. (''Diod. Sic.'', 4, 84.)—Sicily has no large rivers; the moderate extent of the island, and the mountainous character of the country, preventing this. The only considerable streams are the Symæthus and the Himera. The former of these receives most of the small rivers that flow from the eastern side of the Heræan Mountains: the Himera also is swelled by numerous smaller streams in its course through the island.—A country like Sicily, lying between the 36th and 38th parallels of latitude, and, consequently, belonging to the southernmost regions of Europe, and which is well supplied with streams of water from its numerous mountain chains, must, of course, be a fertile one. Such, indeed, was",
+   "c2s2": "the character of the island throughout all antiquity; and the Romans, while they regarded it as one of the granaries of the capital, placed it, in point of productiveness, by the side of Italy itself, or rather regarded it as a portion of that country. The staple of Sicily was its excellent wheat. The Romans found it growing wild in the extensive fields of Leontini, and, when cultivated, it yielded a hundred fold: that which grew in the plains of Enna was regarded as decidedly the best. It was natural enough, therefore, in the early inhabitants of the island to regard it as the parent-country of grain; and they had a deity among them whom they considered as the patroness of fertility, and the discoverer of agriculture to man. In this goddess the Greeks recognised their Ceres, and they made Minerva, Diana, and Proserpina to have spent their youth here, and the last mentioned of the three to have been carried off by Pluto from the rich fields of Enna.—It has been already remarked, that the Romans regarded Sicily as one of their granaries. They obtained",
+   "c2s3": "from it, even at an early period, the necessary supplies when their city was suffering from scarcity. King Hiero II., also, frequently bestowed very acceptable presents of grain on these powerful neighbours of his; and how many and extensive demands were made by the Romans in later days on the resources of the island, after it had fallen by right of conquest into their hands, will plainly appear from a passage of Cicero (''in Verr.'', 2, 2).—The earliest inhabitants of Sicily, according to the Grecian writers, were the Cyclopes and Læstrygones. Homer, it seems, had spoken of these giant-races, and subsequent writers could find no more probable place for their abode than an island where the strange phenomenon presented by Ætna seemed to point to an equally strange race of inhabitants. Homer, it is true, had not made these two races neighbours to each other, nor had he placed them both in his island of Thrinakia; the expounders of his mythology, however, regardless of geographical difficulties, considered the point as accurately settled, and",
+   "c2s4": "here, therefore, according to them, dwelled the Cyclopes and Læstrygones. Thucydides alone (6, 2), after mentioning the common tradition, honestly confesses that he cannot tell what has become of these giant-races. Other writers, however, were better informed, it seems, and made the Cyclopes disappear from view in the bowels of Ætna, and amid the caverns of the Lipari isles.—From actual inquiry, the Greeks became acquainted with the fact of the existence of two early tribes in this island, the Sicani and Siculi. They knew, also, that the former of these lived at a much earlier period than the latter; but they were divided in their opinions as to the origin of the more ancient people. The most of them, with Thucydides at their head (6, 2), derive the Sicani from Iberia, and make them to have been driven by the Ligyes (''Ligures'') from their original seats in that"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14893,
+    "output_tokens": 3771,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SIC||SICILIA.}}</noinclude>{{nop}}{{sc|Sicanĭa}}, an ancient name of Sicily. (''Vid.'' Sicilia.)\n\n{{sc|Sicca Venerĕa}}, a city of Numidia, on the banks of the river Bagradas, and at some distance from the coast. We are first made acquainted with the existance of this place in the history of the Jugurthine war. (''Sall.'', ''Bell. Jug.'', 3, 56.) Pliny styles it a colony (5, 3); and, though no other writer gives it this title, yet, from the way in which it is represented on the Peutinger table, as well as from Ptolemy’s having selected it for one of his places of astronomical calculation, we see plainly that it must have been an important city. It received the appellation of ''Venerea'' from a temple of Venus which it contained, and where, in accordance with a well-known Oriental custom, the young maidens of the place were accustomed to prostitute their persons, and thus obtain a dowry for marriage. (''Val. Max.'', 2, 6.) Bochart and De Brosses derive the name of Sicca from the Punic ''Succoth'' Benoth'' (“tabernacula puellarum”), and make ''Benoth'' (“puella”) the origin of the name Venus among the Romans.—Shaw regarded the modern ''Kaff'' as near the site of the ancient city, having found an inscription there with the ''Ordo Siccensium'' on it. But Mannert thinks the stone was brought to ''Kaff'' from some other quarter, a circumstance by no means uncommon in these parts. (''Mannert'', ''Geogr.'', vol. 10, pt. 2, p. 322, ''seqq''.)\n\n{{sc|Sichæus}}. ''Vid.'' Acerbas.\n\n{{sc|Sicilĭa}}, the largest, most fruitful, and populous island of the Mediterranean, lying to the south of Italy, from which it is separated by the Fretum Siculum, the strait or ''faro'' of ''Messina'', which, in the narrowest part, is only two miles wide. Its short distance from the mainland of Italy gave rise to an hypothesis, among the ancient writers, that it once formed part of that country, and was separated from it by a powerful flood. (Compare the authorities cited by ''Cluver'', ''Sicil.'', 1, 1.) This theory, however, is a very improbable one, the more particularly as the point where the mountains commence on the island by no means corresponds with the termination of the chain of the Apennines at the promontory of Leucopetra, now ''Capo dell' armi'', but is many miles to the north. It is more natural to suppose, therefore, that, in the first formation of our globe, the waters, finding a hollow here, poured themselves into it.—The island is a three-cornered one, and this shape obtained for it its earliest name among the Grecian mariners, Τρινακία (''Trinakia'', i. e., “three-cornered”). This name, and, consequently, the acquaintance which the Greeks had with the island, must have been of a very early date, since Homer was already acquainted with the “island Thrinakia” (Θρινακίη νῆσος—''Od.'', 12, 135), with the herds of Helios that pastured upon it, and places in its vicinity the wonders of Scylla and Charybdis, together with the islands which he terms ''Plangktæ'' (Πλαγκταί), or “the Wanderers.” The later Greek writers, and almost all the Latin authors, make a slight alteration in the name, calling it ''Trinacria'', and Pliny (3, 8) translates the term in question by ''Triquetra'', a form which frequently appears in the poets. The name Trinacria very probably underwent the change just alluded to, in order to favour its derivation from the Greek τρεῖς (''three''), and ἄκρα (''a promontory''), in allusion to its three promontories; though, in fact, only one of them, that of Pachynus namely, is deserving of the appellation. Homer’s name Θρινακία, on the other hand, or rather that of Τρινακία, is much more appropriate, since the root is ἀκή, “a point.”—The island of Sicily is indebted for its existence to a chain of mountains, which commences in the vicinity of the Fretum Siculum, runs towards the west, keeping constantly at only a small distance from the northern coast, and terminating on the northwestern coast, near the modern ''Capo di St. Vito''. The name of this range is Montes Nebrodes. A side chain issues from it and pursues a southern direction, and out of this Ætna rears its lofty head. From the same Montes Nebrodes another chain runs through the middle of the island, called Montes Heræi (Ἡραῖα ὄρη), and dividing at one time the territories of the Siculi from those of the Sicani. (''Diod. Sic.'', 4, 84.)—Sicily has no large rivers; the moderate extent of the island, and the mountainous character of the country, preventing this. The only considerable streams are the Symæthus and the Himera. The former of these receives most of the small rivers that flow from the eastern side of the Heræan Mountains: the Himera also is swelled by numerous smaller streams in its course through the island.—A country like Sicily, lying between the 36th and 38th parallels of latitude, and, consequently, belonging to the southernmost regions of Europe, and which is well supplied with streams of water from its numerous mountain chains, must, of course, be a fertile one. Such, indeed, was the character of the island throughout all antiquity; and the Romans, while they regarded it as one of the granaries of the capital, placed it, in point of productiveness, by the side of Italy itself, or rather regarded it as a portion of that country. The staple of Sicily was its excellent wheat. The Romans found it growing wild in the extensive fields of Leontini, and, when cultivated, it yielded a hundred fold: that which grew in the plains of Enna was regarded as decidedly the best. It was natural enough, therefore, in the early inhabitants of the island to regard it as the parent-country of grain; and they had a deity among them whom they considered as the patroness of fertility, and the discoverer of agriculture to man. In this goddess the Greeks recognised their Ceres, and they made Minerva, Diana, and Proserpina to have spent their youth here, and the last mentioned of the three to have been carried off by Pluto from the rich fields of Enna.—It has been already remarked, that the Romans regarded Sicily as one of their granaries. They obtained from it, even at an early period, the necessary supplies when their city was suffering from scarcity. King Hiero II., also, frequently bestowed very acceptable presents of grain on these powerful neighbours of his; and how many and extensive demands were made by the Romans in later days on the resources of the island, after it had fallen by right of conquest into their hands, will plainly appear from a passage of Cicero (''in Verr.'', 2, 2).—The earliest inhabitants of Sicily, according to the Grecian writers, were the Cyclopes and Læstrygones. Homer, it seems, had spoken of these giant-races, and subsequent writers could find no more probable place for their abode than an island where the strange phenomenon presented by Ætna seemed to point to an equally strange race of inhabitants. Homer, it is true, had not made these two races neighbours to each other, nor had he placed them both in his island of Thrinakia; the expounders of his mythology, however, regardless of geographical difficulties, considered the point as accurately settled, and here, therefore, according to them, dwelled the Cyclopes and Læstrygones. Thucydides alone (6, 2), after mentioning the common tradition, honestly confesses that he cannot tell what has become of these giant-races. Other writers, however, were better informed, it seems, and made the Cyclopes disappear from view in the bowels of Ætna, and amid the caverns of the Lipari isles.—From actual inquiry, the Greeks became acquainted with the fact of the existence of two early tribes in this island, the Sicani and Siculi. They knew, also, that the former of these lived at a much earlier period than the latter; but they were divided in their opinions as to the origin of the more ancient people. The most of them, with Thucydides at their head (6, 2), derive the Sicani from Iberia, and make them to have been driven by the Ligyes (''Ligures'') from their original seats in that<noinclude><references/></noinclude>"
+}

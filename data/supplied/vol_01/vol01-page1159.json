@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1159,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1158",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1158",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1356,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2569,
+     189
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     187,
+     1371,
+     973
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     973,
+     1373,
+     2049
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2049,
+     1374,
+     3124
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3124,
+     1373,
+     3391
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3391,
+     1379,
+     4330
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1363,
+     189,
+     2569,
+     1085
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1363,
+     1085,
+     2569,
+     1991
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     1991,
+     2569,
+     2959
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1364,
+     2959,
+     2569,
+     3650
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1366,
+     3650,
+     2569,
+     4330
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|PTOLEMÆUS.||PTOLEMÆUS.}}",
+   "c1s1": "exists a scholium of Olympiodorus (''in Phæd.'', ''Plat.''—''Bouilland'', ''Testimonia de Ptolemæo'', p. 205.), which informs us that Ptolemy passed 40 years of his life ἐν πτεροῖς τοῦ Κανώβου (“''in the wings of Canobus''”), occupied with astronomical observations, and that he placed columns there on which he caused to be cut the theorems of which he had been the author. An inscription has come down to us which illustrates this remark of Olympiodorus: Θεῷ Σωτῆρι Κλαύδιος Πτολεμαῖος ἀρχὰς καὶ ὑποθέσεις μαθηματικὰς, κ. τ. λ., “''Claudius Ptolemy dedicates to the God, the Preserver, his mathematical principles and theses'',” &c. Combining this dedication with the scholium of Olympiodorus, the Abbé Halma states, that he would be inclined to",
+   "c1s2": "believe the deity alluded to in the inscription to be Canobus, if the inscription did not expressly declare, farther on, that the monument containing it was placed in the city of Canobus (ἐν Κανώβῳ), whence he infers that the protecting deity is Serapis, and that Ptolemy made his observations in the side-buildings connected with the temple of this god. He thinks that this position is not in contradiction with the passage in which Ptolemy informs us that he made them under the parallel of Alexandrea; for, according to Halma, the city of Alexandrea was gradually extended to Canopus, which became a kind of suburbs to it, so that Ptolemy, though residing at Canopus, may nevertheless be said to have observed at Alexandrea, or that, observing at Canopus, he had no need of reducing his observations to the parallel of Alexandrea, by reason of the trifling difference of latitude. A difficulty here presents itself, of which the Abbé Halma is aware, and which he proposes to remedy by an alteration of the text. If Ptolemy had made his observations in the",
+   "c1s3": "temple of Serapis at Canopus, Olympiodorus, in place of saying ἐν πτεροῖς τοῦ Κανώβου, “''in the wings of'' (the temple of) ''Canobus'',” would have had ἐν πτεροῖς τῆς Κανώβου, “''the side-buildings of'' (the city of) ''Canobus''.” Halma therefore proposes to substitute the latter reading for the former, or else to regard Canobus as the same divinity with Serapis, and to suppose that Ptolemy observed in the temple of Canobus at Canopus. This reasoning of Halma’s has been attacked by Letronne, and ably refuted. The latter shows, that Canopus, situate at the distance of 120 stadia, or more than two and a half geographical miles, northeast of Alexandrea, never made part of that capital, since there were several places, such as Nicopolis and Taposiris Parva, between the two cities; that, consequently, the Serapeum, in which Ptolemy observed, could not have belonged to Canopus; and, finally, that Ptolemy knew the difference in latitude between Canopus and Alexandrea, and could not confound them together in one point. It is more probable, as Letronne",
+   "c1s4": "remarks (''Journal des Savans'', 1818, p. 202), that Olympiodorus was mistaken as to the place where Ptolemy observed. It is ascertained that there was a temple of Serapis at Canopus as well as at Alexandrea. (''Strabo'', 801.) Olympiodorus, therefore, must",
+   "c1s5": "have supposed that the word ''Serapeum'', in the author from whom he copied his remark, belonged exclusively to the first of these cities, when it referred, in fact, in this particular instance, to Alexandrea the capital. The error of Olympiodorus, moreover, is the easier to be explained, from the circumstance of the Serapeum at Canopus having become at one time a celebrated seat of the New-Platonists, and having acquired great distinction on this account among the last apostles of paganism. A commentator on Plato, therefore, would be very ready to suppose that this last asylum of true light, as he believed it, was the place where the great Ptolemy also made his observations and discoveries.—We will now proceed to the works of this distinguished writer. 1. Μεγάλη Σύνταξις (“''Great Construction''”), in thirteen books. This work contains all the astronomical observations of the ancients, such as",
+   "c2s1": "those of Aristyllus, Timochares, Meton, Euctemon, and, above all, of Hipparchus. After the example of all his predecessors, excepting Aristarchus, Ptolemy regards the earth as the centre of the universe, and makes the stars to revolve around it. This system was that of all succeeding astronomers until the days of Copernicus. Ptolemy is the inventor of epicycles, as they are called, an erroneous but ingenious system, and the only one that can explain the irregular revolutions of the planets, if we deny the sun to be the centre of our system. He inserted into his work, with additions, the catalogue of the stars made by Hipparchus; the list, however, contains only 1022 stars, divided into 48 catasterisms. He corrected the theory of the lunar revolutions, by determining the equation in the mean distances between the new and full moon; he",
+   "c2s2": "reduced to a more regular system the parallax of the moon, though he has, in fact, traced it too large; he determined that of the sun by the size of the shadow which the earth casts on the moon in eclipses; he taught the mode of finding the diameter of the moon, and of calculating lunar and solar eclipses. “Ptolemy,” says Delambre, “was not, indeed, a great astronomer, since he observed nothing. or, rather, has transmitted to us no observation on which we can rely with the least confidence; but he was a learned and laborious man, and a distinguished mathematician. He has collected together into one body all the learning that lay scattered in the separate works of his predecessors; though, at the same time, it must be acknowledged, that he might have been more sober in his details, and more communicative respecting certain observations which are now lost to us for ever.” The same modern",
+   "c2s3": "writer, after complaining of the little reliance that can be placed on the calculations of Ptolemy, praises the trigonometrical portion of the Τετράβιβλος, and the mathematical theory of eclipses; adding, however, the remark, that here Ptolemy would seem only to have copied from Hipparchus, who had resolved all these problems before him Indeed, it ought to be borne in mind, as a general remark, that Ptolemy owed a part of his great reputation to the circumstance of the writings of Hipparchus being extremely rare, and having been, soon after Ptolemy’s time, completely lost.—An analysis of the Μεγάλη Σύνταξις is given by Halma in the preface of his edition. This work of Ptolemy’s was commented upon by Theon of Alexandrea, Pappus, and Ammonius. Of these commentaries we have remaining only that of Theon, and some notes of Pappus. We have, however, the labours of Nilus (or Nicolaus) Cabasilas, a",
+   "c2s4": "mathematician of the thirteenth century, on the third book. The Μεγάλη Σύνταξις of Ptolemy was translated into Arabic in the 9th century. The Arabians gave it the title of ''Tahrir al magesthi'', the last word being corrupted from the Greek μέγιστος (“''the greatest''”), and this title is intended to express the admiration with which the work had inspired them. From the Arabic words just given was formed the appellation of ''Almagest'', under which name the work is still frequently cited; for the knowledge of this production was brought into Europe by the Arabians, who, during the middle ages, were the sole depositaries of all the sciences. The first Arabic translation was made",
+   "c2s5": "about 827 A.D., by ''Al-Hacer-ben-Jusef'' and the Christian ''Sergius''. The Caliph ''Almamoun'' himself also lent his literary aid to the undertaking. The second version is that of ''Honaïn'' or ''Ishac-ben-Honaïn'', a Christian physician, who had fled to the court of the Caliph ''Motawakl''. It was on these Arabic translations that a Spanish one was made by ''Isaac-ben-Sid-el-Haza''. The Emperor Frederic II., a member of that Suabian house under which Germany began to emerge from barbarism, and to enjoy a dawning of national literature before any other of the countries of Europe, directed ''Ægidius Tebuldinus'' to turn this Spanish"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15020,
+    "output_tokens": 4207,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|PTOLEMÆUS.||PTOLEMÆUS.}}</noinclude>exists a scholium of Olympiodorus (''in Phæd.'', ''Plat.''—''Bouilland'', ''Testimonia de Ptolemæo'', p. 205.), which informs us that Ptolemy passed 40 years of his life ἐν πτεροῖς τοῦ Κανώβου (“''in the wings of Canobus''”), occupied with astronomical observations, and that he placed columns there on which he caused to be cut the theorems of which he had been the author. An inscription has come down to us which illustrates this remark of Olympiodorus: Θεῷ Σωτῆρι Κλαύδιος Πτολεμαῖος ἀρχὰς καὶ ὑποθέσεις μαθηματικὰς, κ. τ. λ., “''Claudius Ptolemy dedicates to the God, the Preserver, his mathematical principles and theses'',” &c. Combining this dedication with the scholium of Olympiodorus, the Abbé Halma states, that he would be inclined to believe the deity alluded to in the inscription to be Canobus, if the inscription did not expressly declare, farther on, that the monument containing it was placed in the city of Canobus (ἐν Κανώβῳ), whence he infers that the protecting deity is Serapis, and that Ptolemy made his observations in the side-buildings connected with the temple of this god. He thinks that this position is not in contradiction with the passage in which Ptolemy informs us that he made them under the parallel of Alexandrea; for, according to Halma, the city of Alexandrea was gradually extended to Canopus, which became a kind of suburbs to it, so that Ptolemy, though residing at Canopus, may nevertheless be said to have observed at Alexandrea, or that, observing at Canopus, he had no need of reducing his observations to the parallel of Alexandrea, by reason of the trifling difference of latitude. A difficulty here presents itself, of which the Abbé Halma is aware, and which he proposes to remedy by an alteration of the text. If Ptolemy had made his observations in the temple of Serapis at Canopus, Olympiodorus, in place of saying ἐν πτεροῖς τοῦ Κανώβου, “''in the wings of'' (the temple of) ''Canobus'',” would have had ἐν πτεροῖς τῆς Κανώβου, “''the side-buildings of'' (the city of) ''Canobus''.” Halma therefore proposes to substitute the latter reading for the former, or else to regard Canobus as the same divinity with Serapis, and to suppose that Ptolemy observed in the temple of Canobus at Canopus. This reasoning of Halma’s has been attacked by Letronne, and ably refuted. The latter shows, that Canopus, situate at the distance of 120 stadia, or more than two and a half geographical miles, northeast of Alexandrea, never made part of that capital, since there were several places, such as Nicopolis and Taposiris Parva, between the two cities; that, consequently, the Serapeum, in which Ptolemy observed, could not have belonged to Canopus; and, finally, that Ptolemy knew the difference in latitude between Canopus and Alexandrea, and could not confound them together in one point. It is more probable, as Letronne remarks (''Journal des Savans'', 1818, p. 202), that Olympiodorus was mistaken as to the place where Ptolemy observed. It is ascertained that there was a temple of Serapis at Canopus as well as at Alexandrea. (''Strabo'', 801.) Olympiodorus, therefore, must have supposed that the word ''Serapeum'', in the author from whom he copied his remark, belonged exclusively to the first of these cities, when it referred, in fact, in this particular instance, to Alexandrea the capital. The error of Olympiodorus, moreover, is the easier to be explained, from the circumstance of the Serapeum at Canopus having become at one time a celebrated seat of the New-Platonists, and having acquired great distinction on this account among the last apostles of paganism. A commentator on Plato, therefore, would be very ready to suppose that this last asylum of true light, as he believed it, was the place where the great Ptolemy also made his observations and discoveries.—We will now proceed to the works of this distinguished writer. 1. Μεγάλη Σύνταξις (“''Great Construction''”), in thirteen books. This work contains all the astronomical observations of the ancients, such as those of Aristyllus, Timochares, Meton, Euctemon, and, above all, of Hipparchus. After the example of all his predecessors, excepting Aristarchus, Ptolemy regards the earth as the centre of the universe, and makes the stars to revolve around it. This system was that of all succeeding astronomers until the days of Copernicus. Ptolemy is the inventor of epicycles, as they are called, an erroneous but ingenious system, and the only one that can explain the irregular revolutions of the planets, if we deny the sun to be the centre of our system. He inserted into his work, with additions, the catalogue of the stars made by Hipparchus; the list, however, contains only 1022 stars, divided into 48 catasterisms. He corrected the theory of the lunar revolutions, by determining the equation in the mean distances between the new and full moon; he reduced to a more regular system the parallax of the moon, though he has, in fact, traced it too large; he determined that of the sun by the size of the shadow which the earth casts on the moon in eclipses; he taught the mode of finding the diameter of the moon, and of calculating lunar and solar eclipses. “Ptolemy,” says Delambre, “was not, indeed, a great astronomer, since he observed nothing. or, rather, has transmitted to us no observation on which we can rely with the least confidence; but he was a learned and laborious man, and a distinguished mathematician. He has collected together into one body all the learning that lay scattered in the separate works of his predecessors; though, at the same time, it must be acknowledged, that he might have been more sober in his details, and more communicative respecting certain observations which are now lost to us for ever.” The same modern writer, after complaining of the little reliance that can be placed on the calculations of Ptolemy, praises the trigonometrical portion of the Τετράβιβλος, and the mathematical theory of eclipses; adding, however, the remark, that here Ptolemy would seem only to have copied from Hipparchus, who had resolved all these problems before him Indeed, it ought to be borne in mind, as a general remark, that Ptolemy owed a part of his great reputation to the circumstance of the writings of Hipparchus being extremely rare, and having been, soon after Ptolemy’s time, completely lost.—An analysis of the Μεγάλη Σύνταξις is given by Halma in the preface of his edition. This work of Ptolemy’s was commented upon by Theon of Alexandrea, Pappus, and Ammonius. Of these commentaries we have remaining only that of Theon, and some notes of Pappus. We have, however, the labours of Nilus (or Nicolaus) Cabasilas, a mathematician of the thirteenth century, on the third book. The Μεγάλη Σύνταξις of Ptolemy was translated into Arabic in the 9th century. The Arabians gave it the title of ''Tahrir al magesthi'', the last word being corrupted from the Greek μέγιστος (“''the greatest''”), and this title is intended to express the admiration with which the work had inspired them. From the Arabic words just given was formed the appellation of ''Almagest'', under which name the work is still frequently cited; for the knowledge of this production was brought into Europe by the Arabians, who, during the middle ages, were the sole depositaries of all the sciences. The first Arabic translation was made about 827 A.D., by ''Al-Hacer-ben-Jusef'' and the Christian ''Sergius''. The Caliph ''Almamoun'' himself also lent his literary aid to the undertaking. The second version is that of ''Honaïn'' or ''Ishac-ben-Honaïn'', a Christian physician, who had fled to the court of the Caliph ''Motawakl''. It was on these Arabic translations that a Spanish one was made by ''Isaac-ben-Sid-el-Haza''. The Emperor Frederic II., a member of that Suabian house under which Germany began to emerge from barbarism, and to enjoy a dawning of national literature before any other of the countries of Europe, directed ''Ægidius Tebuldinus'' to turn this Spanish<noinclude><references/></noinclude>"
+}

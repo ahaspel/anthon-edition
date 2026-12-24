@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1453,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1452",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1452",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1389,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     132,
+     88,
+     2716,
+     217
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     208,
+     1347,
+     1308
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     1308,
+     1347,
+     2275
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     2275,
+     1347,
+     3000
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     132,
+     3000,
+     1347,
+     4450
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     217,
+     2716,
+     613
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     613,
+     2716,
+     1574
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     1574,
+     2716,
+     2649
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     2649,
+     2716,
+     2932
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     2932,
+     2716,
+     3919
+    ]
+   },
+   {
+    "name": "c2s6",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1347,
+     3919,
+     2716,
+     4450
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||SUPPLEMENT.|1435}}",
+   "c1s1": "but gained his esteem and admiration to such a degree, that Herodes honoured him with a munificent present. One Corinthian, however, of the name of Sceptes, when asked what he thought of Alexander, expressed his disappointment by saying that he had found “the clay (Πῆλος), but not Plato.” This saying is a pun on the surname of Peloplaton. The place and time of his death are not known. Philostratus gives the various statements which he found about these points. Alexander was one of the greatest rhetoricians of his age, and he is especially praised for the sublimity of his style and the boldness of his thoughts; but he is not known to have written anything. An account of his life is given by Philostratus (''Vit. Soph.'', 2, 5), who has also preserved some of his sayings, and some of the subjects on which he made speeches. (Comp. ''Suidas'', ''s. v.'' Ἀλέξανδρος Αἰγαῖος, ''in fin.''—''Eudoc.'', p. 52.)—XXII. {{sc|Philalēthes}} (Ἀλέξανδρος Φιλαλήθης), an ancient Greek physician, who is called by Octavius",
+   "c1s2": "Horatianus (4, p. 102, d, ''ed. Argent.'', 1532), ''Alexander Amator Veri'', and who is probably the same person who is quoted by Cælius Aurelianus (''De Morb. Acut.'', 2, 1, p. 74) under the name of ''Alexander Laodicensis.'' He lived, probably, towards the end of the first century before Christ, as Strabo speaks of him (12, p. 580) as a contemporary; he was a pupil of Asclepiades (''Octav. Horat.'', ''l. c.''), succeeded Zeuxis as head of a celebrated Herophilean school of medicine, established in Phrygia between Laodicea and Carura (''Strab.'', ''l. c.''), and was tutor to Aristoxenus and Demosthenes Philalethes. (''Galen'', ''De Differ. Puls.'', 4, 4, 10, vol. 8, p. 727, 746.) He is several times mentioned by Galen, and also by Soranus (''De Arte Obstetr.'', c. 93, p. 210), and appears to have written some medical works, which are no longer extant.—XXIII. Assumed the title of {{sc|Emperor of Rome}} in A.D. 311; he was, according to",
+   "c1s3": "some accounts, a Phrygian, and according to others a Pannonian. He was appointed by Maxentius governor of Africa, but discovering that Maxentius was plotting against his life, he assumed the purple, though he was of an advanced age and a timid nature. Maxentius sent some troops against him under Rufius Volusianus, who put down the insurrection without difficulty. Alexander was taken and",
+   "c1s4": "",
+   "c2s1": "strangled. (''Zosimus'', 2. 12, 14.—''Aur. Vict.'', ''De Cæs.'', 40; ''Epit.'', 40.)—XXIV. {{sc|Tiberius}} (Τιβέριος Ἀλέξανδρος), was born at Alexandrea, of Jewish parents. His father held the office of Alabarch in Alexandrea, and his uncle was Philo, the well-known writer. Alexander, however, did not continue in the faith of his ancestors, and was reward-",
+   "c2s2": "ed for his apostacy by various public appointments. In the reign of Claudius he succeeded Fadius as procurator of Judæa, about A.D. 46, and was promoted to the equestrian order. He was subsequently appointed by Nero procurator of Egypt; and by his orders 50,000 Jews were slain on one occasion at Alexandrea, in a tumult in the city. It was apparently during his government in Egypt that he accompanied Corbulo in his expedition into Armenia, A.D. 64; and he was, in this campaign, given as one of the hostages to secure the safety of Tiridates, when the latter visited the Roman camp. Alexander was the first Roman governor who declared in favour of Vespasian; and the day on which he administered the oath to the legions in the name of Vespasian, the Kalends of July, A.D. 69, is regarded as the beginning of that emperor’s reign. Alexander afterward accompanied Titus in the war",
+   "c2s3": "against Judæa, and was present at the taking of Jerusalem. (''Joseph.'', ''Ant. Jud.'', 20, 4, § 2; ''Bell. Jud.'', 2, 11, § 6; 15, § 1; 18, § 7, 8; 4, 10, § 6; 6, 4, § 3.—''Tac.'', ''Ann.'', 15, 28; ''Hist.'' 1, 11; 2, 74, 79.—''Suet.'', ''Vesp.'', 6.)\n\n{{sc|Alexarchus}} (Ἀλέξαρχος), a Greek historian, who wrote a work on the history of Italy (Ἰταλικά), of which Plutarch (''Parallel.'', 7) quotes the third book. Servius (''ad Æn.'', 3, 334) mentions an opinion ot his respecting the origin of the names Epirus and Campania, which unquestionably belonged to his work on Italy. The writer of this name whom Plutarch mentions in another passage (''De Is. et Os.'', p. 365), is probably a different person.\n\n{{sc|Alexias}} (Ἀλεξίας), an ancient Greek physician, who was a pupil of Thrasyas of Mantinea, and lived, probably, about the middle of the fourth century before Christ. Theophrastus mentions him as having lived shortly before his time (''Hist. Plant.'', 9, 16, § 8), and speaks highly of his abilities and acquire-",
+   "c2s4": "ments.",
+   "c2s5": "<br>",
+   "c2s6": ""
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15067,
+    "output_tokens": 2853,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"2\" user=\"transcriber\" />{{RunningHeader||SUPPLEMENT.|1435}}</noinclude>but gained his esteem and admiration to such a degree, that Herodes honoured him with a munificent present. One Corinthian, however, of the name of Sceptes, when asked what he thought of Alexander, expressed his disappointment by saying that he had found “the clay (Πῆλος), but not Plato.” This saying is a pun on the surname of Peloplaton. The place and time of his death are not known. Philostratus gives the various statements which he found about these points. Alexander was one of the greatest rhetoricians of his age, and he is especially praised for the sublimity of his style and the boldness of his thoughts; but he is not known to have written anything. An account of his life is given by Philostratus (''Vit. Soph.'', 2, 5), who has also preserved some of his sayings, and some of the subjects on which he made speeches. (Comp. ''Suidas'', ''s. v.'' Ἀλέξανδρος Αἰγαῖος, ''in fin.''—''Eudoc.'', p. 52.)—XXII. {{sc|Philalēthes}} (Ἀλέξανδρος Φιλαλήθης), an ancient Greek physician, who is called by Octavius Horatianus (4, p. 102, d, ''ed. Argent.'', 1532), ''Alexander Amator Veri'', and who is probably the same person who is quoted by Cælius Aurelianus (''De Morb. Acut.'', 2, 1, p. 74) under the name of ''Alexander Laodicensis.'' He lived, probably, towards the end of the first century before Christ, as Strabo speaks of him (12, p. 580) as a contemporary; he was a pupil of Asclepiades (''Octav. Horat.'', ''l. c.''), succeeded Zeuxis as head of a celebrated Herophilean school of medicine, established in Phrygia between Laodicea and Carura (''Strab.'', ''l. c.''), and was tutor to Aristoxenus and Demosthenes Philalethes. (''Galen'', ''De Differ. Puls.'', 4, 4, 10, vol. 8, p. 727, 746.) He is several times mentioned by Galen, and also by Soranus (''De Arte Obstetr.'', c. 93, p. 210), and appears to have written some medical works, which are no longer extant.—XXIII. Assumed the title of {{sc|Emperor of Rome}} in A.D. 311; he was, according to some accounts, a Phrygian, and according to others a Pannonian. He was appointed by Maxentius governor of Africa, but discovering that Maxentius was plotting against his life, he assumed the purple, though he was of an advanced age and a timid nature. Maxentius sent some troops against him under Rufius Volusianus, who put down the insurrection without difficulty. Alexander was taken and strangled. (''Zosimus'', 2. 12, 14.—''Aur. Vict.'', ''De Cæs.'', 40; ''Epit.'', 40.)—XXIV. {{sc|Tiberius}} (Τιβέριος Ἀλέξανδρος), was born at Alexandrea, of Jewish parents. His father held the office of Alabarch in Alexandrea, and his uncle was Philo, the well-known writer. Alexander, however, did not continue in the faith of his ancestors, and was rewarded for his apostacy by various public appointments. In the reign of Claudius he succeeded Fadius as procurator of Judæa, about A.D. 46, and was promoted to the equestrian order. He was subsequently appointed by Nero procurator of Egypt; and by his orders 50,000 Jews were slain on one occasion at Alexandrea, in a tumult in the city. It was apparently during his government in Egypt that he accompanied Corbulo in his expedition into Armenia, A.D. 64; and he was, in this campaign, given as one of the hostages to secure the safety of Tiridates, when the latter visited the Roman camp. Alexander was the first Roman governor who declared in favour of Vespasian; and the day on which he administered the oath to the legions in the name of Vespasian, the Kalends of July, A.D. 69, is regarded as the beginning of that emperor’s reign. Alexander afterward accompanied Titus in the war against Judæa, and was present at the taking of Jerusalem. (''Joseph.'', ''Ant. Jud.'', 20, 4, § 2; ''Bell. Jud.'', 2, 11, § 6; 15, § 1; 18, § 7, 8; 4, 10, § 6; 6, 4, § 3.—''Tac.'', ''Ann.'', 15, 28; ''Hist.'' 1, 11; 2, 74, 79.—''Suet.'', ''Vesp.'', 6.)\n\n{{sc|Alexarchus}} (Ἀλέξαρχος), a Greek historian, who wrote a work on the history of Italy (Ἰταλικά), of which Plutarch (''Parallel.'', 7) quotes the third book. Servius (''ad Æn.'', 3, 334) mentions an opinion ot his respecting the origin of the names Epirus and Campania, which unquestionably belonged to his work on Italy. The writer of this name whom Plutarch mentions in another passage (''De Is. et Os.'', p. 365), is probably a different person.\n\n{{sc|Alexias}} (Ἀλεξίας), an ancient Greek physician, who was a pupil of Thrasyas of Mantinea, and lived, probably, about the middle of the fourth century before Christ. Theophrastus mentions him as having lived shortly before his time (''Hist. Plant.'', 9, 16, § 8), and speaks highly of his abilities and acquirements. <br><noinclude><references/></noinclude>"
+}

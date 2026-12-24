@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1179,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1178",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1178",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1364,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2690,
+     226
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     223,
+     1352,
+     1167
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1167,
+     1348,
+     2190
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2190,
+     1347,
+     2946
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2946,
+     1342,
+     4020
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     4020,
+     1341,
+     4381
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1342,
+     226,
+     2690,
+     630
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1339,
+     630,
+     2690,
+     1545
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1338,
+     1545,
+     2690,
+     2515
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     2515,
+     2690,
+     3589
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1332,
+     3589,
+     2690,
+     4381
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|RAB||RAV}}",
+   "c1s1": "the king of Bavaria at Munich. It is on the twelve labours of Hercules.—The best editions of Quintus Calaber are, that of Rhodomannus, ''Hanov.'', 1604, 8vo; that of De Pauw, ''Lugd. Bat.'', 1784, 8vo; and that of Tychsen, ''Argent.'', 1807, 8vo. The last, however, has never been completed. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 91, ''seqq.'')\n\n{{sc|Quirinālis}}, a hill at Rome, added to the city by Servius Tullius. (''Liv.'', 1. 44.) Numa, indeed, had a house upon this mountain, but it was not considered a part of the city until enclosed within the Tullian wall. The temple of Romulus Quirinus, from which it derived its name, was built by Numa, but afterward reconstructed with greater magnificence by Papirius Cursor, the dictator. (''Liv.'', 10, 46.) Some vestiges of this edifice are said to exist in the gardens of the Jesuits, close to the church of ''S. Andrea, a Monte''",
+   "c1s2": "''Cavallo.'' The expression ''Monte Cavallo'' is a corruption from ''Mons Caballus'', a name applied to the Quirinal at a later day from two marble horses placed there. The Quirinal is the only one of the Seven Hills at the present day that is populous. It is covered with noble palaces, churches, streets, and fountains. (''Rome in the Nineteenth Century'', vol. 1, p. 206, ''Am. ed.'')\n\n{{sc|Quirīnus}}, I. a surname of Mars among the Romans. This name was also given to Romulus after his translation to the skies. (''Ovid'', ''Fast.'', 2, 475.)—II. A surname of the god Janus. (''Vid.'' remarks under the article Janus.)\n\n{{sc|Quirītes}}, (''Vid.'' remarks under the article Roma, page 1172, col. 2.)\n\n{{c|R.}}\n\n{{sc|Rabirius}}, I. C a Roman knight contemporary with Julius Cæsar. The latter had, on one or two occa-",
+   "c1s3": "sions, expressed with some ostentation his attachment to the party of Marius, and he now attempted to vindicate the memory of L. Saturninus, who, having been for a long time the associate of Marius, was afterward opposed by him as the reluctant instrument of the senate, and, having been taken by him in actual rebellion, had been murdered by the armed citizens, who broke into his place of confinement. Cæsar, it is said (''Sueton.'', ''Vit. Jul.'', 12), instigated Labienus, at this time one of the tribunes, and afterward distinguished as one of Cæsar’s lieutenants in Gaul, to accuse Rabirius, then advanced in years, as the perpetrator of this murder. The cause was first tried before L. Cæsar and C. Cæsar (''Dio Cass.'', 37, 42), who were appointed by lot to",
+   "c1s4": "act as special commissioners in this case, by virtue of the prætor’s order; and the accused was arraigned according to the old law of murder, by which, if he had been found guilty, he would have been condemned to be hanged. But this mode of proceeding was stopped by Rabirius appealing to the people, or by the interference of Cicero as consul, as his speech seems to imply (''pro Rab.'', c. 4, ''seq.''), and his procuring the removal of the cause before another tribunal. The people, however, it is said, were likely to condemn the accused, when Q Metelellus Celer, one of the prætors, obliged the meeting to break up, by tearing down the ensign which was always flying on the Janiculum while the people were assembled, and without which, according to ancient custom, they could not lawfully continue their deliberations. In this manner Rabirius escaped; for Labienus or his instigators did not think proper to bring forward the business again; whether despairing of again finding the people equally disposed to condemn the accused, or whether the progress of the",
+   "c1s5": "conspiracy of Catiline began now to turn men’s attention more entirely to a different subject. (''Dio Cass.'', 37, 42.—''Cic.'', ''Or. pro Rab.'')—II. C. Postumus, a Roman knight, son of C. Curius, and adopted son of the preceding. He became implicated in the affair of Gabinius and Ptolemy Auletes. Gabinius had been",
+   "c2s1": "accused and condemned for receiving a very large sum of money (10,000 talents) for restoring the Egyptian king. His estate, however, did not yield, when sold, sufficient to reimburse this sum, and Rabirius therefore, who was concerned in the affair, was sued for the balance (''causa de residuis''). Rabirius, it seems, had advised Gabinius to undertake the restoration of",
+   "c2s2": "the king, and accompanied him into Egypt. Here he was employed to solicit the payment of the money, and lived at Alexandrea for that purpose, in the king’s service, as the public receiver of his taxes. Cicero’s defence of Gabinius and Rabirius, especially the former, excited great surprise, as Gabinius had ever been his most vehement enemy. It was occasioned, however, by Pompey’s influence. Rabirius was acquitted. (''Cic.'', ''pro Rab. Post.'', c. 8, 12.—''Val. Max.'', 4, 2.—III. A Roman epic poet, who flourished during the Augustan age. Velleius Paterculus names him immediately after Homer (2, 26), but Quintilian speaks of him in a much more moderate tone. (''Inst. Or.'', 10, 1.) The grammarians have preserved for us some verses of one of his poems. Its subject was the battle of Actium. (''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 221.)\n\n{{sc|Ramnes}} or {{sc|Ramnenses}}, one of the three centu-",
+   "c2s3": "ries instituted by Romulus. (''Vid.'' Roma.)\n\n{{sc|Rampsinĭtus}}, an Egyptian monarch, of whom Herodotus relates the following legend. “After this, they said, Rampsinitus descended alive into those places which the Grecians call Hades; where, playing at dice with Ceres, he sometimes won, and at other times lost; that, at his return, he brought with him as a present a napkin of gold” (2, 122). Szathmari applies it to the years of plenty and scarceness which happened under Pharaoh. Creuzer, however, refers it to the great principles, pervading all nature, of decay and restoration. (''Symbolik'', vol. 4, p. 231.)\n\n{{sc|Raudĭi Campi}}, plains about ten miles to the northwest of Mediolanum, in Cisalpine Gaul, which were rendered memorable by the bloody defeat of the Cimbri by Marius. (''Flor.'', 3, 3.—''Vell. Paterc.'', 2, 12.—''Oros.'', 5, 16.) The spot, however, on which the battle took place, seems very uncertain, as no author ex-",
+   "c2s4": "cept Plutarch mentions the situations of these plains. He describes them as lying in the vicinity of Vercellæ (''Vit. Mar.''); but even this designation is very general. The Cimbri are represented as having entered Italy by the Tridentine Alps or the ''Tyrol;'' and we farther learn, that, after beating back the consul Catulus on the Athesis or ''Adige'', they forced the passage of that river, by which time Marius having come up with considerable re-enforcements, a battle took place in the plains of which we are speaking. (''Walckenaer'', ''sur la situation des Raudii Campi.''—''Mem. de l’Acad. des Inscr.'', &c., vol. 6, p. 360.) The small place called ''Rho'' is thought by D’Anville to preserve some traces of the ancient appellation. (''Cramer’s Anc. Italy'', vol. 1, p. 52.)\n\n{{sc|Ravenna}}, an important city of Cisalpine Gaul, situate on the coast, a short distance below the Spinetic mouth of the Padus or ''Po''. It laid claim to an origin of remote antiquity; for Strabo (214) reports it to have been founded by some Thessalians; but they",
+   "c2s5": "subsequently abandoned it to the Umbri, being unable to resist the aggressions of the Tyrrheni, or Tuscans. When Pliny says it was a colony of the Sabines, he perhaps alludes to an old tradition, which considered that people as descended from the Umbri. (''Plin'' , 3, 18.) Strabo informs us, that Ravenna was situated in the midst of marshes, and built entirely on wooden piles. A communication was established between the different parts of the town by means of bridges and boats. (Compare ''Sil. Ital.'', 8, 602.—''Martial'', 13, 18, &c.) But, as Strabo observes, the noxious air arising from the stagnant waters was so purified by the tide, that Ravenna was considered by the Romans a very healthy place; in proof of which, they sent glad-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    5
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15713,
+    "output_tokens": 3879,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|RAB||RAV}}</noinclude>the king of Bavaria at Munich. It is on the twelve labours of Hercules.—The best editions of Quintus Calaber are, that of Rhodomannus, ''Hanov.'', 1604, 8vo; that of De Pauw, ''Lugd. Bat.'', 1784, 8vo; and that of Tychsen, ''Argent.'', 1807, 8vo. The last, however, has never been completed. (''Schöll'', ''Hist. Lit. Gr.'', vol. 6, p. 91, ''seqq.'')\n\n{{sc|Quirinālis}}, a hill at Rome, added to the city by Servius Tullius. (''Liv.'', 1. 44.) Numa, indeed, had a house upon this mountain, but it was not considered a part of the city until enclosed within the Tullian wall. The temple of Romulus Quirinus, from which it derived its name, was built by Numa, but afterward reconstructed with greater magnificence by Papirius Cursor, the dictator. (''Liv.'', 10, 46.) Some vestiges of this edifice are said to exist in the gardens of the Jesuits, close to the church of ''S. Andrea, a Monte Cavallo.'' The expression ''Monte Cavallo'' is a corruption from ''Mons Caballus'', a name applied to the Quirinal at a later day from two marble horses placed there. The Quirinal is the only one of the Seven Hills at the present day that is populous. It is covered with noble palaces, churches, streets, and fountains. (''Rome in the Nineteenth Century'', vol. 1, p. 206, ''Am. ed.'')\n\n{{sc|Quirīnus}}, I. a surname of Mars among the Romans. This name was also given to Romulus after his translation to the skies. (''Ovid'', ''Fast.'', 2, 475.)—II. A surname of the god Janus. (''Vid.'' remarks under the article Janus.)\n\n{{sc|Quirītes}}, (''Vid.'' remarks under the article Roma, page 1172, col. 2.)\n\n{{c|R.}}\n\n{{sc|Rabirius}}, I. C a Roman knight contemporary with Julius Cæsar. The latter had, on one or two occasions, expressed with some ostentation his attachment to the party of Marius, and he now attempted to vindicate the memory of L. Saturninus, who, having been for a long time the associate of Marius, was afterward opposed by him as the reluctant instrument of the senate, and, having been taken by him in actual rebellion, had been murdered by the armed citizens, who broke into his place of confinement. Cæsar, it is said (''Sueton.'', ''Vit. Jul.'', 12), instigated Labienus, at this time one of the tribunes, and afterward distinguished as one of Cæsar’s lieutenants in Gaul, to accuse Rabirius, then advanced in years, as the perpetrator of this murder. The cause was first tried before L. Cæsar and C. Cæsar (''Dio Cass.'', 37, 42), who were appointed by lot to act as special commissioners in this case, by virtue of the prætor’s order; and the accused was arraigned according to the old law of murder, by which, if he had been found guilty, he would have been condemned to be hanged. But this mode of proceeding was stopped by Rabirius appealing to the people, or by the interference of Cicero as consul, as his speech seems to imply (''pro Rab.'', c. 4, ''seq.''), and his procuring the removal of the cause before another tribunal. The people, however, it is said, were likely to condemn the accused, when Q Metelellus Celer, one of the prætors, obliged the meeting to break up, by tearing down the ensign which was always flying on the Janiculum while the people were assembled, and without which, according to ancient custom, they could not lawfully continue their deliberations. In this manner Rabirius escaped; for Labienus or his instigators did not think proper to bring forward the business again; whether despairing of again finding the people equally disposed to condemn the accused, or whether the progress of the conspiracy of Catiline began now to turn men’s attention more entirely to a different subject. (''Dio Cass.'', 37, 42.—''Cic.'', ''Or. pro Rab.'')—II. C. Postumus, a Roman knight, son of C. Curius, and adopted son of the preceding. He became implicated in the affair of Gabinius and Ptolemy Auletes. Gabinius had been accused and condemned for receiving a very large sum of money (10,000 talents) for restoring the Egyptian king. His estate, however, did not yield, when sold, sufficient to reimburse this sum, and Rabirius therefore, who was concerned in the affair, was sued for the balance (''causa de residuis''). Rabirius, it seems, had advised Gabinius to undertake the restoration of the king, and accompanied him into Egypt. Here he was employed to solicit the payment of the money, and lived at Alexandrea for that purpose, in the king’s service, as the public receiver of his taxes. Cicero’s defence of Gabinius and Rabirius, especially the former, excited great surprise, as Gabinius had ever been his most vehement enemy. It was occasioned, however, by Pompey’s influence. Rabirius was acquitted. (''Cic.'', ''pro Rab. Post.'', c. 8, 12.—''Val. Max.'', 4, 2.—III. A Roman epic poet, who flourished during the Augustan age. Velleius Paterculus names him immediately after Homer (2, 26), but Quintilian speaks of him in a much more moderate tone. (''Inst. Or.'', 10, 1.) The grammarians have preserved for us some verses of one of his poems. Its subject was the battle of Actium. (''Schöll'', ''Hist. Lit. Rom.'', vol. 1, p. 221.)\n\n{{sc|Ramnes}} or {{sc|Ramnenses}}, one of the three centuries instituted by Romulus. (''Vid.'' Roma.)\n\n{{sc|Rampsinĭtus}}, an Egyptian monarch, of whom Herodotus relates the following legend. “After this, they said, Rampsinitus descended alive into those places which the Grecians call Hades; where, playing at dice with Ceres, he sometimes won, and at other times lost; that, at his return, he brought with him as a present a napkin of gold” (2, 122). Szathmari applies it to the years of plenty and scarceness which happened under Pharaoh. Creuzer, however, refers it to the great principles, pervading all nature, of decay and restoration. (''Symbolik'', vol. 4, p. 231.)\n\n{{sc|Raudĭi Campi}}, plains about ten miles to the northwest of Mediolanum, in Cisalpine Gaul, which were rendered memorable by the bloody defeat of the Cimbri by Marius. (''Flor.'', 3, 3.—''Vell. Paterc.'', 2, 12.—''Oros.'', 5, 16.) The spot, however, on which the battle took place, seems very uncertain, as no author except Plutarch mentions the situations of these plains. He describes them as lying in the vicinity of Vercellæ (''Vit. Mar.''); but even this designation is very general. The Cimbri are represented as having entered Italy by the Tridentine Alps or the ''Tyrol;'' and we farther learn, that, after beating back the consul Catulus on the Athesis or ''Adige'', they forced the passage of that river, by which time Marius having come up with considerable re-enforcements, a battle took place in the plains of which we are speaking. (''Walckenaer'', ''sur la situation des Raudii Campi.''—''Mem. de l’Acad. des Inscr.'', &c., vol. 6, p. 360.) The small place called ''Rho'' is thought by D’Anville to preserve some traces of the ancient appellation. (''Cramer’s Anc. Italy'', vol. 1, p. 52.)\n\n{{sc|Ravenna}}, an important city of Cisalpine Gaul, situate on the coast, a short distance below the Spinetic mouth of the Padus or ''Po''. It laid claim to an origin of remote antiquity; for Strabo (214) reports it to have been founded by some Thessalians; but they subsequently abandoned it to the Umbri, being unable to resist the aggressions of the Tyrrheni, or Tuscans. When Pliny says it was a colony of the Sabines, he perhaps alludes to an old tradition, which considered that people as descended from the Umbri. (''Plin'' , 3, 18.) Strabo informs us, that Ravenna was situated in the midst of marshes, and built entirely on wooden piles. A communication was established between the different parts of the town by means of bridges and boats. (Compare ''Sil. Ital.'', 8, 602.—''Martial'', 13, 18, &c.) But, as Strabo observes, the noxious air arising from the stagnant waters was so purified by the tide, that Ravenna was considered by the Romans a very healthy place; in proof of which, they sent glad-<noinclude><references/></noinclude>"
+}

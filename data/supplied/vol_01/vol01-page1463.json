@@ -1,0 +1,94 @@
+{
+ "volume": 1,
+ "page_number": 1463,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1462",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1462",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 1.0,
+  "column_width": 2129,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2685,
+     215
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     215,
+     2685,
+     1473
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1473,
+     2685,
+     3000
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3000,
+     2685,
+     4490
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||ROMAN MEASURES OF LENGTH AND EXTENT.|1445}}",
+   "c1s1": "{{c|TABLE I.}}\n\n{{c|I. ROMAN MEASURES OF LENGTH.}}\n\n{{c|1. ''Measures below the foot.'' (''Unit'': ''Pes''=11½ ''inch.'')}}\n{|\n|colspan=7| ||{{Ts|ar}}|Feet.||{{Ts|ar}}|Inches.\n|-\n|colspan=7|Sextula|| ||{{Ts|ar}}|.16\n|-\n|{{Ts|ac|bt|bb|br}}|1½||colspan=6|Siciliquus|| ||{{Ts|ar}}|.24\n|-\n|{{Ts|ac|bb|br}}|3||{{Ts|ac|bt|bb|br}}|2||colspan=5|Semiuncia|| ||{{Ts|ar}}|.48\n|-\n|{{Ts|ac|bb|br}}|4½||{{Ts|ac|bb|br}}|3||{{Ts|ac|bt|bb|br}}|1½||colspan=4|Digitus|| ||{{Ts|ar}}|.73\n|-\n|{{Ts|ac|bb|br}}|6||{{Ts|ac|bb|br}}|4||{{Ts|ac|bb|br}}|2||{{Ts|ac|bt|bb|br}}|1⅓||colspan=3|Uncia|| ||{{Ts|ar}}|.97\n|-\n|{{Ts|ac|bb|br}}|18||{{Ts|ac|bb|br}}|12||{{Ts|ac|bb|br}}|6||{{Ts|ac|bb|br}}|4||{{Ts|ac|bt|bb|br}}|3||colspan=2|Palmus|| ||{{Ts|ar}}|2.91\n|-\n|{{Ts|ac|bb|br}}|72||{{Ts|ac|bb|br}}|48||{{Ts|ac|bb|br}}|24||{{Ts|ac|bb|br}}|16||{{Ts|ac|bb|br}}|12||{{Ts|ac|bt|bb|br}}|4||Pes|| ||{{Ts|ar}}|11.65\n|-\n|colspan=6| ||{{Ts|ar}}|10||{{Ts|ar}}|9||{{Ts|ar}}|8.49\n|-\n|colspan=6| ||{{Ts|ar}}|100||{{Ts|ar}}|97||{{Ts|ar}}|0.9\n|-\n|colspan=6| ||{{Ts|ar}}|1000||{{Ts|ar}}|970||{{Ts|ar}}|9.\n|}",
+   "c1s2": "{| class=\"_tablecolhdborder\"\n|colspan=13 {{Ts|ac}}|'''TABLE II.'''\n|-\n|colspan=13 {{Ts|ac}}|I. ROMAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|2. ''Measures above the foot.'' (''Unit'': ''Milliare''=11/12 ''mile.'')\n|-\n!colspan=10| !!Miles.!!Yds.!!Feet.\n|-\n|colspan=10|Pes|| || ||{{Ts|ar}}|.97\n|-{{Ts|bt}}\n|{{Ts|ar}}|1¼||colspan=9|Palmipes|| || ||{{Ts|ar}}|1.21\n|-\n|{{Ts|ar|bt}}|1½||{{Ts|ar|bt}}|1⅕||colspan=8|Cubitus|| || ||{{Ts|ar}}|1.46\n|-\n|{{Ts|ar|bt}}|2½||{{Ts|ac|bt}}|2||{{Ts|ar|bt}}|1⅔||colspan=7|Pes Sestertius|| || ||{{Ts|ar}}|2.43\n|-\n|{{Ts|ac|bt}}|5||{{Ts|ac|bt}}|4||{{Ts|ar|bt}}|3⅓||{{Ts|ar|bt}}|2||colspan=6|Passus|| ||{{Ts|ar}}|1||{{Ts|ar}}|1.85\n|-\n|{{Ts|ac|bt}}|10||{{Ts|ac|bt}}|8||{{Ts|ar|bt}}|6⅔||{{Ts|ar|bt}}|4||{{Ts|ar|bt}}|2||colspan=5|Decempeda|| ||{{Ts|ar}}|3||{{Ts|ar}}|0.71\n|-\n|{{Ts|ac|bt}}|120||{{Ts|ac|bt}}|96||{{Ts|ac|bt}}|80||{{Ts|ar|bt}}|48||{{Ts|ar|bt}}|24||{{Ts|ar|bt}}|12||colspan=4|Actus|| ||{{Ts|ar}}|38||{{Ts|ar}}|2.49\n|-\n|{{Ts|ac|bt}}|5000||{{Ts|ac|bt}}|4000||{{Ts|ac|bt}}|3333⅓||{{Ts|ac|bt}}|2000||{{Ts|ac|bt}}|1000||{{Ts|ar|bt}}|500||{{Ts|ar|bt}}|41⅔||colspan=3|Milliare|| ||{{Ts|ar}}|1617||{{Ts|ar}}|2.75\n|-\n|{{Ts|ac|bt|bb}}|7500||{{Ts|ac|bt|bb}}|6000||{{Ts|ac|bt|bb}}|5000||{{Ts|ac|bt|bb}}|3000||{{Ts|ac|bt|bb}}|1500||{{Ts|ar|bt|bb}}|750||{{Ts|ar|bt|bb}}|62½||{{Ts|ar|bt|bb}}|1½||colspan=2|Leuga||{{Ts|ar}}|1||{{Ts|ar}}|666||{{Ts|ar}}|2.62\n|-\n|colspan=10 {{Ts|ar}}|10 Milliaria||{{Ts|ar}}|9||{{Ts|ar}}|339||{{Ts|ar}}|0.5\n|-\n|colspan=10 {{Ts|ar}}|100 do.||{{Ts|ar}}|91||{{Ts|ar}}|1631||{{Ts|ar}}|2.\n|-\n|colspan=10 {{Ts|ar}}|1000 do.||{{Ts|ar}}|919||{{Ts|ar}}|476||{{Ts|ar}}|2.\n|}",
+   "c1s3": "{| class=\"_tablecolhdborder\"\n|colspan=13|{{c|TABLE III.}}\n|-\n|colspan=13|{{c|II. ROMAN MEASURES OF EXTENT.}}\n|-\n|colspan=10|{{c|1. ''Measures below the Jugerum.'' (''Unit : Jugerum=2½ roods.'')}}||Roods.||Perches.||Sq. Ft.\n|-\n|colspan=10|Pes quadratus..........||||||{{Ts|ar}}|.94\n|-\n|100||colspan=9|Decempeda quadrata..........||||||{{Ts|ar}}|94.24\n|-\n|400||4||colspan=8|Sextula..........||||{{Ts|ar}}|1||{{Ts|ar}}|104.69\n|-\n|480||4⅘||1⅕||colspan=7|Actus simplex..........||||{{Ts|ar}}|1||{{Ts|ar}}|180.08\n|-\n|600||6||1½||1¼||colspan=6|Siciliquus..........||||{{Ts|ar}}|2||{{Ts|ar}}|20.91\n|-\n|2400||24||6||5||4||colspan=5|Uncia..........||||{{Ts|ar}}|8||{{Ts|ar}}|83.65\n|-\n|3600||36||9||7½||6||1½||colspan=4|Clima..........||||{{Ts|ar}}|12||{{Ts|ar}}|125.48\n|-\n|10000||100||25||20⅚||16⅔||4⅙||2 7/9||colspan=3|Versus..........||||{{Ts|ar}}|34||{{Ts|ar}}|167.06\n|-\n|14400||144||36||30||24||6||4||1 11/25||colspan=2|Actus quadratus......||{{Ts|ar}}|1||{{Ts|ar}}|9||{{Ts|ar}}|229.67\n|-\n|28800||288||72||60||48||12||8||2 22/25||2||{{sc|Jugĕrum}} (As)..||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187.09\n|}"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {},
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 4,
+    "input_tokens": 14457,
+    "output_tokens": 6264,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12668
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||ROMAN MEASURES OF LENGTH AND EXTENT.|1445}}</noinclude>{{c|TABLE I.}}\n\n{{c|I. ROMAN MEASURES OF LENGTH.}}\n\n{{c|1. ''Measures below the foot.'' (''Unit'': ''Pes''=11½ ''inch.'')}}\n{| style=\"margin:auto\"\n|colspan=7| ||{{Ts|ar}}|Feet.||{{Ts|ar}}|Inches.\n|-\n|colspan=7|Sextula|| ||{{Ts|ar}}|.16\n|-\n|{{Ts|ac|bt|bb|br}}|1½||colspan=6|Siciliquus|| ||{{Ts|ar}}|.24\n|-\n|{{Ts|ac|bb|br}}|3||{{Ts|ac|bt|bb|br}}|2||colspan=5|Semiuncia|| ||{{Ts|ar}}|.48\n|-\n|{{Ts|ac|bb|br}}|4½||{{Ts|ac|bb|br}}|3||{{Ts|ac|bt|bb|br}}|1½||colspan=4|Digitus|| ||{{Ts|ar}}|.73\n|-\n|{{Ts|ac|bb|br}}|6||{{Ts|ac|bb|br}}|4||{{Ts|ac|bb|br}}|2||{{Ts|ac|bt|bb|br}}|1⅓||colspan=3|Uncia|| ||{{Ts|ar}}|.97\n|-\n|{{Ts|ac|bb|br}}|18||{{Ts|ac|bb|br}}|12||{{Ts|ac|bb|br}}|6||{{Ts|ac|bb|br}}|4||{{Ts|ac|bt|bb|br}}|3||colspan=2|Palmus|| ||{{Ts|ar}}|2.91\n|-\n|{{Ts|ac|bb|br}}|72||{{Ts|ac|bb|br}}|48||{{Ts|ac|bb|br}}|24||{{Ts|ac|bb|br}}|16||{{Ts|ac|bb|br}}|12||{{Ts|ac|bt|bb|br}}|4||Pes|| ||{{Ts|ar}}|11.65\n|-\n|colspan=6| ||{{Ts|ar}}|10||{{Ts|ar}}|9||{{Ts|ar}}|8.49\n|-\n|colspan=6| ||{{Ts|ar}}|100||{{Ts|ar}}|97||{{Ts|ar}}|0.9\n|-\n|colspan=6| ||{{Ts|ar}}|1000||{{Ts|ar}}|970||{{Ts|ar}}|9.\n|}\n{| class=\"_tablecolhdborder\"\n|colspan=13 {{Ts|ac}}|'''TABLE II.'''\n|-\n|colspan=13 {{Ts|ac}}|I. ROMAN MEASURES OF LENGTH.\n|-\n|colspan=13 {{Ts|ac}}|2. ''Measures above the foot.'' (''Unit'': ''Milliare''=11/12 ''mile.'')\n|-\n!colspan=10| !!Miles.!!Yds.!!Feet.\n|-\n|colspan=10|Pes|| || ||{{Ts|ar}}|.97\n|-{{Ts|bt}}\n|{{Ts|ar}}|1¼||colspan=9|Palmipes|| || ||{{Ts|ar}}|1.21\n|-\n|{{Ts|ar|bt}}|1½||{{Ts|ar|bt}}|1⅕||colspan=8|Cubitus|| || ||{{Ts|ar}}|1.46\n|-\n|{{Ts|ar|bt}}|2½||{{Ts|ac|bt}}|2||{{Ts|ar|bt}}|1⅔||colspan=7|Pes Sestertius|| || ||{{Ts|ar}}|2.43\n|-\n|{{Ts|ac|bt}}|5||{{Ts|ac|bt}}|4||{{Ts|ar|bt}}|3⅓||{{Ts|ar|bt}}|2||colspan=6|Passus|| ||{{Ts|ar}}|1||{{Ts|ar}}|1.85\n|-\n|{{Ts|ac|bt}}|10||{{Ts|ac|bt}}|8||{{Ts|ar|bt}}|6⅔||{{Ts|ar|bt}}|4||{{Ts|ar|bt}}|2||colspan=5|Decempeda|| ||{{Ts|ar}}|3||{{Ts|ar}}|0.71\n|-\n|{{Ts|ac|bt}}|120||{{Ts|ac|bt}}|96||{{Ts|ac|bt}}|80||{{Ts|ar|bt}}|48||{{Ts|ar|bt}}|24||{{Ts|ar|bt}}|12||colspan=4|Actus|| ||{{Ts|ar}}|38||{{Ts|ar}}|2.49\n|-\n|{{Ts|ac|bt}}|5000||{{Ts|ac|bt}}|4000||{{Ts|ac|bt}}|3333⅓||{{Ts|ac|bt}}|2000||{{Ts|ac|bt}}|1000||{{Ts|ar|bt}}|500||{{Ts|ar|bt}}|41⅔||colspan=3|Milliare|| ||{{Ts|ar}}|1617||{{Ts|ar}}|2.75\n|-\n|{{Ts|ac|bt|bb}}|7500||{{Ts|ac|bt|bb}}|6000||{{Ts|ac|bt|bb}}|5000||{{Ts|ac|bt|bb}}|3000||{{Ts|ac|bt|bb}}|1500||{{Ts|ar|bt|bb}}|750||{{Ts|ar|bt|bb}}|62½||{{Ts|ar|bt|bb}}|1½||colspan=2|Leuga||{{Ts|ar}}|1||{{Ts|ar}}|666||{{Ts|ar}}|2.62\n|-\n|colspan=10 {{Ts|ar}}|10 Milliaria||{{Ts|ar}}|9||{{Ts|ar}}|339||{{Ts|ar}}|0.5\n|-\n|colspan=10 {{Ts|ar}}|100 do.||{{Ts|ar}}|91||{{Ts|ar}}|1631||{{Ts|ar}}|2.\n|-\n|colspan=10 {{Ts|ar}}|1000 do.||{{Ts|ar}}|919||{{Ts|ar}}|476||{{Ts|ar}}|2.\n|}\n{| class=\"_tablecolhdborder\"\n|colspan=13|{{c|TABLE III.}}\n|-\n|colspan=13|{{c|II. ROMAN MEASURES OF EXTENT.}}\n|-\n|colspan=10|{{c|1. ''Measures below the Jugerum.'' (''Unit : Jugerum=2½ roods.'')}}||Roods.||Perches.||Sq. Ft.\n|-\n|colspan=10|Pes quadratus..........||||||{{Ts|ar}}|.94\n|-\n|100||colspan=9|Decempeda quadrata..........||||||{{Ts|ar}}|94.24\n|-\n|400||4||colspan=8|Sextula..........||||{{Ts|ar}}|1||{{Ts|ar}}|104.69\n|-\n|480||4⅘||1⅕||colspan=7|Actus simplex..........||||{{Ts|ar}}|1||{{Ts|ar}}|180.08\n|-\n|600||6||1½||1¼||colspan=6|Siciliquus..........||||{{Ts|ar}}|2||{{Ts|ar}}|20.91\n|-\n|2400||24||6||5||4||colspan=5|Uncia..........||||{{Ts|ar}}|8||{{Ts|ar}}|83.65\n|-\n|3600||36||9||7½||6||1½||colspan=4|Clima..........||||{{Ts|ar}}|12||{{Ts|ar}}|125.48\n|-\n|10000||100||25||20⅚||16⅔||4⅙||2 7/9||colspan=3|Versus..........||||{{Ts|ar}}|34||{{Ts|ar}}|167.06\n|-\n|14400||144||36||30||24||6||4||1 11/25||colspan=2|Actus quadratus......||{{Ts|ar}}|1||{{Ts|ar}}|9||{{Ts|ar}}|229.67\n|-\n|28800||288||72||60||48||12||8||2 22/25||2||{{sc|Jugĕrum}} (As)..||{{Ts|ar}}|2||{{Ts|ar}}|19||{{Ts|ar}}|187.09\n|}<noinclude><references/></noinclude>"
+}

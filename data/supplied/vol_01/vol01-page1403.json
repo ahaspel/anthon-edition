@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1403,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1402",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1402",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.1,
+  "column_width": 1272,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     4,
+     0,
+     2515,
+     228
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     216,
+     1320,
+     1302
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     1302,
+     1312,
+     2352
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2352,
+     1299,
+     2839
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     2839,
+     1295,
+     3645
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     4,
+     3645,
+     1290,
+     4387
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1304,
+     228,
+     2515,
+     1231
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1292,
+     1231,
+     2515,
+     2303
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1282,
+     2303,
+     2515,
+     3379
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1282,
+     3379,
+     2515,
+     4387
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}",
+   "c1s1": "ing passage in which he alludes to the premature death of the beloved youth:\n<poem>“''O nate, ingentem luctum ne quære tuorum'',” &c.</poem>\nBut he had skilfully suppressed the name of Marcellus till he came to the line,\n<poem>“''Tu Marcellus eris—manibus date lilia plenis.''”</poem>\nIt may well be believed that the widowed mother of Marcellus swooned away at the pathos of these verses, which no one, even at this day, can read unmoved. Virgil is said to have received from the afflicted parent 10,000 sesterces (''dena sestertia'') for each verse of this celebrated passage.—It was much the practice among the Roman poets to read their productions aloud; and Virgil is said to have recited his verses with wonderful sweetness and propriety of articulation. During the composition of the Æneid, he occasionally repeated portions of it to those friends",
+   "c1s2": "whose criticisms he thought might improve the passage he rehearsed. Eros, his librarian and freedman, used to relate, when far advanced in life, that, in the course of his reciting, his master had extemporarily filled up two hemistichs; the one was “''Misenum Æoliden'',” to which he immediately added, “''quo non præstantior alter'',” and the other the half verse following, “''Ære ciere viros'',” to which, as if struck by poetic inspiration, he subjoined, “''Martemque accendere cantu'';” and he immediately ordered his amanuensis to insert these additions in their proper places in the manuscript of his poem.—Having brought the Æneid to a conclusion, but not the perfection which he wished to bestow upon it, Virgil, contrary to the advice and wish of his friends, resolved to travel into Greece, that he might correct and polish this great production at leisure in that land of poetic imagination. It was on undertaking this voyage that Horace addressed to him the affectionate ode beginning,",
+   "c1s3": "{{c|“''Sic te Diva potens Cypri'',” &c. (1, 3).}}\nVirgil proceeded directly to Athens, where he commenced the revisal of his epic poem, and added the magnificent introduction to the third book of the Georgics. He had been thus engaged for some months at Athens, when Augustus arrived at that city, on his return to Italy, from a progress through his eastern dominions. When he embarked for Greece, it had been",
+   "c1s4": "the intention of Virgil to have spent three years in that country in the correction of his poem; after which he proposed to pass his days in his native country of Mantua, and devote the rest of his life to the study of philosophy, or to the composition of some great historical poem. The arrival of Augustus, however, induced him to shorten his stay, and to embrace the opportunity of returning to Italy in the retinue of the emperor. But the hand of death was already upon him. From his youth he had been of a delicate constitution; and, as age advanced, he was afflicted with frequent headaches, asthma, and spitting of blood. Even the climate of Naples could not preserve him from frequent attacks of these maladies, and their worst symptoms had increased during his residence in Greece. The vessel in which he",
+   "c1s5": "embarked with the emperor touched at Megara, where he was seized with great debility and languor. When he again went on board, his distemper was so increased by the motion and agitation of the vessel, that he expired a few days after he had landed at Brundisium, on the southeastern coast of Italy. His death happened A.U.C. 734, when he was in the 51st year of his age. When he felt its near approach, he ordered his friends Varius and Plotius Tucca, who were then with him, to burn the Æneid as an imperfect poem. The ancient classical authorities only say that Virgil commanded the Æneid to be burned. (''Plin.'', 7, 30.—''Aul. Gell.'', ''N. A.'', 17, 10.—''Macrob.'', ''Sat.'', 1, 24.)",
+   "c2s1": "Donatus says that he had ordered it to be burned, but adds, that on Varius and Tucca representing to him that Augustus would not permit it to be destroyed, he committed it to them for revisal and correction. Moreri relates the story as it is told by Macrobius, Aulus Gellius, and Pliny; and Bayle, as usual, reprehends him because he has not given it according to the version of Donatus. Augustus, however, interposed to save a work which he no doubt saw would at once confer immortality on the poet and on the prince who patronised him. It was accordingly intrusted to Varius and Tucca, with a power to revise and retrench, but with a charge that they should make no additions; a command which they so strictly observed as not to complete even the hemistichs which had been left imperfect. They are said, however, to have struck out twenty-two verses from the second book, where Æneas, perceiving Helen amid the smo-",
+   "c2s2": "king ruins of Troy, intends to slay her, till his design is prevented by his goddess mother. (Consult ''Catrou'', ''Œuvres de Virgile; Dissert. sur le 2d livre de l’Eneide'', note 10.) These lines, accordingly, were wanting in many of the ancient manuscripts, but they have been subsequently restored to their place. There was also a report long current, that Varius had made a change, which still subsists, in the arrangement of two of the books, by transposing the order of the second and third, the latter having stood first in the original manuscript. According to some accounts, the four lines “''Ille ego quondam'',” &c., which are still prefixed to the Æneid in many editions, were expunged by Varius and Tucca; but, according to others, they never were written by Virgil, and are no better than an interpolation of the middle ages.—Virgil bequeathed the greater part of his wealth, which was considerable, to a brother. The remainder was divided among his patron Mæcenas, and his friends Varius and Tucca. Before his death, he had also commanded",
+   "c2s3": "that his bones should be carried to Naples, where he had lived so long and so happily. This order was fulfilled, under charge of Augustus himself. According to the most ancient tradition and the most commonly received opinion, the tomb of Virgil lies about two miles to the north of Naples, on the slope of the hill of Pausilippo, and over the entrance to the grotto or subterraneous passage which has been cut through its ridge, on the road leading from Naples to Puteoli. Cluverius and Addison, indeed, have placed the tomb on the other side of Naples, near the foot of Mount Vesuvius; but the other opinion is based upon the common tradition of the country, and accords with the belief of Petrarch, Sannazarius, and Bembo: it may still be cherished, therefore, by the traveller who climbs the hill of Pausilippo, and he may still think that he hails the shade of Virgil on the spot where his ashes repose. Notwithstanding, however, the veneration which the Romans entertained for the works of Virgil, his sepulchre was neglected before the time of Martial,",
+   "c2s4": "who declares that Silius Italicus first restored its long-forgotten honours. What is at present called the tomb, is in the form of a small, square, flat-roofed building, placed on a sort of platform, near the brow of a precipice, on one side, and on the other sheltered by a superincumbent rock. Half a century ago, when More travelled in Italy, an ancient laurel (a shoot, perhaps, of the same which Petrarch had planted) overhung the simple edifice. (''More’s Travels'', ''Letter'' 65.) Within the low vaulted cell was once placed the urn supposed to contain the ashes of Virgil. Pietro Stefano, who lived in the thirteenth century, mentions that he had seen the urn, with the epitaph inscribed on it, which is said to have been written by the poet himself a few moments before his death:\n<poem>\n“''Mantua me genuit; Calabri rapuere; tenet nunc''\n''Parthenope. Cecini pascua, rura, duces.''”\n</poem>"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14810,
+    "output_tokens": 3926,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}</noinclude>ing passage in which he alludes to the premature death of the beloved youth:\n<poem>“''O nate, ingentem luctum ne quære tuorum'',” &c.</poem>\nBut he had skilfully suppressed the name of Marcellus till he came to the line,\n<poem>“''Tu Marcellus eris—manibus date lilia plenis.''”</poem>\nIt may well be believed that the widowed mother of Marcellus swooned away at the pathos of these verses, which no one, even at this day, can read unmoved. Virgil is said to have received from the afflicted parent 10,000 sesterces (''dena sestertia'') for each verse of this celebrated passage.—It was much the practice among the Roman poets to read their productions aloud; and Virgil is said to have recited his verses with wonderful sweetness and propriety of articulation. During the composition of the Æneid, he occasionally repeated portions of it to those friends whose criticisms he thought might improve the passage he rehearsed. Eros, his librarian and freedman, used to relate, when far advanced in life, that, in the course of his reciting, his master had extemporarily filled up two hemistichs; the one was “''Misenum Æoliden'',” to which he immediately added, “''quo non præstantior alter'',” and the other the half verse following, “''Ære ciere viros'',” to which, as if struck by poetic inspiration, he subjoined, “''Martemque accendere cantu'';” and he immediately ordered his amanuensis to insert these additions in their proper places in the manuscript of his poem.—Having brought the Æneid to a conclusion, but not the perfection which he wished to bestow upon it, Virgil, contrary to the advice and wish of his friends, resolved to travel into Greece, that he might correct and polish this great production at leisure in that land of poetic imagination. It was on undertaking this voyage that Horace addressed to him the affectionate ode beginning, {{c|“''Sic te Diva potens Cypri'',” &c. (1, 3).}}\nVirgil proceeded directly to Athens, where he commenced the revisal of his epic poem, and added the magnificent introduction to the third book of the Georgics. He had been thus engaged for some months at Athens, when Augustus arrived at that city, on his return to Italy, from a progress through his eastern dominions. When he embarked for Greece, it had been the intention of Virgil to have spent three years in that country in the correction of his poem; after which he proposed to pass his days in his native country of Mantua, and devote the rest of his life to the study of philosophy, or to the composition of some great historical poem. The arrival of Augustus, however, induced him to shorten his stay, and to embrace the opportunity of returning to Italy in the retinue of the emperor. But the hand of death was already upon him. From his youth he had been of a delicate constitution; and, as age advanced, he was afflicted with frequent headaches, asthma, and spitting of blood. Even the climate of Naples could not preserve him from frequent attacks of these maladies, and their worst symptoms had increased during his residence in Greece. The vessel in which he embarked with the emperor touched at Megara, where he was seized with great debility and languor. When he again went on board, his distemper was so increased by the motion and agitation of the vessel, that he expired a few days after he had landed at Brundisium, on the southeastern coast of Italy. His death happened A.U.C. 734, when he was in the 51st year of his age. When he felt its near approach, he ordered his friends Varius and Plotius Tucca, who were then with him, to burn the Æneid as an imperfect poem. The ancient classical authorities only say that Virgil commanded the Æneid to be burned. (''Plin.'', 7, 30.—''Aul. Gell.'', ''N. A.'', 17, 10.—''Macrob.'', ''Sat.'', 1, 24.) Donatus says that he had ordered it to be burned, but adds, that on Varius and Tucca representing to him that Augustus would not permit it to be destroyed, he committed it to them for revisal and correction. Moreri relates the story as it is told by Macrobius, Aulus Gellius, and Pliny; and Bayle, as usual, reprehends him because he has not given it according to the version of Donatus. Augustus, however, interposed to save a work which he no doubt saw would at once confer immortality on the poet and on the prince who patronised him. It was accordingly intrusted to Varius and Tucca, with a power to revise and retrench, but with a charge that they should make no additions; a command which they so strictly observed as not to complete even the hemistichs which had been left imperfect. They are said, however, to have struck out twenty-two verses from the second book, where Æneas, perceiving Helen amid the smoking ruins of Troy, intends to slay her, till his design is prevented by his goddess mother. (Consult ''Catrou'', ''Œuvres de Virgile; Dissert. sur le 2d livre de l’Eneide'', note 10.) These lines, accordingly, were wanting in many of the ancient manuscripts, but they have been subsequently restored to their place. There was also a report long current, that Varius had made a change, which still subsists, in the arrangement of two of the books, by transposing the order of the second and third, the latter having stood first in the original manuscript. According to some accounts, the four lines “''Ille ego quondam'',” &c., which are still prefixed to the Æneid in many editions, were expunged by Varius and Tucca; but, according to others, they never were written by Virgil, and are no better than an interpolation of the middle ages.—Virgil bequeathed the greater part of his wealth, which was considerable, to a brother. The remainder was divided among his patron Mæcenas, and his friends Varius and Tucca. Before his death, he had also commanded that his bones should be carried to Naples, where he had lived so long and so happily. This order was fulfilled, under charge of Augustus himself. According to the most ancient tradition and the most commonly received opinion, the tomb of Virgil lies about two miles to the north of Naples, on the slope of the hill of Pausilippo, and over the entrance to the grotto or subterraneous passage which has been cut through its ridge, on the road leading from Naples to Puteoli. Cluverius and Addison, indeed, have placed the tomb on the other side of Naples, near the foot of Mount Vesuvius; but the other opinion is based upon the common tradition of the country, and accords with the belief of Petrarch, Sannazarius, and Bembo: it may still be cherished, therefore, by the traveller who climbs the hill of Pausilippo, and he may still think that he hails the shade of Virgil on the spot where his ashes repose. Notwithstanding, however, the veneration which the Romans entertained for the works of Virgil, his sepulchre was neglected before the time of Martial, who declares that Silius Italicus first restored its long-forgotten honours. What is at present called the tomb, is in the form of a small, square, flat-roofed building, placed on a sort of platform, near the brow of a precipice, on one side, and on the other sheltered by a superincumbent rock. Half a century ago, when More travelled in Italy, an ancient laurel (a shoot, perhaps, of the same which Petrarch had planted) overhung the simple edifice. (''More’s Travels'', ''Letter'' 65.) Within the low vaulted cell was once placed the urn supposed to contain the ashes of Virgil. Pietro Stefano, who lived in the thirteenth century, mentions that he had seen the urn, with the epitaph inscribed on it, which is said to have been written by the poet himself a few moments before his death:\n<poem>\n“''Mantua me genuit; Calabri rapuere; tenet nunc''\n''Parthenope. Cecini pascua, rura, duces.''”\n</poem><noinclude><references/></noinclude>"
+}

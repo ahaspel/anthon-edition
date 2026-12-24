@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1284,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1283",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1283",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1367,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     58,
+     0,
+     2714,
+     191
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     186,
+     1361,
+     655
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     655,
+     1363,
+     1464
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     1464,
+     1364,
+     2380
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     2380,
+     1369,
+     3464
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     58,
+     3464,
+     1376,
+     4407
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1353,
+     191,
+     2714,
+     1245
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1354,
+     1245,
+     2714,
+     2322
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1356,
+     2322,
+     2714,
+     3402
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1361,
+     3402,
+     2714,
+     4407
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|STRABO.||STRABO.}}",
+   "c1s1": "pied by Tartar and Mongul tribes: he knew merely a portion of Southern Asia. What he states respecting the shores of the Palus Mæotis and Euxine, is drawn, for the most part, if not altogether, from the narratives of travellers; perhaps, also, from his own personal observations. For the measurement of distances he follows Artemidorus. In relation to Iberia and Albania, Strabo consulted, besides Artemidorus, the",
+   "c1s2": "historians of the Mithradatic war, of whom Theophanes and Posidonius were the two principal ones. To these must be added Metrodorus of Scepsis, and Hypsicrates of Amisa. From the latter is taken the digression respecting the Amazons. In his description of the Caspian Sea, Strabo has followed very bad guides. His prejudice against Herodotus prevented him from following that historian, who knew very well that the Caspian is a lake, and who gives its dimensions with tolerable accuracy. The opinion which made it a gulf of the Northern Ocean originated very probably with the followers of Alexander, who were either deceived as to its nature, or misled by national vanity. The chief author of Strabo’s mistake relative to the Caspian appears to have been Patroclus, the admiral of Seleucus and",
+   "c1s3": "Antiochus. Pliny states that this navigator entered into the Northern Ocean by the way of the Caspian Sea; but Strabo corrects Pliny’s error, by making Patroclus merely conjecture that one might sail by this route to India. The description of Hyrcania and the neighbouring countries is taken from Patroclus, Eratosthenes, Aristobulus, and Polycletus; that of the Massagetæ from Herodotus; that of Bactriana from Eratosthenes. For Parthia, Strabo’s authority was Apollodorus of Artemis, whom we know merely through the medium of the geographer, but who would seem to have lived only a short time before him, since he had written the history of the war between the Romans and Parthians. An extract from the same historian, on the kingdom of Bactria, is almost all the information that is given us respecting this state. The exact ideas which Strabo has in relation to the Oxus",
+   "c1s4": "and Iaxartes are owing to Patroclus; the fables respecting the Derbices, Caspii, and Hyrcanii are found in Herodotus. For the description of Media he cites Apollonides, and especially Q. Dellius, the friend and companion of Marc Antony, whom Plutarch mentions in his life of the triumvir. In place of Q. Dellius, some editions of Strabo have the corrupt reading Adelphius.—In the ''twelfth book'' commences the description of Asia Minor. Here Strabo finds himself in the country of his youth, and relates much that he himself had seen. As regards the earlier periods, he relies on the authority of Hellanicus, Ephorus, Theopompus, the historians of the Mithradatic wars, and particularly Theophanes. When treating of the Mysians, to whom some writers join the Lydians, he speaks of Xanthus the Lydian, and of Menecrates of Elea, his contemporary, who had written an Ἑλλησποντιακὴ περίοδος, and a work on the origin of cities (περὶ κτίσεων).—In the ''thirteenth book'' Strabo returns towards the Propontis, and describes the seacoast from",
+   "c1s5": "Cyzicus to Cumæ, comprehending the Troad and Æolis. To this he adds an account of Lesbos, which lies opposite. From thence, turning towards the interior, he stops by the way at the cities of Pergamus, Sardis, Hierapolis, and some others. In his description of the Troad, Homer is Strabo’s first and leading authority; the commentators on the poet, namely, Eudoxus of Cnidus, Damastes of Sigæum, Charon of Lampsacus, Scylax, and Ephorus, occupy the second rank. To these must be added Callisthenes, and a writer born in this country, Demetrius of Scepsis, who had written thirty books on sixty verses of the Iliad. From this author is taken the story about Aristotle’s library. (''Vid.'' Scepsis.) Ephorus, Thucydides, and Artemidorus are cited for distances; Lycurgus the orator, Hellanicus, and Menecrates are the authorities",
+   "c2s1": "for the different theories among the ancients respecting the origin of the Trojans.—In the ''fourteenth book'' Strabo is still occupied with Asia Minor; he describes Ionia, with the islands of Samos and Chios; the Isle of Rhodes, Caria, Lycia, Pamphylia, Cilicia, and the isle of Cyprus. The ancient history of Ionia is taken from Pherecydes of Scyros, and the poets, such as Mimnermus and Hipponax. On the subject of the founding of Miletus, our author consulted Ephorus; and, as regards the colonies planted by this city, Anaximines of Lampsacus. The history of Polycrates is taken from Herodotus; that of the Athenian expedition to Samos, from Thucydides. In the account of the early history of Ephesus, Artemidorus is followed; in the case of the other cities, Pherecydes of Scyros, and Ephorus, as well as the poets. The history of the kingdom of Pergamus, and of the attempt of Aristonicus, is taken, very probably, from Posidonius. Strabo had himself visited these countries and",
+   "c2s2": "collected materials; the same was the case with Rhodes. For Caria he obtained accounts from the grammarian Apollodorus; but especially from a certain Philip, who had written a history of the early times of Caria. The authority for Lycia was probably Artemidorus, whom Strabo cites for distances. What he states respecting Cilicia, and of the great number of slaves sent from that country to the slave-market at Delos, in order to supply the Roman demand for this unfortunate class of beings, appears to have been extracted from Posidonius. It is certain, at least, that the writer from whom Strabo obtained these particulars was subsequent to the war of Pompey with the pirates. Strabo then engages in a discussion against the grammarian Apollodorus, who, according to him, had misunderstood both Homer and Ephorus in many things relating to Asia Minor. In the description of Cyprus he corrects Damastes and Eratosthenes, on the authority, probably, of Artemidorus.—In the ''fifteenth book'' Strabo commences the",
+   "c2s3": "description of Asia beyond Taurus, or Southern Asia; this book is devoted to India and Persia. Here our author describes regions which he never saw. He himself acknowledges that all that was known in his day respecting India was full of obscurity and contradiction. His own idea, too, concerning the shape of this country, is altogether false; he represents it as a rhomboid, the northern and southern sides of which measured 3000 stadia (nearly 115 leagues) more than the eastern and western. He had, consequently, no knowledge whatever of the peninsula of Decan. In the whole of India he was only acquainted with three cities: Taxila, Patala, and Palibothra. If, however, the geographical information relative to this country be meager and unsatisfactory, the deficiency is, in some degree, compensated by the very full account that is given of the manners and institutions of the people. Besides Eratosthenes, who is his principal guide, Strabo has derived much information from the historians of Alexander and his successors, particular-",
+   "c2s4": "ly Patroclus and Aristobulus, whom he considers most worthy of reliance; after them he ranks Megasthenes and Nearchus: he gives little credit to Onesicritus, Daimachus, and Clitarchus. In treating of the course of the Ganges, he gives the opinion of Artemidorus: he cites the account given by Nicolaus Damascenus of his interview with the ambassadors sent from Taprobana to Augustus: he quotes, also, a certain Megillus, who had written on the culture of rice.—After India, Strabo describes the Empire of Persia. He comprehends, under the name of Ariana, the provinces situate between the Indus and a line drawn from the Caspian Gates (Pylæ Caspiæ) to the embouchure of the Persian Gulf. In his description of the coasts of Persia he follows Nearchus and Onesicritus; and with regard to the countries in the interior, he remarks, that he has nothing more to say respecting"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    4
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 272,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15525,
+    "output_tokens": 2974,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|STRABO.||STRABO.}}</noinclude>pied by Tartar and Mongul tribes: he knew merely a portion of Southern Asia. What he states respecting the shores of the Palus Mæotis and Euxine, is drawn, for the most part, if not altogether, from the narratives of travellers; perhaps, also, from his own personal observations. For the measurement of distances he follows Artemidorus. In relation to Iberia and Albania, Strabo consulted, besides Artemidorus, the historians of the Mithradatic war, of whom Theophanes and Posidonius were the two principal ones. To these must be added Metrodorus of Scepsis, and Hypsicrates of Amisa. From the latter is taken the digression respecting the Amazons. In his description of the Caspian Sea, Strabo has followed very bad guides. His prejudice against Herodotus prevented him from following that historian, who knew very well that the Caspian is a lake, and who gives its dimensions with tolerable accuracy. The opinion which made it a gulf of the Northern Ocean originated very probably with the followers of Alexander, who were either deceived as to its nature, or misled by national vanity. The chief author of Strabo’s mistake relative to the Caspian appears to have been Patroclus, the admiral of Seleucus and Antiochus. Pliny states that this navigator entered into the Northern Ocean by the way of the Caspian Sea; but Strabo corrects Pliny’s error, by making Patroclus merely conjecture that one might sail by this route to India. The description of Hyrcania and the neighbouring countries is taken from Patroclus, Eratosthenes, Aristobulus, and Polycletus; that of the Massagetæ from Herodotus; that of Bactriana from Eratosthenes. For Parthia, Strabo’s authority was Apollodorus of Artemis, whom we know merely through the medium of the geographer, but who would seem to have lived only a short time before him, since he had written the history of the war between the Romans and Parthians. An extract from the same historian, on the kingdom of Bactria, is almost all the information that is given us respecting this state. The exact ideas which Strabo has in relation to the Oxus and Iaxartes are owing to Patroclus; the fables respecting the Derbices, Caspii, and Hyrcanii are found in Herodotus. For the description of Media he cites Apollonides, and especially Q. Dellius, the friend and companion of Marc Antony, whom Plutarch mentions in his life of the triumvir. In place of Q. Dellius, some editions of Strabo have the corrupt reading Adelphius.—In the ''twelfth book'' commences the description of Asia Minor. Here Strabo finds himself in the country of his youth, and relates much that he himself had seen. As regards the earlier periods, he relies on the authority of Hellanicus, Ephorus, Theopompus, the historians of the Mithradatic wars, and particularly Theophanes. When treating of the Mysians, to whom some writers join the Lydians, he speaks of Xanthus the Lydian, and of Menecrates of Elea, his contemporary, who had written an Ἑλλησποντιακὴ περίοδος, and a work on the origin of cities (περὶ κτίσεων).—In the ''thirteenth book'' Strabo returns towards the Propontis, and describes the seacoast from Cyzicus to Cumæ, comprehending the Troad and Æolis. To this he adds an account of Lesbos, which lies opposite. From thence, turning towards the interior, he stops by the way at the cities of Pergamus, Sardis, Hierapolis, and some others. In his description of the Troad, Homer is Strabo’s first and leading authority; the commentators on the poet, namely, Eudoxus of Cnidus, Damastes of Sigæum, Charon of Lampsacus, Scylax, and Ephorus, occupy the second rank. To these must be added Callisthenes, and a writer born in this country, Demetrius of Scepsis, who had written thirty books on sixty verses of the Iliad. From this author is taken the story about Aristotle’s library. (''Vid.'' Scepsis.) Ephorus, Thucydides, and Artemidorus are cited for distances; Lycurgus the orator, Hellanicus, and Menecrates are the authorities for the different theories among the ancients respecting the origin of the Trojans.—In the ''fourteenth book'' Strabo is still occupied with Asia Minor; he describes Ionia, with the islands of Samos and Chios; the Isle of Rhodes, Caria, Lycia, Pamphylia, Cilicia, and the isle of Cyprus. The ancient history of Ionia is taken from Pherecydes of Scyros, and the poets, such as Mimnermus and Hipponax. On the subject of the founding of Miletus, our author consulted Ephorus; and, as regards the colonies planted by this city, Anaximines of Lampsacus. The history of Polycrates is taken from Herodotus; that of the Athenian expedition to Samos, from Thucydides. In the account of the early history of Ephesus, Artemidorus is followed; in the case of the other cities, Pherecydes of Scyros, and Ephorus, as well as the poets. The history of the kingdom of Pergamus, and of the attempt of Aristonicus, is taken, very probably, from Posidonius. Strabo had himself visited these countries and collected materials; the same was the case with Rhodes. For Caria he obtained accounts from the grammarian Apollodorus; but especially from a certain Philip, who had written a history of the early times of Caria. The authority for Lycia was probably Artemidorus, whom Strabo cites for distances. What he states respecting Cilicia, and of the great number of slaves sent from that country to the slave-market at Delos, in order to supply the Roman demand for this unfortunate class of beings, appears to have been extracted from Posidonius. It is certain, at least, that the writer from whom Strabo obtained these particulars was subsequent to the war of Pompey with the pirates. Strabo then engages in a discussion against the grammarian Apollodorus, who, according to him, had misunderstood both Homer and Ephorus in many things relating to Asia Minor. In the description of Cyprus he corrects Damastes and Eratosthenes, on the authority, probably, of Artemidorus.—In the ''fifteenth book'' Strabo commences the description of Asia beyond Taurus, or Southern Asia; this book is devoted to India and Persia. Here our author describes regions which he never saw. He himself acknowledges that all that was known in his day respecting India was full of obscurity and contradiction. His own idea, too, concerning the shape of this country, is altogether false; he represents it as a rhomboid, the northern and southern sides of which measured 3000 stadia (nearly 115 leagues) more than the eastern and western. He had, consequently, no knowledge whatever of the peninsula of Decan. In the whole of India he was only acquainted with three cities: Taxila, Patala, and Palibothra. If, however, the geographical information relative to this country be meager and unsatisfactory, the deficiency is, in some degree, compensated by the very full account that is given of the manners and institutions of the people. Besides Eratosthenes, who is his principal guide, Strabo has derived much information from the historians of Alexander and his successors, particularly Patroclus and Aristobulus, whom he considers most worthy of reliance; after them he ranks Megasthenes and Nearchus: he gives little credit to Onesicritus, Daimachus, and Clitarchus. In treating of the course of the Ganges, he gives the opinion of Artemidorus: he cites the account given by Nicolaus Damascenus of his interview with the ambassadors sent from Taprobana to Augustus: he quotes, also, a certain Megillus, who had written on the culture of rice.—After India, Strabo describes the Empire of Persia. He comprehends, under the name of Ariana, the provinces situate between the Indus and a line drawn from the Caspian Gates (Pylæ Caspiæ) to the embouchure of the Persian Gulf. In his description of the coasts of Persia he follows Nearchus and Onesicritus; and with regard to the countries in the interior, he remarks, that he has nothing more to say respecting<noinclude><references/></noinclude>"
+}

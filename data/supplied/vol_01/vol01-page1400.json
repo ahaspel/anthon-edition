@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1400,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1399",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1399",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.05,
+  "column_width": 1394,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     107,
+     0,
+     2716,
+     236
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     236,
+     1351,
+     1296
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     1296,
+     1341,
+     2380
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     2380,
+     1333,
+     2972
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     2972,
+     1325,
+     3776
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     107,
+     3776,
+     1314,
+     4489
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     234,
+     2716,
+     1133
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1328,
+     1133,
+     2716,
+     2051
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1316,
+     2051,
+     2716,
+     3124
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1305,
+     3124,
+     2716,
+     4196
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1305,
+     4196,
+     2716,
+     4489
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|VIR||VIRGILIUS.}}",
+   "c1s1": "Rufus, and destroyed himself. (''Sueton.'', ''Vit. Galb.'', 9.—''Id. ib.'', 11.—''Plut.'', ''Vit. Galb.'', 4.—''Dio Cass.'', 63, 23, ''seqq.'')\n\n{{sc|Vindicĭus}}, a slave who discovered the conspiracy to restore Tarquin to his throne. (''Vid.'' Brutus I.)\n\n{{sc|Vinius}}, T., a friend of Galba’s, who, on the accession of the latter to the imperial throne, became consul, commander of the prætorian guards, and principal minister of the new monarch. He employed his newly-acquired power, however, in criminal and oppressive acts, plundering others to enrich himself. Vinius advised Galba to adopt Otho for his successor; but, Galba having nominated Piso, Otho revolted, dethroned Galba, and Vinius perished along with the latter, notwithstanding his vehement protestations to the soldiery that Otho had not ordered his death. It is probable that Vinius was implicated in the conspiracy of Otho itself against his friend and protector. (''Tacit.'', ''Hist.'', 1, 11, &c.)",
+   "c1s2": "¶\n{{sc|Virbĭus}} (qui ''vir bis'' fuit), a name given to Hippolytus after he had been brought back to life by Æsculapius, at the instance of Diana, who pitied his unfortunate end. Virgil makes him son of Hippolytus. (''Æn.'', 7, 762.—''Ovid'', ''Met.'', 15, 544.)\n\n{{sc|Virgilĭus, Maro Publius}}, a celebrated Latin poet, born at the village of Andes, a few miles distant from Mantua, about 70 B.C. It has been disputed whether his name should be Vergilius or Virgilius. “''De scriptura nominis'',” says Heyne, “''digladiati sunt inter se cum veteres tum recentiores grammatici.''” The letters ''e'' and ''i'' were frequently convertible in the old Latin language; and sanction may be found for either mode of spelling, both in MSS. and inscriptions. At the revival of letters, Politian contended strenuously for Vergilius; but even his authority was not sufficient to bring this orthography into general practice. There exist but few authentic materials from which we can collect any circumstances concerning the life of the poet. We possess only some scattered remarks",
+   "c1s3": "of ancient commentators or grammarians, and a life by Donatus, of very dubious authority. It bears the name of Tiberius Claudius Donatus, who lived in the fifth century, some time after Ælius Donatus, so well known as a commentator on Terence. Heyne thinks that the basis of the Life was laid by Donatus, but that it was altered and interpolated from time to time by the grammarians, and librarians of the convents. It is thus apparently written without any arrangement in the series of events, and many things are recorded which are manifestly fictitious. The monks, indeed,",
+   "c1s4": "of the middle ages seem to have conspired to accumulate fables concerning Virgil.—It appears that Virgil’s father was a man of low birth, and that, at one period of his life, he was engaged in the meanest employments. According to some authorities he was a potter or brickmaker; and, according to others, the hireling of a travelling merchant, called Magus or Maius. He so ingratiated himself, however, with his master, that he received his daughter Maia in marriage, and was intrusted with the charge of a farm which his father-in-law had acquired in the vicinity of Mantua. Our poet was the offspring of these humble parents. The cradle of illustrious men, like the origin of celebrated nations, has been frequently surrounded by the marvellous. Hence the dream of his mother Maia,",
+   "c1s5": "that she had brought forth a branch of laurel, and the prodigy of the swarm of bees which lighted on the lips of the infant. The studies of Virgil commenced at Cremona, where he remained till he assumed the toga virilis; and to this day the inhabitants of Cremona pretend to show a house, in the street of St. Bartholomew, in which Virgil resided when a youth. (''Cremona Literata'', 2, p. 401, ''ap. Fabr.'', ''Bibl. Lat.'', lib. 1, c. 12.) At the age of sixteen he removed to Mediolanum, and shortly afterward to Neapolis, where he laid the foundation of that multifarious learning which",
+   "c2s1": "shines so conspicuously in the Æneid, and which he employed with so much judgment as richly to merit the eulogy of Macrobius, “Virgilius quem nullius unquam disciplinæ error involvit.” (''In Somn.'', ''Scip.'', 2, 8.) During his residence in this city he perused the most celebrated Greek writers, being instructed in their language and literature by Parthenius Nicenus (''Macrob.'', ''Sat.'', 5, 17), well known as the author of a collection of amatory tales, which he wrote for the use of Cornelius Gallus, in order to furnish him with materials for elegies and other poems. Virgil likewise carefully read the Greek historians, particularly Thucydides (''Mureti Opera'', vol. 2, p. 312, ''ed. Ruhnk.''), and he studied the Epicurean system of philosophy under Syro, a celebrated teacher of that sect. But medicine and mathematics were the sciences to which",
+   "c2s2": "he was chiefly addicted; and to this early tincture of geometrical knowledge may, perhaps, in some degree, be ascribed his ideas of luminous order and masterly arrangement, and that regularity of thought, as well as exactness of expression, by which all his writings were distinguished.—Virgil, it is well known, was regarded as a wizard during the dark ages. His character as an adept in magic probably originated in his knowledge of mathematics; in the Pharmaceutria of his eighth eclogue; in his revelation of the secrets of the unknown world in the sixth book of the Æneid; and in the report that he had ordered his books to be burned, which naturally created a suspicion that he had disclosed in them the mysteries of the black art. In whatever way it may have originated, the belief in his magic powers appears to have prevailed as soon as mankind lost the refinement of taste which enabled them",
+   "c2s3": "to appreciate his exquisite productions. The current fictions concerning the magical operations of Virgil were first incorporated about the beginning of the thirteenth century, in the “''Otia Imperialia''” of Gervase of Tilbury, chancellor of the Emperor Otho IV., to whom he presented his extravagant compilation. The fables of Gervase were transcribed by Helinandus the monk, in his “''Universal Chronicle'';” and similar tales were related in the work of Neckham, “''De Naturis Rerum'',” and in “''The Seven Wise Masters''.” Such books supplied materials for the old French romances of “Vergilius,” and the English “''Lyfe of Vergilius'',” in which stories are told of miraculous palaces, wonderful lamps, and magical statues which he constructed. Vergilius, the sorcerer of the middle ages, is identified and connected with the author of the Æneid, from several circumstances being related of the former in the romances which actually occurred in the life of the poet, particularly his residence at Naples, and the loss of his inheritance, which he recovered",
+   "c2s4": "by the favour of the emperor of Rome. It was also a common opinion in the fourteenth and fifteenth centuries, as appears from the writings of that age, that the Mantuan bard and the sorcerer were one and the same person. It is somewhat in the same spirit that a learned and ingenious writer of our own days seeks to convert the bard into a member of the Druid priesthood! (''Higgins' Celtic Druids'', p. 32.)—Donatus affirms, that, after Virgil had finished his education at Naples, he went to Rome, where his skill in the diseases of all sorts of animals procured him an appointment in the stables of the emperor. Stories are related concerning his prediction as to the defects of a colt, which, to all the jockeys of the Augustan age, appeared to promise remarkable swiftness and spirit; and concerning a query propounded to him, as if he had been a sorcerer, with regard to the parentage of Augustus; all which are evidently inventions of the middle ages, and bear, indeed, much resemblance to a tale in the ''Cento Novelle Antiche'', as also to the",
+   "c2s5": "stories of the “Three Sharpers,” and the “Sultan of Yemen with his three Sons,” published some years ago in Mr. Scott’s additional volume to the Arabian"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15761,
+    "output_tokens": 3313,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|VIR||VIRGILIUS.}}</noinclude>Rufus, and destroyed himself. (''Sueton.'', ''Vit. Galb.'', 9.—''Id. ib.'', 11.—''Plut.'', ''Vit. Galb.'', 4.—''Dio Cass.'', 63, 23, ''seqq.'')\n\n{{sc|Vindicĭus}}, a slave who discovered the conspiracy to restore Tarquin to his throne. (''Vid.'' Brutus I.)\n\n{{sc|Vinius}}, T., a friend of Galba’s, who, on the accession of the latter to the imperial throne, became consul, commander of the prætorian guards, and principal minister of the new monarch. He employed his newly-acquired power, however, in criminal and oppressive acts, plundering others to enrich himself. Vinius advised Galba to adopt Otho for his successor; but, Galba having nominated Piso, Otho revolted, dethroned Galba, and Vinius perished along with the latter, notwithstanding his vehement protestations to the soldiery that Otho had not ordered his death. It is probable that Vinius was implicated in the conspiracy of Otho itself against his friend and protector. (''Tacit.'', ''Hist.'', 1, 11, &c.)\n\n{{sc|Virbĭus}} (qui ''vir bis'' fuit), a name given to Hippolytus after he had been brought back to life by Æsculapius, at the instance of Diana, who pitied his unfortunate end. Virgil makes him son of Hippolytus. (''Æn.'', 7, 762.—''Ovid'', ''Met.'', 15, 544.)\n\n{{sc|Virgilĭus, Maro Publius}}, a celebrated Latin poet, born at the village of Andes, a few miles distant from Mantua, about 70 B.C. It has been disputed whether his name should be Vergilius or Virgilius. “''De scriptura nominis'',” says Heyne, “''digladiati sunt inter se cum veteres tum recentiores grammatici.''” The letters ''e'' and ''i'' were frequently convertible in the old Latin language; and sanction may be found for either mode of spelling, both in MSS. and inscriptions. At the revival of letters, Politian contended strenuously for Vergilius; but even his authority was not sufficient to bring this orthography into general practice. There exist but few authentic materials from which we can collect any circumstances concerning the life of the poet. We possess only some scattered remarks of ancient commentators or grammarians, and a life by Donatus, of very dubious authority. It bears the name of Tiberius Claudius Donatus, who lived in the fifth century, some time after Ælius Donatus, so well known as a commentator on Terence. Heyne thinks that the basis of the Life was laid by Donatus, but that it was altered and interpolated from time to time by the grammarians, and librarians of the convents. It is thus apparently written without any arrangement in the series of events, and many things are recorded which are manifestly fictitious. The monks, indeed, of the middle ages seem to have conspired to accumulate fables concerning Virgil.—It appears that Virgil’s father was a man of low birth, and that, at one period of his life, he was engaged in the meanest employments. According to some authorities he was a potter or brickmaker; and, according to others, the hireling of a travelling merchant, called Magus or Maius. He so ingratiated himself, however, with his master, that he received his daughter Maia in marriage, and was intrusted with the charge of a farm which his father-in-law had acquired in the vicinity of Mantua. Our poet was the offspring of these humble parents. The cradle of illustrious men, like the origin of celebrated nations, has been frequently surrounded by the marvellous. Hence the dream of his mother Maia, that she had brought forth a branch of laurel, and the prodigy of the swarm of bees which lighted on the lips of the infant. The studies of Virgil commenced at Cremona, where he remained till he assumed the toga virilis; and to this day the inhabitants of Cremona pretend to show a house, in the street of St. Bartholomew, in which Virgil resided when a youth. (''Cremona Literata'', 2, p. 401, ''ap. Fabr.'', ''Bibl. Lat.'', lib. 1, c. 12.) At the age of sixteen he removed to Mediolanum, and shortly afterward to Neapolis, where he laid the foundation of that multifarious learning which shines so conspicuously in the Æneid, and which he employed with so much judgment as richly to merit the eulogy of Macrobius, “Virgilius quem nullius unquam disciplinæ error involvit.” (''In Somn.'', ''Scip.'', 2, 8.) During his residence in this city he perused the most celebrated Greek writers, being instructed in their language and literature by Parthenius Nicenus (''Macrob.'', ''Sat.'', 5, 17), well known as the author of a collection of amatory tales, which he wrote for the use of Cornelius Gallus, in order to furnish him with materials for elegies and other poems. Virgil likewise carefully read the Greek historians, particularly Thucydides (''Mureti Opera'', vol. 2, p. 312, ''ed. Ruhnk.''), and he studied the Epicurean system of philosophy under Syro, a celebrated teacher of that sect. But medicine and mathematics were the sciences to which he was chiefly addicted; and to this early tincture of geometrical knowledge may, perhaps, in some degree, be ascribed his ideas of luminous order and masterly arrangement, and that regularity of thought, as well as exactness of expression, by which all his writings were distinguished.—Virgil, it is well known, was regarded as a wizard during the dark ages. His character as an adept in magic probably originated in his knowledge of mathematics; in the Pharmaceutria of his eighth eclogue; in his revelation of the secrets of the unknown world in the sixth book of the Æneid; and in the report that he had ordered his books to be burned, which naturally created a suspicion that he had disclosed in them the mysteries of the black art. In whatever way it may have originated, the belief in his magic powers appears to have prevailed as soon as mankind lost the refinement of taste which enabled them to appreciate his exquisite productions. The current fictions concerning the magical operations of Virgil were first incorporated about the beginning of the thirteenth century, in the “''Otia Imperialia''” of Gervase of Tilbury, chancellor of the Emperor Otho IV., to whom he presented his extravagant compilation. The fables of Gervase were transcribed by Helinandus the monk, in his “''Universal Chronicle'';” and similar tales were related in the work of Neckham, “''De Naturis Rerum'',” and in “''The Seven Wise Masters''.” Such books supplied materials for the old French romances of “Vergilius,” and the English “''Lyfe of Vergilius'',” in which stories are told of miraculous palaces, wonderful lamps, and magical statues which he constructed. Vergilius, the sorcerer of the middle ages, is identified and connected with the author of the Æneid, from several circumstances being related of the former in the romances which actually occurred in the life of the poet, particularly his residence at Naples, and the loss of his inheritance, which he recovered by the favour of the emperor of Rome. It was also a common opinion in the fourteenth and fifteenth centuries, as appears from the writings of that age, that the Mantuan bard and the sorcerer were one and the same person. It is somewhat in the same spirit that a learned and ingenious writer of our own days seeks to convert the bard into a member of the Druid priesthood! (''Higgins' Celtic Druids'', p. 32.)—Donatus affirms, that, after Virgil had finished his education at Naples, he went to Rome, where his skill in the diseases of all sorts of animals procured him an appointment in the stables of the emperor. Stories are related concerning his prediction as to the defects of a colt, which, to all the jockeys of the Augustan age, appeared to promise remarkable swiftness and spirit; and concerning a query propounded to him, as if he had been a sorcerer, with regard to the parentage of Augustus; all which are evidently inventions of the middle ages, and bear, indeed, much resemblance to a tale in the ''Cento Novelle Antiche'', as also to the stories of the “Three Sharpers,” and the “Sultan of Yemen with his three Sons,” published some years ago in Mr. Scott’s additional volume to the Arabian<noinclude><references/></noinclude>"
+}

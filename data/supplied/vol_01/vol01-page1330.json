@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1330,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1329",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1329",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1362,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     7,
+     1,
+     2716,
+     187
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     7,
+     181,
+     1388,
+     1125
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     7,
+     1125,
+     1384,
+     1828
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     7,
+     1828,
+     1385,
+     2752
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     7,
+     2752,
+     1387,
+     3562
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     7,
+     3562,
+     1389,
+     4365
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1378,
+     187,
+     2716,
+     863
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1376,
+     863,
+     2716,
+     1833
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1375,
+     1833,
+     2716,
+     2911
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1377,
+     2911,
+     2716,
+     3990
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1380,
+     3990,
+     2716,
+     4365
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|THEBÆ.||THEBÆ.}}",
+   "c1s1": "Cassander, when the Athenians are said to have generously contributed their aid in rebuilding the walls, an example which was followed by other places. (''Pausan.'', 9, 7.—''Plut.'', ''Polit. Præcep.'', p. 814, ''B.'') Subsequently we find that Thebes was twice taken by Demetrius Poliorcetes. (''Plut.'', ''Vit. Demetr.'', c. 39.) Dicæarchus has given a very detailed and interesting account of this great city about this period. (''Stat.'', ''Gr.'', p. 14.) At a later period Thebes was greatly reduced and impoverished by the rapacious Sylla. (''Pausan.'', 9, 7.) Strabo affirms, that in his time it was little more than a village. (''Strab.'', 403.) Thebes, though nearly deserted towards the decline of the Roman empire, appears to have been of some note in the middle ages (''Nicet.'', ''Ann.'', 2, p. 50.—''Leunc.'', ''Ann.'', p. 267), and it is still one of the most populous towns of northern Greece. The natives call it ''Thiva''. It",
+   "c1s2": "retains, however, according to Dodwell, scarcely any traces of its former magnificence. Of the walls of the Cadmeia a few fragments remain, which are regularly constructed. These were probably erected by the Athenians when Cassander restored the town. (''Tour'', vol. 1, p. 264.—''Cramer’s Anc. Greece'', vol. 2, p. 223, ''seqq.'')—III. Phthioticæ, a city of Thessaly, in the district of Phthiotis, situate, according to Polybius, about 300 stadia from Larissa, and not far from the sea. In a military point of view its importance was great, as it commanded the avenues of Magnesia and Thessaly, from its vicinity to Demetrius, Pheræ, and Pharsalus. Sir W. Gell describes some ruins between ''Armiro''",
+   "c1s3": "and ''Volo'', which he suspects to be those of this town. (''Itin.'', p. 258.—''Cramer’s Anc. Greece'', vol. 1, p. 402.)—IV. A celebrated city of Upper Egypt, the capital of Thebaïs. The name is corrupted from the ''Tápé'' of the Coptic, which, in the Memphitic dialect of that language, is pronounced Theba. Pliny in one place writes the name of Thebes in the singular: “''Thebe portarum centum nobilis fama''” (5, 9). The appellation of Diospolis, often applied to it by the Greeks, is a translation of ''Amunei'', or “the abode of Ammon,” who represents the Egyptian Jupiter. Another name given to it by the Greeks was Hecatompylos, which will be considered below. The origin of this great city is lost amid the obscurity of fable. By some it was ascribed to Osiris, by others to one of the earliest of the Egyptian kings. The probability is, that it was at first a sacerdotal establishment, con-",
+   "c1s4": "nected with commercial operations, like so many of the early cities of Egypt, and that it gradually attained to its vast dimensions in consequence of the additions made by successive monarchs. The Egyptians, however, according to Diodorus (1, 50), believed Thebes to have been the first city founded upon the earth; and, in truth, we have no account at the present day of any of earlier origin. Its most flourishing period appears to have been prior to the building of Memphis, when Thebes was the capital of all Egypt, the royal residence, and abode of the highest sacerdotal college in the land. It must, from its very situation, have been the middle point for the caravan trade to the south, and through it passed, very probably, all the productions and wares of Asia. Homer, therefore, who",
+   "c1s5": "describes it as a powerful city, containing a hundred gates, must have derived his information from the Phœnicians engaged in the overland trade. It is idle to suppose that the poet himself had been there in person, when of the rest of Egypt he knew nothing but the mere name, and had but a confused idea even of the Mediterranean coast. The poet informs us that out of each these 100 gates, Thebes could send forth 200 chariots to oppose an enemy: an evident exaggeration, either originating in his own fancy, or received from, and characteristic of, the Phœnician traders. It is to its numerous portals that the epithet of ''Hecatompylos'' (“hundred-gated”) refers. As the city, however, contrary to the usual belief, was never surrounded",
+   "c2s1": "by walls, these gates or portals must either be those of its numerous palaces, or else, and what is more probable, the openings in the great circus or hippodrome, that was in the neighbourhood of the city. This circus enclosed a space of 2000 metres in length and 1000 in breadth, and was surrounded with triumphal structures that gloriously announced the approach to the ancient capital of Egypt. Thebes sank in importance when Lower Egypt began to be more thickly inhabited, and the new capital Memphis arose. A second and a third sacerdotal college were established in the same quarter; hither, too, trade and commercial intercourse",
+   "c2s2": "of all kinds directed their course, and Thebes, in consequence, became almost a deserted city compared with its former splendour. It still remained, however, the chief seat of the religion of Egypt; a circumstance which enabled it to retain a tolerable population, until the fury of Cambyses, or, more correctly speaking, his religious fanaticism, destroyed most of its priesthood, and overthrew its proudest structures. From this period it rapidly declined. Herodotus visited the city during the Persian government of Egypt, and speaks of the temple of Zeus; but his silence respecting the condition of the rest of the city must always remain an enigma. Diodorus, who speaks of Thebes as of a city already in ruins, takes particular notice of four principal temples. He mentions sphinxes, colossal figures decorating the entrances, porticoes, pyramidal gateways, and stones of astonishing magnitude which entered into their structure. In the de-",
+   "c2s3": "scriptions given by modern travellers, these monuments are still recognised. Browne tells us that “there remain four immense temples, yet not so magnificent nor in so good a state of preservation as those of Denderah.” Norden remarks, “It is surprising how well the gilding, the ultra-marine, and various other colours still preserve their brilliancy.” He speaks also of a colonnade, of which thirty-two columns are still standing; of platforms, preserved galleries, and other remains of antiquity, which he has represented in his plates, and which he thinks the more worthy of attention as they appear to be the same that are mentioned by Philostratus in his account of the temple of Memnon. No description can give an adequate idea of these wonders of antiquity, both in regard to their incredible number and their gigantic size. Their form, proportions, and construction are almost as astonishing as their magnitude. The mind is lost in a mass of colossal objects, every one of which is more than sufficient to absorb its",
+   "c2s4": "whole attention. On the western side of the river stood the famed Memnonium; here also are numberless tombs in the form of subterraneous excavations, and containing many human bodies in the state of mummies, sometimes accompanied with pieces of papyrus and other ancient curiosities. These have been the subject of ardent research; and the trade of digging for tombs and mummies being found gainful, has been resorted to by numerous Arabs belonging to the place. With respect to the mummies, some are found in wooden cases shaped like the human body. These belonged to persons superior to the lower rank, but differing from one another in the quantity and quality of the linen in which the body had been wrapped. The mummies of the poorest classes are found without any wooden covering, and wrapped in the coarsest linen. These differ from the former also in being often accompanied with pieces of papyrus, on which Belzoni supposes that an account of the lives of the deceased had been written, while a similar account",
+   "c2s5": "was carved on the cases of the more opulent. These cases are generally of Egyptian sycamore, but very different from one another with respect to plainness or ornament. Sometimes there are one or two inner cases besides the outer one. Leaves and flowers of acacia are often found round the body, and sometimes"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15770,
+    "output_tokens": 3034,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|THEBÆ.||THEBÆ.}}</noinclude>Cassander, when the Athenians are said to have generously contributed their aid in rebuilding the walls, an example which was followed by other places. (''Pausan.'', 9, 7.—''Plut.'', ''Polit. Præcep.'', p. 814, ''B.'') Subsequently we find that Thebes was twice taken by Demetrius Poliorcetes. (''Plut.'', ''Vit. Demetr.'', c. 39.) Dicæarchus has given a very detailed and interesting account of this great city about this period. (''Stat.'', ''Gr.'', p. 14.) At a later period Thebes was greatly reduced and impoverished by the rapacious Sylla. (''Pausan.'', 9, 7.) Strabo affirms, that in his time it was little more than a village. (''Strab.'', 403.) Thebes, though nearly deserted towards the decline of the Roman empire, appears to have been of some note in the middle ages (''Nicet.'', ''Ann.'', 2, p. 50.—''Leunc.'', ''Ann.'', p. 267), and it is still one of the most populous towns of northern Greece. The natives call it ''Thiva''. It retains, however, according to Dodwell, scarcely any traces of its former magnificence. Of the walls of the Cadmeia a few fragments remain, which are regularly constructed. These were probably erected by the Athenians when Cassander restored the town. (''Tour'', vol. 1, p. 264.—''Cramer’s Anc. Greece'', vol. 2, p. 223, ''seqq.'')—III. Phthioticæ, a city of Thessaly, in the district of Phthiotis, situate, according to Polybius, about 300 stadia from Larissa, and not far from the sea. In a military point of view its importance was great, as it commanded the avenues of Magnesia and Thessaly, from its vicinity to Demetrius, Pheræ, and Pharsalus. Sir W. Gell describes some ruins between ''Armiro'' and ''Volo'', which he suspects to be those of this town. (''Itin.'', p. 258.—''Cramer’s Anc. Greece'', vol. 1, p. 402.)—IV. A celebrated city of Upper Egypt, the capital of Thebaïs. The name is corrupted from the ''Tápé'' of the Coptic, which, in the Memphitic dialect of that language, is pronounced Theba. Pliny in one place writes the name of Thebes in the singular: “''Thebe portarum centum nobilis fama''” (5, 9). The appellation of Diospolis, often applied to it by the Greeks, is a translation of ''Amunei'', or “the abode of Ammon,” who represents the Egyptian Jupiter. Another name given to it by the Greeks was Hecatompylos, which will be considered below. The origin of this great city is lost amid the obscurity of fable. By some it was ascribed to Osiris, by others to one of the earliest of the Egyptian kings. The probability is, that it was at first a sacerdotal establishment, connected with commercial operations, like so many of the early cities of Egypt, and that it gradually attained to its vast dimensions in consequence of the additions made by successive monarchs. The Egyptians, however, according to Diodorus (1, 50), believed Thebes to have been the first city founded upon the earth; and, in truth, we have no account at the present day of any of earlier origin. Its most flourishing period appears to have been prior to the building of Memphis, when Thebes was the capital of all Egypt, the royal residence, and abode of the highest sacerdotal college in the land. It must, from its very situation, have been the middle point for the caravan trade to the south, and through it passed, very probably, all the productions and wares of Asia. Homer, therefore, who describes it as a powerful city, containing a hundred gates, must have derived his information from the Phœnicians engaged in the overland trade. It is idle to suppose that the poet himself had been there in person, when of the rest of Egypt he knew nothing but the mere name, and had but a confused idea even of the Mediterranean coast. The poet informs us that out of each these 100 gates, Thebes could send forth 200 chariots to oppose an enemy: an evident exaggeration, either originating in his own fancy, or received from, and characteristic of, the Phœnician traders. It is to its numerous portals that the epithet of ''Hecatompylos'' (“hundred-gated”) refers. As the city, however, contrary to the usual belief, was never surrounded by walls, these gates or portals must either be those of its numerous palaces, or else, and what is more probable, the openings in the great circus or hippodrome, that was in the neighbourhood of the city. This circus enclosed a space of 2000 metres in length and 1000 in breadth, and was surrounded with triumphal structures that gloriously announced the approach to the ancient capital of Egypt. Thebes sank in importance when Lower Egypt began to be more thickly inhabited, and the new capital Memphis arose. A second and a third sacerdotal college were established in the same quarter; hither, too, trade and commercial intercourse of all kinds directed their course, and Thebes, in consequence, became almost a deserted city compared with its former splendour. It still remained, however, the chief seat of the religion of Egypt; a circumstance which enabled it to retain a tolerable population, until the fury of Cambyses, or, more correctly speaking, his religious fanaticism, destroyed most of its priesthood, and overthrew its proudest structures. From this period it rapidly declined. Herodotus visited the city during the Persian government of Egypt, and speaks of the temple of Zeus; but his silence respecting the condition of the rest of the city must always remain an enigma. Diodorus, who speaks of Thebes as of a city already in ruins, takes particular notice of four principal temples. He mentions sphinxes, colossal figures decorating the entrances, porticoes, pyramidal gateways, and stones of astonishing magnitude which entered into their structure. In the descriptions given by modern travellers, these monuments are still recognised. Browne tells us that “there remain four immense temples, yet not so magnificent nor in so good a state of preservation as those of Denderah.” Norden remarks, “It is surprising how well the gilding, the ultra-marine, and various other colours still preserve their brilliancy.” He speaks also of a colonnade, of which thirty-two columns are still standing; of platforms, preserved galleries, and other remains of antiquity, which he has represented in his plates, and which he thinks the more worthy of attention as they appear to be the same that are mentioned by Philostratus in his account of the temple of Memnon. No description can give an adequate idea of these wonders of antiquity, both in regard to their incredible number and their gigantic size. Their form, proportions, and construction are almost as astonishing as their magnitude. The mind is lost in a mass of colossal objects, every one of which is more than sufficient to absorb its whole attention. On the western side of the river stood the famed Memnonium; here also are numberless tombs in the form of subterraneous excavations, and containing many human bodies in the state of mummies, sometimes accompanied with pieces of papyrus and other ancient curiosities. These have been the subject of ardent research; and the trade of digging for tombs and mummies being found gainful, has been resorted to by numerous Arabs belonging to the place. With respect to the mummies, some are found in wooden cases shaped like the human body. These belonged to persons superior to the lower rank, but differing from one another in the quantity and quality of the linen in which the body had been wrapped. The mummies of the poorest classes are found without any wooden covering, and wrapped in the coarsest linen. These differ from the former also in being often accompanied with pieces of papyrus, on which Belzoni supposes that an account of the lives of the deceased had been written, while a similar account was carved on the cases of the more opulent. These cases are generally of Egyptian sycamore, but very different from one another with respect to plainness or ornament. Sometimes there are one or two inner cases besides the outer one. Leaves and flowers of acacia are often found round the body, and sometimes<noinclude><references/></noinclude>"
+}

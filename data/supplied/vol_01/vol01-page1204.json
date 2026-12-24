@@ -1,0 +1,194 @@
+{
+ "volume": 1,
+ "page_number": 1204,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1203",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1203",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1370,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     67,
+     110,
+     2662,
+     204
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     204,
+     1457,
+     1150
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     1150,
+     1453,
+     1478
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     1478,
+     1454,
+     2347
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     2347,
+     1452,
+     3427
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     67,
+     3427,
+     1456,
+     4389
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1445,
+     204,
+     2662,
+     1213
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1445,
+     1213,
+     2662,
+     2127
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     2127,
+     2662,
+     3157
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1443,
+     3157,
+     2662,
+     4176
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1448,
+     4176,
+     2662,
+     4389
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SALLUSTIUS.||SAL}}",
+   "c1s1": "length of the history; but the preliminary essay they contain on the degradation of Roman manners and decline of virtue, is not an unsuitable introduction to the conspiracy, as it was this corruption of morals which gave birth to it, and bestowed on it a chance of success. The preface to the Jugurthine War has much less relation to the subject which it is intended to introduce. The author discourses at large on his favourite topic, the superiority of mental endowments over corporeal advantages, and the beauty of virtue and genius. He contrasts a life of listless indolence with one of honourable activity; and finally descants on the task of the historian as a suitable exercise for the highest faculties of the mind. Besides the Conspiracy of Catiline and the Jugurthine War, which have been preserved entire, and from which our estimate of the merits of Sallust must be",
+   "c1s2": "chiefly formed, he was the author of a civil and military history of the republic, in five books, entitled ''Historia rerum in Republica Romana Gestarum''. This work was the mature fruit of the genius of Sallust, having been the last he composed. and is inscribed to Lucullus, the son of the celebrated commander of",
+   "c1s3": "that name. It included, properly speaking, only a period of thirteen years, extending from the resignation of the dictatorship by Sylla till the promulgation of the Manilian Law, by which Pompey was invested with authority equal to that which Sylla had relinquished; and obtained, with unlimited power in the East, the command of the army destined to act against Mithradates. This period, though short, comprehends some of the most interesting and luminous points which appear in the Roman annals. During this interval, and almost at the same moment, the republic was attacked in the East by the most powerful and enterprising of the monarchs with whom it had yet waged war; in the West by one of the most skilful of its own generals; and in the bosom of Italy by its gladiators and slaves. The work was also introduced by two discourses, the",
+   "c1s4": "one presenting a picture of the government and manners of the Romans, from the origin of their city to the commencment of the civil wars; the other containing a general view of the dissensions of Marius and Sylla; so that the whole book may be considered as connecting the termination of the Jugurthine War and the breaking out of Catiline’s conspiracy. The loss of this valuable production is the more to be regretted, as all the accounts of Roman history which have been written are defective during the interesting period it comprehended. Nearly seven hundred fragments belonging to it have been amassed, from scholiasts and grammarians, by De Brosses, the French translator of Sallust; but they are so short and unconnected that they merely serve as landmarks, from which we may conjecture what subjects were treated of and what events recorded. The only parts of the history which have been preserved in any degree entire, are four orations and two letters. The first is an oration pronounced against Sylla by the turbulent M. Æmilius",
+   "c1s5": "Lepidus, who, as is well known, being desirous, at the expiration of his year, to be appointed a second time consul, excited for that purpose a civil war, and rendered himself master of great part of Italy. His speech, which was preparatory to these designs, was delivered after Sylla had abdicated the dictatorship, but was still supposed to retain great influence at Rome. He is accordingly treated as being still the tyrant of the state; and the people are exhorted to throw off the yoke completely, and to follow the speaker to the bold assertion of their liberties. The second oration is that of Lucius Philippus, which is an invective against the treasonable attempt of Lepidus, and was calculated to rouse the people from the apathy with which they beheld proceedings that were likely to terminate in the total subversion of the government. The third harangue was delivered by the",
+   "c2s1": "tribune Licinius. It was an effort of that demagogue to depress the patrician and raise the tribunitian power; for which purpose he alternately flatters the people and reviles the senate. The oration of Marcus Cotta is unquestionably a fine one. He addressed it to the people, during the period of his consulship, in order to calm their minds and allay their resentment at the bad success of public affairs; which, without any blame on his part, had lately, in many respects, been conducted to an unprosperous issue. Of the two letters which are extant, the one is from Pompey to the senate, complaining in very strong terms of the deficiency in the supplies for the army which he commanded in Spain against Sertorius; the other is supposed to be addressed from Mithradates to Arsaces, king of Parthia, and to be written when the affairs of the former monarch were proceeding unsuccessfully. It exhorts him, nevertheless, with great eloquence and",
+   "c2s2": "power of argument, to join him in an alliance against the Romans: for this purpose, it places in a strong point of view their unprincipled policy and ambitious desire of universal empire: all which could not, without this device of an imaginary letter by a foe, have been so well urged by a national historian. It concludes with showing the extreme danger which the Parthians would incur from the hostility of the Romans, should they succeed in finally subjugating Pontus and Armenia. The only other fragment of any length, is the description of a splendid entertainment given to Metellus on his return, after a year’s absence from his government of Farther Spain. It appears, from several other fragments, that Sallust had introduced, on occasion of the Mithradatic war, a geographical account of the shores and countries bordering on the Euxine, in the same manner as he enters into a",
+   "c2s3": "topographical description of Africa in his history of the Jugurthine War. This part of his work has been much applauded by ancient writers for exactness and liveliness, and is frequently referred to, as the highest authority, by Strabo, Pomponius Mela, and other geographers. Besides his historical works, there exist two political discourses, concerning the administration of the government, in the form of letters to Julius Cæsar, which have generally, though not on sufficient grounds, been attributed to the pen of Sallust. The best editions of Sallust are, that of Cortius, ''Lips.'', 1742, 4to; that of Havercamp, ''Amst.'', 1742, 4to, 2 vols.; that of Burnouf, ''Paris'', 1821, 8vo; that of Gerlach, ''Basil.'', 1823, ''seqq.'', 3 vols. 4to; and that of Frotscher, ''Lips.'', 1823–30, 2 vols. 8vo. (''Dunlop’s Roman Literature'', vol. 2, p. 143, ''seqq.'')\n\n{{sc|Salmăcis}}, a fountain near Halicarnassus in Caria, which was fabled to render effeminate all who drank of its waters. It was here that Hermaphroditus, ac-",
+   "c2s4": "cording to the poets, underwent his strange metamorphosis. The fountain was situate at the foot of a rock, and on the summit of this rock was a very strong castle, which a Persian garrison long held against Alexander. (''Arrian'', ''Exp. Al.'', 1, 24.)\n\n{{sc|Salmantĭca}}, a city of Hispania, in the northeastern angle of Lusitania. It is very probably the same with the Elmantica of Polybius (3, 14) and the Hermandica of Livy (21, 5), which Hannibal took in his expedition against the Vaccæi. It is now ''Salamanca''. (''Mannert'', vol. 1, p. 348.)\n\n{{sc|Salmōne}}, a city of Elis, of great antiquity, northwest of Olmypia. It is said to have been founded by Salmoneus. (''Apollod.'', 1, 9, 7.—''Strabo'', 356.)\n\n{{sc|Salmoneus}}, a king of Elis, son of Æolus and Enarete, who married Alcidice, by whom he had Tyro. He wished to be called a god, and to receive divine honours from his subjects; and, therefore, to imitate the thunder, he used to drive his chariot over",
+   "c2s5": "a brazen bridge, and darted burning torches on every side, as if to imitate the lightning. This impiety provoked Jupiter. Salmoneus was struck with a thun-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [
+   [
+    464,
+    4339,
+    590,
+    4393
+   ]
+  ],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    5
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 34,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14936,
+    "output_tokens": 3081,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SALLUSTIUS.||SAL}}</noinclude>length of the history; but the preliminary essay they contain on the degradation of Roman manners and decline of virtue, is not an unsuitable introduction to the conspiracy, as it was this corruption of morals which gave birth to it, and bestowed on it a chance of success. The preface to the Jugurthine War has much less relation to the subject which it is intended to introduce. The author discourses at large on his favourite topic, the superiority of mental endowments over corporeal advantages, and the beauty of virtue and genius. He contrasts a life of listless indolence with one of honourable activity; and finally descants on the task of the historian as a suitable exercise for the highest faculties of the mind. Besides the Conspiracy of Catiline and the Jugurthine War, which have been preserved entire, and from which our estimate of the merits of Sallust must be chiefly formed, he was the author of a civil and military history of the republic, in five books, entitled ''Historia rerum in Republica Romana Gestarum''. This work was the mature fruit of the genius of Sallust, having been the last he composed. and is inscribed to Lucullus, the son of the celebrated commander of that name. It included, properly speaking, only a period of thirteen years, extending from the resignation of the dictatorship by Sylla till the promulgation of the Manilian Law, by which Pompey was invested with authority equal to that which Sylla had relinquished; and obtained, with unlimited power in the East, the command of the army destined to act against Mithradates. This period, though short, comprehends some of the most interesting and luminous points which appear in the Roman annals. During this interval, and almost at the same moment, the republic was attacked in the East by the most powerful and enterprising of the monarchs with whom it had yet waged war; in the West by one of the most skilful of its own generals; and in the bosom of Italy by its gladiators and slaves. The work was also introduced by two discourses, the one presenting a picture of the government and manners of the Romans, from the origin of their city to the commencment of the civil wars; the other containing a general view of the dissensions of Marius and Sylla; so that the whole book may be considered as connecting the termination of the Jugurthine War and the breaking out of Catiline’s conspiracy. The loss of this valuable production is the more to be regretted, as all the accounts of Roman history which have been written are defective during the interesting period it comprehended. Nearly seven hundred fragments belonging to it have been amassed, from scholiasts and grammarians, by De Brosses, the French translator of Sallust; but they are so short and unconnected that they merely serve as landmarks, from which we may conjecture what subjects were treated of and what events recorded. The only parts of the history which have been preserved in any degree entire, are four orations and two letters. The first is an oration pronounced against Sylla by the turbulent M. Æmilius Lepidus, who, as is well known, being desirous, at the expiration of his year, to be appointed a second time consul, excited for that purpose a civil war, and rendered himself master of great part of Italy. His speech, which was preparatory to these designs, was delivered after Sylla had abdicated the dictatorship, but was still supposed to retain great influence at Rome. He is accordingly treated as being still the tyrant of the state; and the people are exhorted to throw off the yoke completely, and to follow the speaker to the bold assertion of their liberties. The second oration is that of Lucius Philippus, which is an invective against the treasonable attempt of Lepidus, and was calculated to rouse the people from the apathy with which they beheld proceedings that were likely to terminate in the total subversion of the government. The third harangue was delivered by the tribune Licinius. It was an effort of that demagogue to depress the patrician and raise the tribunitian power; for which purpose he alternately flatters the people and reviles the senate. The oration of Marcus Cotta is unquestionably a fine one. He addressed it to the people, during the period of his consulship, in order to calm their minds and allay their resentment at the bad success of public affairs; which, without any blame on his part, had lately, in many respects, been conducted to an unprosperous issue. Of the two letters which are extant, the one is from Pompey to the senate, complaining in very strong terms of the deficiency in the supplies for the army which he commanded in Spain against Sertorius; the other is supposed to be addressed from Mithradates to Arsaces, king of Parthia, and to be written when the affairs of the former monarch were proceeding unsuccessfully. It exhorts him, nevertheless, with great eloquence and power of argument, to join him in an alliance against the Romans: for this purpose, it places in a strong point of view their unprincipled policy and ambitious desire of universal empire: all which could not, without this device of an imaginary letter by a foe, have been so well urged by a national historian. It concludes with showing the extreme danger which the Parthians would incur from the hostility of the Romans, should they succeed in finally subjugating Pontus and Armenia. The only other fragment of any length, is the description of a splendid entertainment given to Metellus on his return, after a year’s absence from his government of Farther Spain. It appears, from several other fragments, that Sallust had introduced, on occasion of the Mithradatic war, a geographical account of the shores and countries bordering on the Euxine, in the same manner as he enters into a topographical description of Africa in his history of the Jugurthine War. This part of his work has been much applauded by ancient writers for exactness and liveliness, and is frequently referred to, as the highest authority, by Strabo, Pomponius Mela, and other geographers. Besides his historical works, there exist two political discourses, concerning the administration of the government, in the form of letters to Julius Cæsar, which have generally, though not on sufficient grounds, been attributed to the pen of Sallust. The best editions of Sallust are, that of Cortius, ''Lips.'', 1742, 4to; that of Havercamp, ''Amst.'', 1742, 4to, 2 vols.; that of Burnouf, ''Paris'', 1821, 8vo; that of Gerlach, ''Basil.'', 1823, ''seqq.'', 3 vols. 4to; and that of Frotscher, ''Lips.'', 1823–30, 2 vols. 8vo. (''Dunlop’s Roman Literature'', vol. 2, p. 143, ''seqq.'')\n\n{{sc|Salmăcis}}, a fountain near Halicarnassus in Caria, which was fabled to render effeminate all who drank of its waters. It was here that Hermaphroditus, according to the poets, underwent his strange metamorphosis. The fountain was situate at the foot of a rock, and on the summit of this rock was a very strong castle, which a Persian garrison long held against Alexander. (''Arrian'', ''Exp. Al.'', 1, 24.)\n\n{{sc|Salmantĭca}}, a city of Hispania, in the northeastern angle of Lusitania. It is very probably the same with the Elmantica of Polybius (3, 14) and the Hermandica of Livy (21, 5), which Hannibal took in his expedition against the Vaccæi. It is now ''Salamanca''. (''Mannert'', vol. 1, p. 348.)\n\n{{sc|Salmōne}}, a city of Elis, of great antiquity, northwest of Olmypia. It is said to have been founded by Salmoneus. (''Apollod.'', 1, 9, 7.—''Strabo'', 356.)\n\n{{sc|Salmoneus}}, a king of Elis, son of Æolus and Enarete, who married Alcidice, by whom he had Tyro. He wished to be called a god, and to receive divine honours from his subjects; and, therefore, to imitate the thunder, he used to drive his chariot over a brazen bridge, and darted burning torches on every side, as if to imitate the lightning. This impiety provoked Jupiter. Salmoneus was struck with a thun-<noinclude><references/></noinclude>"
+}

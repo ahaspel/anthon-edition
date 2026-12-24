@@ -1,0 +1,179 @@
+{
+ "volume": 1,
+ "page_number": 1285,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1284",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1284",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1385,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2613,
+     220
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     219,
+     1402,
+     1271
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1271,
+     1407,
+     2345
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2345,
+     1411,
+     3364
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3364,
+     1416,
+     4370
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1393,
+     220,
+     2613,
+     1275
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1394,
+     1275,
+     2613,
+     1597
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1396,
+     1597,
+     2613,
+     2508
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1399,
+     2508,
+     2613,
+     3578
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1404,
+     3578,
+     2613,
+     4370
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|STRABO.||STR}}",
+   "c1s1": "them than Eratosthenes had, who himself derived his own information from the historians of Alexander. For the dimensions of the country he cites Bæton and Diognetes. His authorities for the description of Persia Proper (or Persis) are Eratosthenes and Polyclitus: his account of Persepolis and Pasargada is borrowed from Aristobulus, and is found also in Arrian. In speaking of the worship of fire, he gives us to understand that he has been an eyewitness of the ceremony, since he remarks that Cappadocia, a province over which he had travelled, contained many Magi, or worshippers of fire (πύραιθοι). The remainder of his account of Persian manners is taken from Herodotus and Xenophon.—The ''sixteenth book'' terminates the account of Asia: it contains a description of Assyria, a name under which Strabo, besides Adiabene, comprehends also Babylonia and Mesopotamia; to this succeeds an account of Syria, together with Phœnicia and Palestine; and last of all comes Arabia.",
+   "c1s2": "The description of Aturia, or the Assyrian province in which was situate the city of Ninus, is taken from an historian of Alexander, who, together with Herodotus, Polyclitus, and Eratosthenes, has also been his authority for Babylonia. What he states concerning the Parthian empire is probably taken from Posidonius; for mention is made, in the course of it, of the war waged by Pompey against Tigranes. The account which he gives of the stone dikes, by which the Assyrians had fettered the navigation of the Tigris, is found also in Arrian, and appears to have been borrowed from Aristobulus and Nearchus. The picture of Babylonian manners is traced after the original drawn by Herodotus, and also after that of Posidonius. Strabo had travelled in Syria, and therefore speaks of it as an eyewitness. He gives the distances according to Eratosthenes and Artemidorus; in the history of the Seleucidæ he follows Posidonius. We find here a remarkable passage respecting Moses and the Jews, taken from some author who wrote after the",
+   "c1s3": "capture of Jerusalem by Pompey.—What Strabo mentions under the head of Arabia is taken from Eratosthenes, with the exception of the account that is given of the western part of the country; this appears to have been drawn from Artemidorus, who had himself copied it from Agatharchidas. The book concludes with accounts derived by Strabo from conversations with travellers, particularly with the Stoic philosopher, Athenodorus of Tarsus, the friend and preceptor of Augustus, who had visited Petra, the chief city of the Nabathæi, and in company with Ælius Gallus, with whom Strabo became acquainted in Egypt.—The ''seventeenth'' and ''last book'' comprehends Egypt, Ethiopia, and Libya, which we call Africa, and which comprised under the name of Libya the countries of Cyrenaïca, Mauritania, and the territories of Carthage. The division of the Roman empire into provinces terminates the work. What Strabo relates concerning the Nile is obtained from Eratosthenes, Eudoxus, and Ariston.",
+   "c1s4": "Strabo, moreover, was personally acquainted with the course of the stream as far as the Cataracts. His account of the Ptolemies is based upon the testimony of Polybius, and in part, very probably, upon his continuator, Posidonius. In the narrative of Alexander’s march across the desert to the oracle of Ammon, Strabo follows Callisthenes and the other companions of the prince. The recital of Petronius, who, during the reign of Augustus, carried on war against the Ethiopians, the work of Agatharchidas, and the history of Herodotus, are the sources whence he draws his materials for an account of the countries lying to the south of Egypt. With regard to Libya, and particularly the Oases and the temple of Ammon, he takes Eratosthenes for his guide, and for the distances, Artemidorus; while for the historical portion, Posidonius, in all likelihood, served as authority. He cites also Timosthenes and Iphicrates, writers otherwise un-",
+   "c2s1": "known, who had treated of the botany of Libya. Although, in treating of Mauritania, he makes mention of the two Jubas, he does not seem to have been acquainted with the work of the younger on Africa; for, had he known it, he would certainly have furnished us with many interesting selections relative to the interior of the country.—There exists an abridgment or Chrestomathy of the entire work of Strabo, made subsequently to A.D. 980, by which the text of the main work has often been corrected, the latter having come to us in a very corrupt state. Besides the Chrestomathy, several collections of extracts from Strabo have reached our time: they are still in manuscript, and to be found in European libraries. By the help of these, the text of the large work might be still farther corrected.—Strabo wrote also an historical work, a continuation of Polybius, which he himself cites under the title of Ὑπομνήματα ἱστορικά (''Historical Memoirs''). These memoirs were carried down a little farther, it would",
+   "c2s2": "seem, than the continuation of the same historian made by Posidonius; for it appears from Plutarch that the death of Cæsar was mentioned in them.—Among the most useful editions of Strabo may be mentioned that of Casaubon, ''Genev.'', 1587, fol., reprinted at Paris by Morel, after the death of Casaubon, 1620, fol.; that of",
+   "c2s3": "Almeloveen, ''Amst.'', 1708, fol., which is a reprint of Casaubon’s, enriched with notes from various scholars; that of Siebenkees, continued by Tzschucke, and after him by Friedemann, but never completed, ''Lips.'', 1796–1818, 7 vols. 8vo; and that of Coray, Paris, 1816–19, 4 vols. 8vo. This last contains the best Greek text: it has no Latin version, but is accompanied by an excellent commentary and several tables. The Oxford edition of Strabo, by Falconer, 1507, 2 vols. fol., is a beautiful specimen of typography, but a very unfortunate model of accurate scholarship: it is noted also for having given rise to an angry controversy between the Edinburgh Review and some of the scholars of England.—The French translation of Strabo, undertaken at the command of government, and executed by Du Theil and Coray, enjoys a high reputation. The translation, with the critical and histori-",
+   "c2s4": "cal notes, was assigned to the two scholars just named; and M. Gossellin had charge of the formation of the maps and the geographical illustrations. It appeared during 1805–20, and is in 5 vols. 4to. An able review of it is given in the London Quarterly, vol. 5, p. 273, ''seqq''. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 278, ''seqq'' )\n\n{{sc|Strato}}, I. a philosopher of Lampsacus, disciple and successor in the school of Theophrastus, or the peripatetic school, of which he took charge B.C. 286, and who continued over it for eighteen years, with a high reputation for learning and eloquence. Ptolemy Philadelphus made him his preceptor, and repaid his services with a royal present of eighty talents. In his opinion concerning matter, Strato departed essentially from the system both of Plato and Aristotle, and he is said to have nearly approached that system of atheism which excludes the deity from the formation of the world. Cicero states that this philosopher conceived all Divine power to be seated in nature,",
+   "c2s5": "which possesses the causes of production, increase, and diminution, but is wholly destitute of sensation and figure. He taught, also, that the seat of the soul is in the middle of the brain, and that it only acts by means of the senses. (''Enfield’s History of Philosophy'', vol. 1, p. 295, ''seq.'')—II. A physician of Berytus, a pupil of Erasistratus, and, like him, a determined enemy to bleeding. He became the head of a school. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 408.)—III. A licentious poet, a native of Sardis. Many epi grams of his are preserved in the Greek Anthology (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 56.)\n\n{{sc|Straton}}. ''Vid.'' Strato.\n\n{{sc|Stratonīce}}, wife of Antiochus I. (Soter), king of"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 15285,
+    "output_tokens": 3702,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|STRABO.||STR}}</noinclude>them than Eratosthenes had, who himself derived his own information from the historians of Alexander. For the dimensions of the country he cites Bæton and Diognetes. His authorities for the description of Persia Proper (or Persis) are Eratosthenes and Polyclitus: his account of Persepolis and Pasargada is borrowed from Aristobulus, and is found also in Arrian. In speaking of the worship of fire, he gives us to understand that he has been an eyewitness of the ceremony, since he remarks that Cappadocia, a province over which he had travelled, contained many Magi, or worshippers of fire (πύραιθοι). The remainder of his account of Persian manners is taken from Herodotus and Xenophon.—The ''sixteenth book'' terminates the account of Asia: it contains a description of Assyria, a name under which Strabo, besides Adiabene, comprehends also Babylonia and Mesopotamia; to this succeeds an account of Syria, together with Phœnicia and Palestine; and last of all comes Arabia. The description of Aturia, or the Assyrian province in which was situate the city of Ninus, is taken from an historian of Alexander, who, together with Herodotus, Polyclitus, and Eratosthenes, has also been his authority for Babylonia. What he states concerning the Parthian empire is probably taken from Posidonius; for mention is made, in the course of it, of the war waged by Pompey against Tigranes. The account which he gives of the stone dikes, by which the Assyrians had fettered the navigation of the Tigris, is found also in Arrian, and appears to have been borrowed from Aristobulus and Nearchus. The picture of Babylonian manners is traced after the original drawn by Herodotus, and also after that of Posidonius. Strabo had travelled in Syria, and therefore speaks of it as an eyewitness. He gives the distances according to Eratosthenes and Artemidorus; in the history of the Seleucidæ he follows Posidonius. We find here a remarkable passage respecting Moses and the Jews, taken from some author who wrote after the capture of Jerusalem by Pompey.—What Strabo mentions under the head of Arabia is taken from Eratosthenes, with the exception of the account that is given of the western part of the country; this appears to have been drawn from Artemidorus, who had himself copied it from Agatharchidas. The book concludes with accounts derived by Strabo from conversations with travellers, particularly with the Stoic philosopher, Athenodorus of Tarsus, the friend and preceptor of Augustus, who had visited Petra, the chief city of the Nabathæi, and in company with Ælius Gallus, with whom Strabo became acquainted in Egypt.—The ''seventeenth'' and ''last book'' comprehends Egypt, Ethiopia, and Libya, which we call Africa, and which comprised under the name of Libya the countries of Cyrenaïca, Mauritania, and the territories of Carthage. The division of the Roman empire into provinces terminates the work. What Strabo relates concerning the Nile is obtained from Eratosthenes, Eudoxus, and Ariston. Strabo, moreover, was personally acquainted with the course of the stream as far as the Cataracts. His account of the Ptolemies is based upon the testimony of Polybius, and in part, very probably, upon his continuator, Posidonius. In the narrative of Alexander’s march across the desert to the oracle of Ammon, Strabo follows Callisthenes and the other companions of the prince. The recital of Petronius, who, during the reign of Augustus, carried on war against the Ethiopians, the work of Agatharchidas, and the history of Herodotus, are the sources whence he draws his materials for an account of the countries lying to the south of Egypt. With regard to Libya, and particularly the Oases and the temple of Ammon, he takes Eratosthenes for his guide, and for the distances, Artemidorus; while for the historical portion, Posidonius, in all likelihood, served as authority. He cites also Timosthenes and Iphicrates, writers otherwise unknown, who had treated of the botany of Libya. Although, in treating of Mauritania, he makes mention of the two Jubas, he does not seem to have been acquainted with the work of the younger on Africa; for, had he known it, he would certainly have furnished us with many interesting selections relative to the interior of the country.—There exists an abridgment or Chrestomathy of the entire work of Strabo, made subsequently to A.D. 980, by which the text of the main work has often been corrected, the latter having come to us in a very corrupt state. Besides the Chrestomathy, several collections of extracts from Strabo have reached our time: they are still in manuscript, and to be found in European libraries. By the help of these, the text of the large work might be still farther corrected.—Strabo wrote also an historical work, a continuation of Polybius, which he himself cites under the title of Ὑπομνήματα ἱστορικά (''Historical Memoirs''). These memoirs were carried down a little farther, it would seem, than the continuation of the same historian made by Posidonius; for it appears from Plutarch that the death of Cæsar was mentioned in them.—Among the most useful editions of Strabo may be mentioned that of Casaubon, ''Genev.'', 1587, fol., reprinted at Paris by Morel, after the death of Casaubon, 1620, fol.; that of Almeloveen, ''Amst.'', 1708, fol., which is a reprint of Casaubon’s, enriched with notes from various scholars; that of Siebenkees, continued by Tzschucke, and after him by Friedemann, but never completed, ''Lips.'', 1796–1818, 7 vols. 8vo; and that of Coray, Paris, 1816–19, 4 vols. 8vo. This last contains the best Greek text: it has no Latin version, but is accompanied by an excellent commentary and several tables. The Oxford edition of Strabo, by Falconer, 1507, 2 vols. fol., is a beautiful specimen of typography, but a very unfortunate model of accurate scholarship: it is noted also for having given rise to an angry controversy between the Edinburgh Review and some of the scholars of England.—The French translation of Strabo, undertaken at the command of government, and executed by Du Theil and Coray, enjoys a high reputation. The translation, with the critical and historical notes, was assigned to the two scholars just named; and M. Gossellin had charge of the formation of the maps and the geographical illustrations. It appeared during 1805–20, and is in 5 vols. 4to. An able review of it is given in the London Quarterly, vol. 5, p. 273, ''seqq''. (''Schöll'', ''Hist. Lit. Gr.'', vol. 5, p. 278, ''seqq'' )\n\n{{sc|Strato}}, I. a philosopher of Lampsacus, disciple and successor in the school of Theophrastus, or the peripatetic school, of which he took charge B.C. 286, and who continued over it for eighteen years, with a high reputation for learning and eloquence. Ptolemy Philadelphus made him his preceptor, and repaid his services with a royal present of eighty talents. In his opinion concerning matter, Strato departed essentially from the system both of Plato and Aristotle, and he is said to have nearly approached that system of atheism which excludes the deity from the formation of the world. Cicero states that this philosopher conceived all Divine power to be seated in nature, which possesses the causes of production, increase, and diminution, but is wholly destitute of sensation and figure. He taught, also, that the seat of the soul is in the middle of the brain, and that it only acts by means of the senses. (''Enfield’s History of Philosophy'', vol. 1, p. 295, ''seq.'')—II. A physician of Berytus, a pupil of Erasistratus, and, like him, a determined enemy to bleeding. He became the head of a school. (''Schöll'', ''Hist. Lit. Gr.'', vol. 3, p. 408.)—III. A licentious poet, a native of Sardis. Many epi grams of his are preserved in the Greek Anthology (''Schöll'', ''Hist. Lit. Gr.'', vol. 4, p. 56.)\n\n{{sc|Straton}}. ''Vid.'' Strato.\n\n{{sc|Stratonīce}}, wife of Antiochus I. (Soter), king of<noinclude><references/></noinclude>"
+}

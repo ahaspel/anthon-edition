@@ -1,0 +1,175 @@
+{
+ "volume": 1,
+ "page_number": 1401,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1400",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1400",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.2,
+  "column_width": 1312,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     5,
+     2527,
+     227
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     220,
+     1327,
+     1170
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1170,
+     1328,
+     2141
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2141,
+     1330,
+     3059
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3059,
+     1333,
+     3968
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3968,
+     1336,
+     4381
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1317,
+     244,
+     2527,
+     1336
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1319,
+     1336,
+     2527,
+     2303
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1320,
+     2303,
+     2527,
+     3376
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1322,
+     3376,
+     2527,
+     4381
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}",
+   "c1s1": "Tales.—It does not seem certain, or even probable, that Virgil went at all to Rome from Naples. It rather appears that he returned to his native country, and to the charge of his paternal farm; and if, as is generally supposed, he intended to describe his own life and character under the person of Tityrus, in the first eclogue, it is evident that he did not visit Rome until after the battle of Philippi, and consequent division of the lands among the soldiery. Some poems which are still extant, as the Culex and Ciris, were at one time believed to have been the fruits of his genius at this early period. We are also told, that, in the warmth of his earliest youth, he had formed the bold design of writing, in imitation of Ennius, a poem on the wars of Rome, but that he was deterred from proceeding by the ruggedness of the ancient Italian names, which wounded the delicacy of his ear. It seems certain, at",
+   "c1s2": "least, that, previous to the composition of his Eclogues, he had made imperfect attempts in the higher departments of heroic poetry. (''Eclog.'', 6, 3.)—The battle of Mutina (''Modena'') was fought in 711 A.U.C., and the triumvirate having been shortly afterward formed, Asinus Pollio was appointed, on the part of Antony, to the command of the district in which the farm of Virgil lay. Pollio, who was a noted extortioner, levied enormous contributions from the inhabitants of the territory intrusted to his care; and, in some instances, when the pecuniary supplies failed, he drove the ancient colonists from their lands, and settled his veterans in their place. He was fond, however, of poetry, and was a generous protector of literary man. The rising genius of Virgil had now begun to manifest itself. His poetic talents and amiable manners recommended him to the favour of Pollio; and, so long as that chief continued in command of the Mantuan district, he was",
+   "c1s3": "relieved from all exaction, and protected in the peaceable possession of his property. Residing constantly in the country, and captivated with the rural beauties of the Idyllia of Theocritus, Virgil early became ambitious of introducing this new species of poetry into his native land; and, accordingly, he seems to have bent his chief endeavours at this time to imitate and rival the sweet Sicilian. The eclogue entitled “''Alexis'',” which is usually placed second in the editions of his works, is supposed to have been his first pastoral production, and to have been written in 711, the year in which Pollio came to assume the military command of the territory where our poet resided. It was quickly followed by the “''Daphnis''” and “''Silenus'',” as also by the “''Palæmon'',” in which he boasts of the favour of Pollio, and expresses his gratitude for the favour that leader had extended to him. But the tranquillity",
+   "c1s4": "he enjoyed under the protection of Pollio was of short duration. Previously to the battle of Philippi, the triumvirs had promised to their soldiers the lands belonging to some of the richest towns in the empire. Augustus returned to Italy in 712, after his victory at Philippi, and found it necessary, in order to satisfy their claims, to commence a division of lands in Italy on a more extensive scale even than he had intended. In that country there were considerable territories which had been originally and legally the patrimony of the state. But extensive tracts of this species of public property had, from time to time, been appropriated by corporations and individuals, who were unwilling to be disturbed in their possessions. Julius Cæsar had set the example of reclaiming these farms and colonizing them with his soldiers. His successor now undertook a similar but more extensive distribution.",
+   "c1s5": "In the middle and south of Italy, however, the lands were chiefly private inheritance, or had been so long retained by individuals that a claim had been acquired to them by length of possession; but in the north of Italy they were for the most part public property, on which colonists had been more recently settled. These were the lands first assigned to the soldiers; and the",
+   "c2s1": "district to the north of the Po was, in consequence, chiefly affected by the partition. Cremona had, unfortunately, espoused the cause of Brutus, and thus peculiarly incurred the vengeance of the victorious party. But as its territory was not found adequate to contain the veteran soldiers of the triumvirs, among whom it had been divided, the deficiency was supplied from the neighbouring district of Mantua, in which the farm of Virgil lay. The discontent which this oppressive measure created in Italy, being augmented by the artifices of Fulvia and Lucius Antony, the wife and brother of the triumvir, gave rise to the war which terminated favourably for Augustus with the capture of Perugia. Pollio, being a zealous partisan of Antony, and supporting the party of his brother and Fulvia, who unsuccessfully opposed the division of the lands, had it probably no longer in his power to protect Virgil from the aggressions of the soldiers. He was dispossessed under circumstances of peculiar violence, and which even threatened dan-",
+   "c2s2": "ger to his personal safety; being compelled on one occasion to escape the fury of the centurion Arrius by swimming over the Mincius. He had the good fortune, however, to obtain the favour of Alphenus Varus, with whom he had studied philosophy at Naples, under Syro the Epicurean, and who now either succeeded Pollio in the command of the district, or was appointed by Augustus to superintend in that quarter the division of the lands. Under his protection Virgil twice repaired to Rome, where he was received, not only by Mæcenas, but by Augustus himself, from whom he procured the restoration of the patrimony of which he had been deprived. This happened in the commencement of the year 714; and during the course of that season, in gratitude for the favours he had received, he composed his eclogue entitled Tityrus, in which he introduces two shepherds, one of whom laments the distraction of the times, and",
+   "c2s3": "complains of the aggressions of the soldiery, while the other rejoices over the recovery of his farm, and vows ever to honour as a god the youth who had restored it. The remaining eclogues, with the exception, perhaps, of the tenth, called “''Gallus'',” were produced in the course of this and the following year.—Virgil had now spent three years in the composition of pastoral poetry and in constant residence on his farm, except during the two journeys to Rome which he was compelled to undertake for its preservation. In his pastorals, however, though written in his native fields, we do not find many delineations of Mantuan scenery, or very frequent allusions to the Mincius and its borders. His great object was to enrich his native language with a species of poetry unknown in Latium, and, to promote his success, he chose Theocritus as his model. With few attempts at invention, he pretended to little more than the merit of being the first Roman who had imitated the Sicilian poet, and hence he did not hesitate to borrow, not only the sen-",
+   "c2s4": "timents and images, but even the rural descriptions of his master.—The situation of Virgil’s residence was low and humid, and the climate chill at certain seasons of the year. His delicate constitution, and the pulmonary complaint with which he was affected, induced him, about the year 714 or 715, when he had reached the age of thirty, to seek a warmer sky. To this change, it may be conjectured, he was farther instigated by his increasing celebrity and the extension of his poetic fame. His countrymen were captivated by the perfect novelty of pastoral composition, and by the successful boldness with which Virgil had transferred the sweet Sicilian strains to a language which, before his attempt, must have appeared, from its hardness and severity, but little adapted to be a vehicle for the softness of rural description or the delicacy of amorous sentiment, and which had scarcely yet been polished or refined to the susceptibility of such smooth"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ],
+   "2": [
+    0,
+    2
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 10,
+    "input_tokens": 14739,
+    "output_tokens": 2750,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 31670
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|VIRGILIUS.||VIRGILIUS.}}</noinclude>Tales.—It does not seem certain, or even probable, that Virgil went at all to Rome from Naples. It rather appears that he returned to his native country, and to the charge of his paternal farm; and if, as is generally supposed, he intended to describe his own life and character under the person of Tityrus, in the first eclogue, it is evident that he did not visit Rome until after the battle of Philippi, and consequent division of the lands among the soldiery. Some poems which are still extant, as the Culex and Ciris, were at one time believed to have been the fruits of his genius at this early period. We are also told, that, in the warmth of his earliest youth, he had formed the bold design of writing, in imitation of Ennius, a poem on the wars of Rome, but that he was deterred from proceeding by the ruggedness of the ancient Italian names, which wounded the delicacy of his ear. It seems certain, at least, that, previous to the composition of his Eclogues, he had made imperfect attempts in the higher departments of heroic poetry. (''Eclog.'', 6, 3.)—The battle of Mutina (''Modena'') was fought in 711 A.U.C., and the triumvirate having been shortly afterward formed, Asinus Pollio was appointed, on the part of Antony, to the command of the district in which the farm of Virgil lay. Pollio, who was a noted extortioner, levied enormous contributions from the inhabitants of the territory intrusted to his care; and, in some instances, when the pecuniary supplies failed, he drove the ancient colonists from their lands, and settled his veterans in their place. He was fond, however, of poetry, and was a generous protector of literary man. The rising genius of Virgil had now begun to manifest itself. His poetic talents and amiable manners recommended him to the favour of Pollio; and, so long as that chief continued in command of the Mantuan district, he was relieved from all exaction, and protected in the peaceable possession of his property. Residing constantly in the country, and captivated with the rural beauties of the Idyllia of Theocritus, Virgil early became ambitious of introducing this new species of poetry into his native land; and, accordingly, he seems to have bent his chief endeavours at this time to imitate and rival the sweet Sicilian. The eclogue entitled “''Alexis'',” which is usually placed second in the editions of his works, is supposed to have been his first pastoral production, and to have been written in 711, the year in which Pollio came to assume the military command of the territory where our poet resided. It was quickly followed by the “''Daphnis''” and “''Silenus'',” as also by the “''Palæmon'',” in which he boasts of the favour of Pollio, and expresses his gratitude for the favour that leader had extended to him. But the tranquillity he enjoyed under the protection of Pollio was of short duration. Previously to the battle of Philippi, the triumvirs had promised to their soldiers the lands belonging to some of the richest towns in the empire. Augustus returned to Italy in 712, after his victory at Philippi, and found it necessary, in order to satisfy their claims, to commence a division of lands in Italy on a more extensive scale even than he had intended. In that country there were considerable territories which had been originally and legally the patrimony of the state. But extensive tracts of this species of public property had, from time to time, been appropriated by corporations and individuals, who were unwilling to be disturbed in their possessions. Julius Cæsar had set the example of reclaiming these farms and colonizing them with his soldiers. His successor now undertook a similar but more extensive distribution. In the middle and south of Italy, however, the lands were chiefly private inheritance, or had been so long retained by individuals that a claim had been acquired to them by length of possession; but in the north of Italy they were for the most part public property, on which colonists had been more recently settled. These were the lands first assigned to the soldiers; and the district to the north of the Po was, in consequence, chiefly affected by the partition. Cremona had, unfortunately, espoused the cause of Brutus, and thus peculiarly incurred the vengeance of the victorious party. But as its territory was not found adequate to contain the veteran soldiers of the triumvirs, among whom it had been divided, the deficiency was supplied from the neighbouring district of Mantua, in which the farm of Virgil lay. The discontent which this oppressive measure created in Italy, being augmented by the artifices of Fulvia and Lucius Antony, the wife and brother of the triumvir, gave rise to the war which terminated favourably for Augustus with the capture of Perugia. Pollio, being a zealous partisan of Antony, and supporting the party of his brother and Fulvia, who unsuccessfully opposed the division of the lands, had it probably no longer in his power to protect Virgil from the aggressions of the soldiers. He was dispossessed under circumstances of peculiar violence, and which even threatened danger to his personal safety; being compelled on one occasion to escape the fury of the centurion Arrius by swimming over the Mincius. He had the good fortune, however, to obtain the favour of Alphenus Varus, with whom he had studied philosophy at Naples, under Syro the Epicurean, and who now either succeeded Pollio in the command of the district, or was appointed by Augustus to superintend in that quarter the division of the lands. Under his protection Virgil twice repaired to Rome, where he was received, not only by Mæcenas, but by Augustus himself, from whom he procured the restoration of the patrimony of which he had been deprived. This happened in the commencement of the year 714; and during the course of that season, in gratitude for the favours he had received, he composed his eclogue entitled Tityrus, in which he introduces two shepherds, one of whom laments the distraction of the times, and complains of the aggressions of the soldiery, while the other rejoices over the recovery of his farm, and vows ever to honour as a god the youth who had restored it. The remaining eclogues, with the exception, perhaps, of the tenth, called “''Gallus'',” were produced in the course of this and the following year.—Virgil had now spent three years in the composition of pastoral poetry and in constant residence on his farm, except during the two journeys to Rome which he was compelled to undertake for its preservation. In his pastorals, however, though written in his native fields, we do not find many delineations of Mantuan scenery, or very frequent allusions to the Mincius and its borders. His great object was to enrich his native language with a species of poetry unknown in Latium, and, to promote his success, he chose Theocritus as his model. With few attempts at invention, he pretended to little more than the merit of being the first Roman who had imitated the Sicilian poet, and hence he did not hesitate to borrow, not only the sentiments and images, but even the rural descriptions of his master.—The situation of Virgil’s residence was low and humid, and the climate chill at certain seasons of the year. His delicate constitution, and the pulmonary complaint with which he was affected, induced him, about the year 714 or 715, when he had reached the age of thirty, to seek a warmer sky. To this change, it may be conjectured, he was farther instigated by his increasing celebrity and the extension of his poetic fame. His countrymen were captivated by the perfect novelty of pastoral composition, and by the successful boldness with which Virgil had transferred the sweet Sicilian strains to a language which, before his attempt, must have appeared, from its hardness and severity, but little adapted to be a vehicle for the softness of rural description or the delicacy of amorous sentiment, and which had scarcely yet been polished or refined to the susceptibility of such smooth<noinclude><references/></noinclude>"
+}

@@ -1,0 +1,187 @@
+{
+ "volume": 1,
+ "page_number": 1286,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1285",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1285",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1428,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     87,
+     0,
+     2712,
+     200
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     87,
+     200,
+     1310,
+     652
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     87,
+     652,
+     1308,
+     1358
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     87,
+     1358,
+     1305,
+     2441
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     87,
+     2441,
+     1301,
+     3350
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     87,
+     3350,
+     1304,
+     4377
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1299,
+     198,
+     2712,
+     1085
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1292,
+     1085,
+     2712,
+     2115
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1291,
+     2115,
+     2712,
+     3187
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1292,
+     3187,
+     2712,
+     3785
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1294,
+     3785,
+     2712,
+     4377
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|STR||STY}}",
+   "c1s1": "Syria, and previously the wife of Seleucus. (Consult remarks at the commencement of the article Antiochus.)\n\n{{sc|Stratonicēa}}, I. a city of Caria, between Alabanda and Atlinda, and one of the three most important cities in the interior of the country. It was founded and fortified by Antiochus Soter, and called after his wife Stratonice. The modern ''Eskihissar'' marks the",
+   "c1s2": "ancient site. It would seem from Stephanus of Byzantium (''s. v.'' Ἑκατησία), that an earlier city called Irdias, and also Hecatesia and Chrysaoris, occupied the spot where Stratonicea was afterward founded. In consequence of some restorations by Hadrian, this latter city received the name of Hadrianopolis, but did not long retain it. (''Hierocl.''—''Strabo'', 660.—''Polyb.'', 30, 19.—''Plin.'', 5, 29.) Ptolemy gives the name of the place as Stratonīce. (''Leake’s Tour'', p. 235.—''Chishull'', ''Antiq. Asiat.'', p. 155.)—II. A city near Mount Taurus, called ''Stratonicea ad Taurum'' (Στρατονίκεια ἡ πρὸς τῷ Ταύρῳ), to distinguish it from the former. (''Strabo'', ''l. c.'')",
+   "c1s3": "¶\n{{sc|Stratonis Turris}}, a city of Judæa, afterward called Cæsarea by Herod, in honour of Augustus. (''Vid.'' Cæsarea.)\n\n{{sc|Strongy̆le}}, one of the ''Lipari'' isles, or the first of the Æoliæ Insulæ to the northeast. It was called Strongyle (Στρογγύλη) by the Greeks on account of its ''round'' figure, whence, by corruption, the modern name ''Stromboli.'' It is celebrated for its extraordinary volcano, which is the only one known whose eruptions are continued and uninterrupted. The island is, in fact, merely a single mountain, whose base is about nine miles in circumference. The crater is supposed to have been anciently situated on the summit of the mountain; it is now on the side. From various testimonies collected by Spallanzani, he concludes that the volcano has burned for more than a century where it now does, without any sensible change in its situation. The same writer is of opinion that the material origin and increase of Stromboli is to be attributed to porphyry, which, melted by subterraneous confla-",
+   "c1s4": "gations, and rarefied by elastic gaseous substances, arose from the bottom of the sea, and, extending itself on the sides in lava and scoriæ, has formed an island of its present size. The earliest eruptions of Stromboli, authenticated by historical accounts, are prior to the Christian era by about 290 years, the date of the reign of Agathocles of Syracuse. (''Schol. ad Apoll. Rhod.'', 4, 761.) It burned, likewise, in the time of Augustus and Tiberius. After this latter period, a long succession of ages ensued, during which, from the want of historical documents, we are ignorant of the state of Stromboli. In the seventeenth century we again know that it ejected fire, which it has continued to do to the present time. The ancients made this island the residence of Æolus, monarch of the winds; and Pliny gives us the germe of the whole fable when he states that the inhabitants could tell three",
+   "c1s5": "days beforehand, from the smoke of the volcano, what winds were going to blow. (''Plin.'', 3, 8.)—Strongyle was inhabited as early as the days of Thucydides. About twenty-five years ago, ''Stromboli'' did not contain more than two hundred inhabitants; but at present more than two thousand are collected in a single town. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 465.—''Malte-Brun'', vol. 7, p. 750.)\n\n{{sc|Strophădes}}, small islands off the coast of Elis, in the Ionian Sea. They were two in number, and, according to Strabo, belonged to the territory of Cyparissa. (''Strab.'', 359.) They were first called Plotæ, but took their name of Strophades from the circumstance of Zetes and Calaïs, the sons of Boreas, having ''returned'' from thence (στρέφω, “''to turn''”) after they had driven the Harpies thither from the table of Phineus. (''Apoll. Rhod.'', 2, 295.) According to the scholiast, however, the islands were so called because the",
+   "c2s1": "sons of Boreas ''turned'' to Jupiter Ænesius, whose altar stood on a promontory of Cephallenia, and supplicated him for aid to overtake the Harpies. (''Heyne, ad Apollod.'', 1, 7, 21.)—These islands are known to navigators at the present day under the name of ''Strivali.'' (''Cramer’s Anc. Greece'', vol. 3, p. 121.)\n\n{{sc|Strophĭus}}, I. a king of Phocis. He married a sister of Agamemnon, by whom he had Pylades, celebrated for his friendship with Orestes. After the murder of Agamemnon by Clytemnestra and Ægisthus, the king of Phocis educated at his own house, with the greatest care, his nephew, whom Electra had secretly removed from the dagger of his mother and her adulterer. (''Pausan.'', 2, 29.—''Hygin.'', ''fab.'', 1, 17.)—II. A son of Pylades by Electra, the sister of Orestes.",
+   "c2s2": "¶\n{{sc|Strymon}}, a large river of Thrace, forming the boundary of that country on the side of Macedonia. (''Scyl.'', ''Peripl.'', p. 27.) It rises in the chain of Mount Scomius, and, after a course of nearly two hundred miles, through the territory of the Pæonians, the Mædi, Sinti, and Edones, which were Thracian tribes, falls into the gulf to which it communicated the name of Strymonicus, now ''Golfo di Contessa.'' (''Strabo'', 331.) Pliny states, that the Strymon had its source in Mount Hæmus, and that it formed seven lakes before it proceeded on its course (4, 10). The Strymon gave its name to a wind which was prevalent in the gulf into which that river discharges itself, and blew with great violence from the north. (''Herod.'', 8, 118.) The Strymon was also celebrated for its eels. (''Antiph.'', ''ap. Athen.'', 7, 54.) According to Lucas, the modern name of this stream is ''Karasou'', or the “''Black River'';” but some maps term it the river of ''Orphano'', from a small town near its mouth. (''Cramer’s Anc. Greece'',",
+   "c2s3": "vol. 1, p. 289.)\n\n{{sc|Stymphālis}}, I. a region of Macedonia, south of Orestis, and annexed to the former country upon the conquest of that kingdom by the Romans. (''Liv.'', 45, 30.)—II. Palus, a lake of Arcadia, near the town of Stymphalus, and once the fabled haunt of birds, thence called Stymphalides. (''Apollod.'', 2, 5, 6.—''Schol. ad Apoll. Rhod.'', 2, 1054.) Pausanias imagines that these came from Arabia, as there existed some of the same name in that country (8, 22). The Stymphalides, confounded by others with the Harpies, are said to feed on human flesh, and were fabled to have been destroyed by Hercules. The Stymphalian lake was supposed to communicate with the Erasinus, a small river of Argolis. (''Herod.'', 6, 76.—''Strabo'', 371.) The Emperor Hadrian caused water to be conveyed from a fountain in the Stymphalian territory to Corinth. (''Cramer’s Ancient Greece'', vol. 3, p. 309.)\n\n{{sc|Stymphālus}}, a town of Arcadia, northeast of Orchomenus, and near the confines of Achaia. In the",
+   "c2s4": "time of Pausanias it was annexed to Argolis by the voluntary choice of its inhabitants; but it was an Arcadian town at the epoch of the Trojan war, having been founded, according to the traditions of the country, long before that period by Stymphalus, a descendant of Arcas. (''Pausan.'', 8, 22.) Its antiquity is also attested by Pindar, who calls it the mother of Arcadia. (''Olymp.'', 6, 167.) The remains of Stymphalus are about an hour to the west-southwest of ''Zaraka'', and stand upon a rocky eminence rising from the northeast side of the lake. (''Cramer’s Anc. Greece'', vol. 3, p.",
+   "c2s5": "309.)\n\n{{sc|Styx}}, I. a daughter of Oceanus and Tethys. She married Pallas, by whom she had Victory, Strength, Luck (Ζῆλος.—''Heyne ad Apollod.'', 1, 2, 4, ''not. crit.''), and Violence. (''Apollod.'', ''l. c.'')—II. A celebrated torrent in Arcadia, which precipitated itself over a rocky height in the vicinity of Nonacris, to join the river Crathis. The waters of the Styx were said to be poisonous, and to possess the property of dissolving metals and other hard substances exposed to their action,"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    4
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15364,
+    "output_tokens": 3801,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|STR||STY}}</noinclude>Syria, and previously the wife of Seleucus. (Consult remarks at the commencement of the article Antiochus.)\n\n{{sc|Stratonicēa}}, I. a city of Caria, between Alabanda and Atlinda, and one of the three most important cities in the interior of the country. It was founded and fortified by Antiochus Soter, and called after his wife Stratonice. The modern ''Eskihissar'' marks the ancient site. It would seem from Stephanus of Byzantium (''s. v.'' Ἑκατησία), that an earlier city called Irdias, and also Hecatesia and Chrysaoris, occupied the spot where Stratonicea was afterward founded. In consequence of some restorations by Hadrian, this latter city received the name of Hadrianopolis, but did not long retain it. (''Hierocl.''—''Strabo'', 660.—''Polyb.'', 30, 19.—''Plin.'', 5, 29.) Ptolemy gives the name of the place as Stratonīce. (''Leake’s Tour'', p. 235.—''Chishull'', ''Antiq. Asiat.'', p. 155.)—II. A city near Mount Taurus, called ''Stratonicea ad Taurum'' (Στρατονίκεια ἡ πρὸς τῷ Ταύρῳ), to distinguish it from the former. (''Strabo'', ''l. c.'')\n\n{{sc|Stratonis Turris}}, a city of Judæa, afterward called Cæsarea by Herod, in honour of Augustus. (''Vid.'' Cæsarea.)\n\n{{sc|Strongy̆le}}, one of the ''Lipari'' isles, or the first of the Æoliæ Insulæ to the northeast. It was called Strongyle (Στρογγύλη) by the Greeks on account of its ''round'' figure, whence, by corruption, the modern name ''Stromboli.'' It is celebrated for its extraordinary volcano, which is the only one known whose eruptions are continued and uninterrupted. The island is, in fact, merely a single mountain, whose base is about nine miles in circumference. The crater is supposed to have been anciently situated on the summit of the mountain; it is now on the side. From various testimonies collected by Spallanzani, he concludes that the volcano has burned for more than a century where it now does, without any sensible change in its situation. The same writer is of opinion that the material origin and increase of Stromboli is to be attributed to porphyry, which, melted by subterraneous conflagations, and rarefied by elastic gaseous substances, arose from the bottom of the sea, and, extending itself on the sides in lava and scoriæ, has formed an island of its present size. The earliest eruptions of Stromboli, authenticated by historical accounts, are prior to the Christian era by about 290 years, the date of the reign of Agathocles of Syracuse. (''Schol. ad Apoll. Rhod.'', 4, 761.) It burned, likewise, in the time of Augustus and Tiberius. After this latter period, a long succession of ages ensued, during which, from the want of historical documents, we are ignorant of the state of Stromboli. In the seventeenth century we again know that it ejected fire, which it has continued to do to the present time. The ancients made this island the residence of Æolus, monarch of the winds; and Pliny gives us the germe of the whole fable when he states that the inhabitants could tell three days beforehand, from the smoke of the volcano, what winds were going to blow. (''Plin.'', 3, 8.)—Strongyle was inhabited as early as the days of Thucydides. About twenty-five years ago, ''Stromboli'' did not contain more than two hundred inhabitants; but at present more than two thousand are collected in a single town. (''Mannert'', ''Geogr.'', vol. 9, pt. 2, p. 465.—''Malte-Brun'', vol. 7, p. 750.)\n\n{{sc|Strophădes}}, small islands off the coast of Elis, in the Ionian Sea. They were two in number, and, according to Strabo, belonged to the territory of Cyparissa. (''Strab.'', 359.) They were first called Plotæ, but took their name of Strophades from the circumstance of Zetes and Calaïs, the sons of Boreas, having ''returned'' from thence (στρέφω, “''to turn''”) after they had driven the Harpies thither from the table of Phineus. (''Apoll. Rhod.'', 2, 295.) According to the scholiast, however, the islands were so called because the sons of Boreas ''turned'' to Jupiter Ænesius, whose altar stood on a promontory of Cephallenia, and supplicated him for aid to overtake the Harpies. (''Heyne, ad Apollod.'', 1, 7, 21.)—These islands are known to navigators at the present day under the name of ''Strivali.'' (''Cramer’s Anc. Greece'', vol. 3, p. 121.)\n\n{{sc|Strophĭus}}, I. a king of Phocis. He married a sister of Agamemnon, by whom he had Pylades, celebrated for his friendship with Orestes. After the murder of Agamemnon by Clytemnestra and Ægisthus, the king of Phocis educated at his own house, with the greatest care, his nephew, whom Electra had secretly removed from the dagger of his mother and her adulterer. (''Pausan.'', 2, 29.—''Hygin.'', ''fab.'', 1, 17.)—II. A son of Pylades by Electra, the sister of Orestes.\n\n{{sc|Strymon}}, a large river of Thrace, forming the boundary of that country on the side of Macedonia. (''Scyl.'', ''Peripl.'', p. 27.) It rises in the chain of Mount Scomius, and, after a course of nearly two hundred miles, through the territory of the Pæonians, the Mædi, Sinti, and Edones, which were Thracian tribes, falls into the gulf to which it communicated the name of Strymonicus, now ''Golfo di Contessa.'' (''Strabo'', 331.) Pliny states, that the Strymon had its source in Mount Hæmus, and that it formed seven lakes before it proceeded on its course (4, 10). The Strymon gave its name to a wind which was prevalent in the gulf into which that river discharges itself, and blew with great violence from the north. (''Herod.'', 8, 118.) The Strymon was also celebrated for its eels. (''Antiph.'', ''ap. Athen.'', 7, 54.) According to Lucas, the modern name of this stream is ''Karasou'', or the “''Black River'';” but some maps term it the river of ''Orphano'', from a small town near its mouth. (''Cramer’s Anc. Greece'', vol. 1, p. 289.)\n\n{{sc|Stymphālis}}, I. a region of Macedonia, south of Orestis, and annexed to the former country upon the conquest of that kingdom by the Romans. (''Liv.'', 45, 30.)—II. Palus, a lake of Arcadia, near the town of Stymphalus, and once the fabled haunt of birds, thence called Stymphalides. (''Apollod.'', 2, 5, 6.—''Schol. ad Apoll. Rhod.'', 2, 1054.) Pausanias imagines that these came from Arabia, as there existed some of the same name in that country (8, 22). The Stymphalides, confounded by others with the Harpies, are said to feed on human flesh, and were fabled to have been destroyed by Hercules. The Stymphalian lake was supposed to communicate with the Erasinus, a small river of Argolis. (''Herod.'', 6, 76.—''Strabo'', 371.) The Emperor Hadrian caused water to be conveyed from a fountain in the Stymphalian territory to Corinth. (''Cramer’s Ancient Greece'', vol. 3, p. 309.)\n\n{{sc|Stymphālus}}, a town of Arcadia, northeast of Orchomenus, and near the confines of Achaia. In the time of Pausanias it was annexed to Argolis by the voluntary choice of its inhabitants; but it was an Arcadian town at the epoch of the Trojan war, having been founded, according to the traditions of the country, long before that period by Stymphalus, a descendant of Arcas. (''Pausan.'', 8, 22.) Its antiquity is also attested by Pindar, who calls it the mother of Arcadia. (''Olymp.'', 6, 167.) The remains of Stymphalus are about an hour to the west-southwest of ''Zaraka'', and stand upon a rocky eminence rising from the northeast side of the lake. (''Cramer’s Anc. Greece'', vol. 3, p. 309.)\n\n{{sc|Styx}}, I. a daughter of Oceanus and Tethys. She married Pallas, by whom she had Victory, Strength, Luck (Ζῆλος.—''Heyne ad Apollod.'', 1, 2, 4, ''not. crit.''), and Violence. (''Apollod.'', ''l. c.'')—II. A celebrated torrent in Arcadia, which precipitated itself over a rocky height in the vicinity of Nonacris, to join the river Crathis. The waters of the Styx were said to be poisonous, and to possess the property of dissolving metals and other hard substances exposed to their action,<noinclude><references/></noinclude>"
+}

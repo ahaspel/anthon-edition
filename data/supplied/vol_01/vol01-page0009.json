@@ -1,0 +1,111 @@
+{
+ "volume": 1,
+ "page_number": 9,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n8",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n8",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 2746,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     2,
+     0,
+     2748,
+     230
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     230,
+     2748,
+     1310
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     1310,
+     2748,
+     2370
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     2370,
+     2748,
+     3421
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     2,
+     3421,
+     2748,
+     4205
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader||PREFACE.|vii}}",
+   "c1s1": "also of persons distinguished in the early history of the Christian Church. The literary biographies, in particular, will, it is conceived, be found both attractive and useful to the student, since we have no work at present in the English language in which a full view is given of Grecian and Roman literature. The sketches of ancient mathematicians, and of other individuals eminent for their attainments in science, will not be found without interest even in our own day. Nor will the medical man depart altogether unrewarded from a perusal of those biographies which treat of persons distinguished of old in the healing art. In the accounts, moreover, that are given of the philosophers and philosophic systems of antiquity, although half-learned sciolists have passed upon these topics so sweeping a sentence of condemnation, much curious information may nevertheless be obtained, and much food for speculation, too, on what the mind can effect by its own unaided powers in relation to subjects that are of the utmost importance to us all. The ecclesiastical biographies will also be found numerous, and, it is hoped, not uninteresting. None of them fall properly, it is true, within the sphere of a Classical Dictionary, yet they could not well have been omitted, since many of the matters discussed in them have reference more immediately to classical times.",
+   "c1s2": "¶\nThe subject of Mythology has supplied, next to that of Ancient Geography, the largest number of articles to the present work. In the treatment of these, it has been the chief aim of the author to lay before the student the most important speculations of the two great schools (the Mystic and anti-Mystic) which now divide the learned of Europe. At the head of the former stands Creuzer, whose elaborate work (''Symbolik und Mythologie der alten Völker'') has reappeared under so attractive a form through the taste and learning of Guigniaut. The champion of the anti-Mystic school appears to be Lobeck, although many eminent names are also marshalled on the same side. It has been the aim of the author to give a fair and impartial view of both systems, although he cannot doubt but that the former will appear to the student by far the more attractive one of the two. In the discussion of mythological topics, very valuable materials have been obtained from the excellent work of Keightley, who deserves the praise of having first laid open to the English reader the stores of German erudition in the department of Mythology. The author will, he trusts, be pardoned for having intruded some theories of his own on several topics of a mythological character, more particularly under the articles ''Amazones'', ''Asi'', ''Io'', ''Odinus'', and ''Orpheus''. It is a difficult matter, in so attractive a field of inquiry as this, to resist the temptation of",
+   "c1s3": "inflicting one’s own crude speculations upon the patience of the reader. In preparing the mythological articles, the greatest care has been also taken to exclude from them everything offensive, either in language or detail, and to present such a view of the several topics connected with this department of inquiry as may satisfy the most scrupulous, and make the present work a safe guide, in a moral point of view, to the young of either sex.\n\nThe department of the Fine Arts forms an entirely new feature in the present work. The biographies of Artists have been prepared with great care, and criticisms upon their known productions have been given from the most approved authorities, both ancient and modern. The information contained under this head will, it is conceived, prove not unacceptable either to the modern artist or the general reader.\n\nIn a work like the present, the materials for which have been drawn from so many sources, it would be a difficult task to specify, within the limits of an ordinary preface, the different quarters to which obligations are due. The author has preferred, therefore, appending to the volume a formal catalogue of authorities, at the risk of being thought vain in so doing. A few works, however, to which he has been particularly indebted, deserve to be also mentioned here. These are the volumes of Cramer on Ancient Geography; the",
+   "c1s4": "historical researches of Thirlwall; and the work of Keightley already referred to. From the Encyclopædia also, published by the Society for the Diffusion of Useful Knowledge, numerous excellent articles have been obtained, which contribute in no small degree to the value of the present publication. In every instance care has been taken to give at the end of each article the main authority from which the materials have been drawn, a plan generally pursued in works of a similar nature, and which was followed by the author in all the editions of Lempriere prepared by him for the press. A fairer mode of proceeding cannot well be imagined. And yet complaint has been made in a certain quarter, that the articles taken from the Encyclopædia just mentioned are not duly credited to that work, and that the title of the work itself has been studiously changed. Of the fallacy of the first charge, any one can satisfy himself by referring to the pages of the present volume where those articles appear; while, with regard to the second, the author has merely to remark, that in"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "1": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2510,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 5,
+    "input_tokens": 13378,
+    "output_tokens": 1579,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 15835
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader||PREFACE.|vii}}</noinclude>also of persons distinguished in the early history of the Christian Church. The literary biographies, in particular, will, it is conceived, be found both attractive and useful to the student, since we have no work at present in the English language in which a full view is given of Grecian and Roman literature. The sketches of ancient mathematicians, and of other individuals eminent for their attainments in science, will not be found without interest even in our own day. Nor will the medical man depart altogether unrewarded from a perusal of those biographies which treat of persons distinguished of old in the healing art. In the accounts, moreover, that are given of the philosophers and philosophic systems of antiquity, although half-learned sciolists have passed upon these topics so sweeping a sentence of condemnation, much curious information may nevertheless be obtained, and much food for speculation, too, on what the mind can effect by its own unaided powers in relation to subjects that are of the utmost importance to us all. The ecclesiastical biographies will also be found numerous, and, it is hoped, not uninteresting. None of them fall properly, it is true, within the sphere of a Classical Dictionary, yet they could not well have been omitted, since many of the matters discussed in them have reference more immediately to classical times.\n\nThe subject of Mythology has supplied, next to that of Ancient Geography, the largest number of articles to the present work. In the treatment of these, it has been the chief aim of the author to lay before the student the most important speculations of the two great schools (the Mystic and anti-Mystic) which now divide the learned of Europe. At the head of the former stands Creuzer, whose elaborate work (''Symbolik und Mythologie der alten Völker'') has reappeared under so attractive a form through the taste and learning of Guigniaut. The champion of the anti-Mystic school appears to be Lobeck, although many eminent names are also marshalled on the same side. It has been the aim of the author to give a fair and impartial view of both systems, although he cannot doubt but that the former will appear to the student by far the more attractive one of the two. In the discussion of mythological topics, very valuable materials have been obtained from the excellent work of Keightley, who deserves the praise of having first laid open to the English reader the stores of German erudition in the department of Mythology. The author will, he trusts, be pardoned for having intruded some theories of his own on several topics of a mythological character, more particularly under the articles ''Amazones'', ''Asi'', ''Io'', ''Odinus'', and ''Orpheus''. It is a difficult matter, in so attractive a field of inquiry as this, to resist the temptation of inflicting one’s own crude speculations upon the patience of the reader. In preparing the mythological articles, the greatest care has been also taken to exclude from them everything offensive, either in language or detail, and to present such a view of the several topics connected with this department of inquiry as may satisfy the most scrupulous, and make the present work a safe guide, in a moral point of view, to the young of either sex.\n\nThe department of the Fine Arts forms an entirely new feature in the present work. The biographies of Artists have been prepared with great care, and criticisms upon their known productions have been given from the most approved authorities, both ancient and modern. The information contained under this head will, it is conceived, prove not unacceptable either to the modern artist or the general reader.\n\nIn a work like the present, the materials for which have been drawn from so many sources, it would be a difficult task to specify, within the limits of an ordinary preface, the different quarters to which obligations are due. The author has preferred, therefore, appending to the volume a formal catalogue of authorities, at the risk of being thought vain in so doing. A few works, however, to which he has been particularly indebted, deserve to be also mentioned here. These are the volumes of Cramer on Ancient Geography; the historical researches of Thirlwall; and the work of Keightley already referred to. From the Encyclopædia also, published by the Society for the Diffusion of Useful Knowledge, numerous excellent articles have been obtained, which contribute in no small degree to the value of the present publication. In every instance care has been taken to give at the end of each article the main authority from which the materials have been drawn, a plan generally pursued in works of a similar nature, and which was followed by the author in all the editions of Lempriere prepared by him for the press. A fairer mode of proceeding cannot well be imagined. And yet complaint has been made in a certain quarter, that the articles taken from the Encyclopædia just mentioned are not duly credited to that work, and that the title of the work itself has been studiously changed. Of the fallacy of the first charge, any one can satisfy himself by referring to the pages of the present volume where those articles appear; while, with regard to the second, the author has merely to remark, that in<noinclude><references/></noinclude>"
+}

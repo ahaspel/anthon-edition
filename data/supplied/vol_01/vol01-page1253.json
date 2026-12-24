@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1253,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1252",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1252",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1392,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     0,
+     0,
+     2576,
+     186
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     182,
+     1382,
+     1080
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1080,
+     1381,
+     1944
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     1944,
+     1381,
+     2965
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     2965,
+     1382,
+     3554
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     0,
+     3554,
+     1384,
+     4342
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     186,
+     2576,
+     1187
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1372,
+     1187,
+     2576,
+     2048
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2048,
+     2576,
+     2749
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1373,
+     2749,
+     2576,
+     3657
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1374,
+     3657,
+     2576,
+     4342
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|SID||SID}}",
+   "c1s1": "‘Modern Traveller,’ as quoted from Captain Beaufort’s admirable survey, show how essential it is to know upon what standard a description is formed. It would have given Captain Beaufort much pleasure to have gone inland for a few miles, and to have seen the theatres and towns in perfect preservation as compared with Side, and of so much finer architecture. From the account which he gives, I was led to expect that this would form the climax of the many cities of Asia Minor, but I found its remains among the least interesting.” (''Fellows' Journal of an Excursion in Asia Minor in'' 1838, p. 203, ''seq.'')—In the middle ages the site of this place bore the name of ''Scandelor'' or ''Candeloro'', but it is now commonly called ''Esky Adalia''. (''Cramer’s Asia Minor'', vol. 2, p. 283.)—II. A town of Pontus, to the east of the mouth of the Thermodon,",
+   "c1s2": "and giving name to the adjacent plain (Sidene). The river ''Sidin'', which flows at the present day in this same quarter, recalls the ancient name of the town. (''Cramer’s Asia Minor'', vol. 1, p. 271.)\n\n{{sc|Sidicīnum}}, or, more correctly, Teanum Sidicinum, a town of the Sidicini, in Campania. (''Vid.'' Teanum.)—The territory of the Sidicini was situate to the east of that of the Aurunci. They were once apparently an independent people, but included afterward under the common name of Campani. This nation was of Oscan origin, and powerful enough to contend with the neighbouring Samnites, and even to afford employment to a large Roman force. The period of their reduction by the Romans is not mentioned. (''Cramer’s Ancient Italy'', vol. 2, p. 193.)\n\n{{sc|Sidon}}, in Scripture Tzidon, the oldest and most",
+   "c1s3": "powerful city of Phœnicia, five geographical miles north of Tyrus, on the seacoast. It is supposed to have been founded by Sidon, the eldest son of Canaan, which will carry up its origin to about 2000 years before Christ. (''Gen.'', 10, 15—''Rosenm. ad Gen.'', ''l. c.''—''Bochart'', ''Geogr. Sacr.'', 4, 35.) But if it was founded by Sidon, his descendants were driven out by a body of Phœnician colonists, most probably, who are supposed either to have given it its name, or to have retained the old one in compliment to their god Siton or Dagon. Justin says that the name Sidon had reference to the abundance of fish in this quarter (''nam piscem Phœnices Sidon vocant'',” 68, 3), an opinion in which Bochart concurs, who understands by “Sidon, the eldest son of Canaan,” merely the progenitor of the Sidonians and the founder of Sidon, whatever his individual name may have been.—The inhabitants of Sidon appear to have early acquired a pre-eminence in arts, manufactures, and commerce; and from their",
+   "c1s4": "superior skill in hewing timber (by which must be understood their cutting it out and preparing it for building, as well as the mere act of felling it), Sidonian workmen were hired by Solomon to prepare the wood for the building of his Temple. The Sidonians are said to have been the first manufacturers of glass, and Homer often speaks of them as excelling in many useful and ingenious arts, giving them the title of πολυδαίδαλοι. (''Il.'', 23, 742.) Add to this, they were at a very early period distinguished for their commerce and their skill in maritime affairs. The natural result",
+   "c1s5": "of these advantages to Sidon was a high degree of wealth and prosperity; and, content with the riches which their trade and manufactures brought them, they lived in ease and luxury, trusting the defence of their city and property, like the Tyrians after them, to hired troops; so that to live in ease and security is said in Scripture to live after the manner of the Sidonians. In all these respects, however, Sidon was totally eclipsed by Tyre, at first her colony and afterward her rival. The more enterprising inhabitants of this latter city pushed their commercial dealing to the extremities of the known world; raised their city to a rank in power and opulence before unknown, and converted it into a luxurious metropolis, and the empori-",
+   "c2s1": "um of the produce of all nations.—Sidon, however, under her own kings, continued to enjoy a considerable degree of commercial prosperity. From Joshua we learn that Sidon was rich and powerful when the Israelites took possession of Canaan; and St. Jerome states that it fell to the lot of the tribe of Asher. In the year 1015 B.C. Sidon was dependant on Tyre, but in 720 it shook off the yoke, and surrendered to Salmanazar when he entered Phœnicia. When the Persians became masters of this city in the reign of Cyrus, they permitted the Sidonians to have kings of their own. Sidon was ruined in the year 351 B.C. by Ochus, king of Persia. When the inhabitants saw the enemy in the city, they shut themselves up in their houses with their wives and children, and perished in the flames of the place. According to Diodorus Siculus, those Sidonians who were absent from the city at the time, returned and rebuilt it after the Persian",
+   "c2s2": "forces were withdrawn. Sidon afterward passed into the hands of the Macedonians, and, lastly, into those of the Romans. After the Roman it fell under the Saracen power, the Seljukian Turks, and the sultan of Egypt; who, in A.D. 1289, that they might never more afford shelter to the Christians, destroyed both it and Tyre. But it again revived, and has ever since been in the possession of the Ottoman Turks. Sidon, at present called ''Saide'', is still a considerable trading town, and the chief mart for Damascus and upper Syria; but the port is nearly choked up with sand. Though presenting an imposing appearance at a distance, as it rises from the water’s edge, it is, like all Turkish towns, ill-built and dirty, and full of ruins; having still discoverable without the walls some fragments of columns, and other remains of the ancient",
+   "c2s3": "city. Mr. Conner makes the number of inhabitants 15,000; of whom 2000 are Christians, chiefly Maronites, and 400 Jews, who have one synagogue. They are chiefly employed in spinning cotton; which, with some silk, and boots and shoes, or slippers, or morocco leather, form their articles of commerce. (''Mansford’s Scripture Gazetteer'', p. 438, ''seqq.'')\n\n{{sc|Sidoniōrum Insulæ}}, islands in the Persian Gulf, supposed to be the same with the Sidodona of Arrian. (''Vincent’s Commerce of the Ancients'', vol. 1, p. 358.—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 916.)\n\n{{sc|Sidonĭus Apollināris}}, a Christian poet and writer. He was a native of Gaul, in which country his father",
+   "c2s4": "and grandfather had exercised the functions of prætorian prefect, and was born at Lugdunum (''Lyons'') about 438 A.D. He received a very finished education, and was well acquainted with all the sciences known in his time; but poetry was his favourite occupation. He married Papianilla, daughter of the consul Fl. Avitus, who in 455 was named emperor. Sidonius accompanied his father-in-law to Rome, and there pronounced, on the first day of the ensuing year, a poetical panegyric in honour of the new monarch, who recompensed his talent by appointing him senator and prefect of Rome, and raising a statue to him in the library of Trajan’s forum. Soon after, Ricimer, that Frank who enjoyed at Rome a much greater power than the emperor himself, deposed Avitus, and named Majorianus in his stead. Sidonius was present in the battle in which his father-in-law lost his life. He",
+   "c2s5": "then retired to Lyons, and fell with this city into the hands of the conqueror, who treated him so well, that, in the following year, Sidonius pronounced a eulogium on this emperor, and was honoured with the title of count (''comes''). Under the reign of Severus, and during the interregnum which succeeded his death, Sidonius retired once more to Gaul, and settled in the province which afterward bore the name of ''Auvergne''. Here he lived for some months on an estate which belonged to his wife. Anthemius having obtained the empire in 467, Sidonius went to Rome, and pronounced a panegyric upon him. The prince, in re-"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    2
+   ],
+   "1": [
+    0,
+    3
+   ],
+   "2": [
+    0,
+    3
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15017,
+    "output_tokens": 3098,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|SID||SID}}</noinclude>‘Modern Traveller,’ as quoted from Captain Beaufort’s admirable survey, show how essential it is to know upon what standard a description is formed. It would have given Captain Beaufort much pleasure to have gone inland for a few miles, and to have seen the theatres and towns in perfect preservation as compared with Side, and of so much finer architecture. From the account which he gives, I was led to expect that this would form the climax of the many cities of Asia Minor, but I found its remains among the least interesting.” (''Fellows' Journal of an Excursion in Asia Minor in'' 1838, p. 203, ''seq.'')—In the middle ages the site of this place bore the name of ''Scandelor'' or ''Candeloro'', but it is now commonly called ''Esky Adalia''. (''Cramer’s Asia Minor'', vol. 2, p. 283.)—II. A town of Pontus, to the east of the mouth of the Thermodon, and giving name to the adjacent plain (Sidene). The river ''Sidin'', which flows at the present day in this same quarter, recalls the ancient name of the town. (''Cramer’s Asia Minor'', vol. 1, p. 271.)\n\n{{sc|Sidicīnum}}, or, more correctly, Teanum Sidicinum, a town of the Sidicini, in Campania. (''Vid.'' Teanum.)—The territory of the Sidicini was situate to the east of that of the Aurunci. They were once apparently an independent people, but included afterward under the common name of Campani. This nation was of Oscan origin, and powerful enough to contend with the neighbouring Samnites, and even to afford employment to a large Roman force. The period of their reduction by the Romans is not mentioned. (''Cramer’s Ancient Italy'', vol. 2, p. 193.)\n\n{{sc|Sidon}}, in Scripture Tzidon, the oldest and most powerful city of Phœnicia, five geographical miles north of Tyrus, on the seacoast. It is supposed to have been founded by Sidon, the eldest son of Canaan, which will carry up its origin to about 2000 years before Christ. (''Gen.'', 10, 15—''Rosenm. ad Gen.'', ''l. c.''—''Bochart'', ''Geogr. Sacr.'', 4, 35.) But if it was founded by Sidon, his descendants were driven out by a body of Phœnician colonists, most probably, who are supposed either to have given it its name, or to have retained the old one in compliment to their god Siton or Dagon. Justin says that the name Sidon had reference to the abundance of fish in this quarter (''nam piscem Phœnices Sidon vocant'',” 68, 3), an opinion in which Bochart concurs, who understands by “Sidon, the eldest son of Canaan,” merely the progenitor of the Sidonians and the founder of Sidon, whatever his individual name may have been.—The inhabitants of Sidon appear to have early acquired a pre-eminence in arts, manufactures, and commerce; and from their superior skill in hewing timber (by which must be understood their cutting it out and preparing it for building, as well as the mere act of felling it), Sidonian workmen were hired by Solomon to prepare the wood for the building of his Temple. The Sidonians are said to have been the first manufacturers of glass, and Homer often speaks of them as excelling in many useful and ingenious arts, giving them the title of πολυδαίδαλοι. (''Il.'', 23, 742.) Add to this, they were at a very early period distinguished for their commerce and their skill in maritime affairs. The natural result of these advantages to Sidon was a high degree of wealth and prosperity; and, content with the riches which their trade and manufactures brought them, they lived in ease and luxury, trusting the defence of their city and property, like the Tyrians after them, to hired troops; so that to live in ease and security is said in Scripture to live after the manner of the Sidonians. In all these respects, however, Sidon was totally eclipsed by Tyre, at first her colony and afterward her rival. The more enterprising inhabitants of this latter city pushed their commercial dealing to the extremities of the known world; raised their city to a rank in power and opulence before unknown, and converted it into a luxurious metropolis, and the emporium of the produce of all nations.—Sidon, however, under her own kings, continued to enjoy a considerable degree of commercial prosperity. From Joshua we learn that Sidon was rich and powerful when the Israelites took possession of Canaan; and St. Jerome states that it fell to the lot of the tribe of Asher. In the year 1015 B.C. Sidon was dependant on Tyre, but in 720 it shook off the yoke, and surrendered to Salmanazar when he entered Phœnicia. When the Persians became masters of this city in the reign of Cyrus, they permitted the Sidonians to have kings of their own. Sidon was ruined in the year 351 B.C. by Ochus, king of Persia. When the inhabitants saw the enemy in the city, they shut themselves up in their houses with their wives and children, and perished in the flames of the place. According to Diodorus Siculus, those Sidonians who were absent from the city at the time, returned and rebuilt it after the Persian forces were withdrawn. Sidon afterward passed into the hands of the Macedonians, and, lastly, into those of the Romans. After the Roman it fell under the Saracen power, the Seljukian Turks, and the sultan of Egypt; who, in A.D. 1289, that they might never more afford shelter to the Christians, destroyed both it and Tyre. But it again revived, and has ever since been in the possession of the Ottoman Turks. Sidon, at present called ''Saide'', is still a considerable trading town, and the chief mart for Damascus and upper Syria; but the port is nearly choked up with sand. Though presenting an imposing appearance at a distance, as it rises from the water’s edge, it is, like all Turkish towns, ill-built and dirty, and full of ruins; having still discoverable without the walls some fragments of columns, and other remains of the ancient city. Mr. Conner makes the number of inhabitants 15,000; of whom 2000 are Christians, chiefly Maronites, and 400 Jews, who have one synagogue. They are chiefly employed in spinning cotton; which, with some silk, and boots and shoes, or slippers, or morocco leather, form their articles of commerce. (''Mansford’s Scripture Gazetteer'', p. 438, ''seqq.'')\n\n{{sc|Sidoniōrum Insulæ}}, islands in the Persian Gulf, supposed to be the same with the Sidodona of Arrian. (''Vincent’s Commerce of the Ancients'', vol. 1, p. 358.—''Bischoff und Möller'', ''Wörterb. der Geogr.'', p. 916.)\n\n{{sc|Sidonĭus Apollināris}}, a Christian poet and writer. He was a native of Gaul, in which country his father and grandfather had exercised the functions of prætorian prefect, and was born at Lugdunum (''Lyons'') about 438 A.D. He received a very finished education, and was well acquainted with all the sciences known in his time; but poetry was his favourite occupation. He married Papianilla, daughter of the consul Fl. Avitus, who in 455 was named emperor. Sidonius accompanied his father-in-law to Rome, and there pronounced, on the first day of the ensuing year, a poetical panegyric in honour of the new monarch, who recompensed his talent by appointing him senator and prefect of Rome, and raising a statue to him in the library of Trajan’s forum. Soon after, Ricimer, that Frank who enjoyed at Rome a much greater power than the emperor himself, deposed Avitus, and named Majorianus in his stead. Sidonius was present in the battle in which his father-in-law lost his life. He then retired to Lyons, and fell with this city into the hands of the conqueror, who treated him so well, that, in the following year, Sidonius pronounced a eulogium on this emperor, and was honoured with the title of count (''comes''). Under the reign of Severus, and during the interregnum which succeeded his death, Sidonius retired once more to Gaul, and settled in the province which afterward bore the name of ''Auvergne''. Here he lived for some months on an estate which belonged to his wife. Anthemius having obtained the empire in 467, Sidonius went to Rome, and pronounced a panegyric upon him. The prince, in re-<noinclude><references/></noinclude>"
+}

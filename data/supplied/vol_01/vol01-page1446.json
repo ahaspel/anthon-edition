@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1446,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1445",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1445",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": 0.1,
+  "column_width": 1389,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     123,
+     0,
+     2716,
+     207
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     206,
+     1343,
+     833
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     833,
+     1343,
+     1910
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     1910,
+     1346,
+     2881
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     2881,
+     1349,
+     3422
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     123,
+     3422,
+     1355,
+     4488
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     207,
+     2716,
+     674
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     674,
+     2716,
+     1425
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1334,
+     1425,
+     2716,
+     2504
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1336,
+     2504,
+     2716,
+     3527
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1342,
+     3527,
+     2716,
+     4488
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|1428|SUPPLEMENT.|}}",
+   "c1s1": "¶\n{{sc|Alcæus}} (Ἀλκαῖος), II. of {{sc|Messene}}, the author of a number of epigrams in the Greek Anthology, from some of which his date may be easily fixed. He was contemporary with Philip III., king of Macedonia, and son of Demetrius, against whom several of his epigrams are pointed, apparently from patriotic feelings. One of these epigrams, however, gave even more offence to the Roman general, Flamininus, than to Philip, on account of the author’s ascribing the victory of Cynoscephalæ to the Ætolians as much as to the Romans. Philip contented",
+   "c1s2": "himself with writing an epigram in reply to that of Alcæus, in which he gave the Messenian a very broad hint of the fate he might expect if he fell into his hands. (''Plut.'', ''Flamin.'', 9.) This reply has singularly enough led Salmasius (''De Cruce'', p. 449, ''ap. Fabric.'', ''Biblioth. Græc.'', 2, p. 88) to suppose that Alcæus was actually crucified. In another epigram, in praise of Flamininus, the mention of the Roman general’s name, Titus, led Tzetzes (''Proleg. in Lycophron.'') into the error of imagining the existence of an epigrammatist named Alcæus under the Emperor Titus. Those epigrams of Alcæus which bear internal evidence of their date, were written between the years 219 and 196 B.C.\n\nOf the twenty-two epigrams in the Greek Anthology which bear the name of “Alcæus,” two have the word “Mytilenæus” added to it; but Jacobs seems to be perfectly right in taking this to be the addition of some ignorant copyist. Others bear the name “Alcæus Messenius,” and some of",
+   "c1s3": "Alcæus alone. But in the last class there are several which must, from internal evidence, have been written by Alcæus of Messene; and, in fact, there seems no reason to doubt his being the author of the whole twenty-two.\n\nThere are mentioned, as contemporaries of Alcæus, two other persons of the same name, one of them an Epicurean philosopher, who was expelled from Rome by a decree of the senate about 173 or 154 B.C. (''Perizon. ad Ælian.'', ''V. H.'', 9, 22.—''Athen.'', 12, p. 547, {{sc|a}}.—''Suidas'', ''s. v.'' Ἐπίκουρος): the other is incidentally spoken of by Polybius as being accustomed to ridicule the grammarian Isocrates. (''Polyb.'', 32, 6, B.C. 160.) It is just possible that these two persons, of whom nothing farther is known, may have been identical with each other, and with the epigrammatist. (''Jacobs'', ''Anthol. Græc.'', 13, p. 836–838: there is a reference to Alcæus of Messene",
+   "c1s4": "in Eusebius, ''Præpar. Evang.'', 10, 2.)—III. The son of Miccus, was a native of {{sc|Mytilene}}, according to Suidas, who may, however, have confounded him in this point with the lyric poet. He is found exhibiting at Athens as a poet of the old comedy, or, rather, of that mixed comedy which formed the transition between the old and the middle. In B.C. 388, he brought forward a play entitled Πασιφάη, in the same contest in which Aristophanes exhibited his second Plutus; but, if the meaning of Suidas is",
+   "c1s5": "rightly understood, he obtained only the fifth place. He left ten plays, of which some fragments remain, and the following titles are known: Ἀδελφαὶ μοιχευομέναι, Γανυμήδης, Ενδυμίων, Ἱερὸς γάμος, Καλλιστῶ, Κωμῳδοτραγῳδία, Παλαῖστρα. Alcæus, a tragic poet, mentioned by Fabricius (''Biblioth. Græc.'', 2, 282), does not appear to be a different person from Alcæus the comedian. The mistake of calling him a tragic poet arose simply from an erroneous reading of the title of his “Comœdo-tragœdia.” (The Greek Argument to the ''Plutus''.—''Suidas'', ''sub voce''.—''Pollux'', 10, 1.—''Casaubon on Athen.'', 3, p. 206.—''Meineke'', ''Fragm. Comic. Græc.'', p. 1, 244; 2, p. 824.—''Bode'', ''Geschichte der Dramatischen Dichtkunst der Hellenen'', 2, p. 386.)\n\n{{sc|Alcĭdămas}} (Ἀλκιδάμας), a Greek rhetorician, was a native of Elæa in Æolis, in Asia Minor. (''Quintil.'',",
+   "c2s1": "3, 1, § 10, with Spalding’s note.) He was a pupil of Gorgias, and resided at Athens between the years B.C. 432 and 411. Here he gave instructions in eloquence, according to Eudocia (p. 100), as the successor of his master, and was the last of that sophistical school, with which the only object of eloquence was to please the hearers by the pomp and brilliancy of words. That the works of Alcid-",
+   "c2s2": "amas bore the strongest marks of this character of his school, is stated by Aristotle (''Rhet.'', 3, § 8), who censures his pompous diction and extravagant use of poetical epithets and phrases, and by Dionysius (''De Isæo'', 19), who calls his style vulgar and inflated. He is said to have been an opponent of Isocrates (''Tzetz.'', ''Chil.'', 11, 672), but whether this statement refers to real personal enmity, or whether it is merely an inference, from the fact that Alcidamas condemned the practice of writing orations for the purpose of delivering them, is uncertain.\n\nThe ancients mention several works of Alcidamas, such as a Eulogy on Death, in which he enumerated the evils of human life, and of which",
+   "c2s3": "Cicero seems to speak with great praise (''Tusc.'', 1, 48); a show-speech, called λόγος Μεσσηνιακός (''Aristot.'', ''Rhet.'', 1, 13, § 5); a work on music (''Suidas'', ''s. v.'' Ἀλκιδάμας); and some scientific works, viz., one on rhetoric (τέχνη ῥητορική: ''Plut.'', ''Demosth.'', 5), and another called λόγος φυσικός (''Diog. Laërt.'', 8, 56); but all of them are now lost. Tzetzes (''Chil.'', 11, 752) had still before him several orations of Alcidamas, but we now possess only two declamations which go under his name. 1. Ὀδυσσεὺς, ἢ κατὰ Παλαμήδους προδοσίας, in which Ulysses is made to accuse Palamedes of treachery to the cause of the Greeks during the siege of Troy. 2. Περὶ σοφιστῶν, in which the author sets forth the advantages of delivering extempore speeches over those which have been previously written out. These two orations, the second of which is the better one, both in form and thought, bear scarcely any traces of the faults which Aristotle and Dionysius censure in the works of Alcidamas; their fault is rather be-",
+   "c2s4": "ing frigid and insipid. It has, therefore, been maintained by several critics, that these orations are not the works of Alcidamas; and, with regard to the first of them, the supposition is supported by strong probability; the second may have been written by Alcidamas, with a view to counteract the influence of Isocrates. The first edition of them is that in the collection of Greek orators published by Aldus, Venice, 1513, fol. The best modern editions are those in Reiske’s ''Oratores Græci'', vol. 8, p. 64, &c.; and in Bekker’s ''Oratores Attici'', vol. 7 (Oxford).\n\n{{sc|Alcimăchus}}, a painter mentioned by Pliny (''H. N.'', 35, 11, s. 40). He is not spoken of by any other writer, and all that is known about him is, that he painted a picture of Dioxippus, a victor in the pancratium at Olympia. Dioxippus lived in the time of Alexander the Great. (''Ælian'', ''V. H.'', 10, 22.—''Diod.'', 17, 100.—''Athen.'', 6, p. 251, a.) Alcimachus,",
+   "c2s5": "therefore, probably lived about the same time.\n\n{{sc|Alcimĕdon}} (Ἀλκιμέδων), I. an Arcadian hero, from whom the Arcadian plain Alcimedon derived its name. He was the father of Phillo, by whom Hercules begat a son, Æchmagoras, whom Alcimedon exposed, but Hercules saved. (''Pausanias.'', 8, 12, § 2).\n\n{{sc|Alcimĕnes}} (Ἀλκιμένης), I. a son of Glaucus, who was unintentionally killed by his brother Bellerophon. According to some traditions, this brother of Bellerophon was called Deliades, or Peiren. (''Apollod.'', 2, 3, § 1.)—II. One of the sons of Jason and Medeia. When Jason subsequently wanted to marry Glauce, his sons Alcimenes and Tisander were murdered by Medeia, and were afterward buried by"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    2
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 15630,
+    "output_tokens": 3948,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|1428|SUPPLEMENT.|}}</noinclude>{{nop}}{{sc|Alcæus}} (Ἀλκαῖος), II. of {{sc|Messene}}, the author of a number of epigrams in the Greek Anthology, from some of which his date may be easily fixed. He was contemporary with Philip III., king of Macedonia, and son of Demetrius, against whom several of his epigrams are pointed, apparently from patriotic feelings. One of these epigrams, however, gave even more offence to the Roman general, Flamininus, than to Philip, on account of the author’s ascribing the victory of Cynoscephalæ to the Ætolians as much as to the Romans. Philip contented himself with writing an epigram in reply to that of Alcæus, in which he gave the Messenian a very broad hint of the fate he might expect if he fell into his hands. (''Plut.'', ''Flamin.'', 9.) This reply has singularly enough led Salmasius (''De Cruce'', p. 449, ''ap. Fabric.'', ''Biblioth. Græc.'', 2, p. 88) to suppose that Alcæus was actually crucified. In another epigram, in praise of Flamininus, the mention of the Roman general’s name, Titus, led Tzetzes (''Proleg. in Lycophron.'') into the error of imagining the existence of an epigrammatist named Alcæus under the Emperor Titus. Those epigrams of Alcæus which bear internal evidence of their date, were written between the years 219 and 196 B.C.\n\nOf the twenty-two epigrams in the Greek Anthology which bear the name of “Alcæus,” two have the word “Mytilenæus” added to it; but Jacobs seems to be perfectly right in taking this to be the addition of some ignorant copyist. Others bear the name “Alcæus Messenius,” and some of Alcæus alone. But in the last class there are several which must, from internal evidence, have been written by Alcæus of Messene; and, in fact, there seems no reason to doubt his being the author of the whole twenty-two.\n\nThere are mentioned, as contemporaries of Alcæus, two other persons of the same name, one of them an Epicurean philosopher, who was expelled from Rome by a decree of the senate about 173 or 154 B.C. (''Perizon. ad Ælian.'', ''V. H.'', 9, 22.—''Athen.'', 12, p. 547, {{sc|a}}.—''Suidas'', ''s. v.'' Ἐπίκουρος): the other is incidentally spoken of by Polybius as being accustomed to ridicule the grammarian Isocrates. (''Polyb.'', 32, 6, B.C. 160.) It is just possible that these two persons, of whom nothing farther is known, may have been identical with each other, and with the epigrammatist. (''Jacobs'', ''Anthol. Græc.'', 13, p. 836–838: there is a reference to Alcæus of Messene in Eusebius, ''Præpar. Evang.'', 10, 2.)—III. The son of Miccus, was a native of {{sc|Mytilene}}, according to Suidas, who may, however, have confounded him in this point with the lyric poet. He is found exhibiting at Athens as a poet of the old comedy, or, rather, of that mixed comedy which formed the transition between the old and the middle. In B.C. 388, he brought forward a play entitled Πασιφάη, in the same contest in which Aristophanes exhibited his second Plutus; but, if the meaning of Suidas is rightly understood, he obtained only the fifth place. He left ten plays, of which some fragments remain, and the following titles are known: Ἀδελφαὶ μοιχευομέναι, Γανυμήδης, Ενδυμίων, Ἱερὸς γάμος, Καλλιστῶ, Κωμῳδοτραγῳδία, Παλαῖστρα. Alcæus, a tragic poet, mentioned by Fabricius (''Biblioth. Græc.'', 2, 282), does not appear to be a different person from Alcæus the comedian. The mistake of calling him a tragic poet arose simply from an erroneous reading of the title of his “Comœdo-tragœdia.” (The Greek Argument to the ''Plutus''.—''Suidas'', ''sub voce''.—''Pollux'', 10, 1.—''Casaubon on Athen.'', 3, p. 206.—''Meineke'', ''Fragm. Comic. Græc.'', p. 1, 244; 2, p. 824.—''Bode'', ''Geschichte der Dramatischen Dichtkunst der Hellenen'', 2, p. 386.)\n\n{{sc|Alcĭdămas}} (Ἀλκιδάμας), a Greek rhetorician, was a native of Elæa in Æolis, in Asia Minor. (''Quintil.'', 3, 1, § 10, with Spalding’s note.) He was a pupil of Gorgias, and resided at Athens between the years B.C. 432 and 411. Here he gave instructions in eloquence, according to Eudocia (p. 100), as the successor of his master, and was the last of that sophistical school, with which the only object of eloquence was to please the hearers by the pomp and brilliancy of words. That the works of Alcidamas bore the strongest marks of this character of his school, is stated by Aristotle (''Rhet.'', 3, § 8), who censures his pompous diction and extravagant use of poetical epithets and phrases, and by Dionysius (''De Isæo'', 19), who calls his style vulgar and inflated. He is said to have been an opponent of Isocrates (''Tzetz.'', ''Chil.'', 11, 672), but whether this statement refers to real personal enmity, or whether it is merely an inference, from the fact that Alcidamas condemned the practice of writing orations for the purpose of delivering them, is uncertain.\n\nThe ancients mention several works of Alcidamas, such as a Eulogy on Death, in which he enumerated the evils of human life, and of which Cicero seems to speak with great praise (''Tusc.'', 1, 48); a show-speech, called λόγος Μεσσηνιακός (''Aristot.'', ''Rhet.'', 1, 13, § 5); a work on music (''Suidas'', ''s. v.'' Ἀλκιδάμας); and some scientific works, viz., one on rhetoric (τέχνη ῥητορική: ''Plut.'', ''Demosth.'', 5), and another called λόγος φυσικός (''Diog. Laërt.'', 8, 56); but all of them are now lost. Tzetzes (''Chil.'', 11, 752) had still before him several orations of Alcidamas, but we now possess only two declamations which go under his name. 1. Ὀδυσσεὺς, ἢ κατὰ Παλαμήδους προδοσίας, in which Ulysses is made to accuse Palamedes of treachery to the cause of the Greeks during the siege of Troy. 2. Περὶ σοφιστῶν, in which the author sets forth the advantages of delivering extempore speeches over those which have been previously written out. These two orations, the second of which is the better one, both in form and thought, bear scarcely any traces of the faults which Aristotle and Dionysius censure in the works of Alcidamas; their fault is rather being frigid and insipid. It has, therefore, been maintained by several critics, that these orations are not the works of Alcidamas; and, with regard to the first of them, the supposition is supported by strong probability; the second may have been written by Alcidamas, with a view to counteract the influence of Isocrates. The first edition of them is that in the collection of Greek orators published by Aldus, Venice, 1513, fol. The best modern editions are those in Reiske’s ''Oratores Græci'', vol. 8, p. 64, &c.; and in Bekker’s ''Oratores Attici'', vol. 7 (Oxford).\n\n{{sc|Alcimăchus}}, a painter mentioned by Pliny (''H. N.'', 35, 11, s. 40). He is not spoken of by any other writer, and all that is known about him is, that he painted a picture of Dioxippus, a victor in the pancratium at Olympia. Dioxippus lived in the time of Alexander the Great. (''Ælian'', ''V. H.'', 10, 22.—''Diod.'', 17, 100.—''Athen.'', 6, p. 251, a.) Alcimachus, therefore, probably lived about the same time.\n\n{{sc|Alcimĕdon}} (Ἀλκιμέδων), I. an Arcadian hero, from whom the Arcadian plain Alcimedon derived its name. He was the father of Phillo, by whom Hercules begat a son, Æchmagoras, whom Alcimedon exposed, but Hercules saved. (''Pausanias.'', 8, 12, § 2).\n\n{{sc|Alcimĕnes}} (Ἀλκιμένης), I. a son of Glaucus, who was unintentionally killed by his brother Bellerophon. According to some traditions, this brother of Bellerophon was called Deliades, or Peiren. (''Apollod.'', 2, 3, § 1.)—II. One of the sons of Jason and Medeia. When Jason subsequently wanted to marry Glauce, his sons Alcimenes and Tisander were murdered by Medeia, and were afterward buried by<noinclude><references/></noinclude>"
+}

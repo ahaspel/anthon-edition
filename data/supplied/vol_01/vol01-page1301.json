@@ -1,0 +1,191 @@
+{
+ "volume": 1,
+ "page_number": 1301,
+ "source": "scan",
+ "title": "https://archive.org/details/classicaldiction00anthuoft/page/n1300",
+ "provenance": {
+  "scan": "https://archive.org/details/classicaldiction00anthuoft/page/n1300",
+  "model": "claude-opus-5-5",
+  "transcribed": "2026-12-24",
+  "fetched_by": "ahaspel",
+  "angle": -0.05,
+  "column_width": 1320,
+  "items": [
+   {
+    "name": "head",
+    "kind": "head",
+    "column": 0,
+    "box": [
+     1,
+     0,
+     2543,
+     171
+    ]
+   },
+   {
+    "name": "c1s1",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     164,
+     1337,
+     1057
+    ]
+   },
+   {
+    "name": "c1s2",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     1057,
+     1337,
+     2024
+    ]
+   },
+   {
+    "name": "c1s3",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2024,
+     1339,
+     2514
+    ]
+   },
+   {
+    "name": "c1s4",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     2514,
+     1343,
+     3482
+    ]
+   },
+   {
+    "name": "c1s5",
+    "kind": "text",
+    "column": 1,
+    "box": [
+     1,
+     3482,
+     1348,
+     4369
+    ]
+   },
+   {
+    "name": "c2s1",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1326,
+     171,
+     2543,
+     847
+    ]
+   },
+   {
+    "name": "c2s2",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1326,
+     847,
+     2543,
+     1922
+    ]
+   },
+   {
+    "name": "c2s3",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1329,
+     1922,
+     2543,
+     2996
+    ]
+   },
+   {
+    "name": "c2s4",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1333,
+     2996,
+     2543,
+     3583
+    ]
+   },
+   {
+    "name": "c2s5",
+    "kind": "text",
+    "column": 2,
+    "box": [
+     1335,
+     3583,
+     2543,
+     4369
+    ]
+   }
+  ],
+  "readings": {
+   "head": "{{RunningHeader|TACITUS.||TACITUS.}}",
+   "c1s1": "manner, and, it may be added, the omissions of the copyists, have occasioned some difficulties; but he who has made himself familiar with the peculiarities of his style will not be much embarrassed. But still it may be said that, in so long a work, one continued strain of studied brevity fatigues the ear, and tires the reader by an unvaried and disgusting monotony. Variety, it must be admitted, would give new graces to the narrative, and prevent too much uniformity. The celebrated Montaigne observes, that Tacitus abounds with strong and vigorous sentences, often constructed with point and subtlety, agreeably to the taste of the age, which delighted in the gay and brilliant; and when those were not in the thought, the writer was sure to find an antithesis in the expression. And yet it is remarkable that the same writer, who owns that",
+   "c1s2": "for twenty years together he read by fits and starts, tells us himself that he read Tacitus a second time in one regular train, without interruption.—A third allegation of the critics is, that Tacitus was a misanthrope, who beheld human nature with a malignant eye, and, always suspecting the worst, falsified facts, in order to paint men worse than they were. The answer is obvious: Tacitus was fallen on evil times; he says, “A black and evil period lies before me. The age was sunk to the lowest depth of sordid adulation, insomuch that not only the most illustrious citizens, in order to secure themselves, were obliged to crouch in bondage; but even men of consular and prætorian rank, and the whole senate, tried, with emulation, who should be the most obsequious of slaves.” (''Ann.'', 3, 65.) In such times, who could live free from suspicion? Tacitus knew the character of Tiberius; he was an accurate observer of mankind: but he must",
+   "c1s3": "have been credulous indeed, or the willing dupe of a profligate court, if he had not laid open the secret motives of all, and traced their actions to their first principles. At the head of the critics who have endeavoured to enforce the charge of falsehood and malevolence stands Famianus Strada, the elegant author of the well-known ''Prolusiones Academicæ'', and the wars in Holland, entitled ''De Bello Belgico:'' but it will be sufficient, in answer to his laboured declamations, to",
+   "c1s4": "say with Lord Bolingbroke, “He was a rhetor, who condemned Tacitus, and presumed to write history himself.”—The imputation of atheism, which has been urged by critics of more piety than discernment, is easily refuted. Whatever were our author’s doubts concerning fate, free-will, and the influence of the planets, let the fine apostrophe to the departed spirit of Agricola be perused with attention, and every sentiment will discover a mind impressed with the idea of an overruling Providence. There are many passages in the Annals and the History to the same effect: but more on this head is unnecessary. Nor does the paradox suggested by Boccalini deserve a longer discussion. That author gives it as his opinion, that the whole design of the Annals was to teach the art of despotism: it may, with as good reason, be said, that Lord Clarendon wrote the history of the Grand Rebellion with intent to teach schismatics,",
+   "c1s5": "Puritans, and Republicans how to murder the king. (''Murphy'', ''Essay on the Life and Genius of Tacitus'', p. 10, ''seqq.'')—There has come down to us a dialogue entitled ''De claris oratoribus, sive de causis corruptæ eloquentiæ.'' The manuscripts and old editions name Tacitus as the author of this production; a great number of commentators, however, ascribe it to Quintilian, and some to Pliny the Younger. They who argue from the language of manuscripts allege in their favour Pomponius Sabinus, a grammarian, who states that Tacitus had given to the works of Mæcenas the epithet of ''calamistri.'' Now the passage to which the grammarian alludes is actually found in the 26th chapter of the dialogue under consideration. The author of the dialogue, moreover, informs us, in the first chap-",
+   "c2s1": "ter, that he was a very young man (''juvenis admodum'') when he wrote it, or, at least, when he supposes it to have been held in his presence. This point of time is clearly determined in the 17th chapter; it was the sixth year of the reign of Vespasian, A.D. 75. Tacitus at this period would be about sixteen years of age. From what has been said then, it will be perceived that, as far as chronology is concerned, nothing prevents our regarding Tacitus as the author of the dialogue in question. It is true, we find a marked difference between the style of the writer of this dialogue and that of the historian; but would not the interve-",
+   "c2s2": "ning period of forty years sufficiently account for this discrepance, and the language of the man be different from the tone of early youth? Might not, too, the same writer have varied his style in order to adapt it to different subjects? Ought he not to assimilate it to the various characters who bear a part in the dialogue? Induced by these and other reasons, Pithou, Dodwell, Schulze, and many others, have given their opinion in favour of our adhering to the titles of the manuscripts, and have ascribed the dialogue to Tacitus. Rhenanus was the first who entertained doubts respecting the claim of Tacitus to the authorship of this production, and since his time, Dousa, Stephens, Freinshemius, and others no less celebrated, have contended that Quintilian, not Tacitus, must be regarded as the true writer of the work. They place great reliance on two passages of Quintilian, where that writer says expressly that he had composed a separate treatise on the causes of the corruption of eloquence (''Inst. Or.'', 6, 8, 6), as well as on",
+   "c2s3": "many other passages in which this same work is cited, without the author’s indicating the title. How can we suppose, it is asked, that either Tacitus or Pliny would be inclined to treat of a subject which had already been discussed by Quintilian? These same critics observe, moreover, that there appears to be a great analogy, not only between the matters treated of in this dialogue and those which form the subject of Quintilian’s writings, but also between his style and that of the work in question. But it may be replied, in the first place, that, at the time when the dialogue was written, Quintilian was already thirty-three years of age, a period of life to which the expression ''juvenis admodum'' can with no propriety whatever be made to apply. In the next place, the argument deduced from analogy of style is not the most conclusive, since those critics who assign the work to Pliny or Tacitus adduce a similar argument in support of their claims. On the other hand, the argument which has been drawn from identity of title would be a very strong",
+   "c2s4": "one, if it were not a fact that the second title, which is found in modern editions, ''De causis corruptæ eloquentiæ'', owes its existence entirely to Lipsius, who thought fit to add this second title, which he had found in Quintilian All the manuscripts and the early editions merely have the title ''De claris oratoribus'', or else this one, ''Dialogus an sui sæculi oratores et quare concedant.'' Another circumstance very much against the idea of Quintilian’s being the author of the piece, is the fact of his more than once referring the reader to his other work for matters of which the dialogue we",
+   "c2s5": "are considering makes not the slightest mention; such, for example, are the hyperbole and exaggeration, of which he speaks in the third book, ch. 3 and 6. The latest editor of Quintilian, Spalding, has carefully collected all these passages, which, in his opinion, show that Quintilian was not the author of the dialogue.—On the introduction of printing, the manuscript of the Annals had become so scarce, that, when Vindelinus of Spires published his edition, in 1468 or 1469, of the works of Tacitus, it contained merely the last six books of the Annals, four books of the History, with part of the fifth, the Treatise on the Manners of the Germans, and the Dialogue concerning Oratory. The"
+  },
+  "figure_files": {},
+  "figures": [],
+  "across": [],
+  "refused": [],
+  "unread": {},
+  "rejected": {},
+  "disagreements": {
+   "0": [
+    0,
+    1
+   ],
+   "1": [
+    0,
+    6
+   ],
+   "2": [
+    0,
+    1
+   ]
+  },
+  "usage": {
+   "figures": {
+    "batch": true,
+    "calls": 1,
+    "input_tokens": 2402,
+    "output_tokens": 14,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "text": {
+    "batch": true,
+    "calls": 11,
+    "input_tokens": 14977,
+    "output_tokens": 2784,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 34837
+   }
+  },
+  "captions_marked": true,
+  "insets": {}
+ },
+ "raw_text": "<noinclude><pagequality level=\"1\" user=\"transcriber\" />{{RunningHeader|TACITUS.||TACITUS.}}</noinclude>manner, and, it may be added, the omissions of the copyists, have occasioned some difficulties; but he who has made himself familiar with the peculiarities of his style will not be much embarrassed. But still it may be said that, in so long a work, one continued strain of studied brevity fatigues the ear, and tires the reader by an unvaried and disgusting monotony. Variety, it must be admitted, would give new graces to the narrative, and prevent too much uniformity. The celebrated Montaigne observes, that Tacitus abounds with strong and vigorous sentences, often constructed with point and subtlety, agreeably to the taste of the age, which delighted in the gay and brilliant; and when those were not in the thought, the writer was sure to find an antithesis in the expression. And yet it is remarkable that the same writer, who owns that for twenty years together he read by fits and starts, tells us himself that he read Tacitus a second time in one regular train, without interruption.—A third allegation of the critics is, that Tacitus was a misanthrope, who beheld human nature with a malignant eye, and, always suspecting the worst, falsified facts, in order to paint men worse than they were. The answer is obvious: Tacitus was fallen on evil times; he says, “A black and evil period lies before me. The age was sunk to the lowest depth of sordid adulation, insomuch that not only the most illustrious citizens, in order to secure themselves, were obliged to crouch in bondage; but even men of consular and prætorian rank, and the whole senate, tried, with emulation, who should be the most obsequious of slaves.” (''Ann.'', 3, 65.) In such times, who could live free from suspicion? Tacitus knew the character of Tiberius; he was an accurate observer of mankind: but he must have been credulous indeed, or the willing dupe of a profligate court, if he had not laid open the secret motives of all, and traced their actions to their first principles. At the head of the critics who have endeavoured to enforce the charge of falsehood and malevolence stands Famianus Strada, the elegant author of the well-known ''Prolusiones Academicæ'', and the wars in Holland, entitled ''De Bello Belgico:'' but it will be sufficient, in answer to his laboured declamations, to say with Lord Bolingbroke, “He was a rhetor, who condemned Tacitus, and presumed to write history himself.”—The imputation of atheism, which has been urged by critics of more piety than discernment, is easily refuted. Whatever were our author’s doubts concerning fate, free-will, and the influence of the planets, let the fine apostrophe to the departed spirit of Agricola be perused with attention, and every sentiment will discover a mind impressed with the idea of an overruling Providence. There are many passages in the Annals and the History to the same effect: but more on this head is unnecessary. Nor does the paradox suggested by Boccalini deserve a longer discussion. That author gives it as his opinion, that the whole design of the Annals was to teach the art of despotism: it may, with as good reason, be said, that Lord Clarendon wrote the history of the Grand Rebellion with intent to teach schismatics, Puritans, and Republicans how to murder the king. (''Murphy'', ''Essay on the Life and Genius of Tacitus'', p. 10, ''seqq.'')—There has come down to us a dialogue entitled ''De claris oratoribus, sive de causis corruptæ eloquentiæ.'' The manuscripts and old editions name Tacitus as the author of this production; a great number of commentators, however, ascribe it to Quintilian, and some to Pliny the Younger. They who argue from the language of manuscripts allege in their favour Pomponius Sabinus, a grammarian, who states that Tacitus had given to the works of Mæcenas the epithet of ''calamistri.'' Now the passage to which the grammarian alludes is actually found in the 26th chapter of the dialogue under consideration. The author of the dialogue, moreover, informs us, in the first chapter, that he was a very young man (''juvenis admodum'') when he wrote it, or, at least, when he supposes it to have been held in his presence. This point of time is clearly determined in the 17th chapter; it was the sixth year of the reign of Vespasian, A.D. 75. Tacitus at this period would be about sixteen years of age. From what has been said then, it will be perceived that, as far as chronology is concerned, nothing prevents our regarding Tacitus as the author of the dialogue in question. It is true, we find a marked difference between the style of the writer of this dialogue and that of the historian; but would not the intervening period of forty years sufficiently account for this discrepance, and the language of the man be different from the tone of early youth? Might not, too, the same writer have varied his style in order to adapt it to different subjects? Ought he not to assimilate it to the various characters who bear a part in the dialogue? Induced by these and other reasons, Pithou, Dodwell, Schulze, and many others, have given their opinion in favour of our adhering to the titles of the manuscripts, and have ascribed the dialogue to Tacitus. Rhenanus was the first who entertained doubts respecting the claim of Tacitus to the authorship of this production, and since his time, Dousa, Stephens, Freinshemius, and others no less celebrated, have contended that Quintilian, not Tacitus, must be regarded as the true writer of the work. They place great reliance on two passages of Quintilian, where that writer says expressly that he had composed a separate treatise on the causes of the corruption of eloquence (''Inst. Or.'', 6, 8, 6), as well as on many other passages in which this same work is cited, without the author’s indicating the title. How can we suppose, it is asked, that either Tacitus or Pliny would be inclined to treat of a subject which had already been discussed by Quintilian? These same critics observe, moreover, that there appears to be a great analogy, not only between the matters treated of in this dialogue and those which form the subject of Quintilian’s writings, but also between his style and that of the work in question. But it may be replied, in the first place, that, at the time when the dialogue was written, Quintilian was already thirty-three years of age, a period of life to which the expression ''juvenis admodum'' can with no propriety whatever be made to apply. In the next place, the argument deduced from analogy of style is not the most conclusive, since those critics who assign the work to Pliny or Tacitus adduce a similar argument in support of their claims. On the other hand, the argument which has been drawn from identity of title would be a very strong one, if it were not a fact that the second title, which is found in modern editions, ''De causis corruptæ eloquentiæ'', owes its existence entirely to Lipsius, who thought fit to add this second title, which he had found in Quintilian All the manuscripts and the early editions merely have the title ''De claris oratoribus'', or else this one, ''Dialogus an sui sæculi oratores et quare concedant.'' Another circumstance very much against the idea of Quintilian’s being the author of the piece, is the fact of his more than once referring the reader to his other work for matters of which the dialogue we are considering makes not the slightest mention; such, for example, are the hyperbole and exaggeration, of which he speaks in the third book, ch. 3 and 6. The latest editor of Quintilian, Spalding, has carefully collected all these passages, which, in his opinion, show that Quintilian was not the author of the dialogue.—On the introduction of printing, the manuscript of the Annals had become so scarce, that, when Vindelinus of Spires published his edition, in 1468 or 1469, of the works of Tacitus, it contained merely the last six books of the Annals, four books of the History, with part of the fifth, the Treatise on the Manners of the Germans, and the Dialogue concerning Oratory. The<noinclude><references/></noinclude>"
+}
