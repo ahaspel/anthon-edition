@@ -1,34 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Written by tools/site_pages.py: edit that, not this. -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Front matter &middot; Anthon&rsquo;s Classical Dictionary</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <!-- A placeholder until the book's own home page is written: the engine's
-       pages link here, so the site needs one to assemble. -->
   <style>
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
             --border: #d4cab8; --link: #7b3f00; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg);
            color: var(--text); line-height: 1.6; }
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
-    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
-            padding: 20px 24px; }
-    h1 { margin-top: 0; font-size: 1.8rem; font-variant: small-caps; letter-spacing: 0.06em; }
     a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    nav a { margin-right: 18px; }
-    .muted { color: var(--muted); }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
+            padding: 20px 32px; margin-bottom: 20px; }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
+    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+    h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    .print p { margin: 0; text-indent: 1.5em; }
+    .print .centered, .print .centered p { text-align: center; text-indent: 0; margin: 0.7em 0; }
+    .print .small-caps { font-variant: small-caps; }
+    .dedication { font-size: 0.85rem; max-width: 34em; margin: 0 auto; }
+    .works p { text-indent: -1.5em; padding-left: 1.5em; margin-bottom: 0.25em; }
+    .works .centered, .works .centered p { padding-left: 0; }
+    .page-marker { display: none; }
   </style>
 </head>
 <body>
   <div class="page">
+    <div class="card top">
+      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
+      <a href="/index.html">Articles</a>
+      <a href="/ancillary.html">Front matter</a>
+      <a href="/download.html">Download</a>
+    </div>
     <div class="card">
+
       <h1>Front matter</h1>
-      <p><a href="/home.html">&larr; A Classical Dictionary</a></p>
-      <p class="muted">The dedication, the preface and the list of works are read, and will be set here.</p>
+      <p><a href="/preface.html">Preface to the Fourth Edition</a><br>
+        <a href="/works.html">List of Works</a> in the author&rsquo;s library, consulted for this edition<br>
+        <a href="/article/01-1455-897cad">Essay on the Measures, Weights, and Moneys of the Greeks and Romans</a></p>
+      <h2>Dedication</h2>
+      <div class="print dedication"><div class="centered">TO</div><p><div class="centered">JOHN ANTHON, ESQ.,</div><p><div class="centered">COUNSELLOR AT LAW, &amp;c.,</div><p><div class="centered">WHO, AMID THE DUTIES OF A LABORIOUS PROFESSION, CAN STILL FIND LEISURE FOR HOLDING CONVERSE WITH THE PAGES OF ANTIQUITY, AND IN WHOM LEGAL ERUDITION IS SO HAPPILY BLENDED WITH THE LIGHTER GRACES OF ANCIENT AND MODERN LITERATURE,</div><p><div class="centered">THIS WORK</div><p><div class="centered">IS</div><p><div class="centered">AFFECTIONATELY INSCRIBED,</div><p><div class="centered">AS A FEEBLE RETURN FOR MANY ACTS OF FRATERNAL KINDNESS, AND (IF A BROTHER MAY BE ALLOWED TO EXPRESS HIMSELF IN THIS WAY) AS A TESTIMONIAL OF FOND REGARD FOR EMINENT ABILITIES IN UNISON WITH EMINENT INTEGRITY AND WORTH</div></div>
+      <h2 id="about">About this edition</h2>
+      <p>This is Charles Anthon&rsquo;s <em>Classical Dictionary</em> in its fourth edition: the
+geography, history, biography, mythology and fine arts of the Greeks and Romans, in one volume,
+with the Supplement he added in 1843 and Abraham B. Conger&rsquo;s essay on ancient measures,
+weights and moneys. Nothing is abridged or modernized.</p>
+<p>The text was transcribed by machine from the University of Toronto&rsquo;s copy, scanned by the
+<a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>, and is being
+proofread against the scans by hand. So far 2 of its 1,459 printed pages have been
+proofread. An article on pages that have not been says so, and the <em>Scan</em> button beside
+every article shows the printed page next to the text.</p>
+<p>That copy has lost its title page. The one on the home page is from an 1852 printing of the same
+plates, in the Library of Congress.</p>
+<p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two
+works then coming out in parts, the new <em>Classical Dictionary</em> in London and Pauly&rsquo;s
+<em>Real-Encyclop&auml;die</em>, and they had got no further. An article with an addition there
+links to it.</p>
     </div>
   </div>
 </body>

@@ -38,6 +38,7 @@ uv run --no-sync python -m wikikit.pipeline.post_export
 uv run --no-sync python tools/divisions.py
 
 echo "=== Site pages and the local search [$(elapsed)]"
+uv run --no-sync python tools/site_pages.py
 uv run --no-sync python -m wikikit.site.build
 # the search engine on this machine, and the key it was started with here
 MEILI_INDEX=anthon ARTICLES_DIR=data/derived/articles \

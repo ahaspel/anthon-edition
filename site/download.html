@@ -1,34 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Written by tools/site_pages.py: edit that, not this. -->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Download &middot; Anthon&rsquo;s Classical Dictionary</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <!-- A placeholder until the book's own home page is written: the engine's
-       pages link here, so the site needs one to assemble. -->
   <style>
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
             --border: #d4cab8; --link: #7b3f00; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg);
            color: var(--text); line-height: 1.6; }
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
-    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
-            padding: 20px 24px; }
-    h1 { margin-top: 0; font-size: 1.8rem; font-variant: small-caps; letter-spacing: 0.06em; }
     a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    nav a { margin-right: 18px; }
-    .muted { color: var(--muted); }
+
+    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
+            padding: 20px 32px; margin-bottom: 20px; }
+    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
+    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+    h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
+    .print p { margin: 0; text-indent: 1.5em; }
+    .print .centered, .print .centered p { text-align: center; text-indent: 0; margin: 0.7em 0; }
+    .print .small-caps { font-variant: small-caps; }
+    .dedication { font-size: 0.85rem; max-width: 34em; margin: 0 auto; }
+    .works p { text-indent: -1.5em; padding-left: 1.5em; margin-bottom: 0.25em; }
+    .works .centered, .works .centered p { padding-left: 0; }
+    .page-marker { display: none; }
   </style>
 </head>
 <body>
   <div class="page">
+    <div class="card top">
+      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
+      <a href="/index.html">Articles</a>
+      <a href="/ancillary.html">Front matter</a>
+      <a href="/download.html">Download</a>
+    </div>
     <div class="card">
+
       <h1>Download</h1>
-      <p><a href="/home.html">&larr; A Classical Dictionary</a></p>
-      <p class="muted">To come.</p>
+      <p>There is nothing to download yet. The dictionary will be offered here once more of it has been proofread.</p>
     </div>
   </div>
 </body>
