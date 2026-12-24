@@ -15,6 +15,7 @@ Weights, and Moneys of the Greeks and Romans with its tables.
 from wikikit.corpora import Corpus
 
 from anthon.boundaries import article_starts
+from anthon.references import cite_index, cited_names, companions
 from anthon.titles import article_end, title_end, title_qualifier
 
 
@@ -84,11 +85,22 @@ ANTHON = Corpus(
     raw_dir="anthon",
     derived_dir="data/derived",
     images_dir="data/images",
-    # The site: beside the Century's, under a path of the author's own host,
-    # so every address the engine writes starts with /anthon (`Corpus.root`).
-    site="https://reference.aaronhaspel.com/anthon",
+    # The site: a domain of its own (user, 2026-12-24).
+    site="https://classicaldictionary.org",
+    work_name="Anthon’s Classical Dictionary",
+    edition_label="Fourth Edition",
+    monogram="A",
+    site_dir="site",
+    search_index="anthon",
+    # Not yet: no search key, no analytics site, no volume-scan address; and
+    # the book names no contributors.  Empty, not absent, so the local preview
+    # assembles; the first three need real values before the site is public.
+    search_key="",
+    analytics_code="",
+    volume_scans_url="",
+    contributor_example="",
     # What the transcriber is told about this book: its pages in its own words.
-    data_files=frozenset({"templates/scan_page.md"}),
+    data_files=frozenset({"templates/scan_page.md", "hyphen_map.json"}),
     # Where articles start: a paragraph opening with a title-word in small
     # capitals (anthon/boundaries.py); from the dictionary's first leaf through
     # the Essay's last table.
@@ -100,6 +112,10 @@ ANTHON = Corpus(
     title_qualifier=title_qualifier,
     article_end=article_end,
     addresses_by_place=True,
+    # Its cross-references, "(''Vid.'' Leda.)" (anthon/references.py).
+    cited_names=cited_names,
+    cite_index=cite_index,
+    companions=companions,
     # Every page is transcribed from its scan.
     page_scan=_page_scan,
     page_scan_url=_page_scan_url,

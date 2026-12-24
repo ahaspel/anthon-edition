@@ -48,7 +48,7 @@ PENCIL = {
 CROP = (40, 30, -25, -40)
 
 if not CACHE.exists():
-    r = requests.get(SOURCE, headers={"User-Agent": "anthon-edition/0.1 (ahaspel@gmail.com)"}, timeout=180)
+    r = requests.get(SOURCE, headers={"User-Agent": "anthon-edition/0.1 (+https://github.com/ahaspel/anthon-edition)"}, timeout=180)
     r.raise_for_status()
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     CACHE.write_bytes(r.content)
