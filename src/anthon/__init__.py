@@ -125,6 +125,7 @@ ANTHON = Corpus(
     source_url="https://archive.org/details/classicaldiction00anthuoft",
     search_name="Anthon title search",
     dataset_name="anthon-classical-dictionary",
+    dataset_repo="classicaldictionary/anthon",
     search_example="labyrinth minotaur",
     subtitle="The Geography, History, Biography, Mythology and Fine Arts of the Greeks and Romans",
     years="Fourth Edition, New York: Harper & Brothers",

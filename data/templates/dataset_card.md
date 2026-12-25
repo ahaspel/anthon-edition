@@ -58,8 +58,8 @@ be read beside a scan of its printed page.
 
 ```python
 from datasets import load_dataset
-articles = load_dataset("britannica11/anthon", split="train")            # the default
-edges    = load_dataset("britannica11/anthon", "xref_edges", split="train")
+articles = load_dataset("classicaldictionary/anthon", split="train")            # the default
+edges    = load_dataset("classicaldictionary/anthon", "xref_edges", split="train")
 ```
 
 An article's `id` is also its address: `https://classicaldictionary.org/article/<id>`. Page

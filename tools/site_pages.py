@@ -5,8 +5,8 @@ engine's one pipeline, so a page corrected at the desk is corrected here.
     uv run python tools/site_pages.py       # part of tools/build_all.sh
 
 The editor's introduction is docs/about.txt, in the markup of
-`wikikit.site.prose`; the note on the text after it is ABOUT, and the home
-page HOME, below: edit them THERE, never in the pages this writes.
+`wikikit.site.prose`; the home
+page HOME, below, and the Download page's words in DOWNLOAD: edit them THERE, never in the pages this writes.
 """
 import html
 import json
@@ -60,6 +60,14 @@ ABOUT_STYLE = """
     @media (max-width: 900px) { .body { margin-right: 0; }
       .shoulder-heading { position: static; display: block; width: auto; margin: 0.5em 0 0.2em;
         font-weight: 600; color: var(--text); } }
+"""
+#: Where the book is sold; None until the shop page exists.
+SHOP = None
+DOWNLOAD_STYLE = """
+    .dl { border-top: 1px solid var(--border); padding: 12px 0; }
+    .dl p { margin: 2px 0 0; }
+    .dl .name { font-size: 1.08rem; }
+    .dl .meta { margin-left: 10px; }
 """
 PAGE = """<!DOCTYPE html>
 <html lang="en">
@@ -169,10 +177,6 @@ def set_in(template: str, **parts: str) -> str:
     return re.sub(r"\[\[(\w+)\]\]", lambda m: parts[m[1]], template)
 
 
-def proofread(page: str) -> bool:
-    return re.search(r'<pagequality level="[34]"', page) is not None
-
-
 def printed(leaves: range) -> str:
     """The leaves' text as HTML, its notes after it."""
     pages = [(p.page, p.text) for p in load_pages(1, pages=leaves)[0]]
@@ -226,6 +230,39 @@ def about_page() -> str:
             + f'<div class="body">{p.html}</div>')
 
 
+def offer(name: str, to: str | None, meta: str, says: str) -> str:
+    title = f'<a href="{to}">{name}</a>' if to else name
+    return (f'      <div class="dl"><span class="name">{title}</span><span class="meta">{meta}</span>\n'
+            f'        <p>{says}</p></div>')
+
+
+def download_page(articles: int) -> str:
+    def size(part: str) -> str:
+        return f"{ANTHON.derived(f'anthon-{part}.tar.gz').stat().st_size / 1e6:.1f} MB"
+
+    doi = ANTHON.concept_doi
+    cite = f' To cite it: <a href="https://doi.org/{doi}">doi.org/{doi}</a>.' if doi else ""
+    return "\n".join((
+        "      <h1>Download</h1>",
+        "      <p>The dictionary can be had in several forms: the book for a modest price, the data free.</p>",
+        "      <h2>The book</h2>",
+        offer("The complete edition", SHOP, "EPUB and GoldenDict dictionary, $14.95" + ("" if SHOP else "; coming shortly"),
+              f"All {articles:,} articles, the Supplement and the essay on measures, weights and moneys, in one "
+              "DRM-free e-book, cross-linked throughout, with search by title and full text that needs no connection. "
+              "With it comes the same text as an MDX dictionary, for "
+              '<a href="https://github.com/xiaoyifang/goldendict-ng">GoldenDict-ng</a>, the free dictionary reader. '
+              "Corrected editions are free to purchasers."),
+        "      <h2>The data</h2>",
+        "      <p>The complete text, under <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p>",
+        offer("Dataset", "/download/anthon-corpus.tar.gz", f"tar.gz, {size('corpus')}",
+              "Each article as one JSON record, its text in Markdown, with its numbered parts and "
+              "cross-references, and the cross-references again as a graph. Also on "
+              f'<a href="https://huggingface.co/datasets/{ANTHON.dataset_repo}">HuggingFace</a>.'),
+        offer("TEI edition", "/download/anthon-tei.tar.gz", f"tar.gz, {size('tei')}",
+              "The scholarly encoding: one TEI P5 document for each article, every one valid against the TEI "
+              f"Consortium&rsquo;s own schema.{cite}")))
+
+
 def main() -> None:
     rows = json.loads(ANTHON.derived("articles/index.json").read_text(encoding="utf-8"))
     row = next(r for r in rows if r["ws_page_start"] == ESSAY_LEAF)
@@ -252,9 +289,8 @@ def main() -> None:
              ("Read", f"/article/{essay}"), ("View source scans", scans(essay_leaves, "Essay")))))))
     write("about.html", set_in(PAGE, style=STYLE + ABOUT_STYLE, title="About this edition",
                                body=about_page()))
-    write("download.html", set_in(PAGE, style=STYLE, title="Download", body="""
-      <h1>Download</h1>
-      <p>There is nothing to download yet.</p>"""))
+    write("download.html", set_in(PAGE, style=STYLE + DOWNLOAD_STYLE, title="Download",
+                                  body=download_page(len(rows))))
 
 
 if __name__ == "__main__":
