@@ -5,6 +5,7 @@ which says how it works and what its commands do), with what is the book's own.
     uv run python tools/desk.py index OUT
     uv run python tools/desk.py apply SRC [1:LEAF[-LEAF] ...]
     uv run python tools/desk.py give PERSON 1:LEAF[-LEAF] ...
+    uv run python tools/desk.py serve [PORT] [1:LEAF[-LEAF] ... | FILE]
 """
 from __future__ import annotations
 

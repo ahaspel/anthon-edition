@@ -1,0 +1,23 @@
+# Your introduction to the Anthon goes in this file, below these lines.
+# A line that starts with # is a note to you and never shows on the site.
+#
+# The markup is Britannica's:
+#   a blank line              starts a new paragraph
+#   THEMISTOCLES              capitals link to that article, if there is one
+#   {{Virgil|VIRGILIUS}}      your own words, linked to an article
+#   [words](https://...)      a link to anywhere else
+#   *italic*
+#   ---The plates.---         a heading in the margin, listed at the top
+#   :New York                 a line set in; :: sets it in twice as far
+#
+# To see the page: tell Claude, or run
+#   cd /d/work/anthon-edition && uv run --no-sync python tools/site_pages.py
+# and open http://127.0.0.1:8002/about.html
+
+
+Charles Anthon's Classical Dictionary, first published in 1843, became a popular crib of English-speaking schoolboys for the better part of a century. Schoolmasters frowned on it, as the [brief entry on Anthon](https://britannica11.org/article/02-0107-420571/anthon-charles) in the 11th edition of the Encyclopedia Britannica notes, "owing to the large amount of assistance, especially translations, contained in the notes." Such remonstrances concern us as much now as they concerned the schoolboys then.
+
+It is mildly disreputable to cite dictionaries and encyclopedias, confessing implicitly one's ignorance of the primary texts. Thus Anthon's dictionary receives less attention than it deserves. A notable exception is Yvor Winters, always scrupulous about his sources, who remarks in his notes to his Collected Poems that his Heracles "is treated as a Sun-god, the particular statement used being that of Anthon's *Classical Dictionary*."
+
+ 
+

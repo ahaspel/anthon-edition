@@ -36,3 +36,18 @@ def test_worn_type(printed, ours):
 ])
 def test_left_alone(text):
     assert worn_type(text) == text
+
+
+@pytest.mark.parametrize("printed, set_", [
+    ("(Vid. Ptolemæus, XIV.)", "(''Vid.'' Ptolemæus, XIV.)"),
+    ("(vid., however, remarks", "(''vid.'', however, remarks"),
+    ("(''Vid'' Marius.)", "(''Vid.'' Marius.)"),
+    ("(''Vid''. Emporiæ.)", "(''Vid.'' Emporiæ.)"),
+    ("''Vid'', Cæsarea ad Argæum", "''Vid.'' Cæsarea ad Argæum"),
+    ("''(Vid.'' Malia.)", "(''Vid.'' Malia.)"),
+    ("(''Vid.'' Leda.)", "(''Vid.'' Leda.)"),
+    ("(''Vid. Argonautæ.'')", "(''Vid. Argonautæ.'')"),
+    ("''Antiochia Epidaphnes, vid.'' Daphne", "''Antiochia Epidaphnes, vid.'' Daphne"),
+])
+def test_vid_is_always_italic_with_its_stop(printed, set_):
+    assert worn_type(printed) == set_ == worn_type(set_)
