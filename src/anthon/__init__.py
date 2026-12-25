@@ -16,6 +16,7 @@ from wikikit.corpora import Corpus
 
 from anthon.boundaries import article_starts
 from anthon.references import cite_index, cited_names, companions
+from anthon.rules import worn_type
 from anthon.titles import article_end, title_end, title_qualifier
 
 
@@ -91,6 +92,7 @@ ANTHON = Corpus(
     edition_label="Fourth Edition",
     monogram="A",
     site_dir="site",
+    text_rules=(worn_type,),  # the stops worn from the plates, the printer's loose spaces
     text_face='"Gentium Plus", Georgia',  # its files and face.css are in site/
     search_index="anthon",
     # Public: it can search this one index and do nothing else.

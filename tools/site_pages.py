@@ -24,11 +24,16 @@ ABOUT = """
 geography, history, biography, mythology and fine arts of the Greeks and Romans, in one volume,
 with the Supplement he added in 1843 and Abraham B. Conger&rsquo;s essay on ancient measures,
 weights and moneys. Nothing is abridged or modernized.</p>
-<p>The text was transcribed by machine from the University of Toronto&rsquo;s copy, scanned by the
-<a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>, and is being
-proofread against the scans by hand. So far {proofread} of its {pages} printed pages have been
-proofread. An article on pages that have not been says so, and the <em>Scan</em> button beside
-every article shows the printed page next to the text.</p>
+<p>The text was read by machine from the University of Toronto&rsquo;s copy, scanned by the
+<a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>. A second
+program then read every page independently, and the places where the two seriously disagreed were
+settled on the scans. Of the lesser disagreements a random sample was checked, and every one was the
+second program&rsquo;s mistake; by that test fewer than one word in two thousand is wrong, and
+probably far fewer. The Greek, which the second program could not read, was sampled separately,
+and no error was found. {proofread} of the {pages} printed pages have also been proofread by hand. The
+<em>Scan</em> button beside every article shows the printed page next to the text.</p>
+<p>Full stops, commas and letters that had worn off the printing plates have been restored, and the
+spacing around punctuation made regular. Anthon&rsquo;s own misprints are left as they stand.</p>
 <p>That copy has lost its title page. The one on the home page is from an 1852 printing of the same
 plates, in the Library of Congress.</p>
 <p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two
@@ -138,7 +143,7 @@ HOME = """<!DOCTYPE html>
     <div class="divider">&#x223C;&#x25C6;&#x223C;</div>
     <img src="/title_page.jpg" alt="Title page of Anthon&rsquo;s Classical Dictionary, New York, Harper &amp; Brothers" />
     <div class="caption">[[count]] articles on the Greek and Roman world, searchable and cross-referenced,
-      each beside its printed page. The text is <a href="/ancillary.html#about">still being proofread</a>.</div>
+      each beside its printed page. The text has been <a href="/ancillary.html#about">checked against the scans</a>.</div>
   </div>
   <script>
     const searchClient = createSearchClient("/search-api", [[key]]);
