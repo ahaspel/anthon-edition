@@ -84,6 +84,7 @@ def _ancillary():
 ANTHON = Corpus(
     key="anthon",
     title="A Classical Dictionary",
+    author="Charles Anthon",
     scan_name=lambda volume: "classicaldiction00anthuoft",
     # leaves in the scan, covers and blanks included (the archive's
     # imagecount; the zip numbers them 0001-1477 and lacks 1473, a blank)
@@ -125,6 +126,7 @@ ANTHON = Corpus(
     source_url="https://archive.org/details/classicaldiction00anthuoft",
     search_name="Anthon title search",
     dataset_name="anthon-classical-dictionary",
+    concept_doi="10.5281/zenodo.25642568",      # docs/zenodo_deposit.md
     dataset_repo="classicaldictionary/anthon",
     search_example="labyrinth minotaur",
     subtitle="The Geography, History, Biography, Mythology and Fine Arts of the Greeks and Romans",

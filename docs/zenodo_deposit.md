@@ -1,8 +1,17 @@
 # Zenodo deposit: the TEI edition
 
-**Status: not deposited.** The form for the first one is below. A published record
-cannot be deleted and its files cannot be replaced, so fill it in once, by hand, with care.
+**Status: 2026.1 published 2026-12-25.** A published record cannot be deleted and its
+files cannot be replaced: later editions are new versions under the same concept DOI.
 Deposit editions, not builds.
+
+| DOI | value |
+|---|---|
+| **concept** (all versions; the one to cite) | `10.5281/zenodo.25642568` |
+| **version** 2026.1 | `10.5281/zenodo.25642569` |
+
+Checked against the live record: one file, its MD5 the one below. It was built before the DOI
+existed, so its headers do not carry it; any later build does. The site serves this same file
+until the next deposit: do not send a rebuilt TEI without one.
 
 | field | value |
 |---|---|
@@ -19,7 +28,7 @@ title, the description and the relations.
 
 ## Description
 
-> A TEI-P5 encoding of Charles Anthon's *A Classical Dictionary*, fourth edition (New York:
+> A TEI-P5 encoding of Charles Anthon's A Classical Dictionary, fourth edition (New York:
 > Harper & Brothers): 5,750 articles on the geography, history, biography, mythology and fine
 > arts of the Greeks and Romans, with the Supplement and Abraham B. Conger's essay on ancient
 > measures, weights and moneys. There is one TEI document for each article, named by a stable
@@ -53,8 +62,3 @@ title, the description and the relations.
 TEI, TEI P5, classics, classical dictionary, Charles Anthon, ancient history, Greek mythology,
 Roman history, digital edition, reference works, XML, public domain
 
-## After publishing
-
-Put the CONCEPT DOI (all versions) in `concept_doi` in `src/anthon/__init__.py`, run
-`bash tools/derivatives.sh`, and send the site: the Download page then cites it. Record both
-DOIs here, and tag the commit `tei-2026.1`.
