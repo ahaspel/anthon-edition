@@ -16,6 +16,7 @@ from wikikit.corpora import Corpus
 
 from anthon.boundaries import article_starts
 from anthon.references import cite_index, cited_names, companions
+from anthon.rules import worn_type
 from anthon.titles import article_end, title_end, title_qualifier
 
 
@@ -91,14 +92,14 @@ ANTHON = Corpus(
     edition_label="Fourth Edition",
     monogram="A",
     site_dir="site",
+    text_rules=(worn_type,),  # the stops worn from the plates, the printer's loose spaces
     text_face='"Gentium Plus", Georgia',  # its files and face.css are in site/
     search_index="anthon",
-    # Not yet: no search key, no analytics site, no volume-scan address; and
-    # the book names no contributors.  Empty, not absent, so the local preview
-    # assembles; the first three need real values before the site is public.
-    search_key="",
+    # Public: it can search this one index and do nothing else.
+    search_key="117f55849b11e774bdde5aa02d47a5b5b98d07722ef16e2397d6782fc5461847",
+    # No analytics site; the book names no contributors.
     analytics_code="",
-    volume_scans_url="",
+    volume_scans_url="https://archive.org/details/classicaldiction00anthuoft",
     contributor_example="",
     # What the transcriber is told about this book: its pages in its own words.
     data_files=frozenset({"templates/scan_page.md", "hyphen_map.json"}),
