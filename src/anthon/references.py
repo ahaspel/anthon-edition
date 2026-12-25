@@ -1,7 +1,7 @@
 """The Dictionary's own cross-references, and the numbered parts they point to.
 
     (''Vid.'' Leda.)      ''Vid.'' Romulus, and Roma.      (''Vid.'' Jason, II.)
-    (''Vid.'' remarks under the article Hylas.)            ''Vid.'' Supplement.
+    (''Vid.'' remarks under the article Hylas.)
     (Consult remarks under the articles Eteocles and Polynices.)
     (''Vid.'' No. II.)    (''Vid.'' Carthago, § 4.)        (Consult preceding article.)
 
@@ -10,8 +10,9 @@ article, and which part of it, each means; `article_parts` finds the parts.
 The book does not always spell a name twice alike (Danaus, Danaüs), marks
 vowel lengths in its titles only (Acropolīta), and refers by any of the names
 a title sets side by side (Crotōna or Croto), or by the first of a man's names
-("Vid. Numa", filed Numa Pompilius) when one title alone begins with it.  "Supplement" means this same
-name's article there.  A name found nowhere stays plain text.
+("Vid. Numa", filed Numa Pompilius) when one title alone begins with it.  A
+name found nowhere stays plain text; so does "Vid. Supplement", for a line under
+the heading says it (`companions`; the user, 2026-12-25).
 """
 from __future__ import annotations
 
@@ -52,6 +53,8 @@ def _after(text: str, at: int) -> list[tuple[int, int]]:
     spans = []
     while m := _NAME.match(text, at):
         number = _PART.match(text, m.end())
+        if m["name"].startswith("Supplement"):
+            break
         # with a number after it, the markers round the name are inside the span
         spans.append((m.start(), number.end()) if number else m.span("name"))
         more = _NEXT.match(text, number.end() if number else m.end())
@@ -63,8 +66,7 @@ def _after(text: str, at: int) -> list[tuple[int, int]]:
 
 def cited_names(text: str) -> list[tuple]:
     """The spans of the names the book refers to in `text`, in order.  Under a
-    number, "Supplement" is the same number there (it keeps the dictionary's),
-    and "preceding article" the number before."""
+    number, "preceding article" is the number before."""
     spans = set()
     for cue in _VID.finditer(text):
         spans.update(_after(text, _LEAD.match(text, cue.end()).end()))
@@ -80,9 +82,7 @@ def cited_names(text: str) -> list[tuple]:
     parts = [p for p in article_parts(text) if p[1][0] != "§"]
     for i, (a, b) in enumerate(out):
         before = [n for at, n in parts if at < a]
-        if before and text[a:b] == "Supplement":
-            out[i] = (a, b, f"Supplement, {before[-1]}")
-        elif before[1:] and re.match(r"(?:preceding|previous)\s", text[a:b]):
+        if before[1:] and re.match(r"(?:preceding|previous)\s", text[a:b]):
             out[i] = (a, b, f"No. {before[-2]}")
     return out
 
@@ -184,22 +184,18 @@ def cite_index(rows: list):
     order = [r["filename"] for r in sorted(rows, key=lambda r: r.get("id", 0))]
     place = {fn: i for i, fn in enumerate(order)}
     whole, part, loose, first = (defaultdict(list) for _ in range(4))
-    supplement, titled, own = {}, {}, {}
+    own, numbered = {}, {}
     for row in sorted(rows, key=lambda r: r["filename"]):
         fn, (title, *names) = row["filename"], _names(row["title"])
         own[fn] = {_key(n) for n in (title, *names)}
-        if _in_supplement(row):
-            titled.setdefault(_key(title), fn)   # its own title before another's second name
-            for n in own[fn]:
-                supplement.setdefault(n, fn)
         whole[_key(title)].append(fn)
+        if not _in_supplement(row):
+            numbered[_key(title)] = max(numbered.get(_key(title), (-1, "")), (row.get("body_length", 0), fn))
         for n in names:
             part[_key(n)].append(fn)
         first[_key(title).split(" ")[0]].append(fn)
         for n in {_loose(k) for k in own[fn]}:
             loose[n].append(fn)
-    supplement |= titled
-
     def find(name: str, self_fn: str) -> str | tuple | None:
         if name.endswith("article"):
             at = place.get(self_fn, 0) + (1 if name.startswith("following") else -1)
@@ -212,13 +208,12 @@ def cite_index(rows: list):
             if name in ("", "No.") or _key(name) in own.get(self_fn, ()):
                 return self_fn, part
             fn = article(name, self_fn)
+            # of namesakes in the dictionary, the one with numbers: the longest
+            fn = numbered.get(_key(name), (0, fn))[1] if fn in whole.get(_key(name), ()) else fn
             return (fn, part) if fn else None
         return article(name, self_fn)
 
     def article(name: str, self_fn: str) -> str | None:
-        if name.startswith("Supplement"):
-            return next((supplement[k] for k in sorted(own.get(self_fn, ()), key=len, reverse=True)
-                         if k in supplement and supplement[k] != self_fn), None)
         words = name.split()
         for table in (whole, part):
             for n in range(len(words), 0, -1):
@@ -237,14 +232,40 @@ def cite_index(rows: list):
     return find
 
 
+#: The dictionary's articles whose name the Supplement spells otherwise.
+_CONTINUED = {"Ænobarbus": "Ahenobarbus", "Æmilia": "Æmilia Gens", "Actorius": "Actorius Naso",
+              "Agathotycus": "Agathotychus"}
+
+
 def companions(rows: list) -> dict[str, tuple[str, str]]:
-    """The dictionary's article and the Supplement's of the same title, each
-    linked to the other (user, 2026-12-24)."""
-    first, more = {}, {}
+    """The dictionary's article and the Supplement's of the same name, each
+    linked to the other in a line under its heading (user, 2026-12-25)."""
+    continued = {_key(a): _key(b) for a, b in _CONTINUED.items()}
+    supplement, other, main, more = {}, {}, defaultdict(list), {}
     for row in sorted(rows, key=lambda r: r["filename"]):
-        (more if _in_supplement(row) else first).setdefault(_key(row["title"]), row["filename"])
-    out = {}
-    for key in first.keys() & more.keys():
-        out[first[key]] = ("More on this name in the Supplement", more[key])
-        out[more[key]] = ("This name in the Dictionary", first[key])
+        keys = [_key(n) for n in _names(row["title"])[1:]]
+        if _in_supplement(row):
+            supplement.setdefault(_key(row["title"]), row["filename"])
+            more[row["filename"]] = _key(_names(row["title"])[0])       # "C. Aculeo": Aculeo
+            for i, k in enumerate(keys):         # its first name, or for a mere pointer any
+                other.setdefault(k, (row["filename"], i == 0))
+        else:
+            main[_key(row["title"])].append(row)
+    out, back = {}, {}
+    for key, same in main.items():
+        # of namesakes, the one that only points there; else the longest
+        row = min(same, key=lambda r: (r.get("body_length", 0) > 2, -r.get("body_length", 0)))
+        names = [continued.get(k, k) for k in (key, *map(_key, _names(row["title"])[1:]))]
+        fn = next((supplement[k] for k in names if k in supplement), None)
+        if fn is None and key in other and (other[key][1] or row.get("body_length", 0) <= 2):
+            fn = other[key][0]
+        if fn:
+            out[row["filename"]] = ("See Supplement", fn)
+            exact = supplement.get(key) == fn
+            if fn not in back or exact:
+                back[fn] = row["filename"]
+    for fn, key in more.items():
+        if fn not in back and key in main:
+            back[fn] = main[key][0]["filename"]
+    out |= {fn: ("See main article", to) for fn, to in back.items()}
     return out

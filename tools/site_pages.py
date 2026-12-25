@@ -25,30 +25,6 @@ DEDICATION, PREFACE, WORKS = range(5, 6), range(7, 11), range(11, 18)
 
 INTRODUCTION = Path("docs/about.txt")
 
-ABOUT = """
-<p>This is Charles Anthon&rsquo;s <em>Classical Dictionary</em> in its fourth edition: the
-geography, history, biography, mythology and fine arts of the Greeks and Romans, in one volume,
-with the Supplement he added in 1843 and Abraham B. Conger&rsquo;s essay on ancient measures,
-weights and moneys. Nothing is abridged or modernized.</p>
-<p>The text was read by machine from the University of Toronto&rsquo;s copy, scanned by the
-<a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>. A second
-program then read every page independently, and the places where the two seriously disagreed were
-settled on the scans. Of the lesser disagreements a random sample was checked, and every one was the
-second program&rsquo;s mistake; by that test fewer than one word in two thousand is wrong, and
-probably far fewer. The Greek, which the second program could not read, was sampled separately,
-and no error was found. {proofread} of the {pages} printed pages have also been proofread by hand. The
-<em>Scan</em> button beside every article shows the printed page next to the text.</p>
-<p>Full stops, commas and letters that had worn off the printing plates have been restored, and the
-spacing around punctuation made regular. Anthon&rsquo;s own misprints are left as they stand, except
-a word printed twice by accident (four places).</p>
-<p>That copy has lost its title page. The one on the home page is from an 1852 printing of the same
-plates, in the Library of Congress.</p>
-<p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two
-works then coming out in parts, the new <em>Classical Dictionary</em> in London and Pauly&rsquo;s
-<em>Real-Encyclop&auml;die</em>, and they had got no further. An article with an addition there
-links to it.</p>
-"""
-
 STYLE = """
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
             --border: #d4cab8; --link: #7b3f00; }
@@ -177,7 +153,7 @@ HOME = """<!DOCTYPE html>
     <div class="divider">&#x223C;&#x25C6;&#x223C;</div>
     <img src="/title_page.jpg" alt="Title page of Anthon&rsquo;s Classical Dictionary, New York, Harper &amp; Brothers" />
     <div class="caption">[[count]] articles on the Greek and Roman world, searchable and cross-referenced,
-      each beside its printed page. The text has been <a href="/about.html#text">checked against the scans</a>.</div>
+      each beside its printed page. The text has been <a href="/about.html">checked against the scans</a>.</div>
   </div>
   <script>
     const searchClient = createSearchClient("/search-api", [[key]]);
@@ -215,9 +191,7 @@ def write(name: str, text: str) -> None:
 
 
 def section(title: str, leaves: range, kind: str, note: str) -> str:
-    read = all(proofread(p.text) for p in load_pages(1, pages=leaves)[0])
-    state = "Proofread" if read else "Not yet proofread"
-    return (f'      <h1>{title}</h1>\n      <p class="meta">{note} &middot; {state} &middot; '
+    return (f'      <h1>{title}</h1>\n      <p class="meta">{note} &middot; '
             f'<a href="{scans(leaves, title)}">See the scans</a></p>\n'
             f'      <div class="print {kind}">{printed(leaves)}</div>')
 
@@ -233,8 +207,8 @@ def item(title: str, says: str, *links: tuple[str, str]) -> str:
       </div>'''
 
 
-def about_page(note: str) -> str:
-    """The introduction, when there is one, then the note on the text."""
+def about_page() -> str:
+    """The editor's introduction."""
     resolver = LinkResolver()
 
     def article(name: str, paragraph: str):
@@ -246,12 +220,10 @@ def about_page(note: str) -> str:
         print(f"    linked: {name} -> {title}")
     for name in p.unlinked:
         print(f"    NO ARTICLE for {{{{{name}}}}}")
-    if not p.html:
-        return f'<h1 id="text">About this edition</h1>\n      {note}'
     toc = "".join(f'<li><a href="#{slug}">{html.escape(words)}</a></li>' for slug, words in p.headings)
     return ("<h1>About this edition</h1>\n"
             + (f'<div class="toc"><ol>{toc}</ol></div>\n' if toc else "")
-            + f'<div class="body">{p.html}</div>\n<h2 id="text">The text</h2>\n{note}')
+            + f'<div class="body">{p.html}</div>')
 
 
 def main() -> None:
@@ -259,9 +231,6 @@ def main() -> None:
     row = next(r for r in rows if r["ws_page_start"] == ESSAY_LEAF)
     essay = row["filename"].removesuffix(".json")
     essay_leaves = range(row["ws_page_start"], row["ws_page_end"] + 1)
-    book = load_pages(1)[0]
-    done = sum(proofread(p.text) for p in book)
-    about = ABOUT.format(proofread=f"{done:,}", pages=f"{len(book):,}")
     write("home.html", set_in(HOME, style=STYLE, count=f"{len(rows):,}",
                               key=json.dumps(ANTHON.search_key)))
     write("preface.html", set_in(PAGE, style=STYLE, title="Preface",
@@ -282,10 +251,10 @@ def main() -> None:
              "Abraham B. Conger&rsquo;s essay on the measures, weights and moneys of the Greeks and Romans, with its tables.",
              ("Read", f"/article/{essay}"), ("View source scans", scans(essay_leaves, "Essay")))))))
     write("about.html", set_in(PAGE, style=STYLE + ABOUT_STYLE, title="About this edition",
-                               body=about_page(about.strip())))
+                               body=about_page()))
     write("download.html", set_in(PAGE, style=STYLE, title="Download", body="""
       <h1>Download</h1>
-      <p>There is nothing to download yet. The dictionary will be offered here once more of it has been proofread.</p>"""))
+      <p>There is nothing to download yet.</p>"""))
 
 
 if __name__ == "__main__":

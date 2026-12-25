@@ -44,11 +44,14 @@ def test_only_after_its_cues():
 
 
 def test_under_a_number_the_words_mean_that_number():
-    """The Supplement keeps the dictionary's numbers; "preceding article", in
-    part II, is part I."""
-    text = f"«TITLE:X«/TITLE»I. one.—II. two. {VID} Supplement.—III. three. {VID} preceding article."
-    assert [m[2] for m in cited_names(text)] == ["Supplement, II", "No. II"]
-    assert [len(m) for m in cited_names(f"a man. {VID} Supplement.")] == [2]
+    """"Preceding article", in part II, is part I."""
+    text = f"«TITLE:X«/TITLE»I. one.—II. two.—III. three. {VID} preceding article."
+    assert [m[2] for m in cited_names(text)] == ["No. II"]
+    assert [len(m) for m in cited_names(f"a man. {VID} preceding article.")] == [2]
+
+
+def test_the_supplement_is_named_under_the_heading_only():
+    assert cited_names(f"a man. {VID} Supplement. {VID} «SC»Supplement«/SC».") == []
 
 
 def _parts(body):
@@ -76,7 +79,6 @@ def test_what_a_cited_name_means():
     assert find("Leda", "d") == "a" and find("Croto", "d") == "b" and find("Pollux", "a") == "c"
     assert find("Aculeo", "a") == "f" and find("Danaüs", "a") == "g"
     assert find("Argos", "a") == "d"                    # the dictionary's
-    assert find("Supplement", "d") == "e" and find("Supplement", "a") is None
     assert find("Numa", "a") == "h" and find("Hadrumetum", "a") == "i"
     assert find("Leda II", "d") == find("Leda, II", "d") == ("a", "II")
     assert find("Leda II", "a") == ("a", "II") == find("No. II", "a")       # its own part
@@ -112,7 +114,25 @@ def test_names_filed_otherwise_and_numbers_given_wrongly():
     assert find("Lindus", "Lindus") is None                                # no look-alike of itself
 
 
-def test_the_supplements_own_title_first():
-    find = cite_index([{"id": i, "filename": f, "title": t, "ws_page_start": p} for i, (f, t, p) in enumerate((
-        ("a", "Adrastus", 37), ("b", "Adrāntus or Adrastus", 1430), ("c", "Adrastus", 1431), ("d", "C. Adrastus", 1432)))])
-    assert find("Supplement, I", "a") == ("c", "I")
+def test_which_article_the_supplement_continues():
+    rows = [{"filename": f, "title": t, "ws_page_start": p, "body_length": n} for f, t, p, n in (
+        ("a", "Alexander", 123, 30), ("b", "Alexander", 127, 1779), ("c", "Alexander", 1450, 3900),
+        ("d", "Adrastus", 37, 298), ("e", "Adrantus", 37, 2), ("f", "Adrantus or Adrastus", 1430, 90),
+        ("g", "Adrastus", 1431, 600), ("h", "Aleuadæ", 105, 2), ("i", "Aleuas", 105, 2),
+        ("j", "Aleuadæ and Aleuas", 1431, 300), ("k", "Ister", 691, 91), ("l", "Æthicus, Hister or Ister", 1433, 80))]
+    assert {k: v for k, (_, v) in companions(rows).items()} == {
+        "b": "c", "c": "b", "d": "g", "g": "d", "e": "f", "f": "e", "h": "j", "i": "j", "j": "h"}
+    assert companions(rows)["b"][0] == "See Supplement" and companions(rows)["c"][0] == "See main article"
+
+
+def test_a_second_man_of_the_name_goes_back_too():
+    rows = [{"filename": f, "title": t, "ws_page_start": p, "body_length": 2} for f, t, p in (
+        ("a", "Aculeo", 35), ("b", "Aculĕo", 1431), ("c", "C. Aculeo", 1432))]
+    assert {k: v[1] for k, v in companions(rows).items()} == {"a": "b", "b": "a", "c": "a"}
+
+
+def test_a_number_means_the_namesake_that_has_numbers():
+    find = cite_index([{"id": i, "filename": f, "title": "Alexander", "ws_page_start": p, "body_length": n}
+                       for i, (f, p, n) in enumerate((("a", 123, 30), ("b", 127, 1779), ("c", 1450, 3900)))]
+                      + [{"id": 9, "filename": "t", "title": "Thebe", "ws_page_start": 1300}])
+    assert find("Alexander I", "t") == ("b", "I") and find("Alexander", "t") == "a"

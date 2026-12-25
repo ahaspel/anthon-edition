@@ -25,3 +25,7 @@ Thumbs.db
 
 # Logs — build runs and tools
 *.log
+
+# The downloads (tools/derivatives.sh)
+epub/
+mdx/

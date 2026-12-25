@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Anthon article record",
+  "description": "One line of articles.jsonl — a single article of Anthon's Classical Dictionary.",
+  "type": "object",
+  "required": ["id", "title", "url", "markdown"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "description": "Stable identifier, the node id in the cross-reference graph and the tail of the article's address.", "examples": ["01-0747-a9d736"] },
+    "title": { "type": "string", "description": "Article heading as printed." },
+    "type": { "type": "string", "description": "Article kind; always 'article' in this book." },
+    "volume": { "type": "integer", "description": "Always 1: the book is one volume." },
+    "page_start": { "type": ["string", "null"], "description": "First printed page of the article, as the book numbers it (eight pages carry a star: '89*')." },
+    "page_end": { "type": ["string", "null"], "description": "Last printed page (may equal page_start)." },
+    "word_count": { "type": ["integer", "null"] },
+    "url": { "type": "string", "format": "uri", "description": "The article's address on classicaldictionary.org." },
+    "sections": {
+      "type": "array",
+      "description": "The article's numbered parts and headings, in order.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": ["string", "null"] },
+          "slug": { "type": ["string", "null"] },
+          "level": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "description": "Image references (file names), not binaries.",
+      "items": { "type": "object", "additionalProperties": false, "properties": { "file": { "type": "string" } } }
+    },
+    "xrefs": {
+      "type": "array",
+      "description": "Resolved references to other articles.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": { "to": { "type": "string" }, "display": { "type": "string" } }
+      }
+    },
+    "markdown": { "type": "string", "description": "The article's text as Markdown." }
+  }
+}

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The ODD for this edition: which part of TEI it uses.  It describes the
+     documents; what validates them is the TEI Consortium's own tei_all schema. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anthon's Classical Dictionary, Fourth Edition — TEI customisation (ODD)</title>
+        <respStmt xml:id="transcription">
+          <resp>transcription</resp>
+          <orgName>classicaldictionary.org</orgName>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>classicaldictionary.org</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/"/>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Charles Anthon, A Classical Dictionary, fourth edition, New York:
+        Harper &amp; Brothers, transcribed from the University of Toronto's copy.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="section">
+        <head>Scope</head>
+        <p>One TEI document per article, named by the article's stable
+        identifier, which is also the tail of its address at
+        classicaldictionary.org. <gi>teiCorpus</gi> is a catalogue binding them
+        with XInclude; members are self-contained and are meant to be processed
+        individually.</p>
+        <p>The encoding carries what the printed page carried and nothing more.
+        There is no <gi>persName</gi>, <gi>placeName</gi>, <gi>date</gi> or other
+        entity markup: the book does not mark its persons and places.</p>
+      </div>
+
+      <div type="section">
+        <head>Presentation</head>
+        <p>Presentational distinctions the source makes are carried with
+        <att>rendition</att>, declared once per document in <gi>tagsDecl</gi>,
+        so the set is enumerable in the header rather than scattered through the
+        corpus. Distinctions carrying a VALUE rather than a class — a font size,
+        a line height, a transform — ride in <att>style</att> as CSS, because the
+        value is the source's own and bucketing it would discard it.</p>
+        <p>The declared renditions are: <val>sc</val> (small capitals),
+        <val>bold</val>, <val>center</val>, <val>float-left</val>,
+        <val>float-right</val>, <val>mirror</val>, <val>rule-block</val>,
+        <val>rule-inline</val>, <val>bar</val>, <val>verse</val>,
+        <val>sub</val>, <val>sup</val>.</p>
+      </div>
+
+      <div type="section">
+        <head>The elements used</head>
+        <p>Structure: <gi>TEI</gi>, <gi>teiHeader</gi>, <gi>fileDesc</gi>,
+        <gi>titleStmt</gi>, <gi>title</gi>, <gi>author</gi>, <gi>respStmt</gi>,
+        <gi>resp</gi>, <gi>orgName</gi>, <gi>publicationStmt</gi>,
+        <gi>publisher</gi>, <gi>availability</gi>, <gi>licence</gi>,
+        <gi>idno</gi>, <gi>sourceDesc</gi>, <gi>biblStruct</gi>,
+        <gi>monogr</gi>, <gi>edition</gi>, <gi>imprint</gi>, <gi>pubPlace</gi>,
+        <gi>date</gi>, <gi>biblScope</gi>, <gi>encodingDesc</gi>,
+        <gi>projectDesc</gi>, <gi>editorialDecl</gi>, <gi>tagsDecl</gi>,
+        <gi>rendition</gi>, <gi>revisionDesc</gi>, <gi>change</gi>,
+        <gi>text</gi>, <gi>body</gi>, <gi>div</gi>, <gi>head</gi>,
+        <gi>p</gi>.</p>
+        <p>Content: <gi>hi</gi>, <gi>emph</gi>, <gi>seg</gi>, <gi>lb</gi>,
+        <gi>milestone</gi>, <gi>anchor</gi>, <gi>ref</gi>, <gi>note</gi>,
+        <gi>formula</gi>, <gi>figure</gi>, <gi>graphic</gi>, <gi>table</gi>,
+        <gi>row</gi>, <gi>cell</gi>, <gi>list</gi>, <gi>item</gi>,
+        <gi>lg</gi>, <gi>l</gi>.</p>
+        <p>A <gi>div</gi> carries <att>type</att> <val>entry</val> for the
+        article, <val>section</val> for a major division and
+        <val>subsection</val> for a shoulder heading. A <gi>list</gi> carries
+        <att>type</att> <val>ordered</val> or <val>bulleted</val> — whether a
+        list is numbered is something the source states, not a rendition.</p>
+      </div>
+
+      <div type="section">
+        <head>Identifiers</head>
+        <p>Every <att>xml:id</att> is unique WITHIN its document and not across
+        the corpus. An article that treats several people or places of one name
+        numbers them; each number carries an identifier of the form
+        <val>section-ii</val>, the same anchor the website uses, and a reference
+        that names a number points to it.</p>
+      </div>
+    </body>
+  </text>
+</TEI>
