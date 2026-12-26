@@ -252,6 +252,10 @@ def download_page(articles: int) -> str:
               "With it comes the same text as an MDX dictionary, for "
               '<a href="https://github.com/xiaoyifang/goldendict-ng">GoldenDict-ng</a>, the free dictionary reader. '
               "Corrected editions are free to purchasers."),
+        offer("Free sample: the letter H", "/download/anthon-sample.epub",
+              f"EPUB, {Path('epub/anthon-sample.epub').stat().st_size / 1e6:.1f} MB",
+              "Homer, Hercules, Hannibal, Herodotus and two hundred others, with the same search and the same "
+              "front matter as the complete edition. References to articles outside the letter open on this site."),
         "      <h2>The data</h2>",
         "      <p>The complete text, under <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p>",
         offer("Dataset", "/download/anthon-corpus.tar.gz", f"tar.gz, {size('corpus')}",

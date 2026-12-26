@@ -113,7 +113,7 @@ ANTHON = Corpus(
         # its downloads (tools/derivatives.sh): the words are the book's
         "templates/dataset_card.md", "templates/dataset_schema.json", "templates/license.txt",
         "templates/tei_source.xml", "templates/tei_corpus_source.xml", "templates/tei_readme.md",
-        "tei_odd.xml", "epub_cover.jpg", "mdx_sample.json", "mdx_phrases.json",
+        "tei_odd.xml", "epub_cover.jpg", "epub_cover_volume.jpg", "mdx_sample.json", "mdx_phrases.json",
         "templates/mdx_description.html", "templates/mdx_about.html",
         "templates/mdx_help_sample.html", "templates/mdx_description_sample.html",
     }),
@@ -133,6 +133,7 @@ ANTHON = Corpus(
     years="Fourth Edition, New York: Harper & Brothers",
     article_volumes=1,
     cover_volumes=frozenset({1}),
+    sample_letter="H",               # the free sample: Homer, Hercules, Hannibal, Herodotus
     ancillary=_ancillary,
     transcriber=Transcriber(
         "transcription", "classicaldictionary.org",
@@ -153,6 +154,7 @@ ANTHON = Corpus(
     cited_names=cited_names,
     cite_index=cite_index,
     article_parts=article_parts,
+    parts_apart=True,                # the eight called Achilles, each on a line (user, 2026-12-26)
     companions=companions,
     transcription_notice=False,  # the introduction says how the text was made
     # Every page is transcribed from its scan.
