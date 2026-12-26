@@ -61,8 +61,8 @@ ABOUT_STYLE = """
       .shoulder-heading { position: static; display: block; width: auto; margin: 0.5em 0 0.2em;
         font-weight: 600; color: var(--text); } }
 """
-#: Where the book is sold; None until the shop page exists.
-SHOP = None
+#: Where the book is sold.
+SHOP = "https://payhip.com/b/R6zwU"
 DOWNLOAD_STYLE = """
     .dl { border-top: 1px solid var(--border); padding: 12px 0; }
     .dl p { margin: 2px 0 0; }
