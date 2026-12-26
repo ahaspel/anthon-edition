@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build the Anthon from its supplied pages: import them, detect every article,
 # then assemble and export the corpus.  Run from the repository root:
-#   nohup bash tools/build_all.sh > build_NAME.log 2>&1 &
+#   mkdir -p logs; nohup bash tools/build_all.sh > logs/build_NAME.log 2>&1 &
 set -euo pipefail
 
 # UTF-8 for every Python step's output: the log is a file, which Windows opens
