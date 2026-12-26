@@ -109,7 +109,7 @@ ANTHON = Corpus(
     contributor_example="",
     # What the transcriber is told about this book: its pages in its own words.
     data_files=frozenset({
-        "templates/scan_page.md", "hyphen_map.json",
+        "templates/scan_page.md", "hyphen_map.json", "known_as.json",
         # its downloads (tools/derivatives.sh): the words are the book's
         "templates/dataset_card.md", "templates/dataset_schema.json", "templates/license.txt",
         "templates/tei_source.xml", "templates/tei_corpus_source.xml", "templates/tei_readme.md",
@@ -155,6 +155,7 @@ ANTHON = Corpus(
     cite_index=cite_index,
     article_parts=article_parts,
     parts_apart=True,                # the eight called Achilles, each on a line (user, 2026-12-26)
+    dash_paragraphs=True,            # its paragraphs are run on, a dash between (user, 2026-12-26)
     companions=companions,
     transcription_notice=False,  # the introduction says how the text was made
     # Every page is transcribed from its scan.
