@@ -1,6 +1,7 @@
 # Zenodo deposit: the TEI edition
 
-**Status: 2026.1 published 2026-12-25.** A published record cannot be deleted and its
+**Status: 2026.2 published 2026-12-27**, against the tag `tei-2026.2` here and wikikit's
+`tei-2026.8`; 2026.1 on 2026-12-25. A published record cannot be deleted and its
 files cannot be replaced: later editions are new versions under the same concept DOI.
 Deposit editions, not builds.
 
@@ -8,18 +9,23 @@ Deposit editions, not builds.
 |---|---|
 | **concept** (all versions; the one to cite) | `10.5281/zenodo.25642568` |
 | **version** 2026.1 | `10.5281/zenodo.25642569` |
+| **version** 2026.2 | `10.5281/zenodo.25689776` |
 
-Checked against the live record: one file, its MD5 the one below. It was built before the DOI
-existed, so its headers do not carry it; any later build does. The site serves this same file
-until the next deposit: do not send a rebuilt TEI without one.
+Both checked against the live record: one file each, 2026.2's MD5 the one below. The site serves
+this same file until the next deposit: do not send a rebuilt TEI without one.
+
+2026.1 (5537106 bytes, md5 `28576db57c507770d6e0d2460f9049ee`) printed each link's target beside
+its text and pointed it at an id no document had; the schema accepted both. 2026.2 mends that,
+restores words cut short and drops stray quotation marks in some 50 articles, and carries the DOI.
+Compare a new bundle with the last deposit before depositing it.
 
 | field | value |
 |---|---|
-| **File** | `data/derived/anthon-tei.tar.gz`, 5537106 bytes, md5 `28576db57c507770d6e0d2460f9049ee` |
+| **File** | `data/derived/anthon-tei.tar.gz`, 5538910 bytes, md5 `a2d39ad20e0977d11ea545da1e90f53f` |
 | **Upload type** | Dataset |
 | **Title** | Charles Anthon, A Classical Dictionary, Fourth Edition: a TEI-P5 edition |
 | **Creator** | Haspel, Aaron; ORCID 0009-0005-2497-5739 |
-| **Version** | 2026.1 |
+| **Version** | 2026.2 |
 | **Language** | English (eng) |
 | **Licence** | Creative Commons Attribution-ShareAlike 4.0 International |
 
