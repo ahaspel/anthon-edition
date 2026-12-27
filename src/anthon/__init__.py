@@ -15,6 +15,7 @@ Weights, and Moneys of the Greeks and Romans with its tables.
 from wikikit.corpora import Corpus, Transcriber
 
 from anthon.boundaries import article_starts
+from wikikit.xrefs.cues import before
 from anthon.references import article_parts, cite_index, cited_names, companions
 from anthon.rules import worn_type
 from anthon.titles import article_end, title_end, title_qualifier
@@ -150,7 +151,9 @@ ANTHON = Corpus(
     title_qualifier=title_qualifier,
     article_end=article_end,
     addresses_by_place=True,
-    # Its cross-references, "(''Vid.'' Leda.)" (anthon/references.py).
+    # Its cross-references, "(''Vid.'' Leda.)" (anthon/references.py).  Its "see"
+    # and "compare" cite authors ("see Fabricius"), so neither is listed.
+    reference_cues=before("(q.v.)"),
     cited_names=cited_names,
     cite_index=cite_index,
     article_parts=article_parts,
