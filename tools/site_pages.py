@@ -106,7 +106,7 @@ PAGE = """<!DOCTYPE html>
     </div>
     <div class="card">
 [[body]]
-    </div>
+    </div>[[foot]]
   </div>
 </body>
 </html>
@@ -162,6 +162,7 @@ HOME = """<!DOCTYPE html>
     <img src="/title_page.jpg" alt="Title page of Anthon&rsquo;s Classical Dictionary, New York, Harper &amp; Brothers" />
     <div class="caption">[[count]] articles on the Greek and Roman world, searchable and cross-referenced,
       each beside its printed page. The text has been <a href="/about.html">checked against the scans</a>.</div>
+    <!-- imprint -->
   </div>
   <script>
     const searchClient = createSearchClient("/search-api", [[key]]);
@@ -174,6 +175,7 @@ HOME = """<!DOCTYPE html>
 
 
 def set_in(template: str, **parts: str) -> str:
+    parts.setdefault("foot", "")
     return re.sub(r"\[\[(\w+)\]\]", lambda m: parts[m[1]], template)
 
 
@@ -292,6 +294,7 @@ def main() -> None:
              "Abraham B. Conger&rsquo;s essay on the measures, weights and moneys of the Greeks and Romans, with its tables.",
              ("Read", f"/article/{essay}"), ("View source scans", scans(essay_leaves, "Essay")))))))
     write("about.html", set_in(PAGE, style=STYLE + ABOUT_STYLE, title="About this edition",
+                               foot="\n    <!-- imprint -->",
                                body=about_page()))
     write("download.html", set_in(PAGE, style=STYLE + DOWNLOAD_STYLE, title="Download",
                                   body=download_page(len(rows))))
