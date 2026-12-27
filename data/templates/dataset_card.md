@@ -65,7 +65,9 @@ edges    = load_dataset("classicaldictionary/anthon", "xref_edges", split="train
 An article's `id` is also its address: `https://classicaldictionary.org/article/<id>`. Page
 numbers are the ones the book prints, so they are strings: eight pages were added to the plates
 with starred numbers (`89*` to `96*`). `sections` lists an article's numbered parts, where one
-heading covers several people or places of the name (I., II., III. …).
+heading covers several people or places of the name (I., II., III. …). `known_as` gives the
+familiar names of some 400 subjects the book heads otherwise (*Horace* for Horatius, *Livy* for the
+fourth Livius); this edition added them, and they are not in the book.
 
 ## The text
 
