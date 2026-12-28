@@ -32,6 +32,8 @@ uv run --no-sync python tools/build_scans.py      # only what is missing
 echo "=== Assembling + exporting [$(elapsed)]"
 uv run --no-sync wikikit corpus-export
 
+uv run --no-sync python tools/join_supplement.py
+
 echo "=== Post-export: math, cross-references, render [$(elapsed)]"
 uv run --no-sync python -m wikikit.pipeline.post_export
 

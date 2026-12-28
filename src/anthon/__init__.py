@@ -16,7 +16,7 @@ from wikikit.corpora import Corpus, Transcriber
 
 from anthon.boundaries import article_starts
 from wikikit.xrefs.cues import before
-from anthon.references import article_parts, cite_index, cited_names, companions
+from anthon.references import article_parts, cite_index, cited_names
 from anthon.rules import worn_type
 from anthon.titles import article_end, title_end, title_qualifier
 
@@ -159,7 +159,6 @@ ANTHON = Corpus(
     article_parts=article_parts,
     parts_apart=True,                # the eight called Achilles, each on a line (user, 2026-12-26)
     dash_paragraphs=True,            # its paragraphs are run on, a dash between (user, 2026-12-26)
-    companions=companions,
     transcription_notice=False,  # the introduction says how the text was made
     # Every page is transcribed from its scan.
     page_scan=_page_scan,

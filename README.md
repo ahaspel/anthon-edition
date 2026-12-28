@@ -6,7 +6,7 @@ Anthon gives eight accounts under [Achilles](https://classicaldictionary.org/art
 The hero of the *Iliad* comes [sixth](https://classicaldictionary.org/article/01-0029-577ff7#section-vi).
 Try the **Scan** button to read the passage beside the printed page.
 
-The published edition includes **5,750 articles**, the Supplement and
+The published edition includes **5,640 articles**, with the Supplement read into them, and
 Abraham B. Conger’s essay on ancient measures, weights and moneys.
 The website, JSON dataset and TEI XML are free. The offline EPUB and
 GoldenDict dictionary are sold together.
@@ -23,7 +23,7 @@ and publishing tools. This repository contains the [page transcriptions](data/su
 the [book profile](src/anthon/__init__.py) and the editorial rules.
 
 For an example, follow [Alexander](https://classicaldictionary.org/article/01-0127-577ff7)
-to the [Supplement](https://classicaldictionary.org/article/01-1450-3b52aa).
+into the Supplement, which [each article](src/anthon/supplement.py) takes up where it leaves off.
 The [reference resolver](src/anthon/references.py) distinguishes a reference
 to a numbered namesake from one to the general heading. Its
 [tests](tests/unit/test_references.py) show how to handle other ambiguous names.

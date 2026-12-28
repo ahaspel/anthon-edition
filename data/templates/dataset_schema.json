@@ -24,6 +24,18 @@
     "volume": { "type": "integer", "description": "Always 1: the book is one volume." },
     "page_start": { "type": ["string", "null"], "description": "First printed page of the article, as the book numbers it (eight pages carry a star: '89*')." },
     "page_end": { "type": ["string", "null"], "description": "Last printed page (may equal page_start)." },
+    "also_printed": {
+      "type": "array",
+      "description": "Where else in the book the article's text stands: what the Supplement adds is read into the article it continues.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "in": { "type": "string", "description": "The part of the book ('Supplement')." },
+          "pages": { "type": "array", "items": { "type": "string" }, "description": "Its printed pages." }
+        }
+      }
+    },
     "word_count": { "type": ["integer", "null"] },
     "url": { "type": "string", "format": "uri", "description": "The article's address on classicaldictionary.org." },
     "sections": {

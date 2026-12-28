@@ -19,6 +19,7 @@ from wikikit.link_resolver import LinkResolver
 from wikikit.render.ancillary import footnotes_html, render_pages
 from wikikit.render.inline import _article_url
 from wikikit.site import prose
+from wikikit.site.build import page_head
 from wikikit.source_pages import load_pages
 
 DEDICATION, PREFACE, WORKS = range(5, 6), range(7, 11), range(11, 18)
@@ -69,6 +70,7 @@ DOWNLOAD_STYLE = """
     .dl .name { font-size: 1.08rem; }
     .dl .meta { margin-left: 10px; }
 """
+LINKS = [("Articles", "/index.html"), ("Ancillary", "/ancillary.html"), ("Download", "/download.html")]
 PAGE = """<!DOCTYPE html>
 <html lang="en">
 <!-- Written by tools/site_pages.py: edit that, not this. -->
@@ -79,11 +81,9 @@ PAGE = """<!DOCTYPE html>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/face.css">
   <style>[[style]]
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .page { max-width: 920px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
             padding: 20px 32px; margin-bottom: 20px; }
-    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
-    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
     .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
     h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
     h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
@@ -98,13 +98,8 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="page">
-    <div class="card top">
-      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
-      <a href="/index.html">Articles</a>
-      <a href="/ancillary.html">Ancillary</a>
-      <a href="/download.html">Download</a>
-    </div>
     <div class="card">
+    [[head]]
 [[body]]
     </div>[[foot]]
   </div>
@@ -196,8 +191,13 @@ def write(name: str, text: str) -> None:
     print(f"  site/{name}")
 
 
+def page(name: str, **parts: str) -> str:
+    """One of the book's own pages, under the engine's head."""
+    return set_in(PAGE, title=name, head=page_head(name, LINKS), **parts)
+
+
 def section(title: str, leaves: range, kind: str, note: str) -> str:
-    return (f'      <h1>{title}</h1>\n      <p class="meta">{note} &middot; '
+    return (f'      <p class="meta">{note} &middot; '
             f'<a href="{scans(leaves, title)}">See the scans</a></p>\n'
             f'      <div class="print {kind}">{printed(leaves)}</div>')
 
@@ -227,8 +227,7 @@ def about_page() -> str:
     for name in p.unlinked:
         print(f"    NO ARTICLE for {{{{{name}}}}}")
     toc = "".join(f'<li><a href="#{slug}">{html.escape(words)}</a></li>' for slug, words in p.headings)
-    return ("<h1>About this edition</h1>\n"
-            + (f'<div class="toc"><ol>{toc}</ol></div>\n' if toc else "")
+    return ((f'<div class="toc"><ol>{toc}</ol></div>\n' if toc else "")
             + f'<div class="body">{p.html}</div>')
 
 
@@ -245,7 +244,6 @@ def download_page(articles: int) -> str:
     doi = ANTHON.concept_doi
     cite = f' To cite it: <a href="https://doi.org/{doi}">doi.org/{doi}</a>.' if doi else ""
     return "\n".join((
-        "      <h1>Download</h1>",
         "      <p>The dictionary can be had in several forms: the book for a modest price, the data free.</p>",
         "      <h2>The book</h2>",
         offer("The complete edition", SHOP, "EPUB and GoldenDict dictionary, $14.95" + ("" if SHOP else "; coming shortly"),
@@ -276,14 +274,13 @@ def main() -> None:
     essay_leaves = range(row["ws_page_start"], row["ws_page_end"] + 1)
     write("home.html", set_in(HOME, style=STYLE, count=f"{len(rows):,}",
                               key=json.dumps(ANTHON.search_key)))
-    write("preface.html", set_in(PAGE, style=STYLE, title="Preface",
+    write("preface.html", page("Preface", style=STYLE,
           body=f'<div class="print dedication">{printed(DEDICATION)}</div>\n'
           + section("Preface", PREFACE, "preface", "Pages v&ndash;viii")))
-    write("works.html", set_in(PAGE, style=STYLE, title="List of Works",
+    write("works.html", page("List of Works", style=STYLE,
           body=section("List of Works", WORKS, "works", "Pages 1&ndash;7")))
-    write("ancillary.html", set_in(PAGE, style=STYLE + ANCILLARY_STYLE, title="Ancillary", body="\n".join((
-        """      <h1>Ancillary</h1>
-      <p class="intro">What the book holds besides its articles, and an introduction to this edition.</p>""",
+    write("ancillary.html", page("Ancillary", style=STYLE + ANCILLARY_STYLE, body="\n".join((
+        """      <p class="intro">What the book holds besides its articles, and an introduction to this edition.</p>""",
         item("About this edition", "The digital editor&rsquo;s introduction, and how the text was made.",
              ("Read", "/about.html")),
         item("Preface", "Anthon&rsquo;s own preface to the dictionary, with his dedication.",
@@ -293,10 +290,10 @@ def main() -> None:
         item("Measures, Weights and Moneys",
              "Abraham B. Conger&rsquo;s essay on the measures, weights and moneys of the Greeks and Romans, with its tables.",
              ("Read", f"/article/{essay}"), ("View source scans", scans(essay_leaves, "Essay")))))))
-    write("about.html", set_in(PAGE, style=STYLE + ABOUT_STYLE, title="About this edition",
+    write("about.html", page("About this edition", style=STYLE + ABOUT_STYLE,
                                foot="\n    <!-- imprint -->",
                                body=about_page()))
-    write("download.html", set_in(PAGE, style=STYLE + DOWNLOAD_STYLE, title="Download",
+    write("download.html", page("Download", style=STYLE + DOWNLOAD_STYLE,
                                   body=download_page(len(rows))))
 
 

@@ -21,11 +21,9 @@
     .dl .name { font-size: 1.08rem; }
     .dl .meta { margin-left: 10px; }
 
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .page { max-width: 920px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
             padding: 20px 32px; margin-bottom: 20px; }
-    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
-    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
     .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
     h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
     h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
@@ -40,18 +38,22 @@
 </head>
 <body>
   <div class="page">
-    <div class="card top">
-      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
-      <a href="/index.html">Articles</a>
-      <a href="/ancillary.html">Ancillary</a>
-      <a href="/download.html">Download</a>
-    </div>
     <div class="card">
-      <h1>Download</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+      <h1 style="margin: 0; font-variant: normal; letter-spacing: 0.02em; font-size: 1.3rem; font-style: italic; color: #5c4a32;"><a href="/home.html" style="color: inherit; text-decoration: none; font-style: normal;"><svg viewBox="0 0 32 32" width="32" height="32" style="vertical-align: middle; margin-right: 10px;" aria-hidden="true"><rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1"/><rect x="3.5" y="3.5" width="25" height="25" fill="none" stroke="currentColor" stroke-width="0.6"/><text x="16" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="currentColor" style="letter-spacing:-0.3px">A</text></svg><span style="font-style: italic;">Anthon&rsquo;s Classical Dictionary, Fourth Edition</span></a></h1>
+      <div style="font-size: 0.9rem;">
+        <a href="/index.html">Articles</a>
+        &nbsp;&middot;&nbsp;
+        <a href="/ancillary.html">Ancillary</a>
+        &nbsp;&middot;&nbsp;
+        <a href="/download.html">Download</a>
+      </div>
+    </div>
+    <h2 style="margin: 0 0 14px; font-size: 1.25rem; font-weight: normal; font-variant: small-caps; letter-spacing: 0.06em; color: #5c4a32;">Download</h2>
       <p>The dictionary can be had in several forms: the book for a modest price, the data free.</p>
       <h2>The book</h2>
       <div class="dl"><span class="name"><a href="https://payhip.com/b/R6zwU">The complete edition</a></span><span class="meta">EPUB and GoldenDict dictionary, $14.95</span>
-        <p>All 5,750 articles, the Supplement and the essay on measures, weights and moneys, in one DRM-free e-book, cross-linked throughout, with search by title and full text that needs no connection. With it comes the same text as an MDX dictionary, for <a href="https://github.com/xiaoyifang/goldendict-ng">GoldenDict-ng</a>, the free dictionary reader. Corrected editions are free to purchasers.</p></div>
+        <p>All 5,640 articles, the Supplement and the essay on measures, weights and moneys, in one DRM-free e-book, cross-linked throughout, with search by title and full text that needs no connection. With it comes the same text as an MDX dictionary, for <a href="https://github.com/xiaoyifang/goldendict-ng">GoldenDict-ng</a>, the free dictionary reader. Corrected editions are free to purchasers.</p></div>
       <div class="dl"><span class="name"><a href="/download/anthon-sample.epub">Free sample: the letter H</a></span><span class="meta">EPUB, 2.0 MB</span>
         <p>Homer, Hercules, Hannibal, Herodotus and two hundred others, with the same search and the same front matter as the complete edition. References to articles outside the letter open on this site.</p></div>
       <h2>The data</h2>

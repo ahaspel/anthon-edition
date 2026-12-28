@@ -32,11 +32,9 @@
       .shoulder-heading { position: static; display: block; width: auto; margin: 0.5em 0 0.2em;
         font-weight: 600; color: var(--text); } }
 
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .page { max-width: 920px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
             padding: 20px 32px; margin-bottom: 20px; }
-    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
-    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
     .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
     h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
     h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
@@ -51,23 +49,28 @@
 </head>
 <body>
   <div class="page">
-    <div class="card top">
-      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
-      <a href="/index.html">Articles</a>
-      <a href="/ancillary.html">Ancillary</a>
-      <a href="/download.html">Download</a>
-    </div>
     <div class="card">
-<h1>About this edition</h1>
+    <div style="display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+      <h1 style="margin: 0; font-variant: normal; letter-spacing: 0.02em; font-size: 1.3rem; font-style: italic; color: #5c4a32;"><a href="/home.html" style="color: inherit; text-decoration: none; font-style: normal;"><svg viewBox="0 0 32 32" width="32" height="32" style="vertical-align: middle; margin-right: 10px;" aria-hidden="true"><rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1"/><rect x="3.5" y="3.5" width="25" height="25" fill="none" stroke="currentColor" stroke-width="0.6"/><text x="16" y="22" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="currentColor" style="letter-spacing:-0.3px">A</text></svg><span style="font-style: italic;">Anthon&rsquo;s Classical Dictionary, Fourth Edition</span></a></h1>
+      <div style="font-size: 0.9rem;">
+        <a href="/index.html">Articles</a>
+        &nbsp;&middot;&nbsp;
+        <a href="/ancillary.html">Ancillary</a>
+        &nbsp;&middot;&nbsp;
+        <a href="/download.html">Download</a>
+      </div>
+    </div>
+    <h2 style="margin: 0 0 14px; font-size: 1.25rem; font-weight: normal; font-variant: small-caps; letter-spacing: 0.06em; color: #5c4a32;">About this edition</h2>
 <div class="body"><p>Charles Anthon's Classical Dictionary, first published in 1841, became a popular crib of English-speaking schoolboys for more than a century. His editions of numerous classical works were also popular, to the chagrin of schoolmasters, as the <a href="https://britannica11.org/article/02-0107-420571/anthon-charles">brief entry on Anthon</a> in the 11th edition of the Encyclopedia Britannica notes, "owing to the large amount of assistance, especially translations, contained in the notes." Such remonstrances deter us as much now as they deterred the schoolboys then.</p>
 <p>Anthon was a schoolmaster himself, Professor of Greek Language and Literature at Columbia, his alma mater, and headmaster of the Columbia Grammar &amp; Preparatory School for more than thirty years. One wonders what he thought of his charges using his own books. He achieved a measure of incidental fame from a kerfuffle over a Mormon forgery, now known as <a href="https://lecturesondoubt.com/2017/01/31/the-3-witnesses-who-knew-part-1-of-3/">the Anthon Transcript</a>, which Anthon was shown and supposedly "validated" as containing characters in "reformed Egyptian", the non-existent language in which the Book of Mormon was supposed to have been originally written. Anthon labeled this account "perfectly false", and there is no reason to doubt him.</p>
 <p>The dictionary itself needs little introduction. It is brief, lively, accurate, thoroughly sourced, opinionated where warranted, and always to the point. Even major entries rarely run more than a few thousand words. An excerpt, on the Roman epigrammatist Martial, will give the flavor:</p>
 <p>"The greater part of Martial’s epigrams are of a different kind from those of Catullus. They approach more nearly to the modern idea of epigram, for they terminate with a point for which the author reserves all the edge and bitterness of his satire. Among the numerous epigrams which Martial has left behind him, there are some that are excellent; of the collection as a whole, however, we may say, in the words of the poet himself (1, 17): 'Sunt bona, sunt quædam mediocria, sunt mala plura.' [Some are good, some mediocre, most bad.] Many of these epigrams have lost their point for us, who are ignorant of the circumstances to which they allude. A large portion, moreover, are disgustingly obscene."</p>
 <p>It is mildly disreputable to cite dictionaries and encyclopedias, confessing implicitly one's ignorance of the primary texts. Thus Anthon's dictionary receives less attention than it deserves. A notable exception is Yvor Winters, always scrupulous about his sources, who remarks in his notes to his Collected Poems (1952) that his Heracles "is treated as a Sun-god, the particular statement used being that of Anthon's <em>Classical Dictionary</em>."</p>
-<p>This is the fourth edition, which includes the Supplement he added in 1843 and Abraham B. Conger’s essay on ancient measures, weights and moneys. Nothing is abridged or modernized.</p>
+<p>This is the fourth edition, which includes the Supplement he added in 1843 and Abraham B. Conger’s essay on ancient measures, weights and moneys.</p>
 <p>The text was read by machine from the University of Toronto’s copy, scanned by the <a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>, and independently checked by a second machine reading. The Greek was sampled separately, and no errors were found. Many printing errors were corrected both by machine and by hand. On the whole this is almost surely the cleanest version of the dictionary extant. The reader may check for himself by employing the Scan button beside every article, which shows the printed page next to the text.</p>
+<p>Anthon for some eccentric reason rarely paragraphs, preferring em-dashes. In the longer articles this makes for especially difficult reading on screens, and I have restored standard paragraphing in lieu of the dashes. With that exception, and the corrected printing errors, the original text is unchanged.</p>
 <p>The title page, which has gone missing from the Toronto copy, is from an 1852 printing of the same plates, in the Library of Congress.</p>
-<p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two works then coming out in parts, the new Classical Dictionary in London and Pauly’s Real-Encyclopädie, and they had got no further. An article with an addition there links to it.</p>
+<p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two works then coming out in parts, the new Classical Dictionary in London and Pauly’s Real-Encyclopädie, and they had got no further. An article with an addition there includes it.</p>
 <p>However much care one takes, errors are inevitable in this kind of undertaking. If you advise me of any you happen to find, they will be promptly addressed.</p>
 <p>&emsp;&emsp;AARON HASPEL. ahaspel@gmail.com<br>&emsp;&emsp;&emsp;&emsp;New York&emsp;December 25, 2026.</p></div>
     </div>

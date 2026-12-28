@@ -11,8 +11,8 @@ The book does not always spell a name twice alike (Danaus, Danaüs), marks
 vowel lengths in its titles only (Acropolīta), and refers by any of the names
 a title sets side by side (Crotōna or Croto), or by the first of a man's names
 ("Vid. Numa", filed Numa Pompilius) when one title alone begins with it.  A
-name found nowhere stays plain text; so does "Vid. Supplement", for a line under
-the heading says it (`companions`; the user, 2026-12-25).
+name found nowhere stays plain text.  What "Vid. Supplement" points to is read
+into the article (`anthon.supplement`), by the pairs `companions` finds.
 """
 from __future__ import annotations
 
@@ -238,8 +238,8 @@ _CONTINUED = {"Ænobarbus": "Ahenobarbus", "Æmilia": "Æmilia Gens", "Actorius"
 
 
 def companions(rows: list) -> dict[str, tuple[str, str]]:
-    """The dictionary's article and the Supplement's of the same name, each
-    linked to the other in a line under its heading (user, 2026-12-25)."""
+    """The dictionary's article and the Supplement's of the same name: which
+    of them each points to, and that it does."""
     continued = {_key(a): _key(b) for a, b in _CONTINUED.items()}
     supplement, other, main, more = {}, {}, defaultdict(list), {}
     for row in sorted(rows, key=lambda r: r["filename"]):

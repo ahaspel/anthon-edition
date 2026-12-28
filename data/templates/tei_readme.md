@@ -25,7 +25,13 @@ the book does not say.
 
 Small capitals, centring and the like are carried with `@rendition`, declared once per document in
 `tagsDecl`. The numbered parts of an article (I., II., III. …) carry anchors, and a reference that
-names a part points to it. Tables, figures and footnotes are encoded structurally.
+names a part points to it. Tables and footnotes are encoded structurally. A line
+printed at the edge of a table's cell is kept as the cell's `@style`: the family tree of the
+Aleuadæ (`01-0123-96cacd`) is drawn with them.
+
+Anthon's Supplement (pp. 1409 to 1435) is read into the articles it continues, each passage under
+the centred heading "Supplement". The passage stands in `seg` elements with a rule at their left;
+an article wholly from the Supplement has the heading alone. The `biblScope` gives both places.
 
 ## The text
 
