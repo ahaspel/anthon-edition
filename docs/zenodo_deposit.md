@@ -1,9 +1,7 @@
 # Zenodo deposit: the TEI edition
 
-**2026.3 is built and not yet deposited** (2026-12-28); its tags are to be `tei-2026.3` here and
-`anthon-tei-2026.3` in wikikit.
-
-**Status: 2026.2 published 2026-12-27**, against the tag `tei-2026.2` here and wikikit's
+**Status: 2026.3 published 2026-12-28**, against the tag `tei-2026.3` here and wikikit's
+`anthon-tei-2026.3`; 2026.2 on 2026-12-27, against the tag `tei-2026.2` here and wikikit's
 `tei-2026.8`; 2026.1 on 2026-12-25. A published record cannot be deleted and its
 files cannot be replaced: later editions are new versions under the same concept DOI.
 Deposit editions, not builds.
@@ -13,8 +11,9 @@ Deposit editions, not builds.
 | **concept** (all versions; the one to cite) | `10.5281/zenodo.25642568` |
 | **version** 2026.1 | `10.5281/zenodo.25642569` |
 | **version** 2026.2 | `10.5281/zenodo.25689776` |
+| **version** 2026.3 | `10.5281/zenodo.25731094` |
 
-Both checked against the live record: one file each, 2026.2's MD5 `a2d39ad20e0977d11ea545da1e90f53f` (5538910 bytes). The site serves
+All checked against the live record: one file each, 2026.3's MD5 the one below, 2026.2's `a2d39ad20e0977d11ea545da1e90f53f` (5538910 bytes). The site serves
 this same file until the next deposit: do not send a rebuilt TEI without one.
 
 2026.1 (5537106 bytes, md5 `28576db57c507770d6e0d2460f9049ee`) printed each link's target beside
