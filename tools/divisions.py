@@ -1,4 +1,4 @@
-"""How a reader browses the book: its letters, its Supplement and its Essay,
+"""How a reader browses the book: its letters and its Essay,
 each with the article it starts at -> <derived>/volumes.json (the list page
 reads it).  The book files I with J and U with V.
 
@@ -9,7 +9,7 @@ import re
 
 from anthon import ANTHON
 from anthon.boundaries import ESSAY_LEAF
-from anthon.references import SUPPLEMENT_LEAF, _key, _names
+from anthon.references import _key, _names
 
 _TOGETHER = {"i": "I, J", "j": "I, J", "u": "U, V", "v": "U, V"}
 
@@ -21,8 +21,6 @@ def divisions(rows: list) -> list[dict]:
     for row in sorted(rows, key=lambda r: (r["ws_page_start"], r["id"])):
         if row["ws_page_start"] >= ESSAY_LEAF:
             label = "Essay on Measures, Weights, and Moneys"
-        elif row["ws_page_start"] >= SUPPLEMENT_LEAF:
-            label = "Supplement"
         else:
             letter = _key(_names(row["title"])[0])[:1]
             if letter < reached:

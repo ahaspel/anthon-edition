@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build the Anthon from its supplied pages: import them, detect every article,
 # then assemble and export the corpus.  Run from the repository root:
-#   nohup bash tools/build_all.sh > build_NAME.log 2>&1 &
+#   mkdir -p logs; nohup bash tools/build_all.sh > logs/build_NAME.log 2>&1 &
 set -euo pipefail
 
 # UTF-8 for every Python step's output: the log is a file, which Windows opens
@@ -31,6 +31,8 @@ uv run --no-sync python tools/build_scans.py      # only what is missing
 
 echo "=== Assembling + exporting [$(elapsed)]"
 uv run --no-sync wikikit corpus-export
+
+uv run --no-sync python tools/join_supplement.py
 
 echo "=== Post-export: math, cross-references, render [$(elapsed)]"
 uv run --no-sync python -m wikikit.pipeline.post_export

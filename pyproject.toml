@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 dependencies = [
   # The engine.  A local editable checkout until wikikit is published — see
   # [tool.uv.sources].
-  "wikikit[scan]",
+  "wikikit[scan,mdx]",
   # Fetching the scans from the Internet Archive.
   "requests>=2.31",
 ]
@@ -33,4 +33,7 @@ where = ["src"]
 [dependency-groups]
 dev = [
     "pytest>=9.0.2",
+    # The downloads: formulas and the dictionary's icon drawn, the TEI validated.
+    "playwright==1.58.0",
+    "lxml>=5",
 ]

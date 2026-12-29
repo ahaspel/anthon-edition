@@ -1,11 +1,12 @@
-"""The site's own pages: home, front matter, the Preface and the List of Works
+"""The site's own pages: home, ancillary, the introduction, the Preface and the List of Works
 -> site/*.html.  The printed text comes from our transcription through the
 engine's one pipeline, so a page corrected at the desk is corrected here.
 
     uv run python tools/site_pages.py       # part of tools/build_all.sh
 
-The prose about this edition is ABOUT and HOME below: edit it HERE, never in
-the pages this writes.
+The editor's introduction is docs/about.txt, in the markup of
+`wikikit.site.prose`; the home
+page HOME, below, and the Download page's words in DOWNLOAD: edit them THERE, never in the pages this writes.
 """
 import html
 import json
@@ -14,33 +15,16 @@ from pathlib import Path
 
 from anthon import ANTHON
 from anthon.boundaries import ESSAY_LEAF
+from wikikit.link_resolver import LinkResolver
 from wikikit.render.ancillary import footnotes_html, render_pages
+from wikikit.render.inline import _article_url
+from wikikit.site import prose
+from wikikit.site.build import page_head
 from wikikit.source_pages import load_pages
 
 DEDICATION, PREFACE, WORKS = range(5, 6), range(7, 11), range(11, 18)
 
-ABOUT = """
-<p>This is Charles Anthon&rsquo;s <em>Classical Dictionary</em> in its fourth edition: the
-geography, history, biography, mythology and fine arts of the Greeks and Romans, in one volume,
-with the Supplement he added in 1843 and Abraham B. Conger&rsquo;s essay on ancient measures,
-weights and moneys. Nothing is abridged or modernized.</p>
-<p>The text was read by machine from the University of Toronto&rsquo;s copy, scanned by the
-<a href="https://archive.org/details/classicaldiction00anthuoft">Internet Archive</a>. A second
-program then read every page independently, and the places where the two seriously disagreed were
-settled on the scans. Of the lesser disagreements a random sample was checked, and every one was the
-second program&rsquo;s mistake; by that test fewer than one word in two thousand is wrong, and
-probably far fewer. The Greek, which the second program could not read, was sampled separately,
-and no error was found. {proofread} of the {pages} printed pages have also been proofread by hand. The
-<em>Scan</em> button beside every article shows the printed page next to the text.</p>
-<p>Full stops, commas and letters that had worn off the printing plates have been restored, and the
-spacing around punctuation made regular. Anthon&rsquo;s own misprints are left as they stand.</p>
-<p>That copy has lost its title page. The one on the home page is from an 1852 printing of the same
-plates, in the Library of Congress.</p>
-<p>The Supplement runs only from Abas to Alexias. Anthon drew it from the opening numbers of two
-works then coming out in parts, the new <em>Classical Dictionary</em> in London and Pauly&rsquo;s
-<em>Real-Encyclop&auml;die</em>, and they had got no further. An article with an addition there
-links to it.</p>
-"""
+INTRODUCTION = Path("docs/about.txt")
 
 STYLE = """
     :root { --bg: #f5f1eb; --panel: #fdfcf9; --text: #2c2416; --muted: #6b5e4f;
@@ -51,6 +35,42 @@ STYLE = """
     a { color: var(--link); text-decoration: none; }
     a:hover { text-decoration: underline; }
 """
+#: The ancillary page's: a box to each piece, as Britannica's.
+ANCILLARY_STYLE = """
+    .intro { color: var(--muted); margin: 4px 0 20px; }
+    .item { border: 1px solid var(--border); border-radius: 2px; padding: 16px 22px; margin-bottom: 16px; }
+    .item h2 { margin: 0 0 6px; }
+    .item p { margin: 0 0 10px; }
+    .item-links { font-size: 0.95rem; }
+    .item-links a { margin-right: 18px; }
+"""
+#: The About page's: wider, its headings in the margin, as Britannica's.
+ABOUT_STYLE = """
+    body .page { max-width: 960px; }
+    .body { margin-right: 160px; font-size: 1.08rem; line-height: 1.7; }
+    .body p { position: relative; margin: 0 0 0.5em; text-indent: 1.5em; }
+    .body p:first-child { text-indent: 0; }
+    .body p:first-child::first-letter { font-size: 3.2em; float: left; line-height: 0.8;
+      margin: 0.05em 2px 0 0; color: #5c4a32; }
+    .shoulder-heading { position: absolute; right: -170px; width: 150px; font-size: 0.75rem;
+      font-style: italic; color: #8b7355; line-height: 1.4; text-indent: 0; }
+    .toc { background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
+      padding: 12px 16px; margin: 12px 0 20px; font-size: 0.9rem; }
+    .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 24px; }
+    .toc a { color: var(--text); }
+    @media (max-width: 900px) { .body { margin-right: 0; }
+      .shoulder-heading { position: static; display: block; width: auto; margin: 0.5em 0 0.2em;
+        font-weight: 600; color: var(--text); } }
+"""
+#: Where the book is sold.
+SHOP = "https://payhip.com/b/R6zwU"
+DOWNLOAD_STYLE = """
+    .dl { border-top: 1px solid var(--border); padding: 12px 0; }
+    .dl p { margin: 2px 0 0; }
+    .dl .name { font-size: 1.08rem; }
+    .dl .meta { margin-left: 10px; }
+"""
+LINKS = [("Articles", "/index.html"), ("Ancillary", "/ancillary.html"), ("Download", "/download.html")]
 PAGE = """<!DOCTYPE html>
 <html lang="en">
 <!-- Written by tools/site_pages.py: edit that, not this. -->
@@ -61,18 +81,16 @@ PAGE = """<!DOCTYPE html>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="/face.css">
   <style>[[style]]
-    .page { max-width: 760px; margin: 0 auto; padding: 24px 16px; }
+    .page { max-width: 920px; margin: 0 auto; padding: 24px 16px; }
     .card { background: var(--panel); border: 1px solid var(--border); border-radius: 2px;
             padding: 20px 32px; margin-bottom: 20px; }
-    .top { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; padding: 14px 32px; }
-    .top .name { flex: 1; font-style: italic; font-size: 1.15rem; }
     .meta { color: var(--muted); font-size: 0.9rem; font-style: italic; }
     h1 { margin: 0 0 4px; font-size: 1.7rem; font-variant: small-caps; letter-spacing: 0.05em; }
     h2 { margin: 28px 0 6px; font-size: 1.2rem; font-variant: small-caps; letter-spacing: 0.05em; }
     .print p { margin: 0; text-indent: 1.5em; }
     .print .centered, .print .centered p { text-align: center; text-indent: 0; margin: 0.7em 0; }
     .print .small-caps { font-variant: small-caps; }
-    .dedication { font-size: 0.85rem; max-width: 34em; margin: 0 auto; }
+    .dedication { font-size: 0.85rem; max-width: 34em; margin: 0 auto 28px; }
     .works p { text-indent: -1.5em; padding-left: 1.5em; margin-bottom: 0.25em; }
     .works .centered, .works .centered p { padding-left: 0; }
     .page-marker { display: none; }
@@ -80,15 +98,10 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div class="page">
-    <div class="card top">
-      <a class="name" href="/home.html">Anthon&rsquo;s Classical Dictionary</a>
-      <a href="/index.html">Articles</a>
-      <a href="/ancillary.html">Front matter</a>
-      <a href="/download.html">Download</a>
-    </div>
     <div class="card">
+    [[head]]
 [[body]]
-    </div>
+    </div>[[foot]]
   </div>
 </body>
 </html>
@@ -130,7 +143,7 @@ HOME = """<!DOCTYPE html>
 <body>
   <nav>
     <a href="/index.html">Articles</a>
-    <a href="/ancillary.html">Front matter</a>
+    <a href="/ancillary.html">Ancillary</a>
     <a href="/download.html">Download</a>
     <form action="/index.html" method="get" role="search">
       <input id="search" type="text" name="q" placeholder="Search articles&hellip;" autocomplete="off" />
@@ -143,7 +156,8 @@ HOME = """<!DOCTYPE html>
     <div class="divider">&#x223C;&#x25C6;&#x223C;</div>
     <img src="/title_page.jpg" alt="Title page of Anthon&rsquo;s Classical Dictionary, New York, Harper &amp; Brothers" />
     <div class="caption">[[count]] articles on the Greek and Roman world, searchable and cross-referenced,
-      each beside its printed page. The text has been <a href="/ancillary.html#about">checked against the scans</a>.</div>
+      each beside its printed page. The text has been <a href="/about.html">checked against the scans</a>.</div>
+    <!-- imprint -->
   </div>
   <script>
     const searchClient = createSearchClient("/search-api", [[key]]);
@@ -156,11 +170,8 @@ HOME = """<!DOCTYPE html>
 
 
 def set_in(template: str, **parts: str) -> str:
+    parts.setdefault("foot", "")
     return re.sub(r"\[\[(\w+)\]\]", lambda m: parts[m[1]], template)
-
-
-def proofread(page: str) -> bool:
-    return re.search(r'<pagequality level="[34]"', page) is not None
 
 
 def printed(leaves: range) -> str:
@@ -180,38 +191,110 @@ def write(name: str, text: str) -> None:
     print(f"  site/{name}")
 
 
+def page(name: str, **parts: str) -> str:
+    """One of the book's own pages, under the engine's head."""
+    return set_in(PAGE, title=name, head=page_head(name, LINKS), **parts)
+
+
 def section(title: str, leaves: range, kind: str, note: str) -> str:
-    read = all(proofread(p.text) for p in load_pages(1, pages=leaves)[0])
-    state = "Proofread" if read else "Not yet proofread"
-    return (f'      <h1>{title}</h1>\n      <p class="meta">{note} &middot; {state} &middot; '
+    return (f'      <p class="meta">{note} &middot; '
             f'<a href="{scans(leaves, title)}">See the scans</a></p>\n'
             f'      <div class="print {kind}">{printed(leaves)}</div>')
 
 
+def item(title: str, says: str, *links: tuple[str, str]) -> str:
+    row = "\n        ".join(f'<a href="{to}">{words} &rarr;</a>' for words, to in links)
+    return f'''      <div class="item">
+        <h2>{title}</h2>
+        <p>{says}</p>
+        <div class="item-links">
+        {row}
+        </div>
+      </div>'''
+
+
+def about_page() -> str:
+    """The editor's introduction."""
+    resolver = LinkResolver()
+
+    def article(name: str, paragraph: str):
+        hit = resolver.resolve_reference(name, prose=paragraph)
+        return hit and (_article_url(hit[0]), hit[1])
+
+    p = prose.render(INTRODUCTION.read_text(encoding="utf-8"), article, frozenset({"AARON HASPEL"}))
+    for name, title in p.links:
+        print(f"    linked: {name} -> {title}")
+    for name in p.unlinked:
+        print(f"    NO ARTICLE for {{{{{name}}}}}")
+    toc = "".join(f'<li><a href="#{slug}">{html.escape(words)}</a></li>' for slug, words in p.headings)
+    return ((f'<div class="toc"><ol>{toc}</ol></div>\n' if toc else "")
+            + f'<div class="body">{p.html}</div>')
+
+
+def offer(name: str, to: str | None, meta: str, says: str) -> str:
+    title = f'<a href="{to}">{name}</a>' if to else name
+    return (f'      <div class="dl"><span class="name">{title}</span><span class="meta">{meta}</span>\n'
+            f'        <p>{says}</p></div>')
+
+
+def download_page(articles: int) -> str:
+    def size(part: str) -> str:
+        return f"{ANTHON.derived(f'anthon-{part}.tar.gz').stat().st_size / 1e6:.1f} MB"
+
+    doi = ANTHON.concept_doi
+    cite = f' To cite it: <a href="https://doi.org/{doi}">doi.org/{doi}</a>.' if doi else ""
+    return "\n".join((
+        "      <p>The dictionary can be had in several forms: the book for a modest price, the data free.</p>",
+        "      <h2>The book</h2>",
+        offer("The complete edition", SHOP, "EPUB and GoldenDict dictionary, $14.95" + ("" if SHOP else "; coming shortly"),
+              f"All {articles:,} articles, the Supplement and the essay on measures, weights and moneys, in one "
+              "DRM-free e-book, cross-linked throughout, with search by title and full text that needs no connection. "
+              "With it comes the same text as an MDX dictionary, for "
+              '<a href="https://github.com/xiaoyifang/goldendict-ng">GoldenDict-ng</a>, the free dictionary reader. '
+              "Corrected editions are free to purchasers."),
+        offer("Free sample: the letter H", "/download/anthon-sample.epub",
+              f"EPUB, {Path('epub/anthon-sample.epub').stat().st_size / 1e6:.1f} MB",
+              "Homer, Hercules, Hannibal, Herodotus and two hundred others, with the same search and the same "
+              "front matter as the complete edition. References to articles outside the letter open on this site."),
+        "      <h2>The data</h2>",
+        "      <p>The complete text, under <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>.</p>",
+        offer("Dataset", "/download/anthon-corpus.tar.gz", f"tar.gz, {size('corpus')}",
+              "Each article as one JSON record, its text in Markdown, with its numbered parts and "
+              "cross-references, and the cross-references again as a graph. Also on "
+              f'<a href="https://huggingface.co/datasets/{ANTHON.dataset_repo}">HuggingFace</a>.'),
+        offer("TEI edition", "/download/anthon-tei.tar.gz", f"tar.gz, {size('tei')}",
+              "The scholarly encoding: one TEI P5 document for each article, every one valid against the TEI "
+              f"Consortium&rsquo;s own schema.{cite}")))
+
+
 def main() -> None:
     rows = json.loads(ANTHON.derived("articles/index.json").read_text(encoding="utf-8"))
-    essay = next(r["filename"].removesuffix(".json") for r in rows if r["ws_page_start"] == ESSAY_LEAF)
-    book = load_pages(1)[0]
-    done = sum(proofread(p.text) for p in book)
-    about = ABOUT.format(proofread=f"{done:,}", pages=f"{len(book):,}")
+    row = next(r for r in rows if r["ws_page_start"] == ESSAY_LEAF)
+    essay = row["filename"].removesuffix(".json")
+    essay_leaves = range(row["ws_page_start"], row["ws_page_end"] + 1)
     write("home.html", set_in(HOME, style=STYLE, count=f"{len(rows):,}",
                               key=json.dumps(ANTHON.search_key)))
-    write("preface.html", set_in(PAGE, style=STYLE, title="Preface",
-          body=section("Preface", PREFACE, "preface", "Pages v&ndash;viii")))
-    write("works.html", set_in(PAGE, style=STYLE, title="List of Works",
+    write("preface.html", page("Preface", style=STYLE,
+          body=f'<div class="print dedication">{printed(DEDICATION)}</div>\n'
+          + section("Preface", PREFACE, "preface", "Pages v&ndash;viii")))
+    write("works.html", page("List of Works", style=STYLE,
           body=section("List of Works", WORKS, "works", "Pages 1&ndash;7")))
-    write("ancillary.html", set_in(PAGE, style=STYLE, title="Front matter", body=f"""
-      <h1>Front matter</h1>
-      <p><a href="/preface.html">Preface to the Fourth Edition</a><br>
-        <a href="/works.html">List of Works</a> in the author&rsquo;s library, consulted for this edition<br>
-        <a href="/article/{essay}">Essay on the Measures, Weights, and Moneys of the Greeks and Romans</a></p>
-      <h2>Dedication</h2>
-      <div class="print dedication">{printed(DEDICATION)}</div>
-      <h2 id="about">About this edition</h2>
-      {about.strip()}"""))
-    write("download.html", set_in(PAGE, style=STYLE, title="Download", body="""
-      <h1>Download</h1>
-      <p>There is nothing to download yet. The dictionary will be offered here once more of it has been proofread.</p>"""))
+    write("ancillary.html", page("Ancillary", style=STYLE + ANCILLARY_STYLE, body="\n".join((
+        """      <p class="intro">What the book holds besides its articles, and an introduction to this edition.</p>""",
+        item("About this edition", "The digital editor&rsquo;s introduction, and how the text was made.",
+             ("Read", "/about.html")),
+        item("Preface", "Anthon&rsquo;s own preface to the dictionary, with his dedication.",
+             ("Read", "/preface.html"), ("View source scans", scans(range(DEDICATION[0], PREFACE[-1] + 1), "Preface"))),
+        item("List of Works", "The books from Anthon&rsquo;s own library, the classics themselves aside, that he consulted for this edition.",
+             ("Read", "/works.html"), ("View source scans", scans(WORKS, "List of Works"))),
+        item("Measures, Weights and Moneys",
+             "Abraham B. Conger&rsquo;s essay on the measures, weights and moneys of the Greeks and Romans, with its tables.",
+             ("Read", f"/article/{essay}"), ("View source scans", scans(essay_leaves, "Essay")))))))
+    write("about.html", page("About this edition", style=STYLE + ABOUT_STYLE,
+                               foot="\n    <!-- imprint -->",
+                               body=about_page()))
+    write("download.html", page("Download", style=STYLE + DOWNLOAD_STYLE,
+                                  body=download_page(len(rows))))
 
 
 if __name__ == "__main__":

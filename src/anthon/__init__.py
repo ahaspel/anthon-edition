@@ -12,10 +12,11 @@ is the 1852 printing of the same plates (tools/title_page.py).
 One volume: the dictionary A-Z, a Supplement, and an Essay on the Measures,
 Weights, and Moneys of the Greeks and Romans with its tables.
 """
-from wikikit.corpora import Corpus
+from wikikit.corpora import Corpus, Transcriber
 
 from anthon.boundaries import article_starts
-from anthon.references import cite_index, cited_names, companions
+from wikikit.xrefs.cues import before
+from anthon.references import article_parts, cite_index, cited_names
 from anthon.rules import worn_type
 from anthon.titles import article_end, title_end, title_qualifier
 
@@ -76,9 +77,15 @@ def _page_layout(volume: int, leaf: int):
     return PageLayout()                       # the blank leaves and the binding
 
 
+def _ancillary():
+    from anthon.front_matter import ancillary
+    return ancillary()
+
+
 ANTHON = Corpus(
     key="anthon",
     title="A Classical Dictionary",
+    author="Charles Anthon",
     scan_name=lambda volume: "classicaldiction00anthuoft",
     # leaves in the scan, covers and blanks included (the archive's
     # imagecount; the zip numbers them 0001-1477 and lacks 1473, a blank)
@@ -102,7 +109,37 @@ ANTHON = Corpus(
     volume_scans_url="https://archive.org/details/classicaldiction00anthuoft",
     contributor_example="",
     # What the transcriber is told about this book: its pages in its own words.
-    data_files=frozenset({"templates/scan_page.md", "hyphen_map.json"}),
+    data_files=frozenset({
+        "templates/scan_page.md", "hyphen_map.json", "known_as.json",
+        # its downloads (tools/derivatives.sh): the words are the book's
+        "templates/dataset_card.md", "templates/dataset_schema.json", "templates/license.txt",
+        "templates/tei_source.xml", "templates/tei_corpus_source.xml", "templates/tei_readme.md",
+        "tei_odd.xml", "epub_cover.jpg", "epub_cover_volume.jpg", "mdx_sample.json", "mdx_phrases.json",
+        "templates/mdx_description.html", "templates/mdx_about.html",
+        "templates/mdx_help_sample.html", "templates/mdx_description_sample.html",
+    }),
+    # The names its downloads wear.
+    slug="anthon",
+    short_name="Anthon",
+    file_stem="Anthon",
+    key_prefix="ANTHON:",
+    urn="urn:classicaldictionary.org",
+    source_url="https://archive.org/details/classicaldiction00anthuoft",
+    search_name="Anthon title search",
+    dataset_name="anthon-classical-dictionary",
+    concept_doi="10.5281/zenodo.25642568",      # docs/zenodo_deposit.md
+    dataset_repo="classicaldictionary/anthon",
+    search_example="labyrinth minotaur",
+    subtitle="The Geography, History, Biography, Mythology and Fine Arts of the Greeks and Romans",
+    years="Fourth Edition, New York: Harper & Brothers",
+    article_volumes=1,
+    cover_volumes=frozenset({1}),
+    sample_letter="H",               # the free sample: Homer, Hercules, Hannibal, Herodotus
+    ancillary=_ancillary,
+    transcriber=Transcriber(
+        "transcription", "classicaldictionary.org",
+        "Transcribed from the page scans, by machine, and checked against a second machine "
+        "reading; encoded by {host}."),
     # Where articles start: a paragraph opening with a title-word in small
     # capitals (anthon/boundaries.py); from the dictionary's first leaf through
     # the Essay's last table.
@@ -114,10 +151,15 @@ ANTHON = Corpus(
     title_qualifier=title_qualifier,
     article_end=article_end,
     addresses_by_place=True,
-    # Its cross-references, "(''Vid.'' Leda.)" (anthon/references.py).
+    # Its cross-references, "(''Vid.'' Leda.)" (anthon/references.py).  Its "see"
+    # and "compare" cite authors ("see Fabricius"), so neither is listed.
+    reference_cues=before("(q.v.)"),
     cited_names=cited_names,
     cite_index=cite_index,
-    companions=companions,
+    article_parts=article_parts,
+    parts_apart=True,                # the eight called Achilles, each on a line (user, 2026-12-26)
+    dash_paragraphs=True,            # its paragraphs are run on, a dash between (user, 2026-12-26)
+    transcription_notice=False,  # the introduction says how the text was made
     # Every page is transcribed from its scan.
     page_scan=_page_scan,
     page_scan_url=_page_scan_url,

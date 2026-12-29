@@ -4,7 +4,10 @@ plates lost a full stop, and the printer's loose spacing (the user, 2026-12-24).
 A citation is set "(''Liv.'', 2, 42.)"; the plates often print "(''Liv'' , 2,
 42 )", a gap where each stop was.  A reader takes that for our mistake, so the
 stop is restored where the gap, or the abbreviation, shows one belongs.  A
-misprint in the words themselves ("on the the 13th") stays as printed.
+misprint in the words themselves stays as printed, except a word set twice ("on
+the the 13th"), taken out by hand on its page (the user, 2026-12-25; four).
+''Vid.'' is always italic, with its stop, though the book sets it roman four
+times (the user, 2026-12-25).
 """
 import re
 
@@ -30,6 +33,11 @@ _RULES = tuple((re.compile(pattern), put) for pattern, put in (
     (r"(?<![\w.’])(p|vols?|c|lib|cap|ch|pt|pl)(''|) (?=\d)", r"\1.\2 "),
     (rf"\b({'|'.join(_CITED)})'', (?=\d|'')", r"\1.'', "),
     (r"\b(B\. G|N\. D|H\. A)'', (?=\d)", r"\1.'', "),
+    # ''Vid.'': the stop inside the italics, a comma that was one, never roman
+    (r"''\(([Vv])id\.''", r"(''\1id.''"),
+    (r"(?<!')''([Vv])id'',(?= [A-ZÆŒ])", r"''\1id.''"),
+    (r"(?<!')''([Vv])id(?:''\.|'')(?!')", r"''\1id.''"),
+    (r"(?<![\w'])([Vv])id\.(?=[ ,])", r"''\1id.''"),
     # the printer's spacing
     (r"(?<=[^\s.\d|]) ([;?!:])(?=[\s<—]|$)", r"\1"),
     (r"(?<=\d) ([;?!])(?=[\s<—]|$)", r"\1"),
