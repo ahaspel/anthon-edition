@@ -11,7 +11,7 @@ set -euo pipefail
 export PYTHONIOENCODING=utf-8
 # The search server is the Britannica's; each book has its own index and key.
 export SEARCH_HOST="${SEARCH_HOST:-search.aaronhaspel.com}"
-export EC2_KEY="${EC2_KEY:-D:/work/web/cloudinstall/britannica11.pem}"
+export EC2_KEY="${EC2_KEY:-C:/Users/aaron/.ssh/britannica11.pem}"
 case "${1:-}" in
   site) module=hosting ;;
   send) module=publish ;;
