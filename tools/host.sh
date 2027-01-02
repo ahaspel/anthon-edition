@@ -9,8 +9,10 @@
 # (wikikit.site.publish).  A new site is shut to everyone until --password.
 set -euo pipefail
 export PYTHONIOENCODING=utf-8
+# The Reference Room's own AWS account, whatever this machine's default is.
+export AWS_PROFILE=personal
 # The search server is the Britannica's; each book has its own index and key.
-export SEARCH_HOST="${SEARCH_HOST:-search.aaronhaspel.com}"
+export SEARCH_HOST="${SEARCH_HOST:-search.referenceroom.org}"
 export EC2_KEY="${EC2_KEY:-C:/Users/aaron/.ssh/britannica11.pem}"
 case "${1:-}" in
   site) module=hosting ;;

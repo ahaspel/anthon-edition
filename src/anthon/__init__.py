@@ -103,7 +103,7 @@ ANTHON = Corpus(
     text_face='"Gentium Plus", Georgia',  # its files and face.css are in site/
     search_index="anthon",
     # Public: it can search this one index and do nothing else.
-    search_key="117f55849b11e774bdde5aa02d47a5b5b98d07722ef16e2397d6782fc5461847",
+    search_key="bd80d61bec2fc97a93d63b9efc984d31e93c94a2277fb44f597379b6f898bd2b",
     # No analytics site; the book names no contributors.
     analytics_code="",
     volume_scans_url="https://archive.org/details/classicaldiction00anthuoft",
